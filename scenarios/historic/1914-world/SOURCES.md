@@ -17,9 +17,9 @@ The notes are in German, as the scenario was written.
 
 Karte: Die Grenzen Deutschlands, Österreich-Ungarns und Russisch-Polens von 1914 sind von Hand gezeichnet. Die übrigen Reiche und
 Kolonien stehen näherungsweise auf den Flächen heutiger Staaten; kleinere Gebiete und spätere Kriegseintritte fehlen. Was außerhalb Europas
-und des Nahen Ostens spielt, zeigt der Film auf der Weltkarte, `welt`. Belege zu `film/briefing.json`: `map/dossier.md`.
+und des Nahen Ostens spielt, zeigt der Film auf der Weltkarte, `welt`. Belege zu the briefing in `text/`: `source/dossier.md`.
 
-In depth, with the open questions of research: [`map/dossier.md`](map/dossier.md).
+In depth, with the open questions of research: [`source/dossier.md`](source/dossier.md).
 
 ## Pictures
 
@@ -28,7 +28,7 @@ In depth, with the open questions of research: [`map/dossier.md`](map/dossier.md
 - `images/sarajevo.webp`: **L’assassinio a Serajevo, La Domenica del Corriere**, Achille Beltrame (1871–1945), 12. Juli 1914. Public domain (Urheber 1945 gestorben; vor 1931 veröffentlicht, in den USA frei (Commons: PD-Art / PD-old)). Source: Wikimedia Commons, <https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg>. Checked 2026-12-15.
 - `images/verdun.webp`: **Verdun. Tableau de guerre**, Félix Vallotton (1865–1925), 1917. Public domain (Urheber 1925 gestorben; vor 1931 veröffentlicht, in den USA frei (Commons: PD-Art / PD-old)). Source: Wikimedia Commons, <https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Valloton-Verdun._Tableau_de_guerre-1917.jpg>. Checked 2026-12-15.
 - `images/versailles.webp`: **The Signing of Peace in the Hall of Mirrors, Versailles**, William Orpen (1878–1931), 1919. Public domain (Urheber 1931 gestorben; vor 1931 veröffentlicht, in den USA frei (Commons: PD-Art / PD-old)). Source: Wikimedia Commons, <https://commons.wikimedia.org/wiki/File:William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors,_Versailles.jpg>. Checked 2026-12-15.
-- `images/map.webp`, `images/map-small.webp`: pictures of the game's own board.
+- `build/preview.webp`, `build/preview-small.webp`: pictures of the game's own board.
 
 ## Map
 
@@ -36,7 +36,7 @@ Coasts, lakes, rivers and heights: [Natural Earth](https://www.naturalearthdata.
 
 ## Narrator
 
-German, English and Japanese: recorded with ElevenLabs from the texts in `film/script.json`.
+German, English and Japanese: recorded with ElevenLabs from the texts in `text/`.
 
 ## Pieces
 

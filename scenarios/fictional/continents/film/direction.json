@@ -18,6 +18,9 @@
   "ost": "#2f8a6d",
   "insel": "#8a66c8"
  },
+ "pictures": {
+  "erdkarte": "erdkarte.webp"
+ },
  "scenes": [
   {
    "camera": [
@@ -139,15 +142,15 @@
      1,
      "nord",
      [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
+      "alaska",
+      "nordwest-territorium",
+      "groenland",
+      "alberta",
+      "ontario",
+      "quebec",
+      "weststaaten",
+      "oststaaten",
+      "mittelamerika"
      ],
      [
       -100,
@@ -158,10 +161,10 @@
      1,
      "sued",
      [
-      9,
-      10,
-      11,
-      12
+      "venezuela",
+      "peru",
+      "brasilien",
+      "argentinien"
      ],
      [
       -58,
@@ -172,13 +175,13 @@
      1,
      "krone",
      [
-      13,
-      14,
-      15,
-      16,
-      17,
-      18,
-      19
+      "island",
+      "skandinavien",
+      "grossbritannien",
+      "nordeuropa",
+      "westeuropa",
+      "suedeuropa",
+      "ukraine"
      ],
      [
       12,
@@ -189,12 +192,12 @@
      1,
      "atlas",
      [
-      20,
-      21,
-      22,
-      23,
-      24,
-      25
+      "nordafrika",
+      "aegypten",
+      "ostafrika",
+      "kongo",
+      "suedafrika",
+      "madagaskar"
      ],
      [
       20,
@@ -205,18 +208,18 @@
      1,
      "ost",
      [
-      26,
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35,
-      36,
-      37
+      "ural",
+      "sibirien",
+      "jakutien",
+      "kamtschatka",
+      "irkutsk",
+      "mongolei",
+      "japan",
+      "afghanistan",
+      "china",
+      "naher-osten",
+      "indien",
+      "siam"
      ],
      [
       95,
@@ -227,17 +230,18 @@
      1,
      "insel",
      [
-      38,
-      39,
-      40,
-      41
+      "indonesien",
+      "neuguinea",
+      "westaustralien",
+      "ostaustralien"
      ],
      [
       134,
       -25
      ]
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -349,7 +353,7 @@
      1,
      "nord",
      [
-      13
+      "island"
      ],
      [
       -18,
@@ -387,7 +391,8 @@
      2,
      0.3
     ]
-   ]
+   ],
+   "sentences": 3
   },
   {
    "camera": [
@@ -503,7 +508,7 @@
      2,
      "sued",
      [
-      8
+      "mittelamerika"
      ],
      [
       -92,
@@ -530,7 +535,8 @@
       "wait": 1.5
      }
     ]
-   ]
+   ],
+   "sentences": 3
   },
   {
    "camera": [
@@ -674,7 +680,7 @@
      1,
      "atlas",
      [
-      35
+      "naher-osten"
      ],
      [
       36,
@@ -685,7 +691,7 @@
      2,
      "ost",
      [
-      35
+      "naher-osten"
      ],
      [
       55,
@@ -696,7 +702,7 @@
      3,
      "atlas",
      [
-      35
+      "naher-osten"
      ],
      [
       36,
@@ -751,7 +757,8 @@
      3,
      0.3
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -886,7 +893,7 @@
      1,
      "ost",
      [
-      19
+      "ukraine"
      ],
      [
       55,
@@ -897,7 +904,7 @@
      2,
      "nord",
      [
-      29
+      "kamtschatka"
      ],
      [
       164,
@@ -943,7 +950,8 @@
       "wait": 2
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -1125,9 +1133,9 @@
      3,
      "insel",
      [
-      37,
-      36,
-      34
+      "siam",
+      "indien",
+      "china"
      ],
      [
       101,
@@ -1154,7 +1162,8 @@
       "wait": 1
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -1259,7 +1268,7 @@
      0,
      "nord",
      [
-      15
+      "grossbritannien"
      ],
      [
       -4,
@@ -1270,7 +1279,7 @@
      0,
      "sued",
      [
-      20
+      "nordafrika"
      ],
      [
       0,
@@ -1281,7 +1290,7 @@
      0,
      "krone",
      [
-      33
+      "afghanistan"
      ],
      [
       62,
@@ -1292,7 +1301,7 @@
      0,
      "atlas",
      [
-      11
+      "brasilien"
      ],
      [
       -54,
@@ -1303,7 +1312,7 @@
      1,
      "krone",
      [
-      2
+      "groenland"
      ],
      [
       -43,
@@ -1314,7 +1323,7 @@
      1,
      "ost",
      [
-      18
+      "suedeuropa"
      ],
      [
       18,
@@ -1325,7 +1334,7 @@
      1,
      "sued",
      [
-      6
+      "weststaaten"
      ],
      [
       -111,
@@ -1336,8 +1345,8 @@
      2,
      "insel",
      [
-      25,
-      24
+      "madagaskar",
+      "suedafrika"
      ],
      [
       46,
@@ -1348,7 +1357,7 @@
      2,
      "nord",
      [
-      32
+      "japan"
      ],
      [
       137,
@@ -1356,7 +1365,8 @@
      ]
     ]
    ],
-   "fronts": []
+   "fronts": [],
+   "sentences": 4
   }
  ]
 }

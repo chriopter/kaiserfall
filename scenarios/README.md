@@ -21,27 +21,31 @@ begins by saying so.
 ## Inside a scenario
 
 ```
-scenario.json     title, years, powers, colours, territory groups, starting positions
-map/
-  map.json        the board: territories, borders, sea routes, rivers, cities
-  rules.txt       the same for the rules engine
-  spec.json       the historian's draft the board was made from
+scenario.json     powers, colours, territory groups, who holds what with how many armies
+SOURCES.md        historical sources and image rights
+source/           written by hand
+  map.json        where the territories lie, their borders and sea routes, rivers, cities, with reasons
   dossier.md      the facts in depth, and what research disputes
-  ground/         coast and heights: coast, near, far
+text/<lang>.json  every word the player reads, under an id: film.1.title, power.rom.name
 film/
-  script.json     the scenes and their sentences
-  direction.json  camera, marches, battles, names; the film is drawn live, there are no video files
-  briefing.json   how things stand at the start, facts for between the rounds, how it ended
-  relief.*        the land the film plays on
-models/           its own pieces, where it has any, as GLB, each with a -low version:
-  units/          soldier, rider, gun, ships
-  buildings/      fort
+  direction.json  camera, marches, battles, names, scene by scene; drawn live, there are no video files
 audio/
   voice/<lang>/   the narrator, one file per scene, with the time of every word
-images/           paintings, pictures of the map
-text/<lang>.json  every word the player reads: the German text is the key
-SOURCES.md        historical sources and image rights
+images/           the paintings
+models/           its own pieces, where it has any, as GLB, each with a -low version
+build/            worked out from the above: never change it by hand
+  map.json        the board cell by cell
+  rules.txt       the same for the rules engine
+  ground/ film/   coast, heights and relief
+  preview.webp    the map as it looks in the game
 ```
+
+Three things hold everywhere:
+
+- **Every fact stands in one place.** Armies are in `scenario.json`, borders in `source/map.json`, words in `text/`.
+- **Files refer to each other by id**, never by number or by a German word. A text can be corrected in one language
+  without touching the others.
+- **`build/` can be thrown away.** It is here so that the game need not compute it.
 
 ## Shared or its own
 

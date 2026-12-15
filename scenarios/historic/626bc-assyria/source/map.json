@@ -1,0 +1,867 @@
+{
+ "window": {
+  "west": 29.0,
+  "east": 54.0,
+  "south": 27.5,
+  "north": 40.0
+ },
+ "design_notes": [
+  "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und See); was dort nicht steht, soll nicht benachbart sein.",
+  "Die Karte zeigt die Lage von 616 v. Chr., dem ersten Jahr, das die babylonische Chronik zum Fall Ninives beschreibt. Der Krieg selbst begann 626 v. Chr. mit dem Aufstand in Babylonien.",
+  "Wer in Syrien und der Levante um 616 v. Chr. tatsächlich herrschte, ist schlecht belegt; die assyrische Verwaltung zerfiel, Ägypten rückte nach. Diese Regionen sind deshalb überwiegend neutral (holder: null).",
+  "Juda und die Mannäer sind kleine, historisch belegte Dritte (minor: true); bei weniger als sechs Spielern werden ihre Regionen neutral.",
+  "Ägypten liegt am Rand des Fensters und ist mit zwei Regionen vertreten, damit die ägyptische Seite ein Heimatgebiet hat.",
+  "Die Wüste (Arabien, Tadmor) ist als zwei große, schwach besetzte Regionen angelegt; sie verbindet Babylonien mit der Levante, wie es die Karawanenwege taten."
+ ],
+ "regions": [
+  {
+   "id": "ninive",
+   "lon": 43.1,
+   "lat": 36.5,
+   "note": "Hauptstadt des Reiches mit Kalach; fiel im Sommer 612 v. Chr. nach rund drei Monaten Belagerung."
+  },
+  {
+   "id": "assur",
+   "lon": 43.2,
+   "lat": 35.4,
+   "note": "Alte Kultstadt des Reichsgottes am Tigris; 614 v. Chr. von den Medern erobert und geplündert."
+  },
+  {
+   "id": "arbela",
+   "lon": 44.1,
+   "lat": 36.2,
+   "note": "Stadt der Ischtar östlich des Tigris; Tor zu den Zagrospässen."
+  },
+  {
+   "id": "arrapcha",
+   "lon": 44.4,
+   "lat": 35.4,
+   "note": "Provinz um das heutige Kirkuk; 615 v. Chr. fielen hier die Meder ein."
+  },
+  {
+   "id": "nasibina",
+   "lon": 41.3,
+   "lat": 37.0,
+   "note": "Das spätere Nisibis; Straße von Ninive nach Harran, 612 v. Chr. von den Babyloniern geplündert."
+  },
+  {
+   "id": "harran",
+   "lon": 39.0,
+   "lat": 36.8,
+   "note": "Stadt des Mondgottes Sin; letzte assyrische Residenz unter Assur-uballit II., 610 v. Chr. verloren."
+  },
+  {
+   "id": "chabur",
+   "lon": 40.6,
+   "lat": 35.8,
+   "note": "Flusstal mit Dur-Katlimmu; Kornkammer und Verbindung zum Euphrat."
+  },
+  {
+   "id": "suhu",
+   "lon": 41.6,
+   "lat": 34.4,
+   "note": "Mittlerer Euphrat; unterwarf sich 616 v. Chr. Nabopolassar und rebellierte 613 v. Chr."
+  },
+  {
+   "id": "karkemisch",
+   "lon": 38.0,
+   "lat": 36.6,
+   "note": "Euphratübergang nach Syrien; hier schlug Nebukadnezar 605 v. Chr. das ägyptische Heer."
+  },
+  {
+   "id": "babylon",
+   "lon": 44.4,
+   "lat": 32.7,
+   "note": "Nabopolassar bestieg hier im November 626 v. Chr. den Thron; mit Sippar und Borsippa das Herz Akkads."
+  },
+  {
+   "id": "nippur",
+   "lon": 45.2,
+   "lat": 32.1,
+   "note": "Heilige Stadt Enlils; lange assyrischer Stützpunkt in Babylonien, in den 620er Jahren belagert."
+  },
+  {
+   "id": "uruk",
+   "lon": 45.6,
+   "lat": 31.3,
+   "note": "Große Stadt des Südens, jahrelang umkämpft; möglicherweise die Heimat von Nabopolassars Familie."
+  },
+  {
+   "id": "meerland",
+   "lon": 47.0,
+   "lat": 30.7,
+   "note": "Marschen der Chaldäer am Persischen Golf mit Ur."
+  },
+  {
+   "id": "der",
+   "lon": 45.6,
+   "lat": 33.5,
+   "note": "Grenzfestung am Fuß des Zagros; erhob sich 623 v. Chr. gegen Assyrien."
+  },
+  {
+   "id": "urartu",
+   "lon": 43.4,
+   "lat": 38.6,
+   "note": "Geschwächtes Königreich am Van-See; die Chronik nennt hier babylonische Züge ab 609 v. Chr."
+  },
+  {
+   "id": "schubria",
+   "lon": 40.6,
+   "lat": 38.0,
+   "note": "Assyrische Grenzprovinzen um Amedi und Tuschhan; aus Tuschhan stammt ein Brief aus den letzten Tagen des Reiches."
+  },
+  {
+   "id": "mannai",
+   "lon": 46.2,
+   "lat": 36.7,
+   "note": "Königreich südlich des Urmia-Sees; kämpfte 616 v. Chr. an der Seite Assyriens."
+  },
+  {
+   "id": "zamua",
+   "lon": 45.5,
+   "lat": 35.6,
+   "note": "Assyrische Grenzprovinz im Zagros; Einfallstor der Meder."
+  },
+  {
+   "id": "medien",
+   "lon": 48.5,
+   "lat": 34.8,
+   "note": "Hochland um Ekbatana; von hier führte Kyaxares seine Heere nach Westen."
+  },
+  {
+   "id": "ostmedien",
+   "lon": 51.3,
+   "lat": 35.4,
+   "note": "Land um Raga bis zur Salzwüste; Pferdezucht und Reiterkrieger."
+  },
+  {
+   "id": "ellipi",
+   "lon": 47.3,
+   "lat": 33.7,
+   "note": "Bergland des heutigen Luristan zwischen Elam, Medien und Babylonien."
+  },
+  {
+   "id": "susa",
+   "lon": 48.5,
+   "lat": 32.0,
+   "note": "Von Assurbanipal um 646 v. Chr. verwüstet; Nabopolassar gab Susa 626/625 v. Chr. seine Götterbilder zurück."
+  },
+  {
+   "id": "anschan",
+   "lon": 52.3,
+   "lat": 30.0,
+   "note": "Kleines persisches Königreich der Vorfahren Kyros' des Großen; im Krieg unbeteiligt."
+  },
+  {
+   "id": "arpad",
+   "lon": 37.0,
+   "lat": 36.2,
+   "note": "Provinzen um Arpad und Aleppo; Durchzugsgebiet der ägyptischen Hilfsheere."
+  },
+  {
+   "id": "hamath",
+   "lon": 36.7,
+   "lat": 35.0,
+   "note": "Orontestal mit Ribla, wo die Ägypter nach 609 v. Chr. ihr Hauptquartier hatten."
+  },
+  {
+   "id": "damaskus",
+   "lon": 36.4,
+   "lat": 33.5,
+   "note": "Oase und frühere assyrische Provinz an der Straße nach Süden."
+  },
+  {
+   "id": "phoenizien",
+   "lon": 35.5,
+   "lat": 33.8,
+   "note": "Hafenstädte Tyros, Sidon und Byblos; Zedernholz und Schiffe, unter ägyptischem Einfluss."
+  },
+  {
+   "id": "samaria",
+   "lon": 35.2,
+   "lat": 32.5,
+   "note": "Frühere assyrische Provinzen; bei Megiddo fiel 609 v. Chr. König Joschija gegen Necho II."
+  },
+  {
+   "id": "juda",
+   "lon": 35.1,
+   "lat": 31.6,
+   "note": "Königreich um Jerusalem, unter Joschija vom assyrischen Zugriff frei geworden."
+  },
+  {
+   "id": "philistaea",
+   "lon": 34.6,
+   "lat": 31.5,
+   "note": "Küstenstädte Gaza, Aschkelon und Aschdod; die Straße von Ägypten nach Syrien."
+  },
+  {
+   "id": "tadmor",
+   "lon": 38.3,
+   "lat": 34.5,
+   "note": "Oase in der Syrischen Wüste, das spätere Palmyra; Karawanenweg zum Euphrat."
+  },
+  {
+   "id": "arabien",
+   "lon": 39.5,
+   "lat": 30.5,
+   "note": "Wüste der Kedar-Stämme mit der Oase Duma; Weihrauchkarawanen und Kamelreiter."
+  },
+  {
+   "id": "delta",
+   "lon": 31.0,
+   "lat": 30.9,
+   "note": "Sais, die Residenz der 26. Dynastie, einst von Assyrien eingesetzt und nun dessen Verbündeter."
+  },
+  {
+   "id": "memphis",
+   "lon": 31.2,
+   "lat": 29.3,
+   "note": "Alte Hauptstadt am Beginn des Niltals."
+  }
+ ],
+ "borders": [
+  {
+   "a": "ninive",
+   "b": "assur"
+  },
+  {
+   "a": "ninive",
+   "b": "arbela"
+  },
+  {
+   "a": "ninive",
+   "b": "nasibina"
+  },
+  {
+   "a": "ninive",
+   "b": "chabur",
+   "note": "über das Sindschar-Gebirge"
+  },
+  {
+   "a": "assur",
+   "b": "arbela"
+  },
+  {
+   "a": "assur",
+   "b": "arrapcha"
+  },
+  {
+   "a": "assur",
+   "b": "chabur"
+  },
+  {
+   "a": "assur",
+   "b": "suhu"
+  },
+  {
+   "a": "arbela",
+   "b": "arrapcha"
+  },
+  {
+   "a": "arbela",
+   "b": "mannai",
+   "note": "Zagrospässe"
+  },
+  {
+   "a": "arbela",
+   "b": "zamua"
+  },
+  {
+   "a": "arrapcha",
+   "b": "babylon",
+   "note": "östlich des Tigris; Sieg Nabopolassars bei Arrapcha 616 v. Chr."
+  },
+  {
+   "a": "arrapcha",
+   "b": "der"
+  },
+  {
+   "a": "arrapcha",
+   "b": "zamua"
+  },
+  {
+   "a": "nasibina",
+   "b": "harran"
+  },
+  {
+   "a": "nasibina",
+   "b": "chabur"
+  },
+  {
+   "a": "nasibina",
+   "b": "schubria"
+  },
+  {
+   "a": "harran",
+   "b": "chabur"
+  },
+  {
+   "a": "harran",
+   "b": "karkemisch"
+  },
+  {
+   "a": "harran",
+   "b": "schubria"
+  },
+  {
+   "a": "chabur",
+   "b": "suhu"
+  },
+  {
+   "a": "suhu",
+   "b": "tadmor"
+  },
+  {
+   "a": "karkemisch",
+   "b": "arpad",
+   "note": "Euphratübergang"
+  },
+  {
+   "a": "babylon",
+   "b": "nippur"
+  },
+  {
+   "a": "babylon",
+   "b": "der"
+  },
+  {
+   "a": "babylon",
+   "b": "arabien"
+  },
+  {
+   "a": "nippur",
+   "b": "uruk"
+  },
+  {
+   "a": "nippur",
+   "b": "meerland"
+  },
+  {
+   "a": "nippur",
+   "b": "der"
+  },
+  {
+   "a": "uruk",
+   "b": "meerland"
+  },
+  {
+   "a": "uruk",
+   "b": "arabien"
+  },
+  {
+   "a": "meerland",
+   "b": "susa"
+  },
+  {
+   "a": "der",
+   "b": "ellipi",
+   "note": "Große Chorasan-Straße"
+  },
+  {
+   "a": "der",
+   "b": "susa"
+  },
+  {
+   "a": "urartu",
+   "b": "schubria"
+  },
+  {
+   "a": "urartu",
+   "b": "mannai"
+  },
+  {
+   "a": "mannai",
+   "b": "zamua"
+  },
+  {
+   "a": "mannai",
+   "b": "medien"
+  },
+  {
+   "a": "zamua",
+   "b": "medien"
+  },
+  {
+   "a": "zamua",
+   "b": "ellipi"
+  },
+  {
+   "a": "medien",
+   "b": "ostmedien"
+  },
+  {
+   "a": "medien",
+   "b": "ellipi"
+  },
+  {
+   "a": "ostmedien",
+   "b": "anschan"
+  },
+  {
+   "a": "ellipi",
+   "b": "susa"
+  },
+  {
+   "a": "susa",
+   "b": "anschan"
+  },
+  {
+   "a": "arpad",
+   "b": "hamath"
+  },
+  {
+   "a": "hamath",
+   "b": "damaskus"
+  },
+  {
+   "a": "hamath",
+   "b": "phoenizien"
+  },
+  {
+   "a": "hamath",
+   "b": "tadmor"
+  },
+  {
+   "a": "damaskus",
+   "b": "phoenizien"
+  },
+  {
+   "a": "damaskus",
+   "b": "samaria"
+  },
+  {
+   "a": "damaskus",
+   "b": "tadmor"
+  },
+  {
+   "a": "damaskus",
+   "b": "arabien"
+  },
+  {
+   "a": "phoenizien",
+   "b": "samaria"
+  },
+  {
+   "a": "phoenizien",
+   "b": "delta",
+   "sea": true,
+   "note": "Seeweg nach Byblos und Tyros"
+  },
+  {
+   "a": "samaria",
+   "b": "juda"
+  },
+  {
+   "a": "samaria",
+   "b": "philistaea",
+   "note": "Küstenstraße"
+  },
+  {
+   "a": "juda",
+   "b": "philistaea"
+  },
+  {
+   "a": "juda",
+   "b": "arabien"
+  },
+  {
+   "a": "philistaea",
+   "b": "delta",
+   "note": "Küstenstraße durch den Nordsinai"
+  },
+  {
+   "a": "tadmor",
+   "b": "arabien"
+  },
+  {
+   "a": "delta",
+   "b": "memphis"
+  }
+ ],
+ "closed": [
+  {
+   "a": "ninive",
+   "b": "urartu",
+   "note": "Hochgebirge; kein Heerweg"
+  },
+  {
+   "a": "ninive",
+   "b": "mannai"
+  },
+  {
+   "a": "arrapcha",
+   "b": "babylon",
+   "note": "östlich des Tigris; Sieg Nabopolassars bei Arrapcha 616 v. Chr."
+  },
+  {
+   "a": "nasibina",
+   "b": "urartu"
+  },
+  {
+   "a": "harran",
+   "b": "arpad"
+  },
+  {
+   "a": "harran",
+   "b": "hamath"
+  },
+  {
+   "a": "harran",
+   "b": "tadmor"
+  },
+  {
+   "a": "chabur",
+   "b": "tadmor"
+  },
+  {
+   "a": "suhu",
+   "b": "arabien"
+  },
+  {
+   "a": "karkemisch",
+   "b": "hamath"
+  },
+  {
+   "a": "babylon",
+   "b": "uruk"
+  },
+  {
+   "a": "nippur",
+   "b": "susa"
+  },
+  {
+   "a": "der",
+   "b": "zamua"
+  },
+  {
+   "a": "schubria",
+   "b": "arpad"
+  },
+  {
+   "a": "medien",
+   "b": "susa"
+  },
+  {
+   "a": "medien",
+   "b": "anschan"
+  },
+  {
+   "a": "damaskus",
+   "b": "juda"
+  }
+ ],
+ "features": [
+  {
+   "type": "city",
+   "lon": 43.15,
+   "lat": 36.36,
+   "id": "ninive"
+  },
+  {
+   "type": "city",
+   "lon": 43.26,
+   "lat": 35.46,
+   "id": "assur"
+  },
+  {
+   "type": "city",
+   "lon": 43.33,
+   "lat": 36.1,
+   "id": "kalach"
+  },
+  {
+   "type": "city",
+   "lon": 44.01,
+   "lat": 36.19,
+   "id": "arbela"
+  },
+  {
+   "type": "city",
+   "lon": 39.03,
+   "lat": 36.87,
+   "id": "harran"
+  },
+  {
+   "type": "city",
+   "lon": 38.02,
+   "lat": 36.83,
+   "id": "karkemisch"
+  },
+  {
+   "type": "city",
+   "lon": 44.42,
+   "lat": 32.54,
+   "id": "babylon"
+  },
+  {
+   "type": "city",
+   "lon": 45.23,
+   "lat": 32.13,
+   "id": "nippur"
+  },
+  {
+   "type": "city",
+   "lon": 45.64,
+   "lat": 31.32,
+   "id": "uruk"
+  },
+  {
+   "type": "city",
+   "lon": 48.25,
+   "lat": 32.19,
+   "id": "susa"
+  },
+  {
+   "type": "city",
+   "lon": 48.52,
+   "lat": 34.8,
+   "id": "ekbatana"
+  },
+  {
+   "type": "city",
+   "lon": 35.23,
+   "lat": 31.78,
+   "id": "jerusalem"
+  },
+  {
+   "type": "city",
+   "lon": 35.18,
+   "lat": 32.58,
+   "id": "megiddo"
+  },
+  {
+   "type": "city",
+   "lon": 35.2,
+   "lat": 33.27,
+   "id": "tyros"
+  },
+  {
+   "type": "city",
+   "lon": 30.77,
+   "lat": 30.96,
+   "id": "sais"
+  },
+  {
+   "type": "city",
+   "lon": 31.25,
+   "lat": 29.85,
+   "id": "memphis"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     40.2,
+     37.9
+    ],
+    [
+     42.2,
+     37.3
+    ],
+    [
+     43.1,
+     36.35
+    ],
+    [
+     43.3,
+     35.45
+    ],
+    [
+     43.9,
+     34.2
+    ],
+    [
+     44.4,
+     33.3
+    ],
+    [
+     45.8,
+     32.5
+    ],
+    [
+     47.2,
+     31.6
+    ],
+    [
+     47.8,
+     30.6
+    ]
+   ],
+   "id": "tigris"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     38.8,
+     38.7
+    ],
+    [
+     38.0,
+     36.8
+    ],
+    [
+     38.8,
+     35.9
+    ],
+    [
+     40.4,
+     35.0
+    ],
+    [
+     41.9,
+     34.4
+    ],
+    [
+     43.3,
+     33.4
+    ],
+    [
+     44.4,
+     32.5
+    ],
+    [
+     45.6,
+     31.3
+    ],
+    [
+     47.4,
+     31.0
+    ]
+   ],
+   "id": "euphrat"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     40.1,
+     36.85
+    ],
+    [
+     40.75,
+     36.4
+    ],
+    [
+     40.75,
+     35.6
+    ],
+    [
+     40.45,
+     35.15
+    ]
+   ],
+   "id": "chabur"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     31.2,
+     27.5
+    ],
+    [
+     31.25,
+     29.85
+    ],
+    [
+     31.1,
+     30.2
+    ],
+    [
+     30.4,
+     31.45
+    ]
+   ],
+   "id": "nil"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     36.4,
+     34.3
+    ],
+    [
+     36.7,
+     35.1
+    ],
+    [
+     36.3,
+     35.9
+    ],
+    [
+     36.0,
+     36.05
+    ]
+   ],
+   "id": "orontes"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     44.5,
+     37.2
+    ],
+    [
+     45.6,
+     36.0
+    ],
+    [
+     46.4,
+     34.6
+    ],
+    [
+     47.6,
+     33.2
+    ],
+    [
+     49.5,
+     31.8
+    ],
+    [
+     51.5,
+     30.3
+    ]
+   ],
+   "id": "zagros"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     36.0,
+     37.5
+    ],
+    [
+     38.5,
+     38.0
+    ],
+    [
+     41.0,
+     38.4
+    ],
+    [
+     43.0,
+     37.6
+    ]
+   ],
+   "id": "taurus"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     35.7,
+     33.5
+    ],
+    [
+     36.1,
+     34.4
+    ]
+   ],
+   "id": "libanon"
+  }
+ ]
+}

@@ -23,8 +23,14 @@
   "cherokee"
  ],
  "start": {
-  "21": "neutral",
-  "20": "neutral"
+  "ohio_gabelung": "neutral",
+  "venango": "neutral"
+ },
+ "pictures": {
+  "grimross": "grimross.webp",
+  "louisbourg": "louisbourg.webp",
+  "havanna": "havanna.webp",
+  "rat": "rat-bouquet.webp"
  },
  "scenes": [
   {
@@ -198,7 +204,8 @@
       45.5
      ]
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -375,8 +382,8 @@
      0,
      "frankreich",
      [
-      20,
-      21
+      "venango",
+      "ohio_gabelung"
      ],
      [
       -79.9,
@@ -421,7 +428,8 @@
       "wait": 2
      }
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -673,7 +681,7 @@
      2,
      "grossbritannien",
      [
-      5
+      "akadien"
      ],
      [
       -64.29,
@@ -725,7 +733,8 @@
      3,
      0.7
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -892,7 +901,7 @@
      0,
      "frankreich",
      [
-      18
+      "oswego"
      ],
      [
       -76.51,
@@ -944,7 +953,8 @@
      3,
      0.73
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -1197,7 +1207,7 @@
      0,
      "grossbritannien",
      [
-      4
+      "louisbourg"
      ],
      [
       -59.97,
@@ -1208,7 +1218,7 @@
      2,
      "grossbritannien",
      [
-      18
+      "oswego"
      ],
      [
       -76.51,
@@ -1219,7 +1229,7 @@
      2,
      "neutral",
      [
-      2
+      "frontenac"
      ],
      [
       -76.48,
@@ -1230,7 +1240,7 @@
      4,
      "grossbritannien",
      [
-      21
+      "ohio_gabelung"
      ],
      [
       -80.01,
@@ -1277,7 +1287,8 @@
       "wait": 4
      }
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -1402,7 +1413,7 @@
      4,
      "grossbritannien",
      [
-      0
+      "quebec"
      ],
      [
       -71.21,
@@ -1460,7 +1471,8 @@
      3,
      0.08
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -1636,13 +1648,13 @@
      3,
      "grossbritannien",
      [
-      1,
-      2,
-      3,
-      19,
-      20,
-      23,
-      25
+      "montreal",
+      "frontenac",
+      "champlain",
+      "niagara",
+      "venango",
+      "detroit",
+      "michilimackinac"
      ],
      [
       -73.57,
@@ -1669,7 +1681,8 @@
       "wait": 3
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -1850,7 +1863,7 @@
      2,
      "neutral",
      [
-      28
+      "cherokee_tal"
      ],
      [
       -82.95,
@@ -1861,7 +1874,7 @@
      3,
      "grossbritannien",
      [
-      34
+      "havanna"
      ],
      [
       -82.36,
@@ -1888,7 +1901,8 @@
       "wait": 3
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -2129,18 +2143,18 @@
      0,
      "grossbritannien",
      [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5,
-      19,
-      20,
-      21,
-      23,
-      25,
-      26
+      "quebec",
+      "montreal",
+      "frontenac",
+      "champlain",
+      "louisbourg",
+      "akadien",
+      "niagara",
+      "venango",
+      "ohio_gabelung",
+      "detroit",
+      "michilimackinac",
+      "illinois"
      ],
      [
       -73,
@@ -2151,8 +2165,8 @@
      0,
      "spanien",
      [
-      32,
-      34
+      "louisiana",
+      "havanna"
      ],
      [
       -90,
@@ -2163,7 +2177,7 @@
      1,
      "grossbritannien",
      [
-      33
+      "florida"
      ],
      [
       -81.3,
@@ -2174,10 +2188,10 @@
      3,
      "westliche_nationen",
      [
-      25,
-      22,
-      24,
-      20
+      "michilimackinac",
+      "ohiotal",
+      "miami",
+      "venango"
      ],
      [
       -83.05,
@@ -2205,7 +2219,8 @@
       "wait": 4
      }
     ]
-   ]
+   ],
+   "sentences": 6
   }
  ]
 }

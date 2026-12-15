@@ -16,7 +16,7 @@ Polybios nach der Übersetzung von W. R. Paton (LacusCurtius, University of Chic
 8. **Zama.** Überfahrt, Syphax, Massinissa: Livius, [Buch 29](https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_29) und [Buch 30](https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30). Reiterei im Rücken: Polybios, [Buch 15](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html), Kap. 14. Der genaue Ort der Schlacht ist nicht gesichert.
 9. **Ein harter Frieden.** Bedingungen: Polybios 15, Kap. 18. Hannibals Tod (183 oder 182 v. Chr.): Livius, [Buch 39](https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_39), Kap. 51. Zerstörung Karthagos: [Punic Wars, Encyclopædia Britannica 1911](https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Punic_Wars).
 
-In depth, with the open questions of research: [`map/dossier.md`](map/dossier.md).
+In depth, with the open questions of research: [`source/dossier.md`](source/dossier.md).
 
 ## Pictures
 
@@ -26,7 +26,7 @@ In depth, with the open questions of research: [`map/dossier.md`](map/dossier.md
 - `images/hasdrubal.webp`: **Annibale riconosce la testa di Asdrubale**, Giovanni Battista Tiepolo (1696–1770), um 1728–1730. Public domain (Urheber 1770 gestorben (Commons: PD-Art, PD-old-100)). Source: Wikimedia Commons, <https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Tiepolo_069.jpg>. Checked 2026-12-15.
 - `images/rhone.webp`: **Hannibal traverse le Rhône**, Henri-Paul Motte (1846–1922), 1878. Public domain (Urheber 1922 gestorben; vor 1931 veröffentlicht, in den USA frei (Commons: PD-Art / PD-old)). Source: Wikimedia Commons, <https://commons.wikimedia.org/wiki/File:Hannibal_traverse_le_Rh%C3%B4ne_Henri_Motte_1878.jpg>. Checked 2026-12-15.
 - `images/zama.webp`: **The Battle Between Scipio and Hannibal at Zama**, Cornelis Cort (1533–1578) nach Giulio Romano, zwischen 1550 und 1578. CC0 (Museum gibt die Aufnahme unter CC0 1.0 frei). Source: Metropolitan Museum of Art / Wikimedia Commons, <https://commons.wikimedia.org/wiki/File:The_Battle_Between_Scipio_and_Hannibal_at_Zama_MET_DP874322.jpg>. Checked 2026-12-15.
-- `images/map.webp`, `images/map-small.webp`: pictures of the game's own board.
+- `build/preview.webp`, `build/preview-small.webp`: pictures of the game's own board.
 
 ## Map
 
@@ -34,7 +34,7 @@ Coasts, lakes, rivers and heights: [Natural Earth](https://www.naturalearthdata.
 
 ## Narrator
 
-German, English and Japanese: recorded with ElevenLabs from the texts in `film/script.json`.
+German, English and Japanese: recorded with ElevenLabs from the texts in `text/`.
 
 ## Pieces
 

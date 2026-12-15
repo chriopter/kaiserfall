@@ -7,7 +7,15 @@
  },
  "size": 1.0,
  "start": {
-  "4": "neutral"
+  "sagunt": "neutral"
+ },
+ "pictures": {
+  "rhone": "rhone.webp",
+  "turner": "alpen-turner.webp",
+  "cannae": "cannae.webp",
+  "archimedes": "archimedes.webp",
+  "hasdrubal": "hasdrubal.webp",
+  "zama": "zama.webp"
  },
  "scenes": [
   {
@@ -130,7 +138,8 @@
       ]
      ]
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -249,7 +258,7 @@
      2,
      "karthago",
      [
-      4
+      "sagunt"
      ],
      [
       -0.27,
@@ -277,7 +286,8 @@
       "wait": 2.5
      }
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -545,7 +555,8 @@
       "soldier2"
      ]
     ]
-   ]
+   ],
+   "sentences": 6
   },
   {
    "camera": [
@@ -787,7 +798,8 @@
       "wait": 2.5
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -893,8 +905,8 @@
      0,
      "karthago",
      [
-      18,
-      21
+      "kampanien",
+      "bruttium"
      ],
      [
       14.2,
@@ -905,7 +917,7 @@
      0,
      "karthago",
      [
-      24
+      "syrakus"
      ],
      [
       15.28,
@@ -916,7 +928,7 @@
      0,
      "karthago",
      [
-      20
+      "tarent"
      ],
      [
       17.23,
@@ -1024,7 +1036,8 @@
      ],
      5
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -1128,7 +1141,7 @@
      0,
      "rom",
      [
-      24
+      "syrakus"
      ],
      [
       15.28,
@@ -1139,7 +1152,7 @@
      1,
      "rom",
      [
-      18
+      "kampanien"
      ],
      [
       14.2,
@@ -1150,9 +1163,9 @@
      2,
      "rom",
      [
-      3,
-      7,
-      4
+      "neukarthago",
+      "emporion",
+      "sagunt"
      ],
      [
       -0.98,
@@ -1163,7 +1176,7 @@
      3,
      "rom",
      [
-      20
+      "tarent"
      ],
      [
       17.23,
@@ -1250,7 +1263,8 @@
       "wait": 2
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -1433,8 +1447,8 @@
      3,
      "rom",
      [
-      0,
-      2
+      "turdetanien",
+      "karpetanien"
      ],
      [
       -5.95,
@@ -1479,7 +1493,8 @@
       "wait": 3
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -1663,8 +1678,8 @@
      4,
      "numider",
      [
-      28,
-      29
+      "massylier",
+      "masaesylier"
      ],
      [
       6.6,
@@ -1691,7 +1706,8 @@
       "wait": 2
      }
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -1806,10 +1822,10 @@
      0,
      "rom",
      [
-      0,
-      2,
-      25,
-      21
+      "turdetanien",
+      "karpetanien",
+      "balearen",
+      "bruttium"
      ],
      [
       -2,
@@ -1820,8 +1836,8 @@
      4,
      "rom",
      [
-      26,
-      27
+      "karthago",
+      "byzacium"
      ],
      [
       10.32,
@@ -1855,7 +1871,8 @@
      4,
      0.75
     ]
-   ]
+   ],
+   "sentences": 5
   }
  ]
 }

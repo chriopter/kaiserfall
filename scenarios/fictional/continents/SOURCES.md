@@ -17,7 +17,7 @@ Fiktives Szenario: Krieg, Mächte und Verlauf sind frei erfunden, der Film sagt 
 ## Pictures
 
 - `images/erdkarte.webp`: **Nova totius Terrarum Orbis geographica ac hydrographica tabula**, Henricus Hondius (1597–1651), 1630. Public domain (Urheber 1651 gestorben; 1631 veröffentlicht (Commons: PD-Art / PD-old-100)). Source: State Library of New South Wales / Wikimedia Commons, <https://commons.wikimedia.org/wiki/File:Nova_totius_Terrarum_Orbis_geographica_ac_hydrographica_tabula_(Hendrik_Hondius)_balanced.jpg>. Checked 2026-12-15.
-- `images/map.webp`, `images/map-small.webp`: pictures of the game's own board.
+- `build/preview.webp`, `build/preview-small.webp`: pictures of the game's own board.
 
 ## Map
 
@@ -25,7 +25,7 @@ Coasts, lakes, rivers and heights: [Natural Earth](https://www.naturalearthdata.
 
 ## Narrator
 
-German, English and Japanese: recorded with ElevenLabs from the texts in `film/script.json`.
+German, English and Japanese: recorded with ElevenLabs from the texts in `text/`.
 
 ## Pieces
 

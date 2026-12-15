@@ -1,22 +1,10 @@
 {
  "id": "continents",
- "legacyId": "welt",
  "kind": "fictional",
+ "legacyId": "welt",
  "edition": 3,
- "title": {
-  "de": "Schlacht um die Kontinente",
-  "en": "Battle for the Continents",
-  "ja": "大陸をめぐる戦い"
- },
- "war": "Ein erfundener Krieg um die ganze Erde",
- "dates": "",
- "line": "Sechs Kontinente, zugelost. Wer holt sie sich?",
- "cover": {
-  "file": "images/erdkarte.webp",
-  "focus": "50% 42%",
-  "alt": "Alte Weltkarte mit zwei Erdhälften, von Himmel, Feuer, Wasser und Erde umgeben"
- },
  "pieces": "shared",
+ "music": "welt",
  "languages": [
   "de",
   "en",
@@ -27,93 +15,212 @@
   "en",
   "ja"
  ],
- "music": "welt",
+ "cover": {
+  "image": "erdkarte.webp",
+  "focus": "50% 42%"
+ },
+ "start": "dealt",
  "powers": [],
  "groups": [
   {
-   "name": "Nordamerika",
+   "id": "nordamerika",
    "bonus": 5,
-   "colour": "#c9a227",
-   "territories": [
-    "Alaska",
-    "Nordwest-Territorium",
-    "Grönland",
-    "Alberta",
-    "Ontario",
-    "Québec",
-    "Weststaaten",
-    "Oststaaten",
-    "Mittelamerika"
-   ]
+   "colour": "#c9a227"
   },
   {
-   "name": "Südamerika",
+   "id": "suedamerika",
    "bonus": 2,
-   "colour": "#c2553f",
-   "territories": [
-    "Venezuela",
-    "Peru",
-    "Brasilien",
-    "Argentinien"
-   ]
+   "colour": "#c2553f"
   },
   {
-   "name": "Europa",
+   "id": "europa",
    "bonus": 5,
-   "colour": "#4f7fd1",
-   "territories": [
-    "Island",
-    "Skandinavien",
-    "Großbritannien",
-    "Nordeuropa",
-    "Westeuropa",
-    "Südeuropa",
-    "Ukraine"
-   ]
+   "colour": "#4f7fd1"
   },
   {
-   "name": "Afrika",
+   "id": "afrika",
    "bonus": 3,
-   "colour": "#b9773a",
-   "territories": [
-    "Nordafrika",
-    "Ägypten",
-    "Ostafrika",
-    "Kongo",
-    "Südafrika",
-    "Madagaskar"
-   ]
+   "colour": "#b9773a"
   },
   {
-   "name": "Asien",
+   "id": "asien",
    "bonus": 7,
-   "colour": "#5fa35a",
-   "territories": [
-    "Ural",
-    "Sibirien",
-    "Jakutien",
-    "Kamtschatka",
-    "Irkutsk",
-    "Mongolei",
-    "Japan",
-    "Afghanistan",
-    "China",
-    "Naher Osten",
-    "Indien",
-    "Siam"
-   ]
+   "colour": "#5fa35a"
   },
   {
-   "name": "Australien",
+   "id": "australien",
    "bonus": 2,
-   "colour": "#9a5fb5",
-   "territories": [
-    "Indonesien",
-    "Neuguinea",
-    "Westaustralien",
-    "Ostaustralien"
-   ]
+   "colour": "#9a5fb5"
   }
  ],
- "start": "dealt"
+ "territories": [
+  {
+   "id": "alaska",
+   "group": "nordamerika"
+  },
+  {
+   "id": "nordwest-territorium",
+   "group": "nordamerika"
+  },
+  {
+   "id": "groenland",
+   "group": "nordamerika"
+  },
+  {
+   "id": "alberta",
+   "group": "nordamerika"
+  },
+  {
+   "id": "ontario",
+   "group": "nordamerika"
+  },
+  {
+   "id": "quebec",
+   "group": "nordamerika"
+  },
+  {
+   "id": "weststaaten",
+   "group": "nordamerika"
+  },
+  {
+   "id": "oststaaten",
+   "group": "nordamerika"
+  },
+  {
+   "id": "mittelamerika",
+   "group": "nordamerika"
+  },
+  {
+   "id": "venezuela",
+   "group": "suedamerika"
+  },
+  {
+   "id": "peru",
+   "group": "suedamerika"
+  },
+  {
+   "id": "brasilien",
+   "group": "suedamerika"
+  },
+  {
+   "id": "argentinien",
+   "group": "suedamerika"
+  },
+  {
+   "id": "island",
+   "group": "europa"
+  },
+  {
+   "id": "skandinavien",
+   "group": "europa"
+  },
+  {
+   "id": "grossbritannien",
+   "group": "europa"
+  },
+  {
+   "id": "nordeuropa",
+   "group": "europa"
+  },
+  {
+   "id": "westeuropa",
+   "group": "europa"
+  },
+  {
+   "id": "suedeuropa",
+   "group": "europa"
+  },
+  {
+   "id": "ukraine",
+   "group": "europa"
+  },
+  {
+   "id": "nordafrika",
+   "group": "afrika"
+  },
+  {
+   "id": "aegypten",
+   "group": "afrika"
+  },
+  {
+   "id": "ostafrika",
+   "group": "afrika"
+  },
+  {
+   "id": "kongo",
+   "group": "afrika"
+  },
+  {
+   "id": "suedafrika",
+   "group": "afrika"
+  },
+  {
+   "id": "madagaskar",
+   "group": "afrika"
+  },
+  {
+   "id": "ural",
+   "group": "asien"
+  },
+  {
+   "id": "sibirien",
+   "group": "asien"
+  },
+  {
+   "id": "jakutien",
+   "group": "asien"
+  },
+  {
+   "id": "kamtschatka",
+   "group": "asien"
+  },
+  {
+   "id": "irkutsk",
+   "group": "asien"
+  },
+  {
+   "id": "mongolei",
+   "group": "asien"
+  },
+  {
+   "id": "japan",
+   "group": "asien"
+  },
+  {
+   "id": "afghanistan",
+   "group": "asien"
+  },
+  {
+   "id": "china",
+   "group": "asien"
+  },
+  {
+   "id": "naher-osten",
+   "group": "asien"
+  },
+  {
+   "id": "indien",
+   "group": "asien"
+  },
+  {
+   "id": "siam",
+   "group": "asien"
+  },
+  {
+   "id": "indonesien",
+   "group": "australien"
+  },
+  {
+   "id": "neuguinea",
+   "group": "australien"
+  },
+  {
+   "id": "westaustralien",
+   "group": "australien"
+  },
+  {
+   "id": "ostaustralien",
+   "group": "australien"
+  }
+ ]
 }

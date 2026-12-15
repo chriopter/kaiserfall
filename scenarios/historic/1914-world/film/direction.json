@@ -2579,6 +2579,13 @@
    ]
   }
  },
+ "pictures": {
+  "gas": "gas.webp",
+  "sarajevo": "sarajevo.webp",
+  "verdun": "verdun.webp",
+  "lusitania": "lusitania.webp",
+  "versailles": "versailles.webp"
+ },
  "scenes": [
   {
    "camera": [
@@ -2747,7 +2754,8 @@
       48
      ]
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -3010,7 +3018,8 @@
       "wait": 6
      }
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -3310,7 +3319,8 @@
       "wait": 3
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -3710,7 +3720,8 @@
       "wait": 3
      }
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -3948,7 +3959,8 @@
      3,
      0.79
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -4390,7 +4402,8 @@
      3,
      0.64
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -4626,7 +4639,8 @@
      1,
      0.73
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -4839,7 +4853,8 @@
      3,
      0.3
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -5219,7 +5234,8 @@
      3,
      0.0
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -5479,7 +5495,8 @@
      5,
      0.74
     ]
-   ]
+   ],
+   "sentences": 6
   }
  ]
 }

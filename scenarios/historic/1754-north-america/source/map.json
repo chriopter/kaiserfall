@@ -1,0 +1,905 @@
+{
+ "window": {
+  "west": -93.0,
+  "east": -52.0,
+  "south": 22.0,
+  "north": 50.5
+ },
+ "design_notes": [
+  "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und Wasser); was dort nicht steht, soll nicht benachbart sein.",
+  "Das Innere des Kontinents war Land eigenständiger indigener Nationen. Französische 'Besitzungen' im Westen (Detroit, Illinois, Ohio-Gabelung, Niagara) waren Posten und Bündnisse auf deren Land, keine besiedelten Provinzen; die Regionsnotizen sagen das, und die Briefing-Texte ebenfalls.",
+  "Die Seite 'westliche Nationen' fasst mehrere unabhängige Völker zusammen (Lenape, Shawnee, Odawa, Ojibwe, Potawatomi, Wyandot, Miami), die meist mit Frankreich verbündet waren, aber eigene Ziele verfolgten. Das ist eine Vereinfachung für das Spiel.",
+  "'sea: true' gilt hier auch für die Großen Seen.",
+  "Zusammengelegt: Maryland mit Virginia; Georgia mit den Carolinas; Connecticut, Rhode Island und New Hampshire mit Massachusetts zu Neuengland; New Jersey mit Pennsylvania; Mobile und die Golfküste mit Louisiana; Pensacola mit Florida. Getrennt: das Land der Haudenosaunee in drei Regionen, das Cherokee-Land in zwei.",
+  "Havanna liegt weit im Süden; wenn das Fenster zu hoch wird, kann die Region als Einsatzkarte am Rand gezeichnet werden.",
+  "Spanien, die Cherokee, die Haudenosaunee und die westlichen Nationen sind kleine Seiten (minor: true); bei weniger Spielern werden ihre Regionen neutral."
+ ],
+ "regions": [
+  {
+   "id": "quebec",
+   "lon": -71.2,
+   "lat": 47.0,
+   "note": "Hauptstadt Neufrankreichs auf dem Felsen über dem Sankt-Lorenz-Strom; fiel im September 1759."
+  },
+  {
+   "id": "montreal",
+   "lon": -73.8,
+   "lat": 45.7,
+   "note": "Zentrum des Pelzhandels und Ausgangspunkt der Kanurouten nach Westen; Kapitulation im September 1760."
+  },
+  {
+   "id": "frontenac",
+   "lon": -76.8,
+   "lat": 44.6,
+   "note": "Nachschublager am Ausfluss des Ontariosees; seine Zerstörung 1758 schnitt die Westposten ab."
+  },
+  {
+   "id": "champlain",
+   "lon": -73.4,
+   "lat": 44.2,
+   "note": "Wasserweg zwischen Montréal und Albany mit den Forts Saint-Frédéric und Carillon (Ticonderoga)."
+  },
+  {
+   "id": "louisbourg",
+   "lon": -60.4,
+   "lat": 46.2,
+   "note": "Seefestung auf der Île Royale, Wächterin der Einfahrt in den Sankt-Lorenz-Golf; 1758 erobert."
+  },
+  {
+   "id": "akadien",
+   "lon": -66.3,
+   "lat": 46.6,
+   "note": "Land der Mi'kmaq und Wolastoqiyik und der akadischen Siedler; ab 1755 ließ Großbritannien die Akadier deportieren."
+  },
+  {
+   "id": "neuschottland",
+   "lon": -63.8,
+   "lat": 44.9,
+   "note": "Britische Halbinsel mit dem Flottenstützpunkt Halifax, gegründet 1749."
+  },
+  {
+   "id": "neufundland",
+   "lon": -56.0,
+   "lat": 48.5,
+   "note": "Fischgründe und der Hafen St. John's, den Frankreich 1762 für wenige Monate besetzte."
+  },
+  {
+   "id": "maine",
+   "lon": -69.3,
+   "lat": 45.3,
+   "note": "Wald- und Flussland der Wabanaki zwischen Neuengland und Kanada, im heutigen Maine."
+  },
+  {
+   "id": "neuengland",
+   "lon": -71.6,
+   "lat": 42.6,
+   "note": "Massachusetts und seine Nachbarn mit dem Hafen Boston; stellten die meisten Provinztruppen."
+  },
+  {
+   "id": "new_york",
+   "lon": -74.3,
+   "lat": 41.3,
+   "note": "Hafenstadt und unteres Hudsontal; Hauptquartier der britischen Armee."
+  },
+  {
+   "id": "albany",
+   "lon": -73.7,
+   "lat": 43.0,
+   "note": "Oberer Hudson mit Fort Edward und Fort William Henry am Georgsee; Sammelplatz aller Feldzüge nach Norden."
+  },
+  {
+   "id": "pennsylvania",
+   "lon": -76.3,
+   "lat": 40.4,
+   "note": "Reiche Kolonie mit Philadelphia, der größten Stadt Britisch-Nordamerikas; ihre Grenze war ab 1755 Ziel schwerer Überfälle."
+  },
+  {
+   "id": "virginia",
+   "lon": -78.0,
+   "lat": 37.8,
+   "note": "Älteste und volkreichste Kolonie; ihr Anspruch auf das Ohioland und der junge Offizier George Washington standen am Anfang des Krieges."
+  },
+  {
+   "id": "carolina",
+   "lon": -80.8,
+   "lat": 33.8,
+   "note": "Plantagenkolonien mit dem Hafen Charleston, deren Reichtum auf der Arbeit versklavter Afrikaner beruhte."
+  },
+  {
+   "id": "mohawk",
+   "lon": -74.9,
+   "lat": 43.1,
+   "note": "Östliches Tor des Irokesenbundes; die Mohawk standen Großbritannien durch William Johnson am nächsten."
+  },
+  {
+   "id": "onondaga",
+   "lon": -76.1,
+   "lat": 42.6,
+   "note": "Sitz des Ratsfeuers der Sechs Nationen mit dem Land der Oneida und Cayuga; lange neutral."
+  },
+  {
+   "id": "seneca",
+   "lon": -77.7,
+   "lat": 42.6,
+   "note": "Westliches Tor des Bundes; viele Seneca neigten Frankreich zu."
+  },
+  {
+   "id": "oswego",
+   "lon": -76.2,
+   "lat": 43.4,
+   "note": "Britischer Handelsposten am Ontariosee; 1756 von Montcalm erobert und zerstört."
+  },
+  {
+   "id": "niagara",
+   "lon": -79.3,
+   "lat": 43.4,
+   "note": "Fort an der Tragestelle zwischen Ontario- und Eriesee, Schlüssel zum Westen; 1759 gefallen."
+  },
+  {
+   "id": "venango",
+   "lon": -79.8,
+   "lat": 41.7,
+   "note": "Kette französischer Forts von Presque Isle am Eriesee über Le Boeuf nach Venango, 1753 angelegt."
+  },
+  {
+   "id": "ohio_gabelung",
+   "lon": -80.0,
+   "lat": 40.4,
+   "note": "Zusammenfluss von Allegheny und Monongahela mit Fort Duquesne; hier begann der Krieg, 1758 wurde daraus Fort Pitt."
+  },
+  {
+   "id": "ohiotal",
+   "lon": -82.6,
+   "lat": 39.9,
+   "note": "Städte der Lenape, Shawnee und Mingo an Muskingum und Scioto; sie wollten weder französische noch britische Herren."
+  },
+  {
+   "id": "detroit",
+   "lon": -83.3,
+   "lat": 42.6,
+   "note": "Französisches Fort und Siedlung zwischen Erie- und Huronsee, umgeben von Dörfern der Wyandot, Odawa und Potawatomi."
+  },
+  {
+   "id": "miami",
+   "lon": -85.6,
+   "lat": 40.8,
+   "note": "Tragestellen zwischen Maumee und Wabash; die Zerstörung von Pickawillany 1752 war ein Vorspiel des Krieges."
+  },
+  {
+   "id": "michilimackinac",
+   "lon": -84.9,
+   "lat": 45.3,
+   "note": "Meerenge zwischen Huron- und Michigansee; Land der Odawa und Ojibwe, deren Krieger bis an den Champlainsee zogen."
+  },
+  {
+   "id": "illinois",
+   "lon": -89.6,
+   "lat": 39.0,
+   "note": "Französische Dörfer und Fort de Chartres am Mississippi; Kornkammer der Westposten."
+  },
+  {
+   "id": "cherokee_overhill",
+   "lon": -84.3,
+   "lat": 35.6,
+   "note": "Städte jenseits der Berge mit Chota; das britische Fort Loudoun ergab sich hier 1760."
+  },
+  {
+   "id": "cherokee_tal",
+   "lon": -83.2,
+   "lat": 34.9,
+   "note": "Städte in den südlichen Appalachen; 1760 und 1761 von britischen Feldzügen niedergebrannt."
+  },
+  {
+   "id": "creek",
+   "lon": -85.6,
+   "lat": 32.7,
+   "note": "Bund der Muscogee (Creek); hielt sich geschickt neutral zwischen Briten, Franzosen und Spaniern."
+  },
+  {
+   "id": "choctaw",
+   "lon": -89.2,
+   "lat": 32.6,
+   "note": "Volkreiche Nation, überwiegend mit Frankreich verbündet."
+  },
+  {
+   "id": "chickasaw",
+   "lon": -89.0,
+   "lat": 34.8,
+   "note": "Kleine, wehrhafte Nation am Mississippi, Verbündete der Briten und Gegner Frankreichs."
+  },
+  {
+   "id": "louisiana",
+   "lon": -90.4,
+   "lat": 30.4,
+   "note": "New Orleans und die Golfküste bis Mobile; vom Krieg kaum berührt, 1762 an Spanien abgetreten."
+  },
+  {
+   "id": "florida",
+   "lon": -82.2,
+   "lat": 29.8,
+   "note": "Spanische Festungen San Agustín und Pensacola; 1763 im Tausch gegen Havanna an Großbritannien."
+  },
+  {
+   "id": "havanna",
+   "lon": -82.0,
+   "lat": 22.8,
+   "note": "Stärkster Hafen Spanisch-Amerikas; 1762 nach verlustreicher Belagerung von den Briten erobert."
+  }
+ ],
+ "borders": [
+  {
+   "a": "quebec",
+   "b": "montreal"
+  },
+  {
+   "a": "quebec",
+   "b": "louisbourg",
+   "sea": true,
+   "note": "Sankt-Lorenz-Golf, Weg der britischen Flotte 1759"
+  },
+  {
+   "a": "quebec",
+   "b": "akadien",
+   "note": "Tragestellenweg über den Témiscouata"
+  },
+  {
+   "a": "quebec",
+   "b": "maine",
+   "note": "Kennebec-Chaudière-Route"
+  },
+  {
+   "a": "montreal",
+   "b": "frontenac"
+  },
+  {
+   "a": "montreal",
+   "b": "champlain",
+   "note": "Richelieu"
+  },
+  {
+   "a": "montreal",
+   "b": "michilimackinac",
+   "note": "Kanuroute über Ottawa und Nipissingsee"
+  },
+  {
+   "a": "frontenac",
+   "b": "oswego",
+   "note": "Ontariosee"
+  },
+  {
+   "a": "frontenac",
+   "b": "niagara",
+   "note": "Nordufer des Ontariosees"
+  },
+  {
+   "a": "champlain",
+   "b": "albany"
+  },
+  {
+   "a": "louisbourg",
+   "b": "akadien",
+   "sea": true
+  },
+  {
+   "a": "louisbourg",
+   "b": "neuschottland",
+   "note": "Straße von Canso"
+  },
+  {
+   "a": "louisbourg",
+   "b": "neufundland",
+   "sea": true,
+   "note": "Cabotstraße"
+  },
+  {
+   "a": "akadien",
+   "b": "neuschottland",
+   "note": "Landenge von Chignecto"
+  },
+  {
+   "a": "akadien",
+   "b": "maine"
+  },
+  {
+   "a": "neuschottland",
+   "b": "neuengland",
+   "sea": true,
+   "note": "Golf von Maine, Boston - Halifax"
+  },
+  {
+   "a": "maine",
+   "b": "neuengland"
+  },
+  {
+   "a": "neuengland",
+   "b": "new_york"
+  },
+  {
+   "a": "neuengland",
+   "b": "albany"
+  },
+  {
+   "a": "new_york",
+   "b": "albany",
+   "note": "Hudson"
+  },
+  {
+   "a": "new_york",
+   "b": "pennsylvania"
+  },
+  {
+   "a": "albany",
+   "b": "mohawk"
+  },
+  {
+   "a": "pennsylvania",
+   "b": "virginia"
+  },
+  {
+   "a": "pennsylvania",
+   "b": "onondaga",
+   "note": "Susquehanna"
+  },
+  {
+   "a": "pennsylvania",
+   "b": "ohio_gabelung",
+   "note": "Forbes-Straße, 1758"
+  },
+  {
+   "a": "virginia",
+   "b": "carolina"
+  },
+  {
+   "a": "virginia",
+   "b": "ohio_gabelung",
+   "note": "Braddock-Straße, 1755"
+  },
+  {
+   "a": "virginia",
+   "b": "cherokee_overhill",
+   "note": "Großes Tal und Holston"
+  },
+  {
+   "a": "carolina",
+   "b": "cherokee_tal"
+  },
+  {
+   "a": "carolina",
+   "b": "creek"
+  },
+  {
+   "a": "carolina",
+   "b": "florida"
+  },
+  {
+   "a": "carolina",
+   "b": "havanna",
+   "sea": true,
+   "note": "Atlantikroute der britischen Flotte"
+  },
+  {
+   "a": "mohawk",
+   "b": "onondaga"
+  },
+  {
+   "a": "mohawk",
+   "b": "oswego",
+   "note": "Tragestelle der Oneida"
+  },
+  {
+   "a": "onondaga",
+   "b": "seneca"
+  },
+  {
+   "a": "onondaga",
+   "b": "oswego"
+  },
+  {
+   "a": "seneca",
+   "b": "oswego"
+  },
+  {
+   "a": "seneca",
+   "b": "niagara"
+  },
+  {
+   "a": "seneca",
+   "b": "venango"
+  },
+  {
+   "a": "oswego",
+   "b": "niagara",
+   "sea": true,
+   "note": "Ontariosee"
+  },
+  {
+   "a": "niagara",
+   "b": "venango",
+   "note": "Südufer des Eriesees nach Presque Isle"
+  },
+  {
+   "a": "niagara",
+   "b": "detroit",
+   "note": "Eriesee"
+  },
+  {
+   "a": "venango",
+   "b": "ohio_gabelung"
+  },
+  {
+   "a": "venango",
+   "b": "ohiotal"
+  },
+  {
+   "a": "venango",
+   "b": "detroit",
+   "sea": true,
+   "note": "Eriesee, von Presque Isle"
+  },
+  {
+   "a": "ohio_gabelung",
+   "b": "ohiotal"
+  },
+  {
+   "a": "ohiotal",
+   "b": "detroit"
+  },
+  {
+   "a": "ohiotal",
+   "b": "miami"
+  },
+  {
+   "a": "ohiotal",
+   "b": "cherokee_overhill",
+   "note": "Kriegerpfad durch Kentucky"
+  },
+  {
+   "a": "detroit",
+   "b": "miami"
+  },
+  {
+   "a": "detroit",
+   "b": "michilimackinac",
+   "note": "Huronsee"
+  },
+  {
+   "a": "miami",
+   "b": "illinois"
+  },
+  {
+   "a": "michilimackinac",
+   "b": "illinois",
+   "note": "Michigansee und Tragestelle von Chicago"
+  },
+  {
+   "a": "illinois",
+   "b": "chickasaw",
+   "note": "Mississippi"
+  },
+  {
+   "a": "cherokee_overhill",
+   "b": "cherokee_tal"
+  },
+  {
+   "a": "cherokee_overhill",
+   "b": "creek"
+  },
+  {
+   "a": "cherokee_overhill",
+   "b": "chickasaw"
+  },
+  {
+   "a": "cherokee_tal",
+   "b": "creek"
+  },
+  {
+   "a": "creek",
+   "b": "choctaw"
+  },
+  {
+   "a": "creek",
+   "b": "louisiana",
+   "note": "über Fort Toulouse und Mobile"
+  },
+  {
+   "a": "creek",
+   "b": "florida"
+  },
+  {
+   "a": "choctaw",
+   "b": "chickasaw"
+  },
+  {
+   "a": "choctaw",
+   "b": "louisiana"
+  },
+  {
+   "a": "louisiana",
+   "b": "florida",
+   "note": "Golfküste Mobile - Pensacola"
+  },
+  {
+   "a": "louisiana",
+   "b": "havanna",
+   "sea": true,
+   "note": "Golf von Mexiko"
+  },
+  {
+   "a": "florida",
+   "b": "havanna",
+   "sea": true,
+   "note": "Floridastraße"
+  }
+ ],
+ "closed": [
+  {
+   "a": "quebec",
+   "b": "champlain"
+  },
+  {
+   "a": "montreal",
+   "b": "oswego"
+  },
+  {
+   "a": "champlain",
+   "b": "maine"
+  },
+  {
+   "a": "champlain",
+   "b": "neuengland",
+   "note": "Grüne Berge und Wildnis; kein Heerweg"
+  },
+  {
+   "a": "champlain",
+   "b": "mohawk",
+   "note": "Adirondacks"
+  },
+  {
+   "a": "champlain",
+   "b": "oswego"
+  },
+  {
+   "a": "new_york",
+   "b": "mohawk"
+  },
+  {
+   "a": "pennsylvania",
+   "b": "mohawk"
+  },
+  {
+   "a": "pennsylvania",
+   "b": "seneca"
+  },
+  {
+   "a": "pennsylvania",
+   "b": "venango",
+   "note": "Alleghenies"
+  },
+  {
+   "a": "virginia",
+   "b": "ohiotal",
+   "note": "Appalachen"
+  },
+  {
+   "a": "carolina",
+   "b": "cherokee_overhill",
+   "note": "Hauptkamm der Appalachen"
+  },
+  {
+   "a": "miami",
+   "b": "cherokee_overhill"
+  },
+  {
+   "a": "illinois",
+   "b": "cherokee_overhill"
+  },
+  {
+   "a": "creek",
+   "b": "chickasaw"
+  }
+ ],
+ "features": [
+  {
+   "type": "fort",
+   "lon": -71.21,
+   "lat": 46.81,
+   "id": "quebec"
+  },
+  {
+   "type": "city",
+   "lon": -73.57,
+   "lat": 45.5,
+   "id": "montreal"
+  },
+  {
+   "type": "fort",
+   "lon": -59.98,
+   "lat": 45.89,
+   "id": "louisbourg"
+  },
+  {
+   "type": "city",
+   "lon": -63.57,
+   "lat": 44.65,
+   "id": "halifax"
+  },
+  {
+   "type": "fort",
+   "lon": -64.29,
+   "lat": 45.86,
+   "id": "fort-beausejour"
+  },
+  {
+   "type": "fort",
+   "lon": -73.39,
+   "lat": 43.84,
+   "id": "fort-carillon-ticonderoga"
+  },
+  {
+   "type": "fort",
+   "lon": -73.71,
+   "lat": 43.42,
+   "id": "fort-william-henry"
+  },
+  {
+   "type": "city",
+   "lon": -73.76,
+   "lat": 42.65,
+   "id": "albany"
+  },
+  {
+   "type": "city",
+   "lon": -71.06,
+   "lat": 42.36,
+   "id": "boston"
+  },
+  {
+   "type": "city",
+   "lon": -74.01,
+   "lat": 40.71,
+   "id": "new-york"
+  },
+  {
+   "type": "city",
+   "lon": -75.16,
+   "lat": 39.95,
+   "id": "philadelphia"
+  },
+  {
+   "type": "city",
+   "lon": -76.71,
+   "lat": 37.27,
+   "id": "williamsburg"
+  },
+  {
+   "type": "city",
+   "lon": -79.93,
+   "lat": 32.78,
+   "id": "charleston"
+  },
+  {
+   "type": "fort",
+   "lon": -76.51,
+   "lat": 43.46,
+   "id": "fort-oswego"
+  },
+  {
+   "type": "fort",
+   "lon": -76.48,
+   "lat": 44.23,
+   "id": "fort-frontenac"
+  },
+  {
+   "type": "fort",
+   "lon": -79.06,
+   "lat": 43.26,
+   "id": "fort-niagara"
+  },
+  {
+   "type": "fort",
+   "lon": -80.01,
+   "lat": 40.44,
+   "id": "fort-duquesne"
+  },
+  {
+   "type": "fort",
+   "lon": -79.59,
+   "lat": 39.81,
+   "id": "fort-necessity"
+  },
+  {
+   "type": "fort",
+   "lon": -83.05,
+   "lat": 42.33,
+   "id": "fort-detroit"
+  },
+  {
+   "type": "fort",
+   "lon": -84.73,
+   "lat": 45.79,
+   "id": "fort-michilimackinac"
+  },
+  {
+   "type": "fort",
+   "lon": -90.16,
+   "lat": 38.08,
+   "id": "fort-de-chartres"
+  },
+  {
+   "type": "fort",
+   "lon": -84.21,
+   "lat": 35.6,
+   "id": "fort-loudoun"
+  },
+  {
+   "type": "city",
+   "lon": -76.13,
+   "lat": 42.98,
+   "id": "onondaga"
+  },
+  {
+   "type": "city",
+   "lon": -90.07,
+   "lat": 29.95,
+   "id": "new-orleans"
+  },
+  {
+   "type": "fort",
+   "lon": -81.31,
+   "lat": 29.9,
+   "id": "san-agust-n"
+  },
+  {
+   "type": "fort",
+   "lon": -82.36,
+   "lat": 23.14,
+   "id": "havanna"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -76.4,
+     44.2
+    ],
+    [
+     -74.7,
+     45.0
+    ],
+    [
+     -73.5,
+     45.5
+    ],
+    [
+     -71.2,
+     46.8
+    ],
+    [
+     -69.5,
+     47.9
+    ],
+    [
+     -66.5,
+     49.3
+    ]
+   ],
+   "id": "sankt-lorenz-strom"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -73.6,
+     43.3
+    ],
+    [
+     -73.75,
+     42.65
+    ],
+    [
+     -73.95,
+     41.5
+    ],
+    [
+     -74.0,
+     40.7
+    ]
+   ],
+   "id": "hudson"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -80.0,
+     40.44
+    ],
+    [
+     -80.7,
+     39.7
+    ],
+    [
+     -82.4,
+     38.6
+    ],
+    [
+     -84.5,
+     39.1
+    ],
+    [
+     -85.8,
+     38.25
+    ],
+    [
+     -87.6,
+     37.9
+    ],
+    [
+     -89.15,
+     37.0
+    ]
+   ],
+   "id": "ohio"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -91.2,
+     43.0
+    ],
+    [
+     -90.2,
+     38.6
+    ],
+    [
+     -89.15,
+     37.0
+    ],
+    [
+     -90.0,
+     35.1
+    ],
+    [
+     -91.1,
+     32.3
+    ],
+    [
+     -90.07,
+     29.95
+    ]
+   ],
+   "id": "mississippi"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     -84.3,
+     34.6
+    ],
+    [
+     -82.5,
+     36.0
+    ],
+    [
+     -80.5,
+     37.8
+    ],
+    [
+     -79.0,
+     39.7
+    ],
+    [
+     -77.5,
+     41.2
+    ],
+    [
+     -75.5,
+     41.8
+    ]
+   ],
+   "id": "appalachen"
+  }
+ ]
+}

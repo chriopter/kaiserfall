@@ -3,20 +3,27 @@
  "say": {},
  "size": 0.85,
  "start": {
-  "9": "assyrien",
-  "10": "assyrien",
-  "11": "assyrien",
-  "12": "assyrien",
-  "13": "assyrien",
-  "7": "assyrien",
-  "23": "assyrien",
-  "24": "assyrien",
-  "25": "assyrien",
-  "26": "assyrien",
-  "27": "assyrien",
-  "28": "juda",
-  "29": "assyrien",
-  "30": "neutral"
+  "babylon": "assyrien",
+  "nippur": "assyrien",
+  "uruk": "assyrien",
+  "meerland": "assyrien",
+  "der": "assyrien",
+  "suhu": "assyrien",
+  "arpad": "assyrien",
+  "hamath": "assyrien",
+  "damaskus": "assyrien",
+  "phoenizien": "assyrien",
+  "samaria": "assyrien",
+  "juda": "juda",
+  "philistaea": "assyrien",
+  "tadmor": "neutral"
+ },
+ "pictures": {
+  "palaeste": "palaeste.webp",
+  "erstuermung": "erstuermung.webp",
+  "gefangene": "gefangene.webp",
+  "pluenderung": "pluenderung.webp",
+  "babylon": "babylon.webp"
  },
  "scenes": [
   {
@@ -141,7 +148,8 @@
      ],
      1.2
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -305,7 +313,8 @@
      ],
      7
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -459,7 +468,7 @@
      2,
      "babylonien",
      [
-      9
+      "babylon"
      ],
      [
       44.42,
@@ -470,10 +479,10 @@
      3,
      "babylonien",
      [
-      10,
-      11,
-      12,
-      13
+      "nippur",
+      "uruk",
+      "meerland",
+      "der"
      ],
      [
       45.4,
@@ -484,9 +493,9 @@
      3,
      "neutral",
      [
-      27,
-      25,
-      24
+      "samaria",
+      "damaskus",
+      "hamath"
      ],
      [
       35.8,
@@ -497,8 +506,8 @@
      3,
      "aegypten",
      [
-      29,
-      26
+      "philistaea",
+      "phoenizien"
      ],
      [
       34.6,
@@ -562,7 +571,8 @@
       "wait": 8
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -794,7 +804,7 @@
      0,
      "babylonien",
      [
-      7
+      "suhu"
      ],
      [
       43,
@@ -840,7 +850,8 @@
       "wait": 2
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -1006,8 +1017,8 @@
      1,
      "meder",
      [
-      1,
-      3
+      "assur",
+      "arrapcha"
      ],
      [
       43.26,
@@ -1034,7 +1045,8 @@
       "wait": 3.5
      }
     ]
-   ]
+   ],
+   "sentences": 4
   },
   {
    "camera": [
@@ -1162,7 +1174,7 @@
      1,
      "babylonien",
      [
-      0
+      "ninive"
      ],
      [
       43.15,
@@ -1173,7 +1185,7 @@
      2,
      "meder",
      [
-      2
+      "arbela"
      ],
      [
       44,
@@ -1225,7 +1237,8 @@
      2,
      0.74
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -1455,9 +1468,9 @@
      1,
      "babylonien",
      [
-      4,
-      5,
-      6
+      "nasibina",
+      "harran",
+      "chabur"
      ],
      [
       40.5,
@@ -1468,11 +1481,11 @@
      3,
      "aegypten",
      [
-      27,
-      25,
-      24,
-      23,
-      8
+      "samaria",
+      "damaskus",
+      "hamath",
+      "arpad",
+      "karkemisch"
      ],
      [
       35.6,
@@ -1518,7 +1531,8 @@
       "wait": 2
      }
     ]
-   ]
+   ],
+   "sentences": 5
   },
   {
    "camera": [
@@ -1759,15 +1773,15 @@
      1,
      "babylonien",
      [
-      8,
-      23,
-      24,
-      25,
-      26,
-      27,
-      5,
-      6,
-      4
+      "karkemisch",
+      "arpad",
+      "hamath",
+      "damaskus",
+      "phoenizien",
+      "samaria",
+      "harran",
+      "chabur",
+      "nasibina"
      ],
      [
       38.02,
@@ -1778,12 +1792,12 @@
      1,
      "meder",
      [
-      14,
-      15,
-      16,
-      17,
-      2,
-      20
+      "urartu",
+      "schubria",
+      "mannai",
+      "zamua",
+      "arbela",
+      "ellipi"
      ],
      [
       47,
@@ -1794,8 +1808,8 @@
      2,
      "babylonien",
      [
-      28,
-      29
+      "juda",
+      "philistaea"
      ],
      [
       35.23,
@@ -1846,7 +1860,8 @@
      4,
      0.72
     ]
-   ]
+   ],
+   "sentences": 5
   }
  ]
 }

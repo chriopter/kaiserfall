@@ -46,7 +46,7 @@ Im Vorraum als «Historische Bündnisse» wählbar (`ally` in `spec.json`), Stan
 
 Siege in je 400 Partien nur zwischen Computern (15. Dezember 2026, Regeln eines neuen Tisches): Entente 59 %; Mittelmächte 41 %.
 
-## Belege zu `film/briefing.json`
+## Belege zu the briefing in `text/`
 
 - Lage und Schluss folgen dem Film, Szenen 1, 2, 5, 9 und 10.
 - Vettern: Georg V. und Wilhelm II. waren Enkel Königin Victorias, die Mütter von Georg V. und Nikolaus II. Schwestern [2].

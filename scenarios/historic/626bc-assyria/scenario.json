@@ -1,22 +1,10 @@
 {
  "id": "626bc-assyria",
- "legacyId": "mesopotamien",
  "kind": "historic",
+ "legacyId": "mesopotamien",
  "edition": 3,
- "title": {
-  "de": "Der Untergang Assyriens",
-  "en": "The Fall of Assyria",
-  "ja": "アッシリアの滅亡"
- },
- "war": "Krieg um das Assyrische Reich (medisch-babylonische Eroberung Assyriens)",
- "dates": "626 v. Chr. – 609 v. Chr.",
- "line": "Babylon und Meder stürzen ein Weltreich.",
- "cover": {
-  "file": "images/palaeste.webp",
-  "focus": "84% 50%",
-  "alt": "Die assyrischen Paläste am Tigris"
- },
- "pieces": "models/",
+ "pieces": "own",
+ "music": "mesopotamien",
  "languages": [
   "de",
   "en",
@@ -27,323 +15,288 @@
   "en",
   "ja"
  ],
- "music": "mesopotamien",
+ "cover": {
+  "image": "palaeste.webp",
+  "focus": "84% 50%"
+ },
+ "start": "historic",
  "powers": [
   {
    "id": "babylonien",
-   "name": "Babylonien",
-   "short": "Babylonien",
-   "leader": "König Nabopolassar, später Kronprinz Nebukadnezar",
-   "line": "König Nabopolassar hat den Süden befreit",
    "colour": "#1f5fa8",
    "alliance": 1,
    "suggested": true
   },
   {
    "id": "assyrien",
-   "name": "Assyrien",
-   "short": "Assyrien",
-   "leader": "König Sin-schar-ischkun, ab 612 v. Chr. Assur-uballit II.",
-   "line": "das alte Großreich, von allen Seiten bedrängt",
    "colour": "#8c1c13",
    "alliance": 2
   },
   {
    "id": "meder",
-   "name": "Meder",
-   "short": "Meder",
-   "leader": "König Kyaxares (babylonisch Umakischtar)",
-   "line": "Reiterkrieger aus dem iranischen Hochland",
    "colour": "#3d7a3a",
    "alliance": 1
   },
   {
    "id": "aegypten",
-   "name": "Ägypten",
-   "short": "Ägypten",
-   "leader": "Pharao Psammetich I., ab 610 v. Chr. Necho II.",
-   "line": "stützt Assyrien und greift nach Syrien",
    "colour": "#d4a017",
    "alliance": 2
   },
   {
    "id": "juda",
-   "name": "Juda",
-   "short": "Juda",
-   "leader": "König Joschija",
-   "line": "kleines Königreich um Jerusalem",
    "colour": "#8e7cc3",
    "alliance": 1
   },
   {
    "id": "mannaeer",
-   "name": "Mannäer",
-   "short": "Mannäer",
-   "leader": "Königreich Mannai, Verbündeter Assyriens",
-   "line": "Bergkönigreich, Assyriens Verbündeter",
    "colour": "#8a5a2b",
    "alliance": 2
   },
   {
    "id": "neutral",
-   "name": "Unabhängige",
    "colour": "#8a8478",
    "neutral": true
   }
  ],
  "groups": [
   {
-   "name": "Assyrisches Kernland",
+   "id": "kernland",
    "bonus": 5,
-   "colour": "#c9a227",
-   "territories": [
-    "ninive",
-    "assur",
-    "arbela",
-    "arrapcha",
-    "nasibina"
-   ]
+   "colour": "#c9a227"
   },
   {
-   "name": "Obermesopotamien",
+   "id": "dschazira",
    "bonus": 3,
-   "colour": "#c2553f",
-   "territories": [
-    "harran",
-    "chabur",
-    "suhu",
-    "karkemisch"
-   ]
+   "colour": "#c2553f"
   },
   {
-   "name": "Babylonien",
+   "id": "babylonien",
    "bonus": 8,
-   "colour": "#4f7fd1",
-   "territories": [
-    "babylon",
-    "nippur",
-    "uruk",
-    "meerland",
-    "der"
-   ]
+   "colour": "#4f7fd1"
   },
   {
-   "name": "Nördliches Bergland",
+   "id": "bergland",
    "bonus": 2,
-   "colour": "#b9773a",
-   "territories": [
-    "urartu",
-    "schubria",
-    "mannai"
-   ]
+   "colour": "#b9773a"
   },
   {
-   "name": "Zagros und Iran",
+   "id": "iran",
    "bonus": 4,
-   "colour": "#5fa35a",
-   "territories": [
-    "zamua",
-    "medien",
-    "ostmedien",
-    "ellipi",
-    "susa",
-    "anschan"
-   ]
+   "colour": "#5fa35a"
   },
   {
-   "name": "Syrien und Levante",
+   "id": "levante",
    "bonus": 6,
-   "colour": "#9a5fb5",
-   "territories": [
-    "arpad",
-    "hamath",
-    "damaskus",
-    "phoenizien",
-    "samaria",
-    "juda",
-    "philistaea",
-    "tadmor",
-    "arabien"
-   ]
+   "colour": "#9a5fb5"
   },
   {
-   "name": "Ägypten",
+   "id": "aegypten",
    "bonus": 2,
-   "colour": "#3fa7a0",
-   "territories": [
-    "delta",
-    "memphis"
-   ]
+   "colour": "#3fa7a0"
   }
  ],
- "start": [
+ "territories": [
   {
-   "territory": "ninive",
+   "id": "ninive",
+   "group": "kernland",
    "power": "assyrien",
    "armies": 6
   },
   {
-   "territory": "assur",
+   "id": "assur",
+   "group": "kernland",
    "power": "assyrien",
    "armies": 4
   },
   {
-   "territory": "arbela",
+   "id": "arbela",
+   "group": "kernland",
    "power": "assyrien",
    "armies": 3
   },
   {
-   "territory": "arrapcha",
+   "id": "arrapcha",
+   "group": "kernland",
    "power": "assyrien",
    "armies": 3
   },
   {
-   "territory": "nasibina",
+   "id": "nasibina",
+   "group": "kernland",
    "power": "assyrien",
    "armies": 2
   },
   {
-   "territory": "harran",
+   "id": "harran",
+   "group": "dschazira",
    "power": "assyrien",
    "armies": 4
   },
   {
-   "territory": "chabur",
+   "id": "chabur",
+   "group": "dschazira",
    "power": "assyrien",
    "armies": 2
   },
   {
-   "territory": "suhu",
+   "id": "suhu",
+   "group": "dschazira",
    "power": "assyrien",
    "armies": 2
   },
   {
-   "territory": "karkemisch",
+   "id": "karkemisch",
+   "group": "dschazira",
    "power": "assyrien",
    "armies": 2
   },
   {
-   "territory": "babylon",
+   "id": "babylon",
+   "group": "babylonien",
    "power": "babylonien",
    "armies": 7
   },
   {
-   "territory": "nippur",
+   "id": "nippur",
+   "group": "babylonien",
    "power": "babylonien",
    "armies": 2
   },
   {
-   "territory": "uruk",
+   "id": "uruk",
+   "group": "babylonien",
    "power": "babylonien",
    "armies": 4
   },
   {
-   "territory": "meerland",
+   "id": "meerland",
+   "group": "babylonien",
    "power": "babylonien",
    "armies": 2
   },
   {
-   "territory": "der",
+   "id": "der",
+   "group": "babylonien",
    "power": "babylonien",
    "armies": 3
   },
   {
-   "territory": "urartu",
+   "id": "urartu",
+   "group": "bergland",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "schubria",
+   "id": "schubria",
+   "group": "bergland",
    "power": "assyrien",
    "armies": 1
   },
   {
-   "territory": "mannai",
+   "id": "mannai",
+   "group": "bergland",
    "power": "mannaeer",
    "armies": 3
   },
   {
-   "territory": "zamua",
+   "id": "zamua",
+   "group": "iran",
    "power": "assyrien",
    "armies": 1
   },
   {
-   "territory": "medien",
+   "id": "medien",
+   "group": "iran",
    "power": "meder",
    "armies": 8
   },
   {
-   "territory": "ostmedien",
+   "id": "ostmedien",
+   "group": "iran",
    "power": "meder",
    "armies": 4
   },
   {
-   "territory": "ellipi",
+   "id": "ellipi",
+   "group": "iran",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "susa",
+   "id": "susa",
+   "group": "iran",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "anschan",
+   "id": "anschan",
+   "group": "iran",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "arpad",
+   "id": "arpad",
+   "group": "levante",
    "power": "assyrien",
    "armies": 1
   },
   {
-   "territory": "hamath",
+   "id": "hamath",
+   "group": "levante",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "damaskus",
+   "id": "damaskus",
+   "group": "levante",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "phoenizien",
+   "id": "phoenizien",
+   "group": "levante",
    "power": "aegypten",
    "armies": 1
   },
   {
-   "territory": "samaria",
+   "id": "samaria",
+   "group": "levante",
    "power": "neutral",
    "armies": 1
   },
   {
-   "territory": "juda",
+   "id": "juda",
+   "group": "levante",
    "power": "juda",
    "armies": 5
   },
   {
-   "territory": "philistaea",
+   "id": "philistaea",
+   "group": "levante",
    "power": "aegypten",
    "armies": 2
   },
   {
-   "territory": "tadmor",
+   "id": "tadmor",
+   "group": "levante",
    "power": "neutral",
    "armies": 1
   },
   {
-   "territory": "arabien",
+   "id": "arabien",
+   "group": "levante",
    "power": "neutral",
    "armies": 1
   },
   {
-   "territory": "delta",
+   "id": "delta",
+   "group": "aegypten",
    "power": "aegypten",
    "armies": 5
   },
   {
-   "territory": "memphis",
+   "id": "memphis",
+   "group": "aegypten",
    "power": "aegypten",
    "armies": 3
   }

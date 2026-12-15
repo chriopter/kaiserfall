@@ -15,7 +15,7 @@ ABC 2, 3 und 5 sind babylonische Keilschriftchroniken, hier nach A. K. Grayson u
 7. **Der letzte König.** ABC 3, Jahre 14, 16 und 17. Megiddo: 2. Könige 23,29, dazu J. Lendering, [Necho II](https://www.livius.org/articles/person/necho-ii/). Ob es eine Schlacht gab, ist offen.
 8. **Das Erbe.** Karkemisch 605, Jerusalem 597: [ABC 5](https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/). Meder, Kyros 539: [Encyclopædia Iranica, Media](https://www.iranicaonline.org/articles/media/). Erbil: UNESCO, [Erbil Citadel](https://whc.unesco.org/en/list/1437/).
 
-In depth, with the open questions of research: [`map/dossier.md`](map/dossier.md).
+In depth, with the open questions of research: [`source/dossier.md`](source/dossier.md).
 
 ## Pictures
 
@@ -24,7 +24,7 @@ In depth, with the open questions of research: [`map/dossier.md`](map/dossier.md
 - `images/gefangene.webp`: **Assyrischer Soldat führt Gefangene durchs Wasser, Relief, MET 32.143.5**, Assyrische Werkstatt, Ninive, um 668–627 v. Chr.. CC0 (Museum gibt die Aufnahme unter CC0 1.0 frei). Source: Metropolitan Museum of Art / Wikimedia Commons, <https://commons.wikimedia.org/wiki/File:Relief-_Assyrian_soldier_conducting_captives_across_the_water_MET_DP-12499-020.jpg>. Checked 2026-12-15.
 - `images/palaeste.webp`: **Assyrische Paläste, Rekonstruktion (The Monuments of Nineveh)**, Austen Henry Layard (1817–1894) nach James Fergusson (1808–1886), 1853. Public domain (Urheber 1894 und 1886 gestorben; 1853 veröffentlicht (Commons: PD-old, PD-US-expired)). Source: Wikimedia Commons, <https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_Assyrian_palaces_from_The_Monuments_of_Nineveh_by_Sir_Austen_Henry_Layard,_1853.jpg>. Checked 2026-12-15.
 - `images/pluenderung.webp`: **Plunder of a city (A Second Series of the Monuments of Nineveh, Tafel 40)**, Austen Henry Layard (1817–1894), 1853. Public domain (Urheber 1894 gestorben; 1853 veröffentlicht (Commons: PD-old-70)). Source: Wikimedia Commons, <https://commons.wikimedia.org/wiki/File:A_Second_Series_of_the_Monuments_of_Nineveh,_plate_40_-_plunder_of_a_city,_possibly_Sidon.jpg>. Checked 2026-12-15.
-- `images/map.webp`, `images/map-small.webp`: pictures of the game's own board.
+- `build/preview.webp`, `build/preview-small.webp`: pictures of the game's own board.
 
 ## Map
 
@@ -32,7 +32,7 @@ Coasts, lakes, rivers and heights: [Natural Earth](https://www.naturalearthdata.
 
 ## Narrator
 
-German, English and Japanese: recorded with ElevenLabs from the texts in `film/script.json`.
+German, English and Japanese: recorded with ElevenLabs from the texts in `text/`.
 
 ## Pieces
 

@@ -1,48 +1,63 @@
 #!/usr/bin/env python3
 """Checks every scenario: python3 scenarios/check.py
 
-A scenario is whole when its powers, territories and starting positions agree, every word has all languages, every
-recording and picture it names is there, and every picture has its origin in SOURCES.md.
+A scenario is whole when its powers, territories and borders agree, the computed board in build/ matches what is written
+by hand, every text has its id in every language and none is left over, every recording and picture is there, and every
+picture has its origin in SOURCES.md.
 """
-import json, pathlib, re, sys
+import json, pathlib, sys
 
 HERE, bad = pathlib.Path(__file__).resolve().parent, []
 read = lambda p: json.loads(p.read_text(encoding='utf-8'))
 
 def check(d):
     say = lambda ok, what: ok or bad.append(f'{d.relative_to(HERE)}: {what}')
-    s, m, script, direction = read(d / 'scenario.json'), read(d / 'map/map.json'), read(d / 'film/script.json'), read(d / 'film/direction.json')
-    words = {l: read(d / f'text/{l}.json') for l in s['languages']}
+    s, source, built, film = read(d / 'scenario.json'), read(d / 'source/map.json'), read(d / 'build/map.json'), read(d / 'film/direction.json')
     say(s['id'] == d.name and s['kind'] == d.parent.name, 'its id is its folder')
-    say(len({tuple(sorted(w)) for w in words.values()}) == 1 and all(v.strip() for w in words.values() for v in w.values()), 'the same texts in every language, none empty')
-    key, powers = [t['key'] for t in m['terr']], {p['id'] for p in s['powers']}
-    say(sorted(t for g in s['groups'] for t in g['territories']) == sorted(key), 'every territory in exactly one group')
-    say(all(0 <= a < len(key) and 0 <= b < len(key) and a != b for a, b in m['adj']), 'borders between territories that exist')
-    seen, todo = {0}, [0]
+
+    # the board
+    lands, groups, powers = [t['id'] for t in s['territories']], {g['id'] for g in s['groups']}, {p['id'] for p in s['powers']}
+    say(len(set(lands)) == len(lands) and all(t['group'] in groups for t in s['territories']), 'territories: each once, in a group that exists')
+    say({t['group'] for t in s['territories']} == groups, 'no empty group')
+    if s['start'] == 'historic': say(all(t.get('power') in powers and t.get('armies', 0) > 0 for t in s['territories']), 'every territory is held at the start')
+    borders = {frozenset((b['a'], b['b'])) for b in source['borders']}
+    say(all(x in lands for b in borders for x in b) and len(borders) == len(source['borders']), 'borders: between territories that exist, each once')
+    seen, todo = {lands[0]}, [lands[0]]
     while todo:
         t = todo.pop()
-        for a, b in m['adj']:
-            for x, y in ((a, b), (b, a)):
-                if x == t and y not in seen: seen.add(y); todo.append(y)
-    say(len(seen) == len(key), 'every territory can be reached')
-    if s['start'] != 'dealt':
-        say(sorted(x['territory'] for x in s['start']) == sorted(key), 'every territory is held at the start')
-        say(all(x['power'] in powers and x['armies'] > 0 for x in s['start']), 'by a power that exists, with armies')
-    say(len(script['scenes']) == len(direction['scenes']), 'a direction for every scene of the film')
-    used = [x for z in script['scenes'] for x in [z['title'], z['place'], z['date'], *z['sentences']]] + [script['title'], script['subtitle'], *script['names'].values(), *script['pictures'].values()]
-    say(all(re.sub(r'\s+', ' ', x) in words['de'] for x in used), 'every text of the film is in text/')
-    if s['kind'] == 'fictional': say(script['scenes'][0]['sentences'][0].startswith('Fiktives Szenario'), 'a fictional scenario says so first')
+        for b in borders:
+            if t in b: new = b - seen; seen |= new; todo += new
+    say(len(seen) == len(lands), 'every territory can be reached')
+    say([t['id'] for t in built['territories']] == lands and {frozenset((lands[a], lands[b])) for a, b in built['adj']} == borders, 'build/ is the board that is written by hand')
+    if 'regions' in source: say([r['id'] for r in source['regions']] == lands, 'source/ has the same territories')
+
+    # the texts: what is needed, and nothing else
+    need = {'title', 'line', 'cover.alt', 'film.title', 'film.subtitle', *(f'power.{p}.name' for p in powers), *(f'group.{g}' for g in groups), *(f'territory.{t}' for t in lands)}
+    for n, z in enumerate(film['scenes'], 1): need |= {f'film.{n}.title', f'film.{n}.place', f'film.{n}.date', *(f'film.{n}.{k}' for k in range(1, z['sentences'] + 1))}
+    need |= {f'film.name.{x[i]}' for z in film['scenes'] for kind, i in (('names', 1), ('places', 2)) for x in z.get(kind, [])} | {f'film.picture.{x[1]}' for z in film['scenes'] for x in z.get('pictures', [])}
+    need |= {f"place.{c['id']}" for c in built['features'].get('cities', [])}
+    free = ('war', 'dates', 'power.', 'briefing.', 'fact.', 'closing.', 'place.', 'film.picture.')
+    for l in s['languages']:
+        t = read(d / f'text/{l}.json')
+        say(not need - set(t), f'text/{l}.json lacks {sorted(need - set(t))[:4]}')
+        left = [k for k in t if k not in need and not k.startswith(free)]; say(not left, f'text/{l}.json: nobody says {left[:4]}')
+        say(all(v.strip() for v in t.values()) and set(t) == set(read(d / 'text/de.json')), f'text/{l}.json: the same ids as German, none empty')
+    if s['kind'] == 'fictional':
+        for l, word in (('de', 'Fiktives Szenario'), ('en', 'Fictional scenario'), ('ja', '架空のシナリオ')): say(read(d / f'text/{l}.json')['film.1.1'].startswith(word), f'a fictional scenario says so first ({l})')
+
+    # the film, the pictures, the pieces
+    say(all(t in lands or 'lands' in film for z in film['scenes'] for a in z.get('areas', []) for t in a[2]), 'the film colours territories that exist')
     for l in s['narrated']:
-        times = read(d / f'audio/voice/{l}/times.json')
-        say(len(times['scenes']) == len(script['scenes']) == len(list((d / f'audio/voice/{l}').glob('*.mp3'))), f'a recording of every scene ({l})')
-    sources = (d / 'SOURCES.md').read_text(encoding='utf-8')
-    for f in (d / 'images').iterdir(): say(f'images/{f.name}' in sources, f'{f.name}: its origin is in SOURCES.md')
-    say((d / s['cover']['file']).exists(), 'the cover is there')
-    home = d if s['pieces'] == 'models/' else HERE.parent / 'assets'
+        times = read(d / f'audio/voice/{l}/times.json')['scenes']
+        say(len(times) == len(film['scenes']) == len(list((d / f'audio/voice/{l}').glob('*.mp3'))) and all(len(a['times']) == z['sentences'] for a, z in zip(times, film['scenes'])), f'a recording of every sentence ({l})')
+    origin, shown = (d / 'SOURCES.md').read_text(encoding='utf-8'), {s['cover']['image'], *film['pictures'].values()}
+    say({f.name for f in (d / 'images').iterdir()} == shown, 'images/: what is shown, and nothing else')
+    for f in shown: say(f'images/{f}' in origin, f'{f}: its origin is in SOURCES.md')
+    home = d if s['pieces'] == 'own' else HERE.parent / 'assets'
     for p in ('units/soldier', 'units/gun', 'units/heavy', 'buildings/fort'):
         f = home / f'models/{p}.glb'; say(f.exists() and f.read_bytes()[:4] == b'glTF', f'the piece {p}')
 
-all_ = sorted(p.parent for p in HERE.glob('*/*/scenario.json'))
-for d in all_: check(d)
-print(*bad, sep='\n') if bad else print(len(all_), 'scenarios, all whole')
+every = sorted(p.parent for p in HERE.glob('*/*/scenario.json'))
+for d in every: check(d)
+print(*bad, sep='\n') if bad else print(len(every), 'scenarios, all whole')
 sys.exit(bool(bad))

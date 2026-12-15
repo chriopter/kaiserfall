@@ -1,22 +1,10 @@
 {
  "id": "218bc-hannibal",
- "legacyId": "mittelmeer",
  "kind": "historic",
+ "legacyId": "mittelmeer",
  "edition": 3,
- "title": {
-  "de": "Hannibals Krieg",
-  "en": "Hannibal's War",
-  "ja": "ハンニバル戦争"
- },
- "war": "Zweiter Punischer Krieg",
- "dates": "218 v. Chr. – 201 v. Chr.",
- "line": "Mit Elefanten über die Alpen, gegen Rom.",
- "cover": {
-  "file": "images/rhone.webp",
-  "focus": "61% 40%",
-  "alt": "Hannibals Elefanten setzen auf Flößen über die Rhône"
- },
- "pieces": "models/",
+ "pieces": "own",
+ "music": "mittelmeer",
  "languages": [
   "de",
   "en",
@@ -27,328 +15,295 @@
   "en",
   "ja"
  ],
- "music": "mittelmeer",
+ "cover": {
+  "image": "rhone.webp",
+  "focus": "61% 40%"
+ },
+ "start": "historic",
  "powers": [
   {
    "id": "karthago",
-   "name": "Karthago",
-   "short": "Karthago",
-   "leader": "Hannibal Barkas, Feldherr; der Rat von Karthago",
-   "line": "Handelsmacht mit starkem Heer in Hispanien",
    "colour": "#7b2d8b",
    "alliance": 1,
    "suggested": true
   },
   {
    "id": "rom",
-   "name": "Rom",
-   "short": "Rom",
-   "leader": "Senat und Volk von Rom; Konsuln, später Publius Cornelius Scipio",
-   "line": "Republik mit unerschöpflichen Reserven",
    "colour": "#b3261e",
    "alliance": 2
   },
   {
    "id": "makedonien",
-   "name": "Makedonien",
-   "short": "Makedonien",
-   "leader": "König Philipp V.",
-   "line": "König Philipp V., ab 215 mit Hannibal verbündet",
    "colour": "#2f5fa8",
    "alliance": 1
   },
   {
    "id": "syrakus",
-   "name": "Syrakus",
-   "short": "Syrakus",
-   "leader": "König Hieron II., ab 215 v. Chr. Hieronymos",
-   "line": "reiches Königreich, erst Roms Freund",
    "colour": "#d4a017",
    "alliance": 2
   },
   {
    "id": "numider",
-   "name": "Numider",
-   "short": "Numider",
-   "leader": "Massylier unter Gala und Massinissa; Masaesylier unter Syphax",
-   "line": "zwei Reiterkönigreiche, von beiden umworben",
    "colour": "#c77d2e",
    "alliance": 1
   },
   {
    "id": "kelten",
-   "name": "Kelten",
-   "short": "Kelten",
-   "leader": "Stämme der Boier und Insubrer",
-   "line": "Boier und Insubrer, eben erst unterworfen",
    "colour": "#3d7a3a",
    "alliance": 1
   },
   {
    "id": "neutral",
-   "name": "Unabhängige",
    "colour": "#8a8478",
    "neutral": true
   }
  ],
  "groups": [
   {
-   "name": "Hispanien",
+   "id": "hispanien",
    "bonus": 5,
-   "colour": "#c9a227",
-   "territories": [
-    "turdetanien",
-    "lusitanien",
-    "karpetanien",
-    "neukarthago",
-    "sagunt",
-    "keltiberien",
-    "ilergeten",
-    "emporion"
-   ]
+   "colour": "#c9a227"
   },
   {
-   "name": "Gallien und Poebene",
+   "id": "gallien",
    "bonus": 4,
-   "colour": "#c2553f",
-   "territories": [
-    "volker",
-    "massalia",
-    "alpen",
-    "ligurien",
-    "insubrer",
-    "boier"
-   ]
+   "colour": "#c2553f"
   },
   {
-   "name": "Italien",
+   "id": "italien",
    "bonus": 6,
-   "colour": "#4f7fd1",
-   "territories": [
-    "etrurien",
-    "umbrien",
-    "latium",
-    "samnium",
-    "kampanien",
-    "apulien",
-    "tarent",
-    "bruttium"
-   ]
+   "colour": "#4f7fd1"
   },
   {
-   "name": "Inseln",
+   "id": "inseln",
    "bonus": 3,
-   "colour": "#b9773a",
-   "territories": [
-    "sardinien",
-    "westsizilien",
-    "syrakus",
-    "balearen"
-   ]
+   "colour": "#b9773a"
   },
   {
-   "name": "Afrika",
+   "id": "afrika",
    "bonus": 4,
-   "colour": "#5fa35a",
-   "territories": [
-    "karthago",
-    "byzacium",
-    "massylier",
-    "masaesylier",
-    "mauretanien"
-   ]
+   "colour": "#5fa35a"
   },
   {
-   "name": "Griechenland und Illyrien",
+   "id": "griechenland",
    "bonus": 3,
-   "colour": "#9a5fb5",
-   "territories": [
-    "illyrien",
-    "makedonien",
-    "thessalien",
-    "mittelgriechenland",
-    "peloponnes"
-   ]
+   "colour": "#9a5fb5"
   }
  ],
- "start": [
+ "territories": [
   {
-   "territory": "turdetanien",
+   "id": "turdetanien",
+   "group": "hispanien",
    "power": "karthago",
    "armies": 3
   },
   {
-   "territory": "lusitanien",
+   "id": "lusitanien",
+   "group": "hispanien",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "karpetanien",
+   "id": "karpetanien",
+   "group": "hispanien",
    "power": "karthago",
    "armies": 2
   },
   {
-   "territory": "neukarthago",
+   "id": "neukarthago",
+   "group": "hispanien",
    "power": "karthago",
    "armies": 5
   },
   {
-   "territory": "sagunt",
+   "id": "sagunt",
+   "group": "hispanien",
    "power": "karthago",
    "armies": 2
   },
   {
-   "territory": "keltiberien",
+   "id": "keltiberien",
+   "group": "hispanien",
    "power": "neutral",
    "armies": 3
   },
   {
-   "territory": "ilergeten",
+   "id": "ilergeten",
+   "group": "hispanien",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "emporion",
+   "id": "emporion",
+   "group": "hispanien",
    "power": "neutral",
    "armies": 1
   },
   {
-   "territory": "volker",
+   "id": "volker",
+   "group": "gallien",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "massalia",
+   "id": "massalia",
+   "group": "gallien",
    "power": "rom",
    "armies": 2
   },
   {
-   "territory": "alpen",
+   "id": "alpen",
+   "group": "gallien",
    "power": "neutral",
    "armies": 3
   },
   {
-   "territory": "ligurien",
+   "id": "ligurien",
+   "group": "gallien",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "insubrer",
+   "id": "insubrer",
+   "group": "gallien",
    "power": "kelten",
    "armies": 4
   },
   {
-   "territory": "boier",
+   "id": "boier",
+   "group": "gallien",
    "power": "kelten",
    "armies": 3
   },
   {
-   "territory": "etrurien",
+   "id": "etrurien",
+   "group": "italien",
    "power": "rom",
    "armies": 3
   },
   {
-   "territory": "umbrien",
+   "id": "umbrien",
+   "group": "italien",
    "power": "rom",
    "armies": 2
   },
   {
-   "territory": "latium",
+   "id": "latium",
+   "group": "italien",
    "power": "rom",
    "armies": 6
   },
   {
-   "territory": "samnium",
+   "id": "samnium",
+   "group": "italien",
    "power": "rom",
    "armies": 2
   },
   {
-   "territory": "kampanien",
+   "id": "kampanien",
+   "group": "italien",
    "power": "rom",
    "armies": 3
   },
   {
-   "territory": "apulien",
+   "id": "apulien",
+   "group": "italien",
    "power": "rom",
    "armies": 2
   },
   {
-   "territory": "tarent",
+   "id": "tarent",
+   "group": "italien",
    "power": "rom",
    "armies": 2
   },
   {
-   "territory": "bruttium",
+   "id": "bruttium",
+   "group": "italien",
    "power": "rom",
    "armies": 2
   },
   {
-   "territory": "sardinien",
+   "id": "sardinien",
+   "group": "inseln",
    "power": "rom",
    "armies": 2
   },
   {
-   "territory": "westsizilien",
+   "id": "westsizilien",
+   "group": "inseln",
    "power": "rom",
    "armies": 3
   },
   {
-   "territory": "syrakus",
+   "id": "syrakus",
+   "group": "inseln",
    "power": "syrakus",
    "armies": 4
   },
   {
-   "territory": "balearen",
+   "id": "balearen",
+   "group": "inseln",
    "power": "karthago",
    "armies": 1
   },
   {
-   "territory": "karthago",
+   "id": "karthago",
+   "group": "afrika",
    "power": "karthago",
    "armies": 6
   },
   {
-   "territory": "byzacium",
+   "id": "byzacium",
+   "group": "afrika",
    "power": "karthago",
    "armies": 3
   },
   {
-   "territory": "massylier",
+   "id": "massylier",
+   "group": "afrika",
    "power": "numider",
    "armies": 3
   },
   {
-   "territory": "masaesylier",
+   "id": "masaesylier",
+   "group": "afrika",
    "power": "numider",
    "armies": 3
   },
   {
-   "territory": "mauretanien",
+   "id": "mauretanien",
+   "group": "afrika",
    "power": "neutral",
    "armies": 2
   },
   {
-   "territory": "illyrien",
+   "id": "illyrien",
+   "group": "griechenland",
    "power": "rom",
    "armies": 1
   },
   {
-   "territory": "makedonien",
+   "id": "makedonien",
+   "group": "griechenland",
    "power": "makedonien",
    "armies": 5
   },
   {
-   "territory": "thessalien",
+   "id": "thessalien",
+   "group": "griechenland",
    "power": "makedonien",
    "armies": 2
   },
   {
-   "territory": "mittelgriechenland",
+   "id": "mittelgriechenland",
+   "group": "griechenland",
    "power": "neutral",
    "armies": 3
   },
   {
-   "territory": "peloponnes",
+   "id": "peloponnes",
+   "group": "griechenland",
    "power": "neutral",
    "armies": 3
   }
