@@ -25,7 +25,7 @@ Coasts, lakes, rivers and heights: [Natural Earth](https://www.naturalearthdata.
 
 ## Narrator
 
-German and English: recorded with ElevenLabs from the texts in `film/script.json`. Japanese has no recording yet.
+German, English and Japanese: recorded with ElevenLabs from the texts in `film/script.json`.
 
 ## Pieces
 

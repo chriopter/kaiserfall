@@ -69,4 +69,4 @@ material `team` takes them, `own` stays as painted.
 All five scenarios are here and whole (`python3 scenarios/check.py`). The running game still
 reads them from the old repository; until it moves, changes are made there and exported to here.
 
-Open: a Japanese narrator, own sounds and music as files.
+Music and sounds are code, not files: `assets/sound/`.
