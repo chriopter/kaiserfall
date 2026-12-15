@@ -36,7 +36,7 @@ models/           its own pieces, where it has any, as GLB, each with a -low ver
 build/            worked out from the above: never change it by hand
   map.json        the board cell by cell
   rules.txt       the same for the rules engine
-  ground/ film/   coast, heights and relief
+  ground/         coast, heights and relief
   preview.webp    the map as it looks in the game
 ```
 
