@@ -1,0 +1,128 @@
+{
+ "title": "Der Untergang Assyriens",
+ "subtitle": "Babylonier, Meder und Ägypter, 626 bis 609 v. Chr.",
+ "scenes": [
+  {
+   "title": "Das assyrische Reich",
+   "place": "Ninive am Tigris",
+   "date": "um 640 v. Chr.",
+   "sentences": [
+    "Im siebten Jahrhundert v. Chr. ist Assyrien die stärkste Macht des Vorderen Orients.",
+    "Von Ninive aus herrschen seine Könige über Länder vom Persischen Golf bis ans Mittelmeer.",
+    "König Assurbanipal sammelt dort eine Bibliothek aus Tausenden Keilschrifttafeln.",
+    "Im Süden liegt Babylonien, ein Land mit viel älteren Städten. Immer wieder lehnt es sich auf."
+   ]
+  },
+  {
+   "title": "Macht durch Zwang",
+   "place": "Die Provinzen des Reiches",
+   "date": "8. und 7. Jahrhundert v. Chr.",
+   "sentences": [
+    "Das Reich lebt von den Abgaben der Unterworfenen und von einem stehenden Heer.",
+    "Wer sich auflehnt, muss mit Belagerung, Hinrichtung und Verschleppung rechnen.",
+    "Ganze Bevölkerungen werden in ferne Provinzen umgesiedelt.",
+    "Die Könige verbergen das nicht. Sie lassen es in die Wände ihrer Paläste meißeln."
+   ]
+  },
+  {
+   "title": "Kampf um den Thron",
+   "place": "Babylon",
+   "date": "631 – 617 v. Chr.",
+   "sentences": [
+    "Nach Assurbanipals Tod kämpfen mehrere Männer um den assyrischen Thron.",
+    "Nabopolassar, dessen Herkunft umstritten ist, nutzt die Schwäche. Seine Truppen vertreiben die assyrische Garnison aus Babylon.",
+    "Im November 626 v. Chr. besteigt er dort den Thron.",
+    "Um Uruk und Nippur wird jahrelang gekämpft. Für einige Jahre fehlt die Chronik; danach ist Babylonien in seiner Hand."
+   ]
+  },
+  {
+   "title": "Der Angriff nach Norden",
+   "place": "Euphrat und Tigris",
+   "date": "616 – 615 v. Chr.",
+   "sentences": [
+    "616 v. Chr. zieht Nabopolassar den Euphrat hinauf und schlägt ein assyrisches Heer.",
+    "Die Assyrer haben Verbündete: Mannäer aus den Bergen und ein Heer aus Ägypten, das sie einst selbst unterworfen hatten.",
+    "Vermutlich will der Pharao keine neue Großmacht an seiner Grenze.",
+    "Im Jahr darauf belagert Nabopolassar die Stadt Assur. Er scheitert und muss sich bis Takrit zurückziehen."
+   ]
+  },
+  {
+   "title": "Die Meder",
+   "place": "Assur",
+   "date": "614 v. Chr.",
+   "sentences": [
+    "Die Wende kommt aus dem iranischen Hochland, mit den Medern unter König Kyaxares.",
+    "Sie ziehen an Ninive vorbei den Tigris hinab und erobern Assur, die alte heilige Stadt des Reiches.",
+    "Die babylonische Chronik spricht von einer schrecklichen Niederlage, die sie einem großen Volk zufügen.",
+    "Nabopolassar kommt zu spät zur Schlacht. Vor der zerstörten Stadt schließen beide Könige ein Bündnis."
+   ]
+  },
+  {
+   "title": "Der Fall Ninives",
+   "place": "Ninive",
+   "date": "Sommer 612 v. Chr.",
+   "sentences": [
+    "Im Frühsommer 612 v. Chr. schließen Babylonier und Meder Ninive ein, eine der größten Städte der Welt.",
+    "Drei Monate dauert die Belagerung. Dann wird Ninive erobert, geplündert und zum Ruinenhügel gemacht.",
+    "König Sin-schar-ischkun stirbt. Wie, sagt die Chronik nicht.",
+    "Am Halzi-Tor fanden Ausgräber die Skelette von mindestens zwölf Menschen, unter ihnen Kinder.",
+    "Die Sieger tun den Bewohnern an, was assyrische Heere anderen angetan haben."
+   ]
+  },
+  {
+   "title": "Der letzte König",
+   "place": "Harran und Megiddo",
+   "date": "612 – 609 v. Chr.",
+   "sentences": [
+    "Weit im Westen, in Harran, lässt sich Assur-uballit zum König von Assyrien ausrufen.",
+    "610 v. Chr. rücken Babylonier und Meder an. Er gibt die Stadt auf und weicht über den Euphrat aus.",
+    "Pharao Necho zieht ihm mit einem großen Heer zu Hilfe.",
+    "Bei Megiddo stellt sich König Joschija von Juda den Ägyptern entgegen und kommt ums Leben.",
+    "Den Sommer 609 hindurch belagern Ägypter und Assyrer Harran vergeblich. Danach nennt keine Quelle mehr einen assyrischen König."
+   ]
+  },
+  {
+   "title": "Das Erbe",
+   "place": "Karkemisch, Jerusalem, Babylon",
+   "date": "605 – 539 v. Chr.",
+   "sentences": [
+    "605 v. Chr. schlägt der babylonische Kronprinz Nebukadnezar die Ägypter bei Karkemisch.",
+    "Babylon übernimmt den Westen des Reiches, die Meder das Bergland. Wie fest ihre Herrschaft war, ist umstritten.",
+    "597 v. Chr. nimmt Nebukadnezar Jerusalem ein. Auch er lässt Menschen verschleppen.",
+    "539 v. Chr. zieht der Perserkönig Kyros in Babylon ein.",
+    "Ninive liegt da längst in Trümmern. Arbela aber, das heutige Erbil, ist bis heute bewohnt."
+   ]
+  }
+ ],
+ "names": {
+  "ninive": "Ninive",
+  "babylon": "Babylon",
+  "assur": "Assur",
+  "assyrien": "ASSYRIEN",
+  "babylonien": "BABYLONIEN",
+  "medien": "MEDIEN",
+  "aegypten": "ÄGYPTEN",
+  "uruk": "Uruk",
+  "nippur": "Nippur",
+  "golf": "Persischer Golf",
+  "mittelmeer": "Mittelmeer",
+  "euphrat": "Euphrat",
+  "takrit": "Takrit",
+  "mannai": "Mannäer",
+  "harran": "Harran",
+  "megiddo": "Megiddo",
+  "juda": "Juda",
+  "karkemisch": "Karkemisch",
+  "jerusalem": "Jerusalem",
+  "arbela": "Arbela (Erbil)",
+  "ekbatana": "Ekbatana",
+  "memphis": "Memphis"
+ },
+ "pictures": {
+  "palaeste": "Die Paläste am Tigris, wie der Ausgräber Layard sie sich 1853 vorstellte",
+  "erstuermung": "Assyrische Soldaten stürmen eine Festung, Relief aus Ninive, um 700 v. Chr.",
+  "gefangene": "Ein assyrischer Soldat führt Gefangene fort, Relief aus Ninive",
+  "pluenderung": "Plünderung einer Stadt, Zeichnung nach einem assyrischen Relief",
+  "babylon": "Babylon in der Vorstellung des 16. Jahrhunderts"
+ }
+}

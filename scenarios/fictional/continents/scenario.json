@@ -1,0 +1,117 @@
+{
+ "id": "continents",
+ "legacyId": "welt",
+ "kind": "fictional",
+ "edition": 3,
+ "title": {
+  "de": "Schlacht um die Kontinente",
+  "en": "Battle for the Continents",
+  "ja": "大陸をめぐる戦い"
+ },
+ "war": "Ein erfundener Krieg um die ganze Erde",
+ "dates": "",
+ "line": "Sechs Kontinente, zugelost. Wer holt sie sich?",
+ "cover": {
+  "file": "images/erdkarte.webp",
+  "focus": "50% 42%",
+  "alt": "Alte Weltkarte mit zwei Erdhälften, von Himmel, Feuer, Wasser und Erde umgeben"
+ },
+ "pieces": "shared",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en"
+ ],
+ "powers": [],
+ "groups": [
+  {
+   "name": "Nordamerika",
+   "bonus": 5,
+   "colour": "#c9a227",
+   "territories": [
+    "Alaska",
+    "Nordwest-Territorium",
+    "Grönland",
+    "Alberta",
+    "Ontario",
+    "Québec",
+    "Weststaaten",
+    "Oststaaten",
+    "Mittelamerika"
+   ]
+  },
+  {
+   "name": "Südamerika",
+   "bonus": 2,
+   "colour": "#c2553f",
+   "territories": [
+    "Venezuela",
+    "Peru",
+    "Brasilien",
+    "Argentinien"
+   ]
+  },
+  {
+   "name": "Europa",
+   "bonus": 5,
+   "colour": "#4f7fd1",
+   "territories": [
+    "Island",
+    "Skandinavien",
+    "Großbritannien",
+    "Nordeuropa",
+    "Westeuropa",
+    "Südeuropa",
+    "Ukraine"
+   ]
+  },
+  {
+   "name": "Afrika",
+   "bonus": 3,
+   "colour": "#b9773a",
+   "territories": [
+    "Nordafrika",
+    "Ägypten",
+    "Ostafrika",
+    "Kongo",
+    "Südafrika",
+    "Madagaskar"
+   ]
+  },
+  {
+   "name": "Asien",
+   "bonus": 7,
+   "colour": "#5fa35a",
+   "territories": [
+    "Ural",
+    "Sibirien",
+    "Jakutien",
+    "Kamtschatka",
+    "Irkutsk",
+    "Mongolei",
+    "Japan",
+    "Afghanistan",
+    "China",
+    "Naher Osten",
+    "Indien",
+    "Siam"
+   ]
+  },
+  {
+   "name": "Australien",
+   "bonus": 2,
+   "colour": "#9a5fb5",
+   "territories": [
+    "Indonesien",
+    "Neuguinea",
+    "Westaustralien",
+    "Ostaustralien"
+   ]
+  }
+ ],
+ "start": "dealt"
+}

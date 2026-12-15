@@ -1,0 +1,483 @@
+{
+ "id": "1914-world",
+ "legacyId": "weltkrieg",
+ "kind": "historic",
+ "edition": 3,
+ "title": {
+  "de": "Der Erste Weltkrieg",
+  "en": "The First World War",
+  "ja": "第一次世界大戦"
+ },
+ "war": "Erster Weltkrieg",
+ "dates": "1914 – 1918",
+ "line": "Ein Krieg, der alle Kontinente erfasst.",
+ "cover": {
+  "file": "images/gas.webp",
+  "focus": "43% 40%",
+  "alt": "Vom Gas geblendete Soldaten gehen hintereinander, jeder die Hand auf der Schulter des Vordermanns"
+ },
+ "pieces": "shared",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en"
+ ],
+ "powers": [
+  {
+   "id": "fr",
+   "name": "Frankreich",
+   "short": "Frankreich",
+   "leader": "Präsident Raymond Poincaré; General Joseph Joffre",
+   "line": "Festungen im Osten, Kolonien in Nordafrika",
+   "colour": "#86bfe0",
+   "alliance": 2
+  },
+  {
+   "id": "gb",
+   "name": "Britisches Weltreich",
+   "short": "Britisches Weltreich",
+   "leader": "König Georg V.; Premierminister Herbert Asquith",
+   "line": "stärkste Flotte, Stützpunkte im Orient",
+   "colour": "#3c5aa8",
+   "alliance": 2
+  },
+  {
+   "id": "os",
+   "name": "Osmanisches Reich",
+   "short": "Osmanisches Reich",
+   "leader": "Sultan Mehmed V.; Kriegsminister Enver Pascha",
+   "line": "hält die Meerengen und den Weg nach Asien",
+   "colour": "#d9752b",
+   "alliance": 1
+  },
+  {
+   "id": "de",
+   "name": "Deutschland",
+   "short": "Deutschland",
+   "leader": "Kaiser Wilhelm II.; Reichskanzler Theobald von Bethmann Hollweg",
+   "line": "starkes Heer zwischen zwei Fronten",
+   "colour": "#a8402f",
+   "alliance": 1,
+   "suggested": true
+  },
+  {
+   "id": "at",
+   "name": "Österreich-Ungarn",
+   "short": "Österreich-Ungarn",
+   "leader": "Kaiser Franz Joseph I.; Generalstabschef Franz Conrad von Hötzendorf",
+   "line": "Vielvölkerreich an der Donau",
+   "colour": "#e2c044",
+   "alliance": 1
+  },
+  {
+   "id": "ru",
+   "name": "Russland",
+   "short": "Russland",
+   "leader": "Zar Nikolaus II.",
+   "line": "größtes Landreich, weite Wege",
+   "colour": "#2f8a6d",
+   "alliance": 2
+  },
+  {
+   "id": "neutral",
+   "name": "Unabhängige",
+   "colour": "#8a8478",
+   "neutral": true
+  }
+ ],
+ "groups": [
+  {
+   "name": "Britische Inseln",
+   "bonus": 2,
+   "colour": "#c9a227",
+   "territories": [
+    "schottland",
+    "england",
+    "irland"
+   ]
+  },
+  {
+   "name": "Westeuropa",
+   "bonus": 4,
+   "colour": "#c2553f",
+   "territories": [
+    "nordfrankreich",
+    "champagne",
+    "bretagne",
+    "suedfrankreich",
+    "belgien",
+    "niederlande"
+   ]
+  },
+  {
+   "name": "Mitteleuropa",
+   "bonus": 6,
+   "colour": "#4f7fd1",
+   "territories": [
+    "ostpreussen",
+    "schlesien",
+    "brandenburg",
+    "hannover",
+    "rheinland",
+    "bayern",
+    "schweiz"
+   ]
+  },
+  {
+   "name": "Donaumonarchie",
+   "bonus": 5,
+   "colour": "#b9773a",
+   "territories": [
+    "boehmen",
+    "oesterreich",
+    "galizien",
+    "ungarn",
+    "siebenbuergen",
+    "bosnien"
+   ]
+  },
+  {
+   "name": "Balkan",
+   "bonus": 4,
+   "colour": "#5fa35a",
+   "territories": [
+    "serbien",
+    "albanien",
+    "griechenland",
+    "bulgarien",
+    "rumaenien"
+   ]
+  },
+  {
+   "name": "Westliches Mittelmeer",
+   "bonus": 3,
+   "colour": "#9a5fb5",
+   "territories": [
+    "spanien",
+    "norditalien",
+    "sueditalien",
+    "marokko",
+    "algerien",
+    "libyen"
+   ]
+  },
+  {
+   "name": "Nordeuropa",
+   "bonus": 2,
+   "colour": "#3fa7a0",
+   "territories": [
+    "daenemark",
+    "norwegen",
+    "schweden",
+    "finnland"
+   ]
+  },
+  {
+   "name": "Osteuropa",
+   "bonus": 6,
+   "colour": "#d98aa6",
+   "territories": [
+    "petersburg",
+    "baltikum",
+    "weissrussland",
+    "polen",
+    "ukraine",
+    "krim",
+    "moskau",
+    "don"
+   ]
+  },
+  {
+   "name": "Naher Osten",
+   "bonus": 5,
+   "colour": "#8c9a3e",
+   "territories": [
+    "kaukasus",
+    "konstantinopel",
+    "anatolien",
+    "armenien",
+    "syrien",
+    "palaestina",
+    "mesopotamien",
+    "zypern",
+    "aegypten"
+   ]
+  }
+ ],
+ "start": [
+  {
+   "territory": "schottland",
+   "power": "gb",
+   "armies": 2
+  },
+  {
+   "territory": "england",
+   "power": "gb",
+   "armies": 5
+  },
+  {
+   "territory": "irland",
+   "power": "gb",
+   "armies": 2
+  },
+  {
+   "territory": "nordfrankreich",
+   "power": "fr",
+   "armies": 5
+  },
+  {
+   "territory": "champagne",
+   "power": "fr",
+   "armies": 4
+  },
+  {
+   "territory": "bretagne",
+   "power": "fr",
+   "armies": 2
+  },
+  {
+   "territory": "suedfrankreich",
+   "power": "fr",
+   "armies": 3
+  },
+  {
+   "territory": "belgien",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "territory": "niederlande",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "territory": "ostpreussen",
+   "power": "de",
+   "armies": 3
+  },
+  {
+   "territory": "schlesien",
+   "power": "de",
+   "armies": 3
+  },
+  {
+   "territory": "brandenburg",
+   "power": "de",
+   "armies": 5
+  },
+  {
+   "territory": "hannover",
+   "power": "de",
+   "armies": 2
+  },
+  {
+   "territory": "rheinland",
+   "power": "de",
+   "armies": 5
+  },
+  {
+   "territory": "bayern",
+   "power": "de",
+   "armies": 2
+  },
+  {
+   "territory": "schweiz",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "territory": "boehmen",
+   "power": "at",
+   "armies": 4
+  },
+  {
+   "territory": "oesterreich",
+   "power": "at",
+   "armies": 3
+  },
+  {
+   "territory": "galizien",
+   "power": "at",
+   "armies": 3
+  },
+  {
+   "territory": "ungarn",
+   "power": "at",
+   "armies": 3
+  },
+  {
+   "territory": "siebenbuergen",
+   "power": "at",
+   "armies": 2
+  },
+  {
+   "territory": "bosnien",
+   "power": "at",
+   "armies": 3
+  },
+  {
+   "territory": "serbien",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "territory": "albanien",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "territory": "griechenland",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "territory": "bulgarien",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "territory": "rumaenien",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "territory": "spanien",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "territory": "norditalien",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "territory": "sueditalien",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "territory": "marokko",
+   "power": "fr",
+   "armies": 2
+  },
+  {
+   "territory": "algerien",
+   "power": "fr",
+   "armies": 4
+  },
+  {
+   "territory": "libyen",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "territory": "daenemark",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "territory": "norwegen",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "territory": "schweden",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "territory": "finnland",
+   "power": "ru",
+   "armies": 1
+  },
+  {
+   "territory": "petersburg",
+   "power": "ru",
+   "armies": 2
+  },
+  {
+   "territory": "baltikum",
+   "power": "ru",
+   "armies": 2
+  },
+  {
+   "territory": "weissrussland",
+   "power": "ru",
+   "armies": 2
+  },
+  {
+   "territory": "polen",
+   "power": "ru",
+   "armies": 3
+  },
+  {
+   "territory": "ukraine",
+   "power": "ru",
+   "armies": 2
+  },
+  {
+   "territory": "krim",
+   "power": "ru",
+   "armies": 2
+  },
+  {
+   "territory": "moskau",
+   "power": "ru",
+   "armies": 1
+  },
+  {
+   "territory": "don",
+   "power": "ru",
+   "armies": 1
+  },
+  {
+   "territory": "kaukasus",
+   "power": "ru",
+   "armies": 3
+  },
+  {
+   "territory": "konstantinopel",
+   "power": "os",
+   "armies": 3
+  },
+  {
+   "territory": "anatolien",
+   "power": "os",
+   "armies": 2
+  },
+  {
+   "territory": "armenien",
+   "power": "os",
+   "armies": 2
+  },
+  {
+   "territory": "syrien",
+   "power": "os",
+   "armies": 1
+  },
+  {
+   "territory": "palaestina",
+   "power": "os",
+   "armies": 2
+  },
+  {
+   "territory": "mesopotamien",
+   "power": "os",
+   "armies": 1
+  },
+  {
+   "territory": "zypern",
+   "power": "gb",
+   "armies": 2
+  },
+  {
+   "territory": "aegypten",
+   "power": "gb",
+   "armies": 4
+  }
+ ]
+}

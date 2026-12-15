@@ -1,0 +1,145 @@
+{
+ "title": "Hannibals Krieg",
+ "subtitle": "Der Zweite Punische Krieg, 218 bis 201 v. Chr.",
+ "scenes": [
+  {
+   "title": "Zwei Mächte am Mittelmeer",
+   "place": "Westliches Mittelmeer",
+   "date": "um 220 v. Chr.",
+   "sentences": [
+    "Zwei Republiken beherrschen das westliche Mittelmeer: Rom und Karthago.",
+    "Im Ersten Punischen Krieg hat Karthago Sizilien verloren, kurz danach auch Sardinien und Korsika.",
+    "Ersatz sucht es in Hispanien, wo die Familie der Barkiden ein neues Herrschaftsgebiet erobert, reich an Silber.",
+    "Was wir über den folgenden Krieg wissen, stammt fast nur von Griechen und Römern. Ein karthagischer Bericht ist nicht erhalten."
+   ]
+  },
+  {
+   "title": "Sagunt",
+   "place": "Ostküste Hispaniens",
+   "date": "221 – 219 v. Chr.",
+   "sentences": [
+    "221 v. Chr. ruft das Heer in Hispanien den 26-jährigen Hannibal zum Feldherrn aus.",
+    "Er belagert Sagunt, eine Stadt, die sich mit Rom befreundet hat.",
+    "Nach acht Monaten fällt sie. Viele Einwohner werden getötet oder versklavt.",
+    "Rom verlangt Hannibals Auslieferung, Karthagos Rat lehnt ab: Es ist Krieg.",
+    "Ob der Angriff einen Vertrag brach, war schon in der Antike umstritten."
+   ]
+  },
+  {
+   "title": "Über die Alpen",
+   "place": "Von Neukarthago zum Po",
+   "date": "218 v. Chr.",
+   "sentences": [
+    "Rom will den Krieg in Hispanien und in Afrika führen. Hannibal kommt ihm zuvor.",
+    "Er zieht über den Ebro und die Pyrenäen an die Rhône. 37 Elefanten setzen auf Flößen über.",
+    "Der Geschichtsschreiber Polybios berichtet von fünfzehn Tagen in den Alpen, mit Schnee, Abstürzen und Überfällen der Bergbewohner.",
+    "Welchen Pass Hannibal nahm, ist bis heute ungeklärt.",
+    "In der Poebene kommt er nach eigener Angabe mit 20 000 Fußsoldaten und höchstens 6 000 Reitern an.",
+    "Viele Kelten, die Rom gerade erst unterworfen hat, schließen sich ihm an."
+   ]
+  },
+  {
+   "title": "Drei Niederlagen Roms",
+   "place": "Trebia, Trasimenischer See, Cannae",
+   "date": "218 – 216 v. Chr.",
+   "sentences": [
+    "Im Dezember 218 v. Chr. schlägt Hannibal ein römisches Heer an der Trebia.",
+    "Im Jahr darauf lockt er ein zweites am Trasimenischen See in einen Hinterhalt. Der Konsul Flaminius fällt.",
+    "Im August 216 v. Chr. umfasst er bei Cannae ein viel größeres Heer und vernichtet es.",
+    "Livius nennt rund 48 000 Gefallene, Polybios etwa 70 000. Sicher ist nur, dass es Zehntausende waren."
+   ]
+  },
+  {
+   "title": "Bündnisse zerbrechen",
+   "place": "Süditalien, Sizilien, Makedonien",
+   "date": "216 – 212 v. Chr.",
+   "sentences": [
+    "Nun wechseln Verbündete Roms die Seite: erst Capua, später Syrakus und Tarent.",
+    "König Philipp V. von Makedonien schließt 215 v. Chr. ein Bündnis mit Hannibal.",
+    "Doch der Kern des römischen Bündnisses in Mittelitalien hält.",
+    "Rom meidet die große Schlacht, hebt immer neue Legionen aus und kämpft an vielen Orten zugleich.",
+    "Verstärkung aus Karthago erreicht Hannibal nur selten."
+   ]
+  },
+  {
+   "title": "Rom schlägt zurück",
+   "place": "Syrakus, Capua, Neukarthago, Tarent",
+   "date": "212 – 209 v. Chr.",
+   "sentences": [
+    "212 v. Chr. nimmt der Feldherr Marcellus nach langer Belagerung Syrakus ein. Ein Soldat tötet dabei den Mathematiker Archimedes.",
+    "Im Jahr darauf ergibt sich Capua. Rom lässt führende Männer hinrichten und verkauft viele Bürger in die Sklaverei.",
+    "209 v. Chr. erobert der junge Publius Cornelius Scipio Neukarthago, den wichtigsten Stützpunkt Karthagos in Hispanien.",
+    "Im selben Jahr fällt Tarent. Livius spricht von 30 000 Versklavten; nachprüfen lässt sich die Zahl nicht."
+   ]
+  },
+  {
+   "title": "Der Bruder",
+   "place": "Metaurus und Ilipa",
+   "date": "207 – 206 v. Chr.",
+   "sentences": [
+    "207 v. Chr. führt Hannibals Bruder Hasdrubal ein zweites Heer über die Alpen nach Italien.",
+    "Am Fluss Metaurus stellen ihn zwei römische Konsuln. Sein Heer wird geschlagen, er selbst fällt.",
+    "Livius erzählt, die Römer hätten Hannibals Vorposten den Kopf des Bruders vor die Füße geworfen.",
+    "Im Jahr darauf siegt Scipio bei Ilipa. Karthagos Herrschaft in Hispanien ist zu Ende."
+   ]
+  },
+  {
+   "title": "Zama",
+   "place": "Nordafrika",
+   "date": "204 – 202 v. Chr.",
+   "sentences": [
+    "204 v. Chr. setzt Scipio von Sizilien nach Afrika über.",
+    "Dort stehen die Numider zwischen den Mächten: König Syphax hält zu Karthago, sein Rivale Massinissa zu Rom.",
+    "Karthago ruft Hannibal zurück. Nach rund fünfzehn Jahren verlässt er Italien.",
+    "202 v. Chr. treffen die beiden Feldherren bei Zama aufeinander.",
+    "Den Ausschlag gibt die römische und numidische Reiterei, die Hannibals Fußvolk in den Rücken fällt."
+   ]
+  },
+  {
+   "title": "Ein harter Frieden",
+   "place": "Karthago und Rom",
+   "date": "201 – 146 v. Chr.",
+   "sentences": [
+    "Karthago verliert Hispanien, behält nur zehn Kriegsschiffe und muss fünfzig Jahre lang Silber zahlen.",
+    "Selbst in Afrika darf es nur noch mit Roms Zustimmung Krieg führen.",
+    "Massinissas Numidien wächst, auch auf Karthagos Kosten.",
+    "Hannibal flieht später in den Osten. Um 183 v. Chr. nimmt er sich im Exil das Leben, als Rom seine Auslieferung verlangt.",
+    "146 v. Chr. zerstört Rom die Stadt Karthago und versklavt die Überlebenden."
+   ]
+  }
+ ],
+ "names": {
+  "rom": "Rom",
+  "karthago": "Karthago",
+  "hispanien": "HISPANIEN",
+  "sizilien": "Sizilien",
+  "sardinien": "Sardinien",
+  "korsika": "Korsika",
+  "neukarthago": "Neukarthago",
+  "sagunt": "Sagunt",
+  "ebro": "Ebro",
+  "pyrenaeen": "Pyrenäen",
+  "rhone": "Rhône",
+  "alpen": "ALPEN",
+  "po": "Poebene",
+  "trebia": "Trebia",
+  "trasimen": "Trasimenischer See",
+  "cannae": "Cannae",
+  "capua": "Capua",
+  "syrakus": "Syrakus",
+  "tarent": "Tarent",
+  "makedonien": "MAKEDONIEN",
+  "metaurus": "Metaurus",
+  "ilipa": "Ilipa",
+  "numidien": "NUMIDIEN",
+  "zama": "Zama",
+  "kelten": "Kelten"
+ },
+ "pictures": {
+  "turner": "William Turner: Schneesturm, Hannibal und sein Heer überqueren die Alpen",
+  "cannae": "John Trumbull: Der Tod des Aemilius Paullus bei Cannae",
+  "archimedes": "Thomas Degeorge: Der Tod des Archimedes",
+  "hasdrubal": "Giovanni Battista Tiepolo: Hannibal erkennt den Kopf Hasdrubals",
+  "zama": "Die Schlacht bei Zama, Kupferstich von Cornelis Cort"
+ }
+}

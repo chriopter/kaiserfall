@@ -10,25 +10,36 @@ scenarios/
     218bc-hannibal/         Hannibal's War
     626bc-assyria/          The Fall of Assyria
     1754-north-america/     The War for the Continent
+  fictional/
+    continents/             Battle for the Continents
+  check.py                  checks every scenario
 ```
 
-`historic/` is the first collection. Others can stand beside it later.
+`historic/` is what happened, `fictional/` is made up. The film of a fictional scenario
+begins by saying so.
 
 ## Inside a scenario
 
 ```
-scenario.json     title, years, powers, colours, starting positions
-map/              territories, borders, coasts, relief
-film/             script and camera as JSON; the film is drawn live, there are no video files
-models/           its own pieces, where it has any:
-  units/            soldier, rider, gun
-  buildings/        castle, tower, town
-  nature/           trees, rocks, ships
+scenario.json     title, years, powers, colours, territory groups, starting positions
+map/
+  map.json        the board: territories, borders, sea routes, rivers, cities
+  rules.txt       the same for the rules engine
+  spec.json       the historian's draft the board was made from
+  dossier.md      the facts in depth, and what research disputes
+  ground/         coast and heights: coast, near, far
+film/
+  script.json     the scenes and their sentences
+  direction.json  camera, marches, battles, names; the film is drawn live, there are no video files
+  briefing.json   how things stand at the start, facts for between the rounds, how it ended
+  relief.*        the land the film plays on
+models/           its own pieces, where it has any, as GLB, each with a -low version:
+  units/          soldier, rider, gun, ships
+  buildings/      fort
 audio/
-  voice/<lang>/     the narrator: de, en, ja
-  sounds/           its own battle sounds and music, where it has any
-images/           paintings, map picture, icon
-text/<lang>.json  every word the player reads
+  voice/<lang>/   the narrator, one file per scene, with the time of every word
+images/           paintings, pictures of the map
+text/<lang>.json  every word the player reads: the German text is the key
 SOURCES.md        historical sources and image rights
 ```
 
@@ -43,8 +54,8 @@ assets/models/units/rider.glb                                otherwise
 ```
 
 So Hannibal can have elephants and 1914 its guns, while a new scenario is playable
-without a single model of its own. Player colours are applied by the game: a model
-marks the parts that take them.
+without a single model of its own. Player colours are applied by the game: the
+material `team` takes them, `own` stays as painted.
 
 ## Rules
 
@@ -55,6 +66,7 @@ marks the parts that take them.
 
 ## State
 
-The folders are filled one by one when the current work on maps, languages and the
-1914 starting positions is done. Until the move, the old repository remains the
-source of the live site.
+All five scenarios are here and whole (`python3 scenarios/check.py`). The running game still
+reads them from the old repository; until it moves, changes are made there and exported to here.
+
+Open: a Japanese narrator, own sounds and music as files.

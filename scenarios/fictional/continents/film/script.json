@@ -1,0 +1,104 @@
+{
+ "title": "Schlacht um die Kontinente",
+ "subtitle": "Fiktives Szenario: sechs Mächte kämpfen um die Erde",
+ "scenes": [
+  {
+   "title": "Sechs Mächte, eine Welt",
+   "place": "Die ganze Erde",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario. Diesen Krieg hat es nie gegeben.",
+    "Sechs Mächte teilen sich die Erde, und jede hält einen Kontinent.",
+    "Lange hält der Frieden, weil niemand stark genug ist, ihn zu brechen.",
+    "Dann will die erste Macht mehr als ihren Kontinent."
+   ]
+  },
+  {
+   "title": "Das Tor im Nordatlantik",
+   "place": "Grönland und Island",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Der Nordbund schickt seine Flotte von Grönland nach Island.",
+    "Die Alte Krone verliert die Insel in einer einzigen Nacht.",
+    "Nun steht der Gegner vor Europas Küste, und das Meer schützt niemanden mehr."
+   ]
+  },
+  {
+   "title": "Der schmale Weg",
+   "place": "Mittelamerika",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Während der Nordbund nach Osten blickt, marschiert im Süden die Südunion los.",
+    "Nur ein schmaler Weg verbindet die beiden Amerikas. Wer ihn hält, braucht wenige Truppen.",
+    "Die Südunion bricht durch. Der Nordbund muss seine besten Einheiten zurückrufen."
+   ]
+  },
+  {
+   "title": "Wo drei Kontinente sich treffen",
+   "place": "Naher Osten",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Nahen Osten treffen Europa, Asien und Afrika aufeinander.",
+    "Der Ostpakt hält das Land, doch der Atlasbund greift aus Ägypten an.",
+    "Dreimal wechselt das Gebiet den Besitzer. Jeder Sieg kostet mehr, als er bringt.",
+    "Am Ende steht dort der Atlasbund, aber seine Reserven sind verbraucht."
+   ]
+  },
+  {
+   "title": "Die größte Front",
+   "place": "Vom Ural bis Alaska",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Asien ist der größte Kontinent. Er bringt die meisten Truppen und hat die meisten Grenzen.",
+    "Vom Ural aus stößt der Ostpakt in die Ukraine vor, tief nach Europa hinein.",
+    "Doch im fernen Osten landet der Nordbund aus Alaska in Kamtschatka.",
+    "Jetzt kämpft der Ostpakt an drei Fronten zugleich."
+   ]
+  },
+  {
+   "title": "Der Inselrat wartet",
+   "place": "Indonesien und Siam",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Einer hat die ganze Zeit geschwiegen: der Inselrat in Australien.",
+    "Sein Kontinent ist klein, doch er hat nur einen einzigen Zugang.",
+    "Jahr für Jahr sammelt er dort seine Truppen.",
+    "Dann bricht er auf. Siam fällt, danach Indien und China."
+   ]
+  },
+  {
+   "title": "Wem gehört die Welt?",
+   "place": "Die ganze Erde",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Die alten Grenzen gelten nicht mehr. Jede Macht hält Land auf fremden Kontinenten.",
+    "Bündnisse entstehen am Morgen und zerbrechen am Abend.",
+    "Wie dieser Krieg ausgeht, steht in keinem Geschichtsbuch.",
+    "Das entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "nordbund": "NORDBUND",
+  "suedunion": "SÜDUNION",
+  "krone": "ALTE KRONE",
+  "atlasbund": "ATLASBUND",
+  "ostpakt": "OSTPAKT",
+  "inselrat": "INSELRAT",
+  "island": "Island",
+  "groenland": "Grönland",
+  "mittelamerika": "Mittelamerika",
+  "nahost": "Naher Osten",
+  "aegypten": "Ägypten",
+  "ural": "Ural",
+  "ukraine": "Ukraine",
+  "kamtschatka": "Kamtschatka",
+  "siam": "Siam",
+  "indonesien": "Indonesien",
+  "indien": "Indien",
+  "china": "China"
+ },
+ "pictures": {
+  "erdkarte": "Weltkarte von Henricus Hondius, 1630"
+ }
+}

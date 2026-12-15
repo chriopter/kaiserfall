@@ -1,0 +1,355 @@
+{
+ "id": "1754-north-america",
+ "legacyId": "nordamerika",
+ "kind": "historic",
+ "edition": 3,
+ "title": {
+  "de": "Der Krieg um den Kontinent",
+  "en": "The War for the Continent",
+  "ja": "大陸をめぐる戦争"
+ },
+ "war": "Siebenjähriger Krieg in Nordamerika (Franzosen- und Indianerkrieg)",
+ "dates": "1754 – 1763",
+ "line": "Zwei Kronen, viele Nationen, ein Kontinent.",
+ "cover": {
+  "file": "images/grimross.webp",
+  "focus": "22% 50%",
+  "alt": "Rauch über dem Dorf Grimross"
+ },
+ "pieces": "models/",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en"
+ ],
+ "powers": [
+  {
+   "id": "grossbritannien",
+   "name": "Großbritannien",
+   "short": "Großbritannien",
+   "leader": "König Georg II., ab 1757 Minister William Pitt; dreizehn Kolonien",
+   "line": "volkreiche Kolonien, stärkste Flotte",
+   "colour": "#b3261e",
+   "alliance": 1,
+   "suggested": true
+  },
+  {
+   "id": "frankreich",
+   "name": "Frankreich",
+   "short": "Frankreich",
+   "leader": "König Ludwig XV.; Gouverneur Vaudreuil, General Montcalm",
+   "line": "wenige Siedler, viele Forts und Verbündete",
+   "colour": "#3b6fb6",
+   "alliance": 2
+  },
+  {
+   "id": "haudenosaunee",
+   "name": "Haudenosaunee",
+   "short": "Haudenosaunee",
+   "leader": "Großer Rat von Onondaga; sechs Nationen",
+   "line": "Bund der Sechs Nationen, lange neutral",
+   "colour": "#6a4c93",
+   "alliance": 1
+  },
+  {
+   "id": "westliche_nationen",
+   "name": "Ohio-Nationen",
+   "short": "Ohio-Nationen",
+   "leader": "Lenape, Shawnee, Odawa, Ojibwe, Potawatomi, Wyandot und Miami; keine gemeinsame Führung",
+   "line": "viele Nationen, jede für sich",
+   "colour": "#3d7a3a",
+   "alliance": 2
+  },
+  {
+   "id": "cherokee",
+   "name": "Cherokee",
+   "short": "Cherokee",
+   "leader": "Räte der Städte; Attakullakulla, Oconostota",
+   "line": "erst Verbündete der Briten, ab 1759 im Krieg",
+   "colour": "#c77d2e",
+   "alliance": 1
+  },
+  {
+   "id": "spanien",
+   "name": "Spanien",
+   "short": "Spanien",
+   "leader": "König Ferdinand VI., ab 1759 Karl III.",
+   "line": "hält Florida und Havanna",
+   "colour": "#e0b100",
+   "alliance": 2
+  },
+  {
+   "id": "neutral",
+   "name": "Unabhängige",
+   "colour": "#8a8478",
+   "neutral": true
+  }
+ ],
+ "groups": [
+  {
+   "name": "Kanada",
+   "bonus": 4,
+   "colour": "#c9a227",
+   "territories": [
+    "quebec",
+    "montreal",
+    "frontenac",
+    "champlain"
+   ]
+  },
+  {
+   "name": "Atlantikküste",
+   "bonus": 4,
+   "colour": "#c2553f",
+   "territories": [
+    "louisbourg",
+    "akadien",
+    "neuschottland",
+    "neufundland",
+    "maine"
+   ]
+  },
+  {
+   "name": "Britische Kolonien",
+   "bonus": 5,
+   "colour": "#4f7fd1",
+   "territories": [
+    "neuengland",
+    "new_york",
+    "albany",
+    "pennsylvania",
+    "virginia",
+    "carolina"
+   ]
+  },
+  {
+   "name": "Irokesenland und Ontariosee",
+   "bonus": 4,
+   "colour": "#b9773a",
+   "territories": [
+    "mohawk",
+    "onondaga",
+    "seneca",
+    "oswego",
+    "niagara"
+   ]
+  },
+  {
+   "name": "Ohioland",
+   "bonus": 2,
+   "colour": "#5fa35a",
+   "territories": [
+    "venango",
+    "ohio_gabelung",
+    "ohiotal"
+   ]
+  },
+  {
+   "name": "Oberes Land (Pays d'en Haut)",
+   "bonus": 3,
+   "colour": "#9a5fb5",
+   "territories": [
+    "detroit",
+    "miami",
+    "michilimackinac",
+    "illinois"
+   ]
+  },
+  {
+   "name": "Süden und Golf",
+   "bonus": 6,
+   "colour": "#3fa7a0",
+   "territories": [
+    "cherokee_overhill",
+    "cherokee_tal",
+    "creek",
+    "choctaw",
+    "chickasaw",
+    "louisiana",
+    "florida",
+    "havanna"
+   ]
+  }
+ ],
+ "start": [
+  {
+   "territory": "quebec",
+   "power": "frankreich",
+   "armies": 6
+  },
+  {
+   "territory": "montreal",
+   "power": "frankreich",
+   "armies": 4
+  },
+  {
+   "territory": "frontenac",
+   "power": "frankreich",
+   "armies": 2
+  },
+  {
+   "territory": "champlain",
+   "power": "frankreich",
+   "armies": 4
+  },
+  {
+   "territory": "louisbourg",
+   "power": "frankreich",
+   "armies": 5
+  },
+  {
+   "territory": "akadien",
+   "power": "frankreich",
+   "armies": 2
+  },
+  {
+   "territory": "neuschottland",
+   "power": "grossbritannien",
+   "armies": 3
+  },
+  {
+   "territory": "neufundland",
+   "power": "grossbritannien",
+   "armies": 1
+  },
+  {
+   "territory": "maine",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "territory": "neuengland",
+   "power": "grossbritannien",
+   "armies": 4
+  },
+  {
+   "territory": "new_york",
+   "power": "grossbritannien",
+   "armies": 3
+  },
+  {
+   "territory": "albany",
+   "power": "grossbritannien",
+   "armies": 3
+  },
+  {
+   "territory": "pennsylvania",
+   "power": "grossbritannien",
+   "armies": 3
+  },
+  {
+   "territory": "virginia",
+   "power": "grossbritannien",
+   "armies": 3
+  },
+  {
+   "territory": "carolina",
+   "power": "grossbritannien",
+   "armies": 3
+  },
+  {
+   "territory": "mohawk",
+   "power": "haudenosaunee",
+   "armies": 3
+  },
+  {
+   "territory": "onondaga",
+   "power": "haudenosaunee",
+   "armies": 3
+  },
+  {
+   "territory": "seneca",
+   "power": "haudenosaunee",
+   "armies": 3
+  },
+  {
+   "territory": "oswego",
+   "power": "grossbritannien",
+   "armies": 2
+  },
+  {
+   "territory": "niagara",
+   "power": "frankreich",
+   "armies": 3
+  },
+  {
+   "territory": "venango",
+   "power": "frankreich",
+   "armies": 2
+  },
+  {
+   "territory": "ohio_gabelung",
+   "power": "frankreich",
+   "armies": 3
+  },
+  {
+   "territory": "ohiotal",
+   "power": "westliche_nationen",
+   "armies": 3
+  },
+  {
+   "territory": "detroit",
+   "power": "frankreich",
+   "armies": 3
+  },
+  {
+   "territory": "miami",
+   "power": "westliche_nationen",
+   "armies": 2
+  },
+  {
+   "territory": "michilimackinac",
+   "power": "westliche_nationen",
+   "armies": 3
+  },
+  {
+   "territory": "illinois",
+   "power": "frankreich",
+   "armies": 2
+  },
+  {
+   "territory": "cherokee_overhill",
+   "power": "cherokee",
+   "armies": 3
+  },
+  {
+   "territory": "cherokee_tal",
+   "power": "cherokee",
+   "armies": 3
+  },
+  {
+   "territory": "creek",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "territory": "choctaw",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "territory": "chickasaw",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "territory": "louisiana",
+   "power": "frankreich",
+   "armies": 3
+  },
+  {
+   "territory": "florida",
+   "power": "spanien",
+   "armies": 2
+  },
+  {
+   "territory": "havanna",
+   "power": "spanien",
+   "armies": 5
+  }
+ ]
+}
