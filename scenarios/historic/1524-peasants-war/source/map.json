@@ -1,0 +1,1345 @@
+{
+ "window": {
+  "west": 5.8,
+  "east": 14.6,
+  "south": 46.0,
+  "north": 52.1
+ },
+ "options": {
+  "crop": false,
+  "reachKm": 135
+ },
+ "design_notes": [
+  "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land sowie der Übergang über den Bodensee mit sea: true); was dort nicht steht, ist nicht benachbart.",
+  "Stichtag der Ausgangslage ist Ostersonntag, der 16. April 1525: Die Zwölf Artikel von Memmingen (März 1525) zirkulieren im Druck, der Schwäbische Bund hat am 4. April bei Leipheim gesiegt, Seehaufen und Allgäuer Haufen stehen noch vor Abschluss des Weingartener Vertrags (17./22. April) im Feld, am selben Tag fallen Weinsberg und das Württembergische Unterland an die Aufständischen, und im Unterelsass (ab 13. April, Wahl Gerbers am 18. April), in Bamberg, Bildhausen und Mühlhausen stehen Haufen unter Waffen, während Fulda in der Osterwoche folgt.",
+  "Gebiete, in denen der offene Aufstand erst später ausbrach (Tirol und Brixen ab 9. Mai unter Michael Gaismair, Erzstift Salzburg ab Ende Mai, Nordthüringen um Frankenhausen ab 29. April), gehören am Stichtag ihren tatsächlichen Landesherren.",
+  "Die Seite 'christliche_vereinigung' fasst den am 7. März 1525 in Memmingen geschlossenen Bund der oberschwäbischen Haufen mit den eng vernetzten Schwarzwälder, Hegauer und Unterelsässer Haufen am Oberrhein zusammen; 'fraenkische_haufen' schließt den am 16. April am Wunnenstein gebildeten Württemberger Haufen Matern Feuerbachers ein, und 'thueringer_haufen' ordnet zur Vereinfachung die Aufständischen in Fulda und Hersfeld (eigene Artikel, nicht Müntzers Theologie) Thüringen zu (dossier.md).",
+  "Erzherzog Ferdinand I. (Haus Habsburg) und Landgraf Philipp I. von Hessen (Mitglied seit 1519) gehörten 1525 auch dem Schwäbischen Bund an, führten aber in ihren Erblanden bzw. im hessisch-sächsischen Erbverbrüderungsraum eigene Regierungen und Heere und bilden daher eigene Seiten desselben Bündnisses (ally: 2).",
+  "Territorien, die am 16. April 1525 neutral vermittelten oder noch nicht in den Krieg eingegriffen hatten (Eidgenossenschaft, Reichsstadt Straßburg, Herzogtum Lothringen, Kurtrier, Baden und Speyer, Erzstift Salzburg, Königreich Böhmen) sowie das kurpfälzische Nebenland Oberpfalz mit Regensburg (das sich auf lokale Eindämmung und Verträge beschränkte) stehen auf 'neutral' (Unabhängige)."
+ ],
+ "regions": [
+  {
+   "id": "bodensee",
+   "lon": 9.56,
+   "lat": 47.88,
+   "note": "Gebiet des Seehaufens (Obrist Hans Jakob Humpis, Hauptleute u. a. Dietrich Hurlewagen und Eitelhans Ziegelmüller); am 17./22. April 1525 beendete hier der Weingartener Vertrag den Aufstand auf dem Verhandlungsweg."
+  },
+  {
+   "id": "allgaeu",
+   "lon": 10.36,
+   "lat": 47.56,
+   "note": "Fürststift Kempten und Alpenvorland in Hand des Allgäuer Haufens; radikale Teile unter Jörg Schmid («Knopf von Leubas») kämpften bis Juli 1525 am Kohlenberg weiter."
+  },
+  {
+   "id": "unterallgaeu",
+   "lon": 10.24,
+   "lat": 48.02,
+   "note": "Umland von Ottobeuren und der Reichsstadt Memmingen, wo im März 1525 die Christliche Vereinigung gegründet und die Zwölf Artikel verfasst wurden; im Juni vom Schwäbischen Bund besetzt."
+  },
+  {
+   "id": "hegau",
+   "lon": 8.84,
+   "lat": 47.88,
+   "note": "Aufstandsgebiet des Hegauer Haufens um Stockach, Engen und den Hohentwiel seit Herbst 1524; im Juli 1525 (Hilzinger Vertrag) endgültig niedergeworfen."
+  },
+  {
+   "id": "ulm",
+   "lon": 9.95,
+   "lat": 48.42,
+   "note": "Bundeshauptort Ulm und Aufmarschraum Georg Truchsess von Waldburgs, der am 4. April 1525 bei Leipheim den ersten großen Feldsieg über die Aufständischen errang."
+  },
+  {
+   "id": "augsburg",
+   "lon": 10.88,
+   "lat": 48.38,
+   "note": "Reichsstadt im Schwäbischen Bund und Sitz Jakob Fuggers, der den Krieg der Obrigkeiten mitfinanzierte; hier druckte Melchior Ramminger im März 1525 die Zwölf Artikel."
+  },
+  {
+   "id": "schwarzwald",
+   "lon": 8.24,
+   "lat": 47.7,
+   "note": "Ausgangspunkt des Krieges im Juni 1524 in der Landgrafschaft Stühlingen unter Hans Müller von Bulgenbach, verbunden mit dem Klettgau und Waldshut (Balthasar Hubmaier)."
+  },
+  {
+   "id": "breisgau",
+   "lon": 7.86,
+   "lat": 48.0,
+   "note": "Vorderösterreichisches Land um Freiburg im Breisgau; Mitte April noch in habsburgischer Hand, am 24. Mai 1525 von den Schwarzwälder und Breisgauer Haufen zur Übergabe (3 000 Gulden) gezwungen."
+  },
+  {
+   "id": "sundgau",
+   "lon": 7.25,
+   "lat": 47.78,
+   "note": "Sitz der vorderösterreichischen Regierung in Ensisheim; ab Ende April 1525 beherrschte der Sundgauer Haufen unter Heinrich Wetzel das flache Land, während Ensisheim hielt (im Juni dort Vertragsbrüche und Hinrichtungen)."
+  },
+  {
+   "id": "unterelsass",
+   "lon": 7.32,
+   "lat": 48.68,
+   "note": "Aufstandsgebiet um Dorlisheim, Altdorf und Molsheim ab dem 13. April 1525 (Wahl Erasmus Gerbers am 18. April); im Mai durch Herzog Anton von Lothringen bei Zabern und Scherwiller blutig zerschlagen."
+  },
+  {
+   "id": "strassburg",
+   "lon": 7.98,
+   "lat": 48.52,
+   "note": "Die reformatorische Reichsstadt Straßburg blieb militärisch neutral und vermittelte auf beiden Rheinseiten, in der Ortenau bis zum Renchener Vertrag vom 25. Mai 1525."
+  },
+  {
+   "id": "lothringen",
+   "lon": 6.45,
+   "lat": 48.68,
+   "note": "Herzogtum unter Anton dem Guten, Mitte April noch außerhalb des Krieges; im Mai 1525 zog sein Söldnerheer über die Vogesen und tötete bei Zabern und Scherwiller Tausende Aufständische."
+  },
+  {
+   "id": "wuerttemberg",
+   "lon": 9.12,
+   "lat": 48.54,
+   "note": "Seit der Vertreibung Herzog Ulrichs 1519/20 unter österreichischer Regentschaft in Stuttgart und Tübingen; Ende April kurz von den Bauern besetzt, am 12. Mai 1525 bei Böblingen entschieden."
+  },
+  {
+   "id": "unterland",
+   "lon": 9.22,
+   "lat": 49.04,
+   "note": "Bottwartal und Zabergäu; am Ostersonntag, dem 16. April 1525, sammelten sich hier die Aufständischen auf dem Wunnenstein und wählten den Gastwirt Matern Feuerbacher zum Hauptmann."
+  },
+  {
+   "id": "baden_speyer",
+   "lon": 8.45,
+   "lat": 49.02,
+   "note": "Markgrafschaft Baden unter dem vermittelnden Philipp I. (Aufzug vor Durlach bereits am Palmsonntag, 9. April 1525) und rechtsrheinisches Hochstift Speyer (Bruhrain, offener Aufstand nach Ostern Ende April)."
+  },
+  {
+   "id": "kurpfalz",
+   "lon": 8.05,
+   "lat": 49.48,
+   "note": "Kurfürstentum unter Ludwig V., seit 1523 Mitglied im Schwäbischen Bund; nach dem Aufstand Ende April verhandelte er erst und schlug die Pfälzer Haufen am 23./24. Juni bei Pfeddersheim."
+  },
+  {
+   "id": "mittelrhein",
+   "lon": 7.35,
+   "lat": 50.15,
+   "note": "Erzstift Trier unter Erzbischof Richard von Greiffenklau, der im Juni 1525 an der Seite der Kurpfalz eingriff, sowie der kurmainzische Rheingau (Aufstand ab Ende April/Mai 1525)."
+  },
+  {
+   "id": "odenwald",
+   "lon": 9.18,
+   "lat": 49.62,
+   "note": "Gebiet des Neckartal-Odenwälder Haufens (Georg Metzler, Wendel Hipler, Jäcklein Rohrbach; ab 24. April Götz von Berlichingen), der am 16. April 1525 Burg und Stadt Weinsberg erstürmte."
+  },
+  {
+   "id": "taubertal",
+   "lon": 9.88,
+   "lat": 49.36,
+   "note": "Seit Ende März 1525 vom Tauberhaufen (Jakob Köhl, Florian Geyer) beherrscht; am 2. Juni 1525 zerschlug das Bundesheer bei Königshofen an der Tauber das fränkische Bauernheer."
+  },
+  {
+   "id": "wuerzburg",
+   "lon": 9.98,
+   "lat": 49.82,
+   "note": "Residenz Fürstbischof Konrads II. von Thüngen (Schwäbischer Bund); im Mai 1525 nahmen die Haufen mit Unterstützung im Stadtrat (Tilman Riemenschneider) die Stadt ein, scheiterten aber an der Festung Marienberg."
+  },
+  {
+   "id": "bildhausen",
+   "lon": 10.3,
+   "lat": 50.32,
+   "note": "Norden des Hochstifts Würzburg, seit dem 12. April 1525 unter Kontrolle des am Kloster Maria Bildhausen gebildeten Bildhäuser Haufens (Hans Schnabel)."
+  },
+  {
+   "id": "bamberg",
+   "lon": 11.05,
+   "lat": 49.96,
+   "note": "Am 11. April 1525 besetzten Bürger und Bauern Bamberg, drängten Bischof Weigand von Redwitz zu Zugeständnissen und brachen zahlreiche Burgen und Klöster im Umland, bis im Juni der Schwäbische Bund einrückte."
+  },
+  {
+   "id": "ansbach",
+   "lon": 10.58,
+   "lat": 49.12,
+   "note": "Markgrafschaft Brandenburg-Ansbach unter Kasimir (Schwäbischer Bund); nach der ersten Auflösung des Deininger Rieshaufens am 12. April schlug Kasimir ihn am 7. Mai bei Ostheim und ließ am 9. Juni in Kitzingen 58 bis 62 Bürger blenden."
+  },
+  {
+   "id": "nuernberg",
+   "lon": 11.28,
+   "lat": 49.45,
+   "note": "Größte fränkische Reichsstadt, im März 1525 evangelisch geworden und zugleich Bundesstand im Schwäbischen Bund; der Rat hielt sein Landgebiet durch Abgabenerleichterungen und Verbote ruhig."
+  },
+  {
+   "id": "hessen",
+   "lon": 9.15,
+   "lat": 51.05,
+   "note": "Territorium Landgraf Philipps I., der am 16. April 1525 sein Aufgebot sammelte, Anfang Mai Hersfeld und Fulda niederwarf und danach das Fürstenheer nach Frankenhausen führte."
+  },
+  {
+   "id": "fulda",
+   "lon": 9.68,
+   "lat": 50.56,
+   "note": "Fürstabteien Fulda und Hersfeld, in der Osterwoche 1525 (ab ca. 16./18. April) in offenem Aufstand und rasch mit dem Werrahaufen (Hans Sippel, ab 19. April) verbunden; am 3. Mai 1525 von Philipp von Hessen am Frauenberg geschlagen (Spielzuordnung zu den Thüringer Haufen)."
+  },
+  {
+   "id": "muehlhausen",
+   "lon": 10.35,
+   "lat": 51.28,
+   "note": "Reichsstadt Mühlhausen, seit dem 17. März 1525 unter dem von Heinrich Pfeiffer und Thomas Müntzer geprägten «Ewigen Rat» bis zur Übergabe am 25. Mai 1525; das kurmainzische Eichsfeld wurde ab Ende April erfasst."
+  },
+  {
+   "id": "westthueringen",
+   "lon": 10.95,
+   "lat": 50.86,
+   "note": "Ernestinisches Thüringen um Eisenach, Gotha und Weimar samt dem kurmainzischen Erfurt; Mitte April noch unter Kontrolle, Ende April zeitweise von Bauernhaufen erfasst (Einzug in Erfurt am 28. April)."
+  },
+  {
+   "id": "kyffhaeuser",
+   "lon": 11.3,
+   "lat": 51.48,
+   "note": "Albertinisch-sächsisches und schwarzburgisch-mansfeldisches Gebiet um Sangerhausen und Frankenhausen (Aufstand ab 29. April); am 15. Mai 1525 fielen bei Frankenhausen rund 5 000 bis 6 000 Aufständische."
+  },
+  {
+   "id": "kursachsen",
+   "lon": 12.65,
+   "lat": 51.72,
+   "note": "Kurfürstentum des schwer kranken Friedrichs des Weisen († 5. Mai 1525, Nachfolger Johann der Beständige) und Wirkungsort Martin Luthers, der im April zur Mäßigung mahnte und im Mai zur schonungslosen Niederschlagung aufrief."
+  },
+  {
+   "id": "meissen",
+   "lon": 12.95,
+   "lat": 51.02,
+   "note": "Albertinisches Sachsen um Leipzig und Dresden unter dem altgläubigen Herzog Georg dem Bärtigen, der trotz konfessioneller Gegensätze gemeinsam mit Hessen und Kursachsen gegen die Aufständischen zog."
+  },
+  {
+   "id": "oberbayern",
+   "lon": 11.62,
+   "lat": 48.02,
+   "note": "Herzogtum Bayern um München unter Wilhelm IV. und Ludwig X. (Kanzler Leonhard von Eck), Mitglied im Schwäbischen Bund; sicherte die Lechgrenze militärisch gegen ein Übergreifen des Aufstands ab."
+  },
+  {
+   "id": "niederbayern",
+   "lon": 12.65,
+   "lat": 48.62,
+   "note": "Von Landshut aus durch Herzog Ludwig X. mitregiertes bayerisches Kernland; blieb durch Grenzsicherung und gezielte Beschwerdeverhandlungen weitgehend ruhig."
+  },
+  {
+   "id": "oberpfalz",
+   "lon": 12.12,
+   "lat": 49.42,
+   "note": "Kurpfälzisches Nebenland um Amberg unter Statthalter Pfalzgraf Friedrich (Vertrag von Tirschenreuth im Mai) samt dem Bundesstand Pfalz-Neuburg und der Reichsstadt Regensburg; zur Spielführung auf «neutral» gestellt."
+  },
+  {
+   "id": "boehmen",
+   "lon": 13.55,
+   "lat": 49.95,
+   "note": "Königreich unter dem Jagiellonen Ludwig II., außerhalb des Krieges im Reich; im böhmischen Erzgebirge erhoben sich im Mai 1525 rund 10 000 bis 18 000 Bergknappen von St. Joachimsthal und erreichten ohne Blutvergießen eine neue Bergordnung (Juli)."
+  },
+  {
+   "id": "nordtirol",
+   "lon": 11.35,
+   "lat": 47.28,
+   "note": "Residenz Erzherzog Ferdinands I. in Innsbruck mit dem Silberrevier Schwaz (einschließlich des westlich des Allgäus am Alpenrhein gelegenen habsburgischen Vorarlbergs); im Juni/Juli 1525 entschärfte Ferdinand die Lage auf dem Innsbrucker Landtag durch Zugeständnisse."
+  },
+  {
+   "id": "suedtirol",
+   "lon": 11.45,
+   "lat": 46.56,
+   "note": "Etschtal und habsburgisch geschützte Hochstifte Brixen und Trient; Mitte April noch ruhig, ab 9./13. Mai 1525 nach der Befreiung Peter Paßlers Zentrum des Tiroler Aufstands unter Michael Gaismair."
+  },
+  {
+   "id": "salzburg",
+   "lon": 13.15,
+   "lat": 47.48,
+   "note": "Erzstift unter Kardinal Matthäus Lang (Beitritt zum Schwäbischen Bund erst Ende 1525) und das angrenzende habsburgisch-steirische Ennstal; ab Ende Mai 1525 belagerten Knappen und Bauern Hohensalzburg, siegten am 3. Juli bei Schladming und kämpften 1526 erneut."
+  },
+  {
+   "id": "westschweiz",
+   "lon": 7.45,
+   "lat": 47.08,
+   "note": "Eidgenössische Orte um Basel, Bern und Solothurn; wahrten strikte Neutralität nach außen, dämpften eigene Bauernunruhen von 1525 (teils durch Zugeständnisse, teils hart wie Bern) und nahmen nach den Niederlagen Flüchtlinge auf."
+  },
+  {
+   "id": "ostschweiz",
+   "lon": 9.08,
+   "lat": 47.18,
+   "note": "Zürich (Huldrych Zwingli), Schaffhausen, St. Gallen, Thurgau (Ittinger Klostersturm 1524) und die Drei Bünde; blieben nach außen neutral, vermittelten am Hochrhein und wurden Exil für Sebastian Lotzer, Christoph Schappeler und Michael Gaismair."
+  }
+ ],
+ "borders": [
+  {
+   "a": "bodensee",
+   "b": "allgaeu"
+  },
+  {
+   "a": "bodensee",
+   "b": "unterallgaeu"
+  },
+  {
+   "a": "bodensee",
+   "b": "hegau"
+  },
+  {
+   "a": "bodensee",
+   "b": "ulm",
+   "note": "Oberschwäbisches Ried über Wurzach und Baltringen"
+  },
+  {
+   "a": "bodensee",
+   "b": "ostschweiz",
+   "note": "Über den Bodensee"
+  },
+  {
+   "a": "allgaeu",
+   "b": "unterallgaeu"
+  },
+  {
+   "a": "allgaeu",
+   "b": "augsburg",
+   "note": "Lechtal"
+  },
+  {
+   "a": "allgaeu",
+   "b": "oberbayern"
+  },
+  {
+   "a": "allgaeu",
+   "b": "nordtirol",
+   "note": "Fernpass und Lechtal"
+  },
+  {
+   "a": "allgaeu",
+   "b": "ostschweiz",
+   "note": "Alpenrhein und Vorarlberg"
+  },
+  {
+   "a": "unterallgaeu",
+   "b": "ulm",
+   "note": "Illertal"
+  },
+  {
+   "a": "unterallgaeu",
+   "b": "augsburg"
+  },
+  {
+   "a": "hegau",
+   "b": "ulm",
+   "note": "Obere Donau"
+  },
+  {
+   "a": "hegau",
+   "b": "schwarzwald"
+  },
+  {
+   "a": "hegau",
+   "b": "breisgau",
+   "note": "Höllental"
+  },
+  {
+   "a": "hegau",
+   "b": "wuerttemberg",
+   "note": "Oberer Neckar"
+  },
+  {
+   "a": "hegau",
+   "b": "ostschweiz"
+  },
+  {
+   "a": "ulm",
+   "b": "augsburg",
+   "note": "Donau über Leipheim und Günzburg"
+  },
+  {
+   "a": "ulm",
+   "b": "wuerttemberg",
+   "note": "Albsteig"
+  },
+  {
+   "a": "ulm",
+   "b": "unterland",
+   "note": "Remstal"
+  },
+  {
+   "a": "ulm",
+   "b": "ansbach",
+   "note": "Nördlinger Ries"
+  },
+  {
+   "a": "augsburg",
+   "b": "ansbach",
+   "note": "Donauwörth und Ries"
+  },
+  {
+   "a": "augsburg",
+   "b": "nuernberg",
+   "note": "über Eichstätt"
+  },
+  {
+   "a": "augsburg",
+   "b": "oberbayern",
+   "note": "Lechübergang"
+  },
+  {
+   "a": "augsburg",
+   "b": "niederbayern",
+   "note": "Donautal über Ingolstadt"
+  },
+  {
+   "a": "schwarzwald",
+   "b": "breisgau"
+  },
+  {
+   "a": "schwarzwald",
+   "b": "sundgau",
+   "note": "Hochrhein bei Basel und Rheinfelden"
+  },
+  {
+   "a": "schwarzwald",
+   "b": "westschweiz"
+  },
+  {
+   "a": "schwarzwald",
+   "b": "ostschweiz",
+   "note": "Hochrhein bei Schaffhausen und Waldshut"
+  },
+  {
+   "a": "breisgau",
+   "b": "sundgau",
+   "note": "Rheinübergang bei Breisach"
+  },
+  {
+   "a": "breisgau",
+   "b": "strassburg"
+  },
+  {
+   "a": "sundgau",
+   "b": "unterelsass"
+  },
+  {
+   "a": "sundgau",
+   "b": "westschweiz"
+  },
+  {
+   "a": "unterelsass",
+   "b": "strassburg",
+   "note": "Rheinübergang bei Straßburg"
+  },
+  {
+   "a": "unterelsass",
+   "b": "lothringen",
+   "note": "Zaberner Steige"
+  },
+  {
+   "a": "unterelsass",
+   "b": "baden_speyer",
+   "note": "Rheinübergang"
+  },
+  {
+   "a": "unterelsass",
+   "b": "kurpfalz",
+   "note": "Weißenburger Senke"
+  },
+  {
+   "a": "strassburg",
+   "b": "wuerttemberg",
+   "note": "Kniebispass"
+  },
+  {
+   "a": "strassburg",
+   "b": "baden_speyer"
+  },
+  {
+   "a": "lothringen",
+   "b": "kurpfalz"
+  },
+  {
+   "a": "lothringen",
+   "b": "mittelrhein",
+   "note": "Saar und Mosel"
+  },
+  {
+   "a": "wuerttemberg",
+   "b": "unterland",
+   "note": "Mittlerer Neckar"
+  },
+  {
+   "a": "wuerttemberg",
+   "b": "baden_speyer"
+  },
+  {
+   "a": "unterland",
+   "b": "baden_speyer",
+   "note": "Kraichgau"
+  },
+  {
+   "a": "unterland",
+   "b": "odenwald",
+   "note": "Weinsberger Tal und Heilbronn"
+  },
+  {
+   "a": "unterland",
+   "b": "taubertal",
+   "note": "Hohenlohe"
+  },
+  {
+   "a": "baden_speyer",
+   "b": "kurpfalz"
+  },
+  {
+   "a": "baden_speyer",
+   "b": "odenwald",
+   "note": "Kraichgau"
+  },
+  {
+   "a": "kurpfalz",
+   "b": "mittelrhein",
+   "note": "Rheinhessen über Worms und Pfeddersheim"
+  },
+  {
+   "a": "kurpfalz",
+   "b": "odenwald",
+   "note": "Neckartal bei Heidelberg"
+  },
+  {
+   "a": "mittelrhein",
+   "b": "odenwald",
+   "note": "Untermain über Mainz und Aschaffenburg"
+  },
+  {
+   "a": "mittelrhein",
+   "b": "hessen",
+   "note": "Lahntal und Wetterau"
+  },
+  {
+   "a": "odenwald",
+   "b": "taubertal"
+  },
+  {
+   "a": "odenwald",
+   "b": "wuerzburg"
+  },
+  {
+   "a": "odenwald",
+   "b": "fulda",
+   "note": "Spessart und Kinzigtal"
+  },
+  {
+   "a": "taubertal",
+   "b": "wuerzburg",
+   "note": "über Ochsenfurt"
+  },
+  {
+   "a": "taubertal",
+   "b": "ansbach"
+  },
+  {
+   "a": "wuerzburg",
+   "b": "bildhausen"
+  },
+  {
+   "a": "wuerzburg",
+   "b": "bamberg",
+   "note": "Maintal"
+  },
+  {
+   "a": "wuerzburg",
+   "b": "ansbach"
+  },
+  {
+   "a": "wuerzburg",
+   "b": "fulda"
+  },
+  {
+   "a": "bildhausen",
+   "b": "bamberg"
+  },
+  {
+   "a": "bildhausen",
+   "b": "fulda",
+   "note": "Rhönpässe"
+  },
+  {
+   "a": "bildhausen",
+   "b": "westthueringen",
+   "note": "über Meiningen und Coburg"
+  },
+  {
+   "a": "bamberg",
+   "b": "ansbach"
+  },
+  {
+   "a": "bamberg",
+   "b": "nuernberg",
+   "note": "Regnitztal"
+  },
+  {
+   "a": "bamberg",
+   "b": "westthueringen",
+   "note": "Thüringer Wald und Frankenwald"
+  },
+  {
+   "a": "bamberg",
+   "b": "meissen",
+   "note": "Vogtland über Hof"
+  },
+  {
+   "a": "bamberg",
+   "b": "oberpfalz"
+  },
+  {
+   "a": "ansbach",
+   "b": "nuernberg"
+  },
+  {
+   "a": "nuernberg",
+   "b": "oberpfalz"
+  },
+  {
+   "a": "hessen",
+   "b": "fulda",
+   "note": "über Hersfeld"
+  },
+  {
+   "a": "hessen",
+   "b": "muehlhausen",
+   "note": "Werratal bei Eschwege"
+  },
+  {
+   "a": "fulda",
+   "b": "muehlhausen",
+   "note": "Werratal über Vacha"
+  },
+  {
+   "a": "fulda",
+   "b": "westthueringen",
+   "note": "über Eisenach"
+  },
+  {
+   "a": "muehlhausen",
+   "b": "westthueringen",
+   "note": "über Langensalza und Erfurt"
+  },
+  {
+   "a": "muehlhausen",
+   "b": "kyffhaeuser"
+  },
+  {
+   "a": "westthueringen",
+   "b": "kyffhaeuser",
+   "note": "Unstruttal"
+  },
+  {
+   "a": "westthueringen",
+   "b": "meissen",
+   "note": "Saaletal"
+  },
+  {
+   "a": "kyffhaeuser",
+   "b": "kursachsen",
+   "note": "Saaleübergang bei Halle"
+  },
+  {
+   "a": "kyffhaeuser",
+   "b": "meissen",
+   "note": "über Leipzig"
+  },
+  {
+   "a": "kursachsen",
+   "b": "meissen",
+   "note": "Elbtal"
+  },
+  {
+   "a": "meissen",
+   "b": "oberpfalz"
+  },
+  {
+   "a": "meissen",
+   "b": "boehmen",
+   "note": "Elbtal und Erzgebirgspässe"
+  },
+  {
+   "a": "oberbayern",
+   "b": "niederbayern",
+   "note": "Isartal"
+  },
+  {
+   "a": "oberbayern",
+   "b": "nordtirol",
+   "note": "Inntal und Scharnitzpass"
+  },
+  {
+   "a": "oberbayern",
+   "b": "salzburg",
+   "note": "Chiemgau"
+  },
+  {
+   "a": "niederbayern",
+   "b": "oberpfalz",
+   "note": "Donau bei Regensburg"
+  },
+  {
+   "a": "niederbayern",
+   "b": "salzburg",
+   "note": "Inn und Salzach"
+  },
+  {
+   "a": "oberpfalz",
+   "b": "boehmen",
+   "note": "Egerland und Pilsener Straße"
+  },
+  {
+   "a": "nordtirol",
+   "b": "suedtirol",
+   "note": "Brennerpass"
+  },
+  {
+   "a": "nordtirol",
+   "b": "salzburg",
+   "note": "Unterinntal und Pinzgau"
+  },
+  {
+   "a": "nordtirol",
+   "b": "ostschweiz",
+   "note": "Arlberg und Engadin"
+  },
+  {
+   "a": "suedtirol",
+   "b": "salzburg",
+   "note": "Pustertal und Tauernpässe"
+  },
+  {
+   "a": "suedtirol",
+   "b": "ostschweiz",
+   "note": "Münstertal und Vinschgau"
+  },
+  {
+   "a": "westschweiz",
+   "b": "ostschweiz"
+  }
+ ],
+ "closed": [
+  {
+   "a": "hegau",
+   "b": "strassburg"
+  },
+  {
+   "a": "breisgau",
+   "b": "unterelsass"
+  },
+  {
+   "a": "sundgau",
+   "b": "lothringen",
+   "note": "Hochvogesen"
+  },
+  {
+   "a": "unterland",
+   "b": "ansbach"
+  },
+  {
+   "a": "odenwald",
+   "b": "hessen"
+  },
+  {
+   "a": "nuernberg",
+   "b": "niederbayern"
+  },
+  {
+   "a": "niederbayern",
+   "b": "boehmen",
+   "note": "Böhmerwald"
+  }
+ ],
+ "features": [
+  {
+   "type": "city",
+   "lon": 10.18,
+   "lat": 47.98,
+   "id": "memmingen"
+  },
+  {
+   "type": "city",
+   "lon": 9.99,
+   "lat": 48.4,
+   "id": "ulm"
+  },
+  {
+   "type": "city",
+   "lon": 10.9,
+   "lat": 48.37,
+   "id": "augsburg"
+  },
+  {
+   "type": "city",
+   "lon": 8.21,
+   "lat": 47.62,
+   "id": "waldshut"
+  },
+  {
+   "type": "city",
+   "lon": 7.85,
+   "lat": 47.99,
+   "id": "freiburg"
+  },
+  {
+   "type": "city",
+   "lon": 7.35,
+   "lat": 47.87,
+   "id": "ensisheim"
+  },
+  {
+   "type": "city",
+   "lon": 7.75,
+   "lat": 48.58,
+   "id": "strassburg"
+  },
+  {
+   "type": "city",
+   "lon": 9.18,
+   "lat": 48.78,
+   "id": "stuttgart"
+  },
+  {
+   "type": "city",
+   "lon": 8.69,
+   "lat": 49.41,
+   "id": "heidelberg"
+  },
+  {
+   "type": "city",
+   "lon": 10.18,
+   "lat": 49.38,
+   "id": "rothenburg"
+  },
+  {
+   "type": "fort",
+   "lon": 9.92,
+   "lat": 49.79,
+   "id": "festung-marienberg"
+  },
+  {
+   "type": "city",
+   "lon": 10.89,
+   "lat": 49.89,
+   "id": "bamberg"
+  },
+  {
+   "type": "city",
+   "lon": 11.08,
+   "lat": 49.45,
+   "id": "nuernberg"
+  },
+  {
+   "type": "city",
+   "lon": 9.68,
+   "lat": 50.55,
+   "id": "fulda"
+  },
+  {
+   "type": "city",
+   "lon": 10.45,
+   "lat": 51.21,
+   "id": "muehlhausen"
+  },
+  {
+   "type": "city",
+   "lon": 11.03,
+   "lat": 50.98,
+   "id": "erfurt"
+  },
+  {
+   "type": "city",
+   "lon": 12.65,
+   "lat": 51.87,
+   "id": "wittenberg"
+  },
+  {
+   "type": "city",
+   "lon": 12.37,
+   "lat": 51.34,
+   "id": "leipzig"
+  },
+  {
+   "type": "city",
+   "lon": 11.58,
+   "lat": 48.14,
+   "id": "muenchen"
+  },
+  {
+   "type": "city",
+   "lon": 11.39,
+   "lat": 47.27,
+   "id": "innsbruck"
+  },
+  {
+   "type": "city",
+   "lon": 11.66,
+   "lat": 46.72,
+   "id": "brixen"
+  },
+  {
+   "type": "fort",
+   "lon": 13.05,
+   "lat": 47.79,
+   "id": "festung-hohensalzburg"
+  },
+  {
+   "type": "city",
+   "lon": 8.54,
+   "lat": 47.37,
+   "id": "zuerich"
+  },
+  {
+   "type": "city",
+   "lon": 7.59,
+   "lat": 47.56,
+   "id": "basel"
+  },
+  {
+   "type": "battle",
+   "lon": 10.22,
+   "lat": 48.45,
+   "id": "leipheim-1525"
+  },
+  {
+   "type": "battle",
+   "lon": 9.29,
+   "lat": 49.15,
+   "id": "weinsberg-1525"
+  },
+  {
+   "type": "battle",
+   "lon": 9.01,
+   "lat": 48.68,
+   "id": "boeblingen-1525"
+  },
+  {
+   "type": "battle",
+   "lon": 11.1,
+   "lat": 51.36,
+   "id": "frankenhausen-1525"
+  },
+  {
+   "type": "battle",
+   "lon": 7.36,
+   "lat": 48.74,
+   "id": "zabern-1525"
+  },
+  {
+   "type": "battle",
+   "lon": 7.42,
+   "lat": 48.29,
+   "id": "scherwiller-1525"
+  },
+  {
+   "type": "battle",
+   "lon": 9.73,
+   "lat": 49.55,
+   "id": "koenigshofen-1525"
+  },
+  {
+   "type": "battle",
+   "lon": 8.27,
+   "lat": 49.64,
+   "id": "pfeddersheim-1525"
+  },
+  {
+   "type": "battle",
+   "lon": 13.69,
+   "lat": 47.39,
+   "id": "schladming-1525"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     9.55,
+     47.2
+    ],
+    [
+     9.5,
+     47.5
+    ],
+    [
+     8.63,
+     47.68
+    ],
+    [
+     7.6,
+     47.56
+    ],
+    [
+     7.78,
+     48.57
+    ],
+    [
+     8.35,
+     49.0
+    ],
+    [
+     8.45,
+     49.5
+    ],
+    [
+     8.25,
+     50.0
+    ],
+    [
+     7.6,
+     50.35
+    ],
+    [
+     7.1,
+     50.74
+    ]
+   ],
+   "id": "rhein"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     8.5,
+     47.95
+    ],
+    [
+     9.99,
+     48.4
+    ],
+    [
+     10.78,
+     48.72
+    ],
+    [
+     11.43,
+     48.76
+    ],
+    [
+     12.1,
+     49.02
+    ],
+    [
+     12.58,
+     48.88
+    ],
+    [
+     13.46,
+     48.57
+    ]
+   ],
+   "id": "donau"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     11.35,
+     50.08
+    ],
+    [
+     10.89,
+     49.9
+    ],
+    [
+     10.22,
+     49.85
+    ],
+    [
+     9.93,
+     49.79
+    ],
+    [
+     9.6,
+     49.77
+    ],
+    [
+     9.15,
+     49.97
+    ],
+    [
+     8.68,
+     50.11
+    ],
+    [
+     8.3,
+     50.0
+    ]
+   ],
+   "id": "main"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     8.6,
+     48.16
+    ],
+    [
+     9.05,
+     48.52
+    ],
+    [
+     9.22,
+     48.78
+    ],
+    [
+     9.22,
+     49.14
+    ],
+    [
+     9.12,
+     49.35
+    ],
+    [
+     8.69,
+     49.41
+    ],
+    [
+     8.47,
+     49.51
+    ]
+   ],
+   "id": "neckar"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     10.7,
+     47.57
+    ],
+    [
+     10.87,
+     47.92
+    ],
+    [
+     10.9,
+     48.37
+    ],
+    [
+     10.78,
+     48.72
+    ]
+   ],
+   "id": "lech"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     10.45,
+     46.92
+    ],
+    [
+     11.39,
+     47.27
+    ],
+    [
+     12.17,
+     47.58
+    ],
+    [
+     12.13,
+     47.85
+    ],
+    [
+     13.05,
+     48.26
+    ],
+    [
+     13.46,
+     48.57
+    ]
+   ],
+   "id": "inn"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     10.75,
+     50.45
+    ],
+    [
+     10.42,
+     50.56
+    ],
+    [
+     10.02,
+     50.83
+    ],
+    [
+     10.2,
+     51.05
+    ],
+    [
+     9.86,
+     51.27
+    ],
+    [
+     9.65,
+     51.42
+    ]
+   ],
+   "id": "werra"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     14.22,
+     50.78
+    ],
+    [
+     13.74,
+     51.05
+    ],
+    [
+     13.47,
+     51.16
+    ],
+    [
+     13.0,
+     51.56
+    ],
+    [
+     12.65,
+     51.87
+    ]
+   ],
+   "id": "elbe"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     7.2,
+     46.5
+    ],
+    [
+     8.6,
+     46.75
+    ],
+    [
+     9.85,
+     46.95
+    ],
+    [
+     10.9,
+     47.05
+    ],
+    [
+     11.5,
+     47.0
+    ],
+    [
+     12.6,
+     47.12
+    ],
+    [
+     13.8,
+     47.25
+    ]
+   ],
+   "id": "alpen"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     6.95,
+     47.82
+    ],
+    [
+     7.05,
+     48.2
+    ],
+    [
+     7.22,
+     48.55
+    ],
+    [
+     7.35,
+     48.9
+    ]
+   ],
+   "id": "vogesen"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     8.05,
+     47.78
+    ],
+    [
+     8.15,
+     48.1
+    ],
+    [
+     8.25,
+     48.45
+    ],
+    [
+     8.38,
+     48.72
+    ]
+   ],
+   "id": "schwarzwald"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     10.32,
+     50.92
+    ],
+    [
+     10.65,
+     50.72
+    ],
+    [
+     11.05,
+     50.52
+    ],
+    [
+     11.45,
+     50.38
+    ]
+   ],
+   "id": "thueringer-wald"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     12.65,
+     49.45
+    ],
+    [
+     13.1,
+     49.12
+    ],
+    [
+     13.55,
+     48.85
+    ],
+    [
+     13.95,
+     48.65
+    ]
+   ],
+   "id": "boehmerwald"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     12.35,
+     50.35
+    ],
+    [
+     12.95,
+     50.52
+    ],
+    [
+     13.65,
+     50.75
+    ]
+   ],
+   "id": "erzgebirge"
+  }
+ ]
+}

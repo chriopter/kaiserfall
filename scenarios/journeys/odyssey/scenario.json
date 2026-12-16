@@ -1,0 +1,195 @@
+{
+ "id": "odyssey",
+ "kind": "journeys",
+ "legacyId": "odyssee",
+ "edition": 3,
+ "pieces": "own",
+ "music": "welt",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "cover": {
+  "image": "polyphem.webp",
+  "focus": "42% 50%"
+ },
+ "start": "dealt",
+ "powers": [],
+ "groups": [
+  {
+   "id": "aegaeis",
+   "bonus": 4,
+   "colour": "#c9a227"
+  },
+  {
+   "id": "malea_kreta",
+   "bonus": 4,
+   "colour": "#c2553f"
+  },
+  {
+   "id": "libyen",
+   "bonus": 3,
+   "colour": "#4f7fd1"
+  },
+  {
+   "id": "kyklopen_aiolia",
+   "bonus": 2,
+   "colour": "#b9773a"
+  },
+  {
+   "id": "tyrrhenien",
+   "bonus": 4,
+   "colour": "#5fa35a"
+  },
+  {
+   "id": "thrinakia_ogygia",
+   "bonus": 3,
+   "colour": "#9a5fb5"
+  },
+  {
+   "id": "heimkehr",
+   "bonus": 5,
+   "colour": "#3fa7a0"
+  }
+ ],
+ "territories": [
+  {
+   "id": "troja",
+   "group": "aegaeis"
+  },
+  {
+   "id": "ismaros",
+   "group": "aegaeis"
+  },
+  {
+   "id": "lemnos",
+   "group": "aegaeis"
+  },
+  {
+   "id": "lesbos",
+   "group": "aegaeis"
+  },
+  {
+   "id": "chios",
+   "group": "aegaeis"
+  },
+  {
+   "id": "delos",
+   "group": "aegaeis"
+  },
+  {
+   "id": "sunion",
+   "group": "malea_kreta"
+  },
+  {
+   "id": "malea",
+   "group": "malea_kreta"
+  },
+  {
+   "id": "sparta",
+   "group": "malea_kreta"
+  },
+  {
+   "id": "kydonia",
+   "group": "malea_kreta"
+  },
+  {
+   "id": "knossos",
+   "group": "malea_kreta"
+  },
+  {
+   "id": "meninx",
+   "group": "libyen"
+  },
+  {
+   "id": "kinyps",
+   "group": "libyen"
+  },
+  {
+   "id": "euesperides",
+   "group": "libyen"
+  },
+  {
+   "id": "kyrene",
+   "group": "libyen"
+  },
+  {
+   "id": "eryx",
+   "group": "kyklopen_aiolia"
+  },
+  {
+   "id": "aetna",
+   "group": "kyklopen_aiolia"
+  },
+  {
+   "id": "lipara",
+   "group": "kyklopen_aiolia"
+  },
+  {
+   "id": "circeii",
+   "group": "tyrrhenien"
+  },
+  {
+   "id": "avernus",
+   "group": "tyrrhenien"
+  },
+  {
+   "id": "leukosia",
+   "group": "tyrrhenien"
+  },
+  {
+   "id": "temesa",
+   "group": "tyrrhenien"
+  },
+  {
+   "id": "skyllaion",
+   "group": "tyrrhenien"
+  },
+  {
+   "id": "ortygia",
+   "group": "thrinakia_ogygia"
+  },
+  {
+   "id": "gaudos",
+   "group": "thrinakia_ogygia"
+  },
+  {
+   "id": "kerkyra",
+   "group": "thrinakia_ogygia"
+  },
+  {
+   "id": "metapontion",
+   "group": "thrinakia_ogygia"
+  },
+  {
+   "id": "dodona",
+   "group": "heimkehr"
+  },
+  {
+   "id": "iolkos",
+   "group": "heimkehr"
+  },
+  {
+   "id": "parnassos",
+   "group": "heimkehr"
+  },
+  {
+   "id": "pheai",
+   "group": "heimkehr"
+  },
+  {
+   "id": "pylos",
+   "group": "heimkehr"
+  },
+  {
+   "id": "ithaka",
+   "group": "heimkehr"
+  }
+ ]
+}

@@ -1,0 +1,1218 @@
+{
+ "window": {
+  "west": -11.0,
+  "east": 123.5,
+  "south": -11.8,
+  "north": 57.5
+ },
+ "options": {
+  "landCells": 1850,
+  "reachKm": 920,
+  "mountainCost": 2.0,
+  "riverCost": 0.5
+ },
+ "design_notes": [
+  "Kein Kriegsszenario: 'sides' ist leer, keine Region hat Besitzer oder Startstärke; die 42 Stationen werden zu Spielbeginn zufällig verteilt (2 bis 6 Spieler).",
+  "Die acht Gruppen entsprechen den acht Etappen der Reise in zeitlicher Reihenfolge (1325 bis 1354). Gruppe 8 ('andalusien_mali') trägt 'split: true', weil Ibn Battuta nach seiner Heimkehr nach Tanger erst über die Straße von Gibraltar nach Granada zog (1350) und danach südlich über den Atlas in die Sahara und nach Mali aufbrach (1351–1354).",
+  "Alle Grenzen stehen vollständig in 'borders': zuerst der Reiseweg selbst in seiner zeitlichen Folge, danach reale Handels-, Pilger- und Seewege des 14. Jahrhunderts, sodass ein zweifach zusammenhängendes Netz ohne Sackgassen und ohne sich kreuzende Seelinien entsteht.",
+  "Eng benachbarte Orte wurden zugunsten der bedeutenderen Station zusammengefasst, damit auf 1400 px Breite alle Regionen gut getrennt und ähnlich groß bleiben: Fès, Ceuta und Gibraltar bei Tanger; Tlemcen und Bidschaja zwischen Tanger, Buda und Tunis; Alexandria und Aidhab bei Kairo; Jerusalem bei Damaskus; Medina bei Mekka; Schiras bei Bagdad und Hormus; Mombasa bei Kilwa; Sinop bei Konya; Buchara bei Samarkand; Multan bei Kabul und Delhi; Madurai bei Calicut und Sri Pada; Chittagong und Sylhet bei Sonargaon; Walata zwischen Taghaza und Niani; Gao zwischen Timbuktu und Takedda.",
+  "Nicht aufgenommen wurden das in der Forschung nicht lokalisierbare Meerland 'Tawalisi' sowie das 'Land der Finsternis' im hohen Norden, von dem Ibn Battuta nach eigener Aussage nur hörte (siehe dossier.md)."
+ ],
+ "regions": [
+  {
+   "id": "tanger",
+   "lon": -5.81,
+   "lat": 35.78,
+   "note": "Von seiner Heimatstadt Tanger brach der einundzwanzigjährige Ibn Battuta im Juni 1325 zur Pilgerfahrt auf und kehrte 1349 an das Grab seiner an der Pest verstorbenen Mutter zurück."
+  },
+  {
+   "id": "tunis",
+   "lon": 10.18,
+   "lat": 36.8,
+   "note": "In der Hauptstadt der Hafsiden studierte Ibn Battuta zwei Monate bei Rechtsgelehrten und zog als ernannter Richter der Pilgerkarawane weiter nach Osten."
+  },
+  {
+   "id": "barqa",
+   "lon": 20.89,
+   "lat": 32.49,
+   "note": "Durch die Kyrenaika um Barqa zog Ibn Battutas Karawane im Frühjahr 1326 entlang der nordafrikanischen Küste nach Ägypten."
+  },
+  {
+   "id": "kairo",
+   "lon": 31.24,
+   "lat": 30.05,
+   "note": "In der Metropole des Mamlukenreiches bewunderte er 1326 Schulen und Krankenhäuser, scheiterte am Aufstand bei Aidhab am Roten Meer und erlebte 1348 das Massensterben der Pest."
+  },
+  {
+   "id": "damaskus",
+   "lon": 36.3,
+   "lat": 33.51,
+   "note": "In Damaskus hörte Ibn Battuta 1326 Rechtsvorlesungen an der Umayyaden-Moschee und wurde im Juli 1348 Zeuge gemeinsamer Bittprozessionen von Muslimen, Christen und Juden gegen den Schwarzen Tod."
+  },
+  {
+   "id": "mekka",
+   "lon": 39.83,
+   "lat": 21.42,
+   "note": "In Mekka vollzog Ibn Battuta im Herbst 1326 seine erste Pilgerfahrt, lebte dort später jahrelang als Gelehrter und kehrte bis 1348 mehrfach zum Haddsch zurück."
+  },
+  {
+   "id": "bagdad",
+   "lon": 44.4,
+   "lat": 33.33,
+   "note": "Siebzig Jahre nach der mongolischen Eroberung von 1258 fand Ibn Battuta 1327 weite Teile Bagdads noch zerstört vor und schloss sich dem wandernden Hofzug des Ilchans Abu Sa'id an."
+  },
+  {
+   "id": "taebris",
+   "lon": 46.29,
+   "lat": 38.08,
+   "note": "Auf den großen Basaren der ilkhanidischen Handelsmetropole Täbris sah Ibn Battuta 1327 Edelstein- und Seidenhändler aus dem gesamten eurasischen Raum."
+  },
+  {
+   "id": "aden",
+   "lon": 45.03,
+   "lat": 12.78,
+   "note": "Im rasulidischen Hafen Aden am Ausgang des Roten Meeres trafen sich die Handelsschiffe aus Indien und Ägypten, bevor Ibn Battuta nach Ostafrika übersetzte."
+  },
+  {
+   "id": "mogadischu",
+   "lon": 45.34,
+   "lat": 2.04,
+   "note": "Im wohlhabenden Hafenstaat Mogadischu wurde Ibn Battuta als Rechtsgelehrter im Gästehaus der Religionsschüler untergebracht, aus der Palastküche des Sultans bewirtet und beschrieb die Ausfuhr feiner Gewebe nach Ägypten."
+  },
+  {
+   "id": "kilwa",
+   "lon": 39.48,
+   "lat": -8.96,
+   "note": "Auf der Inselstadt Kilwa erreichte Ibn Battuta den südlichsten Punkt seiner Reisen und berichtete vom Goldhandel aus Sofala sowie von Beute- und Sklavenzügen Sultan al-Hasans auf dem Festland."
+  },
+  {
+   "id": "zafar",
+   "lon": 54.15,
+   "lat": 17.02,
+   "note": "Im südarabischen Hafen Zafar in Dhofar landete Ibn Battuta nach der Monsunfahrt von Ostafrika und erneut 1347 aus Indien zwischen Weihrauchgärten und Pferdeausfuhr."
+  },
+  {
+   "id": "hormus",
+   "lon": 56.35,
+   "lat": 27.12,
+   "note": "Die Inselstadt Neu-Hormus beherrschte als wasserloser, aber schwerreicher Umschlagplatz für Perlen, Pferde und Gewürze die Einfahrt in den Persischen Golf."
+  },
+  {
+   "id": "al_ahsa",
+   "lon": 49.59,
+   "lat": 25.38,
+   "note": "Über die Perlenfischereien von Bahrain und die Datteloase Al-Ahsa zog Ibn Battuta durch Innerarabien zurück nach Mekka."
+  },
+  {
+   "id": "konya",
+   "lon": 32.48,
+   "lat": 37.87,
+   "note": "In Konya und den Fürstentümern Anatoliens wurde Ibn Battuta von städtischen Akhi-Bruderschaften beherbergt und besuchte das Mausoleum des Mystikers Rumi."
+  },
+  {
+   "id": "kaffa",
+   "lon": 35.38,
+   "lat": 45.03,
+   "note": "Nach stürmischer Überfahrt über das Schwarze Meer betrat Ibn Battuta im genuesischen Hafen Kaffa auf der Krim das Reich der Goldenen Horde."
+  },
+  {
+   "id": "sarai",
+   "lon": 45.73,
+   "lat": 48.72,
+   "note": "Nach dem Besuch in Özbeg Khans Zeltlager im Nordkaukasus erreichte Ibn Battuta im Winter 1332/1333 die Wolga-Hauptstadt Sarai (Sarai Berke), deren Gleichsetzung mit Alt- oder Neu-Sarai in der Forschung diskutiert wird."
+  },
+  {
+   "id": "bulghar",
+   "lon": 49.06,
+   "lat": 54.98,
+   "note": "Ibn Battuta behauptet einen Abstecher wolgaaufwärts nach Bulghar mit Berichten über den Pelzhandel im hohen Norden, den die moderne Forschung überwiegend als zeitlich unmöglich ansieht."
+  },
+  {
+   "id": "konstantinopel",
+   "lon": 28.98,
+   "lat": 41.01,
+   "note": "Nach eigenem Bericht reiste Ibn Battuta im Gefolge der Kaisertochter Bayalun nach Konstantinopel, wurde von Kaiser Andronikos III. empfangen und sah die Hagia Sophia von außen; Einzelheiten und Chronologie sind in der Forschung umstritten."
+  },
+  {
+   "id": "urgentsch",
+   "lon": 59.15,
+   "lat": 42.31,
+   "note": "Nach dreißig Tagen Wüstenmarsch ab Saraitschik über das Ustjurt-Plateau erreichte Ibn Battuta 1333 die dicht bevölkerte Handelsstadt Urgentsch in Choresmien."
+  },
+  {
+   "id": "samarkand",
+   "lon": 66.96,
+   "lat": 39.65,
+   "note": "Auf dem Weg über Buchara und Samarkand verweilte Ibn Battuta fast zwei Monate im Lager des Tschagatai-Herrschers Tarmaschirin, während die Städte noch Spuren der Mongolenstürme trugen."
+  },
+  {
+   "id": "nischapur",
+   "lon": 58.79,
+   "lat": 36.21,
+   "note": "Auf seinem Zug durch Chorasan besuchte Ibn Battuta 1333 die Gelehrtenstadt Nischapur und zog über Herat weiter in das afghanische Gebirge."
+  },
+  {
+   "id": "kabul",
+   "lon": 69.17,
+   "lat": 34.53,
+   "note": "Mit seiner Karawane überquerte Ibn Battuta die verschneiten Pässe des Hindukusch bei Kabul und erreichte im September 1333 den Indus."
+  },
+  {
+   "id": "delhi",
+   "lon": 77.21,
+   "lat": 28.61,
+   "note": "Mehrere Jahre diente Ibn Battuta in Delhi als Richter unter Sultan Muhammad bin Tughluq, dessen verschwenderische Gaben ebenso wie Folter, Hinrichtungen und Sklavenschenkungen er beschreibt."
+  },
+  {
+   "id": "cambay",
+   "lon": 72.62,
+   "lat": 22.3,
+   "note": "Als Leiter einer Gesandtschaft nach China entkam Ibn Battuta 1341 oder 1342 unterwegs einem Überfall Aufständischer und erreichte über den Dekkan die reiche Hafenstadt Cambay in Gujarat."
+  },
+  {
+   "id": "calicut",
+   "lon": 75.78,
+   "lat": 11.25,
+   "note": "Vor dem Pfefferhafen Calicut zerschellte im Sturm die Hauptdschunke der Gesandtschaft samt den Geschenken und den vom Sultan entsandten Versklavten, während das Begleitschiff mit Ibn Battutas eigener Habe auf See abgetrieben wurde."
+  },
+  {
+   "id": "male",
+   "lon": 73.51,
+   "lat": 4.18,
+   "note": "Auf den Malediven amtierte Ibn Battuta auf der Hauptinsel Malé als Oberrichter, heiratete in die Herrscherfamilie ein und verließ das Inselreich nach politischen Spannungen."
+  },
+  {
+   "id": "sri_pada",
+   "lon": 80.5,
+   "lat": 6.81,
+   "note": "Auf Ceylon bestieg Ibn Battuta 1344 den von Buddhisten, Hindus und Muslimen verehrten Pilgerberg Sri Pada, ehe er im südindischen Madurai Zeuge grausamer Pfählungen gefangener Hindus wurde."
+  },
+  {
+   "id": "sonargaon",
+   "lon": 90.6,
+   "lat": 23.65,
+   "note": "Im fruchtbaren Bengalen besuchte Ibn Battuta den Sufi-Scheich Schah Dschalal in Sylhet – den die Rihla mit dem älteren Dschalal ad-Din at-Tabrizi verwechselt – und schiffte sich in Sonargaon nach Südostasien ein."
+  },
+  {
+   "id": "samudra",
+   "lon": 97.1,
+   "lat": 5.1,
+   "note": "Im muslimischen Sultanat Samudra-Pasai im Norden Sumatras empfing Sultan al-Malik az-Zahir den Reisenden und rüstete ihn für die Weiterfahrt nach China aus."
+  },
+  {
+   "id": "qaqula",
+   "lon": 99.5,
+   "lat": 8.6,
+   "note": "An der Straße von Malakka beschreibt Ibn Battuta die ummauerte Hafenstadt Qaqula in Mul Dschawa mit ihren Zoll-Dschunken und ihrem Handel mit Aloeholz, deren genaue Lage umstritten ist."
+  },
+  {
+   "id": "quanzhou",
+   "lon": 118.59,
+   "lat": 24.91,
+   "note": "Im südchinesischen Welthafen Quanzhou (arabisch Zaytun) beschreibt Ibn Battuta ein eigenes muslimisches Kaufmannsviertel unter der Yuan-Dynastie; während viele Forscher die Landung für plausibel halten, bezweifeln Skeptiker seinen China-Aufenthalt insgesamt."
+  },
+  {
+   "id": "guangzhou",
+   "lon": 113.26,
+   "lat": 23.13,
+   "note": "Ibn Battuta berichtet von einer Flussfahrt nach Guangzhou mit großen Porzellanbrennereien und Märkten, wobei Ausmaß und Autopsie seiner Inlandsreisen in China umstritten sind."
+  },
+  {
+   "id": "hangzhou",
+   "lon": 120.16,
+   "lat": 30.27,
+   "note": "Hangzhou mit seinen sechs ummauerten Stadtteilen schildert die Rihla als größte Stadt der bekannten Welt, deren Beschreibung viele Historiker auf Berichte anderer Reisender zurückführen."
+  },
+  {
+   "id": "khanbaliq",
+   "lon": 116.39,
+   "lat": 39.91,
+   "note": "Den behaupteten Vorstoß über den Kaiserkanal bis in die Yuan-Hauptstadt Khanbaliq samt einem erdichteten Herrscherbegräbnis hält die Forschung überwiegend für nicht selbst erlebt."
+  },
+  {
+   "id": "granada",
+   "lon": -3.6,
+   "lat": 37.18,
+   "note": "Nachdem der Pesttod König Alfons' XI. die Belagerung Gibraltars beendet hatte, besuchte Ibn Battuta 1350 das nasridische Granada und begegnete dort dem jungen Gelehrten Ibn Dschuzaiy, der später seine Rihla niederschrieb."
+  },
+  {
+   "id": "sidschilmasa",
+   "lon": -4.28,
+   "lat": 31.28,
+   "note": "In der Oasenstadt Sidschilmasa am Südrand des Atlas kaufte Ibn Battuta im Herbst 1351 Kamele für die Durchquerung der Sahara und kehrte Ende 1353 dorthin zurück."
+  },
+  {
+   "id": "taghaza",
+   "lon": -5.0,
+   "lat": 23.6,
+   "note": "Mitten in der Wüste bei Taghaza gruben versklavte Arbeiter unter schwersten Bedingungen Steinsalzplatten, aus denen dort sogar Häuser und die Moschee errichtet waren."
+  },
+  {
+   "id": "niani",
+   "lon": -8.38,
+   "lat": 11.38,
+   "note": "Acht Monate verbrachte Ibn Battuta 1352 bis 1353 am Hof Mansa Sulaymans von Mali, dessen genaue Lage bei Niani am oberen Niger in der neueren Forschung bestritten wird."
+  },
+  {
+   "id": "timbuktu",
+   "lon": -3.01,
+   "lat": 16.77,
+   "note": "Von Timbuktu am Nigerbogen fuhr Ibn Battuta 1353 in einem Einbaum flussabwärts über Gao weiter nach Osten."
+  },
+  {
+   "id": "takedda",
+   "lon": 6.78,
+   "lat": 17.52,
+   "note": "In Takedda beschrieb Ibn Battuta die durch Versklavte betriebene Kupfergewinnung, erhielt den Rückrufbefehl des Sultans von Marokko und schloss sich einer Karawane mit sechshundert versklavten Frauen an."
+  },
+  {
+   "id": "buda",
+   "lon": -0.5,
+   "lat": 28.01,
+   "note": "Über das Hoggar-Gebirge erreichte Ibn Battutas Rückkehrkarawane im Spätherbst 1353 die große Datteloase Buda in der Landschaft Tuwat."
+  }
+ ],
+ "borders": [
+  {
+   "a": "tanger",
+   "b": "tunis",
+   "note": "Reiseweg 1325: Küsten- und Hochlandstraße über Tlemcen und Bidschaja"
+  },
+  {
+   "a": "tanger",
+   "b": "granada",
+   "note": "Reiseweg 1350: Über die Straße von Gibraltar nach Al-Andalus"
+  },
+  {
+   "a": "tanger",
+   "b": "sidschilmasa",
+   "note": "Reiseweg 1351 und 1354: Karawanenweg von Fès über den Hohen Atlas"
+  },
+  {
+   "a": "tunis",
+   "b": "barqa",
+   "note": "Reiseweg 1325–1326: Pilgerkarawane über Tripolis und die Große Syrte"
+  },
+  {
+   "a": "tunis",
+   "b": "granada",
+   "sea": true,
+   "note": "Handelsweg: Westlicher Mittelmeer-Seeweg zwischen Al-Andalus und Tunis"
+  },
+  {
+   "a": "tunis",
+   "b": "buda",
+   "note": "Handelsweg: Transsaharische Karawanenroute von Tuwat über Wargla und Ghadames nach Tunis"
+  },
+  {
+   "a": "barqa",
+   "b": "kairo",
+   "note": "Reiseweg 1326: Küstenweg über Alexandria an den Nil"
+  },
+  {
+   "a": "barqa",
+   "b": "konya",
+   "sea": true,
+   "note": "Handelsweg: Östlicher Mittelmeer-Seeweg zwischen Nordafrika und Südanatolien"
+  },
+  {
+   "a": "kairo",
+   "b": "damaskus",
+   "note": "Reiseweg 1326: Mamlukische Königsstraße über Sinai, Gaza und Jerusalem"
+  },
+  {
+   "a": "kairo",
+   "b": "mekka",
+   "note": "Reiseweg 1330 und 1348: Überfahrt über das Rote Meer und den Nilweg"
+  },
+  {
+   "a": "damaskus",
+   "b": "mekka",
+   "note": "Reiseweg 1326: Syrische Pilgerstraße über Medina in den Hedschas"
+  },
+  {
+   "a": "damaskus",
+   "b": "bagdad",
+   "note": "Rückweg 1348: Karawanenweg durch die Syrische Wüste während des Ausbruchs der Pest"
+  },
+  {
+   "a": "damaskus",
+   "b": "konya",
+   "note": "Reiseweg 1330: Von Nordsyrien über Kilikien und Alanya nach Zentralanatolien"
+  },
+  {
+   "a": "mekka",
+   "b": "bagdad",
+   "note": "Reiseweg 1326–1327: Pilgerstraße Darb Zubayda durch den Nadschd über Nadschaf"
+  },
+  {
+   "a": "mekka",
+   "b": "aden",
+   "note": "Reiseweg um 1328/1329 (oder 1330/1331): Küsten- und Seeweg über Dschidda, Zabid und Ta'izz"
+  },
+  {
+   "a": "mekka",
+   "b": "al_ahsa",
+   "note": "Reiseweg um 1330 (oder 1332): Karawanenweg durch al-Yamama und den Nadschd"
+  },
+  {
+   "a": "bagdad",
+   "b": "taebris",
+   "note": "Reiseweg 1327: Ilkhanidische Reichsstraße nach Aserbaidschan"
+  },
+  {
+   "a": "bagdad",
+   "b": "hormus",
+   "note": "Rückweg 1347–1348: Durch Fars über Schiras, Isfahan und Basra in den Irak"
+  },
+  {
+   "a": "bagdad",
+   "b": "al_ahsa",
+   "note": "Handelsweg: Straße von Ostarabien über Basra nach Mesopotamien"
+  },
+  {
+   "a": "taebris",
+   "b": "konya",
+   "note": "Handelsweg: Ostanatolische Seidenstraße über Sivas und Erzurum"
+  },
+  {
+   "a": "taebris",
+   "b": "sarai",
+   "note": "Handelsweg: Kaukasusroute über Derbent an die untere Wolga"
+  },
+  {
+   "a": "taebris",
+   "b": "nischapur",
+   "note": "Handelsweg: Große Chorasan-Seidenstraße südlich des Kaspischen Meeres"
+  },
+  {
+   "a": "aden",
+   "b": "mogadischu",
+   "note": "Reiseweg um 1329 (oder 1331): Überfahrt über Zeila und das Horn von Afrika"
+  },
+  {
+   "a": "aden",
+   "b": "zafar",
+   "note": "Handelsweg: Weihrauch- und Küstenstraße durch Hadramaut"
+  },
+  {
+   "a": "mogadischu",
+   "b": "kilwa",
+   "note": "Reiseweg um 1329 (oder 1331): Küstenseefahrt entlang der Swahili-Küste über Mombasa nach Kilwa"
+  },
+  {
+   "a": "mogadischu",
+   "b": "zafar",
+   "sea": true,
+   "note": "Handelsweg: Monsun-Seeweg zwischen dem Horn von Afrika und Dhofar"
+  },
+  {
+   "a": "kilwa",
+   "b": "zafar",
+   "sea": true,
+   "note": "Reiseweg um 1329 (oder 1331): Monsunfahrt über das Arabische Meer nach Dhofar"
+  },
+  {
+   "a": "zafar",
+   "b": "hormus",
+   "sea": true,
+   "note": "Reiseweg um 1329 (oder 1331): Seefahrt entlang Oman über Qalhat zur Straße von Hormus"
+  },
+  {
+   "a": "zafar",
+   "b": "calicut",
+   "sea": true,
+   "note": "Rückweg 1347: Achtundzwanzig Tage Hochseefahrt über das Arabische Meer"
+  },
+  {
+   "a": "hormus",
+   "b": "al_ahsa",
+   "note": "Reiseweg um 1330 (oder 1332): Überfahrt über den Persischen Golf und Bahrain"
+  },
+  {
+   "a": "hormus",
+   "b": "nischapur",
+   "note": "Handelsweg: Persische Karawanenstraße über Kerman nach Chorasan"
+  },
+  {
+   "a": "hormus",
+   "b": "cambay",
+   "note": "Handelsweg: Pferde- und Tuchhandel zwischen dem Persischen Golf und Gujarat"
+  },
+  {
+   "a": "konya",
+   "b": "kaffa",
+   "sea": true,
+   "note": "Reiseweg 1332: Überfahrt von Sinop über das Schwarze Meer auf die Krim"
+  },
+  {
+   "a": "konya",
+   "b": "konstantinopel",
+   "note": "Handelsweg: Anatolische Straße über Bursa an den Bosporus"
+  },
+  {
+   "a": "kaffa",
+   "b": "sarai",
+   "note": "Reiseweg 1332: Durch die Kiptschak-Steppe über Asow an die untere Wolga"
+  },
+  {
+   "a": "kaffa",
+   "b": "konstantinopel",
+   "note": "Berichteter Reiseweg 1332: Wagenzug der Prinzessin Bayalun durch die Schwarzmeersteppe und Thrakien"
+  },
+  {
+   "a": "sarai",
+   "b": "bulghar",
+   "note": "Behaupteter Reiseweg 1332: Wolgaroute nach Norden"
+  },
+  {
+   "a": "sarai",
+   "b": "urgentsch",
+   "note": "Reiseweg 1333: Über Saraitschik und dreißig Tage Wüstenmarsch über das Ustjurt-Plateau"
+  },
+  {
+   "a": "bulghar",
+   "b": "urgentsch",
+   "note": "Handelsweg: Steppenkarawanenstraße zwischen Wolgabulgarien und Choresmien"
+  },
+  {
+   "a": "urgentsch",
+   "b": "samarkand",
+   "note": "Reiseweg 1333: Karawanenweg durch die Kysylkum über Buchara"
+  },
+  {
+   "a": "urgentsch",
+   "b": "nischapur",
+   "note": "Handelsweg: Karawanenstraße durch die Karakum"
+  },
+  {
+   "a": "samarkand",
+   "b": "nischapur",
+   "note": "Reiseweg 1333: Übergang über den Amu Darja nach Chorasan"
+  },
+  {
+   "a": "samarkand",
+   "b": "kabul",
+   "note": "Handelsweg: Direkter Gebirgsweg über Balch in den Hindukusch"
+  },
+  {
+   "a": "nischapur",
+   "b": "kabul",
+   "note": "Reiseweg 1333: Über Herat und Balch über die Pässe des Hindukusch"
+  },
+  {
+   "a": "kabul",
+   "b": "delhi",
+   "note": "Reiseweg 1333–1334: Vom Indus über Multan in die Hauptstadt Delhi"
+  },
+  {
+   "a": "kabul",
+   "b": "cambay",
+   "note": "Handelsweg: Indus- und Sindh-Handelsstraße an die Küste von Gujarat"
+  },
+  {
+   "a": "delhi",
+   "b": "cambay",
+   "note": "Reiseweg 1341 oder 1342: Gesandtschaftszug über Daulatabad an den Golf von Cambay"
+  },
+  {
+   "a": "delhi",
+   "b": "sonargaon",
+   "note": "Handelsweg: Große Ganges-Heerstraße von Nordindien nach Bengalen"
+  },
+  {
+   "a": "cambay",
+   "b": "calicut",
+   "note": "Reiseweg 1342: Küsten- und Seefahrt entlang Westindiens über Honavar nach Malabar"
+  },
+  {
+   "a": "calicut",
+   "b": "male",
+   "sea": true,
+   "note": "Reiseweg 1343: Überfahrt von der Malabarküste auf die Malediven"
+  },
+  {
+   "a": "calicut",
+   "b": "sri_pada",
+   "sea": true,
+   "note": "Reiseweg 1344: Seefahrt über Ma'bar (Madurai) und Quilon zurück nach Calicut"
+  },
+  {
+   "a": "male",
+   "b": "sri_pada",
+   "sea": true,
+   "note": "Reiseweg 1344: Überfahrt von den Malediven nach Ceylon"
+  },
+  {
+   "a": "sri_pada",
+   "b": "sonargaon",
+   "sea": true,
+   "note": "Reiseweg 1345: Seefahrt durch den Golf von Bengalen nach Chittagong und Sonargaon"
+  },
+  {
+   "a": "sri_pada",
+   "b": "samudra",
+   "sea": true,
+   "note": "Rückweg 1347: Monsunroute von Sumatra über die Küste Ceylons"
+  },
+  {
+   "a": "sonargaon",
+   "b": "samudra",
+   "sea": true,
+   "note": "Reiseweg 1345: Dschunkenfahrt vorbei an Barahnakar nach Nordsumatra"
+  },
+  {
+   "a": "sonargaon",
+   "b": "qaqula",
+   "sea": true,
+   "note": "Handelsweg: Seeweg durch die Andamanensee zur nördlichen Malaiischen Halbinsel"
+  },
+  {
+   "a": "samudra",
+   "b": "qaqula",
+   "note": "Reiseweg 1345: Fahrt durch die Straße von Malakka nach Qaqula"
+  },
+  {
+   "a": "samudra",
+   "b": "quanzhou",
+   "sea": true,
+   "note": "Handelsweg: Direkte Monsun-Dschunkenroute von Sumatra nach Fujian"
+  },
+  {
+   "a": "qaqula",
+   "b": "quanzhou",
+   "sea": true,
+   "note": "Reiseweg 1345–1346: Fahrt über das Südchinesische Meer nach Zaytun"
+  },
+  {
+   "a": "qaqula",
+   "b": "guangzhou",
+   "sea": true,
+   "note": "Handelsweg: Küstenseeroute über Champa nach Kanton"
+  },
+  {
+   "a": "quanzhou",
+   "b": "guangzhou",
+   "note": "Behaupteter Reiseweg 1346: Südchinesischer Küsten- und Flussweg nach Sin Kalan"
+  },
+  {
+   "a": "quanzhou",
+   "b": "hangzhou",
+   "note": "Behaupteter Rückweg 1346: Küsten- und Binnenstraße durch Zhejiang und Fujian"
+  },
+  {
+   "a": "guangzhou",
+   "b": "hangzhou",
+   "note": "Behaupteter Reiseweg 1346: Binnenweg über Jiangxi nach al-Khansa"
+  },
+  {
+   "a": "guangzhou",
+   "b": "khanbaliq",
+   "note": "Handelsweg: Inländische Nord-Süd-Poststraße durch Huguang und Henan"
+  },
+  {
+   "a": "hangzhou",
+   "b": "khanbaliq",
+   "note": "Behaupteter Reiseweg 1346: Über den Großen Kaiserkanal nach Norden"
+  },
+  {
+   "a": "sidschilmasa",
+   "b": "taghaza",
+   "note": "Reiseweg 1352: Wüstenkarawane in die nördliche Sahara"
+  },
+  {
+   "a": "sidschilmasa",
+   "b": "buda",
+   "note": "Rückweg Ende 1353: Von Tuwat zurück an den Südrand des Atlas"
+  },
+  {
+   "a": "taghaza",
+   "b": "niani",
+   "note": "Reiseweg 1352: Durch die Wüste über Walata an den oberen Niger"
+  },
+  {
+   "a": "taghaza",
+   "b": "timbuktu",
+   "note": "Handelsweg: Direkter Salzkarawanenweg nach Timbuktu"
+  },
+  {
+   "a": "taghaza",
+   "b": "buda",
+   "note": "Handelsweg: Wüstenpiste zwischen den Salzlagern von Taghaza und Tuwat"
+  },
+  {
+   "a": "niani",
+   "b": "timbuktu",
+   "note": "Reiseweg 1353: Vom Hof Malis den Niger hinab zum Nigerbogen"
+  },
+  {
+   "a": "timbuktu",
+   "b": "takedda",
+   "note": "Reiseweg 1353: Flussfahrt über Gao und Wüstenmarsch nach Osten"
+  },
+  {
+   "a": "timbuktu",
+   "b": "buda",
+   "note": "Handelsweg: Zentrale Transsahara-Route vom Nigerbogen nach Tuwat"
+  },
+  {
+   "a": "takedda",
+   "b": "buda",
+   "note": "Rückweg 1353: Karawanenroute über das Hoggar-Gebirge in die Oase Tuwat"
+  }
+ ],
+ "closed": [
+  {
+   "a": "tunis",
+   "b": "sidschilmasa"
+  },
+  {
+   "a": "damaskus",
+   "b": "taebris"
+  },
+  {
+   "a": "bagdad",
+   "b": "nischapur"
+  },
+  {
+   "a": "aden",
+   "b": "al_ahsa"
+  },
+  {
+   "a": "zafar",
+   "b": "al_ahsa"
+  },
+  {
+   "a": "hormus",
+   "b": "kabul"
+  },
+  {
+   "a": "cambay",
+   "b": "sonargaon"
+  },
+  {
+   "a": "calicut",
+   "b": "sonargaon"
+  }
+ ],
+ "features": [
+  {
+   "type": "city",
+   "lon": -5.81,
+   "lat": 35.78,
+   "id": "tanger"
+  },
+  {
+   "type": "city",
+   "lon": -4.98,
+   "lat": 34.03,
+   "id": "f-s"
+  },
+  {
+   "type": "city",
+   "lon": -3.6,
+   "lat": 37.18,
+   "id": "granada"
+  },
+  {
+   "type": "city",
+   "lon": -1.31,
+   "lat": 34.88,
+   "id": "tlemcen"
+  },
+  {
+   "type": "city",
+   "lon": 10.18,
+   "lat": 36.8,
+   "id": "tunis"
+  },
+  {
+   "type": "city",
+   "lon": 29.9,
+   "lat": 31.2,
+   "id": "alexandria"
+  },
+  {
+   "type": "city",
+   "lon": 31.24,
+   "lat": 30.05,
+   "id": "kairo"
+  },
+  {
+   "type": "city",
+   "lon": 35.23,
+   "lat": 31.78,
+   "id": "jerusalem"
+  },
+  {
+   "type": "city",
+   "lon": 36.3,
+   "lat": 33.51,
+   "id": "damaskus"
+  },
+  {
+   "type": "city",
+   "lon": 39.61,
+   "lat": 24.47,
+   "id": "medina"
+  },
+  {
+   "type": "city",
+   "lon": 39.83,
+   "lat": 21.42,
+   "id": "mekka"
+  },
+  {
+   "type": "city",
+   "lon": 44.4,
+   "lat": 33.33,
+   "id": "bagdad"
+  },
+  {
+   "type": "city",
+   "lon": 52.53,
+   "lat": 29.61,
+   "id": "schiras"
+  },
+  {
+   "type": "city",
+   "lon": 28.98,
+   "lat": 41.01,
+   "id": "konstantinopel"
+  },
+  {
+   "type": "city",
+   "lon": 45.73,
+   "lat": 48.72,
+   "id": "neu-sarai"
+  },
+  {
+   "type": "city",
+   "lon": 64.42,
+   "lat": 39.77,
+   "id": "buchara"
+  },
+  {
+   "type": "city",
+   "lon": 66.96,
+   "lat": 39.65,
+   "id": "samarkand"
+  },
+  {
+   "type": "city",
+   "lon": 71.47,
+   "lat": 30.2,
+   "id": "multan"
+  },
+  {
+   "type": "city",
+   "lon": 77.21,
+   "lat": 28.61,
+   "id": "delhi"
+  },
+  {
+   "type": "city",
+   "lon": 75.78,
+   "lat": 11.25,
+   "id": "calicut"
+  },
+  {
+   "type": "city",
+   "lon": 78.12,
+   "lat": 9.93,
+   "id": "madurai"
+  },
+  {
+   "type": "city",
+   "lon": 118.59,
+   "lat": 24.91,
+   "id": "quanzhou"
+  },
+  {
+   "type": "city",
+   "lon": 120.16,
+   "lat": 30.27,
+   "id": "hangzhou"
+  },
+  {
+   "type": "city",
+   "lon": 116.39,
+   "lat": 39.91,
+   "id": "khanbaliq"
+  },
+  {
+   "type": "city",
+   "lon": -7.03,
+   "lat": 17.3,
+   "id": "walata"
+  },
+  {
+   "type": "city",
+   "lon": -3.01,
+   "lat": 16.77,
+   "id": "timbuktu"
+  },
+  {
+   "type": "city",
+   "lon": -0.04,
+   "lat": 16.27,
+   "id": "gao"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     32.5,
+     16.0
+    ],
+    [
+     32.9,
+     24.1
+    ],
+    [
+     31.2,
+     27.2
+    ],
+    [
+     31.2,
+     30.1
+    ],
+    [
+     30.4,
+     31.4
+    ]
+   ],
+   "id": "nil"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -8.2,
+     11.8
+    ],
+    [
+     -6.2,
+     13.9
+    ],
+    [
+     -3.0,
+     16.8
+    ],
+    [
+     0.0,
+     16.3
+    ],
+    [
+     3.5,
+     12.5
+    ]
+   ],
+   "id": "niger"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     38.5,
+     37.0
+    ],
+    [
+     40.2,
+     35.3
+    ],
+    [
+     43.2,
+     33.4
+    ],
+    [
+     46.2,
+     31.0
+    ],
+    [
+     47.8,
+     30.5
+    ]
+   ],
+   "id": "euphrat"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     40.2,
+     37.9
+    ],
+    [
+     43.1,
+     36.3
+    ],
+    [
+     44.4,
+     33.3
+    ],
+    [
+     47.5,
+     31.0
+    ]
+   ],
+   "id": "tigris"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     47.0,
+     54.9
+    ],
+    [
+     49.1,
+     54.8
+    ],
+    [
+     48.4,
+     51.5
+    ],
+    [
+     45.7,
+     48.7
+    ],
+    [
+     48.0,
+     46.3
+    ]
+   ],
+   "id": "wolga"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     69.0,
+     37.1
+    ],
+    [
+     65.0,
+     39.0
+    ],
+    [
+     61.5,
+     41.2
+    ],
+    [
+     59.3,
+     42.5
+    ]
+   ],
+   "id": "amu-darja-oxus"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     73.0,
+     34.5
+    ],
+    [
+     71.2,
+     31.5
+    ],
+    [
+     69.5,
+     28.0
+    ],
+    [
+     68.0,
+     24.5
+    ]
+   ],
+   "id": "indus"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     78.2,
+     29.9
+    ],
+    [
+     80.4,
+     26.5
+    ],
+    [
+     83.0,
+     25.3
+    ],
+    [
+     87.8,
+     24.8
+    ],
+    [
+     90.5,
+     23.5
+    ]
+   ],
+   "id": "ganges"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     106.5,
+     29.6
+    ],
+    [
+     111.3,
+     30.7
+    ],
+    [
+     114.3,
+     30.6
+    ],
+    [
+     118.8,
+     32.1
+    ],
+    [
+     120.2,
+     31.8
+    ]
+   ],
+   "id": "jangtsekiang"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     -8.0,
+     30.9
+    ],
+    [
+     -6.0,
+     31.8
+    ],
+    [
+     -3.5,
+     32.8
+    ]
+   ],
+   "id": "hoher-atlas"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     30.5,
+     37.1
+    ],
+    [
+     33.8,
+     37.2
+    ],
+    [
+     37.0,
+     38.0
+    ]
+   ],
+   "id": "taurus"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     40.0,
+     43.4
+    ],
+    [
+     43.5,
+     42.6
+    ],
+    [
+     47.2,
+     41.4
+    ]
+   ],
+   "id": "kaukasus"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     45.5,
+     35.8
+    ],
+    [
+     47.8,
+     33.5
+    ],
+    [
+     50.5,
+     30.8
+    ]
+   ],
+   "id": "zagros"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     66.8,
+     35.2
+    ],
+    [
+     69.0,
+     35.6
+    ],
+    [
+     71.8,
+     36.2
+    ]
+   ],
+   "id": "hindukusch"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     75.5,
+     33.5
+    ],
+    [
+     79.5,
+     30.8
+    ],
+    [
+     84.5,
+     28.6
+    ],
+    [
+     89.5,
+     27.7
+    ],
+    [
+     93.5,
+     28.2
+    ]
+   ],
+   "id": "himalaya"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     115.6,
+     25.6
+    ],
+    [
+     117.3,
+     27.8
+    ],
+    [
+     118.2,
+     29.6
+    ]
+   ],
+   "id": "wuyi-berge"
+  }
+ ]
+}

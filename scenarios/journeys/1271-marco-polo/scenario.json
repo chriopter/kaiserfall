@@ -1,0 +1,228 @@
+{
+ "id": "1271-marco-polo",
+ "kind": "journeys",
+ "legacyId": "polo",
+ "edition": 3,
+ "pieces": "own",
+ "music": "welt",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "cover": {
+  "image": "abfahrt.webp",
+  "focus": "60% 45%"
+ },
+ "start": "dealt",
+ "powers": [],
+ "groups": [
+  {
+   "id": "levante",
+   "bonus": 2,
+   "colour": "#c9a227"
+  },
+  {
+   "id": "persien",
+   "bonus": 5,
+   "colour": "#c2553f"
+  },
+  {
+   "id": "seidenstrasse",
+   "bonus": 5,
+   "colour": "#4f7fd1"
+  },
+  {
+   "id": "kathai",
+   "bonus": 5,
+   "colour": "#b9773a"
+  },
+  {
+   "id": "suedwesten",
+   "bonus": 4,
+   "colour": "#5fa35a"
+  },
+  {
+   "id": "mangi",
+   "bonus": 6,
+   "colour": "#9a5fb5"
+  },
+  {
+   "id": "indik",
+   "bonus": 6,
+   "colour": "#3fa7a0"
+  },
+  {
+   "id": "heimkehr",
+   "bonus": 3,
+   "colour": "#d98aa6"
+  }
+ ],
+ "territories": [
+  {
+   "id": "venedig",
+   "group": "levante"
+  },
+  {
+   "id": "akko",
+   "group": "levante"
+  },
+  {
+   "id": "lajazzo",
+   "group": "levante"
+  },
+  {
+   "id": "bagdad",
+   "group": "persien"
+  },
+  {
+   "id": "taebris",
+   "group": "persien"
+  },
+  {
+   "id": "jesd",
+   "group": "persien"
+  },
+  {
+   "id": "hormus",
+   "group": "persien"
+  },
+  {
+   "id": "tun",
+   "group": "persien"
+  },
+  {
+   "id": "balch",
+   "group": "seidenstrasse"
+  },
+  {
+   "id": "badachschan",
+   "group": "seidenstrasse"
+  },
+  {
+   "id": "kaschmir",
+   "group": "seidenstrasse"
+  },
+  {
+   "id": "kaschgar",
+   "group": "seidenstrasse"
+  },
+  {
+   "id": "chotan",
+   "group": "seidenstrasse"
+  },
+  {
+   "id": "lop",
+   "group": "seidenstrasse"
+  },
+  {
+   "id": "schatschou",
+   "group": "kathai"
+  },
+  {
+   "id": "gantschou",
+   "group": "kathai"
+  },
+  {
+   "id": "karakorum",
+   "group": "kathai"
+  },
+  {
+   "id": "tenduc",
+   "group": "kathai"
+  },
+  {
+   "id": "schangdu",
+   "group": "kathai"
+  },
+  {
+   "id": "khanbaliq",
+   "group": "kathai"
+  },
+  {
+   "id": "tschang_an",
+   "group": "suedwesten"
+  },
+  {
+   "id": "tschengdu",
+   "group": "suedwesten"
+  },
+  {
+   "id": "dali",
+   "group": "suedwesten"
+  },
+  {
+   "id": "pagan",
+   "group": "suedwesten"
+  },
+  {
+   "id": "siangjang",
+   "group": "mangi"
+  },
+  {
+   "id": "yangtschou",
+   "group": "mangi"
+  },
+  {
+   "id": "hangtschou",
+   "group": "mangi"
+  },
+  {
+   "id": "quantschou",
+   "group": "mangi"
+  },
+  {
+   "id": "champa",
+   "group": "mangi"
+  },
+  {
+   "id": "ligor",
+   "group": "mangi"
+  },
+  {
+   "id": "samudra",
+   "group": "mangi"
+  },
+  {
+   "id": "seilan",
+   "group": "indik"
+  },
+  {
+   "id": "maabar",
+   "group": "indik"
+  },
+  {
+   "id": "kollam",
+   "group": "indik"
+  },
+  {
+   "id": "cambay",
+   "group": "indik"
+  },
+  {
+   "id": "makran",
+   "group": "indik"
+  },
+  {
+   "id": "qalhat",
+   "group": "indik"
+  },
+  {
+   "id": "trapezunt",
+   "group": "heimkehr"
+  },
+  {
+   "id": "konstantinopel",
+   "group": "heimkehr"
+  },
+  {
+   "id": "negroponte",
+   "group": "heimkehr"
+  }
+ ]
+}

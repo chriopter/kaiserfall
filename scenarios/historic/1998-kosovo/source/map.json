@@ -1,0 +1,1268 @@
+{
+ "window": {
+  "west": 13.9,
+  "east": 23.8,
+  "south": 39.5,
+  "north": 45.5
+ },
+ "options": {
+  "landCells": 2000,
+  "reachKm": 145,
+  "mountainCost": 3,
+  "riverCost": 1.5
+ },
+ "design_notes": [
+  "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land, gesperrte Hochgebirgskämme und Seewege über die Adria); was dort nicht steht, soll nicht benachbart sein.",
+  "Der Kartenausschnitt reicht vom Golf von Neapel und Apulien bis Westbulgarien sowie von der südlichen Vojvodina bis Nordgriechenland: Dadurch bleibt das Kosovo selbst groß genug für acht spielbare Regionen. Süditalien vertritt mit dem NATO-Oberkommando Südeuropa (AFSOUTH) in Neapel und den Stützpunkten Amendola, Gioia del Colle, Bari und Brindisi die westliche Basis der Luft- und Seeoperationen; Aviano in Oberitalien liegt nördlich außerhalb des Fensters.",
+  "Ausgangslage ist Ende März 1998: Die UÇK hält ihre frühen ländlichen Rückzugsräume in der Drenica, um Mališevo und im westlichen Dukagjin (Jablanica und Glodjane), während jugoslawische Armee und serbische Polizei die Städte und Beckenlandschaften des Kosovo kontrollieren. Hinweis zur Vereinfachung: Aus Mališevo und dem Raum Lapušnik zog sich die Polizei erst im späten Frühjahr 1998 zurück (das UÇK-Lager Lapušnik bestand von Mai bis Juli 1998); für Ende März wird das innere Hügelland bereits einheitlich der UÇK zugeordnet.",
+  "Montenegro gehörte verfassungsrechtlich zur Bundesrepublik Jugoslawien und beherbergte die 2. Jugoslawische Armee sowie die Kriegsmarine; seine drei Regionen tragen daher kleine Garnisonen Jugoslawiens, obwohl Präsident Milo Đukanović die Republikpolizei seit Januar 1998 aus Belgrads Kriegskurs heraushielt.",
+  "Griechenland gehörte seit 1952 der NATO an und stellte mit Thessaloniki den wichtigsten Nachschubhafen für die KFOR, beteiligte sich aber nicht an Bombenangriffen. Albanien ist eine kleine Seite (minor: true); Bosnien-Herzegowina (mit SFOR-Truppen), Kroatien, die damalige Republik Mazedonien (mit UNPREDEP) und Bulgarien beginnen unabhängig (holder: null).",
+  "Die Truppenstärken gleichen die Spielausgangslage aus und bilden keine wörtlichen Mannstärken ab (siehe dossier.md)."
+ ],
+ "regions": [
+  {
+   "id": "mitrovica",
+   "lon": 20.82,
+   "lat": 43.02,
+   "note": "Ibar-Tal mit dem Bergbaukomplex Trepča und dem mehrheitlich serbisch besiedelten Norden; nach Juni 1999 wurde Mitrovica an der Ibar-Brücke zur geteilten Stadt."
+  },
+  {
+   "id": "pristina",
+   "lon": 21.18,
+   "lat": 42.72,
+   "note": "Verwaltungssitz Priština (Prishtina) mit dem Flugplatz Slatina, dem Korridor über Podujevo, dem Stab des Priština-Korps und den gewaltfreien Parallelinstitutionen Ibrahim Rugovas."
+  },
+  {
+   "id": "gnjilane",
+   "lon": 21.38,
+   "lat": 42.38,
+   "note": "Südöstliches Kosovo (Gjilan und Ferizaj) mit der Schlucht von Kačanik nach Mazedonien; bei Štimlje liegt Račak, wo am 15. Januar 1999 45 Kosovo-Albaner getötet wurden."
+  },
+  {
+   "id": "drenica",
+   "lon": 20.8,
+   "lat": 42.68,
+   "note": "Hügelland um Srbica (Skenderaj) und Glogovac (Gllogoc), Kerngebiet der UÇK; die Angriffe serbischer Sonderpolizei auf Likošane und Prekaz Ende Februar und Anfang März 1998 lösten den breiten Aufstand aus."
+  },
+  {
+   "id": "malisevo",
+   "lon": 20.84,
+   "lat": 42.41,
+   "note": "Zentrales Hügelland um Mališevo (Malishevë) und den Pass von Lapušnik an der Straße Priština–Peć; im Frühjahr 1998 Rückzugsraum der UÇK, Ende Juli 1998 von Regierungstruppen eingenommen."
+  },
+  {
+   "id": "pec",
+   "lon": 20.36,
+   "lat": 42.76,
+   "note": "Nordwestliches Metochien (Dukagjin) um Peć (Peja) und Istok; im Mai 1999 wurden im Gefängnis Dubrava nach NATO-Luftangriffen zahlreiche albanische Häftlinge von Sicherheitskräften getötet."
+  },
+  {
+   "id": "dukagjin",
+   "lon": 20.34,
+   "lat": 42.5,
+   "note": "Ländliches westliches Dukagjin mit den frühen UÇK-Stützpunkten Jablanica und Glodjane (Gefecht am 24. März 1998) sowie dem Grenzabschnitt von Košare nach Nordalbanien."
+  },
+  {
+   "id": "prizren",
+   "lon": 20.64,
+   "lat": 42.2,
+   "note": "Südwestliches Becken des Weißen Drin mit Prizren, Đakovica (Gjakova), Orahovac und Suva Reka; Schauplatz schwerer Massaker 1999 (darunter Meja am 27. April) sowie des tödlichen NATO-Luftangriffs bei Koriša."
+  },
+  {
+   "id": "vojvodina",
+   "lon": 19.82,
+   "lat": 45.24,
+   "note": "Autonome Provinz im Norden Serbiens mit Novi Sad; im April 1999 zerstörten NATO-Luftangriffe alle drei Donaubrücken der Stadt und trafen mehrfach die Erdölraffinerie."
+  },
+  {
+   "id": "belgrad",
+   "lon": 20.38,
+   "lat": 44.76,
+   "note": "Hauptstadt Jugoslawiens und Serbiens mit Pančevo; 1999 trafen Luftangriffe unter anderem das Staatsfernsehen RTS und die chinesische Botschaft, bei Batajnica lagen geheime Massengräber."
+  },
+  {
+   "id": "sumadija",
+   "lon": 20.85,
+   "lat": 44.08,
+   "note": "Zentralserbisches Hügelland um den Industrie- und Rüstungsstandort Kragujevac (Zastava-Werke), der 1999 wiederholt bombardiert wurde."
+  },
+  {
+   "id": "uzice",
+   "lon": 19.78,
+   "lat": 43.85,
+   "note": "Bergland östlich der Drina mit dem Militärflugplatz Ponikve bei Užice; am Stausee Perućac wurden später aus dem Kosovo verbrachte Leichen entdeckt."
+  },
+  {
+   "id": "sandzak",
+   "lon": 20.38,
+   "lat": 43.22,
+   "note": "Gebirgskorridor um Novi Pazar und Raška zwischen Serbien, Montenegro und dem Nordkosovo mit starker bosniakischer Bevölkerung und Garnisonen der Jugoslawischen Armee."
+  },
+  {
+   "id": "ostserbien",
+   "lon": 22.15,
+   "lat": 44.12,
+   "note": "Kupferrevier um Bor bis zum Eisernen Tor an der Donau; auf einem Polizeigelände bei Petrovo Selo wurden 2001 Massengräber verschleppter Kosovo-Albaner gefunden."
+  },
+  {
+   "id": "krusevac",
+   "lon": 21.32,
+   "lat": 43.62,
+   "note": "Tal der Westlichen und Großen Morava nördlich des Kopaonik; beim Luftangriff auf die Brücke von Varvarin am 30. Mai 1999 starben zehn Zivilisten."
+  },
+  {
+   "id": "nis",
+   "lon": 21.72,
+   "lat": 43.24,
+   "note": "Sitz des Oberkommandos der 3. Jugoslawischen Armee in Niš und Zufahrt über Kuršumlija ins Kosovo; am 7. Mai 1999 tötete NATO-Streumunition Zivilisten nahe Markt und Krankenhaus."
+  },
+  {
+   "id": "vranje",
+   "lon": 21.92,
+   "lat": 42.62,
+   "note": "Südlicher Morava-Korridor mit albanischer Bevölkerungsgruppe um Preševo und Bujanovac; in der Grdelica-Schlucht traf am 12. April 1999 ein Luftangriff einen Personenzug."
+  },
+  {
+   "id": "nordmontenegro",
+   "lon": 19.68,
+   "lat": 43.05,
+   "note": "Bergland an Tara und Lim mit Verbänden der 2. Jugoslawischen Armee; Rožaje nahm Zehntausende Flüchtlinge aus dem Kosovo auf, in Murino tötete ein Luftangriff am 30. April 1999 sechs Zivilisten."
+  },
+  {
+   "id": "podgorica",
+   "lon": 19.2,
+   "lat": 42.68,
+   "note": "Hauptstadt Montenegros: Präsident Milo Đukanović verweigerte Belgrad die Gefolgschaft im Krieg, während die Bundesstreitkräfte den Militärflugplatz Golubovci hielten, den die NATO 1999 bombardierte."
+  },
+  {
+   "id": "montenegro_kueste",
+   "lon": 18.92,
+   "lat": 42.38,
+   "note": "Montenegrinische Adriaküste mit den Marinestützpunkten der Jugoslawischen Armee in Kotor und Bar sowie der Grenzstadt Ulcinj, die 1999 zehntausende Vertriebene aus dem Kosovo aufnahm."
+  },
+  {
+   "id": "ostbosnien",
+   "lon": 18.85,
+   "lat": 44.58,
+   "note": "Teil Bosnien-Herzegowinas unter dem Dayton-Abkommen mit großem SFOR-Stützpunkt bei Tuzla; von Bosnien aus marschierten am 11./12. Juni 1999 rund 200 russische SFOR-Soldaten zum Flughafen Priština."
+  },
+  {
+   "id": "sarajevo",
+   "lon": 18.45,
+   "lat": 43.86,
+   "note": "Hauptstadt Bosnien-Herzegowinas und Sitz des NATO-geführten SFOR-Hauptquartiers zur Friedenssicherung nach dem Bosnienkrieg."
+  },
+  {
+   "id": "herzegowina",
+   "lon": 18.05,
+   "lat": 43.18,
+   "note": "Südbosnisches Karstland um Mostar und Trebinje mit dem vorgelagerten kroatischen Küstenstreifen von Dubrovnik."
+  },
+  {
+   "id": "dalmatien",
+   "lon": 17.05,
+   "lat": 43.42,
+   "note": "Adriaküste der Republik Kroatien um Split; Kroatien war keine Kriegspartei, öffnete im Frühjahr 1999 aber seinen Luftraum für NATO-Operationen."
+  },
+  {
+   "id": "kukes",
+   "lon": 20.25,
+   "lat": 42.12,
+   "note": "Nordostalbanisches Grenzgebirge: Nach den Unruhen und geplünderten Armeedepots von 1997 wichtigstes Rückzugs- und Nachschubgebiet der UÇK sowie 1999 Hauptankunftsort hunderttausender Vertriebener."
+  },
+  {
+   "id": "shkoder",
+   "lon": 19.66,
+   "lat": 42.06,
+   "note": "Nordwestalbanien am Skutarisee und unteren Drin; Durchgangs- und Aufnahmegebiet für Flüchtlinge aus dem Kosovo und Montenegro."
+  },
+  {
+   "id": "tirana",
+   "lon": 19.95,
+   "lat": 41.35,
+   "note": "Hauptstadt Tirana mit dem Flughafen Rinas und dem Seehafen Durrës; ab April 1999 Basis der NATO-Hilfsmission Allied Harbour und des US-Hubschrauberverbands Task Force Hawk."
+  },
+  {
+   "id": "vlora",
+   "lon": 20.08,
+   "lat": 40.5,
+   "note": "Südalbanien von der Hafenstadt Vlora an der Straße von Otranto über Berat und Gjirokastër bis Korça."
+  },
+  {
+   "id": "tetovo",
+   "lon": 20.92,
+   "lat": 41.88,
+   "note": "Nordwestliches Becken der damaligen Republik Mazedonien am Ostfuß des Šar-Gebirges mit mehrheitlich albanischer Bevölkerung; bei Čegrane lag 1999 eines der größten Flüchtlingslager der Krise."
+  },
+  {
+   "id": "skopje",
+   "lon": 21.65,
+   "lat": 42.02,
+   "note": "Hauptstadtregion Mazedoniens: Anfang 1998 Sitz der UN-Präventivtruppe UNPREDEP, 1999 Aufmarschraum der KFOR, Flüchtlingslager am Grenzübergang Blace und bei Stenkovec (nordwestlich von Skopje) sowie Verhandlungsort von Kumanovo."
+  },
+  {
+   "id": "bitola",
+   "lon": 21.32,
+   "lat": 41.18,
+   "note": "Südwestmazedonien um Bitola, Prilep und das Ostufer des Ohridsees zwischen Albanien und Nordgriechenland."
+  },
+  {
+   "id": "vardar",
+   "lon": 22.32,
+   "lat": 41.58,
+   "note": "Verkehrsachse entlang des Vardar von der griechischen Grenze nach Skopje, über die 1999 Truppen und schweres Gerät der KFOR herangeführt wurden."
+  },
+  {
+   "id": "sofia",
+   "lon": 23.25,
+   "lat": 42.75,
+   "note": "Hauptstadtregion Bulgariens: Das Land war 1998/99 neutral und noch kein NATO-Mitglied, gab im Frühjahr 1999 aber seinen Luftraum für die NATO frei und sperrte ihn im Juni für russische Militärtransporte."
+  },
+  {
+   "id": "pirin",
+   "lon": 22.98,
+   "lat": 41.95,
+   "note": "Struma-Tal um Kyustendil und Blagoevgrad zwischen Sofia, Ostserbien, Mazedonien und Nordgriechenland."
+  },
+  {
+   "id": "epirus",
+   "lon": 20.75,
+   "lat": 39.76,
+   "note": "Nordwestgriechenland am Ionischen Meer; NATO-Mitglied Griechenland lehnte eigene Kampfeinsätze gegen Jugoslawien mit Rücksicht auf die öffentliche Meinung ab."
+  },
+  {
+   "id": "westmakedonien",
+   "lon": 21.58,
+   "lat": 40.35,
+   "note": "Griechisches Bergland um Kozani und Florina südlich des Prespasees."
+  },
+  {
+   "id": "thessaloniki",
+   "lon": 22.78,
+   "lat": 40.82,
+   "note": "Ägäishafen Nordgriechenlands; der Hafen von Thessaloniki diente der NATO trotz innenpolitischer Proteste als zentraler Umschlagplatz für den Aufmarsch der KFOR."
+  },
+  {
+   "id": "kampanien",
+   "lon": 14.62,
+   "lat": 41.05,
+   "note": "Neapel war Sitz des regionalen NATO-Oberkommandos Südeuropa (AFSOUTH), das unter Admiral James Ellis die Luft- und Seeoperationen von 1999 führte."
+  },
+  {
+   "id": "foggia",
+   "lon": 15.52,
+   "lat": 41.42,
+   "note": "Ebene von Foggia am Gargano mit dem großen Luftwaffenstützpunkt Amendola, Ausgangsbasis zahlreicher NATO-Einsätze über die Adria."
+  },
+  {
+   "id": "bari",
+   "lon": 16.68,
+   "lat": 40.88,
+   "note": "Apulisches Hochland mit dem Hafen Bari und dem Luftwaffenstützpunkt Gioia del Colle, von dem britische und verbündete Kampfflugzeuge starteten."
+  },
+  {
+   "id": "brindisi",
+   "lon": 17.88,
+   "lat": 40.45,
+   "note": "Südostspitze Italiens an der Straße von Otranto; der Luft- und Seehafen Brindisi war ein Hauptknotenpunkt für Militärlogistik und humanitäre Hilfe nach Albanien."
+  }
+ ],
+ "borders": [
+  {
+   "a": "mitrovica",
+   "b": "pristina"
+  },
+  {
+   "a": "mitrovica",
+   "b": "drenica"
+  },
+  {
+   "a": "mitrovica",
+   "b": "pec"
+  },
+  {
+   "a": "mitrovica",
+   "b": "sandzak",
+   "note": "Ibar-Tal über Raška und Leposavić"
+  },
+  {
+   "a": "mitrovica",
+   "b": "krusevac",
+   "note": "Ausläufer des Kopaonik"
+  },
+  {
+   "a": "mitrovica",
+   "b": "nis"
+  },
+  {
+   "a": "pristina",
+   "b": "gnjilane"
+  },
+  {
+   "a": "pristina",
+   "b": "drenica"
+  },
+  {
+   "a": "pristina",
+   "b": "malisevo",
+   "note": "Straße durch die Schlucht von Lapušnik"
+  },
+  {
+   "a": "pristina",
+   "b": "nis",
+   "note": "Pass von Merdare über Podujevo"
+  },
+  {
+   "a": "pristina",
+   "b": "vranje"
+  },
+  {
+   "a": "gnjilane",
+   "b": "malisevo"
+  },
+  {
+   "a": "gnjilane",
+   "b": "prizren"
+  },
+  {
+   "a": "gnjilane",
+   "b": "vranje",
+   "note": "Übergang ins Preševo-Tal"
+  },
+  {
+   "a": "gnjilane",
+   "b": "skopje",
+   "note": "Schlucht von Kačanik und Grenzübergang Blace"
+  },
+  {
+   "a": "drenica",
+   "b": "malisevo"
+  },
+  {
+   "a": "drenica",
+   "b": "pec"
+  },
+  {
+   "a": "drenica",
+   "b": "dukagjin"
+  },
+  {
+   "a": "malisevo",
+   "b": "dukagjin"
+  },
+  {
+   "a": "malisevo",
+   "b": "prizren"
+  },
+  {
+   "a": "pec",
+   "b": "dukagjin"
+  },
+  {
+   "a": "pec",
+   "b": "sandzak"
+  },
+  {
+   "a": "pec",
+   "b": "nordmontenegro",
+   "note": "Rugova- und Rožaje-Übergänge"
+  },
+  {
+   "a": "dukagjin",
+   "b": "prizren"
+  },
+  {
+   "a": "dukagjin",
+   "b": "kukes",
+   "note": "Gebirgsübergang bei Košare nach Tropoja"
+  },
+  {
+   "a": "prizren",
+   "b": "kukes",
+   "note": "Pass am Paštrik bei Morina nach Kukës"
+  },
+  {
+   "a": "vojvodina",
+   "b": "belgrad",
+   "note": "Donau und Save"
+  },
+  {
+   "a": "vojvodina",
+   "b": "ostbosnien",
+   "note": "Save-Übergang"
+  },
+  {
+   "a": "belgrad",
+   "b": "sumadija"
+  },
+  {
+   "a": "belgrad",
+   "b": "uzice"
+  },
+  {
+   "a": "belgrad",
+   "b": "ostserbien",
+   "note": "Donaukorridor über Požarevac"
+  },
+  {
+   "a": "belgrad",
+   "b": "ostbosnien",
+   "note": "Mačva und untere Drina"
+  },
+  {
+   "a": "sumadija",
+   "b": "uzice"
+  },
+  {
+   "a": "sumadija",
+   "b": "sandzak",
+   "note": "Ibar-Zugang bei Kraljevo"
+  },
+  {
+   "a": "sumadija",
+   "b": "ostserbien"
+  },
+  {
+   "a": "sumadija",
+   "b": "krusevac"
+  },
+  {
+   "a": "uzice",
+   "b": "sandzak"
+  },
+  {
+   "a": "uzice",
+   "b": "nordmontenegro"
+  },
+  {
+   "a": "uzice",
+   "b": "ostbosnien",
+   "note": "Mittlere Drina"
+  },
+  {
+   "a": "uzice",
+   "b": "sarajevo",
+   "note": "Obere Drina bei Višegrad"
+  },
+  {
+   "a": "sandzak",
+   "b": "krusevac"
+  },
+  {
+   "a": "sandzak",
+   "b": "nordmontenegro"
+  },
+  {
+   "a": "ostserbien",
+   "b": "krusevac"
+  },
+  {
+   "a": "ostserbien",
+   "b": "nis"
+  },
+  {
+   "a": "ostserbien",
+   "b": "sofia"
+  },
+  {
+   "a": "krusevac",
+   "b": "nis"
+  },
+  {
+   "a": "nis",
+   "b": "vranje"
+  },
+  {
+   "a": "nis",
+   "b": "sofia",
+   "note": "Dragoman-Pass über Pirot"
+  },
+  {
+   "a": "vranje",
+   "b": "skopje",
+   "note": "Morava-Vardar-Senke über Preševo und Kumanovo"
+  },
+  {
+   "a": "vranje",
+   "b": "sofia"
+  },
+  {
+   "a": "vranje",
+   "b": "pirin"
+  },
+  {
+   "a": "nordmontenegro",
+   "b": "podgorica"
+  },
+  {
+   "a": "nordmontenegro",
+   "b": "sarajevo"
+  },
+  {
+   "a": "podgorica",
+   "b": "montenegro_kueste"
+  },
+  {
+   "a": "podgorica",
+   "b": "herzegowina"
+  },
+  {
+   "a": "podgorica",
+   "b": "shkoder",
+   "note": "Übergang bei Tuzi (Božaj/Hani i Hotit) am nordöstlichen Arm des Skutarisees"
+  },
+  {
+   "a": "montenegro_kueste",
+   "b": "herzegowina"
+  },
+  {
+   "a": "montenegro_kueste",
+   "b": "shkoder",
+   "note": "Küstenweg über Ulcinj und die Buna"
+  },
+  {
+   "a": "montenegro_kueste",
+   "b": "foggia",
+   "sea": true,
+   "note": "Südliche Adria nach Kotor und Bar"
+  },
+  {
+   "a": "montenegro_kueste",
+   "b": "bari",
+   "sea": true,
+   "note": "Adria: Bari – Bar"
+  },
+  {
+   "a": "ostbosnien",
+   "b": "sarajevo"
+  },
+  {
+   "a": "sarajevo",
+   "b": "herzegowina"
+  },
+  {
+   "a": "sarajevo",
+   "b": "dalmatien"
+  },
+  {
+   "a": "herzegowina",
+   "b": "dalmatien"
+  },
+  {
+   "a": "dalmatien",
+   "b": "foggia",
+   "sea": true,
+   "note": "Adria: Gargano – Mitteldalmatien"
+  },
+  {
+   "a": "kukes",
+   "b": "shkoder"
+  },
+  {
+   "a": "kukes",
+   "b": "tirana"
+  },
+  {
+   "a": "kukes",
+   "b": "tetovo"
+  },
+  {
+   "a": "shkoder",
+   "b": "tirana"
+  },
+  {
+   "a": "tirana",
+   "b": "vlora"
+  },
+  {
+   "a": "tirana",
+   "b": "tetovo"
+  },
+  {
+   "a": "tirana",
+   "b": "bitola",
+   "note": "Pass nördlich des Ohridsees"
+  },
+  {
+   "a": "tirana",
+   "b": "bari",
+   "sea": true,
+   "note": "Adria: Bari – Durrës"
+  },
+  {
+   "a": "tirana",
+   "b": "brindisi",
+   "sea": true,
+   "note": "See- und Luftkorridor Brindisi – Durrës"
+  },
+  {
+   "a": "vlora",
+   "b": "bitola",
+   "note": "über Korça"
+  },
+  {
+   "a": "vlora",
+   "b": "epirus"
+  },
+  {
+   "a": "vlora",
+   "b": "westmakedonien"
+  },
+  {
+   "a": "vlora",
+   "b": "brindisi",
+   "sea": true,
+   "note": "Straße von Otranto: Brindisi – Vlora"
+  },
+  {
+   "a": "tetovo",
+   "b": "skopje"
+  },
+  {
+   "a": "tetovo",
+   "b": "bitola"
+  },
+  {
+   "a": "skopje",
+   "b": "bitola"
+  },
+  {
+   "a": "skopje",
+   "b": "vardar"
+  },
+  {
+   "a": "skopje",
+   "b": "pirin",
+   "note": "Straße über Kriva Palanka nach Kyustendil"
+  },
+  {
+   "a": "bitola",
+   "b": "vardar"
+  },
+  {
+   "a": "bitola",
+   "b": "westmakedonien"
+  },
+  {
+   "a": "bitola",
+   "b": "thessaloniki"
+  },
+  {
+   "a": "vardar",
+   "b": "pirin"
+  },
+  {
+   "a": "vardar",
+   "b": "thessaloniki",
+   "note": "Vardartal nach Thessaloniki"
+  },
+  {
+   "a": "sofia",
+   "b": "pirin",
+   "note": "Struma-Tal"
+  },
+  {
+   "a": "pirin",
+   "b": "thessaloniki",
+   "note": "Struma-Durchbruch"
+  },
+  {
+   "a": "epirus",
+   "b": "westmakedonien"
+  },
+  {
+   "a": "epirus",
+   "b": "brindisi",
+   "sea": true,
+   "note": "Straße von Otranto nach Korfu und Epirus"
+  },
+  {
+   "a": "westmakedonien",
+   "b": "thessaloniki"
+  },
+  {
+   "a": "kampanien",
+   "b": "foggia"
+  },
+  {
+   "a": "kampanien",
+   "b": "bari"
+  },
+  {
+   "a": "foggia",
+   "b": "bari"
+  },
+  {
+   "a": "bari",
+   "b": "brindisi"
+  }
+ ],
+ "closed": [
+  {
+   "a": "gnjilane",
+   "b": "tetovo",
+   "note": "Šar-Gebirge"
+  },
+  {
+   "a": "pec",
+   "b": "podgorica"
+  },
+  {
+   "a": "pec",
+   "b": "shkoder"
+  },
+  {
+   "a": "dukagjin",
+   "b": "shkoder"
+  },
+  {
+   "a": "prizren",
+   "b": "tetovo",
+   "note": "Šar-Gebirge"
+  },
+  {
+   "a": "podgorica",
+   "b": "sarajevo"
+  }
+ ],
+ "features": [
+  {
+   "type": "city",
+   "lon": 20.46,
+   "lat": 44.82,
+   "id": "belgrad"
+  },
+  {
+   "type": "city",
+   "lon": 19.84,
+   "lat": 45.26,
+   "id": "novi-sad"
+  },
+  {
+   "type": "city",
+   "lon": 20.91,
+   "lat": 44.01,
+   "id": "kragujevac"
+  },
+  {
+   "type": "city",
+   "lon": 21.9,
+   "lat": 43.32,
+   "id": "ni"
+  },
+  {
+   "type": "city",
+   "lon": 21.16,
+   "lat": 42.66,
+   "id": "pri-tina"
+  },
+  {
+   "type": "city",
+   "lon": 20.87,
+   "lat": 42.89,
+   "id": "mitrovica"
+  },
+  {
+   "type": "city",
+   "lon": 20.29,
+   "lat": 42.66,
+   "id": "pe"
+  },
+  {
+   "type": "city",
+   "lon": 20.43,
+   "lat": 42.38,
+   "id": "akovica"
+  },
+  {
+   "type": "city",
+   "lon": 20.74,
+   "lat": 42.21,
+   "id": "prizren"
+  },
+  {
+   "type": "city",
+   "lon": 19.26,
+   "lat": 42.44,
+   "id": "podgorica"
+  },
+  {
+   "type": "city",
+   "lon": 18.41,
+   "lat": 43.86,
+   "id": "sarajevo"
+  },
+  {
+   "type": "city",
+   "lon": 18.67,
+   "lat": 44.54,
+   "id": "tuzla"
+  },
+  {
+   "type": "city",
+   "lon": 16.44,
+   "lat": 43.51,
+   "id": "split"
+  },
+  {
+   "type": "city",
+   "lon": 19.82,
+   "lat": 41.33,
+   "id": "tirana"
+  },
+  {
+   "type": "city",
+   "lon": 19.45,
+   "lat": 41.32,
+   "id": "durr-s"
+  },
+  {
+   "type": "city",
+   "lon": 20.42,
+   "lat": 42.08,
+   "id": "kuk-s"
+  },
+  {
+   "type": "city",
+   "lon": 21.43,
+   "lat": 42.0,
+   "id": "skopje"
+  },
+  {
+   "type": "city",
+   "lon": 21.72,
+   "lat": 42.13,
+   "id": "kumanovo"
+  },
+  {
+   "type": "city",
+   "lon": 20.97,
+   "lat": 42.0,
+   "id": "tetovo"
+  },
+  {
+   "type": "city",
+   "lon": 23.32,
+   "lat": 42.7,
+   "id": "sofia"
+  },
+  {
+   "type": "city",
+   "lon": 22.94,
+   "lat": 40.64,
+   "id": "thessaloniki"
+  },
+  {
+   "type": "city",
+   "lon": 14.27,
+   "lat": 40.85,
+   "id": "neapel"
+  },
+  {
+   "type": "city",
+   "lon": 16.87,
+   "lat": 41.12,
+   "id": "bari"
+  },
+  {
+   "type": "city",
+   "lon": 17.94,
+   "lat": 40.64,
+   "id": "brindisi"
+  },
+  {
+   "type": "fort",
+   "lon": 15.72,
+   "lat": 41.54,
+   "id": "amendola"
+  },
+  {
+   "type": "fort",
+   "lon": 16.93,
+   "lat": 40.78,
+   "id": "gioia-del-colle"
+  },
+  {
+   "type": "fort",
+   "lon": 21.04,
+   "lat": 42.57,
+   "id": "slatina"
+  },
+  {
+   "type": "battle",
+   "lon": 20.81,
+   "lat": 42.77,
+   "id": "prekaz-1998"
+  },
+  {
+   "type": "battle",
+   "lon": 20.39,
+   "lat": 42.53,
+   "id": "glodjane-1998"
+  },
+  {
+   "type": "battle",
+   "lon": 21.02,
+   "lat": 42.44,
+   "id": "ra-ak-1999"
+  },
+  {
+   "type": "battle",
+   "lon": 20.39,
+   "lat": 42.39,
+   "id": "meja-1999"
+  },
+  {
+   "type": "battle",
+   "lon": 20.19,
+   "lat": 42.49,
+   "id": "ko-are-1999"
+  },
+  {
+   "type": "battle",
+   "lon": 20.52,
+   "lat": 42.21,
+   "id": "pa-trik-1999"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     19.1,
+     45.25
+    ],
+    [
+     19.84,
+     45.25
+    ],
+    [
+     20.45,
+     44.83
+    ],
+    [
+     21.3,
+     44.75
+    ],
+    [
+     22.15,
+     44.5
+    ],
+    [
+     22.55,
+     44.65
+    ],
+    [
+     22.7,
+     44.2
+    ]
+   ],
+   "id": "donau"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     18.45,
+     45.05
+    ],
+    [
+     19.2,
+     44.9
+    ],
+    [
+     19.7,
+     44.75
+    ],
+    [
+     20.45,
+     44.82
+    ]
+   ],
+   "id": "save"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     18.85,
+     43.45
+    ],
+    [
+     19.0,
+     43.75
+    ],
+    [
+     19.35,
+     43.96
+    ],
+    [
+     19.15,
+     44.4
+    ],
+    [
+     19.35,
+     44.88
+    ]
+   ],
+   "id": "drina"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     21.85,
+     42.5
+    ],
+    [
+     21.95,
+     43.0
+    ],
+    [
+     21.82,
+     43.35
+    ],
+    [
+     21.4,
+     43.68
+    ],
+    [
+     21.25,
+     44.15
+    ],
+    [
+     21.05,
+     44.68
+    ]
+   ],
+   "id": "morava"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     20.25,
+     42.84
+    ],
+    [
+     20.87,
+     42.89
+    ],
+    [
+     20.75,
+     43.2
+    ],
+    [
+     20.63,
+     43.52
+    ],
+    [
+     20.72,
+     43.72
+    ]
+   ],
+   "id": "ibar"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     20.32,
+     42.68
+    ],
+    [
+     20.52,
+     42.36
+    ],
+    [
+     20.62,
+     42.2
+    ],
+    [
+     20.4,
+     42.08
+    ],
+    [
+     19.9,
+     42.15
+    ],
+    [
+     19.55,
+     42.02
+    ],
+    [
+     19.58,
+     41.76
+    ]
+   ],
+   "id": "drin"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     20.95,
+     41.95
+    ],
+    [
+     21.43,
+     42.0
+    ],
+    [
+     21.78,
+     41.72
+    ],
+    [
+     22.25,
+     41.4
+    ],
+    [
+     22.52,
+     41.13
+    ],
+    [
+     22.72,
+     40.65
+    ]
+   ],
+   "id": "vardar"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     19.55,
+     42.58
+    ],
+    [
+     19.95,
+     42.5
+    ],
+    [
+     20.18,
+     42.55
+    ],
+    [
+     20.25,
+     42.75
+    ]
+   ],
+   "id": "prokletije-albanische-alpen"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     20.55,
+     41.95
+    ],
+    [
+     20.78,
+     42.08
+    ],
+    [
+     21.12,
+     42.18
+    ]
+   ],
+   "id": "ar-gebirge"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     20.72,
+     43.42
+    ],
+    [
+     20.85,
+     43.26
+    ],
+    [
+     21.02,
+     43.1
+    ]
+   ],
+   "id": "kopaonik"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     16.8,
+     43.75
+    ],
+    [
+     17.65,
+     43.45
+    ],
+    [
+     18.45,
+     43.25
+    ],
+    [
+     19.05,
+     43.12
+    ]
+   ],
+   "id": "dinarisches-gebirge"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     22.65,
+     43.45
+    ],
+    [
+     23.2,
+     43.15
+    ],
+    [
+     23.45,
+     42.18
+    ]
+   ],
+   "id": "balkangebirge-und-rila"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     20.75,
+     40.4
+    ],
+    [
+     21.05,
+     40.05
+    ],
+    [
+     21.25,
+     39.8
+    ]
+   ],
+   "id": "pindos"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     14.55,
+     41.45
+    ],
+    [
+     15.15,
+     41.05
+    ],
+    [
+     15.75,
+     40.6
+    ],
+    [
+     16.15,
+     40.15
+    ]
+   ],
+   "id": "apennin"
+  }
+ ]
+}

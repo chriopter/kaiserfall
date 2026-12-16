@@ -10,12 +10,23 @@ scenarios/
     218bc-hannibal/         Hannibal's War
     626bc-assyria/          The Fall of Assyria
     1754-north-america/     The War for the Continent
+    1524-peasants-war/      The Peasants' War
+    1618-thirty-years-war/  The Thirty Years' War
+    1939-europe/            The Second World War in Europe
+    1955-vietnam/           The Vietnam War
+    1998-kosovo/            The Kosovo War
+  journeys/
+    1271-marco-polo/        The Journey of Marco Polo
+    1325-ibn-battuta/       The Travels of Ibn Battuta
+    1405-zheng-he/          The Voyages of Zheng He
+    odyssey/                The Odyssey
   fictional/
     continents/             Battle for the Continents
   check.py                  checks every scenario
 ```
 
-`historic/` is what happened, `fictional/` is made up. The film of a fictional scenario
+`historic/` is what happened, `journeys/` are travels told on a map whose lands are dealt (the Odyssey
+is a legend, and its film says so), `fictional/` is made up. The film of a fictional scenario
 begins by saying so.
 
 ## Inside a scenario
@@ -70,7 +81,7 @@ material `team` takes them, `own` stays as painted.
 
 ## State
 
-All five scenarios are here and whole (`python3 scenarios/check.py`). The running game still
+All fourteen scenarios of the running game are here and whole (`python3 scenarios/check.py`). The running game still
 reads them from the old repository; until it moves, changes are made there and exported to here.
 
 Music and sounds are code, not files: `assets/sound/`.

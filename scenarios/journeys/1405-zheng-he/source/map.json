@@ -1,0 +1,1002 @@
+{
+ "window": {
+  "west": 37.0,
+  "east": 123.0,
+  "south": -9.0,
+  "north": 34.5
+ },
+ "options": {
+  "landCells": 1750,
+  "reachKm": 480,
+  "mountainCost": 3
+ },
+ "design_notes": [
+  "Reisekarte ohne Kriegsparteien ('sides' ist leer, keine Region hat 'holder' oder 'strength'); gespielt wird mit zufälliger Verteilung für 2 bis 6 Spieler.",
+  "Jede der 41 Regionen ist eine belegte Station (Hafenstadt, Residenz oder Inselgruppe, kein Staatsname) der sieben Ming-Expeditionen von 1405 bis 1433 oder der zugehörigen Teilgesandtschaften und der Mao-Kun-Seekarte.",
+  "Eng benachbarte Anlaufhäfen wurden zugunsten der wichtigsten Station zusammengelegt, damit alle Gebiete auf 1400 px Bildschirmbreite klar getrennt bleiben: Quanzhou bei Changle, Tuban und Gresik bei Surabaya, Pahang bei Kelantan, Lambri, Lide und Aru bei Samudera, Sonargaon bei Pandua, Beruwala und Kotte bei Galle, Cochin und Quilon bei Calicut, Maskat bei Qalhat, Dschidda bei Mekka sowie Barawa und Mombasa bei Juba und Malindi (Begründungen im dossier.md).",
+  "Die 8 Gruppen bilden die Etappen der Fahrt in ihrer Reihenfolge von der chinesischen Küste bis Ostafrika, jeweils 4 bis 6 Stationen groß.",
+  "In 'borders' steht zuerst die Route aus journey.json Station für Station in ihrer Reihenfolge, danach die belegten Seitenwege, Landpässe und Monsunrouten des frühen 15. Jahrhunderts. Alle 37 Seeverbindungen verlaufen kreuzungsfrei; jede Station hat mindestens 2 und höchstens 5 Verbindungen, jede Etappe mindestens 2 unabhängige Zugänge."
+ ],
+ "regions": [
+  {
+   "id": "nanjing",
+   "lon": 118.75,
+   "lat": 32.08,
+   "note": "Auf der Schatzschiff-Werft und den Longjiang-Werften am Jangtsekiang bauten Zehntausende dienstverpflichtete Handwerker die Hochseeflotten, die ab 1405 ausliefen und im Juli 1433 heimkehrten."
+  },
+  {
+   "id": "liujiagang",
+   "lon": 121.18,
+   "lat": 31.48,
+   "note": "Am Tiefwasserhafen in der Jangtsemündung sammelten sich die Geschwader zur Ausfahrt, und Zheng He ließ hier im März 1431 eine Stele für die Meeresgöttin Tianfei errichten."
+  },
+  {
+   "id": "changle",
+   "lon": 119.53,
+   "lat": 25.96,
+   "note": "In der Mündung des Min-Flusses in Fujian warteten die Flotten auf den winterlichen Nordostmonsun, ehe Zheng He Ende 1431 auf einer zweiten großen Stele Bilanz über die sieben Fahrten zog."
+  },
+  {
+   "id": "guangzhou",
+   "lon": 113.26,
+   "lat": 23.13,
+   "note": "Die alte Hafenmetropole am Perlfluss diente dem Küstenverkehr und der Versorgung entlang der auf der Mao-Kun-Seekarte verzeichneten Route nach Süden."
+  },
+  {
+   "id": "qiongzhou",
+   "lon": 110.35,
+   "lat": 19.99,
+   "note": "Der Hafen im Norden der Insel Hainan markierte auf den Navigationskarten der Flotte den letzten chinesischen Küstenstützpunkt vor der Überfahrt nach Champa."
+  },
+  {
+   "id": "qui_nhon",
+   "lon": 109.18,
+   "lat": 13.78,
+   "note": "Der Hafen Xinzhou nahe der Hauptstadt Vijaya im Königreich Champa war auf allen sieben Fahrten das erste ausländische Anlaufziel nach der Überquerung des Südchinesischen Meeres."
+  },
+  {
+   "id": "brunei",
+   "lon": 114.94,
+   "lat": 4.89,
+   "note": "Das Reich Boni auf Borneo tauschte ab 1405 Gesandtschaften mit dem Ming-Hof aus, und sein König starb 1408 in Nanjing; die genaue Gleichsetzung mit Brunei und ein Anlauf der Hauptflotte sind umstritten."
+  },
+  {
+   "id": "gelam",
+   "lon": 110.35,
+   "lat": -2.85,
+   "note": "Bei der holzreichen Insel Jiaolan vor Südwestborneo ging Fei Xin während der Fahrten vor Anker und beschrieb die Nachkommen dort gestrandeter Soldaten eines früheren Yuan-Feldzugs."
+  },
+  {
+   "id": "surabaya",
+   "lon": 112.74,
+   "lat": -7.25,
+   "note": "Über Ostjavas Häfen trieb die Flotte Handel mit dem Reich Majapahit, wo 1407 in einem lokalen Bürgerkrieg 170 Mann von Zheng Hes Leuten getötet wurden und der König eine hohe Goldbuße leisten musste."
+  },
+  {
+   "id": "palembang",
+   "lon": 104.76,
+   "lat": -2.99,
+   "note": "Am Musi-Fluss auf Sumatra besiegte Zheng He 1407 die Flotte des chinesischen Hafenfürsten Chen Zuyi in einer blutigen Schlacht, nahm ihn zur Hinrichtung nach Nanjing mit und setzte Shi Jinqing als Ming-Befriedungskommissar ein."
+  },
+  {
+   "id": "samudera",
+   "lon": 97.14,
+   "lat": 5.18,
+   "note": "Der Pfefferhafen im Norden Sumatras war der Sammelpunkt für die Fahrt in den Indischen Ozean; 1415 griff Zheng He hier in einen Thronstreit ein und führte den Rebellen Sekandar zur Hinrichtung nach China."
+  },
+  {
+   "id": "malakka",
+   "lon": 102.25,
+   "lat": 2.19,
+   "note": "An der Meerenge von Malakka erhob der Ming-Hof den örtlichen Herrscher zum König gegen die Ansprüche Siams und Javas, während Zheng He ein befestigtes Palisadenlager für Vorräte und Schätze errichtete."
+  },
+  {
+   "id": "kelantan",
+   "lon": 102.24,
+   "lat": 6.13,
+   "note": "Das Reich an der Ostküste der Malaiischen Halbinsel sandte 1411 Tribut, erhielt auf der vierten Fahrt (um 1414) kaiserliche Seidengeschenke und ist auf der Mao-Kun-Seekarte verzeichnet."
+  },
+  {
+   "id": "angkor",
+   "lon": 103.86,
+   "lat": 13.41,
+   "note": "Das Khmer-Reich Zhenla empfing wiederholt Ming-Gesandte, entsandte Elefanten und Räucherwerk als Tribut und wurde von Fei Xin in seinem Reisebericht festgehalten."
+  },
+  {
+   "id": "ayutthaya",
+   "lon": 100.57,
+   "lat": 14.35,
+   "note": "In der siamesischen Hauptstadt am Chao Phraya erhandelten Ming-Geschwader ab 1408 Sapanholz, Elfenbein und Gewürze und mahnten den König, das unter Ming-Schutz gestellte Malakka nicht anzugreifen."
+  },
+  {
+   "id": "martaban",
+   "lon": 97.6,
+   "lat": 16.53,
+   "note": "Der Hafen Unterbirmas war auf der Mao-Kun-Seekarte als Küstenstation verzeichnet und lieferte die großen glasierten Vorratskrüge, in denen die Schiffe Trinkwasser und Lebensmittel führten."
+  },
+  {
+   "id": "andamanen",
+   "lon": 92.78,
+   "lat": 12.15,
+   "points": [
+    [
+     93.5,
+     8.0
+    ]
+   ],
+   "note": "Die Mao-Kun-Seekarte verzeichnet sowohl die Andamanen (Andeman shan) als auch südlich die Nikobaren (Cuilanyu), wo Schiffe im November 1432 drei Tage vor Sturm ankerten und Kokosnüsse gegen Eisen tauschten."
+  },
+  {
+   "id": "chittagong",
+   "lon": 91.83,
+   "lat": 22.34,
+   "note": "Im Haupthafen Bengalens gingen Teilflotten unter Hou Xian (1415, 1420) und auf einer späteren Reise auch der Dolmetscher Ma Huan an Land und stiegen für die Weiterfahrt ins Landesinnere auf Flussboote um."
+  },
+  {
+   "id": "pandua",
+   "lon": 88.16,
+   "lat": 25.13,
+   "note": "Am Hof des Sultans von Bengalen wurden Ming-Gesandtschaften mehrfach empfangen, und von hier gelangte 1414 eine afrikanische Giraffe als glückverheißendes Qilin an den Kaiserhof."
+  },
+  {
+   "id": "jaunpur",
+   "lon": 82.68,
+   "lat": 25.75,
+   "note": "In die nordindische Residenz des Sultanats Jaunpur zog Zheng Hes Mitbefehlshaber Hou Xian 1420 im Auftrag Kaiser Yongles, um einen drohenden Krieg gegen das verbündete Bengalen diplomatisch abzuwenden."
+  },
+  {
+   "id": "puri",
+   "lon": 85.83,
+   "lat": 19.81,
+   "note": "Die Tempel- und Küstenstadt in Orissa ist auf der Mao-Kun-Seekarte als Landmarke an der Ostküste Indiens zwischen Bengalen und der Koromandelküste eingetragen."
+  },
+  {
+   "id": "nagapattinam",
+   "lon": 79.84,
+   "lat": 10.77,
+   "note": "Der Hafen an der tamilischen Koromandelküste besaß seit dem Mittelalter eine bekannte chinesische Ziegelpagode und lag an der auf der Mao-Kun-Karte verzeichneten Passage nach Ceylon."
+  },
+  {
+   "id": "galle",
+   "lon": 80.22,
+   "lat": 6.03,
+   "note": "Auf Ceylon hinterließ Zheng He 1409 eine dreisprachige Stele auf Chinesisch, Tamil und Persisch und nahm 1411 nach Kämpfen um das nahe Kotte den König Alakeshvara gefangen nach Nanjing mit."
+  },
+  {
+   "id": "male",
+   "lon": 73.51,
+   "lat": 4.18,
+   "note": "Auf den Atollen der Malediven luden die Flotten ab der vierten Fahrt Kokosfasertaue, Ambra und Trockenfisch für die offene Überfahrt nach Arabien und Ostafrika."
+  },
+  {
+   "id": "calicut",
+   "lon": 75.78,
+   "lat": 11.25,
+   "note": "Die Pfeffermetropole des Zamorin an der Malabarküste war das Endziel der ersten drei Reisen und der wichtigste Knotenpunkt aller sieben Fahrten; ob Zheng He 1433 hier oder bis 1435 in Nanjing starb, ist umstritten."
+  },
+  {
+   "id": "honavar",
+   "lon": 74.44,
+   "lat": 14.28,
+   "note": "Der Hafen Hennuer an der Küste Karnatakas ist auf der Mao-Kun-Seekarte und in den Ming-Berichten als Zwischenstation des Pferde- und Gewürzhandels nördlich von Calicut verzeichnet."
+  },
+  {
+   "id": "cambay",
+   "lon": 72.62,
+   "lat": 22.31,
+   "note": "Die Handelsstadt am Golf von Khambhat in Gujarat erscheint auf der Mao-Kun-Seekarte als Knotenpunkt des Baumwoll- und Indigoexports in den Persischen Golf und ans Rote Meer."
+  },
+  {
+   "id": "diul_sind",
+   "lon": 67.92,
+   "lat": 24.75,
+   "note": "Das Hafengebiet an der Indusmündung in Sindh markiert auf der Mao-Kun-Seekarte den Übergang von der nordwestindischen Küste zur Küstenfahrt entlang Makrans."
+  },
+  {
+   "id": "gwadar",
+   "lon": 62.33,
+   "lat": 25.18,
+   "note": "Der Ankerplatz Kewada'er an der trockenen Küste Makrans ist auf der Mao-Kun-Seekarte als Orientierungspunkt auf dem Seeweg vor der Einfahrt in die Straße von Hormus eingetragen."
+  },
+  {
+   "id": "hormus",
+   "lon": 56.45,
+   "lat": 27.06,
+   "note": "Die Inselstadt am Eingang des Persischen Golfs war von der vierten bis zur siebten Reise der westliche Endhafen der Hauptflotte, wo Perlen, Edelsteine und Pferde gegen Seide und Porzellan gehandelt wurden."
+  },
+  {
+   "id": "qalhat",
+   "lon": 59.37,
+   "lat": 22.7,
+   "note": "Die omanische Hafenstadt gegenüber von Hormus lag an der Ausfahrt des Golfs von Oman und ist auf der Mao-Kun-Seekarte als Station auf dem Weg nach Südarabien verzeichnet."
+  },
+  {
+   "id": "dhofar",
+   "lon": 54.09,
+   "lat": 17.01,
+   "note": "In der südomanischen Hafenstadt bei Salalah erwarben Ming-Geschwader ab der fünften Reise Weihrauch, Aloe, Myrrhe und Strauße im Tausch gegen Porzellan und Seidenstoffe."
+  },
+  {
+   "id": "al_schihr",
+   "lon": 49.61,
+   "lat": 14.76,
+   "note": "Der Küstenabschnitt des Hadramaut zwischen Dhofar und Aden wird meist mit dem in den Flottenchroniken und auf der Mao-Kun-Karte genannten Hafen Lasa gleichgesetzt, doch die Verortung ist umstritten."
+  },
+  {
+   "id": "aden",
+   "lon": 45.03,
+   "lat": 12.78,
+   "note": "Im Haupthafen des rasulidischen Jemen am Eingang zum Roten Meer landeten ab 1419 chinesische Teilflotten, deren Gesandte vom Sultan al-Malik al-Nasir Ahmad im Landesinneren empfangen wurden."
+  },
+  {
+   "id": "mekka",
+   "lon": 39.83,
+   "lat": 21.42,
+   "note": "Über Dschidda reisten auf der siebten Fahrt (1432) sieben chinesische Gesandte nach Mekka (Tianfang) und brachten ein Bild der Kaaba heim; ob der Chronist Ma Huan selbst darunter war, ist in der Forschung umstritten."
+  },
+  {
+   "id": "medina",
+   "lon": 39.61,
+   "lat": 24.47,
+   "note": "Die Stadt des Prophetengrabes nördlich von Mekka beschrieb Ma Huan in seinem Kapitel über Tianfang als Modina; ob die sieben Gesandten selbst bis Medina weiterreisten, ist umstritten."
+  },
+  {
+   "id": "hafun",
+   "lon": 51.15,
+   "lat": 10.43,
+   "note": "Das vorgebirgige Kap Hafuni südlich von Kap Guardafui diente auf der Mao-Kun-Seekarte als markante afrikanische Landmarke für Schiffe zwischen dem Golf von Aden und der Küste Somalias."
+  },
+  {
+   "id": "sokotra",
+   "lon": 53.92,
+   "lat": 12.49,
+   "note": "Die Insel Sukutala am Ausgang des Golfs von Aden ist auf der Mao-Kun-Seekarte als Wegmarke auf den Überfahrten zwischen Südarabien und dem Horn von Afrika verzeichnet."
+  },
+  {
+   "id": "mogadischu",
+   "lon": 45.34,
+   "lat": 2.04,
+   "note": "Vor der mehrstöckig aus Stein erbauten, für ihre bogenkundigen Bewohner bekannten Handelsstadt an der Küste Somalias ankerten Ming-Geschwader ab der fünften Reise und nahmen Gesandte sowie Löwen und Strauße an Bord."
+  },
+  {
+   "id": "juba",
+   "lon": 42.6,
+   "lat": -0.22,
+   "note": "Die Küstensiedlung Zhubu an der Mündung des Flusses Jubba in Südsomalia sandte Tribut an den Yongle-Hof und wurde in Fei Xins Sammelbericht als karges Handelsland für Ambra und Straußenfedern geschildert."
+  },
+  {
+   "id": "malindi",
+   "lon": 40.12,
+   "lat": -3.22,
+   "note": "Die Swahili-Stadt schickte 1415 eine Gesandtschaft mit einer Giraffe an Kaiser Yongle und steht mit Mombasa im kartografisch umstrittenen Südabschnitt der Mao-Kun-Seekarte."
+  }
+ ],
+ "borders": [
+  {
+   "a": "nanjing",
+   "b": "liujiagang",
+   "note": "Fahrt flussabwärts auf dem unteren Jangtsekiang"
+  },
+  {
+   "a": "nanjing",
+   "b": "changle",
+   "note": "Binnenweg über Jiangxi und die Wuyi-Pässe nach Fujian"
+  },
+  {
+   "a": "liujiagang",
+   "b": "changle",
+   "note": "Küstengewässer von Zhejiang zwischen Jangtsemündung und Fujian"
+  },
+  {
+   "a": "changle",
+   "b": "guangzhou",
+   "note": "Küstenweg entlang Fujian und Guangdong"
+  },
+  {
+   "a": "changle",
+   "b": "qui_nhon",
+   "sea": true,
+   "note": "Direkte Monsunroute zwischen Champa und Fujian"
+  },
+  {
+   "a": "changle",
+   "b": "brunei",
+   "sea": true,
+   "note": "Östliche Seeroute (Dongyang) von Fujian nach Nordborneo"
+  },
+  {
+   "a": "guangzhou",
+   "b": "qiongzhou",
+   "sea": true,
+   "note": "Überfahrt zur Hainan-Straße"
+  },
+  {
+   "a": "qiongzhou",
+   "b": "qui_nhon",
+   "sea": true,
+   "note": "Seeweg von Hainan nach Champa mit dem Nordostmonsun"
+  },
+  {
+   "a": "qui_nhon",
+   "b": "brunei",
+   "sea": true,
+   "note": "Überfahrt quer über das Südchinesische Meer nach Boni"
+  },
+  {
+   "a": "qui_nhon",
+   "b": "malakka",
+   "sea": true,
+   "note": "Hauptroute von der Malakkastraße an Poulo Condor vorbei nach Champa"
+  },
+  {
+   "a": "qui_nhon",
+   "b": "angkor",
+   "note": "Handelsweg von Champa ins Mekongbecken"
+  },
+  {
+   "a": "brunei",
+   "b": "gelam",
+   "note": "Westküste und Stromtäler Borneos"
+  },
+  {
+   "a": "gelam",
+   "b": "surabaya",
+   "sea": true,
+   "note": "Überfahrt über die Javasee nach Ostjava"
+  },
+  {
+   "a": "gelam",
+   "b": "palembang",
+   "sea": true,
+   "note": "Karimata-Straße und Bangka-Passage"
+  },
+  {
+   "a": "surabaya",
+   "b": "palembang",
+   "sea": true,
+   "note": "Seeweg durch die westliche Javasee zur Musi-Mündung"
+  },
+  {
+   "a": "palembang",
+   "b": "samudera",
+   "sea": true,
+   "note": "Ostküste und Hochland Sumatras"
+  },
+  {
+   "a": "palembang",
+   "b": "malakka",
+   "note": "Südliche Einfahrt der Straße von Malakka"
+  },
+  {
+   "a": "samudera",
+   "b": "malakka",
+   "note": "Straße von Malakka"
+  },
+  {
+   "a": "samudera",
+   "b": "andamanen",
+   "sea": true,
+   "note": "Nikobaren-Passage (Cuilanyu) am Eingang zum Golf von Bengalen"
+  },
+  {
+   "a": "samudera",
+   "b": "galle",
+   "sea": true,
+   "note": "Hochseeroute über den südlichen Golf von Bengalen"
+  },
+  {
+   "a": "malakka",
+   "b": "kelantan",
+   "note": "Malaiische Halbinsel"
+  },
+  {
+   "a": "kelantan",
+   "b": "angkor",
+   "sea": true,
+   "note": "Überfahrt über den Golf von Siam nach Kambodscha"
+  },
+  {
+   "a": "kelantan",
+   "b": "ayutthaya",
+   "note": "Landenge von Kra entlang des Golfs von Siam"
+  },
+  {
+   "a": "angkor",
+   "b": "ayutthaya",
+   "note": "Landweg zwischen dem Khmer-Reich und dem Chao-Phraya-Becken"
+  },
+  {
+   "a": "ayutthaya",
+   "b": "martaban",
+   "note": "Drei-Pagoden-Pass durch das Tenasserim-Gebirge"
+  },
+  {
+   "a": "martaban",
+   "b": "andamanen",
+   "sea": true,
+   "note": "Andamanensee"
+  },
+  {
+   "a": "martaban",
+   "b": "chittagong",
+   "note": "Küstenschifffahrt entlang Arakan"
+  },
+  {
+   "a": "andamanen",
+   "b": "chittagong",
+   "sea": true,
+   "note": "Seeweg vom Inselbogen der Andamanen und Nikobaren nach Bengalen"
+  },
+  {
+   "a": "andamanen",
+   "b": "galle",
+   "sea": true,
+   "note": "Überfahrt von den Nikobaren (Cuilanyu) nach Ceylon"
+  },
+  {
+   "a": "chittagong",
+   "b": "pandua",
+   "note": "Fluss- und Landweg durch das Ganges-Brahmaputra-Delta"
+  },
+  {
+   "a": "pandua",
+   "b": "jaunpur",
+   "note": "Gangesebene, Route der Gesandtschaft Hou Xians 1420"
+  },
+  {
+   "a": "pandua",
+   "b": "puri",
+   "note": "Küstenstraße von Bengalen nach Orissa"
+  },
+  {
+   "a": "jaunpur",
+   "b": "puri",
+   "note": "Binnenstraße von der Gangesebene über Bihar nach Orissa"
+  },
+  {
+   "a": "puri",
+   "b": "nagapattinam",
+   "sea": true,
+   "note": "Küstenfahrt entlang der Ostküste Indiens"
+  },
+  {
+   "a": "nagapattinam",
+   "b": "galle",
+   "sea": true,
+   "note": "Überfahrt von der Koromandelküste nach Ceylon"
+  },
+  {
+   "a": "nagapattinam",
+   "b": "calicut",
+   "note": "Pass von Palghat durch die Westghats"
+  },
+  {
+   "a": "nagapattinam",
+   "b": "honavar",
+   "note": "Überlandweg durch Südindien (Vijayanagara)"
+  },
+  {
+   "a": "galle",
+   "b": "male",
+   "sea": true,
+   "note": "Seeweg von Ceylon zu den Malediven"
+  },
+  {
+   "a": "galle",
+   "b": "calicut",
+   "sea": true,
+   "note": "Direkter Seeweg zwischen Malabar und Ceylon"
+  },
+  {
+   "a": "male",
+   "b": "calicut",
+   "sea": true,
+   "note": "Überfahrt von den Malediven an die Malabarküste"
+  },
+  {
+   "a": "male",
+   "b": "mogadischu",
+   "sea": true,
+   "note": "Auf der Mao-Kun-Karte verzeichnete Hochseeroute von den Malediven nach Mogadischu"
+  },
+  {
+   "a": "male",
+   "b": "malindi",
+   "sea": true,
+   "note": "Rückfahrt über den Indischen Ozean mit dem Südwestmonsun"
+  },
+  {
+   "a": "calicut",
+   "b": "honavar",
+   "note": "Malabar- und Kanaraküste"
+  },
+  {
+   "a": "calicut",
+   "b": "dhofar",
+   "sea": true,
+   "note": "Monsunüberfahrt von Malabar an die südarabische Weihrauchküste"
+  },
+  {
+   "a": "honavar",
+   "b": "cambay",
+   "sea": true,
+   "note": "Konkanküste nach Gujarat"
+  },
+  {
+   "a": "cambay",
+   "b": "diul_sind",
+   "note": "Küsten- und Landweg über Kutch an das Indusdelta"
+  },
+  {
+   "a": "cambay",
+   "b": "qalhat",
+   "sea": true,
+   "note": "Pferde- und Baumwollroute zwischen Gujarat und Oman"
+  },
+  {
+   "a": "diul_sind",
+   "b": "gwadar",
+   "note": "Küste von Sindh und Belutschistan"
+  },
+  {
+   "a": "gwadar",
+   "b": "hormus",
+   "note": "Küste von Makran bis zur Straße von Hormus"
+  },
+  {
+   "a": "gwadar",
+   "b": "qalhat",
+   "sea": true,
+   "note": "Überfahrt über den Ausgang des Golfs von Oman"
+  },
+  {
+   "a": "hormus",
+   "b": "qalhat",
+   "sea": true,
+   "note": "Straße von Hormus und Golf von Oman"
+  },
+  {
+   "a": "qalhat",
+   "b": "dhofar",
+   "note": "Küste Omans"
+  },
+  {
+   "a": "dhofar",
+   "b": "al_schihr",
+   "note": "Weihrauchküste des Hadramaut"
+  },
+  {
+   "a": "dhofar",
+   "b": "sokotra",
+   "sea": true,
+   "note": "Überfahrt von Südoman nach Sokotra"
+  },
+  {
+   "a": "al_schihr",
+   "b": "aden",
+   "note": "Südjemenitische Küstenstraße"
+  },
+  {
+   "a": "al_schihr",
+   "b": "sokotra",
+   "sea": true,
+   "note": "Überfahrt vom Hadramaut nach Sokotra"
+  },
+  {
+   "a": "aden",
+   "b": "mekka",
+   "sea": true,
+   "note": "Fahrt durch Bab al-Mandab und das Rote Meer nach Dschidda"
+  },
+  {
+   "a": "aden",
+   "b": "medina",
+   "sea": true,
+   "note": "Regionaler Schifffahrtsweg durch das Rote Meer zum Hafen Yanbu (keine belegte Ming-Fahrt)"
+  },
+  {
+   "a": "aden",
+   "b": "hafun",
+   "sea": true,
+   "note": "Überfahrt über den Golf von Aden zum Horn von Afrika"
+  },
+  {
+   "a": "mekka",
+   "b": "medina",
+   "note": "Pilgerstraße durch den Hedschas"
+  },
+  {
+   "a": "hafun",
+   "b": "sokotra",
+   "sea": true,
+   "note": "Guardafui-Kanal"
+  },
+  {
+   "a": "hafun",
+   "b": "mogadischu",
+   "sea": true,
+   "note": "Küstenfahrt entlang des Horns von Afrika"
+  },
+  {
+   "a": "sokotra",
+   "b": "mogadischu",
+   "sea": true,
+   "note": "Seeweg vor der Küste Somalias nach Süden"
+  },
+  {
+   "a": "mogadischu",
+   "b": "juba",
+   "note": "Benadirküste Somalias"
+  },
+  {
+   "a": "juba",
+   "b": "malindi",
+   "note": "Nördliche Swahili-Küste"
+  }
+ ],
+ "closed": [],
+ "features": [
+  {
+   "type": "city",
+   "lon": 118.78,
+   "lat": 32.06,
+   "id": "nanjing"
+  },
+  {
+   "type": "fort",
+   "lon": 102.25,
+   "lat": 2.19,
+   "id": "malakka-guanchang"
+  },
+  {
+   "type": "city",
+   "lon": 75.78,
+   "lat": 11.25,
+   "id": "calicut"
+  },
+  {
+   "type": "city",
+   "lon": 56.45,
+   "lat": 27.06,
+   "id": "hormus"
+  },
+  {
+   "type": "city",
+   "lon": 45.03,
+   "lat": 12.78,
+   "id": "aden"
+  },
+  {
+   "type": "city",
+   "lon": 39.83,
+   "lat": 21.42,
+   "id": "mekka"
+  },
+  {
+   "type": "city",
+   "lon": 45.34,
+   "lat": 2.04,
+   "id": "mogadischu"
+  },
+  {
+   "type": "city",
+   "lon": 40.12,
+   "lat": -3.22,
+   "id": "malindi"
+  },
+  {
+   "type": "battle",
+   "lon": 104.76,
+   "lat": -2.99,
+   "id": "palembang-1407"
+  },
+  {
+   "type": "battle",
+   "lon": 79.9,
+   "lat": 6.89,
+   "id": "kotte-1411"
+  },
+  {
+   "type": "battle",
+   "lon": 97.14,
+   "lat": 5.18,
+   "id": "samudera-1415"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     115.5,
+     30.0
+    ],
+    [
+     117.2,
+     30.8
+    ],
+    [
+     118.75,
+     32.08
+    ],
+    [
+     120.2,
+     31.95
+    ],
+    [
+     121.3,
+     31.55
+    ]
+   ],
+   "id": "jangtsekiang"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     110.5,
+     23.4
+    ],
+    [
+     112.0,
+     23.1
+    ],
+    [
+     113.3,
+     23.1
+    ],
+    [
+     113.7,
+     22.5
+    ]
+   ],
+   "id": "perlfluss"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     104.0,
+     16.0
+    ],
+    [
+     105.8,
+     13.8
+    ],
+    [
+     104.9,
+     11.6
+    ],
+    [
+     106.5,
+     9.8
+    ]
+   ],
+   "id": "mekong"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     100.1,
+     16.2
+    ],
+    [
+     100.57,
+     14.35
+    ],
+    [
+     100.6,
+     13.5
+    ]
+   ],
+   "id": "chao-phraya"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     81.9,
+     25.4
+    ],
+    [
+     83.0,
+     25.3
+    ],
+    [
+     85.2,
+     25.6
+    ],
+    [
+     88.0,
+     24.8
+    ],
+    [
+     89.8,
+     23.8
+    ],
+    [
+     90.7,
+     22.6
+    ]
+   ],
+   "id": "ganges"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     69.0,
+     27.5
+    ],
+    [
+     68.3,
+     26.0
+    ],
+    [
+     68.0,
+     24.8
+    ],
+    [
+     67.5,
+     24.0
+    ]
+   ],
+   "id": "indus"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     42.3,
+     2.2
+    ],
+    [
+     42.5,
+     1.0
+    ],
+    [
+     42.62,
+     -0.25
+    ]
+   ],
+   "id": "jubba"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     116.5,
+     26.2
+    ],
+    [
+     117.6,
+     27.4
+    ],
+    [
+     118.6,
+     28.3
+    ]
+   ],
+   "id": "wuyi-gebirge"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     106.8,
+     16.2
+    ],
+    [
+     107.6,
+     14.8
+    ],
+    [
+     108.1,
+     12.5
+    ]
+   ],
+   "id": "annamitisches-gebirge"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     98.3,
+     17.2
+    ],
+    [
+     98.8,
+     15.2
+    ],
+    [
+     99.1,
+     12.5
+    ],
+    [
+     99.0,
+     10.2
+    ]
+   ],
+   "id": "tenasserim-gebirge"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     93.2,
+     21.8
+    ],
+    [
+     93.8,
+     20.0
+    ],
+    [
+     94.3,
+     18.2
+    ]
+   ],
+   "id": "arakan-joma"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     73.7,
+     18.8
+    ],
+    [
+     74.5,
+     15.5
+    ],
+    [
+     75.8,
+     12.2
+    ],
+    [
+     77.1,
+     9.8
+    ]
+   ],
+   "id": "westghats"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     56.3,
+     25.6
+    ],
+    [
+     57.5,
+     23.3
+    ],
+    [
+     59.1,
+     22.4
+    ]
+   ],
+   "id": "hadschar-gebirge"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     40.4,
+     21.3
+    ],
+    [
+     42.2,
+     18.5
+    ],
+    [
+     43.8,
+     15.8
+    ],
+    [
+     44.3,
+     13.8
+    ]
+   ],
+   "id": "jemenitisches-hochland-und-hedschas"
+  }
+ ]
+}

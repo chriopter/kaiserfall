@@ -31,11 +31,19 @@ How far each scenario has come:
 | Hannibal's War | yes | done | done |
 | The Fall of Assyria | yes | done | done |
 | The War for the Continent | yes | running | open |
+| The Peasants' War | yes | done | done |
+| The Thirty Years' War | yes | done | done |
+| The Second World War in Europe | yes | done | done |
+| The Vietnam War | yes | done | done |
+| The Kosovo War | yes | done | done |
+| The Journey of Marco Polo | yes | done | done |
+| The Travels of Ibn Battuta | yes | done | done |
+| The Voyages of Zheng He | yes | done | done |
+| The Odyssey (legend) | yes | done | done |
 | Battle for the Continents | fictional | – | – |
 
 The lists of single claims follow once every source in them has its exact address; some still lack it.
 
-Sixteen more are being written: ten wars, and six journeys in which every station is a territory,
-from the Odyssey to the settling of Polynesia.
+More are being written: further wars and journeys, and five invented worlds.
 
 Found a mistake? Please open an issue and name a source. That is the best help there is.

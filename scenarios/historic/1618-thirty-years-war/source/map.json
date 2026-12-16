@@ -1,0 +1,1531 @@
+{
+ "window": {
+  "west": -2.2,
+  "east": 26.8,
+  "south": 44.3,
+  "north": 60.8
+ },
+ "options": {
+  "landCells": 1850,
+  "reachKm": 270,
+  "mountainCost": 3
+ },
+ "design_notes": [
+  "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und See mit sea: true); was dort nicht steht, ist nicht benachbart.",
+  "Ausgangslage ist Mitte Juli 1630: Schweden steht mit Gustav II. Adolf auf Usedom, in Stralsund und vor Stettin in Vorpommern (während Greifswald und Demmin noch bis 1631 kaiserliche Besatzungen halten), kaiserliche Truppen behaupten Hinterpommern und Mecklenburg, in Oberitalien wird um Mantua und Casale gekämpft und Spanien führt seit 1621 wieder Krieg gegen die Vereinigten Niederlande.",
+  "Dänemark-Norwegen ist nach dem Frieden von Lübeck (Mai 1629) neutral, ebenso die noch ungebundenen evangelischen Reichsstände Kursachsen, Kurbrandenburg, Hessen, Niedersachsen und Württemberg sowie Polen-Litauen nach dem Waffenstillstand von Altmark (September 1629), die Eidgenossenschaft, Siebenbürgen, das osmanische Ungarn und England.",
+  "Das Fenster umfasst die europäischen Kriegsschauplätze von Frankreich, England und den Niederlanden bis Livland, Polen und Siebenbürgen sowie von Oberitalien bis Mittelschweden und Südfinnland; Spanien ist mit seinen Nebenländern entlang der «Spanischen Straße» von Mailand über die Freigrafschaft Burgund und die linksrheinische Unterpfalz bis Flandern und Luxemburg vertreten.",
+  "Vereinfachungen auf dem Hex-Raster: Franken fasst die Liga-Hochstifte Würzburg und Bamberg mit kleineren evangelischen Gebieten zusammen; Kurköln und Kurmainz schließen räumlich das Liga-Mitglied Kurtrier an der Mosel ein; die rechtsrheinische Kurpfalz um Heidelberg stand 1630 unter bayerischer Verwaltung, während Spanien die linksrheinische Unterpfalz hielt; Elsass und Breisgau stehen beim Kaiser (Vorderösterreich mit Breisach), obwohl die Reichsstadt Straßburg selbständig blieb; Savoyen steht als keiner der sechs Spielmächte dauerhaft unterworfenes Mittelterritorium unter Unabhängige, obwohl Herzog Karl Emanuel I. im Juli 1630 noch gegen Frankreich kämpfte; Preußen und Kurland sind als polnische Lehen neutral, die schwedisch besetzten Häfen Elbing, Pillau und Memel nennt die Regionsnotiz."
+ ],
+ "regions": [
+  {
+   "id": "svealand",
+   "lon": 16.6,
+   "lat": 59.85,
+   "note": "Kernland um Stockholm und Uppsala mit dem Kupferbergwerk von Falun, das einen Großteil der schwedischen Kriegsfinanzen trug."
+  },
+  {
+   "id": "goetaland",
+   "lon": 14.9,
+   "lat": 57.35,
+   "note": "Südschweden mit dem Flottenhafen Kalmar und der 1621 gegründeten Hafenstadt Göteborg als schwedischem Tor zur Nordsee."
+  },
+  {
+   "id": "finnland",
+   "lon": 23.1,
+   "lat": 60.5,
+   "note": "Östliche Reichshälfte Schwedens um Åbo; stellte ausgehobenes Fußvolk und die gefürchtete finnische Reiterei («Hakkapeliten»)."
+  },
+  {
+   "id": "livland",
+   "lon": 25.3,
+   "lat": 58.2,
+   "note": "Reval und das 1621 eroberte Riga, die größte Handelsstadt des schwedischen Reiches, 1629 im Waffenstillstand von Altmark behauptet."
+  },
+  {
+   "id": "norwegen",
+   "lon": 9.3,
+   "lat": 59.75,
+   "note": "Mit Dänemark in Personalunion unter König Christian IV., der Oslo nach dem Stadtbrand 1624 als Christiania neu anlegen ließ."
+  },
+  {
+   "id": "daenemark",
+   "lon": 9.35,
+   "lat": 55.55,
+   "points": [
+    [
+     11.75,
+     55.45
+    ]
+   ],
+   "note": "Jütland, Holstein und Seeland mit Kopenhagen; Christian IV. schied nach dem Lübecker Frieden 1629 aus dem Krieg im Reich aus, wurde 1643–1645 aber von Schweden angegriffen."
+  },
+  {
+   "id": "schonen",
+   "lon": 13.7,
+   "lat": 55.9,
+   "note": "Schonen, Halland und Blekinge gehörten 1630 zu Dänemark, das damit beide Ufer des Öresunds und den Sundzoll beherrschte; Halland fiel 1645 auf dreißig Jahre an Schweden."
+  },
+  {
+   "id": "niedersachsen",
+   "lon": 10.25,
+   "lat": 52.65,
+   "note": "Welfische Herzogtümer, Erzstift Bremen und Magdeburg, das sich 1630 mit Schweden verbündete und am 20. Mai 1631 bei der Erstürmung durch Tillys Heer fast völlig verbrannte."
+  },
+  {
+   "id": "mecklenburg",
+   "lon": 11.95,
+   "lat": 53.7,
+   "note": "Mit Wismar, Rostock und Güstrow; Kaiser Ferdinand II. setzte die Herzöge ab und belehnte 1628/29 seinen Feldherrn Wallenstein mit Mecklenburg."
+  },
+  {
+   "id": "vorpommern",
+   "lon": 13.45,
+   "lat": 53.9,
+   "note": "Stralsund (seit 1628 schwedisch), Usedom und ab 20. Juli 1630 Stettin: Brückenkopf Gustav II. Adolfs (während Greifswald und Demmin noch bis 1631 kaiserliche Besatzungen hielten); 1648 schwedisches Reichslehen."
+  },
+  {
+   "id": "hinterpommern",
+   "lon": 16.05,
+   "lat": 53.9,
+   "note": "Östliches Pommern um die Küstenfestung Kolberg, im Juli 1630 noch von kaiserlichen Truppen unter Torquato Conti gehalten; kam 1648 an Kurbrandenburg."
+  },
+  {
+   "id": "brandenburg",
+   "lon": 13.7,
+   "lat": 52.35,
+   "note": "Mark Brandenburg mit Berlin und Küstrin; Kurfürst Georg Wilhelm lavierte lange zwischen Kaiser und Schweden, ehe Gustav Adolf ihn im Juni 1631 zum Bündnis zwang."
+  },
+  {
+   "id": "kursachsen",
+   "lon": 13.45,
+   "lat": 51.1,
+   "note": "Dresden, Leipzig und die seit 1623 verpfändeten Lausitzen; Kurfürst Johann Georg I. verbündete sich im September 1631 vor Breitenfeld mit Schweden und schloss 1635 den Prager Frieden."
+  },
+  {
+   "id": "westfalen",
+   "lon": 8.05,
+   "lat": 51.9,
+   "note": "Die Hochstifte Münster, Paderborn und Osnabrück standen unter Wittelsbacher Bischöfen der Katholischen Liga; in Münster und Osnabrück wurde ab 1643/44 der Westfälische Friede verhandelt."
+  },
+  {
+   "id": "hessen",
+   "lon": 9.35,
+   "lat": 50.85,
+   "note": "Das reformierte Hessen-Kassel unter Landgraf Wilhelm V. und ab 1637 Landgräfin Amalie Elisabeth wurde ab Ende 1630 zum beständigsten deutschen Verbündeten Schwedens und Frankreichs."
+  },
+  {
+   "id": "kurkoeln",
+   "lon": 7.25,
+   "lat": 50.5,
+   "note": "Geistliche Kurfürstentümer an Rhein, Main und Mosel (mit Kurtrier); Kurköln unter Maximilians Bruder Ferdinand von Bayern und Kurmainz bildeten Kernländer der Katholischen Liga."
+  },
+  {
+   "id": "unterpfalz",
+   "lon": 7.85,
+   "lat": 49.55,
+   "note": "Linksrheinische Kurpfalz um Kreuznach und Oppenheim, seit Spinolas Feldzug 1620 zur Sicherung der «Spanischen Straße» spanisch besetzt (rechtsrheinisch stand Heidelberg unter bayerischer Verwaltung); 1648 mit achter Kurwürde restituiert."
+  },
+  {
+   "id": "holland",
+   "lon": 4.85,
+   "lat": 52.0,
+   "note": "Amsterdam, Den Haag und die Seehäfen; Finanz- und Flottenzentrum der Republik, deren Achtzigjähriger Krieg gegen Spanien nach Ablauf des Waffenstillstands 1621 wieder entbrannt war."
+  },
+  {
+   "id": "friesland",
+   "lon": 6.35,
+   "lat": 52.8,
+   "note": "Nordöstliche Provinzen der Generalstaaten von Groningen bis zur IJssel, geschützt durch Festungsgürtel und Wasserlinien."
+  },
+  {
+   "id": "herzogenbusch",
+   "lon": 5.8,
+   "lat": 51.55,
+   "note": "1629 nahmen niederländische Truppen unter Friedrich Heinrich von Oranien Wesel am Niederrhein und die spanische Festung ’s-Hertogenbosch ein."
+  },
+  {
+   "id": "flandern",
+   "lon": 3.95,
+   "lat": 50.85,
+   "note": "Brüssel, Antwerpen, Gent und der Kaperhafen Dünkirchen; politisches und militärisches Zentrum der Spanischen Niederlande und ihrer Flandernarmee."
+  },
+  {
+   "id": "luxemburg",
+   "lon": 5.45,
+   "lat": 49.9,
+   "note": "Südliche Provinzen der Spanischen Niederlande an Maas und Ardennen; dicht jenseits der Grenze errang Frankreich im Mai 1643 bei Rocroi einen großen Sieg über Spanien."
+  },
+  {
+   "id": "england",
+   "lon": -0.65,
+   "lat": 52.0,
+   "note": "König Karl I. schloss 1629 mit Frankreich und im November 1630 mit Spanien Frieden; tausende schottische und englische Soldaten kämpften dennoch in schwedischen und niederländischen Diensten."
+  },
+  {
+   "id": "ile_de_france",
+   "lon": 2.4,
+   "lat": 49.3,
+   "note": "Paris und die Nordgrenze um Amiens; nach Frankreichs offenem Kriegseintritt gegen Spanien 1635 stießen habsburgische Truppen 1636 bis Corbie vor."
+  },
+  {
+   "id": "normandie",
+   "lon": 0.15,
+   "lat": 48.15,
+   "note": "Westfrankreich von Rouen bis zur Atlantikküste, wo Kardinal Richelieu nach der Unterwerfung der Hugenottenhochburg La Rochelle die königliche Macht gefestigt hatte."
+  },
+  {
+   "id": "champagne",
+   "lon": 4.45,
+   "lat": 48.95,
+   "note": "Reims sowie die schon vor dem Krieg französisch besetzten Bistümer Metz, Toul und Verdun, deren Souveränität der Kaiser 1648 förmlich an Frankreich abtrat."
+  },
+  {
+   "id": "lothringen",
+   "lon": 6.3,
+   "lat": 48.5,
+   "note": "Reichsherzogtum um Nancy unter Herzog Karl IV.; ab 1633/34 von französischen Truppen besetzt, worauf Karl IV. als Feldherr auf habsburgischer Seite weiterkämpfte."
+  },
+  {
+   "id": "burgund",
+   "lon": 4.65,
+   "lat": 46.1,
+   "note": "Dijon, Lyon und Grenoble; von hier zogen Ludwig XIII. und Richelieu über die Alpen und nahmen im März 1630 die Festung Pinerolo ein."
+  },
+  {
+   "id": "freigrafschaft",
+   "lon": 6.1,
+   "lat": 47.15,
+   "note": "Die spanisch-habsburgische Franche-Comté um Besançon und Dole, wichtiges Etappenland der «Spanischen Straße» zwischen Oberitalien und Flandern."
+  },
+  {
+   "id": "elsass",
+   "lon": 7.5,
+   "lat": 48.15,
+   "note": "Vorderösterreich unter Erzherzog Leopold V. mit dem Sundgau und der Rheinfestung Breisach (gefallen im Dezember 1638); die Reichsstadt Straßburg blieb selbständig, die habsburgischen Rechte fielen 1648 an Frankreich."
+  },
+  {
+   "id": "schwaben",
+   "lon": 9.4,
+   "lat": 48.45,
+   "note": "Herzogtum Württemberg und Reichsstädte wie Ulm und Augsburg; bei Nördlingen zerschlugen kaiserlich-spanische Heere im September 1634 Schweden und den Heilbronner Bund."
+  },
+  {
+   "id": "franken",
+   "lon": 10.35,
+   "lat": 49.85,
+   "note": "Die Hochstifte Würzburg und Bamberg waren Stützen der Katholischen Liga und 1626–1630 Schauplatz schwerer Hexenverfolgungen; die Reichsstadt Nürnberg blieb evangelisch."
+  },
+  {
+   "id": "oberpfalz",
+   "lon": 12.1,
+   "lat": 49.45,
+   "note": "Amberg; nach der Niederlage des Pfälzer Kurfürsten Friedrich V. von Bayern besetzt, 1628 erblich an Maximilian I. übertragen und rekatholisiert, 1648 bei Bayern bestätigt."
+  },
+  {
+   "id": "bayern",
+   "lon": 11.75,
+   "lat": 48.25,
+   "note": "München und die Landesfestung Ingolstadt, wo Tilly am 30. April 1632 nach der Schlacht bei Rain am Lech starb; an der Nordgrenze tagte ab Juli 1630 der Regensburger Kurfürstentag."
+  },
+  {
+   "id": "boehmen",
+   "lon": 14.35,
+   "lat": 49.85,
+   "note": "Prag und Eger; Ausgangspunkt des Krieges mit dem Fenstersturz vom 23. Mai 1618, nach dem Weißen Berg 1620 gewaltsam rekatholisiert und noch im Juli 1648 Ziel des schwedischen Überfalls auf die Prager Kleinseite."
+  },
+  {
+   "id": "maehren",
+   "lon": 16.85,
+   "lat": 49.35,
+   "note": "Nebenland der böhmischen Krone um Brünn und Olmütz, Vorfeld Wiens gegen Einfälle aus Norden und Osten."
+  },
+  {
+   "id": "schlesien",
+   "lon": 16.9,
+   "lat": 51.1,
+   "note": "Oderland um Breslau unter der böhmischen Krone; jahrelang schwer umkämpfter Durchzugsraum zwischen Kaiserlichen, Sachsen und Schweden."
+  },
+  {
+   "id": "oesterreich",
+   "lon": 15.2,
+   "lat": 48.2,
+   "note": "Kaiserresidenz Wien sowie Oberösterreich um Linz, wo 1626 ein großer Bauernaufstand gegen Gegenreformation und bayerische Pfandherrschaft niedergeschlagen worden war."
+  },
+  {
+   "id": "inneroesterreich",
+   "lon": 14.9,
+   "lat": 46.9,
+   "note": "Steiermark, Kärnten und Krain mit Graz, wo Ferdinand II. bereits vor seiner Kaiserwahl die Gegenreformation durchgesetzt hatte."
+  },
+  {
+   "id": "tirol",
+   "lon": 11.5,
+   "lat": 47.25,
+   "note": "Gefürstete Grafschaft um Innsbruck unter Erzherzog Leopold V., Bindeglied zwischen den habsburgischen Erblanden, Oberitalien und Vorderösterreich."
+  },
+  {
+   "id": "eidgenossenschaft",
+   "lon": 8.0,
+   "lat": 46.9,
+   "note": "Die Dreizehn Orte wahrten bewaffnete Neutralität und erlangten 1648 die förmliche Lösung vom Reich; in Graubünden und im Veltlin tobten 1618–1639 Kämpfe um die Alpenpässe («Bündner Wirren»)."
+  },
+  {
+   "id": "savoyen",
+   "lon": 7.55,
+   "lat": 45.05,
+   "note": "Herzogtum um Turin mit dem umkämpften Montferrat; im Juli 1630 kämpfte Herzog Karl Emanuel I. noch gegen Frankreich, das im März 1630 Pinerolo besetzt hatte und es im Frieden von Cherasco 1631 behielt."
+  },
+  {
+   "id": "mailand",
+   "lon": 9.4,
+   "lat": 45.4,
+   "note": "Spanisch beherrschte Lombardei, Ausgangspunkt der «Spanischen Straße» über die Alpen und Stützpunkt im Mantuanischen Erbfolgekrieg (1628–1631)."
+  },
+  {
+   "id": "venedig",
+   "lon": 11.65,
+   "lat": 45.45,
+   "note": "Festlandsbesitz der Republik Venedig und das Herzogtum Mantua, dessen Hauptstadt im Juli 1630 von kaiserlichen Truppen erstürmt und schwer geplündert wurde."
+  },
+  {
+   "id": "preussen",
+   "lon": 20.8,
+   "lat": 54.2,
+   "points": [
+    [
+     23.2,
+     56.2
+    ]
+   ],
+   "note": "Polnische Lehensherzogtümer um Königsberg und Mitau; nach dem Waffenstillstand von Altmark (1629–1635) hielt Schweden die Küstenplätze Elbing, Pillau und Memel samt den Seezöllen."
+  },
+  {
+   "id": "polen",
+   "lon": 19.2,
+   "lat": 51.6,
+   "points": [
+    [
+     18.3,
+     53.5
+    ],
+    [
+     20.5,
+     50.2
+    ]
+   ],
+   "note": "Adelsrepublik mit Warschau, Krakau und Danzig; schloss im September 1629 den sechsjährigen Waffenstillstand von Altmark mit Schweden und griff nicht direkt ins Reich ein."
+  },
+  {
+   "id": "koenigliches_ungarn",
+   "lon": 18.2,
+   "lat": 48.45,
+   "points": [
+    [
+     21.2,
+     48.75
+    ]
+   ],
+   "note": "Habsburgischer Nord- und Weststreifen Ungarns um Pressburg und Oberungarn; Ziel mehrerer Feldzüge siebenbürgischer Fürsten bis zum Linzer Frieden 1645."
+  },
+  {
+   "id": "osmanisches_ungarn",
+   "lon": 19.5,
+   "lat": 46.6,
+   "note": "Direkt beherrschte osmanische Provinzen um Ofen (Buda); auf Grundlage des Friedens von Zsitvatorok wahrte das Osmanische Reich gegenüber Wien Waffenruhe."
+  },
+  {
+   "id": "siebenbuergen",
+   "lon": 23.8,
+   "lat": 46.6,
+   "note": "Autonomes, den Osmanen tributpflichtiges Fürstentum; nach Gábor Bethlens Feldzügen griff Georg I. Rákóczi 1644–1645 im Bund mit Schweden gegen die Habsburger ein."
+  }
+ ],
+ "borders": [
+  {
+   "a": "svealand",
+   "b": "goetaland"
+  },
+  {
+   "a": "svealand",
+   "b": "finnland",
+   "sea": true,
+   "note": "Ålandsee"
+  },
+  {
+   "a": "svealand",
+   "b": "livland",
+   "sea": true,
+   "note": "Ostsee Stockholm – Riga und Reval"
+  },
+  {
+   "a": "svealand",
+   "b": "norwegen"
+  },
+  {
+   "a": "goetaland",
+   "b": "norwegen"
+  },
+  {
+   "a": "goetaland",
+   "b": "daenemark",
+   "sea": true,
+   "note": "Kattegat nach Göteborg"
+  },
+  {
+   "a": "goetaland",
+   "b": "schonen"
+  },
+  {
+   "a": "goetaland",
+   "b": "vorpommern",
+   "sea": true,
+   "note": "Überfahrt Gustav II. Adolfs nach Usedom im Juli 1630"
+  },
+  {
+   "a": "goetaland",
+   "b": "hinterpommern",
+   "sea": true,
+   "note": "Ostsee nach Kolberg"
+  },
+  {
+   "a": "goetaland",
+   "b": "preussen",
+   "sea": true,
+   "note": "Ostsee nach Pillau und Elbing"
+  },
+  {
+   "a": "finnland",
+   "b": "livland",
+   "sea": true,
+   "note": "Finnischer Meerbusen"
+  },
+  {
+   "a": "livland",
+   "b": "preussen"
+  },
+  {
+   "a": "norwegen",
+   "b": "daenemark",
+   "sea": true,
+   "note": "Skagerrak"
+  },
+  {
+   "a": "daenemark",
+   "b": "schonen",
+   "note": "Öresund (Sundzoll)"
+  },
+  {
+   "a": "daenemark",
+   "b": "niedersachsen",
+   "note": "Elbübergang bei Hamburg"
+  },
+  {
+   "a": "daenemark",
+   "b": "mecklenburg",
+   "note": "Holstein–Mecklenburg bei Lübeck"
+  },
+  {
+   "a": "daenemark",
+   "b": "vorpommern",
+   "sea": true,
+   "note": "Westliche Ostsee nach Rügen und Stralsund"
+  },
+  {
+   "a": "schonen",
+   "b": "vorpommern",
+   "sea": true,
+   "note": "Ostsee"
+  },
+  {
+   "a": "niedersachsen",
+   "b": "mecklenburg"
+  },
+  {
+   "a": "niedersachsen",
+   "b": "brandenburg"
+  },
+  {
+   "a": "niedersachsen",
+   "b": "kursachsen"
+  },
+  {
+   "a": "niedersachsen",
+   "b": "westfalen"
+  },
+  {
+   "a": "niedersachsen",
+   "b": "hessen"
+  },
+  {
+   "a": "niedersachsen",
+   "b": "friesland"
+  },
+  {
+   "a": "mecklenburg",
+   "b": "vorpommern"
+  },
+  {
+   "a": "mecklenburg",
+   "b": "brandenburg"
+  },
+  {
+   "a": "vorpommern",
+   "b": "hinterpommern",
+   "note": "Odermündung bei Stettin"
+  },
+  {
+   "a": "vorpommern",
+   "b": "brandenburg"
+  },
+  {
+   "a": "hinterpommern",
+   "b": "brandenburg"
+  },
+  {
+   "a": "hinterpommern",
+   "b": "polen"
+  },
+  {
+   "a": "brandenburg",
+   "b": "kursachsen"
+  },
+  {
+   "a": "brandenburg",
+   "b": "schlesien"
+  },
+  {
+   "a": "brandenburg",
+   "b": "polen"
+  },
+  {
+   "a": "kursachsen",
+   "b": "hessen"
+  },
+  {
+   "a": "kursachsen",
+   "b": "franken",
+   "note": "über Thüringen und das bayreuthische Oberland"
+  },
+  {
+   "a": "kursachsen",
+   "b": "boehmen",
+   "note": "Erzgebirgspässe und Elbtal"
+  },
+  {
+   "a": "kursachsen",
+   "b": "schlesien"
+  },
+  {
+   "a": "westfalen",
+   "b": "hessen"
+  },
+  {
+   "a": "westfalen",
+   "b": "kurkoeln"
+  },
+  {
+   "a": "westfalen",
+   "b": "friesland"
+  },
+  {
+   "a": "westfalen",
+   "b": "herzogenbusch"
+  },
+  {
+   "a": "hessen",
+   "b": "kurkoeln"
+  },
+  {
+   "a": "hessen",
+   "b": "unterpfalz",
+   "note": "Rhein-Main-Übergang"
+  },
+  {
+   "a": "hessen",
+   "b": "franken"
+  },
+  {
+   "a": "kurkoeln",
+   "b": "unterpfalz"
+  },
+  {
+   "a": "kurkoeln",
+   "b": "herzogenbusch"
+  },
+  {
+   "a": "kurkoeln",
+   "b": "luxemburg"
+  },
+  {
+   "a": "unterpfalz",
+   "b": "luxemburg"
+  },
+  {
+   "a": "unterpfalz",
+   "b": "lothringen"
+  },
+  {
+   "a": "unterpfalz",
+   "b": "elsass"
+  },
+  {
+   "a": "unterpfalz",
+   "b": "schwaben",
+   "note": "Oberrheinübergang nach Baden"
+  },
+  {
+   "a": "unterpfalz",
+   "b": "franken"
+  },
+  {
+   "a": "holland",
+   "b": "friesland"
+  },
+  {
+   "a": "holland",
+   "b": "herzogenbusch"
+  },
+  {
+   "a": "holland",
+   "b": "flandern"
+  },
+  {
+   "a": "holland",
+   "b": "england",
+   "sea": true,
+   "note": "Nordsee"
+  },
+  {
+   "a": "friesland",
+   "b": "herzogenbusch"
+  },
+  {
+   "a": "herzogenbusch",
+   "b": "flandern"
+  },
+  {
+   "a": "flandern",
+   "b": "luxemburg"
+  },
+  {
+   "a": "flandern",
+   "b": "england",
+   "sea": true,
+   "note": "Straße von Dover und die Downs (Seeschlacht 1639)"
+  },
+  {
+   "a": "flandern",
+   "b": "ile_de_france"
+  },
+  {
+   "a": "flandern",
+   "b": "champagne"
+  },
+  {
+   "a": "luxemburg",
+   "b": "champagne",
+   "note": "Ardennengrenze bei Rocroi"
+  },
+  {
+   "a": "luxemburg",
+   "b": "lothringen"
+  },
+  {
+   "a": "england",
+   "b": "ile_de_france",
+   "sea": true,
+   "note": "Ärmelkanal"
+  },
+  {
+   "a": "england",
+   "b": "normandie",
+   "sea": true,
+   "note": "Ärmelkanal"
+  },
+  {
+   "a": "ile_de_france",
+   "b": "normandie"
+  },
+  {
+   "a": "ile_de_france",
+   "b": "champagne"
+  },
+  {
+   "a": "ile_de_france",
+   "b": "burgund"
+  },
+  {
+   "a": "normandie",
+   "b": "burgund"
+  },
+  {
+   "a": "champagne",
+   "b": "lothringen"
+  },
+  {
+   "a": "champagne",
+   "b": "burgund"
+  },
+  {
+   "a": "champagne",
+   "b": "freigrafschaft"
+  },
+  {
+   "a": "lothringen",
+   "b": "freigrafschaft"
+  },
+  {
+   "a": "lothringen",
+   "b": "elsass",
+   "note": "Zaberner Steige durch die Vogesen"
+  },
+  {
+   "a": "burgund",
+   "b": "freigrafschaft"
+  },
+  {
+   "a": "burgund",
+   "b": "eidgenossenschaft",
+   "note": "Pays de Gex bei Genf"
+  },
+  {
+   "a": "burgund",
+   "b": "savoyen",
+   "note": "Alpenpässe nach Pinerolo"
+  },
+  {
+   "a": "freigrafschaft",
+   "b": "elsass",
+   "note": "Burgundische Pforte"
+  },
+  {
+   "a": "freigrafschaft",
+   "b": "eidgenossenschaft"
+  },
+  {
+   "a": "elsass",
+   "b": "schwaben",
+   "note": "Oberrhein bei Breisach und Straßburg"
+  },
+  {
+   "a": "elsass",
+   "b": "eidgenossenschaft"
+  },
+  {
+   "a": "schwaben",
+   "b": "franken",
+   "note": "Ries bei Nördlingen"
+  },
+  {
+   "a": "schwaben",
+   "b": "bayern",
+   "note": "Lechlinie bei Rain und Augsburg"
+  },
+  {
+   "a": "schwaben",
+   "b": "tirol"
+  },
+  {
+   "a": "schwaben",
+   "b": "eidgenossenschaft"
+  },
+  {
+   "a": "franken",
+   "b": "oberpfalz"
+  },
+  {
+   "a": "franken",
+   "b": "bayern"
+  },
+  {
+   "a": "oberpfalz",
+   "b": "bayern",
+   "note": "Donau bei Regensburg"
+  },
+  {
+   "a": "oberpfalz",
+   "b": "boehmen",
+   "note": "Pässe nach Eger und Pilsen"
+  },
+  {
+   "a": "bayern",
+   "b": "boehmen",
+   "note": "Goldener Steig über den Böhmerwald"
+  },
+  {
+   "a": "bayern",
+   "b": "oesterreich"
+  },
+  {
+   "a": "bayern",
+   "b": "tirol"
+  },
+  {
+   "a": "boehmen",
+   "b": "maehren"
+  },
+  {
+   "a": "boehmen",
+   "b": "schlesien"
+  },
+  {
+   "a": "boehmen",
+   "b": "oesterreich"
+  },
+  {
+   "a": "maehren",
+   "b": "schlesien"
+  },
+  {
+   "a": "maehren",
+   "b": "oesterreich"
+  },
+  {
+   "a": "maehren",
+   "b": "polen",
+   "note": "Jablunkapass"
+  },
+  {
+   "a": "maehren",
+   "b": "koenigliches_ungarn"
+  },
+  {
+   "a": "schlesien",
+   "b": "polen"
+  },
+  {
+   "a": "oesterreich",
+   "b": "inneroesterreich"
+  },
+  {
+   "a": "oesterreich",
+   "b": "koenigliches_ungarn"
+  },
+  {
+   "a": "inneroesterreich",
+   "b": "tirol"
+  },
+  {
+   "a": "inneroesterreich",
+   "b": "venedig"
+  },
+  {
+   "a": "inneroesterreich",
+   "b": "koenigliches_ungarn"
+  },
+  {
+   "a": "inneroesterreich",
+   "b": "osmanisches_ungarn"
+  },
+  {
+   "a": "tirol",
+   "b": "eidgenossenschaft"
+  },
+  {
+   "a": "tirol",
+   "b": "mailand",
+   "note": "Veltlin und Bündner Alpenpässe"
+  },
+  {
+   "a": "tirol",
+   "b": "venedig",
+   "note": "Brenner und Etschtal"
+  },
+  {
+   "a": "eidgenossenschaft",
+   "b": "savoyen",
+   "note": "Großer Sankt Bernhard"
+  },
+  {
+   "a": "eidgenossenschaft",
+   "b": "mailand",
+   "note": "Gotthard- und Bündner Pässe"
+  },
+  {
+   "a": "savoyen",
+   "b": "mailand"
+  },
+  {
+   "a": "mailand",
+   "b": "venedig"
+  },
+  {
+   "a": "preussen",
+   "b": "polen"
+  },
+  {
+   "a": "polen",
+   "b": "koenigliches_ungarn",
+   "note": "Karpatenpässe"
+  },
+  {
+   "a": "koenigliches_ungarn",
+   "b": "osmanisches_ungarn"
+  },
+  {
+   "a": "koenigliches_ungarn",
+   "b": "siebenbuergen"
+  },
+  {
+   "a": "osmanisches_ungarn",
+   "b": "siebenbuergen"
+  }
+ ],
+ "closed": [
+  {
+   "a": "kursachsen",
+   "b": "oberpfalz"
+  },
+  {
+   "a": "herzogenbusch",
+   "b": "luxemburg"
+  },
+  {
+   "a": "bayern",
+   "b": "inneroesterreich"
+  }
+ ],
+ "features": [
+  {
+   "type": "city",
+   "lon": 16.37,
+   "lat": 48.21,
+   "id": "wien"
+  },
+  {
+   "type": "city",
+   "lon": 14.42,
+   "lat": 50.09,
+   "id": "prag"
+  },
+  {
+   "type": "city",
+   "lon": 11.58,
+   "lat": 48.14,
+   "id": "muenchen"
+  },
+  {
+   "type": "city",
+   "lon": 12.1,
+   "lat": 49.02,
+   "id": "regensburg"
+  },
+  {
+   "type": "city",
+   "lon": 10.9,
+   "lat": 48.37,
+   "id": "augsburg"
+  },
+  {
+   "type": "city",
+   "lon": 7.75,
+   "lat": 48.58,
+   "id": "strassburg"
+  },
+  {
+   "type": "city",
+   "lon": 7.63,
+   "lat": 51.96,
+   "id": "muenster"
+  },
+  {
+   "type": "city",
+   "lon": 8.05,
+   "lat": 52.28,
+   "id": "osnabrueck"
+  },
+  {
+   "type": "city",
+   "lon": 6.96,
+   "lat": 50.94,
+   "id": "koeln"
+  },
+  {
+   "type": "city",
+   "lon": 8.68,
+   "lat": 50.11,
+   "id": "frankfurt-am-main"
+  },
+  {
+   "type": "city",
+   "lon": 13.74,
+   "lat": 51.05,
+   "id": "dresden"
+  },
+  {
+   "type": "city",
+   "lon": 13.4,
+   "lat": 52.52,
+   "id": "berlin"
+  },
+  {
+   "type": "city",
+   "lon": 17.03,
+   "lat": 51.11,
+   "id": "breslau"
+  },
+  {
+   "type": "city",
+   "lon": 14.55,
+   "lat": 53.43,
+   "id": "stettin"
+  },
+  {
+   "type": "city",
+   "lon": 4.9,
+   "lat": 52.37,
+   "id": "amsterdam"
+  },
+  {
+   "type": "city",
+   "lon": 4.35,
+   "lat": 50.85,
+   "id": "bruessel"
+  },
+  {
+   "type": "city",
+   "lon": 2.35,
+   "lat": 48.86,
+   "id": "paris"
+  },
+  {
+   "type": "city",
+   "lon": -0.12,
+   "lat": 51.51,
+   "id": "london"
+  },
+  {
+   "type": "city",
+   "lon": 9.19,
+   "lat": 45.46,
+   "id": "mailand"
+  },
+  {
+   "type": "city",
+   "lon": 12.33,
+   "lat": 45.44,
+   "id": "venedig"
+  },
+  {
+   "type": "city",
+   "lon": 7.45,
+   "lat": 46.95,
+   "id": "bern"
+  },
+  {
+   "type": "city",
+   "lon": 12.57,
+   "lat": 55.68,
+   "id": "kopenhagen"
+  },
+  {
+   "type": "city",
+   "lon": 18.07,
+   "lat": 59.33,
+   "id": "stockholm"
+  },
+  {
+   "type": "city",
+   "lon": 24.11,
+   "lat": 56.95,
+   "id": "riga"
+  },
+  {
+   "type": "city",
+   "lon": 18.65,
+   "lat": 54.35,
+   "id": "danzig"
+  },
+  {
+   "type": "city",
+   "lon": 21.01,
+   "lat": 52.23,
+   "id": "warschau"
+  },
+  {
+   "type": "city",
+   "lon": 17.11,
+   "lat": 48.14,
+   "id": "pressburg"
+  },
+  {
+   "type": "city",
+   "lon": 23.59,
+   "lat": 46.77,
+   "id": "klausenburg"
+  },
+  {
+   "type": "fort",
+   "lon": 13.08,
+   "lat": 54.31,
+   "id": "stralsund"
+  },
+  {
+   "type": "fort",
+   "lon": 11.63,
+   "lat": 52.13,
+   "id": "magdeburg"
+  },
+  {
+   "type": "fort",
+   "lon": 7.58,
+   "lat": 48.03,
+   "id": "breisach"
+  },
+  {
+   "type": "fort",
+   "lon": 11.42,
+   "lat": 48.76,
+   "id": "ingolstadt"
+  },
+  {
+   "type": "fort",
+   "lon": 5.3,
+   "lat": 51.69,
+   "id": "herzogenbusch"
+  },
+  {
+   "type": "fort",
+   "lon": 7.33,
+   "lat": 44.89,
+   "id": "pinerolo"
+  },
+  {
+   "type": "battle",
+   "lon": 14.32,
+   "lat": 50.08,
+   "id": "weisser-berg-1620"
+  },
+  {
+   "type": "battle",
+   "lon": 12.38,
+   "lat": 51.4,
+   "id": "breitenfeld-1631"
+  },
+  {
+   "type": "battle",
+   "lon": 10.92,
+   "lat": 48.69,
+   "id": "rain-am-lech-1632"
+  },
+  {
+   "type": "battle",
+   "lon": 12.14,
+   "lat": 51.26,
+   "id": "luetzen-1632"
+  },
+  {
+   "type": "battle",
+   "lon": 10.49,
+   "lat": 48.85,
+   "id": "noerdlingen-1634"
+  },
+  {
+   "type": "battle",
+   "lon": 12.48,
+   "lat": 53.16,
+   "id": "wittstock-1636"
+  },
+  {
+   "type": "battle",
+   "lon": 4.52,
+   "lat": 49.93,
+   "id": "rocroi-1643"
+  },
+  {
+   "type": "battle",
+   "lon": 14.73,
+   "lat": 49.65,
+   "id": "jankau-1645"
+  },
+  {
+   "type": "battle",
+   "lon": 10.6,
+   "lat": 48.4,
+   "id": "zusmarshausen-1648"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     9.5,
+     47.2
+    ],
+    [
+     8.6,
+     47.6
+    ],
+    [
+     7.6,
+     47.6
+    ],
+    [
+     7.8,
+     48.6
+    ],
+    [
+     8.4,
+     49.5
+    ],
+    [
+     8.2,
+     50.0
+    ],
+    [
+     7.1,
+     50.7
+    ],
+    [
+     6.6,
+     51.5
+    ],
+    [
+     5.8,
+     51.9
+    ],
+    [
+     4.8,
+     51.9
+    ]
+   ],
+   "id": "rhein"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     8.5,
+     48.0
+    ],
+    [
+     10.0,
+     48.4
+    ],
+    [
+     12.1,
+     49.0
+    ],
+    [
+     13.5,
+     48.6
+    ],
+    [
+     14.3,
+     48.3
+    ],
+    [
+     16.4,
+     48.2
+    ],
+    [
+     17.8,
+     47.8
+    ],
+    [
+     18.9,
+     47.6
+    ],
+    [
+     19.0,
+     46.2
+    ],
+    [
+     19.3,
+     45.3
+    ]
+   ],
+   "id": "donau"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     14.5,
+     50.4
+    ],
+    [
+     14.1,
+     50.8
+    ],
+    [
+     13.7,
+     51.05
+    ],
+    [
+     12.7,
+     51.8
+    ],
+    [
+     11.6,
+     52.15
+    ],
+    [
+     11.9,
+     52.9
+    ],
+    [
+     10.5,
+     53.4
+    ],
+    [
+     9.4,
+     53.85
+    ]
+   ],
+   "id": "elbe"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     9.6,
+     51.4
+    ],
+    [
+     9.4,
+     52.0
+    ],
+    [
+     9.0,
+     52.6
+    ],
+    [
+     8.8,
+     53.1
+    ],
+    [
+     8.55,
+     53.55
+    ]
+   ],
+   "id": "weser"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     11.1,
+     50.0
+    ],
+    [
+     10.0,
+     49.8
+    ],
+    [
+     9.15,
+     49.95
+    ],
+    [
+     8.65,
+     50.1
+    ],
+    [
+     8.3,
+     50.0
+    ]
+   ],
+   "id": "main"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     18.0,
+     50.0
+    ],
+    [
+     17.0,
+     51.1
+    ],
+    [
+     15.8,
+     51.8
+    ],
+    [
+     14.6,
+     52.35
+    ],
+    [
+     14.55,
+     53.4
+    ]
+   ],
+   "id": "oder"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     19.9,
+     50.05
+    ],
+    [
+     21.7,
+     50.7
+    ],
+    [
+     21.0,
+     52.2
+    ],
+    [
+     19.0,
+     52.9
+    ],
+    [
+     18.8,
+     54.2
+    ]
+   ],
+   "id": "weichsel"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     4.1,
+     48.3
+    ],
+    [
+     2.35,
+     48.86
+    ],
+    [
+     1.1,
+     49.45
+    ],
+    [
+     0.2,
+     49.45
+    ]
+   ],
+   "id": "seine"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     7.6,
+     44.9
+    ],
+    [
+     8.6,
+     45.1
+    ],
+    [
+     9.9,
+     45.05
+    ],
+    [
+     11.2,
+     45.0
+    ],
+    [
+     12.2,
+     44.95
+    ]
+   ],
+   "id": "po"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     6.7,
+     45.1
+    ],
+    [
+     7.2,
+     45.9
+    ],
+    [
+     8.5,
+     46.5
+    ],
+    [
+     10.3,
+     46.8
+    ],
+    [
+     12.2,
+     47.0
+    ],
+    [
+     14.2,
+     47.2
+    ]
+   ],
+   "id": "alpen"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     12.4,
+     50.4
+    ],
+    [
+     13.8,
+     50.7
+    ],
+    [
+     15.5,
+     50.75
+    ],
+    [
+     17.2,
+     50.2
+    ]
+   ],
+   "id": "erzgebirge-und-sudeten"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     12.6,
+     49.5
+    ],
+    [
+     13.3,
+     49.0
+    ],
+    [
+     14.1,
+     48.6
+    ]
+   ],
+   "id": "boehmerwald"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     18.8,
+     49.4
+    ],
+    [
+     20.8,
+     49.3
+    ],
+    [
+     23.0,
+     48.6
+    ],
+    [
+     24.8,
+     47.6
+    ],
+    [
+     25.3,
+     46.2
+    ],
+    [
+     23.5,
+     45.5
+    ]
+   ],
+   "id": "karpaten"
+  }
+ ]
+}
