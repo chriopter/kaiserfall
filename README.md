@@ -30,7 +30,7 @@ How far each scenario has come:
 | The First World War | yes | done | done |
 | Hannibal's War | yes | done | done |
 | The Fall of Assyria | yes | done | done |
-| The War for the Continent | yes | running | open |
+| The War for the Continent | yes | done | done |
 | The Peasants' War | yes | done | done |
 | The Thirty Years' War | yes | done | done |
 | The Second World War in Europe | yes | done | done |
