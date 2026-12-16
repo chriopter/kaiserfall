@@ -1,0 +1,227 @@
+{
+ "id": "random-world",
+ "kind": "fictional",
+ "legacyId": "zufall",
+ "edition": 3,
+ "pieces": "own",
+ "music": "welt",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "cover": {
+  "image": "aufbruch.webp",
+  "focus": "50% 45%"
+ },
+ "start": "dealt",
+ "random": {
+  "generator": "generator/wild.py",
+  "example": 145
+ },
+ "powers": [],
+ "groups": [
+  {
+   "id": "skudorn",
+   "bonus": 5,
+   "colour": "#c9a227"
+  },
+  {
+   "id": "honotnui",
+   "bonus": 3,
+   "colour": "#c2553f"
+  },
+  {
+   "id": "maishan",
+   "bonus": 4,
+   "colour": "#4f7fd1"
+  },
+  {
+   "id": "thaland",
+   "bonus": 4,
+   "colour": "#b9773a"
+  },
+  {
+   "id": "shangingo",
+   "bonus": 4,
+   "colour": "#5fa35a"
+  },
+  {
+   "id": "grurdorn",
+   "bonus": 4,
+   "colour": "#9a5fb5"
+  },
+  {
+   "id": "greland",
+   "bonus": 3,
+   "colour": "#3fa7a0"
+  }
+ ],
+ "territories": [
+  {
+   "id": "bothorn",
+   "group": "skudorn"
+  },
+  {
+   "id": "fernik",
+   "group": "skudorn"
+  },
+  {
+   "id": "deirda",
+   "group": "skudorn"
+  },
+  {
+   "id": "freirdik",
+   "group": "skudorn"
+  },
+  {
+   "id": "reindund",
+   "group": "skudorn"
+  },
+  {
+   "id": "sarvund",
+   "group": "skudorn"
+  },
+  {
+   "id": "halden",
+   "group": "skudorn"
+  },
+  {
+   "id": "tomoa",
+   "group": "honotnui"
+  },
+  {
+   "id": "wulovu",
+   "group": "honotnui"
+  },
+  {
+   "id": "palainai",
+   "group": "honotnui"
+  },
+  {
+   "id": "tare",
+   "group": "honotnui"
+  },
+  {
+   "id": "koroa",
+   "group": "honotnui"
+  },
+  {
+   "id": "wiminai",
+   "group": "honotnui"
+  },
+  {
+   "id": "nelero",
+   "group": "honotnui"
+  },
+  {
+   "id": "namerori",
+   "group": "maishan"
+  },
+  {
+   "id": "shagikan",
+   "group": "maishan"
+  },
+  {
+   "id": "soto",
+   "group": "maishan"
+  },
+  {
+   "id": "zaibe",
+   "group": "maishan"
+  },
+  {
+   "id": "daimonori",
+   "group": "maishan"
+  },
+  {
+   "id": "tairu",
+   "group": "maishan"
+  },
+  {
+   "id": "kitha",
+   "group": "thaland"
+  },
+  {
+   "id": "nithevesk",
+   "group": "thaland"
+  },
+  {
+   "id": "kolderdar",
+   "group": "thaland"
+  },
+  {
+   "id": "thadold",
+   "group": "thaland"
+  },
+  {
+   "id": "drostund",
+   "group": "thaland"
+  },
+  {
+   "id": "teidesk",
+   "group": "thaland"
+  },
+  {
+   "id": "hashin",
+   "group": "shangingo"
+  },
+  {
+   "id": "gizaki",
+   "group": "shangingo"
+  },
+  {
+   "id": "gango",
+   "group": "shangingo"
+  },
+  {
+   "id": "sashan",
+   "group": "shangingo"
+  },
+  {
+   "id": "jaigoraki",
+   "group": "shangingo"
+  },
+  {
+   "id": "marneresk",
+   "group": "grurdorn"
+  },
+  {
+   "id": "kuldedorn",
+   "group": "grurdorn"
+  },
+  {
+   "id": "turnund",
+   "group": "grurdorn"
+  },
+  {
+   "id": "kreitha",
+   "group": "grurdorn"
+  },
+  {
+   "id": "havik",
+   "group": "grurdorn"
+  },
+  {
+   "id": "derik",
+   "group": "greland"
+  },
+  {
+   "id": "trirnar",
+   "group": "greland"
+  },
+  {
+   "id": "skerdold",
+   "group": "greland"
+  },
+  {
+   "id": "niresk",
+   "group": "greland"
+  }
+ ]
+}

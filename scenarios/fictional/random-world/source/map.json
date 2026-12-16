@@ -1,0 +1,319 @@
+{
+ "borders": [
+  {
+   "a": "bothorn",
+   "b": "fernik"
+  },
+  {
+   "a": "bothorn",
+   "b": "deirda"
+  },
+  {
+   "a": "bothorn",
+   "b": "freirdik"
+  },
+  {
+   "a": "bothorn",
+   "b": "reindund"
+  },
+  {
+   "a": "bothorn",
+   "b": "havik",
+   "sea": true
+  },
+  {
+   "a": "fernik",
+   "b": "deirda"
+  },
+  {
+   "a": "fernik",
+   "b": "teidesk",
+   "sea": true
+  },
+  {
+   "a": "deirda",
+   "b": "reindund"
+  },
+  {
+   "a": "deirda",
+   "b": "sarvund"
+  },
+  {
+   "a": "freirdik",
+   "b": "reindund"
+  },
+  {
+   "a": "freirdik",
+   "b": "halden"
+  },
+  {
+   "a": "freirdik",
+   "b": "hashin"
+  },
+  {
+   "a": "freirdik",
+   "b": "gizaki"
+  },
+  {
+   "a": "freirdik",
+   "b": "sashan"
+  },
+  {
+   "a": "reindund",
+   "b": "sarvund"
+  },
+  {
+   "a": "reindund",
+   "b": "halden"
+  },
+  {
+   "a": "sarvund",
+   "b": "halden"
+  },
+  {
+   "a": "halden",
+   "b": "sashan"
+  },
+  {
+   "a": "tomoa",
+   "b": "wulovu"
+  },
+  {
+   "a": "tomoa",
+   "b": "palainai",
+   "sea": true
+  },
+  {
+   "a": "wulovu",
+   "b": "koroa"
+  },
+  {
+   "a": "palainai",
+   "b": "tare"
+  },
+  {
+   "a": "palainai",
+   "b": "wiminai"
+  },
+  {
+   "a": "tare",
+   "b": "wiminai"
+  },
+  {
+   "a": "koroa",
+   "b": "wiminai",
+   "sea": true
+  },
+  {
+   "a": "koroa",
+   "b": "nelero"
+  },
+  {
+   "a": "wiminai",
+   "b": "kitha"
+  },
+  {
+   "a": "nelero",
+   "b": "kitha",
+   "sea": true
+  },
+  {
+   "a": "nelero",
+   "b": "marneresk"
+  },
+  {
+   "a": "namerori",
+   "b": "shagikan"
+  },
+  {
+   "a": "namerori",
+   "b": "soto"
+  },
+  {
+   "a": "namerori",
+   "b": "skerdold",
+   "sea": true
+  },
+  {
+   "a": "shagikan",
+   "b": "soto"
+  },
+  {
+   "a": "shagikan",
+   "b": "zaibe"
+  },
+  {
+   "a": "shagikan",
+   "b": "daimonori"
+  },
+  {
+   "a": "soto",
+   "b": "daimonori"
+  },
+  {
+   "a": "soto",
+   "b": "tairu"
+  },
+  {
+   "a": "zaibe",
+   "b": "daimonori"
+  },
+  {
+   "a": "zaibe",
+   "b": "hashin"
+  },
+  {
+   "a": "zaibe",
+   "b": "gizaki"
+  },
+  {
+   "a": "daimonori",
+   "b": "tairu"
+  },
+  {
+   "a": "daimonori",
+   "b": "gango"
+  },
+  {
+   "a": "tairu",
+   "b": "gango"
+  },
+  {
+   "a": "kitha",
+   "b": "nithevesk"
+  },
+  {
+   "a": "kitha",
+   "b": "kolderdar"
+  },
+  {
+   "a": "kitha",
+   "b": "thadold"
+  },
+  {
+   "a": "nithevesk",
+   "b": "thadold"
+  },
+  {
+   "a": "kolderdar",
+   "b": "thadold"
+  },
+  {
+   "a": "kolderdar",
+   "b": "drostund"
+  },
+  {
+   "a": "kolderdar",
+   "b": "teidesk"
+  },
+  {
+   "a": "kolderdar",
+   "b": "kreitha",
+   "sea": true
+  },
+  {
+   "a": "thadold",
+   "b": "drostund"
+  },
+  {
+   "a": "drostund",
+   "b": "teidesk"
+  },
+  {
+   "a": "hashin",
+   "b": "gizaki"
+  },
+  {
+   "a": "hashin",
+   "b": "niresk",
+   "sea": true
+  },
+  {
+   "a": "gizaki",
+   "b": "gango"
+  },
+  {
+   "a": "gizaki",
+   "b": "sashan"
+  },
+  {
+   "a": "gizaki",
+   "b": "jaigoraki"
+  },
+  {
+   "a": "gango",
+   "b": "jaigoraki"
+  },
+  {
+   "a": "sashan",
+   "b": "jaigoraki"
+  },
+  {
+   "a": "marneresk",
+   "b": "kuldedorn"
+  },
+  {
+   "a": "marneresk",
+   "b": "turnund"
+  },
+  {
+   "a": "kuldedorn",
+   "b": "turnund"
+  },
+  {
+   "a": "kuldedorn",
+   "b": "kreitha"
+  },
+  {
+   "a": "turnund",
+   "b": "kreitha"
+  },
+  {
+   "a": "turnund",
+   "b": "havik"
+  },
+  {
+   "a": "turnund",
+   "b": "trirnar"
+  },
+  {
+   "a": "kreitha",
+   "b": "havik"
+  },
+  {
+   "a": "havik",
+   "b": "trirnar"
+  },
+  {
+   "a": "havik",
+   "b": "niresk"
+  },
+  {
+   "a": "derik",
+   "b": "trirnar"
+  },
+  {
+   "a": "derik",
+   "b": "skerdold"
+  },
+  {
+   "a": "trirnar",
+   "b": "skerdold"
+  },
+  {
+   "a": "trirnar",
+   "b": "niresk"
+  },
+  {
+   "a": "skerdold",
+   "b": "niresk"
+  }
+ ],
+ "closed": [
+  {
+   "a": "zaibe",
+   "b": "gango"
+  }
+ ],
+ "features": []
+}

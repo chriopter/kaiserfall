@@ -3,9 +3,9 @@
 
 A scenario is whole when its powers, territories and borders agree, the computed board in build/ matches what is written
 by hand, every text has its id in every language and none is left over, every recording and picture is there, and every
-picture has its origin in SOURCES.md.
+picture has its origin in SOURCES.md. Where every game has another map, its generator draws a few and judges them.
 """
-import json, pathlib, sys
+import json, pathlib, subprocess, sys
 
 HERE, bad = pathlib.Path(__file__).resolve().parent, []
 read = lambda p: json.loads(p.read_text(encoding='utf-8'))
@@ -56,6 +56,15 @@ def check(d):
     home = d if s['pieces'] == 'own' else HERE.parent / 'assets'
     for p in ('units/soldier', 'units/gun', 'units/heavy', 'buildings/fort'):
         f = home / f'models/{p}.glb'; say(f.exists() and f.read_bytes()[:4] == b'glTF', f'the piece {p}')
+
+    # drawn by chance: what is in build/ is one example; the generator makes others, the same one from the same seed, and the film fits them all
+    if 'random' in s:
+        maker = d / s['random']['generator']; say(maker.exists(), 'its generator is there')
+        draw = lambda seed: subprocess.run([sys.executable, '-B', str(maker), '--json', str(seed)], capture_output=True, text=True, timeout=60).stdout
+        for seed in (1, 2, 3):
+            world = draw(seed); m = json.loads(world or '{}'); say(m and 30 <= len(m['terr']) <= 48 and m['rules'] and m['relief'], f'the generator draws a world from seed {seed}')
+            if seed == 1: say(world == draw(seed), 'the same seed, the same world')
+        say(all(lands.index(t) < 30 for z in film['scenes'] for a in z.get('areas', []) for t in a[2]), 'the film colours only territories that every world has')
 
 every = sorted(p.parent for p in HERE.glob('*/*/scenario.json'))
 for d in every: check(d)

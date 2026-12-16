@@ -33,6 +33,7 @@ scenarios/
     privateer-isles/        The Privateer Isles
     dragon-winter/          Dragon Winter
     realm-under-the-mountain/ The Realm under the Mountain
+    random-world/           Random World, a new one for every game
   check.py                  checks every scenario
 ```
 
@@ -51,6 +52,7 @@ source/           written by hand
   drawing.json    an invented map as it was drawn: coasts, heights, walls, what stands there
   pictures.json   how its pictures were set up in the game's own graphics
   idea.md         what the invented map is about
+generator/        only where chance draws the map: see "A map drawn by chance"
 text/<lang>.json  every word the player reads, under an id: film.1.title, power.rom.name
 film/
   direction.json  camera, marches, battles, names, scene by scene; drawn live, there are no video files
@@ -71,6 +73,22 @@ Three things hold everywhere:
 - **Files refer to each other by id**, never by number or by a German word. A text can be corrected in one language
   without touching the others.
 - **`build/` can be thrown away.** It is here so that the game need not compute it.
+
+## A map drawn by chance
+
+`fictional/random-world` has no fixed map. `scenario.json` says so (`random`), and `generator/` holds what makes one:
+
+```
+wild.py           a seed ─▶ coasts, heights, rivers, climate, territories, groups, sea routes (Python, no packages)
+tongues.py        the invented names, in three languages' letters; words/places.txt: what is never a name
+worlds.py         how the game's server draws worlds ahead and keeps each one for as long as a game is played on it
+relief.js         how the page reads the heights of a world
+anywhere.js       how the one film is laid over any world: territories by their place in the list, camera and battle by theirs on the board
+```
+
+`python3 generator/wild.py <seed>` draws one. `scenario.json`, `source/map.json`, `build/` and the names in `text/` are one world
+as the example: the one on the cover and in the film. It was drawn once and stays; the generator has changed since, so its
+seed (`random.example`) leads to another world today. That is why a game stores its world and never draws it again.
 
 ## Shared or its own
 
@@ -95,7 +113,7 @@ material `team` takes them, `own` stays as painted.
 
 ## State
 
-All nineteen scenarios of the running game are here and whole (`python3 scenarios/check.py`). The running game still
+All twenty-six scenarios of the running game are here and whole (`python3 scenarios/check.py`). The running game still
 reads them from the old repository; until it moves, changes are made there and exported to here.
 
 Music and sounds are code, not files: `assets/sound/`.

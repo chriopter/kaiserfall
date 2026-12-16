@@ -46,6 +46,7 @@ How far each scenario has come:
 | The Privateer Isles | fictional | – | – |
 | Dragon Winter | fictional | – | – |
 | The Realm under the Mountain | fictional | – | – |
+| Random World | fictional | – | – |
 
 The lists of single claims follow once every source in them has its exact address; some still lack it.
 
