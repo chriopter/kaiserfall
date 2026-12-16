@@ -10,6 +10,7 @@ scenarios/
     431bc-peloponnesian-war/ The Peloponnesian War
     218bc-hannibal/         Hannibal's War
     626bc-assyria/          The Fall of Assyria
+    1206-mongols/           The Mongol Conquests
     1754-north-america/     The War for the Continent
     1805-napoleonic-wars/   The Napoleonic Wars
     1861-american-civil-war/ The American Civil War

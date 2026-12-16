@@ -1,0 +1,393 @@
+{
+ "id": "1206-mongols",
+ "kind": "historic",
+ "legacyId": "mongolen",
+ "edition": 3,
+ "pieces": "own",
+ "music": "welt",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "cover": {
+  "image": "dschingis.webp",
+  "focus": "50% 40%"
+ },
+ "start": "historic",
+ "powers": [
+  {
+   "id": "mongolen",
+   "colour": "#2b6cb0",
+   "suggested": true
+  },
+  {
+   "id": "choresm",
+   "colour": "#1f8a70"
+  },
+  {
+   "id": "jin",
+   "colour": "#d4a017"
+  },
+  {
+   "id": "song",
+   "colour": "#c0392b"
+  },
+  {
+   "id": "rus",
+   "colour": "#7b3f9e"
+  },
+  {
+   "id": "kiptschaken",
+   "colour": "#c96a2b"
+  },
+  {
+   "id": "neutral",
+   "colour": "#8a8478",
+   "neutral": true
+  }
+ ],
+ "groups": [
+  {
+   "id": "mongolei",
+   "bonus": 5,
+   "colour": "#c9a227"
+  },
+  {
+   "id": "nordchina",
+   "bonus": 6,
+   "colour": "#c2553f"
+  },
+  {
+   "id": "suedchina",
+   "bonus": 5,
+   "colour": "#4f7fd1"
+  },
+  {
+   "id": "zentralasien",
+   "bonus": 5,
+   "colour": "#b9773a"
+  },
+  {
+   "id": "iran",
+   "bonus": 5,
+   "colour": "#5fa35a"
+  },
+  {
+   "id": "vorderasien",
+   "bonus": 3,
+   "colour": "#9a5fb5"
+  },
+  {
+   "id": "steppe",
+   "bonus": 4,
+   "colour": "#3fa7a0"
+  },
+  {
+   "id": "rus",
+   "bonus": 3,
+   "colour": "#d98aa6"
+  }
+ ],
+ "territories": [
+  {
+   "id": "onon_keruelen",
+   "group": "mongolei",
+   "power": "mongolen",
+   "armies": 5
+  },
+  {
+   "id": "orchon",
+   "group": "mongolei",
+   "power": "mongolen",
+   "armies": 4
+  },
+  {
+   "id": "waldvoelker",
+   "group": "mongolei",
+   "power": "mongolen",
+   "armies": 1
+  },
+  {
+   "id": "altai",
+   "group": "mongolei",
+   "power": "mongolen",
+   "armies": 5
+  },
+  {
+   "id": "irtysch",
+   "group": "mongolei",
+   "power": "mongolen",
+   "armies": 4
+  },
+  {
+   "id": "yinshan",
+   "group": "mongolei",
+   "power": "mongolen",
+   "armies": 2
+  },
+  {
+   "id": "mandschurei",
+   "group": "nordchina",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "id": "liaodong",
+   "group": "nordchina",
+   "power": "mongolen",
+   "armies": 2
+  },
+  {
+   "id": "goryeo",
+   "group": "nordchina",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "id": "zhongdu",
+   "group": "nordchina",
+   "power": "mongolen",
+   "armies": 5
+  },
+  {
+   "id": "hedong",
+   "group": "nordchina",
+   "power": "mongolen",
+   "armies": 2
+  },
+  {
+   "id": "shandong",
+   "group": "nordchina",
+   "power": "jin",
+   "armies": 4
+  },
+  {
+   "id": "bianliang",
+   "group": "nordchina",
+   "power": "jin",
+   "armies": 7
+  },
+  {
+   "id": "guanzhong",
+   "group": "nordchina",
+   "power": "jin",
+   "armies": 6
+  },
+  {
+   "id": "qinfeng",
+   "group": "nordchina",
+   "power": "jin",
+   "armies": 5
+  },
+  {
+   "id": "xixia",
+   "group": "suedchina",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "id": "tibet",
+   "group": "suedchina",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "id": "dali",
+   "group": "suedchina",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "id": "sichuan",
+   "group": "suedchina",
+   "power": "song",
+   "armies": 5
+  },
+  {
+   "id": "jinghu",
+   "group": "suedchina",
+   "power": "song",
+   "armies": 6
+  },
+  {
+   "id": "huainan",
+   "group": "suedchina",
+   "power": "song",
+   "armies": 4
+  },
+  {
+   "id": "jiangnan",
+   "group": "suedchina",
+   "power": "song",
+   "armies": 7
+  },
+  {
+   "id": "lingnan",
+   "group": "suedchina",
+   "power": "song",
+   "armies": 3
+  },
+  {
+   "id": "uigurenland",
+   "group": "zentralasien",
+   "power": "mongolen",
+   "armies": 2
+  },
+  {
+   "id": "kaschgar",
+   "group": "zentralasien",
+   "power": "mongolen",
+   "armies": 2
+  },
+  {
+   "id": "siebenstromland",
+   "group": "zentralasien",
+   "power": "mongolen",
+   "armies": 5
+  },
+  {
+   "id": "fergana",
+   "group": "zentralasien",
+   "power": "choresm",
+   "armies": 1
+  },
+  {
+   "id": "transoxanien",
+   "group": "zentralasien",
+   "power": "choresm",
+   "armies": 6
+  },
+  {
+   "id": "choresm",
+   "group": "zentralasien",
+   "power": "choresm",
+   "armies": 5
+  },
+  {
+   "id": "chorasan",
+   "group": "iran",
+   "power": "choresm",
+   "armies": 4
+  },
+  {
+   "id": "ghazna",
+   "group": "iran",
+   "power": "choresm",
+   "armies": 4
+  },
+  {
+   "id": "tabaristan",
+   "group": "iran",
+   "power": "choresm",
+   "armies": 2
+  },
+  {
+   "id": "dschibal",
+   "group": "iran",
+   "power": "choresm",
+   "armies": 3
+  },
+  {
+   "id": "fars",
+   "group": "iran",
+   "power": "choresm",
+   "armies": 2
+  },
+  {
+   "id": "aserbaidschan",
+   "group": "iran",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "id": "georgien",
+   "group": "vorderasien",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "id": "rum",
+   "group": "vorderasien",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "id": "bagdad",
+   "group": "vorderasien",
+   "power": "neutral",
+   "armies": 5
+  },
+  {
+   "id": "syrien",
+   "group": "vorderasien",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "id": "ostkiptschak",
+   "group": "steppe",
+   "power": "kiptschaken",
+   "armies": 4
+  },
+  {
+   "id": "untere_wolga",
+   "group": "steppe",
+   "power": "kiptschaken",
+   "armies": 5
+  },
+  {
+   "id": "wolgabulgarien",
+   "group": "steppe",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "id": "donsteppe",
+   "group": "steppe",
+   "power": "kiptschaken",
+   "armies": 4
+  },
+  {
+   "id": "pontische_steppe",
+   "group": "steppe",
+   "power": "kiptschaken",
+   "armies": 6
+  },
+  {
+   "id": "rjasan",
+   "group": "rus",
+   "power": "rus",
+   "armies": 2
+  },
+  {
+   "id": "wladimir",
+   "group": "rus",
+   "power": "rus",
+   "armies": 4
+  },
+  {
+   "id": "nowgorod",
+   "group": "rus",
+   "power": "rus",
+   "armies": 2
+  },
+  {
+   "id": "kiew",
+   "group": "rus",
+   "power": "rus",
+   "armies": 3
+  },
+  {
+   "id": "galitsch",
+   "group": "rus",
+   "power": "rus",
+   "armies": 3
+  }
+ ]
+}
