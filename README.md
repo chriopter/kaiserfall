@@ -35,7 +35,7 @@ How far each scenario has come:
 
 The lists of single claims follow once every source in them has its exact address; some still lack it.
 
-Seventeen more are being written: ten wars, and seven journeys in which every station is a territory,
+Sixteen more are being written: ten wars, and six journeys in which every station is a territory,
 from the Odyssey to the settling of Polynesia.
 
 Found a mistake? Please open an issue and name a source. That is the best help there is.
