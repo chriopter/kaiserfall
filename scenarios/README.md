@@ -13,6 +13,7 @@ scenarios/
     1805-napoleonic-wars/   The Napoleonic Wars
     1861-american-civil-war/ The American Civil War
     1524-peasants-war/      The Peasants' War
+    1592-imjin-war/         The Imjin War
     1618-thirty-years-war/  The Thirty Years' War
     1939-europe/            The Second World War in Europe
     1955-vietnam/           The Vietnam War
