@@ -7,6 +7,7 @@ what all of them share lives in `assets/` at the top of the repository.
 scenarios/
   historic/
     1914-world/             The First World War
+    431bc-peloponnesian-war/ The Peloponnesian War
     218bc-hannibal/         Hannibal's War
     626bc-assyria/          The Fall of Assyria
     1754-north-america/     The War for the Continent

@@ -1,0 +1,364 @@
+{
+ "id": "431bc-peloponnesian-war",
+ "kind": "historic",
+ "legacyId": "peloponnes",
+ "edition": 3,
+ "pieces": "own",
+ "music": "welt",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "cover": {
+  "image": "athena.webp",
+  "focus": "50% 30%"
+ },
+ "start": "historic",
+ "powers": [
+  {
+   "id": "athen",
+   "colour": "#2b6cb0",
+   "alliance": 1,
+   "suggested": true
+  },
+  {
+   "id": "seebund",
+   "colour": "#63b3ed",
+   "alliance": 1
+  },
+  {
+   "id": "sparta",
+   "colour": "#b3261e",
+   "alliance": 2
+  },
+  {
+   "id": "korinth",
+   "colour": "#22948c",
+   "alliance": 2
+  },
+  {
+   "id": "theben",
+   "colour": "#3d8238",
+   "alliance": 2
+  },
+  {
+   "id": "syrakus",
+   "colour": "#d9a01b",
+   "alliance": 2
+  },
+  {
+   "id": "neutral",
+   "colour": "#8a8478",
+   "neutral": true
+  }
+ ],
+ "groups": [
+  {
+   "id": "peloponnes",
+   "bonus": 5,
+   "colour": "#c9a227"
+  },
+  {
+   "id": "mittelgriechenland",
+   "bonus": 4,
+   "colour": "#c2553f"
+  },
+  {
+   "id": "nordwesten",
+   "bonus": 4,
+   "colour": "#4f7fd1"
+  },
+  {
+   "id": "norden",
+   "bonus": 4,
+   "colour": "#b9773a"
+  },
+  {
+   "id": "aegaeis",
+   "bonus": 5,
+   "colour": "#5fa35a"
+  },
+  {
+   "id": "kleinasien",
+   "bonus": 5,
+   "colour": "#9a5fb5"
+  },
+  {
+   "id": "westen",
+   "bonus": 5,
+   "colour": "#3fa7a0"
+  }
+ ],
+ "territories": [
+  {
+   "id": "lakonien",
+   "group": "peloponnes",
+   "power": "sparta",
+   "armies": 7
+  },
+  {
+   "id": "messenien",
+   "group": "peloponnes",
+   "power": "sparta",
+   "armies": 1
+  },
+  {
+   "id": "arkadien",
+   "group": "peloponnes",
+   "power": "sparta",
+   "armies": 2
+  },
+  {
+   "id": "elis",
+   "group": "peloponnes",
+   "power": "sparta",
+   "armies": 2
+  },
+  {
+   "id": "achaia",
+   "group": "peloponnes",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "id": "argolis",
+   "group": "peloponnes",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "id": "korinthia",
+   "group": "peloponnes",
+   "power": "korinth",
+   "armies": 6
+  },
+  {
+   "id": "attika",
+   "group": "mittelgriechenland",
+   "power": "athen",
+   "armies": 6
+  },
+  {
+   "id": "euboea",
+   "group": "mittelgriechenland",
+   "power": "athen",
+   "armies": 6
+  },
+  {
+   "id": "boeotien",
+   "group": "mittelgriechenland",
+   "power": "theben",
+   "armies": 7
+  },
+  {
+   "id": "phokis",
+   "group": "mittelgriechenland",
+   "power": "sparta",
+   "armies": 1
+  },
+  {
+   "id": "thessalien",
+   "group": "mittelgriechenland",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "id": "aitolien",
+   "group": "nordwesten",
+   "power": "neutral",
+   "armies": 1
+  },
+  {
+   "id": "akarnanien",
+   "group": "nordwesten",
+   "power": "athen",
+   "armies": 2
+  },
+  {
+   "id": "ambrakia",
+   "group": "nordwesten",
+   "power": "korinth",
+   "armies": 2
+  },
+  {
+   "id": "epirus",
+   "group": "nordwesten",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "id": "illyrien",
+   "group": "nordwesten",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "id": "kerkyra",
+   "group": "nordwesten",
+   "power": "athen",
+   "armies": 5
+  },
+  {
+   "id": "zakynthos",
+   "group": "nordwesten",
+   "power": "athen",
+   "armies": 2
+  },
+  {
+   "id": "obermakedonien",
+   "group": "norden",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "id": "makedonien",
+   "group": "norden",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "id": "chalkidike",
+   "group": "norden",
+   "power": "korinth",
+   "armies": 2
+  },
+  {
+   "id": "amphipolis",
+   "group": "norden",
+   "power": "athen",
+   "armies": 6
+  },
+  {
+   "id": "odrysen",
+   "group": "norden",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "id": "chersones",
+   "group": "norden",
+   "power": "seebund",
+   "armies": 2
+  },
+  {
+   "id": "lemnos",
+   "group": "aegaeis",
+   "power": "athen",
+   "armies": 2
+  },
+  {
+   "id": "lesbos",
+   "group": "aegaeis",
+   "power": "seebund",
+   "armies": 3
+  },
+  {
+   "id": "chios",
+   "group": "aegaeis",
+   "power": "seebund",
+   "armies": 2
+  },
+  {
+   "id": "kykladen",
+   "group": "aegaeis",
+   "power": "seebund",
+   "armies": 3
+  },
+  {
+   "id": "melos",
+   "group": "aegaeis",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "id": "kreta",
+   "group": "aegaeis",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "id": "rhodos",
+   "group": "aegaeis",
+   "power": "seebund",
+   "armies": 3
+  },
+  {
+   "id": "troas",
+   "group": "kleinasien",
+   "power": "seebund",
+   "armies": 5
+  },
+  {
+   "id": "ionien",
+   "group": "kleinasien",
+   "power": "seebund",
+   "armies": 4
+  },
+  {
+   "id": "karien",
+   "group": "kleinasien",
+   "power": "seebund",
+   "armies": 3
+  },
+  {
+   "id": "daskyleion",
+   "group": "kleinasien",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "id": "lydien",
+   "group": "kleinasien",
+   "power": "neutral",
+   "armies": 6
+  },
+  {
+   "id": "grossphrygien",
+   "group": "kleinasien",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "id": "lykien",
+   "group": "kleinasien",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "id": "syrakus",
+   "group": "westen",
+   "power": "syrakus",
+   "armies": 4
+  },
+  {
+   "id": "katane",
+   "group": "westen",
+   "power": "neutral",
+   "armies": 4
+  },
+  {
+   "id": "akragas",
+   "group": "westen",
+   "power": "neutral",
+   "armies": 3
+  },
+  {
+   "id": "rhegion",
+   "group": "westen",
+   "power": "neutral",
+   "armies": 2
+  },
+  {
+   "id": "taras",
+   "group": "westen",
+   "power": "neutral",
+   "armies": 3
+  }
+ ]
+}
