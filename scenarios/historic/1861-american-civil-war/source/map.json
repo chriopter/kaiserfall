@@ -1,0 +1,1691 @@
+{
+ "window": {
+  "west": -110.5,
+  "east": -66.0,
+  "south": 22.9,
+  "north": 48.6
+ },
+ "options": {
+  "landCells": 1950,
+  "reachKm": 340,
+  "island": 1.5
+ },
+ "design_notes": [
+  "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und Wasser); was dort nicht steht, soll nicht benachbart sein.",
+  "Ausgangslage Ende April 1861 (um den 24. April): Sechs Baumwollstaaten des Tiefen Südens gründeten im Februar 1861 in Montgomery die Konföderierten Staaten, Anfang März trat Texas als siebter Staat bei. Die vier Sklavenstaaten des Oberen Südens (Virginia, North Carolina, Tennessee, Arkansas) haben Lincolns Truppenaufruf vom 15. April zurückgewiesen, Bundesarsenale und Küstenforts besetzt und vollziehen zwischen dem 17. April (Virginia) und Mai/Juni 1861 den Beitritt zur Konföderation; sie bilden eine eigene Seite mit Bündnis 'ally: 2'. Ost-Tennessee gehörte staatsrechtlich zu Tennessee unter Gouverneur Harris, stimmte am 8. Juni 1861 mehrheitlich gegen die Sezession und wurde ab Sommer 1861 militärisch von Konföderierten besetzt.",
+  "Die sklavenhaltenden Grenzstaaten Delaware, Maryland, Kentucky und Missouri sowie das unionsloyale Nordwest-Virginia (Kanawha/Wheeling) beginnen neutral ('holder': 'neutral').",
+  "Die Fünf Nationen im Indianerterritorium (Cherokee, Choctaw, Chickasaw, Muscogee, Seminolen) starten als eigenständige kleine Seite ('minor: true'): Ende April 1861 wogen sie nach dem Abzug der US-Garnisonen ihre Haltung noch ab (Neutralitätskurs John Ross' im Mai 1861), schlossen von Juli bis Oktober 1861 jedoch Bündnisverträge mit der Konföderation (daher 'ally: 2' für den optionalen Team-Modus 'Historische Bündnisse'), während große Teile der Muscogee, Seminolen und ab 1862/63 der Cherokee auf Seiten der Union kämpften.",
+  "Die souveränen indigenen Nationen der Plains und des Südwestens (Dakota, Lakota, Cheyenne, Arapaho, Comanchen, Kiowa, Diné und Apachen — in der Region 'cheyenne_arapaho' unter Einschluss des dünn besiedelten Ostsaums des Nebraska-Territoriums und der Vertragsgebiete von Pawnee, Omaha und Otoe entlang des Platte River) sowie die neutralen Nachbarn Britisch-Nordamerika, Bahamas und Mexiko gehören zu 'neutral' (Unabhängige).",
+  "Das westliche Kartenfenster reicht bis zu den Rocky Mountains, dem Rio Grande und dem Land der Diné: Hier fand 1861/62 der Feldzug um Neu-Mexiko (Glorieta-Pass) statt; Kalifornien und Oregon am Pazifik blieben ohne große Fronten und liegen außerhalb.",
+  "Die Truppenzahlen gleichen die Spielausgangslage unter Berücksichtigung des Bevölkerungsvorteils der Union aus; sie sind keine unmittelbaren Heeresstärken vom April 1861.",
+  "Ausschnitt und Zusatzpunkte ('points'), 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Die Flächen sind Spielflächen und keine vermessenen Grenzen; an den Rändern enden sie nach einer festen Entfernung (reachKm), das Land dahinter ist Umgebung.",
+  "Vereinfachung für das Spiel: Die Union ist auf zwei stets verbündete Seiten verteilt (beide 'ally: 1'), 'Union: Oststaaten' und 'Union: Weststaaten' (Mittelwesten, Kansas, Colorado, Neu-Mexiko). Es war ein Staat unter einer Regierung; die Teilung folgt nur den beiden Kriegsschauplätzen. Als eine einzige Macht gewann die Union fast jede Probepartie.",
+  "Die Truppenzahlen sind nach Probepartien der Computer leicht angepasst und keine Heeresstärken.",
+  "Tamaulipas und Nuevo León reicht auf dem Brett nach Coahuila hinein; die Länder der indigenen Nationen hatten keine festen Grenzen, ihre Ränder sind Spielgrenzen."
+ ],
+ "regions": [
+  {
+   "id": "unterkanada",
+   "lon": -71.8,
+   "lat": 46.1,
+   "points": [
+    [
+     -66.9,
+     46.3
+    ]
+   ],
+   "note": "Britische Kolonien an Sankt-Lorenz-Strom und Atlantik; Großbritannien erklärte am 13. Mai 1861 seine Neutralität. Von Kanada aus überfielen Konföderierte im Oktober 1864 St. Albans in Vermont."
+  },
+  {
+   "id": "oberkanada",
+   "lon": -80.2,
+   "lat": 43.8,
+   "points": [
+    [
+     -76.5,
+     44.7
+    ]
+   ],
+   "note": "Westlicher Teil der britischen Provinz Kanada; Endpunkt der Underground Railroad für Zehntausende aus der Sklaverei Geflohene."
+  },
+  {
+   "id": "neuengland",
+   "lon": -70.4,
+   "lat": 44.4,
+   "points": [
+    [
+     -72.6,
+     44.0
+    ]
+   ],
+   "note": "Nördliches Neuengland mit Werften und Freiwilligenregimentern; politische Hochburg der Gegner der Sklaverei."
+  },
+  {
+   "id": "massachusetts",
+   "lon": -72.1,
+   "lat": 42.2,
+   "note": "Industriezentrum mit dem Hafen Boston und der Waffenfabrik Springfield; stellte 1863 mit der 54th Massachusetts eines der ersten Schwarzen Regimenter des Nordens auf.",
+   "points": [
+    [
+     -72.7,
+     41.7
+    ]
+   ]
+  },
+  {
+   "id": "new_york",
+   "lon": -74.2,
+   "lat": 42.1,
+   "note": "Bevölkerungsreichster Staat und Finanzplatz der Union; im Juli 1863 eskalierten in New York City Unruhen gegen die Wehrpflicht zu rassistischen Morden an Schwarzen Einwohnern."
+  },
+  {
+   "id": "west_new_york",
+   "lon": -77.1,
+   "lat": 42.7,
+   "note": "Eriekanal mit Rochester und Buffalo; Zentrum der Abolitionistenbewegung um Frederick Douglass."
+  },
+  {
+   "id": "pennsylvania",
+   "lon": -77.2,
+   "lat": 40.8,
+   "points": [
+    [
+     -74.7,
+     40.2
+    ],
+    [
+     -78.6,
+     41.2
+    ]
+   ],
+   "note": "Kohle, Eisenwerke und Rüstungsindustrie um Philadelphia und Pittsburgh; bei Gettysburg scheiterte Anfang Juli 1863 Lees zweiter Vorstoß in den Norden."
+  },
+  {
+   "id": "maryland",
+   "lon": -76.8,
+   "lat": 39.4,
+   "points": [
+    [
+     -75.5,
+     39.1
+    ],
+    [
+     -78.8,
+     39.6
+    ]
+   ],
+   "note": "Sklavenhaltende Grenzstaaten nördlich der Hauptstadt Washington; am 19. April 1861 kam es in Baltimore zu blutigen Zusammenstößen mit durchziehenden Unionstruppen, im September 1862 zur Schlacht am Antietam."
+  },
+  {
+   "id": "nordwest_virginia",
+   "lon": -80.4,
+   "lat": 39.0,
+   "points": [
+    [
+     -79.6,
+     39.4
+    ],
+    [
+     -81.8,
+     38.2
+    ]
+   ],
+   "note": "Bergland Virginias mit geringem Anteil versklavter Bevölkerung; die Abgeordneten lehnten die Sezession ab, bildeten ab Mai 1861 in Wheeling eine unionsloyale Gegenregierung und wurden im Juni 1863 zum Staat West Virginia."
+  },
+  {
+   "id": "kentucky",
+   "lon": -85.2,
+   "lat": 37.6,
+   "points": [
+    [
+     -83.1,
+     37.6
+    ],
+    [
+     -88.0,
+     37.2
+    ]
+   ],
+   "note": "Sklavenhaltender Grenzstaat am Ohio; Gouverneur Beriah Magoffin verweigerte im April 1861 Truppen, im Mai erklärte das Parlament die Neutralität, bis beide Seiten im September 1861 einrückten."
+  },
+  {
+   "id": "ost_missouri",
+   "lon": -91.1,
+   "lat": 38.4,
+   "points": [
+    [
+     -90.0,
+     37.2
+    ]
+   ],
+   "note": "Sklavenhaltender Grenzstaat am Mississippi; Gouverneur Claiborne Jackson wies Lincolns Truppenaufruf im April 1861 zurück, während Unionstruppen im Mai das Bundesarsenal in St. Louis sicherten."
+  },
+  {
+   "id": "west_missouri",
+   "lon": -93.5,
+   "lat": 38.2,
+   "note": "Schauplatz der Schlacht am Wilson's Creek im August 1861 und eines erbitterten Guerillakriegs; im August 1863 ließ die Union vier westliche Grenzcounties durch General Order No. 11 zwangsweise räumen."
+  },
+  {
+   "id": "ohio",
+   "lon": -82.8,
+   "lat": 40.3,
+   "note": "Drittbevölkerungsreichster Staat der Union mit dichtem Bahnnetz und Industrie um Cincinnati und Cleveland; Heimat von Unionsgenerälen wie Ulysses S. Grant und William T. Sherman.",
+   "points": [
+    [
+     -81.6,
+     41.0
+    ]
+   ]
+  },
+  {
+   "id": "indiana",
+   "lon": -86.2,
+   "lat": 40.0,
+   "points": [
+    [
+     -86.3,
+     41.5
+    ]
+   ],
+   "note": "Agrar- und Eisenbahnstaat nördlich des Ohio; stellte früh zehntausende Freiwillige für die Feldzüge im Westen."
+  },
+  {
+   "id": "illinois",
+   "lon": -89.2,
+   "lat": 40.1,
+   "note": "Heimatstaat Abraham Lincolns mit dem Bahnknoten Chicago; an der Südspitze lag Cairo am Zusammenfluss von Ohio und Mississippi, Ausgangspunkt von Grants Flussfeldzügen."
+  },
+  {
+   "id": "michigan",
+   "lon": -84.6,
+   "lat": 43.3,
+   "note": "Halbinsel zwischen Michigan-, Huron- und Eriesee mit der Industriestadt Detroit gegenüber dem neutralen Oberkanada."
+  },
+  {
+   "id": "wisconsin",
+   "lon": -89.8,
+   "lat": 44.5,
+   "note": "Weizen-, Holz- und Erzgebiet an Michigan- und Oberem See; seine Regimenter bildeten den Kern der sogenannten Iron Brigade."
+  },
+  {
+   "id": "iowa",
+   "lon": -93.5,
+   "lat": 42.0,
+   "note": "Freier Agrarstaat zwischen Mississippi und Missouri; sicherte ab 1861 die Nordgrenze des umkämpften Missouri."
+  },
+  {
+   "id": "virginia",
+   "lon": -77.7,
+   "lat": 37.5,
+   "note": "Stimmte am 17. April 1861 für die Sezession und schloss am 24. April ein Militärbündnis mit der Konföderation; Ende Mai wurde Richmond deren Hauptstadt, Fort Monroe an der Küste blieb in Unionshand.",
+   "points": [
+    [
+     -76.8,
+     37.3
+    ],
+    [
+     -78.8,
+     36.9
+    ]
+   ]
+  },
+  {
+   "id": "shenandoah",
+   "lon": -79.0,
+   "lat": 38.1,
+   "points": [
+    [
+     -78.5,
+     38.9
+    ],
+    [
+     -80.8,
+     37.0
+    ]
+   ],
+   "note": "Kornkammer Virginias zwischen Blue Ridge und Alleghenies mit dem am 18. April 1861 besetzten Arsenal Harpers Ferry; im Herbst 1864 ließ Unionsgeneral Sheridan Vorräte und Scheunen des Tals niederbrennen."
+  },
+  {
+   "id": "north_carolina",
+   "lon": -79.4,
+   "lat": 35.6,
+   "points": [
+    [
+     -77.6,
+     35.2
+    ],
+    [
+     -82.2,
+     35.6
+    ]
+   ],
+   "note": "Gouverneur John W. Ellis wies am 15. April 1861 Lincolns Truppenaufruf zurück und ließ Fort Macon sowie das Arsenal von Fayetteville besetzen, ehe am 20. Mai die Sezession folgte; Wilmington blieb bis Januar 1865 letzter offener Atlantikhafen des Südens."
+  },
+  {
+   "id": "south_carolina",
+   "lon": -80.9,
+   "lat": 33.9,
+   "note": "Erklärte am 20. Dezember 1860 als erster Staat den Austritt zur Verteidigung der Sklaverei; mit der Beschießung von Fort Sumter bei Charleston am 12. April 1861 begann der Krieg, im Februar 1865 brannten aus bis heute umstrittener Ursache weite Teile von Columbia nieder."
+  },
+  {
+   "id": "georgia_kueste",
+   "lon": -82.1,
+   "lat": 32.2,
+   "note": "Reis- und Baumwollplantagen mit versklavter Bevölkerungsmehrheit an der Küste; in Savannah hielt Vizepräsident Alexander Stephens im März 1861 die Cornerstone-Rede, im Dezember 1864 endete hier Shermans Marsch zum Meer."
+  },
+  {
+   "id": "bahamas",
+   "lon": -78.02,
+   "lat": 24.9,
+   "note": "Britische Kronkolonie; der neutrale Hafen Nassau wurde zum wichtigsten Umschlagplatz für schnelle Dampfschiffe, die Baumwolle aus dem Süden gegen Waffen und Kriegsgüter tauschten."
+  },
+  {
+   "id": "nord_georgia",
+   "lon": -84.1,
+   "lat": 33.8,
+   "points": [
+    [
+     -84.2,
+     31.8
+    ]
+   ],
+   "note": "Eisenbahn- und Rüstungsknoten Atlanta, gefallen am 2. September 1864; im Süden lag das Kriegsgefangenenlager Andersonville, in dem fast 13 000 gefangene Unionssoldaten an Hunger und Krankheiten starben."
+  },
+  {
+   "id": "florida",
+   "lon": -81.7,
+   "lat": 28.5,
+   "points": [
+    [
+     -84.8,
+     30.4
+    ],
+    [
+     -81.1,
+     26.3
+    ]
+   ],
+   "note": "Am 10. Januar 1861 ausgetreten, lieferte Rinder und Salz für die Konföderation; die Küstenfestung Fort Pickens vor Pensacola und der Flottenstützpunkt Key West blieben jedoch in Unionshand."
+  },
+  {
+   "id": "alabama",
+   "lon": -86.8,
+   "lat": 32.8,
+   "note": "In Montgomery gründeten sechs Sklavenstaaten im Februar 1861 die Konföderation und vereidigten Jefferson Davis (Anfang März trat Texas als siebter Staat bei); die Bucht von Mobile wurde im August 1864 durch Farraguts Flotte genommen.",
+   "points": [
+    [
+     -88.0,
+     30.8
+    ]
+   ]
+  },
+  {
+   "id": "mississippi",
+   "lon": -89.7,
+   "lat": 32.5,
+   "note": "Plantagenstaat, dessen Sezessionserklärung die Sklaverei zum größten materiellen Interesse der Welt erklärte; mit der Übergabe der Flussfestung Vicksburg am 4. Juli 1863 zerbrach die Konföderation entlang des Mississippi.",
+   "points": [
+    [
+     -89.0,
+     30.9
+    ]
+   ]
+  },
+  {
+   "id": "new_orleans",
+   "lon": -91.2,
+   "lat": 30.4,
+   "note": "New Orleans war die größte Stadt und der wichtigste Baumwollhafen der Konföderation; bereits Ende April 1862 erzwang Farraguts Flotte die Übergabe an die Union."
+  },
+  {
+   "id": "nord_louisiana",
+   "lon": -92.7,
+   "lat": 32.2,
+   "note": "Flusstal des Red River mit Shreveport, ab 1863 Hauptquartier der Konföderation westlich des Mississippi bis zur Unterzeichnung der Kapitulation für General Kirby Smiths Truppen am 26. Mai und ihrer Ratifizierung am 2. Juni 1865."
+  },
+  {
+   "id": "ost_tennessee",
+   "lon": -83.8,
+   "lat": 36.0,
+   "note": "Bergland um Knoxville und den Bahnknoten Chattanooga; gehörte zu Tennessee unter Gouverneur Harris, stimmte am 8. Juni 1861 aber etwa zwei zu eins gegen die Sezession und stand ab Sommer 1861 bis Herbst 1863 unter konföderierter Militärbesatzung.",
+   "points": [
+    [
+     -82.8,
+     36.2
+    ],
+    [
+     -84.9,
+     35.4
+    ]
+   ]
+  },
+  {
+   "id": "mittel_tennessee",
+   "lon": -87.6,
+   "lat": 35.8,
+   "note": "Gouverneur Isham G. Harris verweigerte im April 1861 Lincolns Aufgebot und schloss im Mai ein Militärbündnis mit dem Süden; 1862 fielen Fort Donelson, Nashville und Memphis, im April 1864 verübten Konföderierte bei Fort Pillow ein Massaker an Schwarzen Unionssoldaten.",
+   "points": [
+    [
+     -89.3,
+     35.6
+    ],
+    [
+     -87.0,
+     36.1
+    ]
+   ]
+  },
+  {
+   "id": "arkansas",
+   "lon": -92.5,
+   "lat": 34.9,
+   "note": "Staatstruppen besetzten am 23. April 1861 Fort Smith, am 6. Mai beschloss der Konvent in Little Rock die Sezession; die Schlacht am Pea Ridge im März 1862 sicherte der Union die Oberhand im Norden."
+  },
+  {
+   "id": "cherokee_muscogee",
+   "lon": -95.5,
+   "lat": 35.9,
+   "note": "Selbstverwaltetes Vertragsland im Norden des Indianerterritoriums; nach anfänglicher Neutralität im Frühjahr 1861 schlossen die Führungen bis Oktober Bündnisse mit dem Süden, doch Opothleyahola führte unionsloyale Muscogee und Seminolen nach Kansas, und im Februar 1863 schaffte der unionsloyale Cherokee-Rat die Sklaverei ab."
+  },
+  {
+   "id": "choctaw_chickasaw",
+   "lon": -96.7,
+   "lat": 34.3,
+   "note": "Südliches Indianerterritorium am Red River; nach der Räumung des US-Postens Fort Washita im April 1861 schlossen Choctaw und Chickasaw im Juli ein festes Bündnis mit der Konföderation. In Doaksville kapitulierte am 23. Juni 1865 mit Stand Watie der letzte konföderierte General."
+  },
+  {
+   "id": "ost_texas",
+   "lon": -95.4,
+   "lat": 31.3,
+   "note": "Baumwollgebiet und Hafenstadt Galveston; dort verkündete Unionsgeneral Gordon Granger am 19. Juni 1865 (Juneteenth) das Ende der Sklaverei in Texas."
+  },
+  {
+   "id": "zentral_texas",
+   "lon": -98.5,
+   "lat": 30.4,
+   "points": [
+    [
+     -98.3,
+     27.6
+    ],
+    [
+     -102.2,
+     30.8
+    ]
+   ],
+   "note": "Hauptstadt Austin, Hill Country und West-Texas bis El Paso; im August 1862 wurden fliehende deutsch-texanische Unionisten am Nueces River getötet, im Oktober 1862 in Nord-Texas nahe dem Red River bei Gainesville über 40 mutmaßliche Unionisten gehängt."
+  },
+  {
+   "id": "tamaulipas",
+   "lon": -99.4,
+   "lat": 25.8,
+   "note": "Nordosten der neutralen Republik Mexiko; über die Grenzstadt Matamoros gegenüber von Brownsville verlief der einzige Landkorridor, über den texanische Baumwolle frei von der Unionsblockade verschifft werden konnte.",
+   "points": [
+    [
+     -101.2,
+     26.4
+    ]
+   ]
+  },
+  {
+   "id": "chihuahua",
+   "lon": -105.8,
+   "lat": 28.6,
+   "note": "Nordmexikanisches Hochland südlich des Rio Grande; während der französischen Intervention in Mexiko ab 1862 zeitweise Regierungssitz der Republik unter Präsident Benito Juárez."
+  },
+  {
+   "id": "comancheria",
+   "lon": -101.4,
+   "lat": 34.8,
+   "note": "Unabhängiges Herrschaftsgebiet der Comanchen und Kiowa auf den südlichen Plains; im November 1864 wehrten sie bei Adobe Walls eine US-Truppe unter Kit Carson ab."
+  },
+  {
+   "id": "neu_mexiko",
+   "lon": -105.6,
+   "lat": 34.8,
+   "points": [
+    [
+     -106.2,
+     32.6
+    ]
+   ],
+   "note": "Im April 1861 von US-Garnisonen entlang des Rio Grande gehalten; ein texanischer Vorstoß nahm im Juli 1861 den Süden um Mesilla ein und scheiterte Ende März 1862 am Glorieta-Pass."
+  },
+  {
+   "id": "minnesota",
+   "lon": -94.2,
+   "lat": 45.4,
+   "note": "Junger Unionsstaat am oberen Mississippi; nach dem Krieg mit den Dakota im August 1862 wurden am 26. Dezember 1862 in Mankato mit Zustimmung Lincolns 38 Dakota-Männer gehängt, die größte Massenhinrichtung der US-Geschichte."
+  },
+  {
+   "id": "kansas",
+   "lon": -97.8,
+   "lat": 38.6,
+   "note": "Im Januar 1861 als freier Staat in die Union aufgenommen; am 21. August 1863 überfiel Quantrills konföderierte Guerillatruppe die Stadt Lawrence und ermordete zwischen 150 und 190 unbewaffnete Männer und Jungen."
+  },
+  {
+   "id": "colorado",
+   "lon": -105.2,
+   "lat": 39.3,
+   "points": [
+    [
+     -107.8,
+     38.4
+    ]
+   ],
+   "note": "Im Februar 1861 eingerichtetes Territorium; seine Freiwilligen entschieden 1862 den Glorieta-Pass, ermordeten aber am 29. November 1864 unter Oberst Chivington am Sand Creek nach Schätzungen 150 bis über 230 Cheyenne und Arapaho, überwiegend Frauen, Kinder und Alte."
+  },
+  {
+   "id": "cheyenne_arapaho",
+   "lon": -101.2,
+   "lat": 41.5,
+   "note": "Platte-Korridor vom dünn besiedelten Ostsaum des Nebraska-Territoriums (Omaha; Gebiete der Pawnee, Omaha und Otoe) in das unabhängige Land der Cheyenne und Arapaho; nach dem Massaker am Sand Creek erfasste 1864/65 ein offener Krieg die zentralen Plains.",
+   "points": [
+    [
+     -98.2,
+     41.6
+    ]
+   ]
+  },
+  {
+   "id": "dakota",
+   "lon": -98.8,
+   "lat": 44.8,
+   "note": "Prärie zwischen Minnesota und dem oberen Missouri; 1863 und 1864 führten die Unionsgeneräle Sibley und Sully Strafexpeditionen gegen Lager der Dakota und Lakota."
+  },
+  {
+   "id": "lakota",
+   "lon": -104.8,
+   "lat": 45.0,
+   "note": "Unabhängiges Gebiet der Lakota und Nördlichen Cheyenne westlich des Missouri; trotz Gefechten mit US-Truppen behaupteten sie ihr Land über das Kriegsende 1865 hinaus."
+  },
+  {
+   "id": "dine_apachen",
+   "lon": -108.2,
+   "lat": 35.8,
+   "points": [
+    [
+     -108.3,
+     33.8
+    ]
+   ],
+   "note": "Heimatland der Diné (Navajo) und Apachen; ab 1862 kämpften US-Truppen gegen Chiricahua- und Mescalero-Apachen, zerstörten 1863/64 unter Kit Carson Felder und Herden der Diné und zwangen rund 9 000 Diné neben Hunderten Mescalero auf den ‚Langen Marsch‘ in das Internierungslager Bosque Redondo, wo Tausende starben."
+  }
+ ],
+ "borders": [
+  {
+   "a": "unterkanada",
+   "b": "oberkanada"
+  },
+  {
+   "a": "unterkanada",
+   "b": "neuengland"
+  },
+  {
+   "a": "unterkanada",
+   "b": "new_york",
+   "note": "Champlain-Korridor zwischen Montréal und New York"
+  },
+  {
+   "a": "oberkanada",
+   "b": "new_york",
+   "note": "oberer Sankt-Lorenz-Strom"
+  },
+  {
+   "a": "oberkanada",
+   "b": "west_new_york",
+   "note": "Niagara-Landenge"
+  },
+  {
+   "a": "oberkanada",
+   "b": "ohio",
+   "sea": true,
+   "note": "Eriesee"
+  },
+  {
+   "a": "oberkanada",
+   "b": "michigan",
+   "note": "Übergang bei Detroit und Port Huron"
+  },
+  {
+   "a": "neuengland",
+   "b": "massachusetts"
+  },
+  {
+   "a": "neuengland",
+   "b": "new_york"
+  },
+  {
+   "a": "massachusetts",
+   "b": "new_york"
+  },
+  {
+   "a": "massachusetts",
+   "b": "virginia",
+   "sea": true,
+   "note": "Atlantikroute der Unionsflotte nach Hampton Roads und Fort Monroe"
+  },
+  {
+   "a": "massachusetts",
+   "b": "south_carolina",
+   "sea": true,
+   "note": "Seeweg der Unionsflotte nach Port Royal und vor Charleston"
+  },
+  {
+   "a": "new_york",
+   "b": "west_new_york"
+  },
+  {
+   "a": "new_york",
+   "b": "pennsylvania"
+  },
+  {
+   "a": "new_york",
+   "b": "north_carolina",
+   "sea": true,
+   "note": "Atlantikblockade vor Hatteras und Wilmington"
+  },
+  {
+   "a": "west_new_york",
+   "b": "pennsylvania"
+  },
+  {
+   "a": "pennsylvania",
+   "b": "maryland"
+  },
+  {
+   "a": "pennsylvania",
+   "b": "nordwest_virginia"
+  },
+  {
+   "a": "pennsylvania",
+   "b": "ohio"
+  },
+  {
+   "a": "maryland",
+   "b": "nordwest_virginia",
+   "note": "oberer Potomac bei Cumberland"
+  },
+  {
+   "a": "maryland",
+   "b": "virginia",
+   "note": "Potomac um Washington"
+  },
+  {
+   "a": "maryland",
+   "b": "shenandoah",
+   "note": "Potomac-Übergänge bei Harpers Ferry und Sharpsburg"
+  },
+  {
+   "a": "nordwest_virginia",
+   "b": "kentucky",
+   "note": "Big Sandy River"
+  },
+  {
+   "a": "nordwest_virginia",
+   "b": "ohio",
+   "note": "Ohio bei Wheeling und Parkersburg"
+  },
+  {
+   "a": "nordwest_virginia",
+   "b": "shenandoah",
+   "note": "Pässe über die Alleghenies und Kanawha-Route"
+  },
+  {
+   "a": "kentucky",
+   "b": "ost_missouri",
+   "note": "Mississippi bei Columbus und Belmont"
+  },
+  {
+   "a": "kentucky",
+   "b": "ohio",
+   "note": "Ohio bei Cincinnati"
+  },
+  {
+   "a": "kentucky",
+   "b": "indiana",
+   "note": "Ohio bei Louisville"
+  },
+  {
+   "a": "kentucky",
+   "b": "illinois",
+   "note": "Zusammenfluss von Ohio und Mississippi bei Cairo"
+  },
+  {
+   "a": "kentucky",
+   "b": "shenandoah",
+   "note": "Cumberland Gap"
+  },
+  {
+   "a": "kentucky",
+   "b": "ost_tennessee"
+  },
+  {
+   "a": "kentucky",
+   "b": "mittel_tennessee",
+   "note": "Zugangsweg über Tennessee und Cumberland River"
+  },
+  {
+   "a": "ost_missouri",
+   "b": "west_missouri"
+  },
+  {
+   "a": "ost_missouri",
+   "b": "illinois",
+   "note": "Mississippi bei St. Louis"
+  },
+  {
+   "a": "ost_missouri",
+   "b": "iowa"
+  },
+  {
+   "a": "ost_missouri",
+   "b": "mittel_tennessee",
+   "note": "Mississippi-Bogen bei New Madrid"
+  },
+  {
+   "a": "ost_missouri",
+   "b": "arkansas"
+  },
+  {
+   "a": "west_missouri",
+   "b": "iowa"
+  },
+  {
+   "a": "west_missouri",
+   "b": "arkansas",
+   "note": "Straße durch die Ozarks zum Pea Ridge"
+  },
+  {
+   "a": "west_missouri",
+   "b": "cherokee_muscogee"
+  },
+  {
+   "a": "west_missouri",
+   "b": "kansas"
+  },
+  {
+   "a": "west_missouri",
+   "b": "cheyenne_arapaho"
+  },
+  {
+   "a": "ohio",
+   "b": "indiana"
+  },
+  {
+   "a": "ohio",
+   "b": "michigan"
+  },
+  {
+   "a": "indiana",
+   "b": "illinois"
+  },
+  {
+   "a": "indiana",
+   "b": "michigan"
+  },
+  {
+   "a": "illinois",
+   "b": "wisconsin"
+  },
+  {
+   "a": "illinois",
+   "b": "iowa",
+   "note": "oberer Mississippi"
+  },
+  {
+   "a": "michigan",
+   "b": "wisconsin",
+   "note": "Schiffsverbindung über den Michigansee"
+  },
+  {
+   "a": "wisconsin",
+   "b": "iowa"
+  },
+  {
+   "a": "wisconsin",
+   "b": "minnesota"
+  },
+  {
+   "a": "iowa",
+   "b": "minnesota"
+  },
+  {
+   "a": "iowa",
+   "b": "cheyenne_arapaho",
+   "note": "Missouri bei Council Bluffs und Omaha ins dünn besiedelte Nebraska-Territorium"
+  },
+  {
+   "a": "iowa",
+   "b": "dakota"
+  },
+  {
+   "a": "virginia",
+   "b": "shenandoah",
+   "note": "Pässe der Blue Ridge Mountains"
+  },
+  {
+   "a": "virginia",
+   "b": "north_carolina"
+  },
+  {
+   "a": "shenandoah",
+   "b": "north_carolina"
+  },
+  {
+   "a": "shenandoah",
+   "b": "ost_tennessee",
+   "note": "Großes Appalachental nach Knoxville"
+  },
+  {
+   "a": "north_carolina",
+   "b": "south_carolina"
+  },
+  {
+   "a": "north_carolina",
+   "b": "bahamas",
+   "sea": true,
+   "note": "Hauptroute der Blockadebrecher zwischen Nassau und Wilmington"
+  },
+  {
+   "a": "north_carolina",
+   "b": "ost_tennessee",
+   "note": "Gebirgspässe bei Asheville"
+  },
+  {
+   "a": "south_carolina",
+   "b": "georgia_kueste",
+   "note": "Savannah River"
+  },
+  {
+   "a": "south_carolina",
+   "b": "bahamas",
+   "sea": true,
+   "note": "Blockadebrecherroute zwischen Nassau und Charleston"
+  },
+  {
+   "a": "south_carolina",
+   "b": "nord_georgia"
+  },
+  {
+   "a": "georgia_kueste",
+   "b": "nord_georgia",
+   "note": "Route von Shermans Marsch zum Meer 1864"
+  },
+  {
+   "a": "georgia_kueste",
+   "b": "florida"
+  },
+  {
+   "a": "bahamas",
+   "b": "florida",
+   "sea": true,
+   "note": "Floridastraße nach Key West"
+  },
+  {
+   "a": "nord_georgia",
+   "b": "florida"
+  },
+  {
+   "a": "nord_georgia",
+   "b": "alabama"
+  },
+  {
+   "a": "nord_georgia",
+   "b": "ost_tennessee",
+   "note": "Bahnlinie Chattanooga–Atlanta"
+  },
+  {
+   "a": "florida",
+   "b": "alabama"
+  },
+  {
+   "a": "florida",
+   "b": "new_orleans",
+   "sea": true,
+   "note": "Golfroute der Unionsflotte von Key West und Fort Pickens zur Mississippimündung"
+  },
+  {
+   "a": "alabama",
+   "b": "mississippi"
+  },
+  {
+   "a": "alabama",
+   "b": "ost_tennessee",
+   "note": "oberes Tennessee-Tal nach Chattanooga"
+  },
+  {
+   "a": "alabama",
+   "b": "mittel_tennessee"
+  },
+  {
+   "a": "mississippi",
+   "b": "new_orleans"
+  },
+  {
+   "a": "mississippi",
+   "b": "nord_louisiana",
+   "note": "Mississippi-Übergang bei Vicksburg"
+  },
+  {
+   "a": "mississippi",
+   "b": "mittel_tennessee",
+   "note": "Bahnknoten Corinth"
+  },
+  {
+   "a": "mississippi",
+   "b": "arkansas",
+   "note": "Mississippi bei Helena"
+  },
+  {
+   "a": "new_orleans",
+   "b": "nord_louisiana",
+   "note": "unterer Red River"
+  },
+  {
+   "a": "new_orleans",
+   "b": "ost_texas",
+   "note": "Sabine Pass"
+  },
+  {
+   "a": "new_orleans",
+   "b": "tamaulipas",
+   "sea": true,
+   "note": "Golfweg zur Rio-Grande-Mündung und nach Matamoros"
+  },
+  {
+   "a": "nord_louisiana",
+   "b": "arkansas"
+  },
+  {
+   "a": "nord_louisiana",
+   "b": "ost_texas"
+  },
+  {
+   "a": "ost_tennessee",
+   "b": "mittel_tennessee"
+  },
+  {
+   "a": "mittel_tennessee",
+   "b": "arkansas",
+   "note": "Mississippi bei Memphis"
+  },
+  {
+   "a": "arkansas",
+   "b": "cherokee_muscogee",
+   "note": "Arkansas River bei Fort Smith"
+  },
+  {
+   "a": "arkansas",
+   "b": "choctaw_chickasaw"
+  },
+  {
+   "a": "arkansas",
+   "b": "ost_texas"
+  },
+  {
+   "a": "cherokee_muscogee",
+   "b": "choctaw_chickasaw",
+   "note": "Canadian River und Texas Road"
+  },
+  {
+   "a": "cherokee_muscogee",
+   "b": "comancheria"
+  },
+  {
+   "a": "cherokee_muscogee",
+   "b": "kansas",
+   "note": "Fluchtweg Opothleyaholas im Winter 1861"
+  },
+  {
+   "a": "choctaw_chickasaw",
+   "b": "ost_texas",
+   "note": "Red River"
+  },
+  {
+   "a": "choctaw_chickasaw",
+   "b": "zentral_texas",
+   "note": "Red River"
+  },
+  {
+   "a": "choctaw_chickasaw",
+   "b": "comancheria"
+  },
+  {
+   "a": "ost_texas",
+   "b": "zentral_texas"
+  },
+  {
+   "a": "zentral_texas",
+   "b": "tamaulipas",
+   "note": "unterer Rio Grande zwischen Laredo und Brownsville–Matamoros"
+  },
+  {
+   "a": "zentral_texas",
+   "b": "chihuahua",
+   "note": "mittlerer Rio Grande"
+  },
+  {
+   "a": "zentral_texas",
+   "b": "comancheria"
+  },
+  {
+   "a": "zentral_texas",
+   "b": "neu_mexiko",
+   "note": "El Paso und Fort Bliss"
+  },
+  {
+   "a": "tamaulipas",
+   "b": "chihuahua"
+  },
+  {
+   "a": "chihuahua",
+   "b": "neu_mexiko",
+   "note": "Paso del Norte"
+  },
+  {
+   "a": "chihuahua",
+   "b": "dine_apachen"
+  },
+  {
+   "a": "comancheria",
+   "b": "neu_mexiko",
+   "note": "Canadian-River-Route nach Fort Sumner"
+  },
+  {
+   "a": "comancheria",
+   "b": "kansas"
+  },
+  {
+   "a": "comancheria",
+   "b": "colorado"
+  },
+  {
+   "a": "neu_mexiko",
+   "b": "colorado",
+   "note": "Raton-Pass und Santa Fe Trail"
+  },
+  {
+   "a": "neu_mexiko",
+   "b": "dine_apachen"
+  },
+  {
+   "a": "minnesota",
+   "b": "dakota",
+   "note": "Minnesota River"
+  },
+  {
+   "a": "kansas",
+   "b": "colorado"
+  },
+  {
+   "a": "kansas",
+   "b": "cheyenne_arapaho"
+  },
+  {
+   "a": "colorado",
+   "b": "cheyenne_arapaho",
+   "note": "South Platte"
+  },
+  {
+   "a": "colorado",
+   "b": "lakota",
+   "note": "North Platte und Laramie-Ebene"
+  },
+  {
+   "a": "colorado",
+   "b": "dine_apachen"
+  },
+  {
+   "a": "cheyenne_arapaho",
+   "b": "dakota"
+  },
+  {
+   "a": "cheyenne_arapaho",
+   "b": "lakota"
+  },
+  {
+   "a": "dakota",
+   "b": "lakota",
+   "note": "oberer Missouri"
+  }
+ ],
+ "closed": [
+  {
+   "a": "north_carolina",
+   "b": "nord_georgia",
+   "note": "Südliche Blue Ridge Mountains"
+  }
+ ],
+ "features": [
+  {
+   "type": "city",
+   "lon": -77.04,
+   "lat": 38.9,
+   "id": "washington"
+  },
+  {
+   "type": "city",
+   "lon": -77.44,
+   "lat": 37.54,
+   "id": "richmond"
+  },
+  {
+   "type": "city",
+   "lon": -74.01,
+   "lat": 40.71,
+   "id": "new-york"
+  },
+  {
+   "type": "city",
+   "lon": -75.16,
+   "lat": 39.95,
+   "id": "philadelphia"
+  },
+  {
+   "type": "city",
+   "lon": -71.06,
+   "lat": 42.36,
+   "id": "boston"
+  },
+  {
+   "type": "city",
+   "lon": -76.61,
+   "lat": 39.29,
+   "id": "baltimore"
+  },
+  {
+   "type": "city",
+   "lon": -87.63,
+   "lat": 41.88,
+   "id": "chicago"
+  },
+  {
+   "type": "city",
+   "lon": -84.51,
+   "lat": 39.1,
+   "id": "cincinnati"
+  },
+  {
+   "type": "city",
+   "lon": -90.2,
+   "lat": 38.63,
+   "id": "st-louis"
+  },
+  {
+   "type": "city",
+   "lon": -85.76,
+   "lat": 38.25,
+   "id": "louisville"
+  },
+  {
+   "type": "city",
+   "lon": -86.78,
+   "lat": 36.16,
+   "id": "nashville"
+  },
+  {
+   "type": "city",
+   "lon": -90.05,
+   "lat": 35.15,
+   "id": "memphis"
+  },
+  {
+   "type": "city",
+   "lon": -85.31,
+   "lat": 35.05,
+   "id": "chattanooga"
+  },
+  {
+   "type": "city",
+   "lon": -84.39,
+   "lat": 33.75,
+   "id": "atlanta"
+  },
+  {
+   "type": "city",
+   "lon": -79.93,
+   "lat": 32.78,
+   "id": "charleston"
+  },
+  {
+   "type": "city",
+   "lon": -81.09,
+   "lat": 32.08,
+   "id": "savannah"
+  },
+  {
+   "type": "city",
+   "lon": -86.3,
+   "lat": 32.38,
+   "id": "montgomery"
+  },
+  {
+   "type": "city",
+   "lon": -88.04,
+   "lat": 30.69,
+   "id": "mobile"
+  },
+  {
+   "type": "city",
+   "lon": -90.07,
+   "lat": 29.95,
+   "id": "new-orleans"
+  },
+  {
+   "type": "city",
+   "lon": -90.88,
+   "lat": 32.35,
+   "id": "vicksburg"
+  },
+  {
+   "type": "city",
+   "lon": -77.94,
+   "lat": 34.23,
+   "id": "wilmington"
+  },
+  {
+   "type": "city",
+   "lon": -92.29,
+   "lat": 34.75,
+   "id": "little-rock"
+  },
+  {
+   "type": "city",
+   "lon": -94.8,
+   "lat": 29.3,
+   "id": "galveston"
+  },
+  {
+   "type": "city",
+   "lon": -97.74,
+   "lat": 30.27,
+   "id": "austin"
+  },
+  {
+   "type": "city",
+   "lon": -105.94,
+   "lat": 35.69,
+   "id": "santa-fe"
+  },
+  {
+   "type": "city",
+   "lon": -104.99,
+   "lat": 39.74,
+   "id": "denver"
+  },
+  {
+   "type": "city",
+   "lon": -73.57,
+   "lat": 45.5,
+   "id": "montreal"
+  },
+  {
+   "type": "city",
+   "lon": -77.34,
+   "lat": 25.06,
+   "id": "nassau"
+  },
+  {
+   "type": "city",
+   "lon": -97.5,
+   "lat": 25.88,
+   "id": "matamoros"
+  },
+  {
+   "type": "fort",
+   "lon": -79.87,
+   "lat": 32.75,
+   "id": "fort-sumter"
+  },
+  {
+   "type": "fort",
+   "lon": -76.31,
+   "lat": 37.0,
+   "id": "fort-monroe"
+  },
+  {
+   "type": "fort",
+   "lon": -87.29,
+   "lat": 30.33,
+   "id": "fort-pickens"
+  },
+  {
+   "type": "fort",
+   "lon": -87.86,
+   "lat": 36.49,
+   "id": "fort-donelson"
+  },
+  {
+   "type": "fort",
+   "lon": -77.92,
+   "lat": 33.97,
+   "id": "fort-fisher"
+  },
+  {
+   "type": "fort",
+   "lon": -95.25,
+   "lat": 35.8,
+   "id": "fort-gibson"
+  },
+  {
+   "type": "battle",
+   "lon": -77.52,
+   "lat": 38.81,
+   "id": "manassas-1861"
+  },
+  {
+   "type": "battle",
+   "lon": -105.76,
+   "lat": 35.59,
+   "id": "glorieta-pass-1862"
+  },
+  {
+   "type": "battle",
+   "lon": -88.32,
+   "lat": 35.15,
+   "id": "shiloh-1862"
+  },
+  {
+   "type": "battle",
+   "lon": -77.74,
+   "lat": 39.47,
+   "id": "antietam-1862"
+  },
+  {
+   "type": "battle",
+   "lon": -77.24,
+   "lat": 39.81,
+   "id": "gettysburg-1863"
+  },
+  {
+   "type": "battle",
+   "lon": -78.8,
+   "lat": 37.38,
+   "id": "appomattox-1865"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -93.3,
+     45.0
+    ],
+    [
+     -91.2,
+     43.5
+    ],
+    [
+     -91.4,
+     40.4
+    ],
+    [
+     -90.2,
+     38.6
+    ],
+    [
+     -89.2,
+     37.0
+    ],
+    [
+     -90.1,
+     35.1
+    ],
+    [
+     -90.9,
+     32.3
+    ],
+    [
+     -91.2,
+     30.5
+    ],
+    [
+     -89.9,
+     29.9
+    ]
+   ],
+   "id": "mississippi"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -80.0,
+     40.44
+    ],
+    [
+     -80.7,
+     39.7
+    ],
+    [
+     -82.4,
+     38.4
+    ],
+    [
+     -84.5,
+     39.1
+    ],
+    [
+     -85.8,
+     38.3
+    ],
+    [
+     -87.6,
+     37.9
+    ],
+    [
+     -89.2,
+     37.0
+    ]
+   ],
+   "id": "ohio"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -104.0,
+     47.0
+    ],
+    [
+     -100.8,
+     46.8
+    ],
+    [
+     -100.3,
+     44.4
+    ],
+    [
+     -96.4,
+     42.5
+    ],
+    [
+     -95.9,
+     41.3
+    ],
+    [
+     -94.6,
+     39.1
+    ],
+    [
+     -92.2,
+     38.6
+    ],
+    [
+     -90.2,
+     38.8
+    ]
+   ],
+   "id": "missouri"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -78.8,
+     39.65
+    ],
+    [
+     -77.7,
+     39.32
+    ],
+    [
+     -77.04,
+     38.89
+    ],
+    [
+     -76.4,
+     38.05
+    ]
+   ],
+   "id": "potomac"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -83.9,
+     35.96
+    ],
+    [
+     -85.3,
+     35.05
+    ],
+    [
+     -87.7,
+     34.8
+    ],
+    [
+     -88.0,
+     36.5
+    ],
+    [
+     -88.6,
+     37.05
+    ]
+   ],
+   "id": "tennessee"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -105.0,
+     38.3
+    ],
+    [
+     -100.0,
+     37.8
+    ],
+    [
+     -97.3,
+     37.7
+    ],
+    [
+     -95.3,
+     35.8
+    ],
+    [
+     -92.3,
+     34.75
+    ],
+    [
+     -91.1,
+     33.8
+    ]
+   ],
+   "id": "arkansas"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -100.5,
+     34.6
+    ],
+    [
+     -96.5,
+     33.8
+    ],
+    [
+     -94.0,
+     33.5
+    ],
+    [
+     -93.7,
+     32.5
+    ],
+    [
+     -91.7,
+     31.0
+    ]
+   ],
+   "id": "red-river"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -106.0,
+     36.5
+    ],
+    [
+     -106.6,
+     35.1
+    ],
+    [
+     -106.5,
+     31.76
+    ],
+    [
+     -104.5,
+     29.5
+    ],
+    [
+     -103.1,
+     29.0
+    ],
+    [
+     -101.0,
+     29.7
+    ],
+    [
+     -99.5,
+     27.5
+    ],
+    [
+     -97.5,
+     25.9
+    ]
+   ],
+   "id": "rio-grande"
+  },
+  {
+   "type": "river",
+   "points": [
+    [
+     -76.5,
+     44.2
+    ],
+    [
+     -74.8,
+     45.0
+    ],
+    [
+     -73.55,
+     45.5
+    ],
+    [
+     -71.2,
+     46.8
+    ]
+   ],
+   "id": "sankt-lorenz-strom"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     -84.4,
+     34.6
+    ],
+    [
+     -82.8,
+     35.8
+    ],
+    [
+     -81.2,
+     36.8
+    ],
+    [
+     -79.8,
+     38.0
+    ],
+    [
+     -78.8,
+     39.4
+    ],
+    [
+     -77.4,
+     40.8
+    ],
+    [
+     -75.4,
+     41.8
+    ]
+   ],
+   "id": "appalachen"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     -83.5,
+     35.2
+    ],
+    [
+     -81.5,
+     36.3
+    ],
+    [
+     -79.4,
+     37.6
+    ],
+    [
+     -78.3,
+     38.7
+    ],
+    [
+     -77.7,
+     39.3
+    ]
+   ],
+   "id": "blue-ridge"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     -94.4,
+     35.8
+    ],
+    [
+     -93.2,
+     36.5
+    ],
+    [
+     -91.6,
+     37.4
+    ]
+   ],
+   "id": "ozark-plateau"
+  },
+  {
+   "type": "mountains",
+   "points": [
+    [
+     -105.6,
+     36.2
+    ],
+    [
+     -106.2,
+     38.5
+    ],
+    [
+     -105.8,
+     40.5
+    ],
+    [
+     -106.5,
+     42.8
+    ],
+    [
+     -107.5,
+     45.0
+    ]
+   ],
+   "id": "rocky-mountains"
+  }
+ ]
+}

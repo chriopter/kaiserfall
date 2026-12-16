@@ -11,6 +11,7 @@ scenarios/
     626bc-assyria/          The Fall of Assyria
     1754-north-america/     The War for the Continent
     1805-napoleonic-wars/   The Napoleonic Wars
+    1861-american-civil-war/ The American Civil War
     1524-peasants-war/      The Peasants' War
     1618-thirty-years-war/  The Thirty Years' War
     1939-europe/            The Second World War in Europe
