@@ -27,13 +27,15 @@ How far each scenario has come:
 
 | Scenario | Sources | Check A | Check B |
 |---|---|---|---|
-| The First World War | yes | running | open |
-| Hannibal's War | yes | open | open |
-| The Fall of Assyria | yes | open | open |
-| The War for the Continent | yes | open | open |
+| The First World War | yes | done | done |
+| Hannibal's War | yes | done | done |
+| The Fall of Assyria | yes | done | done |
+| The War for the Continent | yes | running | open |
 | Battle for the Continents | fictional | – | – |
 
-Twenty more are being written: ten wars, and ten journeys whose routes can be followed, from the
-Odyssey to the Endurance.
+The lists of single claims follow once every source in them has its exact address; some still lack it.
+
+Seventeen more are being written: ten wars, and seven journeys in which every station is a territory,
+from the Odyssey to the settling of Polynesia.
 
 Found a mistake? Please open an issue and name a source. That is the best help there is.

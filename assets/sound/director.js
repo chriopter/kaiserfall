@@ -205,6 +205,7 @@ export class Director {
         case 'turn': if (me && !fresh) { this.ui('turn'); this.host.report?.(); } break;
         case 'phase': if (me) this.ui('phase'); break;
         case 'eliminated':
+          this.later(lead + 0.3, null, () => this.host.fall?.());
           this.later(lead + 0.5, 'collapse', (w) => { if (!this.fxLive('collapse')) this.at('collapse', lastTo, {}, w); });
           if (me && this.now() - this.lastDefeat > 8) { this.lastDefeat = this.now(); this.later(lead + 1.6, null, (w) => this.ui('defeat', {}, w)); }
           break;

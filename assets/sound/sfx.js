@@ -91,6 +91,7 @@ function placeXZ(x, z) {
 }
 const host = {
   report: () => report(),
+  fall: () => fall(),
   reduced,
   locate(tid) { const b = B(), t = b && b.state ? b.state.terr[tid] : null; return t ? placeXZ(t.x, t.z) : spatial({}); },
   locateXZ: placeXZ,
@@ -239,19 +240,20 @@ addEventListener('bollwerk:fx', (e) => { info.fx++; if (audible() && dir) work((
 // the player is to move and does nothing: the sound of his turn once more
 addEventListener('bollwerk:nudge', () => { if (audible() && dir) work(() => { dir.ui('turn'); report(); }); });
 // his turn: a soldier reports ("Yes, sir!"), recorded (sfx/voice), another one each time; a moment after the sign's own sound
-const REPORTS = [1, 2, 3, 4].map(n => new URL(`./voice/turn-${n}.mp3`, import.meta.url)), spoken = [];
-let reported = -1;
-async function report() {
-  reported = (reported + 1 + Math.floor(Math.random() * (REPORTS.length - 1))) % REPORTS.length;
-  const n = reported;
-  try {
-    spoken[n] ||= fetch(REPORTS[n]).then(r => r.arrayBuffer()).then(b => ctx.decodeAudioData(b));
-    const buffer = await spoken[n];
-    if (!audible()) return;
-    const voice = ctx.createBufferSource(), level = ctx.createGain(); voice.buffer = buffer; level.gain.value = 1.5;
-    voice.connect(level); level.connect(eng.bus.ui.in); voice.start(ctx.currentTime + 0.3); info.reports = (info.reports || 0) + 1;
-  } catch { spoken[n] = null; /* the sign's sound alone */ }
-}
+const recorded = (name, count, loud, wait) => {
+  const files = Array.from({ length: count }, (_, i) => new URL(`./voice/${name}-${i + 1}.mp3`, import.meta.url)), loaded = [];
+  let n = -1;
+  return async () => {
+    const i = n = (n + 1 + Math.floor(Math.random() * (count - 1))) % count;
+    try {
+      const buffer = await (loaded[i] ||= fetch(files[i]).then(r => r.arrayBuffer()).then(b => ctx.decodeAudioData(b)));
+      if (!audible()) return;
+      const voice = ctx.createBufferSource(), level = ctx.createGain(); voice.buffer = buffer; level.gain.value = loud;
+      voice.connect(level); level.connect(eng.bus.ui.in); voice.start(ctx.currentTime + wait); info.reports = (info.reports || 0) + 1;
+    } catch { loaded[i] = null; /* the sign's sound alone */ }
+  };
+};
+const report = recorded('turn', 4, 1.5, 0.3), fall = recorded('fall', 3, 0.6, 0);      // and a player who is beaten goes down with a cry
 addEventListener('bollwerk:battle', (e) => { if (audible() && dir) work(() => dir.battleEvent(e.detail)); });
 addEventListener('bollwerk:narration', (e) => {
   const on = !!e.detail && e.detail.state === 'start';
