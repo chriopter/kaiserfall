@@ -29,13 +29,19 @@ How far each scenario has come:
 |---|---|---|---|
 | The First World War | yes | done | done |
 | Hannibal's War | yes | done | done |
+| The Peloponnesian War | yes | done | done |
 | The Fall of Assyria | yes | done | done |
+| The Mongol Conquests | yes | done | done |
 | The War for the Continent | yes | done | done |
+| The Napoleonic Wars | yes | done | done |
+| The American Civil War | yes | done | done |
 | The Peasants' War | yes | done | done |
+| The Imjin War | yes | done | done |
 | The Thirty Years' War | yes | done | done |
 | The Second World War in Europe | yes | done | done |
 | The Vietnam War | yes | done | done |
 | The Kosovo War | yes | done | done |
+| The Pilgrimage of Xuanzang | yes | done | done |
 | The Journey of Marco Polo | yes | done | done |
 | The Travels of Ibn Battuta | yes | done | done |
 | The Voyages of Zheng He | yes | done | done |
@@ -49,7 +55,5 @@ How far each scenario has come:
 | Random World | fictional | – | – |
 
 The lists of single claims follow once every source in them has its exact address; some still lack it.
-
-More are being written: further wars and journeys.
 
 Found a mistake? Please open an issue and name a source. That is the best help there is.
