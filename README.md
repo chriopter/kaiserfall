@@ -5,6 +5,24 @@ A strategy game of conquest in the browser: https://kaiserfall.com
 This repository holds its scenarios: maps, films, narration, pieces, texts and sources.
 See [`scenarios/README.md`](scenarios/README.md) for how they are built.
 
+## How the game is built
+
+It computes in Rust and draws with plain web technology. No framework, no build step for the pages.
+
+| Layer | What it does | Tech |
+|---|---|---|
+| **Pages** | lobby, table, cards, chat, in English, German and Japanese | HTML, CSS, JavaScript modules |
+| **Board** | land, sea, armies, battles, the zoom down to the ground | three.js on WebGL 2, shaders in GLSL |
+| **Films** | each scenario's story, told on a map | JavaScript, recorded narration (ElevenLabs) |
+| **Rules core** | rules, dice, cards, replays: one core for browser and server | Rust, in the browser as WebAssembly |
+| **Opponents** | Pip, Juno, Rook, Nova, Atlas and Zero decide in about a millisecond | small neural networks (MLP), run by the rules core |
+| **Training** | the six play each other day and night and learn from it | Rust |
+| **Referee** | checks every move; in new games it rolls the dice, so nobody can look ahead | the same Rust core, beside the server |
+| **Server** | rooms, accounts, passkeys, invitations, random worlds | Python, standard library plus WebAuthn |
+| **Storage** | rooms, moves, finished games | SQLite |
+| **Hosting** | runs it all | Docker, Cloudflare Tunnel |
+| **Scenarios** | this repository: maps, films, sources | JSON, Markdown, WebP, MP3 |
+
 ## Made with AI, held to the sources
 
 These scenarios are developed with artificial intelligence. **They make no claim to historical
