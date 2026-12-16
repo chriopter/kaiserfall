@@ -11,8 +11,7 @@ Rust computes, the web draws.
 
 | Layer | What it does | Tech |
 |---|---|---|
-| **Scenarios** | maps, films and their sources: this repository | JSON, Markdown |
-| **Interface** | lobby, cards, films | HTML, CSS, JavaScript |
+| **Interface** | lobby, cards and the scenarios with their maps and films | HTML, CSS, JavaScript |
 | **Graphics** | land, sea, armies, battles | three.js, WebGL |
 | **Core** | rules, dice and the six opponents, the same in browser and server | Rust, WebAssembly |
 | **Server** | rooms, accounts, saved games | Python, SQLite |
