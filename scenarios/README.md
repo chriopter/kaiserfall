@@ -18,6 +18,7 @@ scenarios/
     1998-kosovo/            The Kosovo War
   journeys/
     1271-marco-polo/        The Journey of Marco Polo
+    629-xuanzang/           The Pilgrimage of Xuanzang
     1325-ibn-battuta/       The Travels of Ibn Battuta
     1405-zheng-he/          The Voyages of Zheng He
     odyssey/                The Odyssey
