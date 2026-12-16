@@ -1,0 +1,178 @@
+{
+ "id": "realm-under-the-mountain",
+ "kind": "fictional",
+ "legacyId": "unterwelt",
+ "edition": 3,
+ "pieces": "own",
+ "music": "welt",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "cover": {
+  "image": "kristalle.webp",
+  "focus": "72% 50%"
+ },
+ "start": "dealt",
+ "powers": [],
+ "groups": [
+  {
+   "id": "kristallkluft",
+   "bonus": 3,
+   "colour": "#c9a227"
+  },
+  {
+   "id": "pilzwald",
+   "bonus": 3,
+   "colour": "#c2553f"
+  },
+  {
+   "id": "die-schmieden",
+   "bonus": 4,
+   "colour": "#4f7fd1"
+  },
+  {
+   "id": "der-amboss",
+   "bonus": 6,
+   "colour": "#b9773a"
+  },
+  {
+   "id": "die-tiefen",
+   "bonus": 3,
+   "colour": "#5fa35a"
+  },
+  {
+   "id": "die-brutstaette",
+   "bonus": 3,
+   "colour": "#9a5fb5"
+  }
+ ],
+ "territories": [
+  {
+   "id": "kristallgrund",
+   "group": "kristallkluft"
+  },
+  {
+   "id": "spiegelgang",
+   "group": "kristallkluft"
+  },
+  {
+   "id": "blaue-grotte",
+   "group": "kristallkluft"
+  },
+  {
+   "id": "splitterhang",
+   "group": "kristallkluft"
+  },
+  {
+   "id": "tropfstein",
+   "group": "kristallkluft"
+  },
+  {
+   "id": "sporenfeld",
+   "group": "pilzwald"
+  },
+  {
+   "id": "schirmwald",
+   "group": "pilzwald"
+  },
+  {
+   "id": "moosgrund",
+   "group": "pilzwald"
+  },
+  {
+   "id": "leuchtwiese",
+   "group": "pilzwald"
+  },
+  {
+   "id": "wurzelhang",
+   "group": "pilzwald"
+  },
+  {
+   "id": "erzgrube",
+   "group": "die-schmieden"
+  },
+  {
+   "id": "blasebalg",
+   "group": "die-schmieden"
+  },
+  {
+   "id": "hammerwerk",
+   "group": "die-schmieden"
+  },
+  {
+   "id": "kettenhof",
+   "group": "die-schmieden"
+  },
+  {
+   "id": "kohlenlager",
+   "group": "die-schmieden"
+  },
+  {
+   "id": "schlackenhalde",
+   "group": "die-schmieden"
+  },
+  {
+   "id": "torhalle",
+   "group": "der-amboss"
+  },
+  {
+   "id": "runenbruecke",
+   "group": "der-amboss"
+  },
+  {
+   "id": "ahnengruft",
+   "group": "der-amboss"
+  },
+  {
+   "id": "thronsaal",
+   "group": "der-amboss"
+  },
+  {
+   "id": "wachstube",
+   "group": "der-amboss"
+  },
+  {
+   "id": "blindensee",
+   "group": "die-tiefen"
+  },
+  {
+   "id": "gebeinfeld",
+   "group": "die-tiefen"
+  },
+  {
+   "id": "schwarzer-schacht",
+   "group": "die-tiefen"
+  },
+  {
+   "id": "echokammer",
+   "group": "die-tiefen"
+  },
+  {
+   "id": "stille-halle",
+   "group": "die-tiefen"
+  },
+  {
+   "id": "aschennest",
+   "group": "die-brutstaette"
+  },
+  {
+   "id": "glutkammer",
+   "group": "die-brutstaette"
+  },
+  {
+   "id": "eierkuhle",
+   "group": "die-brutstaette"
+  },
+  {
+   "id": "schuppengang",
+   "group": "die-brutstaette"
+  }
+ ]
+}

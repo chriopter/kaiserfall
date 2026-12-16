@@ -22,6 +22,11 @@ scenarios/
     odyssey/                The Odyssey
   fictional/
     continents/             Battle for the Continents
+    castle-grauwacht/       The Storming of Greywatch
+    war-of-the-moons/       War of the Moons
+    privateer-isles/        The Privateer Isles
+    dragon-winter/          Dragon Winter
+    realm-under-the-mountain/ The Realm under the Mountain
   check.py                  checks every scenario
 ```
 
@@ -37,6 +42,9 @@ SOURCES.md        historical sources and image rights
 source/           written by hand
   map.json        where the territories lie, their borders and sea routes, rivers, cities, with reasons
   dossier.md      the facts in depth, and what research disputes
+  drawing.json    an invented map as it was drawn: coasts, heights, walls, what stands there
+  pictures.json   how its pictures were set up in the game's own graphics
+  idea.md         what the invented map is about
 text/<lang>.json  every word the player reads, under an id: film.1.title, power.rom.name
 film/
   direction.json  camera, marches, battles, names, scene by scene; drawn live, there are no video files
@@ -81,7 +89,7 @@ material `team` takes them, `own` stays as painted.
 
 ## State
 
-All fourteen scenarios of the running game are here and whole (`python3 scenarios/check.py`). The running game still
+All nineteen scenarios of the running game are here and whole (`python3 scenarios/check.py`). The running game still
 reads them from the old repository; until it moves, changes are made there and exported to here.
 
 Music and sounds are code, not files: `assets/sound/`.

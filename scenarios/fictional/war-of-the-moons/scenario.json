@@ -1,0 +1,174 @@
+{
+ "id": "war-of-the-moons",
+ "kind": "fictional",
+ "legacyId": "weltraum",
+ "edition": 3,
+ "pieces": "own",
+ "music": "welt",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "cover": {
+  "image": "landung.webp",
+  "focus": "54% 50%"
+ },
+ "start": "dealt",
+ "powers": [],
+ "groups": [
+  {
+   "id": "der-riese",
+   "bonus": 5,
+   "colour": "#c9a227"
+  },
+  {
+   "id": "gruenwelt",
+   "bonus": 4,
+   "colour": "#c2553f"
+  },
+  {
+   "id": "rostwelt",
+   "bonus": 3,
+   "colour": "#4f7fd1"
+  },
+  {
+   "id": "frostwelt",
+   "bonus": 3,
+   "colour": "#b9773a"
+  },
+  {
+   "id": "glutwelt",
+   "bonus": 4,
+   "colour": "#5fa35a"
+  },
+  {
+   "id": "der-guertel",
+   "bonus": 5,
+   "colour": "#9a5fb5"
+  }
+ ],
+ "territories": [
+  {
+   "id": "sturmauge",
+   "group": "der-riese"
+  },
+  {
+   "id": "nordkappe",
+   "group": "der-riese"
+  },
+  {
+   "id": "morgenband",
+   "group": "der-riese"
+  },
+  {
+   "id": "suedkappe",
+   "group": "der-riese"
+  },
+  {
+   "id": "abendband",
+   "group": "der-riese"
+  },
+  {
+   "id": "hochwald",
+   "group": "gruenwelt"
+  },
+  {
+   "id": "nebelkueste",
+   "group": "gruenwelt"
+  },
+  {
+   "id": "tiefland",
+   "group": "gruenwelt"
+  },
+  {
+   "id": "erstland",
+   "group": "gruenwelt"
+  },
+  {
+   "id": "waechtermond",
+   "group": "gruenwelt"
+  },
+  {
+   "id": "kupfertal",
+   "group": "rostwelt"
+  },
+  {
+   "id": "staubmeer",
+   "group": "rostwelt"
+  },
+  {
+   "id": "rostfeld",
+   "group": "rostwelt"
+  },
+  {
+   "id": "schlackenmond",
+   "group": "rostwelt"
+  },
+  {
+   "id": "blaueis",
+   "group": "frostwelt"
+  },
+  {
+   "id": "weisspol",
+   "group": "frostwelt"
+  },
+  {
+   "id": "harschebene",
+   "group": "frostwelt"
+  },
+  {
+   "id": "stiller-mond",
+   "group": "frostwelt"
+  },
+  {
+   "id": "feuerberg",
+   "group": "glutwelt"
+  },
+  {
+   "id": "aschenmeer",
+   "group": "glutwelt"
+  },
+  {
+   "id": "glaskueste",
+   "group": "glutwelt"
+  },
+  {
+   "id": "basaltschild",
+   "group": "glutwelt"
+  },
+  {
+   "id": "funkenmond",
+   "group": "glutwelt"
+  },
+  {
+   "id": "werft",
+   "group": "der-guertel"
+  },
+  {
+   "id": "funkfeuer",
+   "group": "der-guertel"
+  },
+  {
+   "id": "zollstation",
+   "group": "der-guertel"
+  },
+  {
+   "id": "bergwerk",
+   "group": "der-guertel"
+  },
+  {
+   "id": "wrackfeld",
+   "group": "der-guertel"
+  },
+  {
+   "id": "totes-dock",
+   "group": "der-guertel"
+  }
+ ]
+}

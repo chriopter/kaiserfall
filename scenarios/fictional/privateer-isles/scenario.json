@@ -1,0 +1,170 @@
+{
+ "id": "privateer-isles",
+ "kind": "fictional",
+ "legacyId": "piraten",
+ "edition": 3,
+ "pieces": "own",
+ "music": "welt",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "cover": {
+  "image": "insel.webp",
+  "focus": "93% 50%"
+ },
+ "start": "dealt",
+ "powers": [],
+ "groups": [
+  {
+   "id": "feuerinsel",
+   "bonus": 5,
+   "colour": "#c9a227"
+  },
+  {
+   "id": "kronland",
+   "bonus": 3,
+   "colour": "#c2553f"
+  },
+  {
+   "id": "nebelinseln",
+   "bonus": 3,
+   "colour": "#4f7fd1"
+  },
+  {
+   "id": "perlenkette",
+   "bonus": 3,
+   "colour": "#b9773a"
+  },
+  {
+   "id": "kueste-der-wracks",
+   "bonus": 4,
+   "colour": "#5fa35a"
+  },
+  {
+   "id": "die-flaute",
+   "bonus": 2,
+   "colour": "#9a5fb5"
+  }
+ ],
+ "territories": [
+  {
+   "id": "galgenbucht",
+   "group": "feuerinsel"
+  },
+  {
+   "id": "kraterwald",
+   "group": "feuerinsel"
+  },
+  {
+   "id": "papageienkap",
+   "group": "feuerinsel"
+  },
+  {
+   "id": "rumhafen",
+   "group": "feuerinsel"
+  },
+  {
+   "id": "schwarzer-strand",
+   "group": "feuerinsel"
+  },
+  {
+   "id": "mangroven",
+   "group": "feuerinsel"
+  },
+  {
+   "id": "ankergrund",
+   "group": "feuerinsel"
+  },
+  {
+   "id": "fort-wacht",
+   "group": "kronland"
+  },
+  {
+   "id": "zuckerfelder",
+   "group": "kronland"
+  },
+  {
+   "id": "glockenkap",
+   "group": "kronland"
+  },
+  {
+   "id": "silberhafen",
+   "group": "kronland"
+  },
+  {
+   "id": "walbucht",
+   "group": "nebelinseln"
+  },
+  {
+   "id": "moewenfels",
+   "group": "nebelinseln"
+  },
+  {
+   "id": "laterneninsel",
+   "group": "nebelinseln"
+  },
+  {
+   "id": "nebelholm",
+   "group": "nebelinseln"
+  },
+  {
+   "id": "korallenbank",
+   "group": "perlenkette"
+  },
+  {
+   "id": "muschelriff",
+   "group": "perlenkette"
+  },
+  {
+   "id": "perlengrund",
+   "group": "perlenkette"
+  },
+  {
+   "id": "sandbank",
+   "group": "perlenkette"
+  },
+  {
+   "id": "schiffsfriedhof",
+   "group": "kueste-der-wracks"
+  },
+  {
+   "id": "salzmarsch",
+   "group": "kueste-der-wracks"
+  },
+  {
+   "id": "knochenkap",
+   "group": "kueste-der-wracks"
+  },
+  {
+   "id": "seilerbucht",
+   "group": "kueste-der-wracks"
+  },
+  {
+   "id": "schatzhoehle",
+   "group": "kueste-der-wracks"
+  },
+  {
+   "id": "haifischbucht",
+   "group": "kueste-der-wracks"
+  },
+  {
+   "id": "durstinsel",
+   "group": "die-flaute"
+  },
+  {
+   "id": "klingengrund",
+   "group": "die-flaute"
+  },
+  {
+   "id": "letztes-wasser",
+   "group": "die-flaute"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "sides": {
+  "_dschungel": "#5d7a3a",
+  "_sand": "#cbb27c",
+  "_gras": "#86924e",
+  "krone": "#3b6fc0",
+  "kaper": "#a8322b",
+  "strand": "#4f8f55"
+ },
+ "shots": {
+  "insel": {
+   "at": [
+    61,
+    46
+   ],
+   "dist": 43,
+   "tilt": 1.2,
+   "turn": 0.5,
+   "hour": 0.735,
+   "size": 2.3,
+   "hold": {
+    "_dschungel": [
+     "galgenbucht",
+     "kraterwald",
+     "papageienkap",
+     "rumhafen",
+     "schwarzer-strand",
+     "mangroven",
+     "ankergrund",
+     "nebelholm",
+     "walbucht",
+     "moewenfels",
+     "laterneninsel"
+    ],
+    "_sand": [
+     "korallenbank",
+     "muschelriff",
+     "perlengrund",
+     "sandbank",
+     "durstinsel",
+     "klingengrund"
+    ]
+   },
+   "marches": [
+    [
+     "kaper",
+     "sea",
+     [
+      [
+       90,
+       52
+      ],
+      [
+       79,
+       49
+      ],
+      [
+       71,
+       47
+      ]
+     ],
+     4,
+     [
+      "warship"
+     ]
+    ],
+    [
+     "kaper",
+     "sea",
+     [
+      [
+       91,
+       44
+      ],
+      [
+       81,
+       46
+      ],
+      [
+       76,
+       43.5
+      ]
+     ],
+     4,
+     [
+      "warship"
+     ]
+    ]
+   ],
+   "smoke": [
+    [
+     43.5,
+     37.5,
+     1.5
+    ]
+   ],
+   "run": 5.5
+  },
+  "landung": {
+   "at": [
+    69,
+    37
+   ],
+   "dist": 17,
+   "tilt": 1.14,
+   "turn": 0.85,
+   "hour": 0.3,
+   "size": 1.3,
+   "hold": {
+    "_dschungel": [
+     "rumhafen",
+     "papageienkap",
+     "schwarzer-strand",
+     "kraterwald",
+     "ankergrund"
+    ],
+    "_sand": [
+     "durstinsel"
+    ]
+   },
+   "fights": [
+    {
+     "at": [
+      67,
+      35.4
+     ],
+     "from": [
+      80,
+      39
+     ],
+     "a": "krone",
+     "d": "kaper",
+     "force": 14,
+     "garrison": 8,
+     "sea": true
+    }
+   ],
+   "run": 3
+  },
+  "fregatten": {
+   "at": [
+    81,
+    61
+   ],
+   "dist": 19,
+   "tilt": 1.2,
+   "turn": 0.55,
+   "hour": 0.1,
+   "size": 1.8,
+   "hold": {
+    "_gras": [
+     "schiffsfriedhof",
+     "salzmarsch",
+     "seilerbucht",
+     "knochenkap",
+     "schatzhoehle",
+     "haifischbucht"
+    ],
+    "_sand": [
+     "sandbank",
+     "durstinsel"
+    ]
+   },
+   "marches": [
+    [
+     "krone",
+     "sea",
+     [
+      [
+       70,
+       67
+      ],
+      [
+       76,
+       65
+      ],
+      [
+       82.5,
+       61.5
+      ]
+     ],
+     4,
+     [
+      "warship",
+      "warship"
+     ]
+    ]
+   ],
+   "run": 3
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "dragon-winter",
+ "kind": "fictional",
+ "legacyId": "drachenwinter",
+ "edition": 3,
+ "pieces": "own",
+ "music": "welt",
+ "languages": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "narrated": [
+  "de",
+  "en",
+  "ja"
+ ],
+ "cover": {
+  "image": "pass.webp",
+  "focus": "53% 45%"
+ },
+ "start": "dealt",
+ "powers": [],
+ "groups": [
+  {
+   "id": "eismark",
+   "bonus": 5,
+   "colour": "#c9a227"
+  },
+  {
+   "id": "dunkelwald",
+   "bonus": 4,
+   "colour": "#c2553f"
+  },
+  {
+   "id": "steinkrone",
+   "bonus": 5,
+   "colour": "#4f7fd1"
+  },
+  {
+   "id": "kornland",
+   "bonus": 5,
+   "colour": "#b9773a"
+  },
+  {
+   "id": "sandmeer",
+   "bonus": 4,
+   "colour": "#5fa35a"
+  },
+  {
+   "id": "dracheninsel",
+   "bonus": 3,
+   "colour": "#9a5fb5"
+  },
+  {
+   "id": "schaerenkueste",
+   "bonus": 2,
+   "colour": "#3fa7a0"
+  }
+ ],
+ "territories": [
+  {
+   "id": "wolfszahn",
+   "group": "eismark"
+  },
+  {
+   "id": "eiswacht",
+   "group": "eismark"
+  },
+  {
+   "id": "weisse-oede",
+   "group": "eismark"
+  },
+  {
+   "id": "gletschertor",
+   "group": "eismark"
+  },
+  {
+   "id": "nordlicht",
+   "group": "eismark"
+  },
+  {
+   "id": "firnfeld",
+   "group": "eismark"
+  },
+  {
+   "id": "eisbruch",
+   "group": "eismark"
+  },
+  {
+   "id": "rabenklippe",
+   "group": "eismark"
+  },
+  {
+   "id": "walfels",
+   "group": "eismark"
+  },
+  {
+   "id": "farnholz",
+   "group": "dunkelwald"
+  },
+  {
+   "id": "alteichen",
+   "group": "dunkelwald"
+  },
+  {
+   "id": "irrlichtmoor",
+   "group": "dunkelwald"
+  },
+  {
+   "id": "koehlergrund",
+   "group": "dunkelwald"
+  },
+  {
+   "id": "dornhag",
+   "group": "dunkelwald"
+  },
+  {
+   "id": "zwillingspass",
+   "group": "steinkrone"
+  },
+  {
+   "id": "adlerhorst",
+   "group": "steinkrone"
+  },
+  {
+   "id": "silberstollen",
+   "group": "steinkrone"
+  },
+  {
+   "id": "hohe-kanzel",
+   "group": "steinkrone"
+  },
+  {
+   "id": "grauer-pass",
+   "group": "steinkrone"
+  },
+  {
+   "id": "muehlental",
+   "group": "kornland"
+  },
+  {
+   "id": "koenigsfurt",
+   "group": "kornland"
+  },
+  {
+   "id": "goldacker",
+   "group": "kornland"
+  },
+  {
+   "id": "hopfengarten",
+   "group": "kornland"
+  },
+  {
+   "id": "weinberge",
+   "group": "kornland"
+  },
+  {
+   "id": "hafenstadt",
+   "group": "kornland"
+  },
+  {
+   "id": "lindenau",
+   "group": "kornland"
+  },
+  {
+   "id": "salzpfanne",
+   "group": "sandmeer"
+  },
+  {
+   "id": "karawanserei",
+   "group": "sandmeer"
+  },
+  {
+   "id": "glasduenen",
+   "group": "sandmeer"
+  },
+  {
+   "id": "spiegelsee",
+   "group": "sandmeer"
+  },
+  {
+   "id": "tausend-brunnen",
+   "group": "sandmeer"
+  },
+  {
+   "id": "skorpionkueste",
+   "group": "sandmeer"
+  },
+  {
+   "id": "rauchkamm",
+   "group": "dracheninsel"
+  },
+  {
+   "id": "schwefelbucht",
+   "group": "dracheninsel"
+  },
+  {
+   "id": "drachenhort",
+   "group": "dracheninsel"
+  },
+  {
+   "id": "nebelfaehre",
+   "group": "schaerenkueste"
+  },
+  {
+   "id": "leuchtturm",
+   "group": "schaerenkueste"
+  }
+ ]
+}

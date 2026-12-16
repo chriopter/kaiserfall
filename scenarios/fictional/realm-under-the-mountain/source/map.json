@@ -1,0 +1,211 @@
+{
+ "borders": [
+  {
+   "a": "kristallgrund",
+   "b": "spiegelgang"
+  },
+  {
+   "a": "kristallgrund",
+   "b": "blaue-grotte"
+  },
+  {
+   "a": "spiegelgang",
+   "b": "blaue-grotte"
+  },
+  {
+   "a": "spiegelgang",
+   "b": "splitterhang"
+  },
+  {
+   "a": "spiegelgang",
+   "b": "sporenfeld"
+  },
+  {
+   "a": "blaue-grotte",
+   "b": "splitterhang"
+  },
+  {
+   "a": "blaue-grotte",
+   "b": "tropfstein"
+  },
+  {
+   "a": "splitterhang",
+   "b": "tropfstein"
+  },
+  {
+   "a": "splitterhang",
+   "b": "torhalle"
+  },
+  {
+   "a": "tropfstein",
+   "b": "blindensee"
+  },
+  {
+   "a": "sporenfeld",
+   "b": "schirmwald"
+  },
+  {
+   "a": "sporenfeld",
+   "b": "moosgrund"
+  },
+  {
+   "a": "schirmwald",
+   "b": "moosgrund"
+  },
+  {
+   "a": "schirmwald",
+   "b": "leuchtwiese"
+  },
+  {
+   "a": "moosgrund",
+   "b": "leuchtwiese"
+  },
+  {
+   "a": "moosgrund",
+   "b": "runenbruecke"
+  },
+  {
+   "a": "leuchtwiese",
+   "b": "wurzelhang"
+  },
+  {
+   "a": "wurzelhang",
+   "b": "erzgrube"
+  },
+  {
+   "a": "erzgrube",
+   "b": "blasebalg"
+  },
+  {
+   "a": "erzgrube",
+   "b": "hammerwerk"
+  },
+  {
+   "a": "blasebalg",
+   "b": "hammerwerk"
+  },
+  {
+   "a": "blasebalg",
+   "b": "kettenhof"
+  },
+  {
+   "a": "hammerwerk",
+   "b": "kettenhof"
+  },
+  {
+   "a": "hammerwerk",
+   "b": "wachstube"
+  },
+  {
+   "a": "kettenhof",
+   "b": "kohlenlager"
+  },
+  {
+   "a": "kettenhof",
+   "b": "schlackenhalde"
+  },
+  {
+   "a": "kohlenlager",
+   "b": "schlackenhalde"
+  },
+  {
+   "a": "kohlenlager",
+   "b": "schuppengang"
+  },
+  {
+   "a": "torhalle",
+   "b": "runenbruecke"
+  },
+  {
+   "a": "torhalle",
+   "b": "thronsaal"
+  },
+  {
+   "a": "torhalle",
+   "b": "stille-halle"
+  },
+  {
+   "a": "runenbruecke",
+   "b": "ahnengruft"
+  },
+  {
+   "a": "runenbruecke",
+   "b": "thronsaal"
+  },
+  {
+   "a": "ahnengruft",
+   "b": "thronsaal"
+  },
+  {
+   "a": "ahnengruft",
+   "b": "wachstube"
+  },
+  {
+   "a": "thronsaal",
+   "b": "wachstube"
+  },
+  {
+   "a": "thronsaal",
+   "b": "glutkammer"
+  },
+  {
+   "a": "blindensee",
+   "b": "gebeinfeld"
+  },
+  {
+   "a": "blindensee",
+   "b": "schwarzer-schacht"
+  },
+  {
+   "a": "gebeinfeld",
+   "b": "schwarzer-schacht"
+  },
+  {
+   "a": "gebeinfeld",
+   "b": "echokammer"
+  },
+  {
+   "a": "gebeinfeld",
+   "b": "stille-halle"
+  },
+  {
+   "a": "schwarzer-schacht",
+   "b": "echokammer"
+  },
+  {
+   "a": "echokammer",
+   "b": "stille-halle"
+  },
+  {
+   "a": "stille-halle",
+   "b": "aschennest"
+  },
+  {
+   "a": "aschennest",
+   "b": "glutkammer"
+  },
+  {
+   "a": "aschennest",
+   "b": "eierkuhle"
+  },
+  {
+   "a": "glutkammer",
+   "b": "eierkuhle"
+  },
+  {
+   "a": "glutkammer",
+   "b": "schuppengang"
+  },
+  {
+   "a": "eierkuhle",
+   "b": "schuppengang"
+  }
+ ],
+ "closed": [
+  {
+   "a": "moosgrund",
+   "b": "ahnengruft"
+  }
+ ],
+ "features": []
+}

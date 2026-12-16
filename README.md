@@ -41,9 +41,14 @@ How far each scenario has come:
 | The Voyages of Zheng He | yes | done | done |
 | The Odyssey (legend) | yes | done | done |
 | Battle for the Continents | fictional | – | – |
+| The Storming of Greywatch | fictional | – | – |
+| War of the Moons | fictional | – | – |
+| The Privateer Isles | fictional | – | – |
+| Dragon Winter | fictional | – | – |
+| The Realm under the Mountain | fictional | – | – |
 
 The lists of single claims follow once every source in them has its exact address; some still lack it.
 
-More are being written: further wars and journeys, and five invented worlds.
+More are being written: further wars and journeys.
 
 Found a mistake? Please open an issue and name a source. That is the best help there is.

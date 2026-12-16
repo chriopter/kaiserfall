@@ -1,0 +1,238 @@
+{
+ "sides": {
+  "_gras": "#7d8a4a",
+  "_wald": "#55703a",
+  "_stein": "#a89c86",
+  "heer": "#b3392c",
+  "burg": "#3f6fb5",
+  "wald": "#4f8a3c"
+ },
+ "shots": {
+  "mauer": {
+   "at": [
+    58,
+    47
+   ],
+   "dist": 50,
+   "tilt": 1.17,
+   "turn": -0.62,
+   "hour": 0.73,
+   "size": 1.1,
+   "hold": {
+    "_gras": [
+     "faehranger",
+     "steinschleudern",
+     "zeltstadt",
+     "schanzgraben",
+     "feldkueche",
+     "koehlerwald",
+     "steinbruch",
+     "galgenhuegel",
+     "muehlbach"
+    ],
+    "_stein": [
+     "schmiedehof",
+     "vorburg",
+     "marktgasse",
+     "pechturm",
+     "torturm",
+     "hungerturm",
+     "stallungen",
+     "kornspeicher",
+     "obstgarten",
+     "kraehenturm",
+     "eulenturm",
+     "nordturm",
+     "gauklerwiese",
+     "turnierplatz",
+     "zeughaus",
+     "glockenturm",
+     "falkenturm",
+     "ostturm",
+     "kapelle",
+     "schreibstube",
+     "rittersaal",
+     "waffenkammer",
+     "brunnenhof",
+     "burghof",
+     "kuechenhof",
+     "gesindehaus",
+     "rosengarten",
+     "bergfried"
+    ]
+   },
+   "marches": [
+    [
+     "heer",
+     "army",
+     [
+      [
+       70,
+       74
+      ],
+      [
+       68,
+       69
+      ],
+      [
+       66,
+       63.5
+      ],
+      [
+       65,
+       60
+      ]
+     ],
+     4
+    ]
+   ],
+   "run": 3.4
+  },
+  "sturm": {
+   "at": [
+    65,
+    55
+   ],
+   "dist": 19,
+   "tilt": 1.12,
+   "turn": -0.8,
+   "hour": 0.45,
+   "size": 1.15,
+   "hold": {
+    "_gras": [
+     "zeltstadt",
+     "schanzgraben",
+     "feldkueche",
+     "muehlbach",
+     "koehlerwald"
+    ],
+    "_stein": [
+     "vorburg",
+     "schmiedehof",
+     "pechturm",
+     "torturm",
+     "burghof",
+     "brunnenhof",
+     "waffenkammer",
+     "ostturm",
+     "zeughaus"
+    ]
+   },
+   "marches": [
+    [
+     "heer",
+     "army",
+     [
+      [
+       74,
+       68
+      ],
+      [
+       69,
+       62
+      ],
+      [
+       66.5,
+       57
+      ]
+     ],
+     3
+    ]
+   ],
+   "fights": [
+    {
+     "at": [
+      63.5,
+      52.5
+     ],
+     "from": [
+      70,
+      66
+     ],
+     "a": "heer",
+     "d": "burg",
+     "force": 40,
+     "garrison": 20
+    }
+   ],
+   "run": 3
+  },
+  "bergfried": {
+   "at": [
+    53,
+    36
+   ],
+   "dist": 27,
+   "tilt": 1.18,
+   "turn": 0.4,
+   "hour": 0.88,
+   "size": 1.2,
+   "hold": {
+    "_stein": [
+     "kapelle",
+     "schreibstube",
+     "rittersaal",
+     "waffenkammer",
+     "brunnenhof",
+     "kuechenhof",
+     "gesindehaus",
+     "rosengarten",
+     "burghof",
+     "obstgarten",
+     "gauklerwiese",
+     "turnierplatz",
+     "zeughaus",
+     "marktgasse",
+     "vorburg",
+     "schmiedehof",
+     "kornspeicher",
+     "stallungen"
+    ],
+    "burg": [
+     "bergfried"
+    ]
+   },
+   "marches": [
+    [
+     "heer",
+     "army",
+     [
+      [
+       64,
+       52
+      ],
+      [
+       61,
+       47
+      ],
+      [
+       57,
+       42.5
+      ]
+     ],
+     4
+    ],
+    [
+     "wald",
+     "army",
+     [
+      [
+       68,
+       30
+      ],
+      [
+       65,
+       34
+      ],
+      [
+       62,
+       38
+      ]
+     ],
+     4
+    ]
+   ],
+   "run": 3.6
+  }
+ }
+}

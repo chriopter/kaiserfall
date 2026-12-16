@@ -1,0 +1,208 @@
+{
+ "borders": [
+  {
+   "a": "galgenbucht",
+   "b": "kraterwald"
+  },
+  {
+   "a": "galgenbucht",
+   "b": "schwarzer-strand"
+  },
+  {
+   "a": "galgenbucht",
+   "b": "mangroven"
+  },
+  {
+   "a": "galgenbucht",
+   "b": "nebelholm",
+   "sea": true
+  },
+  {
+   "a": "kraterwald",
+   "b": "papageienkap"
+  },
+  {
+   "a": "kraterwald",
+   "b": "schwarzer-strand"
+  },
+  {
+   "a": "kraterwald",
+   "b": "moewenfels",
+   "sea": true
+  },
+  {
+   "a": "papageienkap",
+   "b": "rumhafen"
+  },
+  {
+   "a": "papageienkap",
+   "b": "schwarzer-strand"
+  },
+  {
+   "a": "papageienkap",
+   "b": "laterneninsel",
+   "sea": true
+  },
+  {
+   "a": "rumhafen",
+   "b": "schwarzer-strand"
+  },
+  {
+   "a": "rumhafen",
+   "b": "durstinsel",
+   "sea": true
+  },
+  {
+   "a": "schwarzer-strand",
+   "b": "mangroven"
+  },
+  {
+   "a": "schwarzer-strand",
+   "b": "ankergrund"
+  },
+  {
+   "a": "mangroven",
+   "b": "ankergrund"
+  },
+  {
+   "a": "mangroven",
+   "b": "muschelriff",
+   "sea": true
+  },
+  {
+   "a": "ankergrund",
+   "b": "perlengrund",
+   "sea": true
+  },
+  {
+   "a": "ankergrund",
+   "b": "sandbank",
+   "sea": true
+  },
+  {
+   "a": "fort-wacht",
+   "b": "zuckerfelder"
+  },
+  {
+   "a": "fort-wacht",
+   "b": "silberhafen"
+  },
+  {
+   "a": "fort-wacht",
+   "b": "laterneninsel",
+   "sea": true
+  },
+  {
+   "a": "zuckerfelder",
+   "b": "glockenkap"
+  },
+  {
+   "a": "zuckerfelder",
+   "b": "silberhafen"
+  },
+  {
+   "a": "glockenkap",
+   "b": "silberhafen"
+  },
+  {
+   "a": "glockenkap",
+   "b": "letztes-wasser",
+   "sea": true
+  },
+  {
+   "a": "silberhafen",
+   "b": "durstinsel",
+   "sea": true
+  },
+  {
+   "a": "walbucht",
+   "b": "moewenfels",
+   "sea": true
+  },
+  {
+   "a": "walbucht",
+   "b": "nebelholm",
+   "sea": true
+  },
+  {
+   "a": "moewenfels",
+   "b": "laterneninsel",
+   "sea": true
+  },
+  {
+   "a": "nebelholm",
+   "b": "korallenbank",
+   "sea": true
+  },
+  {
+   "a": "korallenbank",
+   "b": "muschelriff",
+   "sea": true
+  },
+  {
+   "a": "muschelriff",
+   "b": "perlengrund",
+   "sea": true
+  },
+  {
+   "a": "perlengrund",
+   "b": "sandbank",
+   "sea": true
+  },
+  {
+   "a": "sandbank",
+   "b": "schiffsfriedhof",
+   "sea": true
+  },
+  {
+   "a": "sandbank",
+   "b": "durstinsel",
+   "sea": true
+  },
+  {
+   "a": "schiffsfriedhof",
+   "b": "salzmarsch"
+  },
+  {
+   "a": "schiffsfriedhof",
+   "b": "seilerbucht"
+  },
+  {
+   "a": "salzmarsch",
+   "b": "knochenkap"
+  },
+  {
+   "a": "salzmarsch",
+   "b": "seilerbucht"
+  },
+  {
+   "a": "knochenkap",
+   "b": "seilerbucht"
+  },
+  {
+   "a": "seilerbucht",
+   "b": "schatzhoehle"
+  },
+  {
+   "a": "schatzhoehle",
+   "b": "haifischbucht"
+  },
+  {
+   "a": "haifischbucht",
+   "b": "letztes-wasser",
+   "sea": true
+  },
+  {
+   "a": "durstinsel",
+   "b": "klingengrund",
+   "sea": true
+  },
+  {
+   "a": "klingengrund",
+   "b": "letztes-wasser",
+   "sea": true
+  }
+ ],
+ "closed": [],
+ "features": []
+}
