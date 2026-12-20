@@ -110,29 +110,12 @@ async function cup() {
 }
 
 // === the chosen one ===
-/** what draws a net to an attack and what holds it back: it is asked about 170 attacks that were weighed in real games (samples.json, the
- *  inputs: brain.js SEES); how far its answer goes with each of these five things, the others being equal (least squares), measured
- *  in its answers' own spread. The six share one scale, so a bold one looks bold */
-const DRIVES = [[$t`Übermacht`, x => x[3]], [$t`Kontinent`, x => Math.max(x[6], x[4] * x[5])], [$t`Schwacher Gegner`, x => x[38]], [$t`Gefahr ringsum`, x => (x[14] + x[15]) / 2], [$t`Schon etwas erobert`, x => x[18]]], FULL = .6;
-/** for each column of `rows` how far y goes with it, per standard deviation of both */
-function weigh(rows, y) {
-  const n = rows.length, even = v => { const m = v.reduce((s, a) => s + a, 0) / n, d = Math.sqrt(v.reduce((s, a) => s + (a - m) ** 2, 0) / n) || 1; return v.map(a => (a - m) / d); };
-  const cols = rows[0].map((_, k) => even(rows.map(r => r[k]))), goal = even(y), dot = (a, b) => a.reduce((s, v, i) => s + v * b[i], 0) / n;
-  const m = cols.map((a, i) => [...cols.map((b, j) => dot(a, b) + (i === j ? .05 : 0)), dot(a, goal)]);
-  m.forEach((row, i) => { const d = row[i]; row.forEach((_, k) => { row[k] /= d; }); m.forEach((other, j) => { if (j !== i) { const f = other[i]; other.forEach((_, k) => { other[k] -= f * row[k]; }); } }); });
-  return m.map(row => row.at(-1));
-}
-let results = null, asking = '';
-const drives = new Map();
-let samples = null;
-async function drivesOf(b) {
-  if (!drives.has(b.id)) {
-    const [{ parseNet, score }, text] = await Promise.all([import('/training/brain-net.js?v=5'), fetch('/nets/' + b.net + '.net').then(r => (r.ok ? r.text() : Promise.reject(new Error(b.net))))]);
-    const net = parseNet(text), real = await (samples ||= fetch('/training/samples.json?v=3').then(r => r.json())), pulls = weigh(real.map(x => DRIVES.map(d => d[1](x))), real.map(x => score(net.attack, x.slice(0, net.attack.size[0]))));
-    drives.set(b.id, { pulls: DRIVES.map(([name], i) => [name, pulls[i]]), net });
-  }
-  return drives.get(b.id);
-}
+/** what draws a net to an attack and what holds it back, worked out beforehand (tools/coach_drives.mjs ─▶ drives.json: how far its
+ *  answers to 170 attacks of real games go with each drive, the others being equal, in their own spread; only what the net hears).
+ *  The six share one scale, so a bold one looks bold. With it his rule (core/src/net.rs Rule): his misses and his character */
+const DRIVES = { force: $t`Übermacht`, continent: $t`Kontinent`, danger: $t`Gefahr ringsum`, taken: $t`Schon etwas erobert`, prey: $t`Lohnendes Opfer`, gates: $t`Wenige Tore` }, FULL = .6;
+let results = null, asking = '', known = null;
+const drivesOf = async b => { const all = await (known ||= api('/training/drives.json?n=' + BOTS.map(x => x.net).join('.')).catch(e => { known = null; throw e; })); return all[b.id]?.net === b.net ? all[b.id] : null; };
 /** how he has learnt: his pupil's wins against himself as he plays here, examination after examination; the line in the middle is even */
 function progress(b) {
   const [, games, , ...marks] = (results?.learn || []).find(x => x[0] === b.id) || []; if (!games) return null;
@@ -143,20 +126,24 @@ function progress(b) {
   g.append(make('path', { d: 'M0 22H200', class: 'even' }), make('path', { d: marks.map((m, i) => (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(m).toFixed(1)).join(''), class: 'line' }), make('circle', { cx: x(marks.length - 1), cy: y(last), r: 2.6 }));
   box.append(g, el('span', null, $t`Zuletzt ${num(last, { maximumFractionDigits: 1 })} % gegen sich selbst auf der Seite`)); return box;
 }
-/** his character beyond his misses (core/src/net.rs Rule), in a sentence each; it wears off as the game goes on */
-const manner = n => [n.shy && $t`Greift anfangs erst ab ${num(n.shy / 10)}-facher Übermacht an.`, n.wreck && $t`Bricht lieber fremde Kontinente auf.`,
-  n.wall && $t`Nimmt lieber Kontinente ein und hält sie.`, n.rush && $t`Zieht nach einer Eroberung immer ganz nach.`].filter(Boolean).map(x => ' ' + x).join('');
+/** who he is, in a few lines: his character (or, without one, how he plays), how often he misses on purpose, whether he stops after a conquest */
+function character(b, rule) {
+  const lines = !rule ? [b.about] : [rule.shy && $t`Greift anfangs erst ab ${num(rule.shy / 10)} : 1 an.`, rule.wreck && $t`Bricht lieber fremde Kontinente auf.`,
+    rule.wall && $t`Nimmt lieber Kontinente ein und hält sie.`, rule.rush && $t`Zieht nach einer Eroberung immer ganz nach.`].filter(Boolean);
+  if (rule && !lines.length) lines.push(b.about);
+  if (rule?.miss) lines.push($t`Wählt bei ${num(Math.round(rule.miss / 10))} % der Entscheidungen absichtlich nicht das Beste.`);
+  if (rule?.quit >= 100) lines.push($t`Nach einer Eroberung ist oft Schluss.`);
+  return el('ul', 'manner', null, lines.map(t => el('li', null, t)));
+}
 async function portray() {
   profile.hidden = !mine; asking = ''; if (!mine) return;
   const b = bot(chosen), id = asking = b.id;
   const d = await drivesOf(b).catch(() => null); if (asking !== id || !mine) return;
-  const mindOf = el('div', 'pulls', null, [el('h3', null, $t`Was ihn zum Angriff treibt`)]);
-  if (b.id === 'juno' || b.id === 'nova') mindOf.firstChild.textContent = $t`Was sie zum Angriff treibt`;
-  for (const [name, v] of d?.pulls || []) {
-    const i = el('i', v < 0 ? 'less' : 'more'); i.style.width = Math.min(50, 50 * Math.abs(v) / FULL) + '%';
+  const mindOf = el('div', 'pulls', null, [el('h3', null, b.id === 'juno' || b.id === 'nova' ? $t`Was sie zum Angriff treibt` : $t`Was ihn zum Angriff treibt`)]);
+  for (const [key, v] of d?.drives || []) {
+    const name = DRIVES[key], i = el('i', v < 0 ? 'less' : 'more'); i.style.width = Math.min(50, 50 * Math.abs(v) / FULL) + '%';
     const row = el('div', 'pull', null, [el('span', null, name), el('span', 'scale', null, [i])]); row.title = name + ': ' + (Math.abs(v) < .08 ? $t`fast egal` : v < 0 ? $t`bremst` : $t`reizt`); mindOf.append(row);
   }
-  if (d) mindOf.append(el('p', 'rule', (d.net.miss ? $t`Wählt bei ${num(Math.round(d.net.miss / 10))} % der Entscheidungen absichtlich nicht das Beste.` + (d.net.quit >= 100 ? ' ' + $t`Nach einer Eroberung ist oft Schluss.` : '') : $t`Wählt immer das Beste.`) + manner(d.net)));
   const learnt = progress(b); if (learnt) mindOf.append(learnt);
   const won = el('div', 'record'), of = at => { const r = (results?.rows || []).filter(x => x[1] === b.id && at.includes(x[0])); return told(r.reduce((s, x) => s + x[3], 0), r.reduce((s, x) => s + x[4], 0)); };
   if (results) {
@@ -167,7 +154,7 @@ async function portray() {
     const last = met.at(-1); if (last && last.w * 2 < last.n) won.append(versus(last, $t`Angstgegner ${last.o.name}`));
   }
   const back = el('button', 'to-live', $t`Zum Live-Spiel`); back.type = 'button'; back.onclick = live;
-  clear(profile).append(el('div', 'self', null, [face(b), el('div', null, null, [el('b', null, b.name), el('small', null, b.title + ' · ' + b.trait), el('p', null, b.about)])]), mindOf, won, back);
+  clear(profile).append(el('div', 'self', null, [face(b), el('div', null, null, [el('b', null, b.name), el('small', null, b.title + ' · ' + b.trait), character(b, d?.rule)])]), mindOf, won, back);
 }
 /** back to the table that plays now */
 function live() { mine = false; if (!brain) room = null; think(); follow(); }
@@ -220,7 +207,7 @@ function think() {
 const near = new IntersectionObserver(([entry]) => {
   if (!entry.isIntersecting) return;
   near.disconnect();
-  Promise.all([import('/training/brain.js?v=15'), first]).then(([m]) => { think(); brain = m.mountBrain(mind, { ...wish(), onShow: id => { shown = id; mark(); } }); }).catch(() => { mind.hidden = true; });
+  Promise.all([import('/training/brain.js?v=16'), first]).then(([m]) => { think(); brain = m.mountBrain(mind, { ...wish(), onShow: id => { shown = id; mark(); } }); }).catch(() => { mind.hidden = true; });
 }, { rootMargin: '250px' });
 
 // === the round ===

@@ -9,7 +9,6 @@
 .brain-key { display: flex; gap: 14px; flex: none; color: var(--dim); font-size: 13px; }
 .brain-key span::before { content: ""; display: inline-block; width: 18px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: 3px; background: var(--ember); box-shadow: 0 0 7px #ffa04f90; }
 .brain-key .less::before { background: var(--cool); box-shadow: 0 0 7px #7db4de90; }
-.brain-key .size::before { content: none; }
 .brain-stage { position: relative; }
 .brain canvas { display: block; width: 100%; touch-action: pan-y; }
 .brain canvas:focus-visible { outline: 2px solid var(--bw-accent); outline-offset: -3px; }

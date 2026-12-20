@@ -9,7 +9,7 @@
 //   Each turn comes with what the player weighed in it (engine.js op 'think': the core notes it as it plays), shown step by step:
 //     one important decision as boards (brain-tree.js): what each choice would bring and how the net values it, until one is left
 //     his two nets as they are, every neuron; of the connections the strongest; what he weighed, what he took, and where his rule made
-//     him miss on purpose, what would have been better. On a phone only the net that is asked
+//     him miss on purpose or his character chose (brain-net.js manner), what his net would have done. On a phone only the net that is asked
 //   Warm strengthens, cool holds back; width and light are the size of weight × signal. Nothing shown is made up.
 //
 // One 2D canvas: a still layer (table, wires), then what glows. Frames only while it is on screen and the tab is shown.
@@ -17,7 +17,7 @@
 //
 // === words === the nets === the game === mount: layout, script, frame, pointer ===
 import { $t, num } from '/lang/t.js';
-import { parseNet, lit, readGame, turnDecisions } from '/training/brain-net.js?v=5';
+import { parseNet, lit, readGame, turnDecisions, manner as mannerOf, shyNeed } from '/training/brain-net.js?v=6';
 import { makeTree, stageTime } from '/training/brain-tree.js?v=3';
 import { TAU, STEPS, clamp, ease, curve, tableOf, drawTable, WARM, COOL, IVORY, BRASS, rgba, tone, glow, trace, spot, setSeats } from '/training/brain-draw.js?v=3';
 import { BOTS, SLOTS, BONUS, ROUNDS, RELIEF, SPOILS, EVEN, face, bot as botOf } from '/site/bots.js?v=6';
@@ -78,8 +78,8 @@ const SEES = {
     [$t`Länder in Reichweite`, part, 'd'], [$t`Reicht, um einen Bonus zu brechen`, part, 'd'], [$t`Der gebrochene Bonus`, part, 'd'], ...TABLE, ...HUNT_P],
 };
 const GROUPS = {
-  attack: [[$t`Truppen`, [0, 1, 2, 3, 30, 31, 32, 45]], [$t`Gefahr`, [14, 15, 16, 17, 33, 47]], [$t`Kontinent`, [4, 5, 37, 6, 7, 8, 9, 35, 36]], [$t`Gegner`, [10, 38, 39, 40, 11, 12, 13, 44, 20, 21, 41, 42, 46, 22, 43, 28]], [$t`Lage`, [18, 19, 23, 24, 25, 26, 27, 29, 34]], [$t`Weitblick`, [48, 49, 50, 51, 52, 53, 54, 55, 56, 57]], [$t`Reihenfolge`, [58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87]], [$t`Jagd`, [88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107]], [$t`Tore`, [108, 109, 110, 111, 112, 113]], [$t`Nach der Eroberung`, [114, 115, 116]]],
-  place: [[$t`Truppen`, [0, 6, 28, 37, 38, 39]], [$t`Gefahr`, [1, 2, 3, 4, 5, 7, 12, 42, 43]], [$t`Kontinent`, [8, 29, 9, 10, 11, 24, 13, 31, 32, 33]], [$t`Gegner`, [14, 15, 16, 34, 35, 36, 40]], [$t`Lage`, [17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 30, 41]], [$t`Weitblick`, [44, 45, 46, 47, 48, 49, 50, 51, 52, 53]], [$t`Reihenfolge`, [54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83]], [$t`Jagd`, [84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103]], [$t`Tore`, [104, 105, 106, 107, 108, 109]], [$t`Nach der Eroberung`, [110, 111, 112]]],
+  attack: [[$t`Truppen`, [0, 1, 2, 3, 30, 31, 32, 45]], [$t`Gefahr`, [14, 15, 16, 17, 33, 47]], [$t`Kontinent`, [4, 5, 37, 6, 7, 8, 9, 35, 36]], [$t`Gegner`, [10, 38, 39, 40, 11, 12, 13, 44, 20, 21, 41, 42, 46, 22, 43, 28]], [$t`Lage`, [18, 19, 23, 24, 25, 26, 27, 29, 34]], [$t`Weitblick`, [48, 49, 50, 51, 52, 53, 54, 55, 56, 57]], [$t`Reihenfolge`, [58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87]], [$t`Jagd`, [88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107]], [$t`Tore`, [108, 109, 110, 111, 112, 113]], [$t`Front`, [114, 115, 116]]],
+  place: [[$t`Truppen`, [0, 6, 28, 37, 38, 39]], [$t`Gefahr`, [1, 2, 3, 4, 5, 7, 12, 42, 43]], [$t`Kontinent`, [8, 29, 9, 10, 11, 24, 13, 31, 32, 33]], [$t`Gegner`, [14, 15, 16, 34, 35, 36, 40]], [$t`Lage`, [17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 30, 41]], [$t`Weitblick`, [44, 45, 46, 47, 48, 49, 50, 51, 52, 53]], [$t`Reihenfolge`, [54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83]], [$t`Jagd`, [84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103]], [$t`Tore`, [104, 105, 106, 107, 108, 109]], [$t`Front`, [110, 111, 112]]],
 };
 /** the groups of a net's inputs; a net may hear only the first ones */
 const groupsOf = (key, size) => GROUPS[key].map(([name, list]) => [name, list.filter(i => i < size)]).filter(g => g[1].length);
@@ -94,11 +94,11 @@ function netPlan(brain, show, W, top, low, narrow) {
   let left = pad;
   for (const key of show) {
     const net = brain[key], size = net.size, width = wide(key) * step, cx = left + width / 2, R = width / 2, last = size.length - 1, dome = narrow ? 12 : 26, rows = [[]];
-    let at = left + step / 2, k = 0;
+    let at = left + step / 2;
     for (const [name, list] of groupsOf(key, size[0])) {
       const from = at;
       for (const i of list) { const u = (at - cx) / R; nodes.push(rows[0][i] = { net: key, kind: 'in', l: 0, i, x: at, y: low - dome + dome * u * u * 1.3, r: clamp(step * .34, 2, 5) }); at += step; }
-      groups.push({ net: key, name, x: (from + at - step) / 2, row: narrow || width < 560 ? k++ % 2 : 0 }); at += gap * step;
+      groups.push({ net: key, name, x: (from + at - step) / 2 }); at += gap * step;
     }
     for (let l = 1; l <= last; l++) {
       const n = size[l], w = net.layers[l - 1], from = rows[l - 1], y = low + (top - low) * (l / last) ** .92, row = rows[l] = [], made = [];
@@ -147,7 +147,7 @@ class Match {
     this.mapId = id; this.edition = edition;
   }
   end() { this.core.end(); }
-  take({ st }) { this.cur = st.hd[1]; this.turns = st.hd[3]; this.alive = this.who.map((_, p) => st.seats[4 * p] === 1); this.won = st.hd[2] >= 0; }
+  take({ st }) { this.cur = st.hd[1]; this.turns = st.hd[3]; this.played = st.hd[17]; this.alive = this.who.map((_, p) => st.seats[4 * p] === 1); this.won = st.hd[2] >= 0; }
   /** nobody is left to be shown here */
   get over() { return this.won || !this.who.some((w, p) => w && this.alive[p] && (!this.only || w === this.only)); }
   async read() { return readGame((await this.core.ask({ op: 'save' })).blob); }
@@ -212,9 +212,9 @@ class Match {
     await this.keepUp();
     while (!this.over && !this.due()) await this.skip();
     if (this.over) return null;
-    const me = this.cur, game = await this.read(), r = await this.core.ask({ op: 'think', seat: me });
+    const me = this.cur, played = this.played, game = await this.read(), r = await this.core.ask({ op: 'think', seat: me });
     this.told.add(this.last = this.who[me]); this.take(r);
-    return { game, me, bot: this.last, brain: this.brains[me], decisions: turnDecisions(game, r.ev, r.thoughts) };
+    return { game, me, played, bot: this.last, brain: this.brains[me], decisions: turnDecisions(game, r.ev, r.thoughts) };
   }
 }
 
@@ -222,7 +222,7 @@ class Match {
 const node = (tag, cls, text, parent) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; if (parent) parent.appendChild(n); return n; };
 function styles() {
   if (document.querySelector('link[href*="/training/brain.css"]')) return;
-  const l = node('link'); l.rel = 'stylesheet'; l.href = '/training/brain.css?v=6'; document.head.appendChild(l);
+  const l = node('link'); l.rel = 'stylesheet'; l.href = '/training/brain.css?v=7'; document.head.appendChild(l);
 }
 /** how long one picture dissolves into the next */
 const FADE = 520;
@@ -233,7 +233,7 @@ export function mountBrain(host, opt = {}) {
   cv.tabIndex = 0; cv.setAttribute('role', 'img'); words.setAttribute('aria-hidden', 'true');
   const g = cv.getContext('2d'), still = document.createElement('canvas'), sg = still.getContext('2d'), calm = matchMedia('(prefers-reduced-motion: reduce)');
   // bot: whom to stay with, '' the table, seat after seat; him, me, brain: whose turn is on show; view: his nets, or the boards of one decision (brain-tree.js)
-  let bot = '', him = '', me = 0, brain = null, view = 'net', tree = null, plans = new Map(), turns = 0, pending = null, ghost = null, fading = 0, asked = 'attack', prefer = '', run = 0, map = null, match = null, plan = null, table = null, W = 0, H = 0, dpr = 1, narrow = false, stopped = false, shown = false, raf = 0, last = 0, dirty = true, base = null;
+  let bot = '', him = '', me = 0, round = 0, brain = null, view = 'net', tree = null, plans = new Map(), turns = 0, pending = null, ghost = null, fading = 0, asked = 'attack', prefer = '', run = 0, map = null, match = null, plan = null, table = null, W = 0, H = 0, dpr = 1, narrow = false, stopped = false, shown = false, raf = 0, last = 0, dirty = true, base = null;
   // now: the script's own time (it stands while a neuron is looked at); show: the step on screen; script: the steps to come
   let at = 0, rate = 1, now = 0, show = null, laid = null, script = [], wake = null, pulses = [], asks = {}, focus = null, beat = 0, flash = [], level = { attack: .6, place: .6 };
 
@@ -252,14 +252,11 @@ export function mountBrain(host, opt = {}) {
     if (d.kind === 'move') return i === 0 ? $t`Ja` : $t`Nein, ${land(o.a)} halten`;
     return d.kind === 'stop' ? $t`Ja, genug` : i < 0 ? $t`Nein` : $t`Ja`;
   }
-  /** his character made him take another than his net's best (core/src/mind.rs `choose`): why, in words; '' when it was a miss */
+  /** his character made him take another than his net's best (brain-net.js `manner`): why, in words; '' when it was a miss */
   const manner = d => {
-    const n = brain || {}, o = d.options[d.pick], b = d.options[d.best], fight = d.kind === 'attack' || d.kind === 'more';
-    if (n.rush && d.kind === 'move' && d.pick === 0) return $t`Stürmt nach`;
-    if (n.shy && (d.kind === 'stop' || d.kind === 'attack') && b && d.armies[b.a] * 10 < n.shy * d.armies[b.d]) return $t`Zu knapp`;
-    if (n.wreck && o && fight && o.x[7] === 1) return $t`Bricht lieber den Kontinent auf`;
-    if (n.wall && o && (d.kind === 'place' ? o.x[10] === 1 : fight && o.x[4] === 1)) return $t`Lieber der Kontinent`;
-    return '';
+    const why = mannerOf(brain || {}, d, me, round, map.terr.map(t => t.cont));
+    return why === 'rush' ? $t`Zieht immer ganz nach` : why === 'shy' ? $t`Zu knapp, unter ${de(shyNeed(brain, round) / 10, 1)} : 1` : why === 'wreck' ? $t`Bricht lieber den Kontinent auf`
+      : why === 'wall' ? (d.kind === 'place' ? $t`Lieber in den eigenen Kontinent` : $t`Lieber in den Wunsch-Kontinent`) : '';
   };
   /** he missed on purpose, or his character chose: what his net would have done */
   const better = d => {
@@ -280,7 +277,14 @@ export function mountBrain(host, opt = {}) {
     for (const n of plan.nodes) if (n.kind === 'out') { const p = node('div', 'brain-self ' + n.net, null, words), r = n.r + (narrow ? 7 : 12); p.append(face(botOf(him))); Object.assign(p.style, { left: n.x + 'px', top: n.y + 'px', width: 2 * r + 'px', height: 2 * r + 'px' }); }
     for (const q of plan.groups) {
       if (q.ask) { const box = node('div', 'brain-ask ' + q.net, null, words); box.style.left = q.x + 'px'; box.style.width = q.w + 'px'; asks[q.net] = { box, q: node('i', null, ASK[q.net] || '', box), t: node('b', null, '', box), m: node('small', null, '', box) }; continue; }
-      const n = node('span', 'brain-group', q.name, words); n.style.left = q.x + 'px'; n.style.top = (plan.low + 9 + q.row * 15) + 'px'; q.el = n;
+      q.el = node('span', 'brain-group', q.name, words);
+    }
+    // the names under the inputs: each in the first row where it does not touch the one before, kept inside the picture
+    const ends = [], rows = narrow ? 3 : 2;
+    for (const q of plan.groups.filter(g => g.el)) {
+      const w = q.el.offsetWidth, x = clamp(q.x, w / 2 + 2, W - w / 2 - 2); let r = 0;
+      while (r < rows - 1 && (ends[r] ?? -1e9) + 8 > x - w / 2) r++;
+      ends[r] = x + w / 2; Object.assign(q.el.style, { left: x + 'px', top: plan.low + (narrow ? 4 + r * 12 : 9 + r * 15) + 'px' });
     }
   }
   function heading() {
@@ -289,7 +293,6 @@ export function mountBrain(host, opt = {}) {
     if (match && match.room) { const a = node('a', null, $t`in „${roomName(match.room.id)}“`, who); a.href = '/' + match.room.id; a.target = '_top'; if (at) node('span', 'now', $t`live, Zug ${at}`, who); } else if (match) node('span', null, $t`in einer Übungspartie`, who);
     if (view === 'tree') { node('span', 'more', $t`so wertet das Netz`, key); return; }
     node('span', 'more', $t`verstärkt`, key); node('span', 'less', $t`bremst`, key);
-    if (brain) node('span', 'size', $t`${de(brain.weights)} Stellschrauben`, key);
   }
   /** the picture as it is stays for a moment and dissolves into the next one */
   function dissolve() { if (calm.matches || !plan || !cv.width) return; old.width = cv.width; old.height = cv.height; old.getContext('2d').drawImage(cv, 0, 0); ghost = old; fading = 0; }
@@ -322,7 +325,7 @@ export function mountBrain(host, opt = {}) {
   function turnTo(v, k = asked) { if (view === v && (asked === k || !narrow || v === 'tree')) { asked = k; return; } dissolve(); view = v; asked = k; asks = {}; showView(); }
   /** another seat's turn: his face, his nets, the board in his eyes */
   function open(t) {
-    dissolve(); him = t.bot; me = t.me; brain = t.brain; at = t.game.turns + 1; asks = {}; view = t.tree ? 'tree' : 'net'; tree.clear();
+    dissolve(); him = t.bot; me = t.me; round = t.played; brain = t.brain; at = t.game.turns + 1; asks = {}; view = t.tree ? 'tree' : 'net'; tree.clear();
     showView(); opt.onShow?.(him);
   }
   /** the still layer: the table as the board stands, every wire */
