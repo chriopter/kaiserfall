@@ -1,4 +1,4 @@
-<a href="https://kaiserfall.com"><img src="docs/menu.webp" alt="Kaiserfall: the title screen, a castle on an old chart" width="100%"></a>
+<a href="https://kaiserfall.com"><img src="docs/game.webp" alt="A game of Kaiserfall: Napoleon's Europe, six powers, the film beside the map" width="100%"></a>
 
 # Kaiserfall
 
@@ -13,7 +13,7 @@
 - 👥 **Multiplayer:** invite link, live or turn by turn, teams
 - 🌍 **English, Deutsch, 日本語:** phone or desktop
 
-<a href="https://kaiserfall.com"><img src="docs/game.webp" alt="A game of Kaiserfall: Napoleon's Europe, six powers, the film beside the map" width="100%"></a>
+<a href="https://kaiserfall.com"><img src="docs/menu.webp" alt="Kaiserfall: the title screen, a castle on an old chart" width="100%"></a>
 
 ## Under the hood
 
