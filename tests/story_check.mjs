@@ -31,7 +31,7 @@ check(Object.keys(STORIES).sort().join() === ids, 'one map, one story: index.js 
 check(readdirSync(DIR, { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(file(d.name + '/film.json'))).map(d => d.name).sort().join() === ids, 'one map, one story: the folders are exactly those maps');
 const lobby = readFileSync(new URL('../web/static/lobby/stories.js', import.meta.url), 'utf8');
 for (const m of MAPS) check(new RegExp(`\\n  ${m.id}: \\{ picture: `).test(lobby), m.id + ': has its panel on the main page');
-const pictures = json('pictures.json'), shown = new Set(), sources = readFileSync(file('quellen.md'), 'utf8');
+const pictures = json('pictures.json'), shown = new Set();
 for (const [name, p] of Object.entries(pictures)) {
   check(existsSync(file(p.file)) && p.w > 600 && p.h > 400, name + ': the file exists, its size is written down');
   if (p.licence === 'own') { check(FICTION.includes(p.file.split('/')[0]) && p.by === 'Kaiserfall' && p.title && p.date && p.basis && existsSync(new URL('../content/fiction/pictures.json', import.meta.url)), name + ': our own picture, for an invented war only'); continue; }
@@ -43,7 +43,7 @@ for (const [name, p] of Object.entries(pictures)) {
   if (p.licence === 'PD' && !old && !/^(Dienstwerk der US-Bundesregierung|Werk vor 1700)/.test(p.basis)) check(died.length && died.every(y => y < new Date().getFullYear() - 70), name + ': every creator has been dead for more than 70 years');
 }
 for (const { id } of FILMS) {
-  const film = json(id + '/film.json'), dir = json(id + '/direction.json'), map = await loadMap(id), part = sources.split(/\n## /).find(s => s.includes('(`' + id + '`)')) || '';
+  const film = json(id + '/film.json'), dir = json(id + '/direction.json'), map = await loadMap(id), part = existsSync(file(id + '/quellen.md')) ? readFileSync(file(id + '/quellen.md'), 'utf8') : '';
   const world = dir.world && await loadMap(dir.world.map), keys = new Set(dir.lands ? [...Object.keys(dir.lands), ...Object.keys(dir.world?.lands || {})] : map.terr.map((_, i) => i)), sides = new Set(['neutral', 'gold', ...Object.keys(dir.sides || {}), ...map.sides.map(s => s.id)]);
   const within = (m, over) => ([x, y]) => x >= m.lon0 - over && x <= m.lon0 + (m.cols + 1) * m.lonStep + over && y >= m.latTop - m.rows * m.latStep - over && y <= m.latTop + over, inside = within(world || map, 2), used = new Set();
   check(film.title && film.subtitle && film.scenes.length >= (map.relief ? 3 : 6) && film.scenes.length <= 10 && film.scenes.length === dir.scenes.length, id + ': six to ten scenes (the film of every world drawn by chance: three or more), each with its direction');
@@ -54,7 +54,7 @@ for (const { id } of FILMS) {
   film.scenes.forEach((z, i) => {
     const d = dir.scenes[i], at = `${id}, scene ${i + 1}`, all = (list, f) => (list || []).forEach(c => { check(Number.isInteger(c[0]) && c[0] >= 0 && c[0] < z.sentences.length, `${at}: sentence ${c[0]} exists (${c[1]})`); f(c); });
     check(z.title && z.place && z.date && z.sentences.length >= 3 && z.sentences.every(x => x.length > 10 && x.length <= 180 && /[.!?]$/.test(x)), at + ': title, place, date, sentences of at most 180 characters');
-    check(part.includes('**' + z.title.replace(/[?.]$/, '')), at + ': its sources are in quellen.md');
+    check(part.includes('**' + z.title.replace(/[?.]$/, '')), at + ': its sources are in ' + id + '/quellen.md');
     check(d.camera?.[0]?.[0] === 0, at + ': the camera has a place from the first sentence');
     all(d.camera, ([k, b]) => { check(b.length === 4 && b[0] < b[2] && b[1] < b[3] && inside([b[0], b[1]]) && inside([b[2], b[3]]), `${at}: camera ${k} stays on the map`); });
     if (world) d.camera.forEach(([k, b, , o]) => check(o?.board === 'world' || (within(map, 4)([b[0], b[1]]) && within(map, 4)([b[2], b[3]])), `${at}: camera ${k} stays on its board, or names the world's`));

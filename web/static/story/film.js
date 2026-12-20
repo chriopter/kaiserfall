@@ -603,7 +603,7 @@ export class Film {
       a.href = f.page; a.target = '_blank'; a.rel = 'noopener noreferrer';
       li.append(el('b', '', f.title), el('span', '', `${f.by}, ${f.date} · ${f.licence === 'PD' ? SAY.free : f.licence}`), a); list.append(li);
     }
-    const src = el('a', '', SAY.sources); src.href = HERE + 'quellen.md'; src.target = '_blank'; src.rel = 'noopener';
+    const src = el('a', '', SAY.sources); src.href = HERE + this.id + '/quellen.md'; src.target = '_blank'; src.rel = 'noopener';
     this.end.replaceChildren(el('h2', '', this.text.title), el('h3', '', SAY.credits), list, el('p', '', SAY.maps), el('p', '', this.tape.book ? `${SAY.taped} ${this.tape.book.voice} (${this.tape.book.by})` : this.voice.voice ? SAY.voice : ''), src);
     this.end.hidden = false; this.end.scrollTop = 0; this.paint();
   }

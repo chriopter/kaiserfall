@@ -15,10 +15,6 @@
 
 <a href="https://kaiserfall.com"><img src="docs/game.webp" alt="A game of Kaiserfall: Napoleon's Europe, six powers, the film beside the map" width="100%"></a>
 
-## History, sourced
-
-Scenarios written with AI, every fact sourced and double-checked. Found a mistake? [Open an issue](https://github.com/chriopter/kaiserfall/issues).
-
 ## Under the hood
 
 - 🦀 **Rust core:** WebAssembly in the browser, native on the server, which judges every move and rolls the dice
@@ -26,4 +22,12 @@ Scenarios written with AI, every fact sourced and double-checked. Found a mistak
 - 🎨 **Browser:** plain JavaScript, Three.js, synthesized sound
 - 🗄️ **Server:** Python standard library, SQLite, passkeys
 
-Sources: [pictures and films](web/static/story/quellen.md) · [sounds](web/static/sfx/shots/QUELLEN.md) · narration recorded with ElevenLabs
+## History, sourced
+
+Scenarios written with AI, every fact sourced and double-checked, sources per scenario in `web/static/story/<scenario>/quellen.md`. Found a mistake? [Open an issue](https://github.com/chriopter/kaiserfall/issues).
+
+## About / License
+
+- 📄 Code and game content: [MIT](LICENSE)
+- 🖼️ Pictures and sounds: open licenses of their own, listed in [CREDITS](web/static/story/CREDITS.md) and [sounds](web/static/sfx/shots/QUELLEN.md)
+- 🎙️ Narration recorded with ElevenLabs

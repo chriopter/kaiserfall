@@ -297,4 +297,4 @@ Deutsch, Englisch und Japanisch: aufgenommen mit ElevenLabs aus den Texten der F
 
 ## Texte
 
-Für dieses Spiel geschrieben. Belege je Szene: `quellen.md`.
+Für dieses Spiel geschrieben. Belege je Szene: `<karte>/quellen.md`.

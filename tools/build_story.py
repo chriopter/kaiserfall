@@ -36,7 +36,7 @@ def credits():
              "(<https://www.naturalearthdata.com/about/terms-of-use/>, gemeinfrei). Die Grenzen von 1914 sind eine eigene, vereinfachte Zeichnung.",
              "Moderne Staatsflächen stehen im Film zum Ersten Weltkrieg näherungsweise für die Kolonialgebiete.", "",
              "## Stimme", "", "Deutsch, Englisch und Japanisch: aufgenommen mit ElevenLabs aus den Texten der Filme (`tools/narrate.mjs`). Fehlt eine Aufnahme, spricht die Stimme des Geräts (`voice.js`).", "",
-             "## Texte", "", "Für dieses Spiel geschrieben. Belege je Szene: `quellen.md`.", ""])
+             "## Texte", "", "Für dieses Spiel geschrieben. Belege je Szene: `<karte>/quellen.md`.", ""])
 
 
 stale = 0
