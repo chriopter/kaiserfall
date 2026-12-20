@@ -6,8 +6,9 @@
 //   engine.js op 'think': a turn's events and thoughts ─▶ turnDecisions ─▶ every decision with the board it was made on, its
 //        options {a, d, x: the inputs, y: the score}, what was taken, what the net liked best, and the events it led to
 //   lit(net, x) ─▶ the value of every neuron, layer by layer. Every sum is rounded to 32 bits like the core's
+//   manner(net, d, …) ─▶ why his character took another than the net's best
 //
-// === nets === the saved game === a turn ===
+// === nets === his character === the saved game === a turn ===
 const f = Math.fround;
 
 // === nets ===
@@ -33,6 +34,30 @@ export function lit(net, x) {
   return out;
 }
 export const score = (net, x) => lit(net, x).at(-1)[0];
+
+// === his character ===
+/** how much of his restraint is left in a round (core/src/mind.rs patience, of 28): all for twelve rounds, none after forty */
+const calm = round => Math.min(28, Math.max(0, 40 - round)), share = (v, round) => Math.floor(v * calm(round) / 28);
+/** Juno's least ratio in a round, in tenths */
+export const shyNeed = (net, round) => share(net.shy || 0, round);
+/** why a decision `d` (turnDecisions) went another way than his net's best: 'shy' | 'wreck' | 'wall' | 'rush', or '' when it did not or was
+ *  a miss. The same sums as `choose` in core/src/mind.rs: what he likes is added to the net's score, what he shies away from is not taken.
+ *  me: his seat, round: the rounds played (the core's state, hd[17]), cont: the continent of every land */
+export function manner(net, d, me, round, cont) {
+  if (d.pick === d.best) return '';
+  if (d.kind === 'move') return net.rush && d.pick === 0 ? 'rush' : '';
+  if (!(net.shy || net.wreck || net.wall) || d.kind === 'march') return '';
+  const attack = d.kind === 'attack' || d.kind === 'stop', fight = attack || d.kind === 'more', need = shyNeed(net, round);
+  const whole = (p, c) => cont.every((k, t) => k !== c || d.owner[t] === p);
+  const likes = o => [fight && d.owner[o.d] !== me && whole(d.owner[o.d], cont[o.d]) ? share(net.wreck, round) / 1000 : 0,
+    (d.kind === 'place' ? whole(me, cont[o.d]) : fight && o.x[4] === 1) ? share(net.wall, round) / 1000 : 0];
+  const ok = o => !attack || d.armies[o.a] * 10 >= need * d.armies[o.d];
+  let want = -1, most = fight ? 0 : -Infinity;
+  d.options.forEach((o, i) => { const [w, l] = likes(o), v = Math.fround(Math.fround(o.y + Math.fround(w)) + Math.fround(l)); if (v > most && ok(o)) { most = v; want = i; } });
+  if (want !== d.pick) return '';
+  const best = d.options[d.best], [w, l] = d.pick >= 0 ? likes(d.options[d.pick]) : [0, 0], [bw, bl] = best ? likes(best) : [0, 0];
+  return best && !ok(best) ? 'shy' : w > bw ? 'wreck' : l > bl ? 'wall' : '';
+}
 
 // === the saved game ===
 /** engine.js op 'save': who plays the seats, then the core's state; only what is drawn */

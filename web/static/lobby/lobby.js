@@ -164,7 +164,7 @@ function rulesBox() {
 }
 // the trainer and its replay only for who opens them
 let trainer = null;
-coach.show = on => { if (on) trainer ||= import('/training/training.js?v=24').catch(() => { trainer = null; const a = el('a', null, $t`CPU Coach öffnen`); a.href = '/training/'; coach.panel.replaceChildren(a); }); };
+coach.show = on => { if (on) trainer ||= import('/training/training.js?v=27').catch(() => { trainer = null; const a = el('a', null, $t`CPU Coach öffnen`); a.href = '/training/'; coach.panel.replaceChildren(a); }); };
 const next = screens(games,[cpu,join,{ ...rank, show: on => rank.show(on) },{ ...coach, show: on => coach.show(on) },{ id: mine.id, title: mine.title, opener: resume, panel: mine.panel, show: on => mine.show(on) }]), tabs = tabbed(house,$t`Szenarien`,[wars]);
 // friends, sound, language, one's own name; whether to be told when it is one's turn stands under the profile
 const { profile } = corner(hero,{ profile: [mine.tools] });
