@@ -17,10 +17,64 @@
 
 ## Under the hood
 
-- 🦀 **Rust core:** WebAssembly in the browser, native on the server, which judges every move and rolls the dice
+- 🦀 **Core:** one rules engine in Rust, WebAssembly in the browser, native on the server
+- 🎮 **Game:** the board in Three.js, sound synthesized in the page
+- 🌐 **Web:** title screen, tables, ranks and the CPU Coach in plain JavaScript
+- 🗄️ **Server:** Python standard library and SQLite; judges every move and rolls the dice
 - 🧠 **Opponents:** small MLPs, self-play training, no search at play time
-- 🎨 **Browser:** plain JavaScript, Three.js, synthesized sound
-- 🗄️ **Server:** Python standard library, SQLite, passkeys
+
+<details>
+<summary><b>Where everything lives</b></summary>
+
+**🦀 Core** · `core/`
+
+| Folder | What it does |
+|---|---|
+| `core/src/` | rules and dice (`lib.rs`), the opponents' nets (`mind.rs`, `net.rs`), training (`learn.rs`, `foresee.rs`) |
+| `core/src/bin/` | referee for the server, the tournament, training and measuring |
+| `core/wasm/` | builds the core for the browser and the referee |
+| `core/land/` | the terrain, computed for the page (WebAssembly) |
+| `web/static/nets/` | the trained nets, every version kept |
+
+**🎮 Game** · `web/static/`
+
+| Folder | What it does |
+|---|---|
+| `game.js`, `engine.js`, `game-core.js` | the page's door to the core, which runs in a worker |
+| `view.js`, `gfx/` | the 3D board: land, sea, armies, battles |
+| `sfx/` | sound effects, music and ambience |
+| `maps/` | the maps, their editions and pictures |
+| `story/` | per scenario: film, narration, sources (`quellen.md`) |
+| `tutorial/`, `lang/` | the tutorial; English, Deutsch, 日本語 |
+
+**🌐 Web** · `web/static/`
+
+| Folder | What it does |
+|---|---|
+| `index.html`, `lobby/` | title screen and the table before a game |
+| `site/` | header, accounts, friends, rooms |
+| `training/` | CPU Coach: the opponents thinking, live |
+| `rank/`, `squad/`, `live/`, `replay/`, `profil/` | ranks, running games, recordings, profiles |
+
+**🗄️ Server** · `server/`
+
+| File | What it does |
+|---|---|
+| `server.py` | HTTP, rooms, games, SQLite (`schema/`) |
+| `referee.py` | asks the Rust referee about every move |
+| `worlds.py`, `wild*.py` | random worlds, every version frozen |
+| `plugins/` | passkey accounts, friends |
+
+**📜 Content and checks**
+
+| Folder | What it does |
+|---|---|
+| `content/history/` | per scenario: dossier, sources, two independent checks |
+| `content/fiction/` | the invented worlds |
+| `tools/` | builds maps, films, music, narration; deploys |
+| `tests/` | rules, server, maps, films, languages, old games |
+
+</details>
 
 ## History, sourced
 
