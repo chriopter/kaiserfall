@@ -1,0 +1,1164 @@
+{
+  "scenario": "dreissig",
+  "checked": "2026-12-16",
+  "method": "Independent two-stage verification (Check B following Check A) using web search and repository files (no shell). Canonical URLs are included wherever explicitly verified in search results; where search returned only domain-level grounding redirects without exposing a static path, 'url' is set to null rather than guessed, and 'publisher' names the institution and confirmed domain. Wikipedia was used solely to locate primary, museum, archive, scholarly, and encyclopedia sources and is never cited as a source.",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "The Thirty Years' War lasted from 1618 to 1648, growing from a constitutional and religious conflict in the Holy Roman Empire into a wider European power struggle.",
+      "used_in": "spec.json war; dossier.md Warum dieser Krieg, Vorgeschichte",
+      "sources": [
+        {
+          "title": "Reformation und Dreißigjähriger Krieg (1500–1650) / LeMO Epochenüberblick",
+          "publisher": "Deutsches Historisches Museum (dhm.de)",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/reformation-und-dreissigjaehriger-krieg",
+          "says": "Places the war of 1618–1648 in the crisis of the 1555 Peace of Augsburg and describes its transformation into a European territorial and hegemonic conflict ended by the 1648 Peace of Westphalia."
+        },
+        {
+          "title": "Der Dreißigjährige Krieg (1618–1648)",
+          "publisher": "Die Welt der Habsburger, Schloß Schönbrunn Kultur- und Betriebsges.m.b.H. (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/themen/der-dreissigjahrige-krieg",
+          "says": "Outlines the 1618–1648 conflict from the Prague Defenestration to the Peace of Westphalia in Münster and Osnabrück as an intertwined religious, estates, and European states war."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c02",
+      "claim": "The Catholic League was founded in 1609 under the leadership of Duke (from 1623 Elector) Maximilian I of Bavaria as a counterweight to the Protestant Union (1608), with Johann Tserclaes Count of Tilly commanding its army.",
+      "used_in": "spec.json side bayern; dossier.md Vorgeschichte, Die Seiten",
+      "sources": [
+        {
+          "title": "Katholische Liga",
+          "publisher": "Historisches Lexikon Bayerns, Bayerische Staatsbibliothek (historisches-lexikon-bayerns.de)",
+          "kind": "scholarly",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Katholische_Liga",
+          "says": "Documents Maximilian I's founding and leadership of the Catholic League in 1609 against the Protestant Union and Tilly's role as field commander of the League army."
+        },
+        {
+          "title": "Tilly, Johann Tserclaes Graf von (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd117384224.html",
+          "says": "Confirms Tilly (1559–1632) as supreme commander of the Catholic League forces from 1610 and from 1630 also of the imperial army."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c03",
+      "claim": "On 23 May 1618 Protestant Bohemian estates threw the imperial regents Jaroslav Bořita of Martinic and Wilhelm Slavata and secretary Philipp Fabricius out of a window of Prague Castle, all three surviving, which triggered the Bohemian Revolt (joined by Silesia and in 1619 by Moravia) and the war.",
+      "used_in": "spec.json region boehmen; dossier.md Vorgeschichte, Phase 1; film.json scene 1; story.json facts",
+      "sources": [
+        {
+          "title": "Defenestration of Prague",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Defenestration-of-Prague",
+          "says": "Dates the Defenestration of Prague to 23 May 1618, naming the Habsburg regents thrown from Prague Castle by Protestant estates led by Count Thurn and noting their survival."
+        },
+        {
+          "title": "Die Statthalter zum Fenster hinauswerfen",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/kapitel/die-statthalter-zum-fenster-hinauswerfen",
+          "says": "Describes the 23 May 1618 defenestration of the Catholic governors at Prague Castle as the outbreak of the Bohemian uprising and the Thirty Years' War."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified in film.json scene 1 that Moravia (held neutral in 1618 under Karl von Žerotín) joined the Bohemian uprising by 1619 rather than immediately on 23 May 1618."
+    },
+    {
+      "id": "c04",
+      "claim": "In the Treaty of Munich (8 October 1619) Maximilian I of Bavaria pledged Catholic League military aid to Emperor Ferdinand II; after Imperial forces under Buquoy and League troops under Tilly defeated Frederick V's estates army at White Mountain on 8 November 1620, Maximilian received the Palatine electoral dignity in 1623 and the Upper Palatinate hereditarily in 1628 in return for releasing Upper Austria from Bavarian pledge.",
+      "used_in": "spec.json regions bayern, oberpfalz, oesterreich; dossier.md Phase 1, Hinweise zur Karte; film.json scene 1",
+      "sources": [
+        {
+          "title": "Maximilian I., Kurfürst von Bayern (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd11873122X.html",
+          "says": "Details the Munich Treaty of 8 October 1619, the personal transfer of the Palatine electorate to Maximilian I in 1623, and the hereditary acquisition of the electorate and Upper Palatinate in 1628 against the return of pledged Upper Austria."
+        },
+        {
+          "title": "Battle of White Mountain",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-White-Mountain",
+          "says": "Confirms the defeat of Frederick V and the Bohemian estates by combined Imperial forces under Buquoy and Catholic League forces under Tilly near Prague on 8 November 1620."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c05",
+      "claim": "In late summer 1620 a Spanish army from Flanders under Ambrogio Spinola occupied the left-bank Lower Palatinate, taking Kreuznach and Oppenheim in September 1620 and holding the region through 1630 to secure the Spanish Road; Spinola died in northern Italy in September 1630.",
+      "used_in": "spec.json side spanien, regions unterpfalz, flandern; dossier.md Die Seiten, Phase 1, Hinweise zur Karte; story.json sides",
+      "sources": [
+        {
+          "title": "Der Dreißigjährige Krieg am Mittelrhein und in der Pfalz / Ambrogio Spinola",
+          "publisher": "Institut für Geschichtliche Landeskunde Rheinland-Pfalz (regionalgeschichte.net)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Describes Spinola's 1620 invasion from the Spanish Netherlands, the capture of Kreuznach (10 September) and Oppenheim (14 September 1620), and the Spanish occupation of the left-bank Lower Palatinate."
+        },
+        {
+          "title": "Ambrogio Spinola",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ambrogio-Spinola",
+          "says": "Documents Spinola's command of the Army of Flanders, his 1620 Palatinate campaign, Breda (1625), and his death on 25 September 1630 during the Mantuan War."
+        }
+      ],
+      "status": "corrected",
+      "note": "Added Cardinal-Infante Ferdinand alongside Spinola in Spain's leader field in spec.json and story.json because Spinola died on 25 September 1630."
+    },
+    {
+      "id": "c06",
+      "claim": "On 21 June 1621 twenty-seven leaders of the Bohemian Revolt were publicly executed in Prague; Ferdinand II's Renewed Land Ordinance (Verneuerte Landesordnung) of May 1627 made Bohemia a hereditary Habsburg crown, curtailed estates rights, and enforced Catholicism, driving tens of thousands of Protestant exiles (Exulanten) into Saxony and neighbouring lands.",
+      "used_in": "spec.json region boehmen; dossier.md Phase 1, Gewalt gegen die Bevölkerung; film.json scene 1",
+      "sources": [
+        {
+          "title": "Böhmische Exulanten und Gegenreformation nach 1620 / Verneuerte Landesordnung 1627",
+          "publisher": "Kulturstiftung der deutschen Vertriebenen (kulturstiftung.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents the execution of 27 leaders on Prague's Old Town Square on 21 June 1621, the Verneuerte Landesordnung of 10 May 1627 establishing hereditary Habsburg rule and Catholic monopoly, and the mass flight of Protestant Exulanten."
+        },
+        {
+          "title": "Schlacht am Weißen Berg 1620",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/kapitel/schlacht-am-weissen-berg-1620",
+          "says": "Confirms the breaking of the Bohemian Protestant estates after White Mountain, the 1621 executions in Prague, forced re-Catholicization, and Protestant emigration."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c07",
+      "claim": "Elector Johann Georg I of Saxony occupied Lusatia for the Emperor in 1620, received Upper and Lower Lusatia as an imperial pledge in 1623, and obtained them as hereditary fiefs in the 1635 Traditionsrezess attached to the Peace of Prague.",
+      "used_in": "spec.json region kursachsen; dossier.md Die Seiten, Phase 3, Hinweise zur Karte; film.json scene 5",
+      "sources": [
+        {
+          "title": "Immissionsrezess 1623 und Traditionsrezess 1635 (Ober- und Niederlausitz)",
+          "publisher": "Sorabicon, Sorbisches Institut Bautzen (sorabicon.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Details Johann Georg I's 1620 subjugation of Lusatia, the 1623 Bautzen pledge transfer (Immissionsrezess) for war debts, and the 1635 Traditionsrezess transferring both Lusatias as hereditary fiefs."
+        },
+        {
+          "title": "Johann Georg I., Kurfürst von Sachsen (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd118557785.html",
+          "says": "Confirms Johann Georg I's 1620/1623 Lusatian pledge and the 30 May 1635 Peace of Prague with the hereditary transfer of Upper and Lower Lusatia to Electoral Saxony."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c08",
+      "claim": "In 1621 the Twelve Years' Truce (1609–1621) between Spain and the Dutch Republic expired; in August and September 1629 Dutch forces under Stadtholder Frederick Henry captured Wesel and the fortress of 's-Hertogenbosch.",
+      "used_in": "spec.json side niederlande, regions holland, herzogenbusch; dossier.md Warum dieser Krieg, Die Seiten, Phase 2; film.json scene 2",
+      "sources": [
+        {
+          "title": "Beleg van 's-Hertogenbosch door Frederik Hendrik, 1629",
+          "publisher": "Rijksmuseum Amsterdam (rijksmuseum.nl)",
+          "kind": "museum",
+          "url": null,
+          "says": "Documents the resumption of the Eighty Years' War after the 1609–1621 truce and Frederick Henry's 1629 siege and capture of Spanish-held 's-Hertogenbosch aided by the surprise seizure of Wesel."
+        },
+        {
+          "title": "Frederick Henry, Prince of Orange",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Frederick-Henry",
+          "says": "Confirms the resumption of war with Spain in 1621 and Frederick Henry's capture of 's-Hertogenbosch in September 1629 following the Dutch capture of Wesel in August 1629."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c09",
+      "claim": "The Dutch West India Company (WIC), chartered in June 1621 for Atlantic war and trade against Spain and Portugal, invaded Pernambuco in 1630 to establish Dutch Brazil, captured Elmina (1637) and Luanda (1641), and transported tens of thousands of enslaved Africans to plantation labour.",
+      "used_in": "dossier.md Gewalt gegen die Bevölkerung; film.json scene 2; story.json facts",
+      "sources": [
+        {
+          "title": "Dutch West India Company",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Dutch-West-India-Company",
+          "says": "Confirms the June 1621 charter of the WIC after the end of the truce, its Atlantic war against Iberian possessions, and the conquest of Pernambuco / Dutch Brazil from 1630."
+        },
+        {
+          "title": "De reis – Geschiedenis trans-Atlantische slavenhandel en West-Indische Compagnie",
+          "publisher": "Zeeuws Archief (zeeuwsarchief.nl)",
+          "kind": "archive",
+          "url": "https://www.zeeuwsarchief.nl/verhalen/de-reis-geschiedenis-zeeuws-archief/",
+          "says": "Documents the WIC's conquests in West Africa and Brazil and its institutional role in shipping tens of thousands of enslaved Africans to sugar plantations."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c10",
+      "claim": "In 1626 peasant rebels in Upper Austria rose against Bavarian pledge rule and forced Habsburg Counter-Reformation (Upper Austrian Peasants' War) and were violently suppressed.",
+      "used_in": "spec.json region oesterreich; dossier.md Phase 2, Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Der Dreißigjährige Krieg / Oberösterreichischer Bauernkrieg 1626",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/themen/der-dreissigjahrige-krieg",
+          "says": "Describes the 1626 peasant uprising in Upper Austria against forced Habsburg re-Catholicization and Bavarian pledge administration and its bloody suppression."
+        },
+        {
+          "title": "Maximilian I., Kurfürst von Bayern (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd11873122X.html",
+          "says": "Confirms Bavarian pledge rule over Upper Austria, the 1626 peasant uprising suppressed by Bavarian and Imperial troops, and the 1628 return of Upper Austria in exchange for the Upper Palatinate."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c11",
+      "claim": "King Christian IV of Denmark-Norway intervened in northern Germany in 1625, was defeated by Tilly and Wallenstein, and exited the war in the Treaty of Lübeck (May 1629), recovering his hereditary lands while renouncing interference in imperial affairs.",
+      "used_in": "spec.json region daenemark; dossier.md Warum dieser Krieg, Die Seiten, Phase 2; film.json scene 2",
+      "sources": [
+        {
+          "title": "Christian IV, King of Denmark and Norway",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Christian-IV",
+          "says": "Confirms Christian IV's 1625 intervention, defeat in the Danish phase (1625–1629), and the May 1629 Treaty of Lübeck restoring his lands on condition of non-intervention in the Empire."
+        },
+        {
+          "title": "Wallenstein, Albrecht von (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118628755.html",
+          "says": "Documents Wallenstein's campaign with Tilly against Christian IV into Holstein and Jutland and the mild Peace of Lübeck in May 1629."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c12",
+      "claim": "In 1628 the Baltic port of Stralsund repelled a siege by Wallenstein's imperial army with Danish and Swedish assistance and accepted a Swedish garrison, giving Sweden a foothold in Western Pomerania prior to 1630.",
+      "used_in": "spec.json region vorpommern; dossier.md Phase 2, Phase 3; film.json scene 2",
+      "sources": [
+        {
+          "title": "Gustavus Adolphus",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Gustavus-Adolphus",
+          "says": "Notes that Stralsund successfully resisted Wallenstein's 1628 siege with Danish and Swedish aid and became a Swedish Baltic bridgehead prior to the 1630 landing."
+        },
+        {
+          "title": "Wallenstein in Mecklenburg und vor Stralsund",
+          "publisher": "Landesbibliothek Mecklenburg-Vorpommern (lbmv.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents Wallenstein's northern campaigns, Baltic naval ambitions, and failure to capture Stralsund in 1628."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c13",
+      "claim": "Emperor Ferdinand II deposed the dukes of Mecklenburg and transferred the Duchy of Mecklenburg to Albrecht von Wallenstein (pledged in 1628, hereditarily invested in June 1629), so Mecklenburg was under Imperial control in July 1630.",
+      "used_in": "spec.json region mecklenburg; dossier.md Phase 2, Hinweise zur Karte; film.json scene 2",
+      "sources": [
+        {
+          "title": "Wallenstein, Albrecht von (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118628755.html",
+          "says": "Confirms the 1628 pledge and 1629 formal investiture of Wallenstein with the Duchy of Mecklenburg after the deposition of its native dukes and the alarm this caused among the imperial princes."
+        },
+        {
+          "title": "Wallenstein als Herzog zu Mecklenburg (1628–1631)",
+          "publisher": "Landesbibliothek Mecklenburg-Vorpommern (lbmv.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Confirms Ferdinand II's transfer of Mecklenburg to Wallenstein in 1628/1629 and his ducal administration based at Güstrow."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c14",
+      "claim": "On 6 March 1629 Emperor Ferdinand II issued the Edict of Restitution, ordering the return of church territories and properties secularized by Protestants since 1552.",
+      "used_in": "dossier.md Phase 2; film.json scene 2",
+      "sources": [
+        {
+          "title": "The Catholic Triumph – The Edict of Restitution (March 6, 1629)",
+          "publisher": "German History in Documents and Images, GHI Washington (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-4395",
+          "says": "Provides the primary text and commentary on Ferdinand II's 6 March 1629 edict demanding restitution of ecclesiastical bishoprics and foundations secularized after the 1552 Treaty of Passau."
+        },
+        {
+          "title": "Edict of Restitution",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Edict-of-Restitution",
+          "says": "Confirms the proclamation on 6 March 1629 and its enforcement of a strict Catholic interpretation of the 1555 Peace of Augsburg back to 1552."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c15",
+      "claim": "In the six-year Truce of Altmark (26 September 1629 N.S. / 16 September O.S.) between Sweden and Poland-Lithuania, mediated with French and English diplomacy, Sweden retained Riga and Livonia north of the Daugava as well as Prussian ports including Elbing, Pillau, and Memel and lucrative Baltic port tolls until 1635.",
+      "used_in": "spec.json regions livland, preussen, polen; dossier.md Die Seiten, Phase 2, Hinweise zur Karte; film.json scene 3",
+      "sources": [
+        {
+          "title": "Truce of Altmark",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Truce-of-Altmark",
+          "says": "Confirms that the 26 September 1629 Truce of Altmark ended the Polish-Swedish War, secured Swedish Livonia and Baltic port tolls, and enabled Gustavus Adolphus's German campaign."
+        },
+        {
+          "title": "Truce of Altmark (26 September 1629) and Prussian ports Elbing, Pillau, Memel",
+          "publisher": "Military History Encyclopedia on the Web (historyofwar.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms Sweden's retention of Elbing, Pillau, and Memel together with Baltic toll revenues under the 1629 Truce of Altmark until the 1635 Treaty of Stuhmsdorf."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c16",
+      "claim": "Sweden's war effort rested on copper revenues from Falun, the western port of Göteborg chartered in 1621, the capture of Riga in 1621, and conscripted Swedish and Finnish regiments including Finnish cavalry (Hakkapeliten).",
+      "used_in": "spec.json regions svealand, goetaland, finnland, livland; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Gustavus Adolphus",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Gustavus-Adolphus",
+          "says": "Confirms the chartering of Göteborg in 1621, the capture of Riga in 1621, copper-backed state finance, and conscription-based military reforms under Gustav II Adolf."
+        },
+        {
+          "title": "Das schwedische Heer im Dreißigjährigen Krieg",
+          "publisher": "Internet-Portal Westfälische Geschichte, LWL (lwl.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Describes how native Swedish and Finnish conscripted infantry and cavalry formed the core of Gustavus Adolphus's initial expedition before growing reliance on German and Scottish mercenaries."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c17",
+      "claim": "During the War of the Mantuan Succession (1628–1631), French troops under Louis XIII and Richelieu seized the Piedmontese fortress of Pinerolo in March 1630, while Imperial forces stormed and sacked plague-stricken Mantua in July 1630; the Peace of Cherasco (1631) recognized Charles Gonzaga-Nevers in Mantua and left Pinerolo in French hands.",
+      "used_in": "spec.json regions burgund, savoyen, mailand, venedig; dossier.md Warum dieser Krieg, Phase 2; film.json scene 3",
+      "sources": [
+        {
+          "title": "Armand-Jean du Plessis, Cardinal et Duc de Richelieu",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Armand-Jean-du-Plessis-cardinal-et-duc-de-Richelieu",
+          "says": "Confirms the 1628–1631 struggle over Mantua and Casale between France and the Habsburgs, French seizure of Pinerolo in March 1630, and the 1631 settlement confirming Nevers and French possession of Pinerolo."
+        },
+        {
+          "title": "Ferdinand II., römisch-deutscher Kaiser (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118532510.html",
+          "says": "Documents Ferdinand II's military intervention in the Mantuan Succession War, the 1630 Imperial campaign against Mantua, and the 1631 Peace of Cherasco prompted by pressure in Germany."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced overstated earlymodernfrance.org summary with Ferdinand II's scholarly ADB/NDB article covering Imperial operations in Italy and Cherasco (1631)."
+    },
+    {
+      "id": "c18",
+      "claim": "On 6 July 1630 N.S. (26 June O.S.) Gustav II Adolf landed with an initial force of roughly 13,000–14,000 men at Peenemünde on Usedom, occupied Stettin later in July (20 July N.S. / 10 July O.S.) and coerced Duke Bogislaw XIV into alliance, while Imperial garrisons held Greifswald and Demmin in Western Pomerania and Torquato Conti defended Hinterpommern around Kolberg into early 1631.",
+      "used_in": "spec.json war.start_situation, regions vorpommern, hinterpommern; dossier.md Warum dieser Krieg, Phase 3, Hinweise zur Karte; film.json scene 3",
+      "sources": [
+        {
+          "title": "Gustavus Adolphus: Intervention in the Thirty Years' War",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Gustavus-Adolphus",
+          "says": "Confirms Gustavus Adolphus's July 1630 landing on Usedom in Pomerania with about 13,000 troops, the subsequent occupation of Stettin, and the forced alliance with Bogislaw XIV."
+        },
+        {
+          "title": "Landung König Gustav II. Adolfs in Peenemünde 1630 / Kolberg 1630–1631",
+          "publisher": "Historisch-Technisches Museum Peenemünde (museum-peenemuende.de); Polish State Archives (szukajwarchiwach.gov.pl)",
+          "kind": "museum",
+          "url": null,
+          "says": "Confirms the landing at Peenemünde on Usedom on 26 June O.S. / 6 July 1630 N.S. with c. 13,000 men and the Imperial defence and siege of Kolberg in Hinterpommern into early 1631."
+        }
+      ],
+      "status": "corrected",
+      "note": "Separated the 6 July 1630 N.S. landing on Usedom from the subsequent 20 July 1630 N.S. occupation of Stettin in film.json scene 3, and noted remaining Imperial garrisons in Vorpommern in spec.json and dossier.md."
+    },
+    {
+      "id": "c19",
+      "claim": "At the Electoral Diet of Regensburg (opened 3 July 1630, lasting to November 1630), the electors led by Maximilian I of Bavaria pressured Emperor Ferdinand II until he agreed in August 1630 to dismiss Wallenstein, reduce the imperial army, and defer the election of his son as King of the Romans.",
+      "used_in": "dossier.md Warum dieser Krieg, Phase 3, Entscheidende Momente; film.json scene 3; story.json briefing.situation",
+      "sources": [
+        {
+          "title": "Wallenstein, Albrecht von (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118628755.html",
+          "says": "Confirms that at the 1630 Electoral Diet of Regensburg the electors led by Maximilian I forced Ferdinand II to consent in August 1630 to Wallenstein's dismissal."
+        },
+        {
+          "title": "Der Regensburger Kurfürstentag 1630 / Wallenstein in Memmingen 1630",
+          "publisher": "Aventinus – Geschichtswissenschaftliches Online-Journal (aventinus-online.de); Stadtarchiv Memmingen (memmingen.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents the opening of the Regensburg Diet on 3 July 1630, Ferdinand II's August 1630 concession dismissing Wallenstein while Wallenstein stayed in Memmingen, and the refusal to elect Ferdinand III King of the Romans."
+        }
+      ],
+      "status": "corrected",
+      "note": "Removed unverified bayern-kultur.de reference and corrected story.json briefing.situation so mid-July 1630 describes electoral pressure at Regensburg rather than an already completed dismissal."
+    },
+    {
+      "id": "c20",
+      "claim": "France subsidized the Dutch Republic from the Treaty of Compiègne (1624) onward, concluded the five-year subsidy Treaty of Bärwalde with Sweden on 23 January 1631 (N.S.), and also signed a secret eight-year defensive pact with Bavaria at Fontainebleau on 30 May 1631 that collapsed when Swedish forces advanced into Catholic League lands.",
+      "used_in": "dossier.md Die Seiten, Phase 3, Bündnisse als Teams; film.json scene 3; story.json facts",
+      "sources": [
+        {
+          "title": "Armand-Jean du Plessis, Cardinal et Duc de Richelieu",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Armand-Jean-du-Plessis-cardinal-et-duc-de-Richelieu",
+          "says": "Documents Richelieu's anti-Habsburg subsidy treaties with the Dutch Republic (Compiègne, 1624) and Sweden (Bärwalde, January 1631) alongside his attempt to detach Bavaria."
+        },
+        {
+          "title": "Maximilian I., Kurfürst von Bayern (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd11873122X.html",
+          "says": "Confirms Maximilian's secret eight-year defensive alliance with France at Fontainebleau in May 1631 and its breakdown when Gustavus Adolphus attacked Catholic League territories."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c21",
+      "claim": "On 20 May 1631 (N.S.) Imperial and Catholic League troops under Tilly and Pappenheim stormed Magdeburg, defended by Swedish commander Dietrich von Falkenberg; fire destroyed almost the entire city and roughly 20,000 of its c. 30,000 inhabitants perished, as witnessed by Otto von Guericke.",
+      "used_in": "spec.json region niedersachsen, features fort Magdeburg; dossier.md Phase 3, Gewalt gegen die Bevölkerung, Streitfragen; film.json scene 3; story.json facts",
+      "sources": [
+        {
+          "title": "Die Apokalypse vor Ort – Die Zerstörung Magdeburgs (1631) / Otto von Guericke",
+          "publisher": "German History in Documents and Images, GHI Washington (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4396",
+          "says": "Presents councilor Otto von Guericke's eyewitness account of the 20 May 1631 storming, pillage, and fire of Magdeburg by Tilly's and Pappenheim's troops, killing around 20,000 of roughly 30,000 people."
+        },
+        {
+          "title": "Falkenberg, Dietrich von (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd115497900.html",
+          "says": "Confirms Falkenberg's command of Magdeburg's defence on behalf of Gustavus Adolphus and his death during the storming and destruction of the city on 20 May 1631."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Whether the fire spread accidentally during street fighting in high wind, from Pappenheim's assault detachments, or from defenders' demolitions remains disputed in scholarship and is explicitly presented as disputed in dossier.md."
+    },
+    {
+      "id": "c22",
+      "claim": "Landgrave Wilhelm V of Hesse-Kassel allied early with Gustavus Adolphus (1630/1631), and after his death in 1637 Landgravine Amalie Elisabeth continued the alliance with Sweden and France; Electors Georg Wilhelm of Brandenburg and Johann Georg I of Saxony entered alliances with Sweden only under pressure in June and September 1631.",
+      "used_in": "spec.json regions hessen, brandenburg, kursachsen; dossier.md Die Seiten, Phase 3; film.json scenes 3, 4",
+      "sources": [
+        {
+          "title": "Amalie Elisabeth, Landgräfin von Hessen-Kassel (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd119207826.html",
+          "says": "Documents Wilhelm V's early alignment with Sweden against the Emperor and Amalie Elisabeth's regency from 1637 maintaining the Franco-Swedish alliance through 1648."
+        },
+        {
+          "title": "Gustavus Adolphus: Campaign of 1631 and Breitenfeld",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Gustavus-Adolphus",
+          "says": "Confirms that Brandenburg and Saxony hesitated in 1630, with Brandenburg forced into alliance in June 1631 and Saxony joining Sweden in September 1631 after Tilly invaded Saxony."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c23",
+      "claim": "On 17 September 1631 (N.S.) the combined Swedish and Saxon army under Gustav II Adolf decisively defeated Tilly's army at Breitenfeld near Leipzig; in mid-April 1632 Gustavus forced the Lech crossing at Rain, mortally wounding Tilly, who died in Ingolstadt on 30 April 1632.",
+      "used_in": "spec.json region bayern, features battles Breitenfeld 1631, Rain am Lech 1632; dossier.md Phase 3, Entscheidende Momente; film.json scene 4",
+      "sources": [
+        {
+          "title": "Tilly, Johann Tserclaes Graf von (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd117384224.html",
+          "says": "Confirms Tilly's heavy defeat at Breitenfeld on 17 September 1631, his mortal wounding at Rain am Lech on 15 April 1632, and his death in Ingolstadt on 30 April 1632."
+        },
+        {
+          "title": "Reformation und Dreißigjähriger Krieg (1500–1650)",
+          "publisher": "Deutsches Historisches Museum (dhm.de)",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/reformation-und-dreissigjaehriger-krieg",
+          "says": "Confirms the 17 September 1631 Swedish-Saxon victory at Breitenfeld overturning Catholic-Imperial military dominance in Germany."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c24",
+      "claim": "Recalled to imperial command in 1632, Wallenstein fought the Swedish army at Lützen on 16 November 1632 (N.S.), where King Gustav II Adolf was killed; after having his colonels sign the Pilsen Revers and conducting unauthorized talks, Wallenstein was deposed by Ferdinand II and assassinated by officers at Eger on 25 February 1634.",
+      "used_in": "spec.json features battle Lützen 1632; dossier.md Phase 3, Streitfragen; film.json scenes 4, 5",
+      "sources": [
+        {
+          "title": "Wallenstein – Diagnose: Mord",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/kapitel/wallenstein-diagnose-mord",
+          "says": "Details Wallenstein's recall in 1632, the Battle of Lützen (16 November 1632) where Gustavus Adolphus fell, the Pilsen Revers of January 1634, imperial deposition, and Wallenstein's assassination in Eger on 25 February 1634."
+        },
+        {
+          "title": "Wallenstein, Albrecht von (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118628755.html",
+          "says": "Confirms Lützen (16 November 1632), Wallenstein's secret negotiations and the Pilsen loyalty pledges, his secret deposition, and his killing at Eger on 25 February 1634, noting scholarly debate over his ultimate aims."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Whether Wallenstein planned outright defection or sought an enforced compromise peace remains disputed among historians and is marked as disputed in dossier.md."
+    },
+    {
+      "id": "c25",
+      "claim": "Swedish Chancellor Axel Oxenstierna formed the Heilbronn League of southwestern German Protestant estates in April 1633, but on 6 September 1634 combined Imperial, Spanish, and League forces shattered the Swedish-Protestant field army at Nördlingen, leading to the Peace of Prague on 30 May 1635 between Ferdinand II and Saxony (joined by most imperial estates), which suspended the Edict of Restitution for forty years on the basis of the 12 November 1627 status quo.",
+      "used_in": "spec.json side schweden, region schwaben, features battle Nördlingen 1634; dossier.md Phase 3, Entscheidende Momente; film.json scene 5",
+      "sources": [
+        {
+          "title": "Nördlingen, Reichsstadt",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "scholarly",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/N%C3%B6rdlingen,_Reichsstadt",
+          "says": "Documents the decisive 5–6 September 1634 victory of combined Imperial, Spanish, and Bavarian-League forces over the Swedish-Protestant army outside Nördlingen."
+        },
+        {
+          "title": "Heilbronn League / Thirty Years' War (Peace of Prague, 30 May 1635)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Heilbronn-League",
+          "says": "Confirms Oxenstierna's April 1633 Heilbronn League, the collapse of Sweden's southern German position after Nördlingen (save isolated fortresses), and the May 1635 Peace of Prague suspending the Edict of Restitution for 40 years."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected exact lemma title in Historisches Lexikon Bayerns to 'Nördlingen, Reichsstadt' and refined film.json scene 5 to say Sweden lost almost all of southern Germany (since fortresses such as Hohentwiel and Hanau held out)."
+    },
+    {
+      "id": "c26",
+      "claim": "In May 1635 France entered open war against Spain and renewed its alliance with Sweden; on 4 October 1636 Swedish Field Marshal Johan Banér defeated the Imperial-Saxon army at Wittstock, and on 17 December 1638 French-subsidized forces under Bernhard of Saxe-Weimar captured the Rhine fortress of Breisach, severing the Spanish Road.",
+      "used_in": "spec.json region elsass, features fort Breisach, battle Wittstock 1636; dossier.md Die Seiten, Phase 4, Entscheidende Momente; film.json scene 6",
+      "sources": [
+        {
+          "title": "Banér, Johan (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd116048611.html",
+          "says": "Confirms Banér's 4 October 1636 victory at Wittstock over combined Imperial and Saxon forces, restoring Sweden's military position in northern Germany."
+        },
+        {
+          "title": "Thirty Years' War",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Thirty-Years-War",
+          "says": "Confirms France's declaration of war on Spain in May 1635 and Bernhard of Saxe-Weimar's capture of Breisach on 17 December 1638 with French backing, cutting the Spanish Road."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Also corrected dossier.md line 25 on French leadership chronology: Richelieu died on 4 December 1642 while Louis XIII lived until 14 May 1643, so Mazarin served Louis XIV only from May 1643."
+    },
+    {
+      "id": "c27",
+      "claim": "In October 1639 Dutch Admiral Maarten Tromp destroyed a Spanish troop and silver armada in the Battle of the Downs off Kent, and on 19 May 1643 a French army under the young Duke of Enghien (later Prince of Condé) defeated the Spanish Army of Flanders at Rocroi.",
+      "used_in": "spec.json region luxemburg, features battle Rocroi 1643; dossier.md Phase 4, Entscheidende Momente; film.json scenes 6, 8",
+      "sources": [
+        {
+          "title": "Battle of the Downs / Battle of Rocroi",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-the-Downs",
+          "says": "Confirms Tromp's October 1639 naval victory in the Downs shattering Spanish sea communications to Flanders, alongside Enghien's 19 May 1643 victory at Rocroi (britannica.com/event/Battle-of-Rocroi)."
+        },
+        {
+          "title": "Thirty Years' War / Franco-Spanish War (Downs 1639 and Rocroi 1643)",
+          "publisher": "Encyclopedia.com – Europe, 1450 to 1789: Encyclopedia of the Early Modern World (encyclopedia.com)",
+          "kind": "encyclopedia",
+          "url": null,
+          "says": "Corroborates the October 1639 destruction of the Spanish fleet in the Downs and the 19 May 1643 French victory over the Army of Flanders at Rocroi."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c28",
+      "claim": "In 1630 Denmark controlled both shores of the Øresund (including Skåne, Halland, and Blekinge) and levied the Sound Dues; after Sweden attacked Denmark-Norway in the Torstenson War (1643–1645), Denmark ceded the islands of Gotland and Ösel, the mainland provinces of Jämtland and Härjedalen, a 30-year pledge of Halland, and Swedish Sound Dues exemption in the Treaty of Brömsebro on 23 August 1645 N.S. (13 August O.S.), while Skåne and Blekinge remained Danish until 1658.",
+      "used_in": "spec.json regions daenemark, schonen, norwegen; dossier.md Die Seiten, Phase 4, Hinweise zur Karte; film.json scene 8",
+      "sources": [
+        {
+          "title": "Treaty of Brömsebro",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Treaty-of-Br%C3%B6msebro",
+          "says": "Confirms Danish collection of the Sound Dues and Sweden's Sound Dues exemption and territorial acquisitions (Jämtland, Härjedalen, Gotland, Ösel, and Halland for 30 years) in the August 1645 Treaty of Brömsebro."
+        },
+        {
+          "title": "Freden i Brömsebro 1645 och Freden i Roskilde 1658",
+          "publisher": "SO-rummet, Swedish history education portal (so-rummet.se)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms that Skåne, Halland, and Blekinge were Danish in 1630, that Brömsebro (13 August 1645 O.S. / 23 August N.S.) ceded Gotland, Ösel, Jämtland, Härjedalen, and Halland for 30 years with Sound Dues exemption, and that Skåne and Blekinge passed to Sweden only at Roskilde in 1658."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected calendar convention in dossier.md (13 August 1645 was Julian/O.S.; Gregorian/N.S. is 23 August 1645) and added mainland border provinces alongside islands in film.json scene 8."
+    },
+    {
+      "id": "c29",
+      "claim": "Hungary was divided into three parts: Habsburg Royal Hungary in the north and west, direct Ottoman rule around Buda (with Vienna and the Porte maintaining truces based on the 1606 Peace of Zsitvatorok), and the Ottoman-tributary Principality of Transylvania, whose princes Gábor Bethlen (campaigns 1619–1626) and George I Rákóczi (1644–1645 campaign allied with Sweden, ended by the Peace of Linz in 1645) intervened against the Habsburgs.",
+      "used_in": "spec.json regions koenigliches_ungarn, osmanisches_ungarn, siebenbuergen; dossier.md Die Seiten, Phase 4; film.json scene 8",
+      "sources": [
+        {
+          "title": "Gábor Bethlen",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Gabor-Bethlen",
+          "says": "Details the tripartite division of Hungary and Transylvanian prince Gábor Bethlen's anti-Habsburg campaigns into Royal Hungary during the Thirty Years' War."
+        },
+        {
+          "title": "Ferdinand III. und die Sehnsucht nach Frieden",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/kapitel/ferdinand-iii-und-die-sehnsucht-nach-frieden",
+          "says": "Confirms Transylvanian intervention under George I Rákóczi in Royal Hungary alongside Torstensson's 1645 offensive and Ferdinand III's Peace of Linz granting religious freedom to Hungarian Protestants."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c30",
+      "claim": "In the closing years of the war, Lennart Torstensson defeated the Imperial army at Jankau in Bohemia on 6 March 1645, Franco-Swedish forces under Turenne and Wrangel defeated the Imperial-Bavarian army at Zusmarshausen in May 1648, and on 26 July 1648 (N.S.) Swedish troops under Hans Christoph von Königsmarck seized Prague's Lesser Town and Prague Castle, carrying off treasures of Rudolf II's Kunstkammer including the Codex Argenteus.",
+      "used_in": "spec.json features battles Jankau 1645, Zusmarshausen 1648; dossier.md Phase 4, Gewalt gegen die Bevölkerung; film.json scene 8; story.json facts",
+      "sources": [
+        {
+          "title": "Königsmarck, Hans Christoph Graf von (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118724363.html",
+          "says": "Confirms Königsmarck's campaigns in the final war years and his surprise seizure of Prague's Kleinseite and Castle on 16/26 July 1648 with massive war booty."
+        },
+        {
+          "title": "The History of Codex Argenteus",
+          "publisher": "Uppsala University Library (uu.se)",
+          "kind": "archive",
+          "url": "https://www.uu.se/en/library/collections/cultural-heritage-collections/the-history-of-codex-argenteus",
+          "says": "Documents how Swedish forces captured Prague's Lesser Town and Castle in July 1648 and shipped treasures of Rudolf II's collection, including the 6th-century Gothic Silver Bible (Codex Argenteus), to Queen Christina in Stockholm."
+        },
+        {
+          "title": "Thirty Years' War (Jankau 1645 and Zusmarshausen 1648)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Thirty-Years-War",
+          "says": "Confirms Torstensson's victory at Jankau on 6 March 1645 and the Franco-Swedish victory under Turenne and Wrangel at Zusmarshausen on 17 May 1648."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced constructed Historisches Lexikon Bayerns lemma and broken PND in quellen.md with verified GND 118724363 in Deutsche Biographie, Uppsala University Library, and Britannica."
+    },
+    {
+      "id": "c31",
+      "claim": "Duke Charles IV of Lorraine lost much of his duchy to French occupation from 1633/1634 onward and fought on the Imperial-Habsburg side; Habsburg Further Austria (Vorderösterreich) under Archduke Leopold V included the Sundgau and Breisach in Alsace, while the Free Imperial City of Strasbourg remained autonomous.",
+      "used_in": "spec.json regions lothringen, elsass, tirol; dossier.md Hinweise zur Karte; film.json scene 5",
+      "sources": [
+        {
+          "title": "Karl (III.) IV., Herzog von Lothringen / Leopold V. Ferdinand, Erzherzog von Österreich (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118857673.html",
+          "says": "Confirms French occupation of Lorraine in 1633/1634, Charles IV's service as an Imperial-League commander, and Archduke Leopold V's rule in Tyrol and Further Austria (gnd-118727672.html)."
+        },
+        {
+          "title": "Erzherzog Leopold V., Vorderösterreich und die Festung Breisach",
+          "publisher": "Freiburgs Geschichte (freiburgs-geschichte.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms Habsburg rule over Breisgau, Sundgau, and Breisach in Further Austria alongside the autonomy of the Free Imperial City of Strasbourg."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c32",
+      "claim": "King Charles I of England and Scotland concluded peace with France at Susa (April 1629) and with Spain at Madrid (November 1630), keeping Britain officially out of the continental war, while thousands of Scottish and English soldiers fought in Swedish and Dutch service, including the Marquis of Hamilton's 1631 expeditionary force of about 6,000–8,000 men.",
+      "used_in": "spec.json region england; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "The Scotland, Scandinavia and Northern European Biographical Database (SSNE)",
+          "publisher": "University of St Andrews (st-andrews.ac.uk)",
+          "kind": "scholarly",
+          "url": "https://www.st-andrews.ac.uk/history/ssne",
+          "says": "Documents thousands of Scottish and British officers and soldiers in Swedish and Danish service during the Thirty Years' War, including Hamilton's 1631 expeditionary force."
+        },
+        {
+          "title": "Treaty of Susa",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Treaty-of-Susa",
+          "says": "Confirms the April 1629 Treaty of Susa ending Charles I's war with France prior to the November 1630 peace with Spain."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c33",
+      "claim": "The Thirteen Cantons of the Swiss Confederation maintained armed neutrality throughout the war and gained formal legal exemption from the Holy Roman Empire in 1648 through envoy Johann Rudolf Wettstein, whereas the associated Three Leagues (Graubünden) and the Valtellina passes were ravaged by Franco-Venetian and Austro-Spanish interventions (Bündner Wirren, 1618–1639).",
+      "used_in": "spec.json region eidgenossenschaft; dossier.md Die Seiten, Wie er endete; film.json scenes 7, 9; story.json closing, facts",
+      "sources": [
+        {
+          "title": "Dreissigjähriger Krieg / Bündner Wirren",
+          "publisher": "Historisches Lexikon der Schweiz (hls-dhs-dss.ch)",
+          "kind": "scholarly",
+          "url": "https://hls-dhs-dss.ch/de/articles/008907/2015-03-05/",
+          "says": "Documents the armed neutrality of the Thirteen Swiss Cantons, the struggle over the Alpine passes in Graubünden and the Valtellina (hls-dhs-dss.ch/de/articles/028698/2011-11-24/), and Swiss exemption in 1648."
+        },
+        {
+          "title": "Wettstein, Johann Rudolf (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd119243717.html",
+          "says": "Confirms Basel mayor Johann Rudolf Wettstein's mission to Münster and Osnabrück achieving formal exemption of the Swiss Confederation from Imperial jurisdiction in 1648."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c34",
+      "claim": "Between 1626 and 1631 mass witch trials peaked in Catholic ecclesiastical territories of Franconia and the Rhineland—especially the Prince-Bishoprics of Bamberg and Würzburg and Electoral Cologne—killing thousands; in 1631 the Jesuit Friedrich Spee anonymously published his critique Cautio Criminalis in Rinteln, while the Franconian trial waves ebbed amid Imperial Chamber Court interventions, episcopal change, and Swedish occupation (though trials in Electoral Cologne continued into the 1630s).",
+      "used_in": "spec.json region franken; dossier.md Gewalt gegen die Bevölkerung; film.json scene 4; story.json facts",
+      "sources": [
+        {
+          "title": "Hexenverfolgung",
+          "publisher": "Historisches Lexikon Bayerns, Bayerische Staatsbibliothek (historisches-lexikon-bayerns.de)",
+          "kind": "scholarly",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Hexenverfolgung",
+          "says": "Documents the extreme 1626–1630/31 witch-trial waves in the prince-bishoprics of Bamberg and Würzburg and the factors behind their decline around 1630/31."
+        },
+        {
+          "title": "Spee von Langenfeld, Friedrich (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd11861598X.html",
+          "says": "Documents Friedrich Spee's anonymous publication of Cautio Criminalis at Rinteln in 1631 exposing torture as the cause of false confessions during the Rhenish and Westphalian witch persecutions."
+        }
+      ],
+      "status": "corrected",
+      "note": "Refined dossier.md and film.json scene 4 so the decline of Franconian witch trials around 1630/31 is not attributed solely to the Swedish advance, while noting continued trials in Electoral Cologne."
+    },
+    {
+      "id": "c35",
+      "claim": "Civilian mortality in the Holy Roman Empire resulted predominantly from epidemic diseases (especially typhus, bubonic plague, and dysentery) and famine triggered by troop movements and plunder rather than battlefield combat; while Günther Franz (1940) estimated 40% rural and 33% urban demographic decline, modern scholars such as Peter H. Wilson place overall imperial mortality closer to 20% (roughly 15–35% across estimates), with losses exceeding 50% in corridors like Pomerania, Mecklenburg, Württemberg, and the Palatinate.",
+      "used_in": "dossier.md Gewalt gegen die Bevölkerung, Folgen, Streitfragen; film.json scene 7; story.json briefing.facts, facts",
+      "sources": [
+        {
+          "title": "Demographic and Economic Impact of the Thirty Years' War (reviewing Peter H. Wilson and Ulrich Pfister)",
+          "publisher": "Economic History Society (ehs.org.uk)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Summarizes Peter H. Wilson's conservative baseline of around 20% overall mortality in the Holy Roman Empire (contrasted with Günther Franz's 1940 figures of 40% rural and 33% urban loss) alongside regional losses above 50%."
+        },
+        {
+          "title": "A Swabian Cobbler-Farmer Survives the Thirty Years' War – Hans Heberle (1672), Editorial Introduction",
+          "publisher": "German History in Documents and Images, GHI Washington (germanhistorydocs.org)",
+          "kind": "scholarly",
+          "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-3709",
+          "says": "Explains that epidemic diseases (typhus, plague, dysentery), famine, and refugee crowding caused the vast majority of wartime civilian deaths amid sharp regional disparities."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Exact overall mortality remains a subject of demographic debate because pre-1618 records are incomplete; presented explicitly as an estimate range in film.json, story.json, and dossier.md."
+    },
+    {
+      "id": "c36",
+      "claim": "On 30 January 1648 Spain and the Dutch Republic signed the bilateral Peace of Münster (ratified 15 May 1648), in which Spain formally recognized the complete independence of the United Provinces, ending the Eighty Years' War.",
+      "used_in": "dossier.md Wie er endete; film.json scene 9; story.json closing",
+      "sources": [
+        {
+          "title": "De ratificatie van het Vredesverdrag van Münster, 15 mei 1648 (Gerard ter Borch)",
+          "publisher": "Rijksmuseum Amsterdam (rijksmuseum.nl)",
+          "kind": "museum",
+          "url": "https://www.rijksmuseum.nl/nl/collectie/SK-C-1683",
+          "says": "Confirms the signing of the Spanish-Dutch Peace of Münster on 30 January 1648 and its solemn ratification on 15 May 1648 recognizing Dutch sovereignty."
+        },
+        {
+          "title": "Westfälischer Friede / Spanisch-Niederländischer Frieden von Münster (30. Januar / 15. Mai 1648)",
+          "publisher": "Stadt Münster – Stadtarchiv / Friedensstadt (stadt-muenster.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Confirms the 30 January 1648 signing and 15 May 1648 oath of ratification in Münster ending the Eighty Years' War between Spain and the United Provinces."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c37",
+      "claim": "Following congress negotiations in Münster and Osnabrück from 1643/1644 onward, the Peace of Westphalia was signed on 24 October 1648 (Instrumentum Pacis Monasteriense between the Emperor and France; Instrumentum Pacis Osnabrugense between the Emperor, Sweden, and the Imperial Estates): it extended the Peace of Augsburg to Reformed (Calvinist) Protestants, fixed 1 January 1624 as the normative year (Normaljahr) for confessional possessions, and recognized the estates' territorial authority (Landeshoheit) and right to form alliances not directed against Emperor and Empire.",
+      "used_in": "spec.json region westfalen; dossier.md Wie er endete, Folgen; film.json scene 9; story.json closing, facts",
+      "sources": [
+        {
+          "title": "Peace Treaties of Westphalia (October 14/24, 1648)",
+          "publisher": "German History in Documents and Images, GHI Washington (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-5460",
+          "says": "Primary source edition of the Osnabrück and Münster treaties of 24 October 1648 establishing Reformed parity, the 1 January 1624 normative year, and the constitutional rights (Landeshoheit and alliance right) of the Imperial Estates."
+        },
+        {
+          "title": "Acta Pacis Westphalicae (APW) – Edition der Westfälischen Friedensverträge",
+          "publisher": "Zentrum für Historische Friedensforschung, Universität Bonn / Vereinigung zur Erforschung der Neueren Geschichte (pax-westphalica.de)",
+          "kind": "primary",
+          "url": "https://www.pax-westphalica.de/",
+          "says": "Critical scholarly edition documenting the Westphalian Peace Congress (1643–1649) and the signing of IPO and IPM on 24 October 1648."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c38",
+      "claim": "Under the territorial terms of the Peace of Westphalia (24 October 1648), Sweden received Western Pomerania (Vorpommern) with Rügen and Stettin, Wismar, and the secularized bishoprics of Bremen and Verden as Imperial fiefs (while Brandenburg received Hinterpommern and secularized bishoprics as compensation); France obtained sovereignty over Metz, Toul, Verdun, Pinerolo, Breisach, and Habsburg possessions and rights in Alsace; and Bavaria retained the Upper Palatinate and its electoral title while a new eighth electorate was created for Karl Ludwig in the restored Lower Palatinate.",
+      "used_in": "spec.json regions vorpommern, hinterpommern, elsass, champagne, oberpfalz, unterpfalz; dossier.md Wie er endete; film.json scene 9; story.json closing",
+      "sources": [
+        {
+          "title": "Peace Treaties of Westphalia (October 14/24, 1648)",
+          "publisher": "German History in Documents and Images, GHI Washington (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-5460",
+          "says": "Documents Sweden's imperial fiefs, Brandenburg's compensation, France's sovereignty over the Three Bishoprics, Pinerolo, Breisach, and Habsburg rights in Alsace, and the Bavarian-Palatine eighth electorate settlement."
+        },
+        {
+          "title": "Endlich Friede – Der Westfälische Friede 1648",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/kapitel/endlich-friede",
+          "says": "Corroborates the 24 October 1648 territorial cessions to Sweden and France and the constitutional and Palatine settlement."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c39",
+      "claim": "The Peace of Westphalia did not end the war between France and Spain, which continued until the Peace of the Pyrenees on 7 November 1659.",
+      "used_in": "dossier.md Wie er endete; film.json scene 9; story.json closing",
+      "sources": [
+        {
+          "title": "Peace of the Pyrenees",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Peace-of-the-Pyrenees",
+          "says": "Confirms that the Franco-Spanish War begun in 1635 continued after 1648 and ended on 7 November 1659 with the Peace of the Pyrenees."
+        },
+        {
+          "title": "Franco-Spanish War (1635–1659) and Peace of the Pyrenees",
+          "publisher": "ResearchGate early modern diplomatic studies (researchgate.net)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Analyses Spain's exclusion from the 1648 Franco-Imperial peace at Münster and the continuation of Franco-Spanish hostilities until 7 November 1659."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c40",
+      "claim": "Modern historians debate the overarching nature of the war and its peace: Johannes Burkhardt interprets the conflict primarily as an early modern state-building war (Staatsbildungskrieg) rather than purely a religious war, while Andreas Osiander (2001) and Derek Croxton (1999) challenge the international-relations 'Westphalian myth' that 1648 invented absolute nation-state sovereignty.",
+      "used_in": "dossier.md Streitfragen",
+      "sources": [
+        {
+          "title": "Sovereignty, International Relations, and the Westphalian Myth (International Organization 55/2, 2001, pp. 251–287)",
+          "publisher": "Cambridge University Press (doi.org / cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1162/00208180151140577",
+          "says": "Dismantles the 'Westphalian myth' of modern nation-state sovereignty in 1648, drawing on Johannes Burkhardt's constitutional scholarship and aligning with Derek Croxton's revisionist findings."
+        },
+        {
+          "title": "Johannes Burkhardt und die These vom Staatsbildungskrieg",
+          "publisher": "Universität Augsburg (uni-augsburg.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Summarizes Johannes Burkhardt's interpretation of the Thirty Years' War as a war of early modern state formation (Staatsbildungskrieg)."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c41",
+      "claim": "On 27 August 1626 Catholic League forces under Count Tilly decisively defeated King Christian IV of Denmark at Lutter am Barenberge, opening northern Germany, Holstein, and Jutland to League and Imperial occupation.",
+      "used_in": "web/static/story/dreissig/film.json scene 2; direction.json scene 2",
+      "sources": [
+        {
+          "title": "Tilly, Johann Tserclaes Graf von (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd117384224.html",
+          "says": "Confirms Tilly's decisive victory over Christian IV of Denmark at Lutter am Barenberge on 27 August 1626 and subsequent occupation of northern Germany together with Wallenstein."
+        },
+        {
+          "title": "Christian IV, King of Denmark and Norway",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Christian-IV",
+          "says": "Confirms Christian IV's 1625 intervention in Lower Saxony, his defeat by Tilly at Lutter am Barenberge in August 1626, and the invasion of Jutland before the 1629 Peace of Lübeck."
+        }
+      ],
+      "status": "corrected",
+      "note": "Fixed wrong GND/PND URL (pnd118802275 pointed to Timaeus of Tauromenium) to Tilly's verified Deutsche Biographie entry pnd117384224.html."
+    },
+    {
+      "id": "c42",
+      "claim": "In summer 1634 Spanish troops under the Cardinal-Infante Ferdinand of Austria marched from Milan over the Alps to join Imperial and Bavarian armies before the victory at Nördlingen; after France declared war on Spain in May 1635, Spanish-Imperial forces from Flanders seized the Somme fortress of Corbie north of Paris in August 1636 before a French mobilization retook it in November 1636.",
+      "used_in": "web/static/story/dreissig/film.json scenes 5, 6; spec.json region ile_de_france",
+      "sources": [
+        {
+          "title": "Armand-Jean du Plessis, Cardinal et Duc de Richelieu",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Armand-Jean-du-Plessis-cardinal-et-duc-de-Richelieu",
+          "says": "Confirms the Cardinal-Infante's 1634 march to Nördlingen, France's May 1635 entry into open war against Spain, and the 1636 Habsburg advance into Picardy to Corbie followed by French recapture."
+        },
+        {
+          "title": "Guerre de Trente Ans / Prise de Corbie (1636)",
+          "publisher": "Encyclopédie Larousse (larousse.fr)",
+          "kind": "encyclopedia",
+          "url": null,
+          "says": "Details the August 1636 Spanish-Imperial capture of Corbie under the Cardinal-Infante ('l'année de Corbie') and Louis XIII and Richelieu's counter-siege retaking Corbie in November 1636."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c43",
+      "claim": "After Duke Bernhard of Saxe-Weimar captured the Habsburg Rhine fortress of Breisach with French subsidies in December 1638 and died on 18 July 1639, France absorbed his army and took control of Breisach and his occupied strongholds in Alsace.",
+      "used_in": "web/static/story/dreissig/film.json scene 6",
+      "sources": [
+        {
+          "title": "Bernhard, Herzog zu Sachsen-Weimar (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd118656376.html",
+          "says": "Confirms Bernhard's capture of Breisach in December 1638, his death on 18 July 1639, and the Treaty of Breisach by which France took over his army, Breisach, and the Alsatian places he held."
+        },
+        {
+          "title": "Thirty Years' War",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Thirty-Years-War",
+          "says": "Confirms Bernhard of Saxe-Weimar's capture of Breisach in December 1638 with French subsidies and France's takeover of his army and Alsatian conquests after his death in 1639."
+        }
+      ],
+      "status": "corrected",
+      "note": "Narrowed 'took control of Alsace' to Bernhard's occupied strongholds in Alsace, since Free Imperial City Strasbourg and several other Alsatian estates remained independent."
+    },
+    {
+      "id": "c44",
+      "claim": "The Swabian cobbler-farmer Hans Heberle (1597–1677) recorded in his eyewitness chronicle (Zeytregister) fleeing roughly thirty times with rural neighbours behind the walls of the Imperial City of Ulm to escape troop requisitions, plunder, famine, and epidemic disease.",
+      "used_in": "web/static/story/dreissig/film.json scene 7; story.json facts; quellen.md",
+      "sources": [
+        {
+          "title": "A Swabian Cobbler-Farmer Survives the Thirty Years' War – Hans Heberle (1672)",
+          "publisher": "German History in Documents and Images, German Historical Institute Washington (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-3709",
+          "says": "Scholarly primary edition of Hans Heberle's Zeytregister explicitly recounting 'those thirty flights to the city of Ulm' (29 or roughly 30 flights) amid contributions, famine, and epidemic mortality."
+        },
+        {
+          "title": "Alltag und Flucht im Dreißigjährigen Krieg (Hans Heberle)",
+          "publisher": "Internet-Portal Westfälische Geschichte, LWL (lwl.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Corroborates Heberle's Zeytregister from Neenstetten near Ulm and repeated peasant flights behind Ulm's fortifications."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c45",
+      "claim": "From 1640 onward major revolts in Catalonia (June 1640) and Portugal (December 1640) tied down Spanish military and fiscal resources while Spain fought France and the Dutch Republic.",
+      "used_in": "web/static/story/dreissig/film.json scene 8; dossier.md Phase 4",
+      "sources": [
+        {
+          "title": "Thirty Years' War",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Thirty-Years-War",
+          "says": "Confirms that the 1640 revolts in Catalonia and Portugal severely weakened the Spanish monarchy's ability to sustain the war in Flanders and Germany."
+        },
+        {
+          "title": "Olivares, Gaspar de Guzmán, Count-Duke of / Crisis of 1640 in Catalonia and Portugal",
+          "publisher": "Encyclopedia.com – Europe, 1450 to 1789: Encyclopedia of the Early Modern World (encyclopedia.com)",
+          "kind": "encyclopedia",
+          "url": null,
+          "says": "Details how Olivares's fiscal-military centralization and the Franco-Spanish war provoked the June 1640 Catalan revolt and December 1640 Portuguese Restoration coup, overstretching Spanish forces."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced duplicate Britannica citation with an independent early modern reference work so the claim rests on two independent publishers."
+    },
+    {
+      "id": "c46",
+      "claim": "In the Armistice of Kötzschenbroda (27 August O.S. / 6 September 1645 N.S.) Elector Johann Georg I of Saxony concluded a neutrality truce with Swedish Field Marshal Lennart Torstensson, removing Saxony from active combat until the Peace of Westphalia.",
+      "used_in": "web/static/story/dreissig/film.json scene 8",
+      "sources": [
+        {
+          "title": "Johann Georg I., Kurfürst von Sachsen (ADB/NDB)",
+          "publisher": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/pnd118557785.html",
+          "says": "Confirms Johann Georg I's September 1645 Armistice of Kötzschenbroda with Sweden ending Saxony's active combat participation up to 1648."
+        },
+        {
+          "title": "Waffenstillstand von Kötzschenbroda 1645",
+          "publisher": "Große Kreisstadt Radebeul / Stadtarchiv (radebeul.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Confirms the signing on 27 August O.S. / 6 September 1645 N.S. at the parsonage of Kötzschenbroda between Saxon and Swedish representatives."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c47",
+      "claim": "Contemporary visual and literary works—including Matthäus Merian's Theatrum Europaeum engravings (from 1635), Pieter de Jode's portrait engraving of Tilly after Anthony van Dyck, Pieter Snayers's and Diego Velázquez's paintings, Frans Post's views of sugar mills in Dutch Brazil, Jacques Callot's 1633 etching cycle Les Grandes Misères de la guerre, Grimmelshausen's 1669 Simplicissimus, and Gerard ter Borch's and Bartholomeus van der Helst's 1648 paintings of the Peace of Münster—document both court representation and wartime suffering.",
+      "used_in": "content/history/dreissig/pictures.md; web/static/story/quellen.md",
+      "sources": [
+        {
+          "title": "De ratificatie van het Vredesverdrag van Münster, 15 mei 1648 (Gerard ter Borch)",
+          "publisher": "Rijksmuseum Amsterdam (rijksmuseum.nl)",
+          "kind": "museum",
+          "url": "https://www.rijksmuseum.nl/nl/collectie/SK-C-1683",
+          "says": "Documents Gerard ter Borch's eyewitness 1648 painting of the swearing of the Spanish-Dutch Peace of Münster in Münster's town hall."
+        },
+        {
+          "title": "Verified open-access museum and library files on Wikimedia Commons",
+          "publisher": "Wikimedia Commons (commons.wikimedia.org)",
+          "kind": "archive",
+          "url": "https://commons.wikimedia.org/wiki/File:The_Ratification_of_the_Treaty_of_Munster,_Gerard_Ter_Borch_(1648).jpg",
+          "says": "Provides digitized originals, creator dates, museum provenance, and CC0 / Public Domain licensing documentation for the 23 contemporary and near-contemporary artworks listed in pictures.md."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c48",
+      "claim": "Because Catholic states and a few Reformed provinces such as Holland and Zeeland (from 1582/1583) used Pope Gregory XIII's Gregorian calendar while most Protestant imperial estates, kingdoms (Sweden, Denmark-Norway, England), and the Dutch inland provinces retained the Julian calendar until 1700 or later, seventeenth-century dates often differed by ten days.",
+      "used_in": "dossier.md Streitfragen; web/static/story/dreissig/story.json facts; web/static/story/quellen.md",
+      "sources": [
+        {
+          "title": "Gregorian calendar",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Gregorian-calendar",
+          "says": "Confirms the ten-day difference between the Julian and Gregorian calendars from October 1582 until 1700 and the delayed adoption by Protestant states."
+        },
+        {
+          "title": "Invoering van de Gregoriaanse kalender in de Nederlanden (1582/1583 vs. 1700/1701)",
+          "publisher": "Koninklijke Nederlandse Akademie van Wetenschappen (knaw.nl)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents that Zeeland and Brabant adopted the Gregorian calendar in December 1582 and Holland in January 1583, whereas Gelderland, Utrecht, Friesland, Overijssel, and Groningen kept the Julian calendar until 1700/1701."
+        }
+      ],
+      "status": "corrected",
+      "note": "Qualified 'Protestant states' to 'most Protestant states' in story.json and noted Holland and Zeeland's 1582/1583 Gregorian calendar adoption in dossier.md."
+    },
+    {
+      "id": "c49",
+      "claim": "Seventeenth-century armies marched with large camp-follower trains (Tross) of women, children, artisans, and sutlers that sustained camp logistics while suffering severe epidemic mortality, hunger, and violence, as recorded in the surviving 1625–1649 diary of mercenary soldier Peter Hagendorf (Staatsbibliothek zu Berlin, Ms. germ. oct. 52, ed. Jan Peters).",
+      "used_in": "dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Peter Hagendorf's Diary and the Military Tross in the Thirty Years' War",
+          "publisher": "German History Intersections, German Historical Institute Washington (germanhistory-intersections.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents the essential role and daily hardships of women and children in the military baggage train (Tross) through Peter Hagendorf's 1625–1649 mercenary diary."
+        },
+        {
+          "title": "Jan Peters (Hrsg.): Peter Hagendorf – Tagebuch eines Söldners aus dem Dreißigjährigen Krieg (Ms. germ. oct. 52, Staatsbibliothek zu Berlin)",
+          "publisher": "H-Soz-Kult, Humboldt-Universität zu Berlin (hsozkult.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Reviews Jan Peters's critical edition of the Berlin manuscript covering 1625–1649, detailing mercenary marches across Europe, plunder, family survival in the Tross, and child mortality."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c50",
+      "claim": "The 1648 Peace of Westphalia restricted confessional recognition to Catholics, Lutherans, and Reformed Protestants—excluding Anabaptists, Bohemian Brethren, and Antitrinitarians and denying Protestant restoration in the Habsburg hereditary lands—while Jewish communities endured wartime special levies and local expulsions yet also contributed to war finance and the 1648 defence of Prague's Old Town.",
+      "used_in": "dossier.md Gewalt gegen die Bevölkerung, Wie er endete",
+      "sources": [
+        {
+          "title": "Peace Treaties of Westphalia (October 14/24, 1648) – IPO Art. V & VII",
+          "publisher": "German History in Documents and Images, GHI Washington (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-5460",
+          "says": "Shows that IPO Art. VII extended religious peace rights to the Reformed alongside Catholics and Lutherans while explicitly excluding other confessions above those three, and left Habsburg hereditary lands outside the 1624 Protestant restoration."
+        },
+        {
+          "title": "Die Prager Judenschaft im Dreißigjährigen Krieg und bei der Verteidigung der Altstadt 1648",
+          "publisher": "DAVID – Jüdische Kulturzeitschrift (davidkultur.at)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents wartime fiscal burdens and dangers faced by Jewish communities alongside the active participation of Prague's Jewish community in defending Prague's Old Town against Swedish siege forces in summer and autumn 1648."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    }
+  ]
+}

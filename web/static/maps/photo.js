@@ -1,0 +1,50 @@
+// photo.js -- a map as it looks in the game, without armies (tools/map_pictures.sh takes the photographs and writes BILD and LAND here)
+//
+//   aim(img, id, {left, right, top, bottom}) ─▶ the photograph in that place, always with ALL lands of the map to be seen, whatever the shape of
+//                                               the place; the four are the shares of it that words lie on: the lands keep clear of them
+//   Each photograph has far more sea and country round the lands than is needed; LAND says where the lands lie in it: [x, y, width, height], as
+//   shares of the picture, and the picture's own shape. The <img> itself stays empty, the photograph is its background, so it can be cut freely.
+// A world drawn by chance (maps/index.js isWorld) has no photograph: atlas.js paints it, once a page.
+import { isWorld, loadMap } from './index.js?v=10';
+
+const BILD = '6efa8e7e';
+const LAND = {"mesopotamien": [0.1671, 0.3214, 0.6659, 0.3573, 1.297], "mittelmeer": [0.1703, 0.3196, 0.6595, 0.3607, 1.3094], "nordamerika": [0.3195, 0.1777, 0.3611, 0.6446, 2.34], "welt": [0.0812, 0.358, 0.8376, 0.284, 1.0308], "weltkrieg": [0.2589, 0.2542, 0.4821, 0.4917, 1.7848], "polo": [0.174, 0.3176, 0.652, 0.3649, 1.3246], "odyssee": [0.269, 0.2437, 0.4621, 0.5125, 1.8605], "kosovo": [0.2813, 0.2298, 0.4374, 0.5404, 1.9617], "bauernkrieg": [0.3163, 0.1763, 0.3675, 0.6474, 2.3502], "zhenghe": [0.1313, 0.3387, 0.7375, 0.3226, 1.171], "vietnam": [0.4051, 0.0455, 0.1897, 0.9091, 3.2999], "ibnbattuta": [0.1863, 0.3104, 0.6273, 0.3792, 1.3767], "europa1939": [0.3284, 0.1556, 0.3432, 0.6888, 2.5004], "dreissig": [0.3098, 0.1893, 0.3804, 0.6214, 2.2555], "weltraum": [0.2926, 0.2141, 0.4148, 0.5719, 2.0759], "unterwelt": [0.28, 0.2298, 0.44, 0.5404, 1.9617], "piraten": [0.2803, 0.2306, 0.4393, 0.5389, 1.9561], "drachenwinter": [0.3043, 0.1962, 0.3914, 0.6075, 2.2053], "burg": [0.3138, 0.1816, 0.3724, 0.6369, 2.3118], "napoleon": [0.2784, 0.234, 0.4432, 0.532, 1.931], "xuanzang": [0.3254, 0.1681, 0.3492, 0.6638, 2.4096], "sezession": [0.2711, 0.2449, 0.4577, 0.5101, 1.8518], "imjin": [0.2591, 0.2581, 0.4819, 0.4839, 1.7564], "peloponnes": [0.1579, 0.3261, 0.6842, 0.3477, 1.2622], "mongolen": [0.1732, 0.318, 0.6535, 0.364, 1.3213], "zufall": [0.2346, 0.2763, 0.5307, 0.4473, 1.6239]};
+const NOTHING = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==', WIDE = 1200;
+const painted = new Map();      // a world's id -> the address of its painting, once it is dry
+export const photo = (id, small) => painted.get(id) || `/maps/bild/${id}${small ? '-klein' : ''}.webp?v=${BILD}`;
+
+/** how much wider than high the lands lie together */
+export const breadth = id => { const [, , w, h, shape] = LAND[id] || [0, 0, 1, 1, 2.2222]; return shape * w / h; };
+
+/** the world's painting is made and stands in LAND and `painted` like a photograph */
+const easel = new Map();
+function paint(id) {
+  if (!easel.has(id)) easel.set(id, Promise.all([loadMap(id), import('./atlas.js?v=1')]).then(async ([map, { paintWorld }]) => {
+    const { canvas, land } = await paintWorld(map), blob = await new Promise(done => canvas.toBlob(done, 'image/webp', 0.9));
+    LAND[id] = land; painted.set(id, URL.createObjectURL(blob));
+  }));
+  return easel.get(id);
+}
+
+const places = new WeakMap(), watch = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(list => { for (const e of list) cut(e.target); });
+/** -> a promise: the picture has come */
+export function aim(img, id, free = {}) {
+  if (img.getAttribute('src') !== NOTHING) img.src = NOTHING;
+  places.set(img, { id, free: { left: 0, right: 0, top: 0, bottom: 0, ...free } }); watch?.observe(img);
+  if (isWorld(id) && !painted.has(id)) return paint(id).then(() => (places.get(img)?.id === id ? cut(img) : undefined), e => console.warn('no picture of ' + id + ':', e.message));
+  return cut(img);
+}
+function cut(img) {
+  const p = places.get(img), w = img.clientWidth, h = img.clientHeight; if (!p || !w || !h || (isWorld(p.id) && !painted.has(p.id))) return Promise.resolve();
+  const [lx, ly, lw, lh, shape] = LAND[p.id] || [0, 0, 1, 1, 2.2222], { left, right, top, bottom } = p.free, AIR = .93;
+  const room = [w * (1 - left - right), h * (1 - top - bottom)];
+  const wide = Math.max(Math.min(room[0] * AIR / lw, room[1] * AIR * shape / lh), w, h * shape), high = wide / shape;        // as large as the lands allow, but never smaller than the place
+  const at = (mid, free0, span, size, full) => Math.min(0, Math.max(full - size, free0 + span / 2 - mid * size));
+  const src = photo(p.id, wide * Math.min(2, devicePixelRatio || 1) <= WIDE);
+  Object.assign(img.style, { backgroundRepeat: 'no-repeat', backgroundSize: `${wide}px ${high}px`, backgroundPosition: `${at(lx + lw / 2, w * left, room[0], wide, w)}px ${at(ly + lh / 2, h * top, room[1], high, h)}px` });
+  if (p.src === src) return p.come;
+  p.src = src; const load = new Image(); load.src = src;
+  // the small one stands there until the large one has come
+  if (!p.come) img.style.backgroundImage = `url("${src}")`;
+  return p.come = load.decode().then(() => { if (p.src === src) img.style.backgroundImage = `url("${src}")`; }).catch(() => {});
+}

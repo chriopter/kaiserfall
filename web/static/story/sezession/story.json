@@ -1,0 +1,87 @@
+{
+ "id": "sezession",
+ "title": "Der Sezessionskrieg",
+ "war": "Der Amerikanische Bürgerkrieg",
+ "dates": "1861 – 1865",
+ "briefing": {
+  "headline": "Der Sezessionskrieg",
+  "date": "1861 bis 1865",
+  "place": "Nordamerika zwischen Atlantik, Großen Seen, Golf von Mexiko und Rocky Mountains",
+  "facts": [
+   "Ursache: Südstaaten treten ab Ende 1860 aus, um die Sklaverei auf Dauer zu sichern.",
+   "Am 12. April 1861 beginnt mit dem Beschuss von Fort Sumter vor Charleston der offene Krieg.",
+   "Die sklavenhaltenden Grenzstaaten bleiben anfangs neutral, während indigene Nationen eigene Wege gehen."
+  ],
+  "situation": [
+   "Ende April 1861: Nach dem Fall von Fort Sumter stehen sieben Staaten der Konföderation und vier Staaten des Oberen Südens gegen die Union. Die Grenzstaaten Delaware, Maryland, Kentucky und Missouri sowie Nordwest-Virginia starten neutral. Im Indianerterritorium wägen die Fünf Nationen ihr Bündnis ab."
+  ],
+  "sides": [
+   {
+    "id": "union",
+    "name": "Union: Oststaaten",
+    "leader": "Präsident Abraham Lincoln; Oberbefehlshaber Winfield Scott",
+    "line": "Industrie, starke Flotte, große Bevölkerung",
+    "human": true,
+    "minor": false,
+    "color": "#1f569e",
+    "short": "Union (Ost)"
+   },
+   {
+    "id": "union_west",
+    "name": "Union: Weststaaten",
+    "leader": "Präsident Abraham Lincoln; im Westen später Ulysses S. Grant",
+    "line": "Mittelwesten, Kansas, Colorado und Neu-Mexiko",
+    "human": false,
+    "minor": false,
+    "color": "#5aa7d6",
+    "short": "Union (West)"
+   },
+   {
+    "id": "konfoederation",
+    "name": "Konföderierte Staaten",
+    "leader": "Präsident Jefferson Davis; später General Robert E. Lee",
+    "line": "sieben Baumwollstaaten auf Basis der Sklaverei",
+    "human": false,
+    "minor": false,
+    "color": "#b8332a",
+    "short": "Konföderation"
+   },
+   {
+    "id": "oberer_sueden",
+    "name": "Staaten des Oberen Südens",
+    "leader": "Gouverneure von Virginia, North Carolina, Tennessee und Arkansas",
+    "line": "vier Sklavenstaaten im Übergang zum Süden",
+    "human": false,
+    "minor": false,
+    "color": "#d49a22",
+    "short": "Oberer Süden"
+   },
+   {
+    "id": "fuenf_nationen",
+    "name": "Fünf Nationen im Indianerterritorium",
+    "leader": "Cherokee (John Ross, Stand Watie), Choctaw, Chickasaw, Muscogee (Opothleyahola) und Seminolen",
+    "line": "fünf Vertragsnationen, ab 1861 tief gespalten",
+    "human": false,
+    "minor": true,
+    "color": "#2e7d47",
+    "short": "Fünf Nationen"
+   }
+  ]
+ },
+ "closing": [
+  "Im April 1865 kapitulierte Robert E. Lee bei Appomattox vor Ulysses S. Grant; wenige Tage später wurde Präsident Lincoln in Washington ermordet. Bis Ende Juni legten die letzten konföderierten Verbände im Westen die Waffen nieder. Schätzungen zufolge starben bis zu 750 000 Soldaten, zumeist an Krankheiten. Im Dezember 1865 hob der 13. Verfassungszusatz die Sklaverei dauerhaft auf, doch nach der Reconstruction wurden Schwarze Bürger im Süden erneut entrechtet, während die Bundesregierung indigenen Nationen neue Landverluste aufzwang."
+ ],
+ "facts": [
+  "In ihren amtlichen Austrittserklärungen von 1860 und 1861 nannten Staaten wie South Carolina, Mississippi, Georgia und Texas ausdrücklich den Schutz der Sklaverei als Grund der Sezession.",
+  "Bei der 34-stündigen Beschießung von Fort Sumter im April 1861 fiel kein einziger Soldat. Erst beim Salutschießen während des Abzugs tötete eine Explosion einen Kanonier der Union und verletzte einen zweiten tödlich.",
+  "Im Mai 1862 steuerte der versklavte Lotse Robert Smalls in Charleston den konföderierten Dampfer Planter mit Besatzung und Familien an Fort Sumter vorbei zur Unionsflotte.",
+  "Vor der Küste Virginias lieferten sich am 9. März 1862 die CSS Virginia und die USS Monitor das erste Gefecht zweier Panzerschiffe der Seekriegsgeschichte. Es endete unentschieden.",
+  "Im Bergland von Ost-Tennessee stimmten die Wähler im Juni 1861 etwa zwei zu eins gegen den Austritt aus der Union. Dennoch hielten Südstaatentruppen die Region über zwei Jahre besetzt.",
+  "Rund 179 000 Schwarze Soldaten dienten im Heer der Union und etwa 19 000 Matrosen in ihrer Flotte — zusammen fast ein Zehntel aller Streitkräfte des Nordens.",
+  "Im Februar 1863 schaffte der unionsloyale Nationalrat der Cherokee auf der Cowskin Prairie die Sklaverei ab und kündigte das Bündnis mit der Konföderation.",
+  "Als letzter konföderierter General kapitulierte am 23. Juni 1865 der Cherokee-Brigadegeneral Stand Watie in Doaksville im Indianerterritorium.",
+  "Weil sich die Konföderation weigerte, gefangene Schwarze Unionssoldaten als Kriegsgefangene auszutauschen, setzte die Union im Juli 1863 den allgemeinen Gefangenenaustausch aus.",
+  "Über ein Jahrhundert galt die Zahl von rund 620 000 verstorbenen Soldaten. Eine Auswertung der Volkszählungen von 2011 schätzt die Zahl der militärischen Todesopfer auf etwa 750 000.",
+  "Über die neutrale mexikanische Grenzstadt Matamoros am Rio Grande verlief der einzige Landweg, auf dem texanische Baumwolle frei von der Unionsblockade verschifft werden konnte."
+ ]
+}

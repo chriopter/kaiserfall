@@ -1,0 +1,1437 @@
+{
+  "id": "xuanzang",
+  "version": 1,
+  "title": "Xuanzangs Pilgerfahrt",
+  "war": {
+    "name": "Pilgerreise nach Indien und zurück",
+    "from": "629",
+    "to": "645",
+    "start_situation": "Kein Krieg: 41 Stationen von Chang'an über die Seidenstraße nach Indien und zurück, zu Spielbeginn zufällig an zwei bis sechs Spieler verteilt"
+  },
+  "window": {
+    "west": 61.0,
+    "east": 112.5,
+    "south": 7.5,
+    "north": 47.5
+  },
+  "design_notes": [
+    "Kein Kriegsszenario: 'sides' ist leer, keine Region hat Besitzer oder Startstärke; die 41 Stationen werden wie auf der Weltkarte zufällig verteilt.",
+    "Jede Region ist ein realer Ort entlang Xuanzangs belegter Reiseroute (629–645), gruppiert in die acht großen Etappen der Reise in ihrer zeitlichen Reihenfolge.",
+    "Alle Grenzen stehen vollständig in 'borders': zuerst die 46 Abschnitte der Pilgerroute in der Reihenfolge von journey.json, danach belegte Seitenwege, Karawanenstraßen, Gebirgspässe und zwei kurze Küstenseewege des 7. Jahrhunderts.",
+    "Himalaya, Kunlun, Altun Shan und Qilian Shan begrenzen mit reachKm das Wachstum der Regionen, sodass das tibetische Hochland und Hinterindien als unbespielbares Hinterland (inert) erhalten bleiben.",
+    "Sri Lanka (Simhala) ist weggelassen, weil Xuanzang die Überfahrt in Kanchipuram nach Berichten über Bürgerkrieg und Hungersnot abbrach (dossier.md).",
+    "Ausschnitt und Zusatzpunkte ('points'), 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Die Flächen sind Spielflächen und keine vermessenen Grenzen; an den Rändern enden sie nach einer festen Entfernung (reachKm), das Land dahinter ist Umgebung.",
+    "Die Gebiete um die Stationen sind Spielflächen und keine Reiche des 7. Jahrhunderts. Sri Lanka, das Hochland von Tibet und Hinterindien bleiben unbespielt."
+  ],
+  "options": {
+    "landCells": 1900,
+    "reachKm": 330,
+    "mountainCost": 3,
+    "island": 1
+  },
+  "sides": [],
+  "groups": [
+    {
+      "id": "hexi",
+      "name": "Chang'an und Hexi-Korridor",
+      "bonus": 3
+    },
+    {
+      "id": "nordseidenstrasse",
+      "name": "Nördliche Seidenstraße",
+      "bonus": 4
+    },
+    {
+      "id": "transoxanien",
+      "name": "Siebenstromland und Baktrien",
+      "bonus": 4
+    },
+    {
+      "id": "pandschab",
+      "name": "Gandhara, Kaschmir und Pandschab",
+      "bonus": 5
+    },
+    {
+      "id": "magadha",
+      "name": "Gangestal, Magadha und Ostindien",
+      "bonus": 6
+    },
+    {
+      "id": "dekkan",
+      "name": "Ostküste und Dekkan",
+      "bonus": 4
+    },
+    {
+      "id": "westindien",
+      "name": "Westindien und Industal",
+      "bonus": 4
+    },
+    {
+      "id": "suedseidenstrasse",
+      "name": "Pamir und Südliche Seidenstraße",
+      "bonus": 5
+    }
+  ],
+  "regions": [
+    {
+      "id": "changan",
+      "name": "Chang'an",
+      "lon": 108.94,
+      "lat": 34.26,
+      "points": [
+        [
+          107.3,
+          35.35
+        ]
+      ],
+      "group": "hexi",
+      "note": "Aus der Tang-Hauptstadt brach Xuanzang 629 trotz Ausreiseverbots heimlich nach Westen auf und kehrte 645 mit 657 Sanskrit-Schriften auf zwanzig Packpferden hierher zurück."
+    },
+    {
+      "id": "qinzhou",
+      "name": "Qinzhou",
+      "lon": 105.72,
+      "lat": 34.58,
+      "group": "hexi",
+      "note": "Bis in die Präfekturstadt Qinzhou im Wei-Tal zog Xuanzang im Herbst 629 gemeinsam mit dem Mönch Xiaoda, bevor er weiter zum Gelben Fluss aufbrach."
+    },
+    {
+      "id": "liangzhou",
+      "name": "Liangzhou",
+      "lon": 102.64,
+      "lat": 37.93,
+      "points": [
+        [
+          104.35,
+          37.05
+        ],
+        [
+          101.0,
+          38.6
+        ]
+      ],
+      "group": "hexi",
+      "note": "Im Handelszentrum Liangzhou legte Xuanzang über einen Monat lang buddhistische Schriften aus, bis Beamte seine Rückkehr befahlen und Mönche ihm nachts zur Flucht verhalfen."
+    },
+    {
+      "id": "suzhou",
+      "name": "Suzhou",
+      "lon": 98.51,
+      "lat": 39.74,
+      "group": "hexi",
+      "note": "Durch die Garnisonsoase Suzhou im westlichen Hexi-Korridor wich Xuanzang 629 den kaiserlichen Fahndungsposten aus und ritt Anfang 645 auf der Poststraße heimwärts."
+    },
+    {
+      "id": "dunhuang",
+      "name": "Dunhuang",
+      "lon": 94.66,
+      "lat": 40.14,
+      "group": "hexi",
+      "note": "Nahe Guazhou und Dunhuang zerriss laut Huili ein gläubiger Schreiber den Haftbefehl, sodass Xuanzang 629 unter Pfeilbeschuss die Yumen-Wachtürme passieren konnte und im Winter 644/645 hier nach China zurückkehrte.",
+      "points": [
+        [
+          92.6,
+          40.0
+        ]
+      ]
+    },
+    {
+      "id": "hami",
+      "name": "Hami",
+      "lon": 93.51,
+      "lat": 42.83,
+      "points": [
+        [
+          95.5,
+          42.2
+        ]
+      ],
+      "group": "nordseidenstrasse",
+      "note": "Nach laut Huili vier Nächten und fünf Tagen ohne Wasser in der Moheyan-Wüste erreichte Xuanzang Ende 629 völlig entkräftet ein Kloster in der Oase Hami."
+    },
+    {
+      "id": "gaochang",
+      "name": "Gaochang",
+      "lon": 89.53,
+      "lat": 42.85,
+      "group": "nordseidenstrasse",
+      "note": "König Qu Wentai wollte Xuanzang in Gaochang gewaltsam festhalten, schloss nach dessen dreitägigem Hunger- und Durststreik aber Brüderschaft mit ihm und rüstete ihn mit Novizen, Pferden und Empfehlungsbriefen aus."
+    },
+    {
+      "id": "yanqi",
+      "name": "Yanqi",
+      "lon": 86.48,
+      "lat": 42.08,
+      "group": "nordseidenstrasse",
+      "note": "In der Oasenstadt Yanqi begegnete der mit Gaochang verfeindete König Xuanzangs Geleit misstrauisch und ließ ihn nur nach kurzem Aufenthalt weiterziehen."
+    },
+    {
+      "id": "kucha",
+      "name": "Kucha",
+      "lon": 82.96,
+      "lat": 41.72,
+      "group": "nordseidenstrasse",
+      "note": "Im tocharischen Königreich Kucha wartete Xuanzang rund zwei Monate auf die Schneeschmelze im Tian Shan und stritt mit Mönchen der Sarvastivada-Schule über Lehrfragen."
+    },
+    {
+      "id": "aksu",
+      "name": "Aksu",
+      "lon": 80.26,
+      "lat": 41.17,
+      "group": "nordseidenstrasse",
+      "note": "Von der Oase Aksu brach Xuanzang 630 zum siebentägigen Marsch über den vereisten Pass Ling Shan (meist mit dem Bedel-Pass gleichgesetzt) auf, bei dem laut Huili drei bis vier Zehntel seiner Begleiter und noch mehr Lasttiere umkamen."
+    },
+    {
+      "id": "suyab",
+      "name": "Suyab",
+      "lon": 75.2,
+      "lat": 42.81,
+      "group": "transoxanien",
+      "note": "Im Zeltlager bei Suyab empfing der westtürkische Herrscher Tong Yabghu Qaghan Xuanzang freundlich und gab ihm Schutzbriefe sowie einen sprachkundigen Offizier bis nach Gandhara mit.",
+      "points": [
+        [
+          73.2,
+          42.6
+        ]
+      ]
+    },
+    {
+      "id": "chach",
+      "name": "Chach",
+      "lon": 69.24,
+      "lat": 41.31,
+      "group": "transoxanien",
+      "note": "Über Talas gelangte Xuanzang 630 in die Oase Chach am mittleren Jaxartes, einen Knotenpunkt sogdischer Kaufleute unter türkischer Oberhoheit."
+    },
+    {
+      "id": "samarkand",
+      "name": "Samarkand",
+      "lon": 66.98,
+      "lat": 39.67,
+      "group": "transoxanien",
+      "note": "Im mehrheitlich zoroastrischen Samarkand vertrieben Einwohner Xuanzangs Novizen zunächst mit Feuerbränden aus verwaisten Klöstern, ehe der König die Angreifer bestrafte und Mönchsweihen erlaubte."
+    },
+    {
+      "id": "balkh",
+      "name": "Balch",
+      "lon": 66.9,
+      "lat": 36.76,
+      "group": "transoxanien",
+      "note": "In Balch besuchte Xuanzang das berühmte Kloster Nava Vihara und studierte mit dem Gelehrten Prajnakara buddhistische Abhandlungen, bevor beide in den Hindukusch weiterzogen."
+    },
+    {
+      "id": "bamiyan",
+      "name": "Bamiyan",
+      "lon": 67.83,
+      "lat": 34.83,
+      "group": "transoxanien",
+      "note": "Im Hochtal von Bamiyan beschrieb Xuanzang 630 Dutzende aktive Höhlenklöster sowie die beiden monumentalen, aus der Sandsteinwand gemeißelten Buddha-Statuen."
+    },
+    {
+      "id": "purushapura",
+      "name": "Purushapura",
+      "lon": 71.58,
+      "lat": 34.01,
+      "group": "pandschab",
+      "note": "In Gandharas alter Hauptstadt Purushapura fand Xuanzang viele Klöster nach den Hunnenkriegen zerstört vor und verlor 643 beim nahen Indusübergang von Udabhandapura laut Huili fünfzig Handschriftenbündel im Sturm."
+    },
+    {
+      "id": "pravarapura",
+      "name": "Pravarapura",
+      "lon": 74.8,
+      "lat": 34.09,
+      "group": "pandschab",
+      "note": "In Kaschmirs Residenz Pravarapura studierte Xuanzang von 631 bis 633 Logik und Philosophie bei Meister Sanghayasas, während zwanzig königliche Schreiber Sanskrit-Texte für ihn abschrieben."
+    },
+    {
+      "id": "jalandhar",
+      "name": "Jalandhar",
+      "lon": 75.58,
+      "lat": 31.33,
+      "group": "pandschab",
+      "note": "Nach einem schweren Räuberüberfall bei Sakala studierte Xuanzang 634 vier Monate lang im Kloster Nagaradhana in Jalandhar und zog 641 sowie 643 erneut durch die Stadt."
+    },
+    {
+      "id": "mathura",
+      "name": "Mathura",
+      "lon": 77.67,
+      "lat": 27.5,
+      "group": "pandschab",
+      "note": "In Mathura an der Yamuna besuchte Xuanzang alte Reliquienstupas in einer Stadt, in der zwanzig buddhistische Klöster neben großen hinduistischen Heiligtümern bestanden."
+    },
+    {
+      "id": "matipura",
+      "name": "Matipura",
+      "lon": 78.13,
+      "lat": 29.49,
+      "group": "pandschab",
+      "note": "In Matipura am oberen Ganges vertiefte Xuanzang 635 viereinhalb Monate lang seine Kenntnis der Sarvastivada-Lehre beim neunzigjährigen Gelehrten Mitrasena."
+    },
+    {
+      "id": "kanyakubja",
+      "name": "Kanyakubja",
+      "lon": 79.92,
+      "lat": 27.06,
+      "group": "magadha",
+      "note": "In Kaiser Harshavardhanas Hauptstadt Kanyakubja hielt Xuanzang sich 636 im Bhadra-Kloster auf und stand Anfang 643 im Mittelpunkt einer achtzehntägigen Lehrversammlung."
+    },
+    {
+      "id": "prayaga",
+      "name": "Prayaga",
+      "lon": 81.88,
+      "lat": 25.43,
+      "group": "magadha",
+      "note": "Auf der Flussfahrt nach Prayaga entging Xuanzang 636 laut Huili einer rituellen Opferung durch Flusspiraten und wohnte hier im Frühjahr 643 Harshas großem Almosenfest an der Ganges-Yamuna-Mündung bei."
+    },
+    {
+      "id": "lumbini",
+      "name": "Lumbini",
+      "lon": 83.28,
+      "lat": 27.47,
+      "group": "magadha",
+      "note": "Am Geburtsort des Buddha in Lumbini verzeichnete Xuanzang inmitten weitgehend verlassener Pilgerstädte des Terai die vom Blitz gespaltene Steinsäule Kaiser Ashokas."
+    },
+    {
+      "id": "nalanda",
+      "name": "Nalanda",
+      "lon": 85.44,
+      "lat": 25.14,
+      "group": "magadha",
+      "note": "An der Klosteruniversität Nalanda in Magadha studierte und lehrte Xuanzang in zwei Aufenthalten insgesamt gut zwei Jahre lang Yogacara-Philosophie, Logik und Sanskrit unter Abt Silabhadra."
+    },
+    {
+      "id": "tamralipti",
+      "name": "Tamralipti",
+      "lon": 87.85,
+      "lat": 22.32,
+      "group": "magadha",
+      "note": "Im bengalischen Seehafen Tamralipti wollte Xuanzang 639 ein Schiff nach Sri Lanka besteigen, wählte nach Warnungen vor schweren Stürmen im Golf von Bengalen aber den Landweg nach Süden."
+    },
+    {
+      "id": "pragjyotishapura",
+      "name": "Pragjyotishapura",
+      "lon": 91.74,
+      "lat": 26.18,
+      "points": [
+        [
+          89.35,
+          25.45
+        ]
+      ],
+      "group": "magadha",
+      "note": "Auf dringende Vorladung König Bhaskaravarmans reiste Xuanzang Ende 642 nach Pragjyotishapura in Kamarupa und fuhr anschließend mit dessen Flussflotte zu Kaiser Harsha."
+    },
+    {
+      "id": "sripura",
+      "name": "Sripura",
+      "lon": 82.18,
+      "lat": 21.35,
+      "points": [
+        [
+          84.1,
+          19.1
+        ]
+      ],
+      "group": "dekkan",
+      "note": "Über Odra und das dünn besiedelte Kalinga gelangte Xuanzang 639 nach Sripura in Süd-Kosala, wo rund hundert Mahayana-Klöster die Überlieferung Nagarjunas pflegten."
+    },
+    {
+      "id": "dhanakataka",
+      "name": "Dhanakataka",
+      "lon": 80.36,
+      "lat": 16.57,
+      "group": "dekkan",
+      "note": "In Dhanakataka am Krishna-Fluss verbrachte Xuanzang eine Regenzeit im Austausch mit zwei einheimischen Mönchen, die ihn in die Schriften der Mahasamghika-Schule einführten."
+    },
+    {
+      "id": "kanchipuram",
+      "name": "Kanchipuram",
+      "lon": 79.7,
+      "lat": 12.83,
+      "points": [
+        [
+          78.0,
+          10.8
+        ]
+      ],
+      "group": "dekkan",
+      "note": "In der Pallava-Hauptstadt Kanchipuram, dem südlichsten Punkt seiner Reise, traf Xuanzang 640 dreihundert aus Sri Lanka geflohene Mönche und gab wegen Hungersnot und Wirren auf der Insel die Überfahrt auf."
+    },
+    {
+      "id": "banavasi",
+      "name": "Banavasi",
+      "lon": 75.02,
+      "lat": 14.53,
+      "group": "dekkan",
+      "note": "Beim Zug nordwestwärts über den Dekkan besuchte Xuanzang 640 die Klöster von Konkanapura, dessen Hauptort in der Forschung meist mit Banavasi in Karnataka gleichgesetzt wird."
+    },
+    {
+      "id": "ajanta",
+      "name": "Ajanta",
+      "lon": 75.7,
+      "lat": 20.55,
+      "points": [
+        [
+          73.85,
+          18.52
+        ]
+      ],
+      "group": "dekkan",
+      "note": "Im Reich des Chalukya-Königs Pulakeshin, der Kaiser Harshas Heere abgewehrt hatte, verzeichnete Xuanzang das Felsenhöhlenkloster von Ajanta mit seinen Steinreliefs; ein eigener Besuch dort ist umstritten."
+    },
+    {
+      "id": "valabhi",
+      "name": "Valabhi",
+      "lon": 71.78,
+      "lat": 21.9,
+      "group": "westindien",
+      "note": "In der wohlhabenden Maitraka-Residenz Valabhi nahe der Küste von Saurashtra fand Xuanzang 641 rund hundert Klöster der Sammitiya-Schule unter König Dhruvabhatta vor."
+    },
+    {
+      "id": "ujjayini",
+      "name": "Ujjayini",
+      "lon": 75.78,
+      "lat": 23.18,
+      "group": "westindien",
+      "note": "Auf einem Abstecher ins Innere Malwas besuchte Xuanzang 641 die alte Handels- und Gelehrtenstadt Ujjayini, in der unter einem brahmanischen König nur noch wenige Klöster bestanden."
+    },
+    {
+      "id": "bhinmal",
+      "name": "Bhinmal",
+      "lon": 72.27,
+      "lat": 25.01,
+      "group": "westindien",
+      "note": "Durch Bhinmal, die Hauptstadt des Königreichs Gurjara unter einem jungen buddhistischen Herrscher, zog Xuanzang 641 auf dem Hin- und Rückweg seines Abstechers nach Malwa.",
+      "points": [
+        [
+          73.6,
+          26.6
+        ]
+      ]
+    },
+    {
+      "id": "alor",
+      "name": "Alor",
+      "lon": 68.94,
+      "lat": 27.69,
+      "points": [
+        [
+          68.3,
+          25.4
+        ]
+      ],
+      "group": "westindien",
+      "note": "Im Reich Sindhu um die Hauptstadt Alor am unteren Indus traf Xuanzang 641 zahlreiche Viehzüchter- und Salzsiedergemeinschaften sowie Klöster unter einem buddhistischen König an."
+    },
+    {
+      "id": "multan",
+      "name": "Multan",
+      "lon": 71.47,
+      "lat": 30.2,
+      "group": "westindien",
+      "note": "In Multan beschrieb Xuanzang 641 den reich geschmückten goldenen Sonnentempel mit seinem Pilgerbetrieb, ehe er über den Pandschab nach Nalanda zurückkehrte.",
+      "points": [
+        [
+          70.9,
+          31.6
+        ],
+        [
+          73.4,
+          29.6
+        ]
+      ]
+    },
+    {
+      "id": "khandud",
+      "name": "Khandud",
+      "lon": 72.32,
+      "lat": 36.95,
+      "group": "suedseidenstrasse",
+      "note": "Auf dem Heimweg stieg Xuanzang Anfang 644 über Kunduz und Badakhshan durch das kalte Wakhan-Tal mit seinem Hauptort Khandud zum Hochland des Pamir auf."
+    },
+    {
+      "id": "kashgar",
+      "name": "Kaschgar",
+      "lon": 75.99,
+      "lat": 39.47,
+      "group": "suedseidenstrasse",
+      "note": "Nach der Überquerung des Pamir und dem Verlust seines Packelefanten in einer Gebirgsschlucht erreichte Xuanzang im Frühjahr 644 den großen Karawanenknoten Kaschgar."
+    },
+    {
+      "id": "khotan",
+      "name": "Khotan",
+      "lon": 79.92,
+      "lat": 37.11,
+      "group": "suedseidenstrasse",
+      "note": "Im Jade- und Seidenkönigreich Khotan wartete Xuanzang 644 sieben bis acht Monate lang auf die Begnadigung Kaiser Taizongs und ließ im Indus verlorene Handschriften neu beschaffen."
+    },
+    {
+      "id": "niya",
+      "name": "Niya",
+      "lon": 82.7,
+      "lat": 37.07,
+      "group": "suedseidenstrasse",
+      "note": "An Khotans östlicher Grenzstation Niya betrat Xuanzang im Herbst 644 die Wanderdünen der südlichen Taklamakan, in denen Karawanen sich an gebleichten Tierknochen orientierten."
+    },
+    {
+      "id": "loulan",
+      "name": "Nafupo",
+      "lon": 88.17,
+      "lat": 39.02,
+      "group": "suedseidenstrasse",
+      "note": "Durch die Oase Nafupo im alten Gebiet von Loulan südlich des Lop Nor zog Xuanzang Ende 644 auf der letzten Wüstenetappe zurück zur chinesischen Grenze bei Dunhuang.",
+      "points": [
+        [
+          86.0,
+          38.4
+        ],
+        [
+          90.4,
+          39.4
+        ]
+      ]
+    }
+  ],
+  "borders": [
+    {
+      "a": "changan",
+      "b": "qinzhou",
+      "note": "Route 629: Straße durch das Wei-Tal"
+    },
+    {
+      "a": "qinzhou",
+      "b": "liangzhou",
+      "note": "Route 629: Übergang über den Gelben Fluss bei Lanzhou"
+    },
+    {
+      "a": "liangzhou",
+      "b": "suzhou",
+      "note": "Route 629 und 645: östlicher Hexi-Korridor über Ganzhou"
+    },
+    {
+      "a": "suzhou",
+      "b": "dunhuang",
+      "note": "Route 629 und 645: westlicher Hexi-Korridor über Guazhou"
+    },
+    {
+      "a": "dunhuang",
+      "b": "hami",
+      "note": "Route 629: Yumen-Wachtürme und Moheyan-Wüste"
+    },
+    {
+      "a": "hami",
+      "b": "gaochang",
+      "note": "Route 630: Oasenweg am Südrand des östlichen Tian Shan"
+    },
+    {
+      "a": "gaochang",
+      "b": "yanqi",
+      "note": "Route 630: Passweg vom Turfan-Becken nach Agni"
+    },
+    {
+      "a": "yanqi",
+      "b": "kucha",
+      "note": "Route 630: nördlicher Tarim-Saumpfad"
+    },
+    {
+      "a": "kucha",
+      "b": "aksu",
+      "note": "Route 630: Karawanenstraße nach Baluka"
+    },
+    {
+      "a": "aksu",
+      "b": "suyab",
+      "note": "Route 630: Pass Ling Shan (wohl Bedel-Pass) und Issyk-Kul"
+    },
+    {
+      "a": "suyab",
+      "b": "chach",
+      "note": "Route 630: über Talas an den mittleren Jaxartes"
+    },
+    {
+      "a": "chach",
+      "b": "samarkand",
+      "note": "Route 630: Straße nach Sogdien"
+    },
+    {
+      "a": "samarkand",
+      "b": "balkh",
+      "note": "Route 630: Eisernes Tor und Oxusübergang nach Tocharistan"
+    },
+    {
+      "a": "balkh",
+      "b": "bamiyan",
+      "note": "Route 630: Aufstieg in den zentralen Hindukusch"
+    },
+    {
+      "a": "bamiyan",
+      "b": "purushapura",
+      "note": "Route 630–631: über Kapisa und das Kabul-Tal nach Gandhara"
+    },
+    {
+      "a": "purushapura",
+      "b": "pravarapura",
+      "note": "Route 631: über Taxila durch die Jhelum-Schlucht nach Kaschmir"
+    },
+    {
+      "a": "pravarapura",
+      "b": "jalandhar",
+      "note": "Route 633–634: Abstieg über Sakala in den östlichen Pandschab"
+    },
+    {
+      "a": "jalandhar",
+      "b": "mathura",
+      "note": "Route 634, 641 und 643: Nordindische Heerstraße an die Yamuna"
+    },
+    {
+      "a": "mathura",
+      "b": "matipura",
+      "note": "Route 635: über Sthanesvara an den oberen Ganges"
+    },
+    {
+      "a": "matipura",
+      "b": "kanyakubja",
+      "note": "Route 636: den oberen Ganges hinab über Sankasya"
+    },
+    {
+      "a": "kanyakubja",
+      "b": "prayaga",
+      "note": "Route 636, 641 und 643: Wasser- und Uferweg am mittleren Ganges"
+    },
+    {
+      "a": "prayaga",
+      "b": "lumbini",
+      "note": "Route 636–637: über Sravasti und Kapilavastu in das Terai"
+    },
+    {
+      "a": "lumbini",
+      "b": "nalanda",
+      "note": "Route 637: über Kusinagara und Vaisali nach Magadha"
+    },
+    {
+      "a": "nalanda",
+      "b": "tamralipti",
+      "note": "Route 638–639: durch Bengalen über Pundravardhana und Karnasuvarna zum Meer"
+    },
+    {
+      "a": "tamralipti",
+      "b": "sripura",
+      "note": "Route 639: über Odra und Kalinga nach Süd-Kosala"
+    },
+    {
+      "a": "sripura",
+      "b": "dhanakataka",
+      "note": "Route 639: südwärts über Vengi an den unteren Krishna"
+    },
+    {
+      "a": "dhanakataka",
+      "b": "kanchipuram",
+      "note": "Route 640: entlang der Koromandelküste durch Chola nach Dravida"
+    },
+    {
+      "a": "kanchipuram",
+      "b": "banavasi",
+      "note": "Route 640: nordwestwärts über das Hochland von Karnataka"
+    },
+    {
+      "a": "banavasi",
+      "b": "ajanta",
+      "note": "Route 640: nordwärts durch das Chalukya-Reich von Maharashtra"
+    },
+    {
+      "a": "ajanta",
+      "b": "valabhi",
+      "note": "Route 641: Narmada-Übergang bei Bharukaccha und Küstenweg nach Saurashtra"
+    },
+    {
+      "a": "valabhi",
+      "b": "bhinmal",
+      "note": "Route 641: nordwärts über Anandapura in das Reich Gurjara"
+    },
+    {
+      "a": "bhinmal",
+      "b": "ujjayini",
+      "note": "Route 641: Abstecher nach Avanti/Malwa und Rückweg nach Gurjara"
+    },
+    {
+      "a": "bhinmal",
+      "b": "alor",
+      "note": "Route 641: durch das südliche Randgebiet der Thar an den unteren Indus"
+    },
+    {
+      "a": "alor",
+      "b": "multan",
+      "note": "Route 641: stromaufwärts durch das Industal"
+    },
+    {
+      "a": "multan",
+      "b": "jalandhar",
+      "note": "Route 641: über Parvata quer durch den Pandschab"
+    },
+    {
+      "a": "mathura",
+      "b": "kanyakubja",
+      "note": "Route 641 und 643: Straße durch das Doab zwischen Yamuna und Ganges"
+    },
+    {
+      "a": "prayaga",
+      "b": "nalanda",
+      "note": "Route 641 und 643: den Ganges entlang über Varanasi nach Magadha"
+    },
+    {
+      "a": "nalanda",
+      "b": "pragjyotishapura",
+      "note": "Route 642–643: Land- und Flussweg über Kajangala und den Brahmaputra nach Kamarupa"
+    },
+    {
+      "a": "jalandhar",
+      "b": "purushapura",
+      "note": "Route 643: Rückmarsch durch den Pandschab zum Indusübergang Udabhandapura"
+    },
+    {
+      "a": "purushapura",
+      "b": "khandud",
+      "note": "Route 643–644: über Kapisa, Khawak-Pass, Kunduz und Badakhshan in den Wakhan"
+    },
+    {
+      "a": "khandud",
+      "b": "kashgar",
+      "note": "Route 644: über das Pamir-Hochtal und Tashkurgan an den Westrand des Tarimbeckens"
+    },
+    {
+      "a": "kashgar",
+      "b": "khotan",
+      "note": "Route 644: Südliche Seidenstraße über Yarkand"
+    },
+    {
+      "a": "khotan",
+      "b": "niya",
+      "note": "Route 644: Oasenstraße am Nordfuß des Kunlun"
+    },
+    {
+      "a": "niya",
+      "b": "loulan",
+      "note": "Route 644: südlicher Wüstensaum über Qiemo nach Nafupo"
+    },
+    {
+      "a": "loulan",
+      "b": "dunhuang",
+      "note": "Route 644–645: Karawanenweg vom Lop-Gebiet zum Jadetor"
+    },
+    {
+      "a": "liangzhou",
+      "b": "changan",
+      "note": "Route 645: nördliche kaiserliche Poststraße über Yuanzhou und Jingzhou"
+    },
+    {
+      "a": "suzhou",
+      "b": "hami",
+      "note": "Steppen- und Karawanenweg durch den Beishan (Mazong Shan)"
+    },
+    {
+      "a": "gaochang",
+      "b": "loulan",
+      "note": "Wüstenweg durch den Kuruktagh zum Lop Nor"
+    },
+    {
+      "a": "yanqi",
+      "b": "loulan",
+      "note": "Karawanenkorridor entlang des Konqi-Flusses zum Lop-Gebiet"
+    },
+    {
+      "a": "aksu",
+      "b": "khotan",
+      "note": "Querverbindung durch die Taklamakan entlang des Khotan-Flusses"
+    },
+    {
+      "a": "aksu",
+      "b": "kashgar",
+      "note": "Hauptzweig der Nördlichen Seidenstraße am Fuß des Tian Shan"
+    },
+    {
+      "a": "suyab",
+      "b": "kashgar",
+      "note": "Torugart-Pass über den westlichen Tian Shan"
+    },
+    {
+      "a": "chach",
+      "b": "kashgar",
+      "note": "Karawanenstraße durch das Fergana-Tal und über den Irkeschtam-Pass"
+    },
+    {
+      "a": "balkh",
+      "b": "khandud",
+      "note": "Oxus-Straße durch Tocharistan und Badakhshan"
+    },
+    {
+      "a": "bamiyan",
+      "b": "multan",
+      "note": "Gebirgsweg über Ghazni und den Gomal-Pass ins mittlere Industal"
+    },
+    {
+      "a": "purushapura",
+      "b": "multan",
+      "note": "Fluss- und Uferstraße entlang des mittleren Indus"
+    },
+    {
+      "a": "pravarapura",
+      "b": "khandud",
+      "note": "Hochgebirgspfad über Gilgit und die Hängenden Pässe"
+    },
+    {
+      "a": "jalandhar",
+      "b": "matipura",
+      "note": "Weg am Fuß des Vorhimalaya über Srughna und Haridwar"
+    },
+    {
+      "a": "matipura",
+      "b": "lumbini",
+      "note": "Pilgerweg durch das Terai über Sravasti"
+    },
+    {
+      "a": "kanyakubja",
+      "b": "lumbini",
+      "note": "Nordöstliche Ebenenstraße über Ayodhya und Sravasti"
+    },
+    {
+      "a": "tamralipti",
+      "b": "pragjyotishapura",
+      "note": "Wasser- und Küstenweg durch das östliche Bengalen (Samatata) zum Brahmaputra"
+    },
+    {
+      "a": "prayaga",
+      "b": "ujjayini",
+      "note": "Dakshinapatha-Handelsstraße über Kausambi und Vidisha"
+    },
+    {
+      "a": "prayaga",
+      "b": "sripura",
+      "note": "Inlandsweg über das obere Son- und Mahanadi-Becken"
+    },
+    {
+      "a": "mathura",
+      "b": "ujjayini",
+      "note": "Handelsstraße durch das Chambal-Tal nach Malwa"
+    },
+    {
+      "a": "sripura",
+      "b": "ajanta",
+      "note": "Ost-West-Verbindung über Vidarbha durch den nördlichen Dekkan"
+    },
+    {
+      "a": "dhanakataka",
+      "b": "banavasi",
+      "note": "Dekkan-Straße entlang von Krishna und Tungabhadra"
+    },
+    {
+      "a": "ajanta",
+      "b": "ujjayini",
+      "note": "Narmada-Furt bei Maheshwar auf der Straße von Malwa in den Dekkan"
+    },
+    {
+      "a": "valabhi",
+      "b": "ujjayini",
+      "note": "Handelsweg von Gujarat über den Mahi-Fluss nach Malwa"
+    },
+    {
+      "a": "tamralipti",
+      "b": "dhanakataka",
+      "sea": true,
+      "note": "Küstenschifffahrt im Golf von Bengalen von Tamralipti zur Krishna-Mündung"
+    },
+    {
+      "a": "valabhi",
+      "b": "banavasi",
+      "sea": true,
+      "note": "Küstenschifffahrt im Arabischen Meer von Saurashtra entlang der Konkan-Küste"
+    },
+    {
+      "a": "kucha",
+      "b": "niya",
+      "blocked": true,
+      "note": "Taklamakan-Wüste"
+    },
+    {
+      "a": "bhinmal",
+      "b": "multan",
+      "blocked": true,
+      "note": "Wüste Thar"
+    }
+  ],
+  "features": [
+    {
+      "type": "city",
+      "name": "Chang'an",
+      "lon": 108.94,
+      "lat": 34.26
+    },
+    {
+      "type": "city",
+      "name": "Liangzhou",
+      "lon": 102.64,
+      "lat": 37.93
+    },
+    {
+      "type": "fort",
+      "name": "Dunhuang",
+      "lon": 94.66,
+      "lat": 40.14
+    },
+    {
+      "type": "city",
+      "name": "Gaochang",
+      "lon": 89.53,
+      "lat": 42.85
+    },
+    {
+      "type": "city",
+      "name": "Kucha",
+      "lon": 82.96,
+      "lat": 41.72
+    },
+    {
+      "type": "city",
+      "name": "Suyab",
+      "lon": 75.2,
+      "lat": 42.81
+    },
+    {
+      "type": "city",
+      "name": "Samarkand",
+      "lon": 66.98,
+      "lat": 39.67
+    },
+    {
+      "type": "city",
+      "name": "Balch",
+      "lon": 66.9,
+      "lat": 36.76
+    },
+    {
+      "type": "city",
+      "name": "Bamiyan",
+      "lon": 67.83,
+      "lat": 34.83
+    },
+    {
+      "type": "city",
+      "name": "Purushapura",
+      "lon": 71.58,
+      "lat": 34.01
+    },
+    {
+      "type": "city",
+      "name": "Pravarapura",
+      "lon": 74.8,
+      "lat": 34.09
+    },
+    {
+      "type": "city",
+      "name": "Kanyakubja",
+      "lon": 79.92,
+      "lat": 27.06
+    },
+    {
+      "type": "city",
+      "name": "Prayaga",
+      "lon": 81.88,
+      "lat": 25.43
+    },
+    {
+      "type": "city",
+      "name": "Nalanda",
+      "lon": 85.44,
+      "lat": 25.14
+    },
+    {
+      "type": "city",
+      "name": "Tamralipti",
+      "lon": 87.85,
+      "lat": 22.32
+    },
+    {
+      "type": "city",
+      "name": "Kanchipuram",
+      "lon": 79.7,
+      "lat": 12.83
+    },
+    {
+      "type": "city",
+      "name": "Ajanta",
+      "lon": 75.7,
+      "lat": 20.55
+    },
+    {
+      "type": "city",
+      "name": "Valabhi",
+      "lon": 71.78,
+      "lat": 21.9
+    },
+    {
+      "type": "city",
+      "name": "Multan",
+      "lon": 71.47,
+      "lat": 30.2
+    },
+    {
+      "type": "city",
+      "name": "Kaschgar",
+      "lon": 75.99,
+      "lat": 39.47
+    },
+    {
+      "type": "city",
+      "name": "Khotan",
+      "lon": 79.92,
+      "lat": 37.11
+    },
+    {
+      "type": "river",
+      "name": "Gelber Fluss (Huang He)",
+      "points": [
+        [
+          102.5,
+          35.8
+        ],
+        [
+          103.8,
+          36.1
+        ],
+        [
+          105.2,
+          37.5
+        ],
+        [
+          106.8,
+          39.5
+        ],
+        [
+          108.8,
+          40.2
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Wei He",
+      "points": [
+        [
+          104.8,
+          34.9
+        ],
+        [
+          105.7,
+          34.6
+        ],
+        [
+          107.4,
+          34.4
+        ],
+        [
+          108.9,
+          34.3
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Tarim",
+      "points": [
+        [
+          79.9,
+          37.2
+        ],
+        [
+          80.4,
+          40.5
+        ],
+        [
+          82.8,
+          40.9
+        ],
+        [
+          85.5,
+          41.1
+        ],
+        [
+          87.8,
+          40.5
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Oxus (Amu Darya)",
+      "points": [
+        [
+          72.5,
+          37.0
+        ],
+        [
+          70.5,
+          37.2
+        ],
+        [
+          68.8,
+          37.1
+        ],
+        [
+          67.0,
+          37.3
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Jaxartes (Syr Darya)",
+      "points": [
+        [
+          72.0,
+          40.8
+        ],
+        [
+          69.6,
+          40.8
+        ],
+        [
+          68.4,
+          41.8
+        ],
+        [
+          67.5,
+          42.6
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Indus",
+      "points": [
+        [
+          75.2,
+          34.7
+        ],
+        [
+          72.8,
+          34.3
+        ],
+        [
+          71.5,
+          33.0
+        ],
+        [
+          70.8,
+          30.2
+        ],
+        [
+          69.0,
+          27.7
+        ],
+        [
+          68.0,
+          25.0
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Ganges",
+      "points": [
+        [
+          78.2,
+          29.9
+        ],
+        [
+          79.9,
+          27.1
+        ],
+        [
+          81.9,
+          25.4
+        ],
+        [
+          83.3,
+          25.3
+        ],
+        [
+          85.2,
+          25.6
+        ],
+        [
+          87.8,
+          24.8
+        ],
+        [
+          89.8,
+          23.8
+        ],
+        [
+          90.5,
+          22.7
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Yamuna",
+      "points": [
+        [
+          77.2,
+          30.0
+        ],
+        [
+          77.2,
+          28.6
+        ],
+        [
+          77.7,
+          27.5
+        ],
+        [
+          79.5,
+          26.4
+        ],
+        [
+          81.9,
+          25.4
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Brahmaputra",
+      "points": [
+        [
+          93.0,
+          26.8
+        ],
+        [
+          91.7,
+          26.2
+        ],
+        [
+          89.8,
+          25.2
+        ],
+        [
+          89.8,
+          23.8
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Narmada",
+      "points": [
+        [
+          80.0,
+          23.1
+        ],
+        [
+          77.5,
+          22.7
+        ],
+        [
+          75.5,
+          22.2
+        ],
+        [
+          73.0,
+          21.7
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Krishna",
+      "points": [
+        [
+          74.2,
+          17.5
+        ],
+        [
+          76.5,
+          16.4
+        ],
+        [
+          78.8,
+          16.1
+        ],
+        [
+          80.4,
+          16.6
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Himalaya",
+      "points": [
+        [
+          75.5,
+          33.6
+        ],
+        [
+          78.0,
+          31.6
+        ],
+        [
+          80.5,
+          30.0
+        ],
+        [
+          84.0,
+          28.4
+        ],
+        [
+          88.0,
+          27.7
+        ],
+        [
+          92.5,
+          27.8
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Kunlun und Altun Shan",
+      "points": [
+        [
+          77.2,
+          36.2
+        ],
+        [
+          80.5,
+          35.9
+        ],
+        [
+          84.5,
+          36.1
+        ],
+        [
+          88.5,
+          37.2
+        ],
+        [
+          92.5,
+          38.4
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Qilian Shan",
+      "points": [
+        [
+          95.0,
+          38.8
+        ],
+        [
+          98.0,
+          38.2
+        ],
+        [
+          101.0,
+          37.0
+        ],
+        [
+          103.0,
+          36.2
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Tian Shan",
+      "points": [
+        [
+          75.4,
+          41.3
+        ],
+        [
+          78.0,
+          41.8
+        ],
+        [
+          81.5,
+          42.3
+        ],
+        [
+          85.5,
+          42.9
+        ],
+        [
+          89.5,
+          43.4
+        ],
+        [
+          93.2,
+          43.3
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Pamir und Karakorum",
+      "points": [
+        [
+          73.6,
+          38.8
+        ],
+        [
+          74.4,
+          37.5
+        ],
+        [
+          75.5,
+          36.2
+        ],
+        [
+          77.0,
+          35.4
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Hindukusch",
+      "points": [
+        [
+          67.3,
+          35.5
+        ],
+        [
+          69.2,
+          35.6
+        ],
+        [
+          71.2,
+          35.8
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Westghats",
+      "points": [
+        [
+          73.6,
+          20.2
+        ],
+        [
+          73.9,
+          18.0
+        ],
+        [
+          74.6,
+          15.6
+        ],
+        [
+          76.2,
+          12.6
+        ]
+      ]
+    }
+  ]
+}

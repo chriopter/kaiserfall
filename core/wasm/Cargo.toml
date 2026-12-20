@@ -1,0 +1,21 @@
+[package]
+name = "bollwerk-wasm"
+version = "0.1.0"
+edition = "2021"
+description = "The rules core for the browser: a plain C interface over the action interface, built for wasm32-unknown-unknown"
+
+[lib]
+path = "src/lib.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+bollwerk-core = { path = ".." }
+
+[profile.release]
+opt-level = "s"
+codegen-units = 1
+lto = true
+panic = "abort"
+strip = true
+
+[workspace]

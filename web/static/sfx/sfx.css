@@ -1,0 +1,29 @@
+/* The sound control: only what it needs to work (where the panel sits, the rows). The look is the HUD's:
+   the button is a plain <button>, the panel takes the stone panel's colours when the page defines them. */
+#bar > #snd { order: 4; }
+#snd { display: inline-flex; align-items: center; gap: 5px; padding: 5px 9px; }
+#snd svg { flex: none; }
+#snd[data-state="blocked"] svg, #snd[data-state="suspended"] svg { animation: snd-wait 1.6s ease-in-out 6; }
+#snd[data-state="muted"], #snd[data-state="off"] { color: #b3a685; }
+@keyframes snd-wait { 50% { opacity: .45; } }
+@media (prefers-reduced-motion: reduce) { #snd svg { animation: none !important; } }
+
+#sndpanel { position: fixed; z-index: 9; width: 250px; max-width: calc(100vw - 12px); box-sizing: border-box; padding: 9px 11px 10px;
+  color: var(--text, #efe4c4); font: 12px/1.35 var(--sans, Tahoma, Verdana, sans-serif);
+  background: linear-gradient(rgba(255, 236, 190, .10), rgba(0, 0, 0, .30)), var(--stone, linear-gradient(#5d574c, #4a453c)) #554f45;
+  border: 3px solid; border-color: #f2dc98 #8a6a22 #6b4f14 #d6b65e; box-shadow: 0 0 0 1px #0e0b07, 0 4px 18px rgba(0, 0, 0, .55); }
+#sndpanel h2 { margin: 0 0 4px; }
+#sndpanel p { margin: 0 0 6px; color: var(--dim, #b3a685); min-height: 2.7em; }
+#sndpanel .snd-row { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; align-items: center; gap: 6px; margin: 3px 0; }
+#sndpanel .snd-row input[type=range] { width: 100%; min-width: 0; margin: 0; accent-color: #e3c067; }
+#sndpanel .snd-sub { display: flex; align-items: center; gap: 6px; margin: 0 0 4px 80px; color: var(--dim, #b3a685); }
+#sndpanel .snd-sub output { color: var(--gold, #e3c067); }
+#sndpanel label { display: inline-flex; align-items: center; gap: 4px; cursor: pointer; }
+#sndpanel kbd { font: 700 10px/1 var(--sans, sans-serif); padding: 2px 4px; border: 1px solid #9c8858; border-radius: 2px; background: rgba(9, 11, 13, .6); }
+#sndpanel meter { width: 100%; height: 9px; }
+#sndpanel .snd-foot { display: flex; justify-content: space-between; gap: 8px; margin-top: 6px; color: var(--dim, #b3a685); }
+#sndpanel a { color: var(--gold, #e3c067); }
+@media (max-width: 720px) {
+  #snd { padding: 4px 6px; }
+  #snd span { display: none; }
+}

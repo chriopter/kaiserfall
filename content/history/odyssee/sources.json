@@ -1,0 +1,987 @@
+{
+  "claims": [
+    {
+      "id": "odyssee-legend-not-history",
+      "claim": "Homer's Odyssey is a Greek epic legend composed around the end of the eighth or early seventh century BCE, not a historical travel log; Eratosthenes dismissed Homeric route-mapping as poetic fiction, though Pliny notes Eratosthenes himself called Meninx 'Lotophagitis'.",
+      "used_in": "content/history/odyssee/spec.json (war, design_notes); content/history/odyssee/dossier.md (Einleitung, Sage und Überlieferung); web/static/story/odyssee/film.json (scenes[0], scenes[2]); web/static/story/odyssee/story.json (briefing, closing, facts[0]); web/static/story/quellen.md (odyssee)",
+      "sources": [
+        {
+          "title": "Strabo, Geography, Book 1, Chapter 2 (esp. 1.2.15–17)",
+          "publisher": "LacusCurtius, University of Chicago (Loeb Classical Library translation by H. L. Jones)",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/1B*.html",
+          "says": "Records Eratosthenes' critique that Homer aimed at entertainment rather than geographical instruction and joked that one would find Odysseus' stops only after finding the cobbler who sewed Aeolus' bag of winds."
+        },
+        {
+          "title": "Pliny the Elder, Natural History, Book 5 (5.41)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Plin.+Nat.+5.41",
+          "says": "Notes that Eratosthenes himself called the island of Meninx 'Lotophagitis'."
+        },
+        {
+          "title": "Odyssey (epic by Homer)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Odyssey-epic-by-Homer",
+          "says": "Summarizes the Odyssey as an archaic Greek epic poem on the legendary homecoming of Odysseus, rooted in oral tradition."
+        },
+        {
+          "title": "Odyssey",
+          "publisher": "Livius.org",
+          "kind": "encyclopedia",
+          "url": "https://www.livius.org/articles/myth/odyssey/",
+          "says": "Presents the Odyssey as an archaic Greek epic on Odysseus' legendary ten-year homecoming."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Four independent sources confirm the legendary nature of the epic and Eratosthenes' ambivalent geographical skepticism."
+    },
+    {
+      "id": "troja-departure-twelve-ships",
+      "claim": "In the Odyssey, Odysseus departs from Troy (Ilion, archaeologically identified with Hisarlık in northwestern Anatolia) with twelve ships, and after a dispute among the Achaeans at nearby Tenedos sets out on his homeward voyage.",
+      "used_in": "content/history/odyssee/spec.json (regions.troja); content/history/odyssee/journey.json (stations[0]); content/history/odyssee/dossier.md (Stationen der Reise); web/static/story/odyssee/film.json (scenes[0]); web/static/story/quellen.md (odyssee, Szene 1)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 9 (9.39, 9.159) and Book 3 (3.151–164)",
+          "publisher": "Perseus Digital Library, Tufts University (ed. A. T. Murray, Harvard University Press)",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+9.39",
+          "says": "Odysseus begins his account with the wind bearing his fleet of twelve ships (9.159) away from Ilion, while Nestor in Book 3 recounts the Achaean sacrifice and split at Tenedos off Troy."
+        },
+        {
+          "title": "Archaeological Site of Troy",
+          "publisher": "UNESCO World Heritage Centre",
+          "kind": "archive",
+          "url": "https://whc.unesco.org/en/list/849/",
+          "says": "Documents the archaeological site of Troy at Hisarlık near the Dardanelles in northwestern Anatolia."
+        },
+        {
+          "title": "Troia/Ilion (Pleiades Place 550595)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/550595",
+          "says": "Provides scholarly coordinates and ancient attestations for Ilion/Troia at Hisarlık."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Narrative plot details rest solely on Homer; UNESCO and Pleiades independently attest the archaeological site of Hisarlık/Troy."
+    },
+    {
+      "id": "ismaros-cicones-raid",
+      "claim": "Odysseus' first stop after Troy is Ismaros, city of the Thracian Cicones (Trojan allies in Iliad 2.846) near historical Maroneia, where his crew sacks the town, kills the men, enslaves the women, spares the priest Maron, and loses six men per ship in a Ciconian counterattack.",
+      "used_in": "content/history/odyssee/spec.json (regions.ismaros); content/history/odyssee/journey.json (stations[1]); content/history/odyssee/dossier.md (Stationen der Reise, Gewalt und Sklaverei); web/static/story/odyssee/film.json (scenes[0]); web/static/story/quellen.md (odyssee, Szene 1)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 9 (9.39–61, 9.196–201), Book 8 (8.521–531), and Iliad Book 2 (2.846)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+9.39",
+          "says": "Describes the sack of Ismaros, the killing of the townsmen, the division of captive women and plunder, the sparing of Apollo's priest Maron, and the counterattack killing six warriors from each ship; Odyssey 8.521–531 compares Odysseus' weeping to a captive woman driven into slavery with spear-shafts."
+        },
+        {
+          "title": "Herodotus, The Histories, Book 7, Chapter 109",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=7:chapter=109",
+          "says": "Places the Greek city of Maroneia and the Ismaric lake on the Thracian coast along Xerxes' march."
+        },
+        {
+          "title": "Ismaros (Pleiades Place 507409)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/507409",
+          "says": "Locates ancient Ismaros in coastal Thrace adjacent to Maroneia."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Raid plot details rest solely on Homer; Herodotus and Pleiades independently confirm the coastal Thracian geography around Maroneia and Lake Ismaris."
+    },
+    {
+      "id": "lemnos-aegean-passage",
+      "claim": "Lemnos is an island in the northern Aegean attested in Odyssey Book 8 (8.283–301) as the land of Hephaestus and the Sintians, but Homer does not name Lemnos in Odysseus' Book 9 storm account (9.67–81); placing Station 3 on Lemnos is a map conjecture.",
+      "used_in": "content/history/odyssee/spec.json (regions.lemnos, design_notes); content/history/odyssee/journey.json (stations[2]); content/history/odyssee/dossier.md (Stationen der Reise); web/static/story/odyssee/film.json (scenes[0]); web/static/story/quellen.md (odyssee, Szene 1)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 8 (8.283–301) and Book 9 (9.67–81)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+9.67",
+          "says": "Names Lemnos and its Sintian inhabitants in Demodocus' song in Book 8, while Book 9 narrates a north wind driving Odysseus' ships southward from Thrace without naming any intermediate island."
+        },
+        {
+          "title": "Lemnos (Pleiades Place 550693)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/550693",
+          "says": "Maps the northern Aegean island of Lemnos between Thrace and the central Aegean."
+        }
+      ],
+      "status": "disputed",
+      "note": "Corrected from 'likely' to 'disputed' (map conjecture): Homer mentions Lemnos in Book 8, not on Odysseus' Book 9 storm route."
+    },
+    {
+      "id": "lesbos-chios-aegean-return",
+      "claim": "In the Odyssey, Lesbos and Chios are explicitly attested Aegean islands on the return route of Achaean leaders from Troy, where ships met at Lesbos and debated sailing past Chios and windy Mimas, and where Odysseus had earlier wrestled Philomeleides.",
+      "used_in": "content/history/odyssee/spec.json (regions.lesbos, regions.chios); content/history/odyssee/dossier.md (Weitere bezeugte Orte); web/static/story/odyssee/film.json (scenes[0]); web/static/story/quellen.md (odyssee, Szene 1)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 3 (3.169–175) and Book 4 (4.342–344)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+3.169",
+          "says": "Nestor recounts the fleet meeting at Lesbos and choosing a course past Chios and Mimas toward Euboea, while Menelaus recalls Odysseus throwing Philomeleides in a wrestling match on Lesbos."
+        },
+        {
+          "title": "Lesbos (Pleiades Place 550696) and Chios (Pleiades Place 550497)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/550696",
+          "says": "Documents the eastern Aegean island of Lesbos and neighboring Chios (Pleiades 550497)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Plot details rest solely on Homer; Pleiades independently confirms the geographical islands."
+    },
+    {
+      "id": "delos-odysseus-palm",
+      "claim": "Odysseus states in Book 6 of the Odyssey that he once visited the sanctuary island of Delos with a large host and saw a young palm tree growing beside the altar of Apollo.",
+      "used_in": "content/history/odyssee/spec.json (regions.delos); content/history/odyssee/dossier.md (Weitere bezeugte Orte); web/static/story/odyssee/film.json (scenes[7]); web/static/story/quellen.md (odyssee, Szene 8)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 6 (6.162–165)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+6.162",
+          "says": "Addressing Nausicaa, Odysseus compares her stature to a young palm sapling he once marveled at beside Apollo's altar on Delos."
+        },
+        {
+          "title": "Delos",
+          "publisher": "UNESCO World Heritage Centre",
+          "kind": "archive",
+          "url": "https://whc.unesco.org/en/list/530/",
+          "says": "Describes the Cycladic island of Delos and its pan-Hellenic sanctuary of Apollo in the central Aegean."
+        },
+        {
+          "title": "Delos (Pleiades Place 599588)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/599588",
+          "says": "Locates the island and Apollo sanctuary of Delos in the Cyclades."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Narrative reference rests solely on Homer; UNESCO and Pleiades independently attest the sanctuary island of Delos."
+    },
+    {
+      "id": "sunion-aegean-rest-before-malea",
+      "claim": "Cape Sunion in Attica is named in Odyssey Book 3 (3.278) during Menelaus' return, whereas in Book 9 (9.67–78) Odysseus' storm-driven crews immediately row ashore, lie there for two nights and two days, and set sail on the third day toward Malea from an unnamed coast; placing Station 4 at Sunion is a map conjecture.",
+      "used_in": "content/history/odyssee/spec.json (regions.sunion, design_notes); content/history/odyssee/journey.json (stations[3]); content/history/odyssee/dossier.md (Stationen der Reise); web/static/story/odyssee/film.json (scenes[1]); web/static/story/quellen.md (odyssee, Szene 2)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 3 (3.177–178, 3.278) and Book 9 (9.67–78)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+9.67",
+          "says": "Book 3 names Geraistos and sacred Sunion on the return route of Menelaus/Achaeans; Book 9.72–78 states that in the north gale they rowed hurriedly ashore, lay there two nights and two days, and hoisted sail on the third day without naming the coast."
+        },
+        {
+          "title": "Sunium (Pleiades Place 580107)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/580107",
+          "says": "Identifies Cape Sounion at the southern tip of Attica controlling the western Aegean approach toward the Myrtoan Sea."
+        }
+      ],
+      "status": "disputed",
+      "note": "Corrected day count (F1: two days ashore, sailing on the third day, not 'after two storm days resting until day five') and explicitly marked as a map conjecture."
+    },
+    {
+      "id": "malea-cythera-nine-day-storm",
+      "claim": "When Odysseus tries to round Cape Malea at the southeastern tip of the Peloponnese, currents, waves, and the North Wind drive his fleet past Cythera and out onto the open sea for nine days.",
+      "used_in": "content/history/odyssee/spec.json (regions.malea); content/history/odyssee/journey.json (stations[4]); content/history/odyssee/dossier.md (Stationen der Reise); web/static/story/odyssee/film.json (scenes[1]); web/static/story/quellen.md (odyssee, Szene 2)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 9 (9.80–83)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+9.80",
+          "says": "Explicitly states that while rounding Malea, the current, swell, and Boreas drove Odysseus off course past Cythera for nine days over the sea."
+        },
+        {
+          "title": "Malea (Pleiades Place 570455)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/570455",
+          "says": "Locates Cape Malea at the southeastern promontory of Laconia adjacent to the island of Cythera."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Storm drift episode rests solely on Homer; Pleiades independently confirms Cape Malea and Cythera."
+    },
+    {
+      "id": "crete-kydonia-knossos-amnisos",
+      "claim": "In the Odyssey, storm winds off Cape Malea drive Menelaus' ships to Cydonian Crete (3.287–296), and in a deceptive tale to Penelope (19.172–189) disguised Odysseus claims he was blown past Malea into Amnisos, harbor of Knossos with the cave of Eileithyia, on his outward voyage to Troy.",
+      "used_in": "content/history/odyssee/spec.json (regions.kydonia, regions.knossos); content/history/odyssee/dossier.md (Weitere bezeugte Orte); web/static/story/odyssee/film.json (scenes[1]); web/static/story/quellen.md (odyssee, Szene 2)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 3 (3.287–296) and Book 19 (19.172–189)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+19.185",
+          "says": "Describes gales off Malea driving ships to Cydonian Crete in Book 3, and in Book 19 has disguised Odysseus tell a Cretan tale of being blown past Malea into the difficult harbor of Amnisos on the way to Troy."
+        },
+        {
+          "title": "Knossos (Pleiades Place 589872) and Cydonia (Pleiades Place 589886)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/589872",
+          "says": "Provides scholarly coordinates and attestations for Knossos and Cydonia in Crete."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Clarified (Z6) that Knossos/Amnisos appears in Odysseus' Cretan lying tale about the voyage to Troy; narrative details rest solely on Homer while Pleiades confirms the Cretan sites."
+    },
+    {
+      "id": "meninx-lotophagi-polybius-strabo",
+      "claim": "On the tenth day after Malea, Odysseus lands among the Lotus-Eaters, where three scouts eat the sweet lotus and forget home; Polybius and Strabo identified this land with the island of Meninx (modern Djerba) in the Lesser Syrtis, where an altar of Odysseus was shown.",
+      "used_in": "content/history/odyssee/spec.json (regions.meninx); content/history/odyssee/journey.json (stations[5]); content/history/odyssee/dossier.md (Stationen der Reise, Antike Lokalisierungen); web/static/story/odyssee/film.json (scenes[1]); web/static/story/odyssee/story.json (facts[4]); web/static/story/quellen.md (odyssee, Szene 2)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 9 (9.82–104)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+9.80",
+          "says": "Narrates the arrival on the tenth day, sending two picked men and a herald, their loss of desire to return after tasting the lotus, and Odysseus forcing them weeping back under the ship benches."
+        },
+        {
+          "title": "Strabo, Geography, Book 17, Chapter 3 (17.3.17) and Book 1, Chapter 2 (1.2.17)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17C*.html",
+          "says": "Following Polybius, identifies the island of Meninx at the Lesser Syrtis as the country of the Homeric Lotophagi, noting abundant lotus fruit and an altar of Odysseus."
+        },
+        {
+          "title": "Meninx (Pleiades Place 344440)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/344440",
+          "says": "Maps ancient Meninx (modern Djerba) off the southern Tunisian coast."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Homer's episode is kept distinct from Polybius' and Strabo's Hellenistic-Roman localization on Meninx."
+    },
+    {
+      "id": "libya-kinyps-euesperides-cyrene",
+      "claim": "Ancient authors disagreed on the North African Lotophagi coast: proceeding east to west, Herodotus placed the Lotophagi on a headland in front of the Gindanes (west of the river Cinyps), Pliny placed a Lotophagi coast at the bottom of the Greater Syrtis up to the Altars of the Philaeni (not at Euesperides), and Homer names sheep-rich Libya (4.85, 14.295) but not Cyrene (founded c. 631 BCE).",
+      "used_in": "content/history/odyssee/spec.json (regions.kinyps, regions.euesperides, regions.kyrene); content/history/odyssee/dossier.md (Weitere bezeugte Orte, Antike Lokalisierungen); web/static/story/odyssee/film.json (scenes[1], scenes[7]); web/static/story/quellen.md (odyssee, Szenen 2 und 8)",
+      "sources": [
+        {
+          "title": "Herodotus, The Histories, Book 4, Chapters 175–178",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4:chapter=177",
+          "says": "Describes the Macae by the river Cinyps (4.175), westward the Gindanes (4.176), the Lotophagi on a headland jutting into the sea in front of the Gindanes (4.177), and westward the Machlyes to Lake Tritonis (4.178)."
+        },
+        {
+          "title": "Pliny the Elder, Natural History, Book 5 (5.28)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Plin.+Nat.+5.28",
+          "says": "Places the coast of the Lotophagi (Machroae) at the bottom of the Greater Syrtis extending as far as the Altars of the Philaeni, without assigning Lotophagi to Euesperides."
+        },
+        {
+          "title": "Cyrene (ancient city, Libya) & Archaeological Site of Cyrene",
+          "publisher": "Encyclopædia Britannica / UNESCO World Heritage Centre",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Cyrene-ancient-city-Libya",
+          "says": "Documents Cyrene as a Greek colony founded around 631 BCE by settlers from Thera (post-dating Homer)."
+        },
+        {
+          "title": "Cinyps (Pleiades Place 344413) and Euesperides (Pleiades Place 373786)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/344413",
+          "says": "Maps ancient Cinyps in Tripolitania and Euesperides on the eastern Greater Syrtis."
+        }
+      ],
+      "status": "disputed",
+      "note": "Corrected (F4, F6, Z8): Herodotus places the Lotophagi west of Cinyps/Gindanes; Pliny places them at the bottom of the Greater Syrtis (not Euesperides); Cyrene was founded c. 631 BCE and is absent from Homer."
+    },
+    {
+      "id": "sicania-eryx-western-sicily",
+      "claim": "Homer names Sicania and the Sicilians (Sikeloi) in the Odyssey, and Thucydides places the Sicanians alongside post-Trojan-War settlers from Troy around Eryx in western Sicily.",
+      "used_in": "content/history/odyssee/spec.json (regions.eryx); content/history/odyssee/dossier.md (Weitere bezeugte Orte, Gewalt und Sklaverei); web/static/story/odyssee/film.json (scenes[7]); web/static/story/quellen.md (odyssee, Szene 8)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 24 (24.307) and Book 20 (20.383)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+24.304",
+          "says": "In Book 20 the suitors threaten to sell Odysseus' guests into slavery among the Sikeloi, and in Book 24 Odysseus tells Laertes he was driven wandering from Sicania."
+        },
+        {
+          "title": "Thucydides, The Peloponnesian War, Book 6, Chapter 2 (6.2.2–3)",
+          "publisher": "Perseus Digital Library, Tufts University (trans. R. Crawley)",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=6:chapter=2",
+          "says": "States that Sicily was called Sicania after the Sicanians in its western part and that Trojans escaping the capture of Troy settled at Eryx and Egesta."
+        },
+        {
+          "title": "Eryx (Pleiades Place 462201)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/462201",
+          "says": "Locates ancient Eryx in northwestern Sicily."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Three independent sources: Homer, Thucydides (corrected Perseus ID 1999.01.0200), and Pleiades."
+    },
+    {
+      "id": "aetna-cyclopes-polyphemus",
+      "claim": "In Book 9 of the Odyssey, Polyphemus devours six of Odysseus' companions before Odysseus blinds him and incurs Poseidon's wrath; Thucydides places the Cyclopes generally in part of Sicily, while Euripides and Strabo localize them around Mount Etna (with Strabo interpreting them as inhospitable peoples).",
+      "used_in": "content/history/odyssee/spec.json (regions.aetna); content/history/odyssee/journey.json (stations[6]); content/history/odyssee/dossier.md (Stationen der Reise, Antike Lokalisierungen); web/static/story/odyssee/film.json (scenes[2]); web/static/story/quellen.md (odyssee, Szene 3)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 9 (9.105–566)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+9.193",
+          "says": "Tells how Odysseus lands on an unnamed goat island, enters Polyphemus' cave with twelve men, loses six men in three meals, intoxicates and blinds the Cyclops, escapes under the rams, and draws Poseidon's curse."
+        },
+        {
+          "title": "Thucydides, The Peloponnesian War, Book 6, Chapter 2 (6.2.1)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=6:chapter=2",
+          "says": "Reports that the Cyclopes and Laestrygonians were said to be the earliest inhabitants of a part of Sicily, leaving details to the poets without naming Mount Etna."
+        },
+        {
+          "title": "Euripides, Cyclops (lines 18–26)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0109",
+          "says": "Explicitly sets Polyphemus and his one-eyed Cyclops brothers in caves around Mount Etna in Sicily."
+        },
+        {
+          "title": "Strabo, Geography, Book 1, Chapter 2 (1.2.9) and Book 6, Chapter 2 (6.2.2)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6B*.html",
+          "says": "Places the traditional domain of the Cyclopes around Mount Etna and Leontini in eastern Sicily and rationalizes Cyclopes and Laestrygonians as inhospitable peoples."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corrected (F2): Thucydides names only Sicily in general; Euripides and Strabo specify Mount Etna."
+    },
+    {
+      "id": "lipara-aeolus-bag-of-winds",
+      "claim": "Aeolus hosts Odysseus for a month on his floating island surrounded by a bronze wall and gives him a leather bag of adverse winds; after nine days within sight of Ithaca's fires, the crew opens the bag and is blown back to Aeolia, which Thucydides and Strabo identified with Lipara and the Aeolian Islands.",
+      "used_in": "content/history/odyssee/spec.json (regions.lipara); content/history/odyssee/journey.json (stations[7]); content/history/odyssee/dossier.md (Stationen der Reise, Ausgelassene Punkte auf offener See); web/static/story/odyssee/film.json (scenes[2]); web/static/story/quellen.md (odyssee, Szene 3)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 10 (10.1–76)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+10.1",
+          "says": "Recounts the month on Aeolus' floating island ringed by a wall of bronze, the nine-day sail until native watchfires appear on the tenth day, the crew opening the bag while Odysseus sleeps, the storm back to Aeolia, and Aeolus driving Odysseus away."
+        },
+        {
+          "title": "Thucydides, The Peloponnesian War, Book 3, Chapter 88",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=3:chapter=88",
+          "says": "Refers to the volcanic islands north of Sicily colonized by Lipara as the islands of Aeolus."
+        },
+        {
+          "title": "Strabo, Geography, Book 6, Chapter 2 (6.2.10)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6B*.html",
+          "says": "Connects Lipara and Strongyle (Stromboli) in the Liparaean archipelago with the realm of Homeric Aeolus."
+        },
+        {
+          "title": "Isole Eolie (Aeolian Islands)",
+          "publisher": "UNESCO World Heritage Centre",
+          "kind": "archive",
+          "url": "https://whc.unesco.org/en/list/908/",
+          "says": "Documents the volcanic archipelago of Lipari and Stromboli north of Sicily."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary Homeric narrative paired with Thucydides (corrected ID 1999.01.0200), Strabo (corrected LacusCurtius URL 6B*), and UNESCO."
+    },
+    {
+      "id": "laestrygonians-ancient-identifications",
+      "claim": "After six days of rowing from Aeolia, the giant Laestrygonians at Telepylos destroy eleven of Odysseus' twelve ships; Greek tradition in Thucydides and Strabo placed them in eastern Sicily (near Leontini), whereas Roman tradition in Pliny placed them at Formiae near Monte Circeo.",
+      "used_in": "content/history/odyssee/spec.json (regions.circeii, design_notes); content/history/odyssee/journey.json (stations[8]); content/history/odyssee/dossier.md (Antike Lokalisierungen, Spielbarkeit); web/static/story/odyssee/film.json (scenes[3]); web/static/story/quellen.md (odyssee, Szene 4)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 10 (10.80–132)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+10.80",
+          "says": "Describes six days of rowing to Telepylos, where Laestrygonians hurl boulders into the cliff-enclosed harbor and spear the crews of eleven ships while Odysseus cuts his lone cable outside."
+        },
+        {
+          "title": "Thucydides, The Peloponnesian War, Book 6, Chapter 2 (6.2.1)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=6:chapter=2",
+          "says": "Records the early Greek tradition placing the Laestrygonians alongside the Cyclopes in Sicily."
+        },
+        {
+          "title": "Strabo, Geography, Book 1, Chapter 2 (1.2.9)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/1B*.html",
+          "says": "Localizes the Laestrygonians and Cyclopes around Mount Etna and Leontini in eastern Sicily."
+        },
+        {
+          "title": "Pliny the Elder, Natural History, Book 3 (3.59, 3.89)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Plin.+Nat.+3.59",
+          "says": "Identifies Formiae on the coast of Latium near Circeii as the supposed ancient seat of the Laestrygones while also noting Laestrygonian plains in Sicily."
+        }
+      ],
+      "status": "disputed",
+      "note": "Competing Sicilian and Latian localizations documented; both nearby sites (Leontini and Formiae) are merged with neighboring stations on the board."
+    },
+    {
+      "id": "circeii-aeaea-visited-twice",
+      "claim": "Odysseus visits Circe's island Aeaea twice—feasting for a full year in Book 10 until his crew reminds him of home, and returning in Book 12 to bury Elpenor; Homer himself places Aeaea in the east (12.3–4, at the risings of the sun), whereas Theophrastus and Strabo report its western localization at Circeii (Monte Circeo).",
+      "used_in": "content/history/odyssee/spec.json (regions.circeii); content/history/odyssee/journey.json (stations[8], stations[10]); content/history/odyssee/dossier.md (Stationen der Reise); web/static/story/odyssee/film.json (scenes[3]); web/static/story/quellen.md (odyssee, Szene 4)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 10 (10.135–574, esp. 10.467–474) and Book 12 (12.1–143, esp. 12.3–4)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+10.467",
+          "says": "Narrates the transformation of the scouts into swine, the year-long stay feasting until the crew urges departure, the Nekyia, and the return to Aeaea—explicitly described in 12.3–4 as lying by the dwelling of Dawn and the risings of the sun—to cremate Elpenor."
+        },
+        {
+          "title": "Theophrastus, Enquiry into Plants, Book 5 (5.8.3)",
+          "publisher": "Loeb Classical Library (summary verified via scholarly archive)",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/5C*.html",
+          "says": "Note: Theophrastus HP 5.8.3 describes Circeii as a wooded promontory formerly an island where locals claimed Circe dwelt and showed Elpenor's tomb; Strabo 5.3.6 (linked URL) likewise describes Mount Circeium with a shrine of Circe and Odysseus' bowl."
+        },
+        {
+          "title": "Circeii (Promontory, Pleiades Place 432781)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/432781",
+          "says": "Maps the promontory of Monte Circeo on the Latian coast."
+        }
+      ],
+      "status": "disputed",
+      "note": "Clarified (Z3, P5): Circe does not detain them prisoner for the year (they feast until reminded of home), and Od. 12.3–4 places Aeaea in the east, contradicting the western Circeii tradition."
+    },
+    {
+      "id": "avernus-nekyia-thesprotia-rival",
+      "claim": "In Book 11 of the Odyssey, Odysseus sails to the edge of Oceanus to consult Tiresias, who prophesies safe homecoming with his crew if Helios' cattle are spared, or late return alone on another's ship if harmed; Strabo reports that older writers including Ephorus localized this Nekyia at Lake Avernus near Cumae, whereas Pausanias argued Homer named the Underworld rivers after the Acheron and Cocytus in Thesprotia.",
+      "used_in": "content/history/odyssee/spec.json (regions.avernus, regions.dodona); content/history/odyssee/journey.json (stations[9]); content/history/odyssee/dossier.md (Stationen der Reise, Antike Lokalisierungen); web/static/story/odyssee/film.json (scenes[3]); web/static/story/quellen.md (odyssee, Szene 4)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 11 (11.1–640, esp. 11.100–117)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+11.100",
+          "says": "Describes the voyage to the Cimmerians by Oceanus and Tiresias' prophecy that harming Helios' cattle brings destruction of ship and crew, with Odysseus returning late in evil plight on a foreign vessel."
+        },
+        {
+          "title": "Strabo, Geography, Book 5, Chapter 4 (5.4.5)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/5D*.html",
+          "says": "Reports that earlier writers including Ephorus placed an oracle of the dead and the Cimmerians at Lake Avernus near Cumae as the setting of the Homeric Nekyia."
+        },
+        {
+          "title": "Pausanias, Description of Greece, Book 1, Chapter 17, Section 5",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=1:chapter=17:section=5",
+          "says": "Argues that Homer saw Lake Acherusia and the rivers Acheron and Cocytus in Thesprotia and borrowed their names for Hades."
+        },
+        {
+          "title": "Avernus (Pleiades Place 432712)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/432712",
+          "says": "Locates crater Lake Avernus in Campania northwest of Naples."
+        }
+      ],
+      "status": "disputed",
+      "note": "Corrected (F3, Z1, Z2, Q1): fixed Tiresias' conditional prophecy, clarified Strabo reporting Ephorus/older authors and Pausanias deriving river names rather than locating the Nekyia, and fixed LacusCurtius URL 5D*."
+    },
+    {
+      "id": "sirens-leucosia-sirenussae",
+      "claim": "Odysseus passes the Sirens bound to the mast while his oarsmen's ears are plugged with wax, an episode depicted on Greek vases already c. 575–550 BCE (Boston MFA 01.8100) and famously on the fifth-century Attic stamnos BM E440 (c. 480–470 BCE), and localized by Strabo between the Sirenussae near Surrentum and the island Leucosia.",
+      "used_in": "content/history/odyssee/spec.json (regions.leukosia); content/history/odyssee/journey.json (stations[11]); content/history/odyssee/dossier.md (Stationen der Reise); web/static/story/odyssee/film.json (scenes[4]); web/static/story/odyssee/story.json (facts[8]); web/static/story/quellen.md (odyssee, Szene 5)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 12 (12.165–200)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+12.165",
+          "says": "Tells how Odysseus seals his companions' ears with beeswax and has himself tied upright to the mast to hear the Sirens' song safely."
+        },
+        {
+          "title": "Strabo, Geography, Book 6, Chapter 1 (6.1.1) and Book 5, Chapter 4 (5.4.8)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6A*.html",
+          "says": "Identifies the Sirenussae rocks off Cape Athenaeum near Surrentum and the island of Leucosia south of Poseidonia, named after one of the Sirens."
+        },
+        {
+          "title": "Stamnos ('The Siren Vase', Museum Number 1843,1103.31)",
+          "publisher": "The British Museum",
+          "kind": "museum",
+          "url": "https://www.britishmuseum.org/collection/object/G_1843-1103-31",
+          "says": "Attic red-figure stamnos (c. 480–470 BCE) depicting Odysseus bound to the mast as he sails past the bird-bodied Sirens; an older Late Corinthian black-figure aryballos (MFA Boston 01.8100, c. 575–550 BCE) already shows the scene."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corrected (F8, Z10, Q1): fixed Strabo URL 6A* and noted that BM E440 (c. 480–470 BCE) is famous but preceded by MFA Boston 01.8100 (c. 575–550 BCE)."
+    },
+    {
+      "id": "temesa-copper-trade-polites",
+      "claim": "Homer names Temesa as an overseas port where iron is traded for copper; Strabo places it in Bruttium (while noting a rival identification with Tamassos on Cyprus) with a hero-shrine of Odysseus' companion Polites (treacherously killed by locals), whereas Pausanias recounts an unnamed drunken sailor stoned for raping a local girl and appeased with an annual maiden sacrifice until defeated by Euthymus.",
+      "used_in": "content/history/odyssee/spec.json (regions.temesa); content/history/odyssee/dossier.md (Weitere bezeugte Orte, Gewalt und Sklaverei); web/static/story/odyssee/film.json (scenes[7]); web/static/story/odyssee/story.json (facts[7]); web/static/story/quellen.md (odyssee, Szene 8)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 1 (1.180–184)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+1.180",
+          "says": "Athena disguised as Mentes tells Telemachus she is sailing across the sea with shining iron to Temesa for copper."
+        },
+        {
+          "title": "Strabo, Geography, Book 6, Chapter 1 (6.1.5)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6A*.html",
+          "says": "Favors Bruttian Temesa over Cypriot Tamassos as Homer's copper-producing Temesa and describes the hero-shrine of Polites, Odysseus' companion treacherously slain by locals."
+        },
+        {
+          "title": "Pausanias, Description of Greece, Book 6, Chapter 6, Sections 7–11",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0160:book=6:chapter=6:section=7",
+          "says": "Recounts that a drunken sailor of Odysseus raped a girl at Temesa and was stoned to death, requiring an annual maiden sacrifice to his ghost until Euthymus of Locri defeated him."
+        },
+        {
+          "title": "Temesa (Pleiades Place 452670)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/452670",
+          "says": "Locates ancient Temesa on the Tyrrhenian coast of Bruttium (modern Calabria)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corrected (Z7, P3, Q1): separated Strabo's Polites from Pausanias' unnamed stoned sailor and annual maiden sacrifice, noted Cyprus rival view, and fixed Strabo URL 6A*."
+    },
+    {
+      "id": "skyllaion-charybdis-messina",
+      "claim": "Passing through the narrow strait between the whirlpool Charybdis and six-headed Scylla, Odysseus loses six oarsmen; Thucydides identified the Strait of Messina between Rhegium and Messene as Charybdis, and Strabo later described the cliff of Scyllaeum on the Calabrian side.",
+      "used_in": "content/history/odyssee/spec.json (regions.skyllaion); content/history/odyssee/journey.json (stations[12]); content/history/odyssee/dossier.md (Stationen der Reise); web/static/story/odyssee/film.json (scenes[4]); web/static/story/odyssee/story.json (facts[5]); web/static/story/quellen.md (odyssee, Szene 5)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 12 (12.73–110, 12.201–259)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+12.201",
+          "says": "Describes the twin perils of the strait and Scylla snatching six of Odysseus' strongest oarsmen from the vessel."
+        },
+        {
+          "title": "Thucydides, The Peloponnesian War, Book 4, Chapter 24 (4.24.5)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=4:chapter=24",
+          "says": "Explicitly identifies the narrow, current-torn strait between Rhegium and Messene as the Charybdis through which Odysseus is said to have sailed (without naming Scyllaeum)."
+        },
+        {
+          "title": "Strabo, Geography, Book 6, Chapter 1 (6.1.5)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6A*.html",
+          "says": "Describes the towering coastal rock of Scyllaeum on the Calabrian side of the Sicilian Strait facing Cape Pelorus."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corrected (Z5, Q1, Q2): separated Thucydides' Charybdis equation from Strabo's Scyllaeum; fixed Perseus Thucydides ID and Strabo URL 6A*."
+    },
+    {
+      "id": "thrinakia-sicily-ortygia-mylae",
+      "claim": "On Thrinakia, starving crewmen slaughter the sacred cattle of Helios after a month of adverse winds, leading to Zeus destroying the last ship and drowning all companions; ancient authors equated Thrinakia with Sicily as a whole (Trinakria), with local Helios-cattle traditions around Mylae and Messana in the northeast, while Homer's Ortygia does not mean Syracuse.",
+      "used_in": "content/history/odyssee/spec.json (regions.ortygia); content/history/odyssee/journey.json (stations[13]); content/history/odyssee/dossier.md (Stationen der Reise, Antike Lokalisierungen); web/static/story/odyssee/film.json (scenes[4]); web/static/story/quellen.md (odyssee, Szene 5)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 12 (12.260–446) and Book 15 (15.403–404)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+12.325",
+          "says": "Narrates the month-long detention on Thrinakia, the slaughter of Helios' cattle and six-day feast, the shipwreck, and Odysseus' survival past Charybdis; in 15.403–404 Ortygia is placed near Syrie (linked in antiquity to Delos, not Syracuse)."
+        },
+        {
+          "title": "Thucydides, The Peloponnesian War, Book 6, Chapter 2 (6.2.2) and Strabo, Geography, Book 6, Chapter 2 (6.2.1)",
+          "publisher": "Perseus Digital Library / LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6B*.html",
+          "says": "Both Thucydides and Strabo record that Sicily was anciently called Trinacria (linked to Homeric Thrinakia/Thrinacis), while Strabo 6.2.4 describes Ortygia at Syracuse without equating it with Thrinakia."
+        },
+        {
+          "title": "Appian, The Civil Wars, Book 5, Chapter 116 and Pliny, Natural History, Book 2 (2.220)",
+          "publisher": "LacusCurtius, University of Chicago / Perseus Digital Library",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/5*.html",
+          "says": "Appian 5.116 notes a local tradition placing the cattle of the Sun and Odysseus' sleep at Artemisium near Mylae; Pliny 2.220 likewise links tidal foam between Messana and Mylae to the stalling of the Sun's oxen."
+        }
+      ],
+      "status": "disputed",
+      "note": "Corrected (F7, K1, Q1): removed false identification of Homer's Ortygia with Syracuse and marked Station 14's southeastern placement as a map choice for Thrinakia (Sicily)."
+    },
+    {
+      "id": "gaudos-ogygia-callimachus-pliny",
+      "claim": "Shipwrecked Odysseus drifts nine days to Calypso's island Ogygia, remains seven years, builds a raft in four days, and leaves on the fifth; Callimachus identified Ogygia with Gaudos (meaning either Gozo near Malta or Gavdos south of Crete, entangled already in antiquity), whereas Apollodorus criticized such localizations and Pliny noted a rival Ogygia off Cape Lacinium.",
+      "used_in": "content/history/odyssee/spec.json (regions.gaudos); content/history/odyssee/journey.json (stations[14]); content/history/odyssee/dossier.md (Stationen der Reise, Antike Lokalisierungen); web/static/story/odyssee/film.json (scenes[5]); web/static/story/quellen.md (odyssee, Szene 6)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 12 (12.447–450), Book 5 (5.1–268, esp. 5.262), and Book 7 (7.259)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+5.262",
+          "says": "Gives the nine-day drift to Ogygia, seven years of detention by Calypso, completion of the raft on the fourth day, and departure on the fifth."
+        },
+        {
+          "title": "Strabo, Geography, Book 1, Chapter 2 (1.2.37) and Book 7, Chapter 3 (7.3.6)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C*.html",
+          "says": "Preserves Apollodorus' criticism of Callimachus for identifying Calypso's island with Gaudos and Scheria with Corcyra."
+        },
+        {
+          "title": "Pliny the Elder, Natural History, Book 3 (3.96)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Plin.+Nat.+3.96",
+          "says": "Mentions an alternative local tradition placing an island of Calypso, thought to be Homer's Ogygia, ten miles off Cape Lacinium near Croton."
+        },
+        {
+          "title": "Gaulos (Pleiades Place 462213)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/462213",
+          "says": "Maps ancient Gaulos (modern Gozo, Malta); scholarship (e.g. University of Malta studies on Gaudos/Gaulos) notes ancient confusion between Cretan Gaudos (Gavdos) and Maltese Gaulos (Gozo)."
+        }
+      ],
+      "status": "disputed",
+      "note": "Corrected (Z4, K6, Q1): marked Gozo vs Gavdos ambiguity in Callimachus' Gaudos and fixed LacusCurtius URL 7C*."
+    },
+    {
+      "id": "kerkyra-scheria-phaeacians",
+      "claim": "Sailing eastward by the stars for seventeen days before Poseidon wrecks his raft, Odysseus swims ashore on the twentieth day in Scheria, where Nausicaa and King Alcinous of the Phaeacians host him and convey him to Ithaca; Thucydides and Callimachus identified Scheria with Corcyra (Corfu).",
+      "used_in": "content/history/odyssee/spec.json (regions.kerkyra); content/history/odyssee/journey.json (stations[15]); content/history/odyssee/dossier.md (Stationen der Reise); web/static/story/odyssee/film.json (scenes[5], scenes[6]); web/static/story/quellen.md (odyssee, Szenen 6 und 7)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 5 (5.270–493), Book 6 (6.170), and Book 13 (13.1–95)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+6.170",
+          "says": "Details the seventeen-day celestial sail keeping the Bear on the left, two days swimming after the wreck to reach Scheria on the twentieth day, hospitality at Alcinous' palace, and overnight Phaeacian transport to Ithaca."
+        },
+        {
+          "title": "Thucydides, The Peloponnesian War, Book 1, Chapter 25 (1.25.4)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0200:book=1:chapter=25",
+          "says": "Notes that fifth-century Corcyraeans took pride in the naval renown of the Phaeacians, who were said to have formerly inhabited Corcyra."
+        },
+        {
+          "title": "Strabo, Geography, Book 7, Chapter 3 (7.3.6)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C*.html",
+          "says": "Records Callimachus' identification of Corcyra with Scheria alongside Apollodorus' objection."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Fixed Thucydides Perseus ID (1999.01.0200) and Strabo URL (7C*); Thucydides and Strabo/Callimachus confirm the ancient identification independently."
+    },
+    {
+      "id": "metapontion-alybas",
+      "claim": "In Book 24 of the Odyssey, disguised Odysseus claims to hail from Alybas near Sicania, which ancient Homeric scholia identified with Metapontion on the Gulf of Taranto (a city Strabo connected with Nestor's Pylians returning from Troy), though other ancient commentators proposed a Thracian site.",
+      "used_in": "content/history/odyssee/spec.json (regions.metapontion); content/history/odyssee/dossier.md (Weitere bezeugte Orte); web/static/story/odyssee/film.json (scenes[7]); web/static/story/quellen.md (odyssee, Szene 8)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 24 (24.304–307)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+24.304",
+          "says": "Disguised before Laertes, Odysseus claims he comes from Alybas and was driven off course from Sicania."
+        },
+        {
+          "title": "Strabo, Geography, Book 6, Chapter 1 (6.1.15)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/6A*.html",
+          "says": "Describes Metapontium on the Gulf of Taranto and its foundation tradition involving Nestor's Pylians returning from Troy."
+        },
+        {
+          "title": "Metapontum (Pleiades Place 442658)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/442658",
+          "says": "Locates ancient Metapontion on the Gulf of Taranto; V and H.Q. scholia on Odyssey 24.304 gloss Alybas as Metapontum (while Stephanos of Byzantium records a Thracian alternative)."
+        }
+      ],
+      "status": "disputed",
+      "note": "Fixed Strabo URL 6A*; marked disputed because the Alybas–Metapontion equation rests on ancient scholia and competes with Thracian/other glosses."
+    },
+    {
+      "id": "dodona-thesprotia-iolkos-parnassos",
+      "claim": "On the Greek mainland, the Odyssey mentions Zeus' oak oracle at Dodona in Thesprotia within disguised Odysseus' deceptive tales (14.327, 19.296), a pre-war poison quest to Ephyra (1.259–264), Odysseus' boyhood boar-hunt scar on Mount Parnassus (19.393–466), and Pelias' Iolkos and Jason's Argo (11.256, 12.70).",
+      "used_in": "content/history/odyssee/spec.json (regions.dodona, regions.iolkos, regions.parnassos); content/history/odyssee/dossier.md (Weitere bezeugte Orte); web/static/story/odyssee/film.json (scenes[6], scenes[7]); web/static/story/quellen.md (odyssee, Szenen 7 und 8)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 1 (1.259–264), Book 11 (11.256), Book 12 (12.70), Book 14 (14.321–335), and Book 19 (19.296–299, 19.393–466)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+14.321",
+          "says": "Attests Dodona in disguised Odysseus' lying tales, Ephyra as a pre-war trip for arrow-poison recounted by Athena-Mentes, Iolkos and the Argo, and young Odysseus' boar hunt on Parnassus."
+        },
+        {
+          "title": "Dodona (Pleiades 530843), Iolcus (Pleiades 540751), and Parnassus (Pleiades 540925)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/530843",
+          "says": "Provides coordinates and ancient sources for Dodona in Epirus, Iolkos on the Pagasaean Gulf, and Mount Parnassus in Phocis."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corrected (F5): clarified that Dodona is only in lying tales and Ephyra in a pre-war trip; narrative details rest solely on Homer while Pleiades confirms the geographical places."
+    },
+    {
+      "id": "telemachy-pylos-sparta-pheai",
+      "claim": "In the Odyssey, Telemachus travels from Ithaca to Nestor at Pylos and overland by chariot to Menelaus at Sparta in search of Odysseus, and on his return voyage sails past Pheai and Elis to evade the suitors' ambush.",
+      "used_in": "content/history/odyssee/spec.json (regions.pylos, regions.sparta, regions.pheai); content/history/odyssee/dossier.md (Weitere bezeugte Orte); web/static/story/odyssee/film.json (scenes[6]); web/static/story/quellen.md (odyssee, Szene 7)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 3 (3.4–497), Book 4 (4.1–619), and Book 15 (15.182–300)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+15.295",
+          "says": "Narrates Telemachus' voyage to Pylos, two-day chariot journey to Sparta, and return sail past Pheai and Elis toward Ithaca."
+        },
+        {
+          "title": "Pylos (Pleiades 570640), Sparta (Pleiades 570685), and Pheia (Pleiades 570659)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/570640",
+          "says": "Maps Messenian Pylos, Sparta in Laconia, and coastal Pheia in Elis."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Telemachus' itinerary rests solely on Homer; Pleiades independently confirms the geographical places."
+    },
+    {
+      "id": "ithaka-homecoming-slavery-violence",
+      "claim": "Returning to Ithaca in the twentieth year, Odysseus meets the enslaved swineherd Eumaeus, is recognized by the enslaved nurse Eurycleia (bought for twenty cattle), kills all 108 suitors (52 from Dulichium, 24 from Same, 20 from Zacynthus, 12 from Ithaca—who start without wall armor, fight with swords, and receive 12 shields, spears, and helmets from Melanthius), has twelve enslaved women (dmoai) hanged and Melanthius mutilated, and reconciles with the islanders; Strabo discussed topographical difficulties in Homer's description of Ithaca.",
+      "used_in": "content/history/odyssee/spec.json (regions.ithaka); content/history/odyssee/journey.json (stations[16]); content/history/odyssee/dossier.md (Stationen der Reise, Gewalt und Sklaverei, Antike und moderne Streitfragen); web/static/story/odyssee/film.json (scenes[6], scenes[7]); web/static/story/odyssee/story.json (closing, facts[9], facts[10]); web/static/story/quellen.md (odyssee, Szenen 7 und 8)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 1 (1.429–431), Book 13 (13.96–125), Book 15 (15.403–484), Book 16 (16.206, 16.247–253), Book 22 (22.1–477, esp. 22.139–146), and Book 24 (24.472–548)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+22.139",
+          "says": "Details Eurycleia's purchase price, Phorcys harbor, Eumaeus' abduction, the 108 suitors, Melanthius arming the suitors with 12 shields, spears, and helmets, the hanging of twelve enslaved women (dmoai), the mutilation of Melanthius, and Athena's peace."
+        },
+        {
+          "title": "Strabo, Geography, Book 10, Chapter 2 (10.2.10–19)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/10B*.html",
+          "says": "Examines Ithaca, Cephallenia (Same), Dulichium, and Zacynthus and analyzes apparent discrepancies in Homer's statement that Ithaca lies low and farthest toward the dusk."
+        },
+        {
+          "title": "Ruth Scodel, Review of Emily Hauser, Penelope's Bones: A New History of Homer's World Through the Women Written Out of It (2025), BMCR 2025.11.07",
+          "publisher": "Bryn Mawr Classical Review",
+          "kind": "scholarly",
+          "url": "https://bmcr.brynmawr.edu/2025/2025.11.07/",
+          "says": "Discusses modern scholarship on women and enslaved household workers in Homer's world."
+        },
+        {
+          "title": "Ithaka (Island, Pleiades Place 530906)",
+          "publisher": "Pleiades Gazetteer of the Ancient World, New York University ISAW",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/530906",
+          "says": "Maps the Ionian island of Ithaka adjacent to Cephallenia."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corrected (F9, P2, Q1): corrected 'unarmed suitors' (Melanthius arms them), clarified dmoai as enslaved women, and fixed Strabo URL 10B*. Plot details rest on Homer; Strabo, BMCR 2025.11.07, and Pleiades provide independent geographical/scholarly support."
+    },
+    {
+      "id": "modern-odyssey-hypotheses-not-used",
+      "claim": "Modern writers since the late nineteenth century proposed widely divergent speculative routes—such as Samuel Butler placing both Scheria and Ithaca at Trapani, Victor Bérard placing the Laestrygonians at Bonifacio and Ogygia near Gibraltar, and Robert Bittlestone, James Diggle, and John Underhill (2005) identifying Ithaca with Cephalonia's Paliki peninsula—which have no consensus and are kept off the board.",
+      "used_in": "content/history/odyssee/dossier.md (Neuzeitliche Vermutungen); web/static/story/odyssee/film.json (scenes[7]); web/static/story/odyssee/story.json (facts[11])",
+      "sources": [
+        {
+          "title": "Samuel Butler, The Authoress of the Odyssey (1897)",
+          "publisher": "Project Gutenberg",
+          "kind": "archive",
+          "url": "https://www.gutenberg.org/ebooks/49324",
+          "says": "Argues that the Odyssey was composed by a young woman at Trapani in western Sicily and maps Scheria, Ithaca, and the Cyclopes onto Trapani and the Aegadian Islands."
+        },
+        {
+          "title": "Victor Bérard, Les Phéniciens et l'Odyssée, Tome 1 (1902)",
+          "publisher": "Bibliothèque nationale de France (Gallica)",
+          "kind": "archive",
+          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5724558d",
+          "says": "Reconstructs Odysseus' wanderings from a hypothetical Phoenician periplus, identifying Telepylos with the Strait of Bonifacio and Ogygia with Perejil near Gibraltar."
+        },
+        {
+          "title": "Bryn Mawr Classical Review 2011.07.29 (Goekoop review & Peter Green comment on Robert Bittlestone, James Diggle, and John Underhill, Odysseus Unbound, Cambridge University Press, 2005)",
+          "publisher": "Bryn Mawr Classical Review",
+          "kind": "scholarly",
+          "url": "https://bmcr.brynmawr.edu/2011/2011.07.29/",
+          "says": "Discusses modern Homeric Ithaca hypotheses including Bittlestone, Diggle, and Underhill's 2005 proposal identifying Homeric Ithaca with Cephalonia's Paliki peninsula."
+        }
+      ],
+      "status": "disputed",
+      "note": "Corrected (Q3, Q5): removed the two unrelated BMCR links (2006.04.16 Catullus and 2025.11.07 Hauser) and the unverified CUP URL hash; replaced with verified BMCR 2011.07.29 plus bibliographic citation of Odysseus Unbound (2005)."
+    },
+    {
+      "id": "eratosthenes-troy-1184-chronology",
+      "claim": "Eratosthenes of Cyrene calculated a chronological span of 407 years from the mythical capture of Troy to the First Olympiad (776 BCE), corresponding to 1184/1183 BCE, an ancient chronographic construction rather than a documented historical date.",
+      "used_in": "content/history/odyssee/dossier.md (Einleitung); web/static/story/odyssee/story.json (facts[1]); web/static/story/quellen.md (odyssee)",
+      "sources": [
+        {
+          "title": "Clement of Alexandria, The Stromata (Miscellanies), Book 1, Chapter 21",
+          "publisher": "New Advent (Ante-Nicene Fathers translation)",
+          "kind": "primary",
+          "url": "https://www.newadvent.org/fathers/02101.htm",
+          "says": "Preserves Eratosthenes' chronological intervals between the capture of Troy, the return of the Heraclidae, the settlement of Ionia, Lycurgus, and the First Olympiad totaling 407 years."
+        },
+        {
+          "title": "Chronology",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/chronology",
+          "says": "Explains Hellenistic chronographic systems including Eratosthenes' dating of Greek eras."
+        },
+        {
+          "title": "Troy (Excavation Overview)",
+          "publisher": "Livius.org",
+          "kind": "encyclopedia",
+          "url": "https://www.livius.org/articles/place/troy/troy-excavation/",
+          "says": "Discusses ancient chronological estimates for the Trojan War alongside the archaeological stratigraphy of Hisarlık."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary ancient transmission in Clement paired with independent reference overviews distinguishing Hellenistic chronography from documented history."
+    },
+    {
+      "id": "ithaka-polis-cave-odysseus-cult",
+      "claim": "Archaeological excavations by Sylvia Benton in the Polis (Loizos) Cave on northern Ithaca—primarily a sanctuary of the Nymphs—yielded Geometric bronze tripod cauldrons and a late Hellenistic terracotta mask fragment inscribed 'ΕΥΧΗΝ ΟΔΥΣΣΕΙ' ('vow to Odysseus'), attesting a late ancient hero-cult of Odysseus.",
+      "used_in": "web/static/story/odyssee/film.json (scenes[7].sentences[2]); web/static/story/odyssee/story.json (facts[2]); web/static/story/quellen.md (odyssee, Szene 8)",
+      "sources": [
+        {
+          "title": "Sylvia Benton, 'Excavations in Ithaca, III; The Cave at Polis, I', BSA 35 (1934–1935), pp. 45–73, and 'The Cave at Polis, II', BSA 39 (1938–1939), pp. 1–51",
+          "publisher": "Cambridge University Press / British School at Athens",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0068245400015161",
+          "says": "Publishes the Polis Cave excavation finds across BSA 35 (DOI above) and BSA 39 (DOI 10.1017/S0068245400012144), including the Geometric bronze tripod fragments and Hellenistic votive masks."
+        },
+        {
+          "title": "Jorrit Kelder, Review of Maria Deoudi, Ithake: Die Polis-Höhle, Odysseus und die Nymphen (2008), BMCR 2009.11.22",
+          "publisher": "Bryn Mawr Classical Review",
+          "kind": "scholarly",
+          "url": "https://bmcr.brynmawr.edu/2009/2009.11.22/",
+          "says": "Reviews the archaeological evidence from the Polis Cave on northern Ithaca, noting that the site was primarily a Nymph sanctuary and that the 'vow to Odysseus' mask inscription attests a late Hellenistic hero-cult."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corrected (Q4, Z13, P7): added Benton BSA 35 alongside BSA 39 and clarified the primary Nymph sanctuary context and late date of the Odysseus cult."
+    },
+    {
+      "id": "circe-moly-theophrastus-circeii-bowl",
+      "claim": "In Book 10 of the Odyssey, Odysseus resists Circe's potion with the black-rooted, white-flowered herb moly given by Hermes; Theophrastus reports that a bulbous plant around Pheneos and Mount Cyllene in Arcadia was compared to Homer's moly, while Strabo reports that Mount Circeium displayed a shrine of Circe and a bowl said to have belonged to Odysseus.",
+      "used_in": "web/static/story/odyssee/film.json (scenes[3].sentences[2]); web/static/story/odyssee/story.json (facts[3], facts[6]); web/static/story/quellen.md (odyssee, Szene 4)",
+      "sources": [
+        {
+          "title": "Homer, Odyssey, Book 10 (10.302–306)",
+          "publisher": "Perseus Digital Library, Tufts University",
+          "kind": "primary",
+          "url": "http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+10.302",
+          "says": "Describes Hermes pulling the herb moly—black at the root with a milk-white flower—from the earth to protect Odysseus from Circe's drugs."
+        },
+        {
+          "title": "Theophrastus, Enquiry into Plants (Historia Plantarum), Book 9 (9.15.7), trans. A. F. Hort",
+          "publisher": "Wikisource (Loeb Classical Library edition, 1916)",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Enquiry_into_Plants/Volume_2",
+          "says": "Reports ('they say') that a plant around Pheneos and Mount Cyllene in Arcadia with a round onion-like root and squill-like leaf was compared to Homer's moly, though easy to dig up."
+        },
+        {
+          "title": "Strabo, Geography, Book 5, Chapter 3 (5.3.6)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/5C*.html",
+          "says": "Notes that root-rich Mount Circeium had a temple of Circe, an altar of Athena, and a bowl shown to visitors as having belonged to Odysseus."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corrected (Z9, Q1): removed unverified 'root-cutters' wording from Theophrastus 9.15.7 summary and fixed Strabo URL 5C*."
+    },
+    {
+      "id": "ancient-odyssey-iconography-vases-mosaics",
+      "claim": "Surviving ancient Greek and Roman artworks—including a Late Corinthian black-figure aryballos of Odysseus and the Sirens (Boston MFA 01.8100, c. 575–550 BCE), the fifth-century BCE Attic red-figure Siren Vase (BM E440, c. 480–470 BCE), and the third-century CE Dougga Sirens mosaic—document the continuous visual reception of the epic.",
+      "used_in": "web/static/story/odyssee/film.json (scenes[4].sentences[1]); web/static/story/odyssee/story.json (facts[8]); web/static/story/quellen.md (odyssee, Szene 5)",
+      "sources": [
+        {
+          "title": "Stamnos ('The Siren Vase', Museum Number 1843,1103.31)",
+          "publisher": "The British Museum",
+          "kind": "museum",
+          "url": "https://www.britishmuseum.org/collection/object/G_1843-1103-31",
+          "says": "Attests the fifth-century BCE Attic red-figure stamnos (c. 480–470 BCE) of Odysseus bound to the mast before bird-bodied Sirens."
+        },
+        {
+          "title": "Open-Access Ancient Greek Art Files: Met 14.130.14 (DT258), Met 41.83 (DT2982), Met 30.11.9 (DT277), and Dougga Ulysses Mosaic",
+          "publisher": "The Metropolitan Museum of Art / Bardo National Museum via Wikimedia Commons",
+          "kind": "museum",
+          "url": "https://commons.wikimedia.org/wiki/File:Terracotta_calyx-krater_(bowl_for_mixing_wine_and_water)_MET_DT2982.jpg",
+          "says": "Documents Geometric, Archaic, Classical, and Roman North African works illustrating Homeric culture and Odyssey episodes; MFA Boston 01.8100 (c. 575–550 BCE) is confirmed as an earlier Sirens vase."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corrected (F8, Z10, Q6): added MFA Boston 01.8100 (c. 575–550 BCE) without inventing an unverified deep URL; noted Commons-hosted museum records alongside direct British Museum record."
+    },
+    {
+      "id": "ephorus-fourth-century-greek-colonization-nostoi",
+      "claim": "Ephorus of Cyme lived in the fourth century BCE (c. 405/400–330 BCE, before the Hellenistic period), and ancient rationalizations of Homeric monsters as inhospitable peoples (Strabo 1.2.9) reflect Greek archaic and classical colonization encounters in the central Mediterranean.",
+      "used_in": "content/history/odyssee/dossier.md (Einleitung, Antike Lokalisierungen)",
+      "sources": [
+        {
+          "title": "Ephorus",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ephorus",
+          "says": "Dates Ephorus of Cyme to the 4th century BCE (author of the Historiai)."
+        },
+        {
+          "title": "Strabo, Geography, Book 1, Chapter 2 (1.2.9) and Erwin Cook, Review of Irad Malkin, The Returns of Odysseus: Colonization and Ethnicity (1998)",
+          "publisher": "LacusCurtius / Bryn Mawr Classical Review",
+          "kind": "scholarly",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/1B*.html",
+          "says": "Strabo 1.2.9 rationalizes Cyclopes and Laestrygonians as inhospitable peoples; Malkin (1998, UC Press; BMCR review) analyzes how Nostoi legends shaped Greek colonial ethnicity and encounters with indigenous peoples."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added (F12, P4): corrects Ephorus' chronological placement and incorporates colonization scholarship."
+    }
+  ]
+}

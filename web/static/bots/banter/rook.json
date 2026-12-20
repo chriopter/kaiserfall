@@ -1,0 +1,524 @@
+{
+ "start": [
+  [
+   "Rook. Bereit.",
+   "Rook. Ready.",
+   "ルークだ。準備はいい。"
+  ],
+  [
+   "Ich stehe. Ich bleibe stehen.",
+   "I stand. I stay standing.",
+   "俺は立つ。立ち続ける。"
+  ],
+  [
+   "Stein auf Stein. Fangen wir an.",
+   "Stone upon stone. Let's begin.",
+   "石を積むだけだ。始めるぞ。"
+  ],
+  [
+   "Wenig Worte. Viel Mauer.",
+   "Few words. Much wall.",
+   "言葉は少なく。壁は厚く。"
+  ],
+  [
+   "Ich habe es nicht eilig.",
+   "I'm in no hurry.",
+   "急ぎはしない。"
+  ],
+  [
+   "Reihen schließen.",
+   "Close ranks.",
+   "隊列を詰めろ。"
+  ],
+  [
+   "Tag.",
+   "Day.",
+   "どうも。"
+  ],
+  [
+   "Das Tor ist zu. Das Spiel ist offen.",
+   "The gate is shut. The game is open.",
+   "門は閉じた。勝負は開いた。"
+  ]
+ ],
+ "turn": [
+  [
+   "Vorwärts. Langsam.",
+   "Forward. Slowly.",
+   "前へ。ゆっくりだ。"
+  ],
+  [
+   "Ein Land. Dann das nächste.",
+   "One land. Then the next.",
+   "一つ取る。次も取る。"
+  ],
+  [
+   "Keiner läuft allein.",
+   "Nobody walks alone.",
+   "単独行動は無しだ。"
+  ],
+  [
+   "Hm.",
+   "Hm.",
+   "ふむ。"
+  ],
+  [
+   "Die Linie hält. Also weiter.",
+   "The line holds. So, onward.",
+   "戦線は保っている。進むぞ。"
+  ],
+  [
+   "Erst die Flanke. Dann der Rest.",
+   "Flank first. Then the rest.",
+   "側面が先。残りは後だ。"
+  ],
+  [
+   "Ich rücke nach.",
+   "Moving up.",
+   "詰める。"
+  ],
+  [
+   "Geduld bricht Mauern.",
+   "Patience breaks walls.",
+   "壁を崩すのは根気だ。"
+  ],
+  [
+   "Alle da? Gut.",
+   "Everyone here? Good.",
+   "全員いるな。よし。"
+  ],
+  [
+   "Schritt. Halt. Schritt.",
+   "Step. Halt. Step.",
+   "一歩。止まれ。また一歩。"
+  ],
+  [
+   "Das Wetter passt. Gehen wir.",
+   "Weather's fine. Let's go.",
+   "天気は悪くない。行くぞ。"
+  ],
+  [
+   "Wo keine Lücke ist, kommt keiner durch.",
+   "No gap, no guests.",
+   "隙間がなければ、誰も通れん。"
+  ],
+  [
+   "Schwer ist gut. Schwer bleibt.",
+   "Heavy is good. Heavy stays.",
+   "重いのはいい。動かんからな。"
+  ],
+  [
+   "Mörtel trocknet. Wir warten nicht.",
+   "Mortar dries. We don't wait.",
+   "漆喰は乾く。俺たちは進む。"
+  ]
+ ],
+ "attack": [
+  [
+   "{land}. Jetzt.",
+   "{land}. Now.",
+   "{land}。今だ。"
+  ],
+  [
+   "Rammbock nach vorn.",
+   "Ram to the front.",
+   "破城槌、前へ。"
+  ],
+  [
+   "{name}. Mach das Tor auf.",
+   "{name}. Open the gate.",
+   "{name}。門を開けろ。"
+  ],
+  [
+   "{land} liegt im Weg.",
+   "{land} is in the way.",
+   "{land}が道を塞いでいる。"
+  ],
+  [
+   "Geschlossen vor.",
+   "Forward, together.",
+   "固まって進め。"
+  ],
+  [
+   "Ich klopfe nur einmal.",
+   "I only knock once.",
+   "ノックは一度だけだ。"
+  ],
+  [
+   "{name}, deine Mauer wackelt.",
+   "{name}, your wall is wobbling.",
+   "{name}、壁がぐらついてるぞ。"
+  ],
+  [
+   "Druck drauf.",
+   "Pressure on.",
+   "圧をかけろ。"
+  ],
+  [
+   "{land} kommt als Nächstes. So ist die Reihenfolge.",
+   "{land} is next. That's the order.",
+   "次は{land}。順番だ。"
+  ],
+  [
+   "Alle zugleich.",
+   "All at once.",
+   "一斉にだ。"
+  ],
+  [
+   "Das dauert. Das macht nichts.",
+   "This takes time. That's fine.",
+   "時間はかかる。構わん。"
+  ],
+  [
+   "{land}. Schöne Mauern. Noch.",
+   "{land}. Nice walls. For now.",
+   "{land}。いい壁だ。今のところは。"
+  ],
+  [
+   "{name}. Ich bin da.",
+   "{name}. I'm here.",
+   "{name}。来たぞ。"
+  ],
+  [
+   "Keine Tricks. Nur Gewicht.",
+   "No tricks. Just weight.",
+   "小細工はない。重さで押す。"
+  ]
+ ],
+ "conquer": [
+  [
+   "{land}. Erledigt.",
+   "{land}. Done.",
+   "{land}。片付いた。"
+  ],
+  [
+   "Steht.",
+   "It stands.",
+   "建った。"
+  ],
+  [
+   "Nächster Stein.",
+   "Next stone.",
+   "次の石だ。"
+  ],
+  [
+   "{land} bekommt jetzt ordentliche Mauern.",
+   "{land} gets proper walls now.",
+   "{land}に、まともな壁を建てる。"
+  ],
+  [
+   "{name}. Danke fürs Vorbauen.",
+   "{name}. Thanks for the foundations.",
+   "{name}。土台をどうも。"
+  ],
+  [
+   "Besetzt. Gesichert. Weiter.",
+   "Taken. Secured. Onward.",
+   "占領。確保。次。"
+  ],
+  [
+   "Wie geplant. Nur lauter.",
+   "As planned. Just louder.",
+   "予定どおり。少しうるさかったがな。"
+  ],
+  [
+   "{land}. Hier bleibe ich.",
+   "{land}. I'm staying here.",
+   "{land}。ここに居座る。"
+  ],
+  [
+   "Tor offen.",
+   "Gate's open.",
+   "門は開いた。"
+  ],
+  [
+   "{name}, du kannst die Schlüssel dalassen.",
+   "{name}, you can leave the keys.",
+   "{name}、鍵は置いていけ。"
+  ],
+  [
+   "Wieder ein Stück Linie.",
+   "Another piece of the line.",
+   "戦線がまた伸びた。"
+  ],
+  [
+   "{land} hat gehalten. Nur nicht lange genug.",
+   "{land} held. Just not long enough.",
+   "{land}は耐えた。少し足りなかったな。"
+  ],
+  [
+   "Gute Arbeit. Suppe für alle.",
+   "Good work. Soup for everyone.",
+   "よくやった。全員にスープだ。"
+  ],
+  [
+   "Hinsetzen. Nein, doch nicht. Weiter.",
+   "Sit down. No, don't. Keep going.",
+   "座れ。いや、まだだ。進むぞ。"
+  ]
+ ],
+ "repelled": [
+  [
+   "Harter Stein.",
+   "Hard stone.",
+   "硬い石だ。"
+  ],
+  [
+   "{land} hält. Respekt.",
+   "{land} holds. Respect.",
+   "{land}は堅い。認めよう。"
+  ],
+  [
+   "Mauer gegen Mauer. Heute die andere.",
+   "Wall against wall. Theirs, today.",
+   "壁と壁。今日は向こうの勝ちだ。"
+  ],
+  [
+   "Zurück. Sammeln.",
+   "Back. Regroup.",
+   "下がれ。立て直す。"
+  ],
+  [
+   "{land}. Ich merke mir den Weg.",
+   "{land}. I know the way now.",
+   "{land}。道は覚えた。"
+  ],
+  [
+   "Gut. Noch mal.",
+   "Right. Again.",
+   "そうか。もう一度だ。"
+  ],
+  [
+   "Delle im Helm. Mehr nicht.",
+   "Dent in the helmet. Nothing more.",
+   "兜がへこんだ。それだけだ。"
+  ],
+  [
+   "{land} läuft nicht weg. Ich auch nicht.",
+   "{land} isn't going anywhere. Neither am I.",
+   "{land}は逃げん。俺もだ。"
+  ],
+  [
+   "Der Rammbock braucht eine Pause.",
+   "The ram needs a rest.",
+   "破城槌を休ませる。"
+  ],
+  [
+   "Belagerung heißt warten können.",
+   "A siege means knowing how to wait.",
+   "待てる奴だけが包囲できる。"
+  ]
+ ],
+ "lost": [
+  [
+   "{land}. Hm.",
+   "{land}. Hm.",
+   "{land}か。ふむ。"
+  ],
+  [
+   "Ein Stein fehlt.",
+   "A stone is missing.",
+   "石が一つ欠けた。"
+  ],
+  [
+   "{name}. Das war meine Mauer.",
+   "{name}. That was my wall.",
+   "{name}。それは俺の壁だ。"
+  ],
+  [
+   "Riss in der Wand. Wird geflickt.",
+   "Crack in the wall. Will be mended.",
+   "壁にひびか。直す。"
+  ],
+  [
+   "{land} kommt zurück. Zu Fuß.",
+   "{land} is coming back. On foot.",
+   "{land}は取り戻す。歩いてな。"
+  ],
+  [
+   "Sauber gebrochen, {name}.",
+   "Clean breach, {name}.",
+   "見事な突破だ、{name}。"
+  ],
+  [
+   "Linie kürzer. Linie dicker.",
+   "Shorter line. Thicker line.",
+   "線は短く。その分、厚く。"
+  ],
+  [
+   "Ärgerlich.",
+   "Annoying.",
+   "面白くない。"
+  ],
+  [
+   "{name} ist durch. Tor schließen.",
+   "{name} got through. Shut the gate.",
+   "{name}に抜かれた。門を閉めろ。"
+  ],
+  [
+   "Ich war dort noch nicht fertig.",
+   "I wasn't finished there.",
+   "まだ工事中だったんだがな。"
+  ],
+  [
+   "{land} war frisch verputzt.",
+   "{land} was freshly plastered.",
+   "{land}は塗りたてだったんだ。"
+  ],
+  [
+   "Zwei Schritte zurück. Wurzeln schlagen.",
+   "Two steps back. Dig in.",
+   "二歩下がる。そこで根を張れ。"
+  ],
+  [
+   "Türme fallen. Türme werden gebaut.",
+   "Towers fall. Towers get built.",
+   "塔は倒れる。また建てる。"
+  ],
+  [
+   "Kein Wort darüber.",
+   "Not a word about it.",
+   "何も言うな。"
+  ]
+ ],
+ "continent": [
+  [
+   "{land}. Ganz. Zu.",
+   "{land}. All of it. Shut.",
+   "{land}。全部だ。封鎖する。"
+  ],
+  [
+   "Rundum Mauer. Schön.",
+   "Wall all round. Nice.",
+   "四方が壁。いいな。"
+  ],
+  [
+   "{land} ist jetzt eine Festung.",
+   "{land} is a fortress now.",
+   "{land}は今から要塞だ。"
+  ],
+  [
+   "Land für Land. Das kommt dabei heraus.",
+   "Land by land. This is what you get.",
+   "一つずつ積めば、こうなる。"
+  ],
+  [
+   "{land}. Letzter Stein gesetzt.",
+   "{land}. Last stone laid.",
+   "{land}。最後の石を置いた。"
+  ],
+  [
+   "Passt. Wackelt nicht.",
+   "Fits. Doesn't wobble.",
+   "はまった。揺れもない。"
+  ]
+ ],
+ "cards": [
+  [
+   "Karten weg. Truppen her.",
+   "Cards out. Troops in.",
+   "カードを出す。兵をもらう。"
+  ],
+  [
+   "Nachschub. Gut.",
+   "Supplies. Good.",
+   "補給か。助かる。"
+  ],
+  [
+   "Mehr Schultern für die Linie.",
+   "More shoulders for the line.",
+   "戦線に肩が増えた。"
+  ],
+  [
+   "Drei Karten. Eine Mauer.",
+   "Three cards. One wall.",
+   "カード三枚で壁一枚。"
+  ],
+  [
+   "Einreihen.",
+   "Fall in.",
+   "列に入れ。"
+  ],
+  [
+   "Papier ist dünn. Das hier ist dicker.",
+   "Paper is thin. This is thicker.",
+   "紙は薄い。兵は厚い。"
+  ]
+ ],
+ "out": [
+  [
+   "Mauer gefallen. Rook geht.",
+   "Wall's down. Rook's leaving.",
+   "壁は落ちた。ルークは去る。"
+  ],
+  [
+   "Gehalten, so lange es ging.",
+   "Held as long as it would hold.",
+   "持つだけは持たせた。"
+  ],
+  [
+   "Gut belagert. Feierabend.",
+   "Well besieged. Day's done.",
+   "いい包囲だった。今日は上がる。"
+  ],
+  [
+   "Ich baue woanders weiter.",
+   "I'll build somewhere else.",
+   "続きはよそで建てる。"
+  ]
+ ],
+ "kill": [
+  [
+   "{name}. Stark gestanden.",
+   "{name}. Stood strong.",
+   "{name}。よく立っていた。"
+  ],
+  [
+   "Letztes Tor offen. Ruh dich aus, {name}.",
+   "Last gate open. Get some rest, {name}.",
+   "最後の門が開いた。休め、{name}。"
+  ],
+  [
+   "Belagerung beendet.",
+   "Siege over.",
+   "包囲、終わり。"
+  ],
+  [
+   "{name} ist raus. Reihen schließen.",
+   "{name} is out. Close up.",
+   "{name}は抜けた。間を詰めろ。"
+  ]
+ ],
+ "reply": [
+  [
+   "Mhm.",
+   "Mhm.",
+   "ああ。"
+  ],
+  [
+   "Gehört.",
+   "Heard.",
+   "聞いた。"
+  ],
+  [
+   "Kann sein.",
+   "Could be.",
+   "かもな。"
+  ],
+  [
+   "Reden hält keine Mauer.",
+   "Talk holds up no wall.",
+   "話しても壁は立たん。"
+  ],
+  [
+   "Das waren viele Worte.",
+   "That was a lot of words.",
+   "口数が多いな。"
+  ],
+  [
+   "Ich denke drüber nach. Langsam.",
+   "I'll think about it. Slowly.",
+   "考えておく。ゆっくりな。"
+  ]
+ ]
+}

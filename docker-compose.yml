@@ -1,0 +1,220 @@
+name: bollwerk
+# the stack: web (the site), arena (the mass games), showcase (five rooms of computer players, always running) and
+# cloudflared (the tunnel),
+# built like socom-rig's. Start:
+#   docker compose --env-file .secrets/compose.env up -d
+# The host is shared with the SOCOM room: every container keeps a small CPU share (cpus <= 1.5, cpu_shares <= 128).
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: 20m
+    max-file: "3"
+services:
+  web:
+    # the same pinned Python base plus the WebAuthn library for the accounts plug-in (server/Dockerfile, built by hand:
+    # never pulled). The site's own server needs only the standard library.
+    image: bollwerk-web:1
+    pull_policy: never
+    platform: linux/amd64
+    init: true
+    # a computer player that thinks ahead (Zero) costs the referee up to a second of computing per turn
+    cpus: ${WEB_CPUS:-1.0}
+    cpu_shares: 8192          # the site comes before everything else on this host: tests, arena, cup
+    mem_limit: ${WEB_MEM:-384m}
+    # Two HTTP listeners (128 slots together) plus background work.
+    pids_limit: 256
+    # internet-facing through the tunnel: never root
+    user: "1000:1000"
+    cap_drop:
+      - ALL
+    security_opt:
+      - "no-new-privileges:true"
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,mode=1777,noexec,nosuid,nodev
+    # its own netns: the port on the host loopback only (cloudflared reaches it there)
+    networks:
+      - web
+      - games
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:8788"
+    # the site is served from disk: edit and reload, no restart (the server's own code: recreate the container)
+    volumes:
+      - type: bind
+        source: ./web/static
+        target: /site
+        read_only: true
+        bind:
+          create_host_path: false
+      # the server (standard library only) and its schema
+      - type: bind
+        source: ./server
+        target: /srv/server
+        read_only: true
+        bind:
+          create_host_path: false
+      # the referee: the rules core that judges the rooms' commands (core/wasm/referee.sh builds it; a new build is taken
+      # at the next command). Missing: the rooms go on unjudged, the System page says so
+      - type: bind
+        source: ./core/target/release
+        target: /srv/core
+        read_only: true
+        bind:
+          create_host_path: false
+      # the one writable place: the SQLite database (rooms, logs, tickets), decisions' pictures, version.json; owned by 1000:1000
+      - type: bind
+        source: ./data
+        target: /data
+        bind:
+          create_host_path: false
+      # the pictures for the owner (tools/gallery.py writes them on the host): read-only here
+      - type: bind
+        source: ./data/gallery
+        target: /data/gallery
+        read_only: true
+        bind:
+          create_host_path: false
+      # the trainer's runs (status.json, eval.csv), written on the host: read-only here, over the writable /data
+      - type: bind
+        source: ./data/training
+        target: /data/training
+        read_only: true
+        bind:
+          create_host_path: false
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      BOLLWERK_STATIC: /site
+      BOLLWERK_DATA: /data
+      BOLLWERK_REFEREE: /srv/core/bollwerk-referee
+      # on: the server leads new rooms (server.py "led rooms"). Back to off at any time: games it leads already go on
+      BOLLWERK_LED: ${BOLLWERK_LED:-off}
+      BOLLWERK_PORT: "8788"
+      BOLLWERK_ACCOUNTS: "on"
+      BOLLWERK_RP_ID: kaiserfall.com
+      BOLLWERK_ORIGIN: https://kaiserfall.com
+      BOLLWERK_REQUIRE_UV: "1"
+      # the arena's ingest (server/server.py "arena"): inside the compose network only, never published
+      BOLLWERK_INTERNAL_PORT: "8789"
+      # the showcase's finished rooms are kept as replays for six hours (five rooms write about 200 MB a day; the
+      # database's budget is below, and rooms with people in them come first)
+      BOLLWERK_SHOWCASE_DAYS: "0.25"
+      # the database may take 4 GB (about 9000 games of people, kept for good); the disk had 37 GB free on 2026-12-15
+      BOLLWERK_MAX_DB: "4294967296"
+    restart: unless-stopped
+    logging: *logging
+    # before 2026-10-02 (the plain static server, the way back if the site's server fails):
+    #   command: ["python", "-m", "http.server", "8788", "--bind", "0.0.0.0", "--directory", "/site"]
+    command: ["python", "/srv/server/server.py"]
+  # The computer players' arena (tools/arena.py + the native simulator): games at a fixed rate, status into data/arena/,
+  # and every five minutes its totals and the window's most unusual games to the server's arena ingest (the internal
+  # port, the arena key from .secrets/compose.env: ARENA_KEY). It continues from data/arena/state.json.
+  # Until 2026-10-02 it ran as a container started by hand (`bollwerk-arena`, no network); never both: two arenas would
+  # write the same files.
+  arena:
+    image: python:3.12-slim@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f
+    platform: linux/amd64
+    init: true
+    cpus: 0.02            # the owner's limit: the arena and the cup (0.03) together take 5 % of one core
+    cpu_shares: 128
+    mem_limit: 128m
+    pids_limit: 32
+    user: "1000:1000"
+    cap_drop:
+      - ALL
+    security_opt:
+      - "no-new-privileges:true"
+    read_only: true
+    networks:
+      - games
+    working_dir: /app
+    volumes:
+      - ./core/target/release/bollwerk-sim:/app/core/target/release/bollwerk-sim:ro
+      - ./core/data:/app/core/data:ro
+      - ./tools/arena.py:/app/tools/arena.py:ro
+      - ./data/arena:/data/arena
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      ARENA_SIM: /app/core/target/release/bollwerk-sim
+      ARENA_MAP: /app/core/data/worldmap.txt
+      ARENA_OUT: /data/arena
+      ARENA_RATE: "100"
+      ARENA_MIX: "2,4,6"
+      ARENA_SERVER: http://web:8789
+      ARENA_KEY: ${ARENA_KEY:-}
+    restart: unless-stopped
+    stop_grace_period: 20s
+    depends_on:
+      - web
+    logging: *logging
+    command: ["python", "tools/arena.py"]
+  # The showcase (tools/showcase.mjs): five rooms of computer players that always run, for everyone to watch. It plays
+  # with the browser's own core (web/static/engine.js + core.wasm under Node) and posts each game's log to the server's
+  # arena ingest (the internal port, the arena key from .secrets/compose.env: ARENA_KEY, the content of
+  # .secrets/arena-key). Stop: `docker compose --env-file .secrets/compose.env stop showcase` (its rooms are ended);
+  # start: `... up -d showcase`. A new core build: it ends its rooms and exits, the restart policy starts it with the new core.
+  showcase:
+    image: node:22-alpine@sha256:0a7108bf6c7bf5de370ffb1a3ed6be93d405b43ff159f681a8d18c0e2bc2e402
+    pull_policy: never
+    platform: linux/amd64
+    init: true
+    cpus: 0.5
+    cpu_shares: 128
+    mem_limit: 256m
+    pids_limit: 64
+    user: "1000:1000"
+    cap_drop:
+      - ALL
+    security_opt:
+      - "no-new-privileges:true"
+    read_only: true
+    networks:
+      - games
+    working_dir: /app
+    volumes:
+      - ./web/static:/site:ro
+      - ./tools:/app/tools:ro
+    environment:
+      SHOWCASE_SERVER: http://web:8789
+      SHOWCASE_STATIC: /site
+      SHOWCASE_ROOMS: "5"
+      ARENA_KEY: ${ARENA_KEY:-}
+      NODE_OPTIONS: --max-old-space-size=160
+    restart: unless-stopped
+    stop_grace_period: 20s
+    depends_on:
+      - web
+    logging: *logging
+    command: ["node", "tools/showcase.mjs"]
+  cloudflared:
+    image: cloudflare/cloudflared:2026.9.3@sha256:072c067d25ccbe61d46e18f0d0723255f2bb5304f7317caa95b27031520ff92c
+    network_mode: host
+    cpus: ${CF_CPUS:-0.5}
+    cpu_shares: 8192          # the site comes before everything else on this host: tests, arena, cup
+    mem_limit: ${CF_MEM:-256m}
+    pids_limit: 128
+    user: "65532:65532"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+    # Host networking reaches the origin at localhost:8080. Keep diagnostics local too.
+    volumes:
+      - type: bind
+        source: ${BOLLWERK_SECRETS:-/home/bollwerk/.secrets}/cf-tunnel-token
+        target: /run/secrets/cf-tunnel-token
+        read_only: true
+        bind:
+          create_host_path: false
+    command: tunnel --no-autoupdate --metrics 127.0.0.1:20241 run --token-file /run/secrets/cf-tunnel-token
+    logging: *logging
+    depends_on:
+      - web
+networks:
+  # Workers only need the web service's ingest, never an Internet route.
+  games:
+    driver: bridge
+    internal: true
+  web:
+    driver: bridge

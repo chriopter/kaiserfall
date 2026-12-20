@@ -1,0 +1,376 @@
+{
+  "id": "odyssee",
+  "version": 1,
+  "title": "Die Odyssee",
+  "war": {
+    "name": "Heimfahrt des Odysseus von Troja nach Ithaka (Sage)",
+    "dates": "Griechische Sage (Epos um 700 v. Chr.)",
+    "start_situation": "Eine Reise, kein Krieg: alle 33 Stationen werden zufällig an 2 bis 6 Spieler verteilt"
+  },
+  "window": {"west": 10.2, "east": 27.0, "south": 31.8, "north": 42.0},
+  "options": {"landCells": 1750, "reachKm": 215, "mountainCost": 3, "island": 1.5},
+  "design_notes": [
+    "Eine Sage, kein historischer Krieg: 'sides' ist leer, kein Gebiet hat Besitzer oder Startstärke; alle 33 Gebiete werden zufällig an 2 bis 6 Spieler verteilt.",
+    "Getrennt gehalten werden Homers Erzählung, antike Gleichsetzungen (Thukydides, Euripides, Herodot, Kallimachos, Polybios, Strabon, Plinius, Appian, Pausanias) und bloße neuzeitliche Vermutungen; wo die Karte selbst eine Station setzt (Lemnos, Kap Sunion, Südostsizilien für Thrinakia), ist das als Vermutung oder Kartenwahl gekennzeichnet.",
+    "Zu eng beieinanderliegende Orte (unter rund 50 Pixel Abstand bei 1400 Pixel Bildschirmbreite) sind mit der wichtigeren Nachbarstation zusammengefasst: Tenedos mit Troja, Kythera mit Kap Malea, Leontinoi mit dem Ätna, Formiae mit Circeii, Surrentum mit dem Averner See (während Leukosia die südlichere Sirenenlokalisierung Strabons bildet), Kap Peloros mit dem Skyllaion, Ephyra mit Dodona sowie Same und Asteris mit Ithaka.",
+    "In 'borders' steht zuerst der Reiseweg selbst in der Reihenfolge von journey.json (sea: true für Seeüberfahrten), danach reale Landwege, Küstenrouten und Seehandelswege der Antike, sodass ein kreuzungsfreies Netz ohne Sackgassen (Grad 2 bis 5) entsteht."
+  ],
+  "sides": [],
+  "groups": [
+    {"id": "aegaeis", "name": "Aufbruch durch die Ägäis", "bonus": 4},
+    {"id": "malea_kreta", "name": "Kap Malea und Kreta", "bonus": 4},
+    {"id": "libyen", "name": "Libyen und die Lotophagen", "bonus": 3},
+    {"id": "kyklopen_aiolia", "name": "Kyklopenland und Äolische Inseln", "bonus": 2},
+    {"id": "tyrrhenien", "name": "Kirke, Totenorakel und Meerenge", "bonus": 4},
+    {"id": "thrinakia_ogygia", "name": "Thrinakia, Ogygia und Scheria", "bonus": 3},
+    {"id": "heimkehr", "name": "Heimkehr nach Ithaka", "bonus": 5}
+  ],
+  "regions": [
+    {
+      "id": "troja",
+      "name": "Troja",
+      "lon": 26.24,
+      "lat": 39.96,
+      "group": "aegaeis",
+      "note": "Nach der Zerstörung Trojas bricht Odysseus mit zwölf Schiffen von der Troas zur Heimfahrt auf."
+    },
+    {
+      "id": "ismaros",
+      "name": "Ismaros",
+      "lon": 25.52,
+      "lat": 40.88,
+      "group": "aegaeis",
+      "note": "Odysseus überfällt die thrakische Kikonenstadt Ismaros bei Maroneia, tötet die Männer, versklavt die Frauen und verliert im Gegenangriff sechs Gefährten je Schiff."
+    },
+    {
+      "id": "lemnos",
+      "name": "Lemnos",
+      "lon": 25.24,
+      "lat": 39.92,
+      "group": "aegaeis",
+      "note": "Die im Epos als Sitz der Sintier und des Hephaistos (Buch 8) genannte Insel Lemnos markiert auf der Karte vermutungsweise den Sturmweg von Thrakien nach Süden; Homer nennt sie in Buch 9 nicht."
+    },
+    {
+      "id": "lesbos",
+      "name": "Lesbos",
+      "lon": 26.20,
+      "lat": 39.20,
+      "group": "aegaeis",
+      "note": "Auf Lesbos sammelt sich nach Nestors Bericht ein Teil der Heimkehrerflotte, und Odysseus besiegte dort einst Philomeleides im Ringkampf."
+    },
+    {
+      "id": "chios",
+      "name": "Chios",
+      "lon": 26.02,
+      "lat": 38.38,
+      "group": "aegaeis",
+      "note": "Vor Chios und dem windigen Kap Mimas berät die heimkehrende Flotte im Epos über die Querung der offenen Ägäis."
+    },
+    {
+      "id": "delos",
+      "name": "Delos",
+      "lon": 25.27,
+      "lat": 37.40,
+      "group": "aegaeis",
+      "note": "Auf Delos sah Odysseus nach eigener Erzählung vor Nausikaa den jungen Palmbaum am Altar des Apollon."
+    },
+    {
+      "id": "sunion",
+      "name": "Kap Sunion",
+      "lon": 23.95,
+      "lat": 37.80,
+      "points": [[23.34, 38.00]],
+      "group": "malea_kreta",
+      "note": "Auf dem Seeweg vor dem in Buch 3 genannten Kap Sunion setzt die Karte vermutungsweise den unbenannten Rastplatz an, wo die Besatzungen im Sturm zwei Tage ruhen und am dritten weitersegeln."
+    },
+    {
+      "id": "malea",
+      "name": "Kap Malea",
+      "lon": 23.14,
+      "lat": 36.52,
+      "points": [[23.03, 36.63], [22.94, 36.74]],
+      "group": "malea_kreta",
+      "note": "Beim Umrunden von Kap Malea reißen Strömung und Nordsturm die Schiffe an Kythera vorbei neun Tage auf das offene Meer hinaus."
+    },
+    {
+      "id": "sparta",
+      "name": "Sparta",
+      "lon": 22.42,
+      "lat": 37.10,
+      "group": "malea_kreta",
+      "note": "In Sparta empfängt Menelaos den nach seinem Vater suchenden Telemachos und berichtet von Odysseus' Aufenthalt bei Kalypso."
+    },
+    {
+      "id": "kydonia",
+      "name": "Kydonia",
+      "lon": 23.98,
+      "lat": 35.45,
+      "group": "malea_kreta",
+      "note": "In das westkretische Siedlungsgebiet der Kydonen treibt im Epos der Sturm vor Kap Malea abgetriebene Schiffe."
+    },
+    {
+      "id": "knossos",
+      "name": "Knossos",
+      "lon": 25.16,
+      "lat": 35.30,
+      "group": "malea_kreta",
+      "note": "Knossos und seinen Hafen Amnisos mit der Grotte der Eileithyia nennt der verkleidete Odysseus in einer Trugrede als Schutzhafen nach einem Sturm vor Malea auf der Hinfahrt nach Troja."
+    },
+    {
+      "id": "meninx",
+      "name": "Meninx",
+      "lon": 10.88,
+      "lat": 33.80,
+      "points": [[10.98, 33.48]],
+      "group": "libyen",
+      "note": "Auf der von Polybios und Strabon mit dem Land der Lotophagen gleichgesetzten Insel Meninx verlieren Kundschafter durch die süße Lotosfrucht den Willen zur Heimkehr."
+    },
+    {
+      "id": "kinyps",
+      "name": "Kinyps",
+      "lon": 14.35,
+      "lat": 32.56,
+      "group": "libyen",
+      "note": "Westlich des Flusses Kinyps, auf einer Landzunge vor dem Gebiet der Gindanen, verortete Herodot die Lotophagen; die Karte markiert hier den Küstenfluss Kinyps."
+    },
+    {
+      "id": "euesperides",
+      "name": "Euesperides",
+      "lon": 20.08,
+      "lat": 32.12,
+      "group": "libyen",
+      "note": "An der Großen Syrte nennt Plinius eine Küste der Lotophagen bis zu den Altären der Philainer, nicht bei Euesperides selbst; Euesperides erschließt den Ostrand der Syrten-Etappe."
+    },
+    {
+      "id": "kyrene",
+      "name": "Kyrene",
+      "lon": 21.86,
+      "lat": 32.82,
+      "group": "libyen",
+      "note": "Das herdenreiche Libyen nennt das Epos als Ziel von Seefahrten ab Kreta und von Menelaos' Irrfahrt; die griechische Stadt Kyrene wurde erst um 631 v. Chr. gegründet."
+    },
+    {
+      "id": "eryx",
+      "name": "Eryx",
+      "lon": 12.62,
+      "lat": 38.02,
+      "group": "kyklopen_aiolia",
+      "note": "Der Westen Siziliens entspricht dem im Epos genannten Sikanien, wo sich nach Thukydides auch Flüchtlinge aus dem zerstörten Troja am Eryx niederließen."
+    },
+    {
+      "id": "aetna",
+      "name": "Ätna",
+      "lon": 14.95,
+      "lat": 37.72,
+      "points": [[14.05, 37.15]],
+      "group": "kyklopen_aiolia",
+      "note": "Am Ätna in Ostsizilien verorteten Euripides und Strabon die Höhle des Kyklopen Polyphem, den Odysseus blendet; Thukydides nennt die Kyklopen nur frühe Bewohner Siziliens."
+    },
+    {
+      "id": "lipara",
+      "name": "Lipara",
+      "lon": 14.95,
+      "lat": 38.52,
+      "group": "kyklopen_aiolia",
+      "note": "Auf den seit Thukydides mit Aiolia gleichgesetzten Liparischen Inseln übergibt Äolos den Windsack und weist die nach dessen Öffnung zurückgetriebene Flotte ab."
+    },
+    {
+      "id": "circeii",
+      "name": "Circeii",
+      "lon": 13.06,
+      "lat": 41.23,
+      "group": "tyrrhenien",
+      "note": "Nach dem Verlust von elf Schiffen bei den im nahen Formiae lokalisierten Laistrygonen verbringt Odysseus ein Jahr auf Kirkes Insel (im Epos im Osten, antik mit Kap Circeii gleichgesetzt) und kehrt nach der Nekyia zurück."
+    },
+    {
+      "id": "avernus",
+      "name": "Averner See",
+      "lon": 14.07,
+      "lat": 40.84,
+      "group": "tyrrhenien",
+      "note": "Am Kratersee Avernus bei Cumae verorteten nach Strabon ältere Autoren wie Ephoros das Totenorakel, an dem Odysseus den Seher Teiresias befragt."
+    },
+    {
+      "id": "leukosia",
+      "name": "Leukosia",
+      "lon": 14.95,
+      "lat": 40.25,
+      "group": "tyrrhenien",
+      "note": "Vor der nach einer Sirene benannten Insel Leukosia am Golf von Poseidonia lässt sich Odysseus an den Mast binden, um den Gesang der Sirenen zu überleben."
+    },
+    {
+      "id": "temesa",
+      "name": "Temesa",
+      "lon": 16.15,
+      "lat": 39.06,
+      "group": "tyrrhenien",
+      "note": "Homers Kupferort Temesa suchte Strabon in Bruttium (andere auf Zypern); dort zeigte man ein Heroon des getöteten Gefährten Polites, nach Pausanias eines gesteinigten Seemanns, dem jährlich ein Mädchen überlassen werden musste."
+    },
+    {
+      "id": "skyllaion",
+      "name": "Skyllaion",
+      "lon": 15.80,
+      "lat": 38.24,
+      "group": "tyrrhenien",
+      "note": "An der Straße von Messina, die schon Thukydides als Charybdis deutete (später am Felsen Skyllaion verortet), verliert Odysseus sechs Ruderer an die Skylla."
+    },
+    {
+      "id": "ortygia",
+      "name": "Thrinakia (Sizilien)",
+      "lon": 15.05,
+      "lat": 37.05,
+      "group": "thrinakia_ogygia",
+      "note": "Thrinakia setzten antike Autoren mit Sizilien gleich (Lokaltradition der Heliosrinder bei Mylai und Messana); die Karte setzt das Gebiet an den Südosten bei Syrakus (Ortygia), doch Homers Ortygia meint nicht Syrakus."
+    },
+    {
+      "id": "gaudos",
+      "name": "Gaudos (wohl Gozo)",
+      "lon": 14.25,
+      "lat": 36.03,
+      "group": "thrinakia_ogygia",
+      "note": "Auf Gaudos (von Kallimachos mit Ogygia identifiziert; antik zwischen Gozo und Gavdos verwechselt) hält Kalypso den schiffbrüchigen Odysseus sieben Jahre fest, ehe er ein Floß baut."
+    },
+    {
+      "id": "kerkyra",
+      "name": "Kerkyra",
+      "lon": 19.86,
+      "lat": 39.62,
+      "group": "thrinakia_ogygia",
+      "note": "Auf dem schon bei Thukydides als Phaiakenland Scheria geltenden Kerkyra nehmen Nausikaa und König Alkinoos den Gestrandeten auf und lassen ihn nach Ithaka rudern."
+    },
+    {
+      "id": "metapontion",
+      "name": "Metapontion",
+      "lon": 16.81,
+      "lat": 40.38,
+      "group": "thrinakia_ogygia",
+      "note": "Metapontion am Golf von Tarent setzten antike Scholien mit der Stadt Alybas gleich, aus der Odysseus in seiner Trugrede vor Laertes zu stammen vorgibt (andere nannten Thrakien)."
+    },
+    {
+      "id": "dodona",
+      "name": "Dodona",
+      "lon": 20.79,
+      "lat": 39.55,
+      "group": "heimkehr",
+      "note": "Vom Zeusorakel von Dodona in Thesprotien erzählt Odysseus in einer Trugrede; ins nahe Ephyra fuhr er laut Athene vor dem Krieg, um Pfeilgift zu holen."
+    },
+    {
+      "id": "iolkos",
+      "name": "Iolkos",
+      "lon": 22.94,
+      "lat": 39.37,
+      "group": "heimkehr",
+      "note": "Von der herdenreichen Hafenstadt Iolkos am Pagasäischen Golf und von Jasons Fahrt mit der Argo erfährt Odysseus in der Unterwelt und durch Kirke."
+    },
+    {
+      "id": "parnassos",
+      "name": "Parnassos",
+      "lon": 22.52,
+      "lat": 38.50,
+      "group": "heimkehr",
+      "note": "Am Parnassos erhielt der junge Odysseus bei seinem Großvater Autolykos auf der Eberjagd die Narbe, an der Eurykleia den Heimkehrer erkennt."
+    },
+    {
+      "id": "pheai",
+      "name": "Pheai",
+      "lon": 21.38,
+      "lat": 37.72,
+      "group": "heimkehr",
+      "note": "An der Hafenstadt Pheai vor Elis segelt Telemachos auf der Rückfahrt nach Ithaka vorbei, um dem Hinterhalt der Freier auszuweichen."
+    },
+    {
+      "id": "pylos",
+      "name": "Pylos",
+      "lon": 21.69,
+      "lat": 37.00,
+      "group": "heimkehr",
+      "note": "In Pylos befragt Telemachos den alten Nestor nach dem Schicksal seines Vaters seit dem Aufbruch vor Troja."
+    },
+    {
+      "id": "ithaka",
+      "name": "Ithaka",
+      "lon": 20.67,
+      "lat": 38.38,
+      "group": "heimkehr",
+      "note": "Im zwanzigsten Jahr nach dem Aufbruch landet Odysseus auf Ithaka, tötet mit Telemachos die Freier sowie zwölf versklavte Frauen und kehrt zu Penelope zurück."
+    }
+  ],
+  "borders": [
+    {"a": "troja", "b": "ismaros", "sea": true, "note": "Reiseweg 1: Überfahrt von der Troas an die thrakische Küste der Kikonen"},
+    {"a": "ismaros", "b": "lemnos", "sea": true, "note": "Reiseweg 2: Nordsturm von Thrakien südwärts in die Ägäis"},
+    {"a": "lemnos", "b": "sunion", "sea": true, "note": "Reiseweg 3: Fahrt durch die westliche Ägäis zur Küste vor Attika und Südeuboia"},
+    {"a": "sunion", "b": "malea", "sea": true, "note": "Reiseweg 4: Weiterfahrt durch das Myrtoische Meer nach Kap Malea"},
+    {"a": "malea", "b": "meninx", "sea": true, "note": "Reiseweg 5: Neuntägige Sturmtrift an Kythera vorbei zu den Lotophagen"},
+    {"a": "meninx", "b": "aetna", "sea": true, "note": "Reiseweg 6: Überfahrt von der Kleinen Syrte nach Sizilien ins Land der Kyklopen"},
+    {"a": "aetna", "b": "lipara", "sea": true, "note": "Reiseweg 7: Fahrt von Nordostsizilien zu den Inseln des Äolos"},
+    {"a": "lipara", "b": "circeii", "sea": true, "note": "Reiseweg 8: Ruderfahrt über das Tyrrhenische Meer an die Küste Latiums"},
+    {"a": "circeii", "b": "avernus", "note": "Reiseweg 9 und 10: Küstenweg zwischen Kirkes Kap Circeii und dem Totenorakel am Averner See (hin und zurück)"},
+    {"a": "circeii", "b": "leukosia", "sea": true, "note": "Reiseweg 11: Küstenfahrt von Circeii an den Sirenen vor Leukosia vorbei"},
+    {"a": "leukosia", "b": "skyllaion", "sea": true, "note": "Reiseweg 12: Seeweg entlang Lukanien und Bruttium zur Meerenge der Skylla"},
+    {"a": "skyllaion", "b": "ortygia", "sea": true, "note": "Reiseweg 13: Ausfahrt aus der Straße von Messina an die Ostküste Siziliens (Thrinakia)"},
+    {"a": "ortygia", "b": "gaudos", "sea": true, "note": "Reiseweg 14: Neuntägiges Treiben nach dem Schiffbruch über den Maltakanal zur Insel der Kalypso"},
+    {"a": "gaudos", "b": "kerkyra", "sea": true, "note": "Reiseweg 15: Siebzehntägige Floßfahrt über das Ionische Meer zum Phaiakenland"},
+    {"a": "kerkyra", "b": "ithaka", "sea": true, "note": "Reiseweg 16: Nächtliche Überfahrt auf dem Phaiakenschiff nach Ithaka"},
+    {"a": "troja", "b": "lemnos", "sea": true, "note": "Nordägäischer Seeweg zwischen Troas und Lemnos"},
+    {"a": "troja", "b": "lesbos", "sea": true, "note": "Küstenroute der Heimkehrer von der Troas nach Lesbos (Odyssee 3,169)"},
+    {"a": "lemnos", "b": "lesbos", "sea": true, "note": "Seeweg zwischen Lemnos und Lesbos"},
+    {"a": "lemnos", "b": "iolkos", "sea": true, "note": "Nordägäische Schiffsroute südlich der Chalkidike zum Pagasäischen Golf"},
+    {"a": "lesbos", "b": "chios", "sea": true, "note": "Ostägäische Küstenfahrt vor dem Kap Mimas (Odyssee 3,170–172)"},
+    {"a": "chios", "b": "delos", "sea": true, "note": "Seeweg von Chios zu den Kykladen"},
+    {"a": "delos", "b": "sunion", "sea": true, "note": "Kykladenroute nach Attika"},
+    {"a": "delos", "b": "knossos", "sea": true, "note": "Südägäischer Seeweg über die Kykladen nach Kreta"},
+    {"a": "sunion", "b": "parnassos", "note": "Landweg von Attika über Böotien nach Phokis"},
+    {"a": "sunion", "b": "sparta", "note": "Landweg über den Isthmus von Korinth und die Argolis"},
+    {"a": "sparta", "b": "malea", "note": "Eurotastal zur lakonischen Halbinsel"},
+    {"a": "sparta", "b": "pylos", "note": "Wagenweg des Telemachos zwischen Pylos und Sparta (Odyssee 3,481–497)"},
+    {"a": "sparta", "b": "pheai", "note": "Landweg durch Arkadien und das Alpheiostal nach Elis"},
+    {"a": "malea", "b": "kydonia", "sea": true, "note": "Seeweg von Kap Malea und Kythera nach Westkreta (Odyssee 3,287–292)"},
+    {"a": "kydonia", "b": "knossos", "note": "Kretische Längsverbindung zwischen Kydonia und Knossos"},
+    {"a": "kydonia", "b": "kyrene", "sea": true, "note": "Kürzeste Überfahrt von Westkreta nach Libyen (Strabon 17,3,20)"},
+    {"a": "knossos", "b": "kyrene", "sea": true, "note": "Seeweg von Mittelkreta an die libysche Küste (Odyssee 14,295–300)"},
+    {"a": "kyrene", "b": "euesperides", "note": "Küsten- und Hochlandweg der Kyrenaika"},
+    {"a": "euesperides", "b": "kinyps", "sea": true, "note": "Küstenschifffahrt quer über die Große Syrte"},
+    {"a": "kinyps", "b": "meninx", "note": "Tripolitanischer Küstenweg zur Kleinen Syrte"},
+    {"a": "meninx", "b": "eryx", "sea": true, "note": "Straße von Sizilien zwischen Nordafrika und Westsizilien"},
+    {"a": "meninx", "b": "gaudos", "sea": true, "note": "Seeweg von der Kleinen Syrte nach Gaudos"},
+    {"a": "eryx", "b": "aetna", "note": "Sizilisches Binnenland zwischen dem Eryx und dem Ätna"},
+    {"a": "eryx", "b": "lipara", "sea": true, "note": "Nordküstenroute Siziliens zu den Äolischen Inseln"},
+    {"a": "eryx", "b": "circeii", "sea": true, "note": "Westlicher Tyrrhenischer Handelsweg zwischen Westsizilien und Latium"},
+    {"a": "aetna", "b": "ortygia", "note": "Ostküste Siziliens zwischen Katane und Syrakus"},
+    {"a": "aetna", "b": "skyllaion", "sea": true, "note": "Straße von Messina zwischen Nordostsizilien und Kalabrien"},
+    {"a": "avernus", "b": "leukosia", "note": "Kampanischer Küstenweg über den Golf von Salerno"},
+    {"a": "leukosia", "b": "temesa", "note": "Küsten- und Bergland Lukaniens nach Bruttium"},
+    {"a": "leukosia", "b": "metapontion", "note": "Landweg von Poseidonia durch Lukanien zum Golf von Tarent"},
+    {"a": "temesa", "b": "skyllaion", "note": "Bruttische Halbinsel bis zum Felsen Skyllaion"},
+    {"a": "temesa", "b": "metapontion", "note": "Küstenweg am Golf von Tarent über Sybaris nach Metapontion"},
+    {"a": "metapontion", "b": "kerkyra", "sea": true, "note": "Straße von Otranto zwischen Unteritalien und Kerkyra"},
+    {"a": "kerkyra", "b": "dodona", "sea": true, "note": "Meerenge von Kerkyra zur Küste von Thesprotien"},
+    {"a": "dodona", "b": "iolkos", "note": "Passweg über den Pindos von Epirus nach Thessalien"},
+    {"a": "dodona", "b": "parnassos", "note": "Landweg durch Ätolien nach Phokis"},
+    {"a": "dodona", "b": "ithaka", "sea": true, "note": "Küstenfahrt von Thesprotien nach Ithaka (Odyssee 14,334–335)"},
+    {"a": "iolkos", "b": "parnassos", "note": "Landweg über die Thermopylen nach Phokis"},
+    {"a": "parnassos", "b": "pheai", "sea": true, "note": "Meerenge am Ausgang des Korinthischen Golfs"},
+    {"a": "parnassos", "b": "ithaka", "sea": true, "note": "Seeweg aus dem Golf von Patras nach Ithaka"},
+    {"a": "pheai", "b": "pylos", "note": "Westküste der Peloponnes von Elis nach Messenien"},
+    {"a": "pheai", "b": "ithaka", "sea": true, "note": "Seeweg des Telemachos von Pheai nach Ithaka (Odyssee 15,297–300)"}
+  ],
+  "features": [
+    {"type": "city", "name": "Troja", "lon": 26.24, "lat": 39.96},
+    {"type": "city", "name": "Knossos", "lon": 25.16, "lat": 35.30},
+    {"type": "city", "name": "Sparta", "lon": 22.43, "lat": 37.08},
+    {"type": "city", "name": "Pylos", "lon": 21.70, "lat": 37.03},
+    {"type": "city", "name": "Syrakus", "lon": 15.29, "lat": 37.06},
+    {"type": "city", "name": "Cumae", "lon": 14.05, "lat": 40.85},
+    {"type": "city", "name": "Kyrene", "lon": 21.86, "lat": 32.82},
+    {"type": "city", "name": "Metapontion", "lon": 16.81, "lat": 40.38},
+    {"type": "river", "name": "Acheron", "points": [[20.72, 39.42], [20.60, 39.30], [20.48, 39.23]]},
+    {"type": "river", "name": "Alpheios", "points": [[22.15, 37.45], [21.80, 37.58], [21.45, 37.64]]},
+    {"type": "river", "name": "Eurotas", "points": [[22.35, 37.28], [22.44, 37.05], [22.68, 36.82]]},
+    {"type": "river", "name": "Hebros", "points": [[26.35, 41.70], [26.30, 41.25], [26.08, 40.78]]},
+    {"type": "mountains", "name": "Apennin", "points": [[13.40, 41.90], [14.30, 41.40], [15.30, 40.70], [16.10, 39.80], [16.30, 38.90]]},
+    {"type": "mountains", "name": "Pindos", "points": [[20.90, 40.40], [21.40, 39.60], [21.70, 38.90]]},
+    {"type": "mountains", "name": "Taygetos", "points": [[22.22, 37.35], [22.34, 36.95], [22.44, 36.50]]},
+    {"type": "mountains", "name": "Idagebirge (Kreta)", "points": [[24.05, 35.32], [24.78, 35.22], [25.48, 35.15]]},
+    {"type": "mountains", "name": "Idagebirge (Troas)", "points": [[26.18, 39.62], [26.65, 39.72], [26.92, 39.78]]}
+  ]
+}

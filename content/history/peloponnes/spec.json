@@ -1,0 +1,1756 @@
+{
+  "id": "peloponnes",
+  "version": 1,
+  "title": "Der Peloponnesische Krieg",
+  "war": {
+    "name": "Peloponnesischer Krieg",
+    "from": "431 v. Chr.",
+    "to": "404 v. Chr.",
+    "start_situation": "Frühjahr 431 v. Chr., zu Kriegsbeginn beim nächtlichen Überfall Thebens auf Plataiai"
+  },
+  "window": {
+    "west": 11.5,
+    "east": 31.0,
+    "south": 34.3,
+    "north": 42.5
+  },
+  "design_notes": [
+    "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und See); was dort nicht steht, soll nicht benachbart sein.",
+    "Der Kartenausschnitt umfasst alle Schauplätze des Krieges: von Sizilien und Unteritalien über das griechische Festland, Makedonien, Thrakien und die Ägäis bis zu den westlichen Satrapien des Perserreiches in Kleinasien.",
+    "Zusammengelegt für gut spielbare Regionen: Korinth (mit Sikyon) und das verbündete Megara am Isthmus; Zakynthos (schon im Frühjahr 431 mit Athen verbündet) und Kephallenia (Anschluss im Sommer 431); Samos mit den ionischen Küstenstädten; die drei rhodischen Poleis Lindos, Ialysos und Kameiros mit Kos. Die umkämpfte Chalkidike ist Korinth zugeordnet, weil dessen Kolonie Potidaia (mit einem Hilfskorps unter Aristeus) und Olynthos im Frühjahr 431 im offenen Aufstand gegen Athen standen, während ein athenisches Heer Potidaia belagerte und Küstenorte wie Torone bis 424/423 beim Seebund blieben.",
+    "Die Truppenstärken (2 bis 7) gleichen die strategische Ausgangslage für das Spiel aus und stellen keine wörtlichen Heereszahlen dar (dossier.md).",
+    "Ausschnitt und Zusatzpunkte ('points'), 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Die Flächen sind Spielflächen und keine vermessenen Grenzen; an den Rändern enden sie nach einer festen Entfernung (reachKm), das Land dahinter ist Umgebung.",
+    "Vereinfachung für das Spiel: Athens Machtbereich ist auf zwei stets verbündete Seiten verteilt (beide 'ally: 1'). 'Athen' hält Attika, Euböa, Lemnos, Amphipolis und die verbündeten Kerkyra, Akarnanien und Zakynthos; 'Attischer Seebund' die Bundesstädte der Inseln, der Meerengen und Kleinasiens. Der Seebund stand unter Athens Führung und war kein selbständiger Gegenspieler; nur Lesbos und Chios stellten noch eigene Schiffe.",
+    "Das Perserreich ist keine eigene Macht: Im Frühjahr 431 v. Chr. stand es außerhalb des Krieges und trat erst 412/411 v. Chr. auf Spartas Seite. Seine Satrapien beginnen unabhängig. Syrakus gehört zu Spartas Bündnis, weil es schon zu Kriegsbeginn zu dessen Seite gezählt wurde, griff aber anfangs nicht ein.",
+    "Die Truppenzahlen und zwei Gruppenboni sind nach Probepartien der Computer angepasst und keine Heeresstärken.",
+    "Die kleinen Inseln sind vereinfacht und größer gezeichnet, als sie sind; die Kykladen bestehen auch auf dem Brett aus mehreren Inseln, die ein Gebiet sind."
+  ],
+  "sides": [
+    {
+      "id": "athen",
+      "ally": 1,
+      "name": "Athen",
+      "colour": "#2b6cb0",
+      "leader": "Strategen der Volksversammlung; Perikles, später Kleon, Nikias, Alkibiades",
+      "human": true
+    },
+    {
+      "id": "seebund",
+      "ally": 1,
+      "name": "Attischer Seebund",
+      "colour": "#63b3ed",
+      "leader": "Bundesstädte und Inseln unter Athens Führung; Lesbos und Chios mit eigenen Schiffen",
+      "human": false,
+      "minor": true
+    },
+    {
+      "id": "sparta",
+      "ally": 2,
+      "name": "Sparta",
+      "colour": "#b3261e",
+      "leader": "König Archidamos II. und die Ephoren; später Brasidas, Agis II., Lysander",
+      "human": false
+    },
+    {
+      "id": "korinth",
+      "ally": 2,
+      "name": "Korinth",
+      "colour": "#22948c",
+      "leader": "Oligarchischer Rat; Feldherr Aristeus",
+      "human": false,
+      "minor": true
+    },
+    {
+      "id": "theben",
+      "ally": 2,
+      "name": "Theben",
+      "colour": "#3d8238",
+      "leader": "Böotarchen des Böotischen Bundes; Pythangelos und Diemporos, später Pagondas",
+      "human": false,
+      "minor": true
+    },
+    {
+      "id": "syrakus",
+      "ally": 2,
+      "name": "Syrakus",
+      "colour": "#d9a01b",
+      "leader": "Volksversammlung; später Feldherr Hermokrates, ab 405 v. Chr. Tyrann Dionysios I.",
+      "human": false,
+      "minor": true
+    },
+    {
+      "id": "neutral",
+      "name": "Unabhängige",
+      "colour": "#8a8478",
+      "human": false,
+      "neutral": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "peloponnes",
+      "name": "Peloponnes",
+      "bonus": 5
+    },
+    {
+      "id": "mittelgriechenland",
+      "name": "Attika und Mittelgriechenland",
+      "bonus": 4
+    },
+    {
+      "id": "nordwesten",
+      "name": "Nordwestgriechenland und Ionische Inseln",
+      "bonus": 4
+    },
+    {
+      "id": "norden",
+      "name": "Makedonien und Thrakien",
+      "bonus": 4
+    },
+    {
+      "id": "aegaeis",
+      "name": "Ägäische Inseln",
+      "bonus": 5
+    },
+    {
+      "id": "kleinasien",
+      "name": "Kleinasien",
+      "bonus": 5
+    },
+    {
+      "id": "westen",
+      "name": "Sizilien und Großgriechenland",
+      "bonus": 5
+    }
+  ],
+  "regions": [
+    {
+      "id": "lakonien",
+      "name": "Lakonien",
+      "lon": 22.45,
+      "lat": 37.05,
+      "group": "peloponnes",
+      "holder": "sparta",
+      "strength": 7,
+      "note": "Kernland der Lakedaimonier im Eurotastal, bewirtschaftet von versklavten Heloten, mit den Städten der Periöken und der vorgelagerten Insel Kythera, die Athen 424 v. Chr. besetzte.",
+      "points": [
+        [
+          22.95,
+          36.75
+        ]
+      ]
+    },
+    {
+      "id": "messenien",
+      "name": "Messenien",
+      "lon": 21.92,
+      "lat": 37.15,
+      "group": "peloponnes",
+      "holder": "sparta",
+      "strength": 1,
+      "note": "Von Sparta unterworfenes Fruchtland westlich des Taygetos; 425 v. Chr. befestigte Athen an der Küste Pylos und nahm auf Sphakteria 292 Peloponnesier gefangen, darunter rund 120 Spartiaten."
+    },
+    {
+      "id": "arkadien",
+      "name": "Arkadien",
+      "lon": 22.25,
+      "lat": 37.56,
+      "group": "peloponnes",
+      "holder": "sparta",
+      "strength": 2,
+      "note": "Hochland mit Tegea und Mantineia, 431 v. Chr. im Peloponnesischen Bund unter Spartas Führung; Mantineia trat später auf die Seite von Argos und Athen und unterlag Sparta 418 v. Chr."
+    },
+    {
+      "id": "elis",
+      "name": "Elis",
+      "lon": 21.52,
+      "lat": 37.78,
+      "group": "peloponnes",
+      "holder": "sparta",
+      "strength": 2,
+      "note": "Landschaft mit dem Heiligtum von Olympia und dem Hafen Kyllene; stellte 431 v. Chr. Schiffe und Geld für den Peloponnesischen Bund und brach 420 v. Chr. mit Sparta."
+    },
+    {
+      "id": "achaia",
+      "name": "Achaia",
+      "lon": 21.98,
+      "lat": 38.08,
+      "group": "peloponnes",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Küste am Korinthischen Golf; nach Thukydides hielten die Achaier zu Kriegsbeginn 431 v. Chr. bis auf Pellene Neutralität, bevor sie sich später dem spartanischen Bündnis anschlossen."
+    },
+    {
+      "id": "argolis",
+      "name": "Argolis",
+      "lon": 22.92,
+      "lat": 37.65,
+      "group": "peloponnes",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Argos wahrte 431 v. Chr. aufgrund eines dreißigjährigen Friedens mit Sparta Neutralität (kleinere Küstenorte der östlichen Halbinsel wie Epidauros standen zu Sparta); ab 420 v. Chr. kämpfte Argos mit Athen.",
+      "points": [
+        [
+          23.2,
+          37.45
+        ]
+      ],
+      "weight": 1.2
+    },
+    {
+      "id": "korinthia",
+      "name": "Korinth und Megaris",
+      "lon": 22.86,
+      "lat": 37.9,
+      "group": "peloponnes",
+      "holder": "korinth",
+      "strength": 6,
+      "note": "Landenge des Isthmus mit Korinth und seinen zwei Häfen, Sikyon sowie dem verbündeten Megara, das Athen durch das Megarische Psephisma von seinen Märkten und den Häfen des Seebunds ausschloss.",
+      "points": [
+        [
+          23.25,
+          38.02
+        ]
+      ],
+      "weight": 1.35
+    },
+    {
+      "id": "attika",
+      "name": "Attika",
+      "lon": 23.82,
+      "lat": 38.0,
+      "group": "mittelgriechenland",
+      "holder": "athen",
+      "strength": 6,
+      "note": "Athen mit den Langen Mauern zum Piräus, Salamis, Ägina (dessen Bewohner Athen im Sommer 431 v. Chr. vertrieb) und den von Tausenden Versklavten betriebenen Silbergruben von Laureion; 430 v. Chr. wütete in der Stadt die Seuche, 413 v. Chr. besetzte Sparta Dekeleia.",
+      "points": [
+        [
+          23.5,
+          38.1
+        ]
+      ],
+      "weight": 1.25
+    },
+    {
+      "id": "euboea",
+      "name": "Euböa",
+      "lon": 23.9,
+      "lat": 38.58,
+      "group": "mittelgriechenland",
+      "holder": "athen",
+      "strength": 6,
+      "note": "Seit der Niederschlagung des Aufstands von 446 v. Chr. tributpflichtige Städte um Chalkis und Eretria; wichtiges Versorgungsland Athens, das nach der Seeschlacht bei Eretria 411 v. Chr. abfiel.",
+      "points": [
+        [
+          23.2,
+          38.9
+        ],
+        [
+          24.3,
+          38.2
+        ]
+      ]
+    },
+    {
+      "id": "boeotien",
+      "name": "Böotien",
+      "lon": 23.18,
+      "lat": 38.34,
+      "group": "mittelgriechenland",
+      "holder": "theben",
+      "strength": 7,
+      "note": "Böotischer Bund unter Führung Thebens; der nächtliche Überfall auf das mit Athen verbündete Plataiai im Frühjahr 431 v. Chr. eröffnete den Krieg, 427 wurde Plataiai zerstört, 424 siegte Böotien bei Delion.",
+      "weight": 1.2
+    },
+    {
+      "id": "phokis",
+      "name": "Phokis und Lokris",
+      "lon": 22.58,
+      "lat": 38.6,
+      "group": "mittelgriechenland",
+      "holder": "sparta",
+      "strength": 1,
+      "note": "Landschaften um den Parnass mit dem Orakel von Delphi und die östlichen Lokrer gegenüber Euböa; standen 431 v. Chr. im Bündnis Spartas und stellten Reiterei."
+    },
+    {
+      "id": "thessalien",
+      "name": "Thessalien",
+      "lon": 22.3,
+      "lat": 39.55,
+      "group": "mittelgriechenland",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Weite Ebenen um Larissa und Pharsalos unter Adelsherrschaft; kein Mitglied der großen Kriegsbündnisse, doch sandten einzelne Städte im Sommer 431 v. Chr. kraft alter Verträge Reiter nach Athen, während Oligarchen 424 Brasidas durchs Land geleiteten."
+    },
+    {
+      "id": "aitolien",
+      "name": "Aitolien",
+      "lon": 21.75,
+      "lat": 38.68,
+      "group": "nordwesten",
+      "holder": "neutral",
+      "strength": 1,
+      "note": "Unabhängiger Stammesbund im Bergland, der 426 v. Chr. ein athenisches Heer unter Demosthenes bei Aigition schlug; am schmalen Küstensaum lag Naupaktos, Athens Stützpunkt messenischer Geflüchteter."
+    },
+    {
+      "id": "akarnanien",
+      "name": "Akarnanien",
+      "lon": 21.05,
+      "lat": 38.75,
+      "group": "nordwesten",
+      "holder": "athen",
+      "strength": 2,
+      "note": "Westlich des Acheloos gelegene Städte um Stratos, die zu Kriegsbeginn 431 v. Chr. mehrheitlich (außer Oiniadai) mit Athen verbündet waren und 429 sowie 426/425 v. Chr. Vorstöße Ambrakias und Spartas abwehrten."
+    },
+    {
+      "id": "ambrakia",
+      "name": "Ambrakia und Leukas",
+      "lon": 20.92,
+      "lat": 39.25,
+      "group": "nordwesten",
+      "holder": "korinth",
+      "strength": 2,
+      "note": "Tochterstädte Korinths am Ambrakischen Golf und im Ionischen Meer (mit Anaktorion), die seit Kriegsbeginn Schiffe und Hopliten stellten; Ambrakia erlitt 426/425 v. Chr. bei Olpai und Idomene schwere Verluste."
+    },
+    {
+      "id": "epirus",
+      "name": "Epirus",
+      "lon": 20.55,
+      "lat": 39.95,
+      "group": "nordwesten",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Stammesgebiete der Chaoner, Thesprotier und Molosser; 431 v. Chr. bündnisfrei, 429 v. Chr. beteiligten sich epirotische Kontingente am erfolglosen Feldzug gegen Akarnanien."
+    },
+    {
+      "id": "illyrien",
+      "name": "Illyrien und Epidamnos",
+      "lon": 19.78,
+      "lat": 41.05,
+      "group": "nordwesten",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Illyrische Stämme sowie die Küstenstädte Epidamnos und Apollonia; der Bürgerkrieg in Epidamnos ab 435 v. Chr. entzündete den Konflikt zwischen Kerkyra und Korinth."
+    },
+    {
+      "id": "kerkyra",
+      "name": "Kerkyra",
+      "lon": 19.83,
+      "lat": 39.7,
+      "group": "nordwesten",
+      "holder": "athen",
+      "strength": 5,
+      "note": "Flottenstarke Insel, seit 433 v. Chr. durch ein Defensivbündnis mit Athen gegen ihre Mutterstadt Korinth verbunden; ab 427 v. Chr. Schauplatz eines blutigen Bürgerkriegs zwischen Demokraten und Oligarchen."
+    },
+    {
+      "id": "zakynthos",
+      "name": "Zakynthos und Kephallenia",
+      "lon": 20.58,
+      "lat": 38.18,
+      "group": "nordwesten",
+      "holder": "athen",
+      "strength": 2,
+      "note": "Ionische Inseln vor Elis; Zakynthos gehörte schon im Frühjahr 431 v. Chr. zu Athens Verbündeten, die vier Städte Kephallenias traten im Sommer 431 kampflos auf athenische Seite.",
+      "points": [
+        [
+          20.8,
+          37.78
+        ]
+      ]
+    },
+    {
+      "id": "obermakedonien",
+      "name": "Obermakedonien",
+      "lon": 21.45,
+      "lat": 40.48,
+      "group": "norden",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Autonome Bergfürstentümer wie Lynkestis und Elimeia; gegen den Lynkesterkönig Arrhabaios führten Perdikkas II. und Brasidas 424 und 423 v. Chr. wechselvolle Feldzüge."
+    },
+    {
+      "id": "makedonien",
+      "name": "Niedermakedonien",
+      "lon": 22.32,
+      "lat": 40.62,
+      "group": "norden",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Argeadenreich König Perdikkas' II. um den alten Königssitz Aigai und Therme; Perdikkas förderte 432 v. Chr. den Aufstand der Chalkidike, verständigte sich im Sommer 431 kurz mit Athen und wechselte mehrfach die Seite.",
+      "points": [
+        [
+          22.8,
+          41.1
+        ]
+      ]
+    },
+    {
+      "id": "chalkidike",
+      "name": "Potidaia und Chalkidike",
+      "lon": 23.45,
+      "lat": 40.42,
+      "group": "norden",
+      "holder": "korinth",
+      "strength": 2,
+      "note": "Die korinthische Kolonie Potidaia (mit einem Hilfskorps unter Aristeus) und die Chalkidier um Olynthos standen im Frühjahr 431 v. Chr. im Aufstand gegen Athen, das Potidaia bis Winter 430/429 belagerte; andere Küstenorte wie Torone und Skione fielen erst ab 424/423 ab."
+    },
+    {
+      "id": "amphipolis",
+      "name": "Amphipolis und Thasos",
+      "lon": 24.15,
+      "lat": 41.0,
+      "group": "norden",
+      "holder": "athen",
+      "strength": 6,
+      "note": "Athenische Kolonie Amphipolis am Strymon (gegründet 437/436 v. Chr. für Schiffbauholz und Bergwerke) samt Thasos; 424/423 v. Chr. von Brasidas eingenommen, 422 fielen vor der Stadt Brasidas und Kleon.",
+      "points": [
+        [
+          24.7,
+          40.95
+        ],
+        [
+          23.7,
+          41.25
+        ]
+      ]
+    },
+    {
+      "id": "odrysen",
+      "name": "Thrakien (Odrysenreich)",
+      "lon": 25.75,
+      "lat": 41.4,
+      "group": "norden",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Königreich der Odrysen im Hebrosbecken unter Sitalkes; im Frühjahr 431 v. Chr. noch bündnisfrei, schloss es im Sommer 431 ein Bündnis mit Athen und fiel Ende 429 mit einem großen Heer in Makedonien ein (griechische Küstenstädte wie Abdera zahlten Athen Tribut).",
+      "points": [
+        [
+          26.1,
+          41.4
+        ]
+      ]
+    },
+    {
+      "id": "chersones",
+      "name": "Thrakische Chersones und Byzantion",
+      "lon": 27.45,
+      "lat": 41.0,
+      "points": [
+        [
+          26.85,
+          40.75
+        ],
+        [
+          28.6,
+          41.15
+        ]
+      ],
+      "group": "norden",
+      "holder": "seebund",
+      "strength": 2,
+      "note": "Europäisches Ufer von Hellespont, Propontis und Bosporus mit Sestos, Perinthos und Byzantion, lebenswichtig für Athens Getreidezufuhr aus dem Schwarzen Meer; bei Aigospotamoi vernichtete Lysander 405 v. Chr. die letzte athenische Flotte."
+    },
+    {
+      "id": "lemnos",
+      "name": "Lemnos und Imbros",
+      "lon": 25.24,
+      "lat": 39.9,
+      "group": "aegaeis",
+      "holder": "athen",
+      "strength": 2,
+      "note": "Nordägäische Inseln mit athenischen Kleruchien (Bürgersiedlungen), deren Wehrfähige regelmäßig in den Heeren Athens mitzogen.",
+      "points": [
+        [
+          25.85,
+          40.17
+        ]
+      ]
+    },
+    {
+      "id": "lesbos",
+      "name": "Lesbos",
+      "lon": 26.2,
+      "lat": 39.2,
+      "group": "aegaeis",
+      "holder": "seebund",
+      "strength": 3,
+      "note": "Stellte 431 v. Chr. wie Chios eigene Kriegsschiffe statt Tribut; nach dem Aufstand Mytilenes (428–427 v. Chr.) ließ Athen über tausend Verantwortliche hinrichten und das Land an Kleruchen verteilen. Nahe der Ostküste lagen 406 v. Chr. die Arginusen."
+    },
+    {
+      "id": "chios",
+      "name": "Chios",
+      "lon": 26.0,
+      "lat": 38.38,
+      "group": "aegaeis",
+      "holder": "seebund",
+      "strength": 2,
+      "note": "Wohlhabende Insel mit sehr großer versklavter Bevölkerung, 431 v. Chr. autonomer Flottenverbündeter Athens; fiel 412 v. Chr. zu Sparta ab und wurde schwer verheert."
+    },
+    {
+      "id": "kykladen",
+      "name": "Naxos und Kykladen",
+      "lon": 25.48,
+      "lat": 37.06,
+      "group": "aegaeis",
+      "holder": "seebund",
+      "strength": 3,
+      "note": "Tributpflichtige Inselwelt um Naxos, Paros, Andros und das Apollon-Heiligtum auf Delos, wo bis zur Verlegung nach Athen die Bundeskasse lag.",
+      "points": [
+        [
+          24.85,
+          37.85
+        ],
+        [
+          25.15,
+          37.07
+        ],
+        [
+          25.15,
+          37.6
+        ],
+        [
+          25.36,
+          37.45
+        ]
+      ]
+    },
+    {
+      "id": "melos",
+      "name": "Melos und Thera",
+      "lon": 24.44,
+      "lat": 36.69,
+      "group": "aegaeis",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Dorische Inseln der südlichen Ägäis, die im Frühjahr 431 v. Chr. nicht zum Seebund gehörten; 416/415 v. Chr. eroberte Athen das bündnisfreie Melos, tötete alle erwachsenen Männer und versklavte Frauen und Kinder.",
+      "points": [
+        [
+          25.43,
+          36.4
+        ]
+      ]
+    },
+    {
+      "id": "kreta",
+      "name": "Kreta",
+      "lon": 24.9,
+      "lat": 35.22,
+      "points": [
+        [
+          24.05,
+          35.38
+        ],
+        [
+          25.75,
+          35.15
+        ]
+      ],
+      "group": "aegaeis",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Unabhängige Poleis wie Knossos, Gortyn und Kydonia außerhalb beider Bündnisse; 429 v. Chr. plünderte eine athenische Flotte das Gebiet von Kydonia, kretische Bogenschützen dienten als bezahlte Söldner."
+    },
+    {
+      "id": "rhodos",
+      "name": "Rhodos und Kos",
+      "lon": 27.95,
+      "lat": 36.18,
+      "group": "aegaeis",
+      "holder": "seebund",
+      "strength": 3,
+      "note": "Die drei rhodischen Poleis Lindos, Ialysos und Kameiros sowie Kos zahlten 431 v. Chr. Tribut an Athen; 412/411 v. Chr. gingen die Rhodier zu Sparta über und gründeten 408/407 v. Chr. gemeinsam die Stadt Rhodos.",
+      "points": [
+        [
+          27.1,
+          36.8
+        ],
+        [
+          28.1,
+          36.35
+        ]
+      ]
+    },
+    {
+      "id": "troas",
+      "name": "Troas und Hellespont",
+      "lon": 26.65,
+      "lat": 39.95,
+      "points": [
+        [
+          26.4,
+          39.6
+        ],
+        [
+          27.6,
+          40.32
+        ]
+      ],
+      "group": "kleinasien",
+      "holder": "seebund",
+      "strength": 5,
+      "note": "Asiatische Küstenstädte des hellespontischen Tributbezirks mit Abydos, Lampsakos und Kyzikos; ab 411 v. Chr. Hauptschauplatz des Seekriegs (Kynossema, Abydos, Sieg des Alkibiades bei Kyzikos 410 v. Chr.)."
+    },
+    {
+      "id": "ionien",
+      "name": "Ionien und Samos",
+      "lon": 27.32,
+      "lat": 37.95,
+      "points": [
+        [
+          27.25,
+          38.45
+        ]
+      ],
+      "group": "kleinasien",
+      "holder": "seebund",
+      "strength": 4,
+      "note": "Griechische Küstenstädte um Milet und Ephesos sowie die Insel Samos, ab 412 v. Chr. Rückhalt der demokratischen Flotte Athens; bei Milet und in der Mäanderebene schlossen Sparta und Persien 412/411 drei Verträge, Ephesos wurde Lysanders Flottenbasis."
+    },
+    {
+      "id": "karien",
+      "name": "Karien an der Küste",
+      "lon": 27.85,
+      "lat": 37.18,
+      "group": "kleinasien",
+      "holder": "seebund",
+      "strength": 3,
+      "note": "Küstenorte Kariens und der dorischen Nachbarschaft um Halikarnassos, Knidos und Iasos, 431 v. Chr. Athen tributpflichtig; in Iasos nahmen Peloponnesier und Tissaphernes 412 v. Chr. den aufständischen Perser Amorges gefangen."
+    },
+    {
+      "id": "daskyleion",
+      "name": "Hellespontisches Phrygien",
+      "lon": 28.95,
+      "lat": 40.2,
+      "points": [
+        [
+          29.5,
+          40.5
+        ]
+      ],
+      "group": "kleinasien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Nordwestliche Satrapie des Achämenidenreiches mit dem Sitz Daskyleion und Bithynien (einzelne Küstenstädte am Bosporus wie Kalchedon zahlten 431 Tribut an Athen): 431 v. Chr. unter Pharnakes II., ab ca. 413 unter seinem Sohn Pharnabazos II., der spartanische Flotten unterstützte.",
+      "weight": 0.85
+    },
+    {
+      "id": "lydien",
+      "name": "Lydien",
+      "lon": 28.3,
+      "lat": 38.62,
+      "group": "kleinasien",
+      "holder": "neutral",
+      "strength": 6,
+      "note": "Persische Hauptsatrapie Westkleinasiens um Sardes: 431 v. Chr. unter Pissuthnes, später unter Tissaphernes, ab 407 v. Chr. Sitz des Königssohns Kyros, dessen Subsidien Lysanders Flotte finanzierten.",
+      "points": [
+        [
+          28.9,
+          38.9
+        ]
+      ],
+      "weight": 1.2
+    },
+    {
+      "id": "grossphrygien",
+      "name": "Großphrygien",
+      "lon": 29.95,
+      "lat": 38.1,
+      "group": "kleinasien",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Inneranatolisches Hochland an der Königsstraße um Kelainai an den Quellen des Mäander; Versorgungs- und Sammelraum der persischen Satrapien.",
+      "points": [
+        [
+          29.7,
+          38.6
+        ]
+      ],
+      "weight": 0.85
+    },
+    {
+      "id": "lykien",
+      "name": "Lykien und Pamphylien",
+      "lon": 29.85,
+      "lat": 36.65,
+      "points": [
+        [
+          30.9,
+          36.98
+        ]
+      ],
+      "group": "kleinasien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Unter persischer Oberhoheit stehende Dynasten um Xanthos (nur der Grenzhafen Phaselis zahlte weiter an Athen) sowie Pamphylien; 430/429 v. Chr. fiel hier der Athener Melesander, 411 lag bei Aspendos die phönizische Flotte.",
+      "weight": 0.85
+    },
+    {
+      "id": "syrakus",
+      "name": "Syrakus",
+      "lon": 14.95,
+      "lat": 36.98,
+      "group": "westen",
+      "holder": "syrakus",
+      "strength": 4,
+      "note": "Größte griechische Polis Siziliens, 431 v. Chr. demokratisch und auf Spartas Seite gezählt; wehrte 415–413 v. Chr. mit spartanischer Hilfe unter Gylippos Athens Großexpedition ab und geriet 405 v. Chr. unter die Tyrannis Dionysios' I."
+    },
+    {
+      "id": "katane",
+      "name": "Katane und Messana",
+      "lon": 15.08,
+      "lat": 37.5,
+      "group": "westen",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Unabhängige Städte Nordostsiziliens: die chalkidischen Poleis Leontinoi (seit 433/432 v. Chr. mit Athen verbündet), Katane und Naxos sowie Messana an der Meerenge; Katane diente Athen ab 415 v. Chr. als Operationsbasis."
+    },
+    {
+      "id": "akragas",
+      "name": "Akragas und Westsizilien",
+      "lon": 13.55,
+      "lat": 37.55,
+      "points": [
+        [
+          12.85,
+          37.78
+        ]
+      ],
+      "group": "westen",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Das reiche Akragas blieb 415–413 v. Chr. neutral; im Westen lagen das mit Syrakus verbündete Selinus, das mit Athen befreundete Segesta – dessen Hilferuf 415 den Sizilienzug auslöste – sowie phönizische Stützpunkte Karthagos."
+    },
+    {
+      "id": "rhegion",
+      "name": "Rhegion und Bruttium",
+      "lon": 16.35,
+      "lat": 38.85,
+      "points": [
+        [
+          16.3,
+          39.4
+        ]
+      ],
+      "group": "westen",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Selbständige Griechenstädte Kalabriens: das chalkidische Rhegion (seit 433/432 mit Athen im Vertrag, 415 neutral), das mit Syrakus verbündete Lokroi Epizephyrioi und Kroton."
+    },
+    {
+      "id": "taras",
+      "name": "Taras und Großgriechenland",
+      "lon": 16.85,
+      "lat": 40.25,
+      "group": "westen",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Unabhängige Städte am Golf von Tarent: die spartanische Gründung Taras (die Athens Flotte 415 Aufnahme und Wasser verweigerte) sowie Thurioi und Metapontion, die 413 v. Chr. Athen unterstützten."
+    }
+  ],
+  "borders": [
+    {
+      "a": "lakonien",
+      "b": "messenien",
+      "note": "Pässe des Taygetos"
+    },
+    {
+      "a": "lakonien",
+      "b": "arkadien"
+    },
+    {
+      "a": "lakonien",
+      "b": "argolis",
+      "note": "Thyreatis"
+    },
+    {
+      "a": "messenien",
+      "b": "arkadien"
+    },
+    {
+      "a": "messenien",
+      "b": "elis"
+    },
+    {
+      "a": "arkadien",
+      "b": "elis",
+      "note": "Alpheiostal"
+    },
+    {
+      "a": "arkadien",
+      "b": "achaia"
+    },
+    {
+      "a": "arkadien",
+      "b": "argolis"
+    },
+    {
+      "a": "arkadien",
+      "b": "korinthia"
+    },
+    {
+      "a": "elis",
+      "b": "achaia"
+    },
+    {
+      "a": "achaia",
+      "b": "korinthia",
+      "note": "Küstenstraße über Pellene und Sikyon"
+    },
+    {
+      "a": "argolis",
+      "b": "korinthia",
+      "note": "Pass von Nemea und Tretos"
+    },
+    {
+      "a": "korinthia",
+      "b": "attika",
+      "note": "Küstenweg über Megara und Eleusis"
+    },
+    {
+      "a": "korinthia",
+      "b": "boeotien",
+      "note": "Pässe über Geraneia und Kithairon"
+    },
+    {
+      "a": "attika",
+      "b": "boeotien",
+      "note": "Kithairon und Parnes (Plataiai, Dekeleia, Oropos)"
+    },
+    {
+      "a": "boeotien",
+      "b": "phokis",
+      "note": "Kephisostal"
+    },
+    {
+      "a": "phokis",
+      "b": "thessalien",
+      "note": "Pass der Thermopylen"
+    },
+    {
+      "a": "phokis",
+      "b": "aitolien",
+      "note": "über das westliche Lokris (Amphissa)"
+    },
+    {
+      "a": "aitolien",
+      "b": "thessalien"
+    },
+    {
+      "a": "aitolien",
+      "b": "akarnanien",
+      "note": "Übergang über den Acheloos"
+    },
+    {
+      "a": "aitolien",
+      "b": "ambrakia",
+      "note": "Weg durch Amphilochien (Marsch des Eurylochos 426 v. Chr.)"
+    },
+    {
+      "a": "akarnanien",
+      "b": "ambrakia",
+      "note": "Amphilochisches Argos und Olpai"
+    },
+    {
+      "a": "ambrakia",
+      "b": "epirus"
+    },
+    {
+      "a": "epirus",
+      "b": "illyrien"
+    },
+    {
+      "a": "epirus",
+      "b": "obermakedonien"
+    },
+    {
+      "a": "epirus",
+      "b": "thessalien",
+      "blocked": true,
+      "note": "Pindosgebirge"
+    },
+    {
+      "a": "illyrien",
+      "b": "obermakedonien",
+      "note": "Pässe nach Lynkestis"
+    },
+    {
+      "a": "obermakedonien",
+      "b": "makedonien"
+    },
+    {
+      "a": "obermakedonien",
+      "b": "thessalien"
+    },
+    {
+      "a": "makedonien",
+      "b": "thessalien",
+      "note": "Tempetal und Küste Pieriens (Marsch des Brasidas 424 v. Chr.)"
+    },
+    {
+      "a": "makedonien",
+      "b": "chalkidike",
+      "note": "über Therme"
+    },
+    {
+      "a": "makedonien",
+      "b": "amphipolis",
+      "note": "über Mygdonien zum Strymon"
+    },
+    {
+      "a": "chalkidike",
+      "b": "amphipolis",
+      "note": "über Akanthos und Argilos"
+    },
+    {
+      "a": "amphipolis",
+      "b": "odrysen"
+    },
+    {
+      "a": "odrysen",
+      "b": "chersones"
+    },
+    {
+      "a": "troas",
+      "b": "daskyleion"
+    },
+    {
+      "a": "troas",
+      "b": "lydien",
+      "note": "über Mysien und das Kaikostal"
+    },
+    {
+      "a": "troas",
+      "b": "ionien",
+      "note": "Küste der Äolis"
+    },
+    {
+      "a": "ionien",
+      "b": "lydien",
+      "note": "Hermos- und Kaystrostal nach Sardes"
+    },
+    {
+      "a": "ionien",
+      "b": "karien",
+      "note": "Mäandermündung bei Milet"
+    },
+    {
+      "a": "karien",
+      "b": "lydien",
+      "note": "Mäandertal"
+    },
+    {
+      "a": "karien",
+      "b": "grossphrygien",
+      "note": "Oberer Mäander"
+    },
+    {
+      "a": "karien",
+      "b": "lykien"
+    },
+    {
+      "a": "daskyleion",
+      "b": "lydien"
+    },
+    {
+      "a": "daskyleion",
+      "b": "grossphrygien",
+      "note": "Sangariostal"
+    },
+    {
+      "a": "lydien",
+      "b": "grossphrygien",
+      "note": "Persische Königsstraße nach Kelainai"
+    },
+    {
+      "a": "grossphrygien",
+      "b": "lykien",
+      "note": "über Pisidien nach Pamphylien"
+    },
+    {
+      "a": "syrakus",
+      "b": "katane",
+      "note": "Ebene von Leontinoi"
+    },
+    {
+      "a": "syrakus",
+      "b": "akragas",
+      "note": "Südküste über Kamarina und Gela"
+    },
+    {
+      "a": "katane",
+      "b": "akragas"
+    },
+    {
+      "a": "rhegion",
+      "b": "taras",
+      "note": "Küste Kalabriens über Kroton und Thurioi"
+    },
+    {
+      "a": "katane",
+      "b": "rhegion",
+      "sea": true,
+      "note": "Straße von Messina"
+    },
+    {
+      "a": "syrakus",
+      "b": "rhegion",
+      "sea": true,
+      "note": "Seeweg entlang der Küste Bruttiums"
+    },
+    {
+      "a": "syrakus",
+      "b": "lakonien",
+      "sea": true,
+      "note": "Ionisches Meer: Hochseeweg peloponnesischer Hilfsschiffe ab Kap Tainaron nach Sizilien (413 v. Chr.)"
+    },
+    {
+      "a": "taras",
+      "b": "kerkyra",
+      "sea": true,
+      "note": "Überfahrt der athenischen Sizilienflotte 415 v. Chr."
+    },
+    {
+      "a": "taras",
+      "b": "illyrien",
+      "sea": true,
+      "note": "Straße von Otranto"
+    },
+    {
+      "a": "kerkyra",
+      "b": "illyrien",
+      "sea": true,
+      "note": "Seeweg nach Epidamnos"
+    },
+    {
+      "a": "kerkyra",
+      "b": "epirus",
+      "sea": true,
+      "note": "Sybota-Inseln (433 v. Chr.)"
+    },
+    {
+      "a": "kerkyra",
+      "b": "ambrakia",
+      "sea": true,
+      "note": "Seeweg nach Leukas"
+    },
+    {
+      "a": "kerkyra",
+      "b": "zakynthos",
+      "sea": true
+    },
+    {
+      "a": "zakynthos",
+      "b": "akarnanien",
+      "sea": true
+    },
+    {
+      "a": "zakynthos",
+      "b": "elis",
+      "sea": true,
+      "note": "Seeweg zum Hafen Kyllene"
+    },
+    {
+      "a": "zakynthos",
+      "b": "messenien",
+      "sea": true,
+      "note": "Seeweg nach Pylos"
+    },
+    {
+      "a": "aitolien",
+      "b": "achaia",
+      "sea": true,
+      "note": "Meerenge von Rhion am Eingang des Korinthischen Golfs (Seeschlachten Phormions 429 v. Chr.)"
+    },
+    {
+      "a": "attika",
+      "b": "argolis",
+      "sea": true,
+      "note": "Saronischer Golf über Ägina"
+    },
+    {
+      "a": "attika",
+      "b": "euboea",
+      "sea": true,
+      "note": "Südlicher Euböischer Golf"
+    },
+    {
+      "a": "boeotien",
+      "b": "euboea",
+      "sea": true,
+      "note": "Meerenge des Euripos bei Chalkis"
+    },
+    {
+      "a": "phokis",
+      "b": "euboea",
+      "sea": true,
+      "note": "Nördlicher Euböischer Golf"
+    },
+    {
+      "a": "thessalien",
+      "b": "euboea",
+      "sea": true,
+      "note": "Kap Artemision"
+    },
+    {
+      "a": "euboea",
+      "b": "lemnos",
+      "sea": true,
+      "note": "Seeweg über Skyros"
+    },
+    {
+      "a": "euboea",
+      "b": "kykladen",
+      "sea": true,
+      "note": "Seeweg nach Andros und Delos"
+    },
+    {
+      "a": "attika",
+      "b": "kykladen",
+      "sea": true,
+      "note": "Seeweg vom Piräus nach Keos, Delos und Naxos"
+    },
+    {
+      "a": "attika",
+      "b": "melos",
+      "sea": true,
+      "note": "Seeweg der athenischen Flotten 426 und 416 v. Chr."
+    },
+    {
+      "a": "lakonien",
+      "b": "melos",
+      "sea": true,
+      "note": "Seeweg über Kythera"
+    },
+    {
+      "a": "lakonien",
+      "b": "kreta",
+      "sea": true,
+      "note": "Seeweg über Kythera nach Westkreta"
+    },
+    {
+      "a": "chalkidike",
+      "b": "lemnos",
+      "sea": true
+    },
+    {
+      "a": "amphipolis",
+      "b": "lemnos",
+      "sea": true,
+      "note": "Seeweg von Thasos nach Lemnos"
+    },
+    {
+      "a": "lemnos",
+      "b": "chersones",
+      "sea": true,
+      "note": "Einfahrt in den Hellespont"
+    },
+    {
+      "a": "lemnos",
+      "b": "troas",
+      "sea": true,
+      "note": "über Tenedos"
+    },
+    {
+      "a": "lemnos",
+      "b": "lesbos",
+      "sea": true
+    },
+    {
+      "a": "chersones",
+      "b": "troas",
+      "sea": true,
+      "note": "Hellespont zwischen Sestos, Aigospotamoi und Abydos"
+    },
+    {
+      "a": "chersones",
+      "b": "daskyleion",
+      "sea": true,
+      "note": "Propontis und Bosporus zwischen Perinthos, Byzantion und Kalchedon"
+    },
+    {
+      "a": "lesbos",
+      "b": "troas",
+      "sea": true,
+      "note": "Arginusen (406 v. Chr.)"
+    },
+    {
+      "a": "lesbos",
+      "b": "ionien",
+      "sea": true,
+      "note": "Seeweg nach Phokaia"
+    },
+    {
+      "a": "lesbos",
+      "b": "chios",
+      "sea": true
+    },
+    {
+      "a": "chios",
+      "b": "ionien",
+      "sea": true,
+      "note": "Straße von Chios nach Erythrai und Ephesos"
+    },
+    {
+      "a": "chios",
+      "b": "kykladen",
+      "sea": true
+    },
+    {
+      "a": "kykladen",
+      "b": "ionien",
+      "sea": true,
+      "note": "Seeweg über Ikaria nach Samos und Milet"
+    },
+    {
+      "a": "kykladen",
+      "b": "melos",
+      "sea": true
+    },
+    {
+      "a": "kykladen",
+      "b": "rhodos",
+      "sea": true,
+      "note": "Seeweg über Astypalaia und Kos"
+    },
+    {
+      "a": "melos",
+      "b": "kreta",
+      "sea": true,
+      "note": "Kretisches Meer"
+    },
+    {
+      "a": "kreta",
+      "b": "rhodos",
+      "sea": true,
+      "note": "Seeweg über Karpathos"
+    },
+    {
+      "a": "rhodos",
+      "b": "karien",
+      "sea": true,
+      "note": "Seeweg nach Knidos und Halikarnassos"
+    },
+    {
+      "a": "rhodos",
+      "b": "lykien",
+      "sea": true,
+      "note": "Seeweg nach Xanthos und Phaselis"
+    }
+  ],
+  "features": [
+    {
+      "type": "city",
+      "name": "Athen",
+      "lon": 23.73,
+      "lat": 37.98
+    },
+    {
+      "type": "city",
+      "name": "Sparta",
+      "lon": 22.43,
+      "lat": 37.08
+    },
+    {
+      "type": "city",
+      "name": "Korinth",
+      "lon": 22.88,
+      "lat": 37.91
+    },
+    {
+      "type": "city",
+      "name": "Theben",
+      "lon": 23.32,
+      "lat": 38.32
+    },
+    {
+      "type": "city",
+      "name": "Argos",
+      "lon": 22.72,
+      "lat": 37.63
+    },
+    {
+      "type": "city",
+      "name": "Delphi",
+      "lon": 22.5,
+      "lat": 38.48
+    },
+    {
+      "type": "city",
+      "name": "Larissa",
+      "lon": 22.42,
+      "lat": 39.64
+    },
+    {
+      "type": "city",
+      "name": "Kerkyra",
+      "lon": 19.92,
+      "lat": 39.61
+    },
+    {
+      "type": "city",
+      "name": "Ambrakia",
+      "lon": 20.99,
+      "lat": 39.16
+    },
+    {
+      "type": "city",
+      "name": "Aigai",
+      "lon": 22.32,
+      "lat": 40.48
+    },
+    {
+      "type": "city",
+      "name": "Potidaia",
+      "lon": 23.33,
+      "lat": 40.19
+    },
+    {
+      "type": "city",
+      "name": "Amphipolis",
+      "lon": 23.85,
+      "lat": 40.82
+    },
+    {
+      "type": "city",
+      "name": "Byzantion",
+      "lon": 28.98,
+      "lat": 41.01
+    },
+    {
+      "type": "city",
+      "name": "Mytilene",
+      "lon": 26.55,
+      "lat": 39.11
+    },
+    {
+      "type": "city",
+      "name": "Chios",
+      "lon": 26.13,
+      "lat": 38.37
+    },
+    {
+      "type": "city",
+      "name": "Milet",
+      "lon": 27.27,
+      "lat": 37.53
+    },
+    {
+      "type": "city",
+      "name": "Ephesos",
+      "lon": 27.34,
+      "lat": 37.94
+    },
+    {
+      "type": "city",
+      "name": "Halikarnassos",
+      "lon": 27.42,
+      "lat": 37.04
+    },
+    {
+      "type": "city",
+      "name": "Sardes",
+      "lon": 28.04,
+      "lat": 38.49
+    },
+    {
+      "type": "city",
+      "name": "Daskyleion",
+      "lon": 28.05,
+      "lat": 40.13
+    },
+    {
+      "type": "city",
+      "name": "Kelainai",
+      "lon": 30.17,
+      "lat": 38.07
+    },
+    {
+      "type": "city",
+      "name": "Aspendos",
+      "lon": 31.17,
+      "lat": 36.94
+    },
+    {
+      "type": "city",
+      "name": "Knossos",
+      "lon": 25.16,
+      "lat": 35.3
+    },
+    {
+      "type": "city",
+      "name": "Lindos",
+      "lon": 28.09,
+      "lat": 36.09
+    },
+    {
+      "type": "city",
+      "name": "Syrakus",
+      "lon": 15.29,
+      "lat": 37.07
+    },
+    {
+      "type": "city",
+      "name": "Akragas",
+      "lon": 13.59,
+      "lat": 37.31
+    },
+    {
+      "type": "city",
+      "name": "Rhegion",
+      "lon": 15.65,
+      "lat": 38.11
+    },
+    {
+      "type": "city",
+      "name": "Taras",
+      "lon": 17.23,
+      "lat": 40.47
+    },
+    {
+      "type": "battle",
+      "name": "Plataiai 431–427",
+      "lon": 23.27,
+      "lat": 38.22
+    },
+    {
+      "type": "battle",
+      "name": "Sphakteria 425",
+      "lon": 21.67,
+      "lat": 36.93
+    },
+    {
+      "type": "battle",
+      "name": "Delion 424",
+      "lon": 23.63,
+      "lat": 38.35
+    },
+    {
+      "type": "battle",
+      "name": "Amphipolis 422",
+      "lon": 23.85,
+      "lat": 40.82
+    },
+    {
+      "type": "battle",
+      "name": "Mantineia 418",
+      "lon": 22.39,
+      "lat": 37.62
+    },
+    {
+      "type": "battle",
+      "name": "Syrakus 415–413",
+      "lon": 15.26,
+      "lat": 37.05
+    },
+    {
+      "type": "battle",
+      "name": "Kyzikos 410",
+      "lon": 27.88,
+      "lat": 40.39
+    },
+    {
+      "type": "battle",
+      "name": "Arginusen 406",
+      "lon": 26.8,
+      "lat": 39.03
+    },
+    {
+      "type": "battle",
+      "name": "Aigospotamoi 405",
+      "lon": 26.55,
+      "lat": 40.38
+    },
+    {
+      "type": "river",
+      "name": "Acheloos",
+      "points": [
+        [
+          21.35,
+          39.35
+        ],
+        [
+          21.35,
+          38.95
+        ],
+        [
+          21.35,
+          38.62
+        ],
+        [
+          21.15,
+          38.35
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Peneios",
+      "points": [
+        [
+          21.6,
+          39.75
+        ],
+        [
+          22.1,
+          39.62
+        ],
+        [
+          22.42,
+          39.65
+        ],
+        [
+          22.7,
+          39.92
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Axios",
+      "points": [
+        [
+          21.85,
+          41.45
+        ],
+        [
+          22.25,
+          41.1
+        ],
+        [
+          22.58,
+          40.8
+        ],
+        [
+          22.72,
+          40.55
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Strymon",
+      "points": [
+        [
+          23.35,
+          41.45
+        ],
+        [
+          23.55,
+          41.1
+        ],
+        [
+          23.85,
+          40.82
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Hebros",
+      "points": [
+        [
+          25.6,
+          41.8
+        ],
+        [
+          26.5,
+          41.65
+        ],
+        [
+          26.35,
+          41.15
+        ],
+        [
+          26.05,
+          40.75
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Hermos",
+      "points": [
+        [
+          29.3,
+          38.75
+        ],
+        [
+          28.45,
+          38.58
+        ],
+        [
+          27.6,
+          38.62
+        ],
+        [
+          26.95,
+          38.55
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Mäander (Maiandros)",
+      "points": [
+        [
+          30.15,
+          38.07
+        ],
+        [
+          29.1,
+          37.9
+        ],
+        [
+          28.2,
+          37.85
+        ],
+        [
+          27.45,
+          37.6
+        ],
+        [
+          27.25,
+          37.52
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Sangarios",
+      "points": [
+        [
+          30.6,
+          39.4
+        ],
+        [
+          30.15,
+          40.05
+        ],
+        [
+          30.4,
+          40.65
+        ],
+        [
+          30.65,
+          41.1
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Pindos",
+      "points": [
+        [
+          20.9,
+          40.4
+        ],
+        [
+          21.2,
+          39.9
+        ],
+        [
+          21.45,
+          39.4
+        ],
+        [
+          21.65,
+          38.95
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Taygetos",
+      "points": [
+        [
+          22.18,
+          37.32
+        ],
+        [
+          22.28,
+          37.05
+        ],
+        [
+          22.38,
+          36.75
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Olymp und Ossa",
+      "points": [
+        [
+          22.2,
+          40.12
+        ],
+        [
+          22.45,
+          40.05
+        ],
+        [
+          22.7,
+          39.8
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Rhodopen",
+      "points": [
+        [
+          23.8,
+          41.45
+        ],
+        [
+          24.6,
+          41.35
+        ],
+        [
+          25.3,
+          41.25
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Westlicher Taurus",
+      "points": [
+        [
+          29.2,
+          37.3
+        ],
+        [
+          30.1,
+          37.35
+        ],
+        [
+          31.0,
+          37.3
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Nebrodi und Ätna",
+      "points": [
+        [
+          14.2,
+          37.88
+        ],
+        [
+          14.7,
+          37.85
+        ],
+        [
+          14.98,
+          37.75
+        ]
+      ]
+    }
+  ],
+  "options": {
+    "landCells": 1900,
+    "reachKm": 103
+  }
+}

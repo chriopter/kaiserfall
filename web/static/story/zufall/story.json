@@ -1,0 +1,24 @@
+{
+ "id": "zufall",
+ "title": "Zufallswelt",
+ "war": "Fiktives Szenario: eine Welt, die es noch nie gab",
+ "dates": "",
+ "briefing": {
+  "headline": "Zufallswelt",
+  "date": "Fiktives Szenario",
+  "place": "Eine Welt, die es noch nie gab",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Küsten, Gebirge, Länder und ihre Namen hat der Zufall gemacht, und die Länder sind verlost. Wer einen Kontinent ganz hält, bekommt jede Runde Verstärkung."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Diese Welt ist für diesen Tisch entstanden. „Neu würfeln“ am Spieltisch würfelt eine andere, „Erneut spielen“ behält sie.",
+  "Je größer ein Kontinent ist und je mehr Zugänge er hat, desto mehr Verstärkung bringt er.",
+  "Gestrichelte Linien sind Seewege. Oft ist der Weg übers Meer der kürzeste."
+ ]
+}

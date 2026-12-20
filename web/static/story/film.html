@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script src="/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-t>Kaiserfall: Film</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/theme.css">
+<!-- a film on a page of its own: story/film.html?map=<id>; closing it leads to the main page -->
+<style>html, body { margin: 0; height: 100%; background: #050b10; }</style>
+</head>
+<body>
+<script type="module">
+import { selectedId } from '../maps/index.js?v=10';
+import { openFilm } from './film.js?v=42';
+openFilm(selectedId(), { closed: () => { location.href = '/'; } });
+</script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+ "id": "polo",
+ "title": "Die Reise des Marco Polo",
+ "war": "Von Venedig an den Hof Kublai Khans und über See zurück",
+ "dates": "1271 – 1295",
+ "briefing": {
+  "headline": "Die Reise des Marco Polo",
+  "date": "1271 bis 1295",
+  "place": "Von Venedig über Persien, den Pamir und China durch den Indischen Ozean zurück",
+  "facts": [
+   "1271 bis 1295: Vierundzwanzig Jahre Reise von Venedig nach China und über den Indischen Ozean zurück.",
+   "Rund siebzehn Jahre im Dienst Kublai Khans; die Rückfahrt von 1291 belegen chinesische und persische Quellen.",
+   "1298 entsteht in genuesischer Haft mit Rustichello da Pisa der Bericht, den die Forschung kritisch prüft."
+  ],
+  "situation": [
+   "Kein Kriegsszenario: Jede der vierzig Stationen entlang des Land- und Seewegs bildet ein eigenes Gebiet, die acht Etappen bilden die Gruppen. Zu Beginn werden die Stationen unter den Spielern verlost; wer alle Gebiete einer Etappe hält, erhält jede Runde Verstärkung."
+  ],
+  "sides": []
+ },
+ "closing": [
+  "1295 kehrten Niccolò, Maffeo und Marco Polo nach vierundzwanzig Jahren nach Venedig zurück. Wenige Jahre später geriet Marco im Krieg gegen Genua in Gefangenschaft und verfasste 1298 gemeinsam mit dem Mitgefangenen Rustichello da Pisa das Buch Le Devisement du Monde. Obwohl der Text Übertreibungen und Berichte aus zweiter Hand enthält, bestätigen eine chinesische Verwaltungsakte, die persische Chronik Raschid ad-Dins sowie genaue Angaben zu Währungen und Salzsteuern seinen langen Aufenthalt im Yuan-Reich. Kurz vor seinem Tod im Januar 1324 ließ Marco Polo in seinem Testament seinen versklavten tatarischen Diener Peter frei."
+ ],
+ "facts": [
+  "Alt-Hormus lag im 13. Jahrhundert noch auf dem persischen Festland nahe Minab. Erst um 1300 zog die Stadt auf eine vorgelagerte Insel um.",
+  "In Hormus verzichteten die Polos 1272 auf ein Schiff nach Indien, weil die Planken dort ohne Eisennägel nur mit Schnüren aus Kokosfasern vernäht waren.",
+  "Eine Yuan-Postakte von Ende 1290 nennt genau jene drei Gesandten, und der persische Chronist Raschid ad-Din bestätigt die Seereise Prinzessin Kökötschins nach Persien, die Marco Polo für seine Abreise anführt.",
+  "Das Buch behauptet fälschlich, die Polos hätten die Belagerungsmaschinen vor Siangjang gebaut. Tatsächlich fiel die Stadt schon im März 1273, zwei Jahre vor ihrer Ankunft in China.",
+  "In Khanbaliq, dem heutigen Peking, beschrieb Marco Polo ausführlich das staatliche Papiergeld aus Maulbeerbaumrinde und das Heizen mit Steinkohle, was im damaligen Europa kaum bekannt war.",
+  "Für die Provinz Yunnan nannte Marco Polo Kaurischnecken als Zahlungsmittel und Salzsteuern aus Solebrunnen. Seine Angaben stimmen eng mit Verwaltungsakten der Yuan-Dynastie überein.",
+  "Dass Marco Polo die Große Mauer nicht erwähnt, spricht nicht gegen seine Reise: Die bekannten Steinmauern entstanden erst später in der Ming-Zeit, während die alten Lehmwälle im 13. Jahrhundert verfallen waren.",
+  "Auf Nordsumatra hielten widrige Monsunwinde die Flotte 1291 fünf Monate lang fest. Die Mannschaft errichtete an Land ein mit Holzpalisaden und Gräben gesichertes Lager.",
+  "Im Schwarzmeerhafen Trapezunt nahmen Beamte Kaiser Johannes des Zweiten Komnenos den Polos Ende 1294 Waren im Wert von rund viertausend Hyperpyra ab, wie das Testament des Onkels Matteo Polo von 1310 belegt.",
+  "Im Testament vom 9. Januar 1324 gab Marco Polo seinen aus dem Schwarzmeer-Sklavenhandel stammenden tatarischen Diener Peter frei und vermachte ihm hundert Lire. Das Pergament liegt bis heute in Venedig.",
+  "Eine Urschrift aus dem Kerker von Genua ist nicht erhalten. Rund hundertfünfzig mittelalterliche Handschriften überliefern den Reisebericht in stark abweichenden Fassungen.",
+  "Den Seeweg durch das Südchinesische Meer und den Indischen Ozean befuhren chinesische, malaiische, indische, persische und arabische Kaufleute schon Jahrhunderte vor der Mitfahrt der drei Venezianer."
+ ]
+}

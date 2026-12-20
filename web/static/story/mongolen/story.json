@@ -1,0 +1,97 @@
+{
+ "id": "mongolen",
+ "title": "Die Eroberungen der Mongolen",
+ "war": "Mongolische Eroberungen in Eurasien",
+ "dates": "1206 – 1260",
+ "briefing": {
+  "headline": "Die Eroberungen der Mongolen",
+  "date": "1206 bis 1260 (Karte: Frühjahr 1219)",
+  "place": "Eurasien von Korea und dem Jangtse über Zentralasien und Persien bis in die Rus",
+  "facts": [
+   "1206 eint Dschingis Khan die Steppe; bis 1218 fallen Teile Nordchinas und Qara Chitai.",
+   "1218 lässt Choresms Statthalter in Otrar eine Karawane töten, worauf der große Westfeldzug beginnt.",
+   "Mehrfrontenkrieg von Korea und dem Jangtse über Iran und Bagdad bis in die Fürstentümer der Rus."
+  ],
+  "situation": [
+   "Frühjahr 1219: Dschingis Khan sammelt am Irtysch sein Heer gegen das Choresmische Reich, während Muqali in Nordchina die nach Bianliang ausgewichene Jin-Dynastie bekämpft. Im Süden ringen die Südlichen Song mit Jin; im Westen stehen die Kiptschaken der Steppe und die uneinigen Fürstentümer der Rus."
+  ],
+  "sides": [
+   {
+    "id": "mongolen",
+    "name": "Mongolisches Reich",
+    "leader": "Dschingis Khan (Temüdschin); später Ögedei, Güyük und Möngke Khan",
+    "line": "Reiterheere an zwei Fronten quer durch Asien",
+    "human": true,
+    "minor": false,
+    "color": "#2b6cb0",
+    "short": "Mongolen"
+   },
+   {
+    "id": "choresm",
+    "name": "Choresmisches Reich",
+    "leader": "Choresm-Schah Ala ad-Din Muhammad II., ab 1220/21 Dschalal ad-Din",
+    "line": "junges Großreich von Transoxanien bis Westiran",
+    "human": false,
+    "minor": false,
+    "color": "#1f8a70",
+    "short": "Choresm"
+   },
+   {
+    "id": "jin",
+    "name": "Jin-Dynastie",
+    "leader": "Kaiser Xuanzong, ab 1224 Kaiser Aizong, in Bianliang",
+    "line": "verteidigt Nordchina hinter dem Gelben Fluss",
+    "human": false,
+    "minor": false,
+    "color": "#d4a017",
+    "short": "Jin-Dynastie"
+   },
+   {
+    "id": "song",
+    "name": "Südliche Song-Dynastie",
+    "leader": "Kaiser Ningzong, ab 1224 Kaiser Lizong, in Lin'an",
+    "line": "volkreichster Staat, geschützt durch Flüsse",
+    "human": false,
+    "minor": false,
+    "color": "#c0392b",
+    "short": "Südliche Song"
+   },
+   {
+    "id": "rus",
+    "name": "Fürstentümer der Rus",
+    "leader": "Großfürst Juri II. von Wladimir; Mstislaw von Galitsch",
+    "line": "viele Teilfürstentümer ohne gemeinsame Führung",
+    "human": false,
+    "minor": false,
+    "color": "#7b3f9e",
+    "short": "Rus"
+   },
+   {
+    "id": "kiptschaken",
+    "name": "Kiptschaken und Kumanen",
+    "leader": "Stammesverbände der Steppe; im Westen Khan Köten",
+    "line": "Reiterverbände zwischen Irtysch, Wolga und Krim",
+    "human": false,
+    "minor": true,
+    "color": "#c96a2b",
+    "short": "Kiptschaken"
+   }
+  ]
+ },
+ "closing": [
+  "Nach dem Tod Großkhan Möngkes vor der Festung Diaoyucheng im August 1259 hielten die ägyptischen Mamluken 1260 bei Ain Dschalut den Vorstoß in der Levante auf. Zugleich zerbrach die Einheit des Reiches im Bruderkrieg zwischen Kublai und Ariq Böke in vier eigenständige Teilreiche: Kublais Großkhanat (ab 1271 Yuan-Dynastie, das 1279 auch die Südlichen Song eroberte), das Tschagatai-Khanat in Zentralasien, das Ilchanat im Iran und die Goldene Horde an der Wolga."
+ ],
+ "facts": [
+  "Nach dem Sieg über die Naimanen 1204 ließ Dschingis Khan die senkrechte Schrift der Uiguren für das Mongolische übernehmen.",
+  "Mittelalterliche Chronisten nannten für Merw oder Bagdad über eine Million Tote. Heutige Historiker halten diese Einzelzahlen für unmöglich, bestätigen aber schwerste Verwüstungen.",
+  "Dschingis Khans Heer gegen Choresm 1219 zählte nach heutigen Schätzungen etwa 75 000 bis 150 000 Mann, darunter viele Uiguren und Karluken.",
+  "Bei der Verteidigung von Bianliang setzten Truppen der Jin-Dynastie 1232 gusseiserne Sprengbomben mit Schießpulver gegen die Belagerer ein.",
+  "Auf seinen Feldzug gegen Alamut und Bagdad nahm Hülegü tausend Haushalte chinesischer Belagerungs- und Katapultspezialisten mit.",
+  "1246 verlangte Großkhan Güyük in einem persisch verfassten Brief von Papst Innozenz IV. die persönliche Unterwerfung. Das Schreiben mit rotem Reichssiegel liegt bis heute im Vatikan.",
+  "Der Mönch Wilhelm von Rubruk traf 1254 in Karakorum verschleppte Handwerker aus Ungarn, Frankreich, der Rus und Persien an.",
+  "Mit Metalltafeln, den sogenannten Paiza, konnten Kuriere an den Poststationen des Reiches jederzeit frische Pferde und Verpflegung verlangen.",
+  "Auf der Flucht vor mongolischen Heeren ließ der Hof von Goryeo ab 1237 (vollendet bis 1248/1251) den buddhistischen Kanon in über 81 000 Holztafeln schneiden.",
+  "Warum Batus Heer 1242 aus Ungarn abzog, ist umstritten: Diskutiert werden der Tod Großkhan Ögedeis, nasses Klima mit Weidemangel und starke Steinburgen.",
+  "Die Südlichen Song hielten den mongolischen Angriffen über vierzig Jahre stand. Erst 1279 fiel ihr letzter Widerstand zur See."
+ ]
+}

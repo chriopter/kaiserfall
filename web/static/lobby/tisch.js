@@ -1,0 +1,579 @@
+// tisch.js -- the table of a new game: the room exists already, its game does not.
+//
+//   /<room> ─▶ room.js join(id)  seated (cookie, account, #p=code) or a visitor ─▶ "Mitspielen" ─▶ join {join: true, name}
+//   the creator (seat 0):  every choice ─▶ POST …/setup {map, kind, mode, bots, max, public} ─▶ everybody's page follows
+//                          "Spiel starten" ─▶ "Sind alle da?" ─▶ POST …/start {seats} ─▶ everybody's page loads the game
+//   news come through the room's log (a system entry per join, leave, setup, start): then the room is read anew
+import { $t, $name } from '/lang/t.js';
+import { el, icon, clear, api, dot, victors, MAPS, KINDS, playerName, setPlayerName, versus, freeSeats } from '/site/site.js?v=15';
+import { RoomClient, fromUrl, forget } from '/site/room.js?v=15';
+import { FORMER, BOTS, bot, botSeat, face, level } from '/site/bots.js?v=6';
+import { CHOICES, grown, kindOf, percent, setWorth } from '/site/bonus.js?v=1';
+import { keepTable } from '/site/newroom.js?v=22';
+import { load as myGames } from '/site/mygames.js?v=22';
+import { LIST } from '/maps/list.js';
+import { WILD, isWorld, kindred, loadMap } from '/maps/index.js?v=10';
+import { SCENE, years } from './stories.js?v=49';
+import { corner } from './corner.js?v=1';
+import { aim, photo } from '/maps/photo.js?v=8';
+import { openFilm, hasFilm, loadFilm } from '/story/film.js?v=42';
+
+const here = fromUrl(), page = document.getElementById('table');
+const title = here.id.replace(/-\d+$/, '').split('-').map(w => w[0].toUpperCase() + w.slice(1)).join(' ');
+const COLORS = ['#e04848', '#3d8bf0', '#3fbf6f', '#e6b322', '#b266e0', '#e07a2e'];
+// the maps' pictures (maps/bild, tools/map_pictures.sh writes their version here)
+let client = null, room = null, seat = null, said = '', gone = false;
+document.title = title + ' · ' + $t`Kaiserfall`;
+
+const sidesOf = async map => ((await import('/maps/' + map + '.js')).MAP.sides || []);
+const people = () => room.seats.filter(s => s.kind === 'human');
+const conf = () => room.config;
+const leads = () => seat === 0;                 // the creator sets the game up
+
+// === news ===
+async function join(what) {
+  const c = new RoomClient();
+  const j = await c.join(here.id, what);
+  client?.stop(); client = c;
+  room = j.config; seat = j.role === 'player' ? j.seat : null;
+  for (const e of j.entries) heard(e, true);
+  c.onEntries(es => { es.forEach(e => heard(e)); if (es.some(e => e.kind !== 'chat')) news(); else tint(lineup()); }); c.onPresence(news);
+}
+// === the talk at the table === (entries of the kind 'chat' in the room's log, as in the game, where it goes on)
+const talk = el('ol', 'talk'); talk.setAttribute('aria-live', 'polite'); talk.setAttribute('aria-label', $t`Chat`);
+function line(who, text, from) {
+  const low = talk.scrollHeight - talk.scrollTop - talk.clientHeight < 40, b = who && el('b', null, who); if (b) b.dataset.seat = from;
+  talk.append(el('li', who ? null : 'told', null, [b, ' ' + text])); while (talk.children.length > 200) talk.firstChild.remove();
+  if (low) talk.scrollTop = talk.scrollHeight;
+}
+/** everybody's name in the colour he has in the list */
+function tint(table) { for (const b of talk.querySelectorAll('b')) b.style.color = table.find(x => x.person && String(x.person.seat) === b.dataset.seat)?.color || ''; }
+function heard(e, past) { const d = e.data || {}, text = e.text ?? d.text; if (e.kind === 'chat' && text) line($name(String(e.name ?? d.name ?? '')), String(text).slice(0, 300), e.seat); }
+/** who came and who went, told between the lines */
+let sat = null;
+function company() {
+  const now = new Map(people().map(s => [s.seat + s.name, $name(s.name)]));
+  if (sat) { for (const [k, n] of now) if (!sat.has(k)) line('', $t`${n} setzt sich an den Tisch.`); for (const [k, n] of sat) if (!now.has(k)) line('', $t`${n} ist gegangen.`); }
+  sat = now;
+}
+function speak() {
+  const form = el('form', 'speak'), text = el('input'); text.type = 'text'; text.maxLength = 300; text.autocomplete = 'off'; text.placeholder = $t`Nachricht schreiben …`; text.setAttribute('aria-label', $t`Nachricht schreiben …`);
+  form.append(text); form.onsubmit = e => { e.preventDefault(); const t = text.value.trim(); if (!t) return; text.value = ''; client.sendChat(t).catch(() => { text.value ||= t; line('', $t`Nicht gesendet. Versuch es gleich noch einmal.`); }); };
+  return form;
+}
+// a closed tab leaves at once, so that nobody finds an abandoned table in the list (lobby.js waitingTables); the step into the
+// game is no leaving
+let going = false; const onward = () => { going = true; location.reload(); };
+addEventListener('pagehide', () => { if (!going) client?.beacon(); });
+let reading = false, again = false;
+async function news() {
+  if (reading) { again = true; return; }
+  reading = true;
+  try {
+    do { again = false; room = await api('/api/rooms/' + here.id); } while (again);
+    if (!conf().lobby || room.state !== 'waiting') return onward();
+    if (seat !== null && !people().some(s => s.seat === seat)) { seat = null; forget(here.id); gone = true; }
+    draw();
+  } catch (e) { if (e.status === 404) { going = true; forget(here.id); location.href = '/'; } /* its creator closed the table; else: the next news */ } finally { reading = false; }
+}
+let sending = 0;
+/** had the powers of this war alliances? where every one stood for itself none are made up */
+const allied = map => !!LIST.find(m => m.id === map)?.allies;
+/** another world is drawn: the server does it and answers with its name; until then the old one stays */
+const another = () => { drawing = true; return setup({ map: WILD, mode: 'random' }).finally(() => { drawing = false; draw(); }); };
+let drawing = false;
+async function setup(change) {
+  const next = { kind: room.kind, map: room.map, mode: room.mode, bots: conf().bots, max: conf().max, public: conf().public, growth: conf().growth ?? FORMER.growth, cards: conf().cards ?? FORMER.cards, clock: conf().clock || 0, sides: conf().sides || 0, team: conf().team || {}, chairs: conf().chairs, auto: !!conf().auto, ...change };
+  // dealt lands begin without teams, a war as it was with its alliances; both can be changed after
+  if (next.mode !== room.mode && !('sides' in change)) Object.assign(next, { sides: next.mode === 'scenario' && allied(next.map) ? 2 : 0, team: {} });
+  if (next.map !== room.map && next.mode === 'scenario' && !('sides' in change)) Object.assign(next, { sides: allied(next.map) ? 2 : 0, team: {} });
+  if (next.mode === 'scenario') next.max = Math.min(6, (await sidesOf(next.map)).filter(s => !s.neutral).length);
+  else if (next.sides) next.max = next.sides === 2 && next.max === 4 ? 4 : 6;
+  else if (next.mode !== room.mode || conf().sides) next.max = 6;      // else as many places as were chosen
+  // teams are whole from the start: computers take the places nobody has
+  if (next.sides && next.mode !== 'scenario' && ('sides' in change || 'mode' in change)) next.bots = [...next.bots, ...BOTS.map(b => b.id).filter(id => !next.bots.includes(id))].slice(0, Math.max(0, next.max - people().length));
+  // another map or beginning: as many places stay free as were
+  if (next.chairs && (next.map !== room.map || next.mode !== room.mode)) {
+    const free = freeSeats(room), here = people().map(s => s.seat);
+    if (next.mode === 'scenario') { const s = await sidesOf(next.map), play = s.map((_, i) => i).filter(i => !s[i].neutral).sort((a, b) => !s[a].human - !s[b].human); next.chairs = Object.fromEntries([...here, ...Array(free).fill(-1)].slice(0, play.length).map((v, i) => [play[i], v])); }
+    else { next.chairs = {}; next.bots = next.bots.slice(0, Math.max(0, next.max - here.length - free)); }
+  }
+  if (next.kind !== 'turn') next.auto = false;
+  Object.assign(room, { kind: next.kind, map: next.map === WILD ? room.map : next.map, mode: next.mode, config: { ...conf(), ...next } });
+  said = ''; draw();
+  const mine = ++sending;
+  try {
+    if (next.auto) next.ready = await seats(true);
+    const d = await api('/api/rooms/' + here.id + '/setup', next);
+    if (mine === sending) { room = d.room; keepTable({ kind: next.kind, map: d.room.map, mode: next.mode, bots: next.bots, max: next.max, growth: next.growth, cards: next.cards, clock: next.clock, sides: next.sides, public: next.public }); draw(); }
+  } catch (e) { said = e.status === 409 ? $t`So viele Plätze hat diese Karte nicht.` : e.status === 429 && next.map === WILD ? $t`So schnell entstehen keine neuen Welten. Bitte gleich noch einmal.` : $t`Nicht übernommen: ${e.message}`; news(); }
+}
+
+// === the start ===
+let sides = [], sidesFor = '';              // the war's own sides, of the map `sidesFor`
+/** who sits where when the game begins now: [{person (his seat) | bot | neutral, side, color, key, team}]. In a war of history every
+ *  side is led: the creator leads the one the map gives its player, the guests the next, computers all the rest */
+function lineup() {
+  const guests = people(), bots = conf().bots.map(bot).filter(Boolean);
+  if (room.mode !== 'scenario') {                      // everybody keeps his colour from round to round, the computers too
+    const worn = new Set(), wear = wish => { const c = wish && !worn.has(wish) ? wish : COLORS.find(x => !worn.has(x)); worn.add(c); return c; };
+    const all = guests.map(person => ({ person, color: wear(person.color) })), kept = conf().colors || {};
+    const free = conf().chairs ? Math.max(0, freeSeats(room)) : 0;
+    return teamed([...all, ...bots.map((b, n) => ({ bot: b, n, color: wear(kept[b.id]) })), ...Array.from({ length: free }, (_, i) => ({ free: 'f' + i, color: wear() }))]);
+  }
+  if (sidesFor !== room.map) return [];
+  let first = sides.findIndex(s => s.human); if (first < 0) first = sides.findIndex(s => !s.neutral);
+  const order = [first, ...sides.map((_, i) => i).filter(i => i !== first && !sides[i].neutral)], chairs = conf().chairs;
+  const who = new Map(chairs ? Object.entries(chairs).map(([i, n]) => [+i, guests.find(s => s.seat === n)]).filter(x => x[1]) : guests.map((s, i) => [order[i], s]));
+  const reserve = [...bots, ...BOTS.filter(b => !bots.includes(b))];
+  let k = 0;
+  return teamed(sides.map((s, i) => ({ ally: s.ally, at: i, side: s.name, color: s.color, ...(who.has(i) ? { person: who.get(i) } : s.neutral ? { neutral: true } : chairs?.[i] !== undefined ? { free: 's' + i } : { bot: reserve[k % reserve.length], n: k++ }) })));
+}
+/** the same computer player may sit at a table more than once: then they are counted, Nova 1, Nova 2 */
+function number(list) { const bots = list.filter(x => x.bot); for (const x of bots) { const twins = bots.filter(y => y.bot === x.bot); x.nth = twins.indexOf(x) + 1; x.called = x.bot.name + (twins.length > 1 ? ' ' + x.nth : ''); } return list; }
+/** with teams: who is on which side (0, 1, 2) under the name the room keeps it by. What nobody has said: in a war the alliance of
+ *  the map (maps/<id>.js sides[].ally, 1 to 3), and a power that had none stands alone; else the side with the fewest. In a dealt game the sides take turns */
+function teamed(list) {
+  number(list);
+  const n = conf().sides || 0, said = conf().team || {}, war = room.mode === 'scenario';
+  if (!n) return list;
+  const play = list.filter(x => !x.neutral), size = t => play.filter(x => x.team === t).length, room4 = Math.ceil((war ? play.length : conf().max) / n);
+  for (const x of play) {
+    x.key = war ? 's' + x.at : x.person ? 'h' + x.person.seat : x.free || x.bot.id + (x.nth > 1 ? '-' + x.nth : '');
+    const t = said[x.key] ?? (war && n === 2 && x.ally ? x.ally - 1 : undefined);
+    if (t < n && (war || size(t) < room4)) x.team = t;
+  }
+  if (!(war && n === 2 && allied(room.map))) for (const x of play) if (x.team === undefined) x.team = [...Array(n).keys()].sort((a, b) => size(a) - size(b) || a - b)[0];
+  if (war) return list;
+  const first = play[0]?.team || 0, by = [...Array(n).keys()].map(i => (first + i) % n).map(t => play.filter(x => x.team === t)), out = [];
+  for (let i = 0; i < room4; i++) for (const t of by) if (t[i]) out.push(t[i]);
+  return out;
+}
+/** a guest goes over to another side himself */
+async function cross(x) {
+  try { const d = await api('/api/rooms/' + here.id + '/setup', { own: ((x.team ?? -1) + 1) % conf().sides }); room = d.room; draw(); } catch { news(); }
+}
+/** somebody goes over to the next side; where the sides are of one size, or his would be left empty, another comes for him */
+function change(x) {
+  const n = conf().sides, all = lineup().filter(y => !y.neutral), to = ((x.team ?? -1) + 1) % n, team = Object.fromEntries(all.map(y => [y.key, y.team]));
+  const there = all.filter(y => y.team === to), left = all.filter(y => y.team === x.team).length;
+  if (x.team !== undefined && there.length && (room.mode !== 'scenario' || left === 1)) team[(there.findLast(y => !y.person) || there.at(-1)).key] = x.team;
+  team[x.key] = to;
+  setup({ team });
+}
+/** as it begins now: in a war and with teams a computer player takes every place still free, else it stays empty */
+function settled() {
+  const all = lineup(), spare = BOTS.filter(b => !all.some(x => x.bot === b)), fill = room.mode === 'scenario' || conf().sides; let k = 0;
+  return number(all.filter(x => !x.free || fill).map(x => (x.free ? { ...x, free: undefined, bot: spare[k++] || BOTS[k % BOTS.length] } : x)));
+}
+/** the seats of the game; waits: the free ones still wait for their people (server.py begin_by_itself) */
+async function seats(waits) {
+  if (room.mode === 'scenario' && sidesFor !== room.map) { sides = await sidesOf(room.map); sidesFor = room.map; }
+  const order = waits ? lineup() : settled();
+  return order.map(x => x.free ? { kind: 'human', from: -1, color: x.color } : x.person ? { kind: 'human', from: x.person.seat, color: x.color } : { ...(x.neutral ? { kind: 'neutral' } : botSeat(x.bot)), name: x.side || x.called, color: x.color }).map((s, i) => { const t = order[i].team ?? (conf().sides && !order[i].neutral && order.some(x => x.team !== undefined) ? conf().sides + i : undefined); return t === undefined ? s : { ...s, team: t }; });      // who stands alone is a side of his own
+}
+function ask() {
+  const box = el('dialog', 'ask'), guests = people().slice(1);
+  const no = el('button', null, $t`Noch warten`), yes = el('button', 'primary', $t`Spiel starten`);
+  no.onclick = () => box.close();
+  yes.onclick = async () => {
+    yes.disabled = true;
+    try { await api('/api/rooms/' + here.id + '/start', { seats: await seats() }); onward(); }
+    catch (e) { box.close(); said = e.status === 409 ? $t`Gerade hat sich am Tisch etwas geändert. Sieh kurz nach und starte noch einmal.` : $t`Nicht gestartet: ${e.message}`; await news(); }
+  };
+  box.append(el('h2', null, guests.length ? $t`Sind alle Menschen da?` : $t`Ohne Mitspieler starten?`),
+    el('ul', null, null, settled().filter(x => !x.neutral).map(x => el('li', x.person && !x.person.present ? 'away' : '', null, [dot(x.color), x.person ? $name(x.person.name) : x.called, el('small', null, [x.team === undefined ? '' : $t`Team ${x.team + 1}`, $t(x.side), x.bot ? $t`Computer` : x.person.present ? '' : $t`gerade weg`].filter(Boolean).join(' · '))]))),
+    el('p', null, !lineup().some(x => x.free) ? $t`Nach dem Start kann niemand mehr dazukommen.` : room.mode === 'scenario' || conf().sides ? $t`Freie Plätze übernimmt der Computer. Nach dem Start kann niemand mehr dazukommen.` : $t`Freie Plätze bleiben leer. Nach dem Start kann niemand mehr dazukommen.`),
+    el('div', 'row', null, [no, yes]));
+  box.onclose = () => box.remove();
+  document.body.append(box); box.showModal(); yes.focus();
+}
+
+// === the picture ===
+/** what a choice means, as a small picture in the words of the rules page (regeln.html) */
+const drawn = (html, cls = '') => { const n = el('span', 'art ' + cls); n.setAttribute('aria-hidden', 'true'); n.innerHTML = html; return n; };
+/** a menu as a table: columns side by side, in each a head and one line per choice: a tick at the chosen one, its name, what it means at the right.
+ *  columns: [title, what stands above the right side, lines: [key, name, its right side, chosen, go, not now]] */
+function table(label, columns) {
+  const list = choices(label, 'table');
+  for (const [title, head, lines] of columns) list.append(el('div', null, null, [el('h3', null, null, [title, head]), ...lines.map(([id, name, means, on, go, off]) => {
+    const o = el('button', null, null, [el('i', 'tick'), el('b', null, name), means]); o.type = 'button'; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(on)); o.dataset.key = id; o.disabled = !!off; o.onclick = go; return o; })]));
+  return list;
+}
+const numbers = (list, cls = '') => el('span', 'numbers ' + cls, null, list.map(v => el('span', null, String(v))));
+/** the two bonuses, one setting; in its menu side by side and built alike: above, the kind (in whole armies, by per cent), under it the steps of that
+ *  kind, each with what it brings: a continent worth 5 by the round, the sets of cards one after the other (site/bonus.js) */
+const KIND = { fixed: $t`Fest`, percent: $t`Prozentual` }, STEP = [$t`Gleich§Bonus`, $t`Normal§Bonus`, $t`Zügig§Bonus`, $t`Steil`];      // by the round, or by the set; "normal" is what a table begins with (site/bots.js BONUS)
+const stepName = (what, v) => (percent[what](v) ? `+${percent[what](v)} %` : STEP[CHOICES[what].fixed.indexOf(v)]);
+const kept = {};      // the step a kind had when another was chosen: it comes back with it
+function bonuses(growth, cards) {
+  // a table from before the sets had a per cent of their own: theirs was the continents'
+  if (!cards) cards = percent.growth(growth) ? 100 + growth : 1;
+  const now = { growth, cards };
+  const column = (what, title, head, at, worth, look) => {
+    const v = now[what], kind = kindOf(what, v), set = to => setup({ ...now, [what]: to });
+    const ways = el('span', 'ways', null, Object.entries(KIND).map(([k, name]) => {
+      const b = el('button', null, name); b.type = 'button'; b.dataset.key = what + k; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(k === kind));
+      b.onclick = () => { if (k === kind) return; kept[what + kind] = v; set(kept[what + k] ?? CHOICES[what][k][k === 'fixed' ? 1 : 0]); }; return b; }));
+    ways.setAttribute('role', 'radiogroup'); ways.setAttribute('aria-label', title);
+    const steps = el('div', 'steps', null, CHOICES[what][kind].map(x => {
+      const o = el('button', null, null, [el('i', 'tick'), el('b', null, stepName(what, x)), numbers(at.map(n => worth(x, n)), look)]);
+      o.type = 'button'; o.dataset.key = what + x; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(x === v)); o.onclick = () => { if (x !== v) set(x); }; return o; }));
+    steps.setAttribute('role', 'listbox'); steps.setAttribute('aria-label', title + ': ' + KIND[kind]);
+    return el('div', null, null, [el('h3', null, title), ways, el('p', null, null, [head, numbers(at)]), steps]);
+  };
+  const key = 'bonus', said = [stepName('growth', growth), stepName('cards', cards)], title = $t`Kontinente` + ': ' + said[0] + ' · ' + $t`Kartensätze` + ': ' + said[1];
+  const box = setting(pick(key, $t`Boni`, said.join(' · '), title, leads(), [signed('land', said[0]), signed('cards', said[1])]), 'wide');
+  if (!leads() || unfolded !== key) return box;
+  const list = choices($t`Boni`, 'table bonus'); list.setAttribute('role', 'group');
+  list.append(column('growth', $t`Kontinente`, $t`Bonus 5 in Runde`, [1, 10, 20], (x, n) => grown(5, x, n - 1), 'counters'),
+    column('cards', $t`Kartensätze`, $t`Truppen für Satz`, [1, 5, 10], (x, n) => setWorth(x, n - 1), 'cards'));
+  box.append(list); return box;
+}
+/** the seconds a player has: the dial they fill; none: a dial without a hand */
+const dial = sec => drawn(`<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="${sec ? '#ffffff12' : 'none'}" stroke="#c9b48a" stroke-width="2"${sec ? '' : ' stroke-dasharray="3 5"'}/>${!sec ? '' : sec >= 120 ? '<circle cx="24" cy="24" r="15" fill="#efc986"/>' : `<path d="M24 24V9A15 15 0 ${sec > 60 ? 1 : 0} 1 ${sec === 30 ? '39 24' : '24 39'}z" fill="#efc986"/>`}</svg>`);
+/** the sides as pennants, each in its colour */
+const SIDE = ['#d0483f', '#3f83d6', '#46a866', '#e6b322', '#b266e0', '#e07a2e'];
+const flags = groups => drawn(`<svg viewBox="0 0 96 48">${groups.flatMap((c, i) => Array.from({ length: c.n }, (_, k) => `<path d="M${c.x + k * 13} 13h10v15l-5 6l-5-6z" fill="${SIDE[c.c ?? i]}"/>`)).join('')}</svg>`);
+const alone = () => flags([0, 1, 2, 3, 4, 5].map(i => ({ n: 1, x: 10 + i * 13 })));
+/** a setting stands under the players: a sign with what holds, that opens a menu */
+const setting = (control, cls = '') => el('div', 'setting ' + cls, null, [control]);
+const SIGN = { clock: '<circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/>', rules: '<path d="M5 21V4h11l-2.500 4L16 12H5"/>',
+  land: '<circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c3.800 4.600 3.800 12.400 0 17M12 3.500c-3.800 4.600-3.800 12.400 0 17"/>', cards: '<rect x="4" y="6" width="10" height="14" rx="1.500"/><path d="M9 3.500h9.500A1.500 1.500 0 0 1 20 5v12"/>',
+  scenario: '<path d="M4 20h16M5 9h14L12 4zM7 9v8M12 9v8M17 9v8M5 17h14"/>', random: '<rect x="4" y="4" width="16" height="16" rx="3.500"/><circle cx="9" cy="9" r=".8"/><circle cx="15" cy="15" r=".8"/><circle cx="12" cy="12" r=".8"/>',
+  live: '<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>', turn: '<rect x="3.500" y="6" width="17" height="12.500" rx="1.500"/><path d="M4 7l8 6.500L20 7"/>' };
+const signed = (key, text) => { const n = el('span', 'signed', null, [el('b', null, text)]); n.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 24 24" aria-hidden="true">${SIGN[key]}</svg>`); return n; };
+/** the tile that opens a menu */
+function pick(key, label, said, means, can, signs = [signed(key, said)]) {
+  const b = el('button', 'tile', null, [...signs, el('i', can ? 'fold' : '')]);
+  b.type = 'button'; b.disabled = !can; b.dataset.key = key; b.title = means; b.setAttribute('aria-label', label + ': ' + said); b.onclick = () => fold(unfolded === key ? '' : key);
+  b.setAttribute('aria-haspopup', 'listbox'); b.setAttribute('aria-expanded', String(unfolded === key)); return b;
+}
+/** a setting with a menu of one column: lines as in table() */
+function menu(key, label, said, means, lines) {
+  const can = leads() && lines.length > 1, box = setting(pick(key, label, said, means, can, [signed(key, said)]));
+  if (can && unfolded === key) box.append(table(label, [[label, key === 'clock' ? el('small', null, means) : '', lines]]));
+  return box;
+}
+/** the time for a turn; by field post there is none */
+function clock() {
+  const now = room.kind === 'live' ? conf().clock || 0 : 0, all = [[0, $t`Ohne Limit`], ...[30, 60, 120].map(v => [v, $t`Max. ${v} s`])];
+  return menu('clock', $t`Zugzeit`, all.find(x => x[0] === now)?.[1] || $t`Max. ${now} s`, $t`Höchstens so lange pro Zug, ab zwei Menschen`, (room.kind === 'live' ? all : all.slice(0, 1)).map(([v, name]) => ['clock' + v, name, dial(v), v === now, () => setup({ clock: v })]));
+}
+/** how the war begins (as it was, or the lands dealt) and who stands together: one setting, in its menu side by side */
+function alliances(m) {
+  const c = conf(), war = room.mode === 'scenario', n = c.sides || 0, plan = !n ? 'none' : war ? 'w' + n : n === 3 ? '3' : c.max === 4 ? '4' : '2';
+  const all = [['none', $t`Ohne`, alone, { sides: 0 }], ...(war ? [...(m.allies ? [['w2', $t`Bündnisse`, () => flags([{ n: 3, x: 4 }, { n: 3, x: 53 }]), { sides: 2 }]] : []), ['w3', $t`3 Teams`, () => flags([{ n: 2, x: 2 }, { n: 2, x: 35 }, { n: 2, x: 68 }]), { sides: 3 }]]
+    : [['4', versus([2, 2]), () => flags([{ n: 2, x: 14 }, { n: 2, x: 59 }]), { sides: 2, max: 4 }], ['2', versus([3, 3]), () => flags([{ n: 3, x: 4 }, { n: 3, x: 53 }]), { sides: 2, max: 6 }], ['3', versus([2, 2, 2]), () => flags([{ n: 2, x: 2 }, { n: 2, x: 35 }, { n: 2, x: 68 }]), { sides: 3, max: 6 }]])];
+  const key = 'rules', start = war ? $t`Historisch` : $t`Ausgelost`, said = plan === 'w2' ? $t`Bündnisse` : all.find(t => t[0] === plan)?.[1] || $t`Ohne`, box = setting(pick(key, $t`Aufstellung`, start + ' · ' + said, $t`Aufstellung` + ': ' + start + ' · ' + $t`Teams` + ': ' + said, leads(), [signed(war ? 'scenario' : 'random', start), signed(key, said)]), 'wide');
+  if (!leads() || unfolded !== key) return box;
+  const ways = [...(m.sides ? [['scenario', $t`Historisch`, $t`Ungleiche Mächte`]] : []), ['random', $t`Ausgelost`, $t`Zufällige Länder`]], list = table($t`Aufstellung`, [
+    [$t`Aufstellung`, '', ways.map(([v, name, means]) => ['setup' + v, name, el('small', null, means), room.mode === v, () => { if (room.mode !== v) setup({ mode: v }); }])],
+    [$t`Teams`, '', all.map(([id, name, art, what]) => ['teams' + id, name, art(), plan === id, () => setup({ ...what, team: {} }), what.max && people().length > what.max])]]);
+  list.classList.add('lineup'); box.append(list); return box;
+}
+let unfolded = '';      // the menu that is open
+/** one of two: a press turns to the other. all: [value, its word, what it means] */
+function flip(key, label, all, value, set) {
+  const now = all.find(x => x[0] === value) || all[0], other = all.find(x => x !== now), can = leads() && !!other, b = el('button', 'tile', null, [signed(now[0], now[1])]);
+  b.type = 'button'; b.disabled = !can; b.dataset.key = key; b.title = now[2] + (can ? ' · ' + $t`Klick: wechseln` : ''); b.setAttribute('aria-label', label + ': ' + now[1]); b.onclick = () => set(other[0]);
+  return setting(b);
+}
+/** live or by field post changes the whole game: pressed, a window says what each is, side by side; only a choice there changes it */
+const PACE = [['live', $t`Live`, $t`Alle sitzen gleichzeitig am Tisch und ziehen nacheinander. Wer länger als eine Minute weg ist, wird vom Computer vertreten.`],
+  ['turn', $t`Feldpost`, $t`Jeder zieht, wann er Zeit hat. Eine Partie dauert Tage oder Wochen, und niemand muss online bleiben.`]];
+function pace() {
+  const box = flip('pace', $t`Tempo`, PACE, room.kind, () => {}); box.firstChild.title = $t`Tempo`; box.firstChild.onclick = choosePace; return box;
+}
+function choosePace() {
+  const box = el('dialog', 'ask paces'), shut = el('button', 'shut', '×'); shut.type = 'button'; shut.setAttribute('aria-label', $t`Schließen`); shut.onclick = () => box.close();
+  box.setAttribute('aria-label', $t`Tempo`);
+  box.append(shut, el('h2', null, $t`Wie wollt ihr spielen?`), el('div', 'two', null, PACE.map(([v, name, means]) => {
+    const b = el('button', null, null, [signed(v, name), el('p', null, means)]); b.type = 'button'; b.setAttribute('aria-pressed', String(v === room.kind));
+    b.onclick = () => { box.close(); if (v !== room.kind) setup({ kind: v }); }; return b; })));
+  box.onclick = e => { if (e.target === box) box.close(); }; box.onclose = () => box.remove();
+  document.body.append(box); box.showModal(); box.querySelector('[aria-pressed=true]')?.focus();
+}
+/** the box a line unfolds into; the arrow keys walk through it */
+function choices(label, cls = '') {
+  const list = el('div', 'options ' + cls); list.setAttribute('role', 'listbox'); list.setAttribute('aria-label', label);
+  list.onkeydown = e => {
+    const all = [...list.querySelectorAll('button:enabled')], at = all.indexOf(document.activeElement), to = { ArrowDown: at + 1, ArrowRight: at + 1, ArrowUp: at - 1, ArrowLeft: at - 1, Home: 0, End: all.length - 1 }[e.key];
+    if (to === undefined) return;
+    e.preventDefault(); all[(to + all.length) % all.length].focus();
+  };
+  return list;
+}
+function fold(label) {
+  const was = unfolded; unfolded = label; draw();
+  page.querySelector('.options.bots')?.scrollIntoView({ block: 'nearest' });
+  if (label) (page.querySelector('.options [aria-selected=true]') || page.querySelector('.options button:enabled'))?.focus({ preventScroll: true }); else page.querySelector(`[data-key="${was}"]`)?.focus({ preventScroll: true });
+}
+addEventListener('pointerdown', e => { if (unfolded && !e.target.closest?.('.field,.setting,.strip')) { unfolded = ''; draw(); } });
+addEventListener('keydown', e => { if (e.key === 'Escape' && unfolded) { e.preventDefault(); fold(''); } });
+// how often I have played each map (of the games this browser and my account know); null: not known yet
+let played = null;
+const times = id => played?.get(id) || 0;
+myGames().then(list => { played = new Map(); for (const { room: r } of list) if (r.started) { const id = kindred(r.map); played.set(id, (played.get(id) || 0) + 1); } draw(); }).catch(() => {});
+/** one of the seats, all alike: a person, a computer player or free, which is to say it waits for a person. The creator presses a computer's or a
+ *  free one and chooses who sits there: himself (in a war, where each place is a power), a person to come, or a computer player. A guest presses a
+ *  free power to lead it */
+function place(x, i) {
+  const s = x?.person, b = x?.bot, me = s && s.seat === seat, war = room.mode === 'scenario', key = 'seat' + i, can = seat === 0 && !s, free = !s && !b, move = x?.free && war && seat > 0 && conf().chairs;
+  // what sits there is said in one word at the right end: you, a person, the CPU, nobody
+  const words = s && !s.present ? $t`gerade weg` : '';
+  const kind = me ? ['you', $t`Du`] : s ? ['human', $t`Spieler`] : b ? ['cpu', ''] : ['none', $t`Frei`];
+  const inner = [x ? dot(x.color) : el('i', 'nobody'), b ? face(b) : el('span', 'person', null, [s ? icon('person') : '']),
+    el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', null, words) : null]), el('span', 'side', x?.side ? $t(x.side) : ''), b ? el('span', 'kind cpu', null, [level(b)]) : el('span', 'kind ' + kind[0], kind[1])];
+  const n = el('li', 'place field' + (s && !s.present ? ' away' : '') + (free ? ' free' : '')), side = () => {
+    if (!conf().sides) return;
+    const mine = me && !leads(), may = mine && !conf().auto;      // the creator seats everybody, anybody else himself
+    const t = el('button', 'team t' + (x?.team ?? ''), x?.team === undefined ? (x ? '–' : '') : ['I', 'II', 'III'][x.team]); t.type = 'button'; t.disabled = !(leads() || may) || !x; t.dataset.key = 'team' + x?.key;
+    t.title = x ? (x.team === undefined ? $t`Ohne Bündnis` : $t`Team ${x.team + 1}`) + (leads() || may ? ' · ' + $t`Klick: wechseln` : '') : ''; t.setAttribute('aria-label', x ? (x.team === undefined ? $t`Ohne Bündnis` : $t`Team ${x.team + 1}`) : $t`Freier Platz`); t.onclick = () => (mine ? cross(x) : change(x)); n.append(t);
+  };
+  if (s) {
+    n.append(el('div', 'sit', null, inner));
+    if (seat === 0 && !me) { const out = el('button', 'x', '×'); out.type = 'button'; out.setAttribute('aria-label', $t`${$name(s.name)} vom Tisch nehmen`); side(); out.onclick = async () => { await api('/api/rooms/' + here.id + '/setup', { remove: s.seat }).catch(() => {}); news(); }; n.append(out); } else side();
+    return n;
+  }
+  const line = el('button', 'sit', null, [...inner, el('i', 'fold')]); line.type = 'button'; line.disabled = !can && !move; line.dataset.key = key;
+  line.setAttribute('aria-haspopup', 'listbox'); line.setAttribute('aria-expanded', String(unfolded === key)); line.title = can ? $t`Platz besetzen` : move ? $t`Diese Macht führen` : ''; line.onclick = () => (move ? take(x.at) : fold(unfolded === key ? '' : key));
+  n.append(line);
+  if (can && unfolded === key) {
+    const at = lineup().filter(y => y.bot).sort((y, z) => y.n - z.n).map(y => y.bot.id), k = b ? x.n : war ? lineup().filter(y => y.bot && y.at < x.at).length : at.length, list = choices($t`Platz besetzen`, 'bots');
+    const way = (key, sign, name, means, on, act) => { const o = el('button', 'who-way', null, [icon(sign), el('b', null, name), el('small', null, means)]); o.type = 'button'; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(on)); o.dataset.key = key; o.onclick = () => { unfolded = ''; if (on) return draw(); act(); }; return o; };
+    const seated = change => ({ ...chairs(), ...change });
+    list.append(
+      way('person', 'person', $t`Spieler`, $t`Bleibt frei, bis jemand beitritt`, free, () => setup({ bots: at.filter((_, j) => !b || j !== k), ...(war ? { chairs: seated({ [x.at]: -1 }) } : { chairs: {} }) })),
+      ...(!war && !conf().sides && conf().max > 2 ? [way('nobody', 'close', $t`Niemand`, $t`Der Platz fällt weg`, false, () => setup({ max: conf().max - 1, chairs: {}, bots: at.filter((_, j) => !b || j !== k) }))] : []),
+      ...(war ? [way('self', 'rank', $t`Ich`, $t`Diese Macht führe ich selbst`, false, () => take(x.at))] : []));
+    for (const c of BOTS) {
+      const o = el('button', 'bot', null, [face(c), el('b', null, c.name), level(c), el('small', null, c.trait)]); o.type = 'button'; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(c === b)); o.dataset.key = 'bot' + c.id;
+      o.title = c.title + ': ' + c.about; o.setAttribute('aria-label', $t`${c.name}, ${c.trait}, Stärke ${c.level} von 6`);
+      o.onclick = () => { unfolded = ''; if (c === b) return draw(); const next = [...at]; next.splice(k, free ? 0 : 1, c.id); const { [x?.at]: gone, ...rest } = chairs(); setup({ bots: next, chairs: war && free ? rest : chairs() }); };
+      list.append(o);
+    }
+    n.append(list);
+  }
+  side();
+  return n;
+}
+/** who sits where, as the room keeps it; a table that follows a game learns it with the creator's first choice */
+const chairs = () => conf().chairs || (room.mode === 'scenario' ? Object.fromEntries(lineup().filter(x => x.person).map(x => [x.at, x.person.seat])) : {});
+/** to lead another power oneself */
+async function take(at) {
+  try { if (leads() && !conf().chairs) await setup({ chairs: chairs() }); const d = await api('/api/rooms/' + here.id + '/setup', { chair: at }); room = d.room; if (conf().auto && leads()) await setup({}); draw(); } catch { news(); }
+}
+/** dealt lands: one place more, for a person to come */
+function more() {
+  const b = el('button', 'sooner another', '+ ' + $t`Platz hinzufügen`); b.type = 'button'; b.dataset.key = 'more'; b.onclick = () => setup({ max: conf().max + 1, chairs: {} }); return b;
+}
+/** may anybody come, or only who has the link: a switch */
+function open() {
+  const on = !!conf().public, b = el('button', 'now switch', null, [el('span', 'sign', null, [icon(on ? 'online' : 'link')]), el('span', 'what', $t`Beitritt`), el('small', null, on ? $t`Öffentlich` : $t`Privat`), el('i', 'knob')]);
+  b.type = 'button'; b.dataset.key = 'public'; b.disabled = !leads(); b.title = on ? $t`Jeder kann beitreten` : $t`Nur mit Link`; b.setAttribute('role', 'switch'); b.setAttribute('aria-checked', String(on)); b.setAttribute('aria-label', $t`Öffentlich: jeder kann beitreten`);
+  b.onclick = () => setup({ public: !on });
+  return el('div', 'field', null, [b]);
+}
+function invite() {
+  const url = location.origin + '/' + here.id, copy = el('button', null, null, [icon('copy')]); copy.type = 'button'; copy.dataset.key = 'copy'; copy.title = $t`Link kopieren`; copy.setAttribute('aria-label', copy.title);
+  copy.onclick = async () => {
+    try { await navigator.clipboard.writeText(url); copy.replaceChildren(icon('ok'), $t`Kopiert`); setTimeout(() => copy.replaceChildren(icon('copy')), 1800); }
+    catch { prompt($t`Einladungslink`, url); }
+  };
+  const box = el('div', 'invite', null, [copy]);
+  if (navigator.share && matchMedia('(pointer: coarse)').matches) { const s = el('button', null, $t`Teilen`); s.type = 'button'; s.dataset.key = 'share'; s.onclick = () => navigator.share({ title: $t`Kaiserfall`, text: $t`Spiel mit mir Kaiserfall`, url }).catch(() => {}); box.append(s); }
+  return box;
+}
+function comeIn() {
+  if (freeSeats(room) < 1) return el('p', 'full', $t`Alle Plätze sind besetzt.`);
+  const form = el('form', 'come'), name = el('input'), go = el('button', 'primary', $t`Mitspielen`);
+  name.maxLength = 24; name.value = playerName(); name.placeholder = $t`Dein Name`; name.setAttribute('aria-label', $t`Dein Name`); name.dataset.key = 'name';
+  if (window.bollwerkAccount) name.hidden = true;
+  form.append(name, go);
+  form.onsubmit = async e => {
+    e.preventDefault(); go.disabled = true; gone = false; setPlayerName(name.value);
+    try { await join({ join: true, name: name.value }); said = ''; await news(); }
+    catch (err) { said = err.status === 409 ? $t`Der letzte Platz ist gerade vergeben worden.` : $t`Das hat nicht geklappt. Bitte noch einmal.`; news(); }
+  };
+  return form;
+}
+// === the screen === a game between computer players on this map, as it was played, a little faster; and the map's film, when it is asked for (the
+// painting of the situation begins it, its cross ends it). Who saw the film here to its end (or closed it) does not get it again in the game (story/story.js keeps the list of rooms)
+let film = null, filmed = '', tab = 'sim', playing = '';
+function seen() {
+  try { const p = JSON.parse(localStorage.getItem('bollwerk.story') || '{}'); p.rooms = [...(p.rooms || []).filter(x => x !== here.id), here.id].slice(-40); localStorage.setItem('bollwerk.story', JSON.stringify(p)); } catch { /* then once more in the game */ }
+}
+/** who came by a war's film on the title page has seen it */
+function cameByFilm() { try { if (sessionStorage.getItem('bollwerk.tell') === here.id) seen(); sessionStorage.removeItem('bollwerk.tell'); } catch { /* then once more in the game */ } }
+function showFilm() {
+  if (tab === 'film' && !hasFilm(room.map)) tab = 'sim';
+  if (film && (tab !== 'film' || filmed !== room.map)) { film.closed = null; film.close(); film = null; filmed = ''; }
+  if (tab === 'film' && !film) {
+    const map = filmed = room.map;
+    film = openFilm(map, { auto: true, asked: true, small: true, closed: () => {
+      film = null; filmed = ''; tab = 'sim'; showFilm();
+      seen();
+    } });
+  }
+  simulate(); overMap();
+}
+/** how things stand when this war begins: its painting and the situation the film's last picture tells */
+let told = '';
+async function situation() {
+  const id = kindred(room.map), scene = SCENE[id]; if (told === id || !scene) return; told = id;
+  const brief = hasFilm(id) ? await loadFilm(id).then(x => x[4]).catch(() => null) : null; if (told !== id) return;
+  const img = el('img'); img.src = `/story/${id}/img/${scene.picture}.webp`; img.alt = ''; img.style.objectPosition = scene.focus;
+  // the painting begins the film; it plays in the large place above
+  const play = hasFilm(id) ? el('button', 'tell', null, [img, el('span', null, null, [icon('play')])]) : img;
+  if (play !== img) { play.type = 'button'; play.title = $t`Geschichte ansehen`; play.setAttribute('aria-label', play.title); play.onclick = () => { tab = 'film'; showFilm(); scrollTo({ top: 0, behavior: 'smooth' }); play.blur(); }; }
+  frame.lage.replaceChildren(play, el('div', null, null, [el('h2', null, $t`Die Lage`), el('small', null, (brief?.date || scene.years || '').replace(/\s*[(（].*$/, '')), ...(brief ? brief.situation : [$t`Die Länder der Erde sind unter den Mächten verlost. Wer einen Kontinent ganz hält, bekommt jede Runde Verstärkung, und wer alle anderen vertreibt, gewinnt.`]).map(x => el('p', null, x))]));
+}
+/** who wins on this map: the last games between computer players, as the war began (its powers) or dealt (the players). A team's win counts for each of it */
+let counted = '';
+async function odds() {
+  const want = room.map + ' ' + room.mode; if (want === counted) return; counted = want;
+  let list = []; try { list = (await api('/api/rooms?state=finished&kind=bots&limit=50&map=' + kindred(room.map))).rooms; } catch { /* nobody */ }
+  const war = room.mode === 'scenario', own = war ? await sidesOf(room.map).catch(() => []) : []; if (counted !== want) return;
+  const tally = new Map(), games = list.filter(g => g.mode === room.mode && victors(g).length);
+  for (const g of games) { const won = victors(g); for (const p of g.seats) { if (p.kind === 'neutral') continue;
+    const key = p.name, x = tally.get(key) || tally.set(key, { name: key, color: war ? own.find(o => o.name === key)?.color || p.color : '', n: 0, won: 0 }).get(key); x.n++; if (won.includes(p)) x.won++; } }
+  const rows = [...tally.values()].map(x => ({ ...x, share: x.won / x.n })).sort((a, b) => b.share - a.share).slice(0, 6), top = rows[0]?.share || 1;
+  frame.odds.replaceChildren(el('h2', null, $t`Wer hier gewinnt`), el('small', 'from', games.length ? $t`Letzte ${games.length} Partien der Computer` : $t`Noch keine Partien`), el('ol', null, null, rows.map(x => {
+    const who = !war && BOTS.find(b => b.name === x.name), bar = el('i', 'bar'), li = el('li', null, null, [who ? face(who) : dot(x.color || '#c9a262'), el('span', null, $t(x.name)), bar, el('b', null, Math.round(x.share * 100) + ' %')]);
+    bar.style.setProperty('--w', x.share / (top || 1)); bar.style.setProperty('--c', x.color || '#d9b273'); return li; })));
+}
+/** one of the last games between computer players on this map plays in a frame of its own (view.js, SIM); until it stands, and should none be found, the map's photograph is there */
+async function simulate() {
+  const want = tab === 'sim' ? room.map + ' ' + room.mode : ''; if (want === playing) return;
+  playing = want; frame.sim.replaceChildren(); if (!want) return;
+  const map = room.map, mode = room.mode, still = el('img'); still.alt = ''; frame.sim.append(still); aim(still, map, isWorld(map) ? { bottom: .22 } : {});      // (under a world stand its name and the dice)
+  let list = []; if (!isWorld(map)) try { list = (await api('/api/rooms?state=finished&kind=bots&limit=50&map=' + map)).rooms; } catch { /* the photograph stays */ }
+  const fits = r => r.turns >= 12 && r.turns <= 90, pool = list.filter(r => r.mode === mode && fits(r)), from = pool.length ? pool : list.filter(fits);
+  for (let n = 0; n < 3 && from.length && playing === want; n++) {
+    const r = from.splice(Math.floor(Math.random() * from.length), 1)[0], f = el('iframe'); f.src = '/' + r.id + '?film&sim=1'; f.title = $t`Computerspieler auf dieser Karte`; f.tabIndex = -1; frame.sim.append(f);
+    for (let k = 0; k < 140 && playing === want; k++) {
+      await new Promise(done => setTimeout(done, 250));
+      let state; try { state = f.contentWindow.bollwerk?.state; } catch { break; }
+      if (state?.tape && f.contentWindow.bollwerk.sim?.ready) { f.classList.add('on'); setTimeout(() => { if (playing === want) f.contentWindow?.bollwerk?.sim?.play(); }, 1300); return; }
+    }
+    f.remove();
+  }
+}
+/** the film lies over its place */
+function overMap() {
+  if (!film || !frame.map) return;
+  const r = frame.map.getBoundingClientRect();
+  Object.assign(film.el.style, { position: 'absolute', inset: 'auto', left: r.left + scrollX + 'px', top: r.top + scrollY + 'px', width: r.width + 'px', height: r.height + 'px', zIndex: 2 });
+  film.size?.();
+}
+addEventListener('resize', () => requestAnimationFrame(overMap));
+const frame = {};
+function build() {
+  const home = el('a', 'home', '‹ ' + $t`Kaiserfall`); home.href = '/';
+  frame.board = el('img'); frame.board.alt = ''; frame.name = el('div', 'map-name');
+  for (const k of ['state', 'who', 'chat', 'game', 'foot']) frame[k] = el('section', k);
+  frame.game.className = 'settings'; frame.speak = speak(); frame.chat.append(talk, frame.speak);
+  clear(page).append(el('div', 'lead', null, [home, el('header', null, null, [frame.title = el('h1')]), frame.tools = el('div', 'lead-tools'), frame.go = el('div', 'lead-go')]),      // home │ the war │ friends, sound, language, one's name │ the start
+    el('div', 'halves', null, [
+      el('div', 'left', null, [el('div', 'scene-card', null, [el('div', 'screen', null, [frame.map = el('figure', 'map', null, [frame.board, frame.name, frame.sim = el('div', 'sim')])]), frame.lage = el('section', 'lage')]), frame.maps = el('nav', 'strip')]),
+      el('div', 'side', null, [el('div', 'panel', null, [el('div', 'top about', null, [frame.state, frame.entry = el('div', 'entry')]), frame.who, frame.game, frame.foot])])]),
+    el('div', 'below', null, [frame.odds = el('section', 'odds'), frame.chat]));       // the screen, in one frame with how things stand, and the maps │ the room: its name, who may come, the players, the rules as tiles, the start; under them who wins on this map │ the talk
+  corner(frame.tools); frame.all = el('div', 'chooser all');
+  frame.maps.setAttribute('aria-label', $t`Alle Karten`); new ResizeObserver(overMap).observe(frame.map);
+}
+/** all maps in a window over the page, each with its picture, its years and how often one has played it */
+function everyMap(all, now, name, take) {
+  const box = el('dialog', 'account-box maps-box'), shut = el('button', 'shut', '×'); shut.type = 'button'; shut.setAttribute('aria-label', $t`Schließen`); shut.onclick = () => box.close();
+  const tile = x => {
+    const wild = x.id === WILD, t = played && times(x.id), o = el('button', wild ? 'world' : '', null, [el(wild ? 'i' : 'img', wild ? 'planet' : ''), el('span', null, null, [el('b', null, name(x)), el('small', null, null, [wild ? $t`Jedes Mal eine neue Karte` : SCENE[x.id].years || years($t(x.dates)), t && !wild ? el('em', null, $t`${t}× gespielt`) : ''])])]);
+    if (wild) o.firstChild.style.backgroundImage = `url(${photo(WILD, true)})`; else { o.firstChild.alt = ''; aim(o.firstChild, x.id, { bottom: .27 }); }
+    o.type = 'button'; o.title = SCENE[x.id].line || ''; o.onclick = () => { box.close(); take(x); }; if (x.id === now) o.setAttribute('aria-current', 'true'); return o;
+  };
+  box.setAttribute('aria-label', $t`Alle Karten`); box.append(el('header', null, null, [el('h2', null, $t`Alle Karten`), shut]), el('div', 'maps', null, all.map(tile)));
+  box.onclick = e => { if (e.target === box) box.close(); }; box.onclose = () => box.remove(); document.body.append(box); box.showModal(); box.querySelector('[aria-current]')?.focus();
+}
+/** under the screen one row: three maps, the one that is played lit, and beside them the list of all and the dice */
+function strip() {
+  const now = kindred(room.map), all = LIST.filter(x => SCENE[x.id]), at = all.findIndex(x => x.id === now), name = x => SCENE[x.id].title || $t(x.title), can = leads();
+  const take = x => { if (x.id === WILD) { unfolded = ''; return another(); } if (x.id === room.map) return fold(''); unfolded = ''; setup({ map: x.id, mode: x.sides ? 'scenario' : 'random' }); };
+  const card = (x, place) => {
+    const t = played && times(x.id), img = el('img'), o = el('button', null, null, [img, el('b', null, name(x)), el('span', 'line', SCENE[x.id].line || ''), el('small', null, [SCENE[x.id].years || years($t(x.dates)), t === null ? '' : t ? $t`${t}× gespielt` : $t`Neu`].filter(Boolean).join(' · '))]);
+    img.alt = ''; aim(img, x.id, place); o.title = SCENE[x.id].line || ''; o.type = 'button'; o.onclick = () => take(x); return o;
+  };
+  const bar = frame.all, way = (key, art, label, act) => { const b = el('button', 'way', null, [el('span', null, label)]); b.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 24 24" aria-hidden="true">${art}</svg>`); b.type = 'button'; b.disabled = !can; b.dataset.key = key; b.onclick = act; return b; };
+  const every = way('maps', '<path d="M4 5h6v6H4zM14 5h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>', $t`Alle Karten`, () => everyMap(all, now, name, take)); every.setAttribute('aria-haspopup', 'dialog');
+  const wild = now === WILD, others = all.filter(x => x.id !== now), dice = way('mapdice', '<rect x="4" y="4" width="16" height="16" rx="3.500"/><circle cx="9" cy="9" r="1"/><circle cx="15" cy="9" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/>', wild ? $t`Neu würfeln` : $t`Würfeln§Karte`, () => wild ? another() : take(others[Math.floor(Math.random() * others.length)])); dice.disabled ||= drawing;      // on a world drawn by chance it draws the next world, not some other map
+  bar.replaceChildren(every, dice);
+  // three stand there in their own order, the played one among them
+  const MOST = 3, from = Math.max(0, Math.min(all.length - MOST, at - 1));
+  const rows = all.slice(from, from + MOST).map(x => { const o = card(x, { bottom: .3 }); o.dataset.key = 'near' + x.id; o.disabled = !can; if (x.id === now) o.setAttribute('aria-current', 'true'); return o; });
+  frame.maps.replaceChildren(el('div', 'near', null, rows), bar);      // one row: three maps, then the list of all and the dice
+}
+/** a world drawn by chance has a name of its own, and a button for another one */
+async function worldName(when) {
+  const id = room.map, map = await loadMap(id); if (!map || room.map !== id) return;
+  const roll = el('button', 'roll', null, [el('span', null, drawing ? $t`Einen Moment …` : $t`Neu würfeln`)]); roll.type = 'button'; roll.disabled = drawing; roll.dataset.key = 'roll'; roll.onclick = another; roll.title = $t`Eine andere Welt auswürfeln`;
+  roll.insertAdjacentHTML('afterbegin', '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3.500"/><circle cx="9" cy="9" r="1"/><circle cx="15" cy="9" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="9" cy="15" r="1"/><circle cx="15" cy="15" r="1"/></svg>');
+  frame.name.replaceChildren(el('h2', null, $t(map.title)), el('span', null, [when, $t`${map.terr.length} Länder`, $t`${map.continents.length} Kontinente`].filter(Boolean).join(' · ')), leads() ? roll : '');
+}
+let shown = '';
+/** the war's painting under its film and behind the page */
+function board() {
+  const id = kindred(room.map), art = SCENE[id];
+  if (id === shown) return;
+  shown = id; const painting = `/story/${id}/img/${art.picture}.webp`;
+  document.body.style.setProperty('--art', `url(${painting})`); frame.board.src = painting; frame.board.style.objectPosition = art.focus;
+}
+function draw() {
+  const focus = document.activeElement?.dataset?.key, c = conf(), guests = people(), m = LIST.find(x => x.id === kindred(room.map)) || LIST[0];
+  if (room.mode === 'scenario' && sidesFor !== room.map) { const map = room.map; sidesOf(map).then(x => { sides = x; sidesFor = map; draw(); }).catch(() => {}); }
+  const table = lineup().filter(x => !x.neutral), war = room.mode === 'scenario', teams = !!c.sides;
+  const self = table.findIndex(x => x.person && x.person.seat === seat); if (self > 0) table.unshift(...table.splice(self, 1));      // who looks stands first
+  if (teams) table.sort((a, b) => (a.team ?? 9) - (b.team ?? 9));
+  const vacant = table.filter(x => x.free).length, taken = table.length - vacant, enough = war || (teams ? table.length === c.max : taken > 1), waits = c.kind === 'turn' && vacant > 0;
+  const count = teams ? versus([...Array(c.sides).keys()].map(t => table.filter(x => x.team === t).length)) : war ? '' : $t`${taken} von ${c.max}`;
+  clear(frame.state).append(el('i', 'pulse'), el('b', null, title), seat === 0 ? '' : el('span', null, seat === null ? $t`Du bist eingeladen` : $t`${$name(guests[0].name)} bereitet das Spiel vor`));
+  if (count) frame.state.title = count; else frame.state.removeAttribute('title');
+  const free = war || c.chairs ? 0 : Math.max(0, c.max - table.length);
+  frame.entry.replaceChildren(...(seat === null ? [] : [open(), invite()]));
+  clear(frame.who).append(
+    el('ul', null, null, [...table, ...Array(free).fill(null)].map(place)),
+    leads() && !war && !teams && c.max < 6 ? more() : '',
+    seat === null ? comeIn() : '');
+  frame.speak.hidden = seat === null; company(); tint(table);
+  frame.who.classList.toggle('teams', teams); frame.who.classList.toggle('war', war);
+  if (gone) frame.who.append(el('p', 'full', $t`Dein Platz wurde freigegeben.`));
+  document.documentElement.dataset.theme = kindred(room.map);      // its material: frames and colours (themes.css)
+  const scene = SCENE[kindred(room.map)], when = scene?.years || (m.dates ? years($t(m.dates)) : '');
+  // the war stands above; the room's name, by which one finds it in the list, at the head of the players
+  frame.title.textContent = scene?.title || $t(m.title); document.title = frame.title.textContent + ' · ' + $t`Kaiserfall`;
+  clear(frame.name).append(el('h2', null, scene?.title || $t(m.title)), el('span', null, [when, $t`${m.regions} Länder`].filter(Boolean).join(' · '))); if (isWorld(room.map)) worldName(when); strip();
+  clear(frame.game).append(
+    el('h2', null, $t`Regeln`),
+    alliances(m), pace(), bonuses(c.growth ?? FORMER.growth, c.cards ?? FORMER.cards), clock());      // at the left the wide ones: who and how, what it brings; at the right the time
+  clear(frame.foot); clear(frame.go);
+  if (said) { const p = el('p', 'said', said); p.setAttribute('role', 'alert'); frame.foot.append(p); }
+  if (seat === 0) { // the start: on a wide screen at the top right, on a phone under the rules (tisch.css)
+    const start = key => { const go = el('button', 'primary start', $t`Spiel starten`); go.type = 'button'; go.dataset.key = key; go.disabled = !enough; go.onclick = ask; if (!enough) go.title = teams ? $t`Für Teams muss jeder Platz besetzt sein.` : $t`Es fehlt noch ein Gegner.`; return go; };
+    // by field post nobody has to sit and wait: the game begins by itself when the last free place is taken
+    if (waits) {
+      const wait = key => { const b = el('button', 'primary start', c.auto ? $t`Wartet auf Spieler` : $t`Auf Spieler warten`); b.type = 'button'; b.dataset.key = key; b.disabled = !!c.auto; b.onclick = () => setup({ auto: true }); return b; };
+      const now = el('button', 'sooner', $t`Jetzt starten`), stop = el('button', 'sooner', $t`Nicht mehr warten`), home = el('button', 'sooner', $t`Zum Hauptmenü`); now.type = stop.type = home.type = 'button'; now.dataset.key = 'now'; stop.dataset.key = 'stop';
+      now.disabled = !enough; now.onclick = ask; stop.onclick = () => setup({ auto: false }); home.onclick = () => { going = true; location.href = '/'; };
+      frame.go.append(wait('go')); frame.foot.append(el('p', null, c.auto ? $t`Du kannst die Seite schließen. Sobald ${vacant} {0|Spieler|Spieler} beigetreten {0|ist|sind}, beginnt die Partie von selbst, und du findest sie unter „Fortsetzen“.` : $t`${vacant} {0|Platz wartet|Plätze warten} auf Spieler.`), wait('go2'), el('div', 'ways-out', null, c.auto ? [home, stop] : [now]));
+    } else { frame.foot.append(enough ? '' : el('p', null, teams ? $t`Für Teams muss jeder Platz besetzt sein.` : $t`Es fehlt noch ein Gegner.`)); frame.go.append(start('go')); frame.foot.append(start('go2')); } }
+  else if (seat !== null) { const out = el('button', null, $t`Tisch verlassen`); out.type = 'button'; out.dataset.key = 'out'; out.onclick = async () => { await api('/api/rooms/' + here.id + '/setup', { leave: true }).catch(() => {}); forget(here.id); client.stop(); location.href = '/'; }; frame.foot.append(el('p', null, c.auto ? $t`Die Partie beginnt von selbst, sobald alle Plätze besetzt sind.` : $t`${$name(guests[0].name)} startet das Spiel.`), out); }
+  if (focus) document.querySelector(`[data-key="${CSS.escape(focus)}"]`)?.focus({ preventScroll: true });
+  board(); situation(); odds(); showFilm(); requestAnimationFrame(overMap);
+}
+
+try {
+  await join(here.code ? { code: here.code } : { account: true });
+  if (!conf().lobby) onward();
+  else {
+    build(); cameByFilm(); draw();
+    // "Erneut spielen" after a game against computers: the same once more, nobody to wait for
+    if (new URLSearchParams(location.search).has('go') && seat === 0 && people().length === 1) { history.replaceState(null, '', location.pathname); try { await api('/api/rooms/' + here.id + '/start', { seats: await seats() }); onward(); } catch { /* then by hand */ } }
+  }
+} catch (e) { console.error(e); clear(page).append(el('h1', null, title), el('p', null, $t`Dieses Spiel ist gerade nicht erreichbar.`)); }

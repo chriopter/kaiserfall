@@ -1,0 +1,1059 @@
+{
+  "claims": [
+    {
+      "id": "c01_birth_and_departure_tangier_1325",
+      "claim": "Ibn Battuta was born in Tangier on 25 February 1304 (17 Rajab 703 AH) into a family of Maliki Islamic legal scholars, received a legal education there, and departed from Tangier on 14 June 1325 (2 Rajab 725 AH) at age twenty-one (twenty-two lunar years) to perform the Hajj to Mecca.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: tanger); content/history/ibnbattuta/journey.json (start, party, stations n=1); content/history/ibnbattuta/dossier.md (Entstehung und Quellenwert; Etappe 1); web/static/story/ibnbattuta/film.json (scene 1, sentence 0); web/static/story/ibnbattuta/story.json (briefing.facts)",
+      "sources": [
+        {
+          "title": "Medieval Sourcebook: Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb)",
+          "publisher": "Fordham University Internet History Sourcebooks Project",
+          "kind": "primary",
+          "url": "https://sourcebooks.fordham.edu/source/1354-ibnbattuta.asp",
+          "says": "Translates the opening passage of the Rihla stating that Ibn Battuta left his birthplace Tangier on Thursday, 2nd Rajab 725 AH (14 June 1325), aged twenty-two lunar years, alone with the intention of making the pilgrimage to Mecca."
+        },
+        {
+          "title": "EBN BAṬṬŪṬA (by C. F. Beckingham)",
+          "publisher": "Encyclopædia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/ebn-battuta",
+          "says": "Gives Ibn Battuta's full name Shams-al-Din Abu Abd-Allah Mohammad, birth in Tangier on 17 Rajab 703 / 25 February 1304, Berber legal background and education, and departure in Rajab 725 / June 1325."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Confirms his birth in Tangier on 25 February 1304 to a family of qadis, his legal upbringing, and his departure in June 1325 at age 21 for the pilgrimage to Mecca."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary text translation by Gibb independently evaluated by Beckingham (Iranica URL corrected to /articles/ebn-battuta) and Hrbek (Britannica)."
+    },
+    {
+      "id": "c02_rihla_dictation_ibn_juzayy_and_ms_2291",
+      "claim": "At the command of the Marinid Sultan Abu Inan Faris in Fez, Ibn Battuta dictated his travel account from memory to the Andalusian court scholar Muhammad ibn Juzayy—completing dictation on 3 Dhu al-Hijja 756 AH (9 December 1355) and redaction in Safar 757 AH (February 1356, the date of the oldest surviving partial manuscript BnF Arabe 2291)—before serving as a qadi in Morocco until his death in 770 AH (1368/1369) or 779 AH (1377).",
+      "used_in": "content/history/ibnbattuta/journey.json (party, stations n=63, n=72); content/history/ibnbattuta/dossier.md (Entstehung und Quellenwert); web/static/story/ibnbattuta/film.json (scene 9, sentence 4); web/static/story/ibnbattuta/story.json (closing, facts)",
+      "sources": [
+        {
+          "title": "Manuscrit Arabe 2291: Tuḥfat an-nuẓẓār fī ġarāʾib al-amṣār wa-ʿaǧāʾib al-asfār",
+          "publisher": "Bibliothèque nationale de France (Gallica)",
+          "kind": "archive",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b52521475z",
+          "says": "Preserves the second part of the Arabic manuscript of the Rihla dated Safar 757 AH (February 1356 CE), widely recognized as the earliest extant manuscript witness and partial autograph of Ibn Juzayy."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "States that Sultan Abu Inan Faris ordered Ibn Battuta after his return to Fez to dictate his experiences to the court scholar Ibn Juzayy under the formal title Tuhfat al-nuzzar fi ghara'ib al-amsar wa aja'ib al-asfar, with dictation finished in December 1355 and death dated to 1368/69 or 1377."
+        },
+        {
+          "title": "EBN BAṬṬŪṬA (by C. F. Beckingham)",
+          "publisher": "Encyclopædia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/ebn-battuta",
+          "says": "Confirms dictation at the Moroccan ruler's command to Ibn Juzayy after Ibn Battuta's return to Fez in early 1354, completion of editing in 757/1356, loss of occasional notes (such as Bukhara epitaphs) to pirates, and death in Morocco in 770 AH (1368–1369) or 779 AH (1377)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Archival manuscript at the BnF corroborated by independent reference entries by Hrbek and Beckingham; both the dictation/redaction milestone distinction and the alternative death dates (1368/69 vs. 1377) are reflected in the texts."
+    },
+    {
+      "id": "c03_north_africa_tunis_and_barqa_1325_1326",
+      "claim": "Travelling east from Tangier across North Africa via Tlemcen and Bijaya, Ibn Battuta stayed about two months in Hafsid Tunis, was chosen qadi of a pilgrim caravan, and continued overland through Tripoli and Cyrenaica (Barqa) to Alexandria in spring 1326.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: tunis, barqa; borders); content/history/ibnbattuta/journey.json (stations n=2, n=3); content/history/ibnbattuta/dossier.md (Etappe 1); web/static/story/ibnbattuta/film.json (scene 1, sentences 1–2)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Records the overland route through Tlemcen, Bijaya, Constantine, Tunis (appointment as qadi of the pilgrim caravan), Tripoli, Surt, and Barqa before reaching Alexandria in Jumada I 726 AH (April 1326)."
+        },
+        {
+          "title": "Across North Africa to Cairo: 1325",
+          "publisher": "Office of Resources for International and Area Studies (ORIAS), University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/across-north-africa-cairo-1325",
+          "says": "Summarizes his illness en route to Tunis, two-month stay with legal scholars in Tunis, marriages during the coastal caravan trek via Tripoli, and arrival at Alexandria in spring 1326."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Confirms his overland trek across the North African coast via Tunis and Tripoli to Alexandria in spring 1326, including his service as caravan qadi from Tunis."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary English edition by Gibb independently corroborated by Hrbek (Britannica) and UC Berkeley ORIAS."
+    },
+    {
+      "id": "c04_cairo_and_aidhab_revolt_1326",
+      "claim": "In 1326 Ibn Battuta visited Mamluk Cairo and travelled up the Nile intending to cross the Red Sea from the port of Aidhab to Jeddah, but local warfare and a Beja revolt against Mamluk authorities destroyed the ships and forced him to turn back to Cairo.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: kairo); content/history/ibnbattuta/journey.json (stations n=4); content/history/ibnbattuta/dossier.md (Etappe 1); web/static/story/ibnbattuta/film.json (scene 1, sentence 3)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Describes Cairo's scale, madrasas, and Maristan hospital under Sultan al-Nasir Muhammad, followed by Ibn Battuta's Nile journey to Aidhab where hostilities between the Beja ruler al-Hadrabi and the Mamluks destroyed ships and forced his return to Cairo."
+        },
+        {
+          "title": "Cairo to Jerusalem, Damascus, Medina, and Mecca: 1326",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/cairo-jerusalem-damascus-medina-and-mecca-1326",
+          "says": "Explains how rebellion at the Red Sea port of Aidhab blocked his first sea crossing to Mecca and redirected him across Sinai and Palestine to Damascus."
+        },
+        {
+          "title": "Ibn Battuta (by Mark Cartwright)",
+          "publisher": "World History Encyclopedia",
+          "kind": "encyclopedia",
+          "url": "https://www.worldhistory.org/Ibn_Battuta/",
+          "says": "Notes his arrival in Alexandria and Cairo in 1326 and his aborted Red Sea passage at Aidhab before turning north toward Damascus."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Replaced Fordham excerpt link with the complete 1929 Gibb edition containing the Aidhab chapter, corroborated by ORIAS and World History Encyclopedia."
+    },
+    {
+      "id": "c05_palestine_damascus_and_textual_borrowings",
+      "claim": "Ibn Battuta travelled from Cairo through Gaza, Hebron, and Jerusalem to Damascus in summer 1326 and then to Medina and Mecca for his first Hajj in autumn 1326, while large descriptive sections on Palestine, Damascus, Medina, and Mecca in the Rihla borrow heavily from the earlier travelogues of al-Abdari and Ibn Jubayr.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: damaskus, mekka); content/history/ibnbattuta/journey.json (stations n=5, n=6); content/history/ibnbattuta/dossier.md (Etappe 2; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 2, sentences 0–1); web/static/story/ibnbattuta/story.json (facts)",
+      "sources": [
+        {
+          "title": "The Description of the Travels of Ibn Baṭṭūṭa in Palestine: Is it Original? (by Amikam Elad, JRAS 1987)",
+          "publisher": "Cambridge University Press / Journal of the Royal Asiatic Society",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/abs/description-of-the-travels-of-ibn-battuta-in-palestine-is-it-original/0677595FE0D2D7B24EA02CA7CA1BE1A0",
+          "says": "Demonstrates through textual comparison that significant parts of the Rihla's Palestinian descriptions derive from Muhammad al-Abdari's 13th-century North African travelogue alongside borrowings from Ibn Jubayr."
+        },
+        {
+          "title": "EBN BAṬṬŪṬA (by C. F. Beckingham)",
+          "publisher": "Encyclopædia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/ebn-battuta",
+          "says": "Notes that large descriptive sections in the Rihla for cities in Syria and the Hejaz (including Damascus, Medina, and Mecca) were copied or adapted by Ibn Juzayy from the 12th-century travelogue of Ibn Jubayr."
+        },
+        {
+          "title": "Der arabische Forschungsreisende Ibn Battuta: Zeitzeuge oder Plagiator? (on Ralf Elger)",
+          "publisher": "Qantara.de",
+          "kind": "press",
+          "url": "https://de.qantara.de/inhalt/der-arabische-forschungsreisende-ibn-battuta-zeitzeuge-oder-plagiator",
+          "says": "Reviews Ralf Elger's critical analysis of the Rihla as a courtly literary composition in which Ibn Battuta and Ibn Juzayy incorporated passages from Ibn Jubayr and other predecessors."
+        },
+        {
+          "title": "The Hajj: Medina and Mecca: 1326",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/hajj-medina-mecca-1326",
+          "says": "Details his August–September 1326 stay in Damascus and his autumn 1326 journey with the Syrian pilgrim caravan via Medina to Mecca to complete his first Hajj."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Combines established itinerary dates with independent philological scholarship by Elad, Beckingham, and Elger."
+    },
+    {
+      "id": "c06_iraq_baghdad_tabriz_ilkhanate_1327",
+      "claim": "In late 1326 and 1327 Ibn Battuta crossed central Arabia with the Iraqi pilgrim caravan to Najaf, Basra, Isfahan, Shiraz, and Baghdad—noting Baghdad's partial ruin after the 1258 Mongol conquest—and travelled with the mobile royal camp of Ilkhan Abu Sa'id before visiting Tabriz.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: bagdad, taebris); content/history/ibnbattuta/journey.json (stations n=7, n=8, n=9); content/history/ibnbattuta/dossier.md (Etappe 2); web/static/story/ibnbattuta/film.json (scene 2, sentences 2–4)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates Ibn Battuta's journey across Najd to Najaf, Basra, Isfahan, Shiraz, Baghdad in 1327, his accompaniment of Sultan Abu Sa'id's mahalla, and his excursion to the Ghazan bazaar of Tabriz."
+        },
+        {
+          "title": "Iraq and Persia: 1326 - 1327",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/iraq-and-persia-1326-1327",
+          "says": "Describes his route through Ilkhanid Persia and Iraq (via Basra, Isfahan, Shiraz, and Baghdad), Baghdad's lingering devastation from Hulagu's 1258 sack, and his brief trip to Tabriz before returning to Mecca."
+        },
+        {
+          "title": "EBN BAṬṬŪṬA (by C. F. Beckingham)",
+          "publisher": "Encyclopædia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/ebn-battuta",
+          "says": "Evaluates Ibn Battuta's Iranian and Iraqi itinerary under Ilkhan Abu Sa'id (including Isfahan, Shiraz, Baghdad, and Tabriz) while noting chronological and historical slips in some of his Persian anecdotes."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary Gibb translation corroborated independently by Beckingham in Encyclopaedia Iranica and ORIAS."
+    },
+    {
+      "id": "c07_east_africa_chronology_dispute_1328_vs_1331",
+      "claim": "Ibn Battuta sailed down the Red Sea to Yemen (Zabid, Ta'izz, Aden) and the East African coast, but whether this voyage occurred around 1328–1330 or 1330–1332 (with Kilwa dated 1331 by Hrbek and archaeologist Neville Chittick) is disputed because the Rihla's stated stay in Mecca leaves too little time to reach the Indus by September 1333, and his claimed highland detour to Sanaa is doubted.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: aden; borders); content/history/ibnbattuta/journey.json (stations n=10, n=11); content/history/ibnbattuta/dossier.md (Etappe 3; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 2, sentence 4; scene 3, sentence 0)",
+      "sources": [
+        {
+          "title": "The Chronology of Ibn Baṭṭūṭa's Travels (by Ivan Hrbek, Archiv Orientální 30, 1962)",
+          "publisher": "Czech Academy of Sciences (Digital Library via Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://web.archive.org/web/20221007120338/https://kramerius.lib.cas.cz/search/i.jsp?pid=uuid:65a4a519-3e45-11e1-bdd3-005056a60003",
+          "says": "Analyzes the chronological contradiction between Ibn Battuta's claimed three-year residence in Mecca (1327–1330) and his fixed arrival in India in Muharram 734 (September 1333), dating the East African voyage to 1330–1331/1332."
+        },
+        {
+          "title": "EBN BAṬṬŪṬA (by C. F. Beckingham)",
+          "publisher": "Encyclopædia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/ebn-battuta",
+          "says": "Explicitly notes that Ibn Battuta's dates are frequently inconsistent and that several geographic claims in Yemen (such as Sanaa) and Oman lack credibility."
+        },
+        {
+          "title": "Red Sea, East Africa, and the Arabian Sea: 1328 - 1330",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/red-sea-east-africa-and-arabian-sea-1328-1330",
+          "says": "Presents the revised 1328–1330 chronology (following Ross Dunn) alongside the alternative 1330–1332 dating and traces the Red Sea voyage through Yemen and Aden."
+        }
+      ],
+      "status": "disputed",
+      "note": "Both the year window (1328–1330 vs. 1330–1332) and the interior detour to Sanaa are debated in modern scholarship and marked accordingly across all scenario files."
+    },
+    {
+      "id": "c08_mogadishu_and_kilwa_slavery_raids",
+      "claim": "Sailing along the East African coast, Ibn Battuta visited Zeila and Mogadishu—where Sultan Abu Bakr housed him as a jurist in the students' residence (dar al-talaba) and sent meals from the palace—and continued via Mombasa to Kilwa Kisiwani, his southernmost station, where he praised Sultan al-Hasan ibn Sulayman's generosity and recorded that Kilwa regularly raided the non-Muslim Zanj mainland for plunder and enslaved captives.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: mogadischu, kilwa; borders); content/history/ibnbattuta/journey.json (stations n=12, n=13); content/history/ibnbattuta/dossier.md (Etappe 3; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 3, sentences 1–2)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates Ibn Battuta's reception in Mogadishu (lodging in the students' house dar al-talaba with meals brought thrice daily from Shaykh Abu Bakr's palace) and his stay at Kilwa under Sultan Abu al-Mawahib al-Hasan ibn Sulayman, recording continuous raids against neighboring Zanj mainland peoples and the setting aside of one-fifth of captives and booty."
+        },
+        {
+          "title": "Source: Ibn Baṭṭūṭa on Slaves at Kilwa",
+          "publisher": "Medieval Slavery Project",
+          "kind": "primary",
+          "url": "https://medievalslavery.org/ibn-battuta-on-slaves-at-kilwa/",
+          "says": "Provides translated text and historical commentary on Ibn Battuta's account of Kilwa under Sultan al-Hasan ibn Sulayman, including gifts of enslaved people and East African slave-holding practices."
+        },
+        {
+          "title": "Ruins of Kilwa Kisiwani and Ruins of Songo Mnara",
+          "publisher": "UNESCO World Heritage Centre",
+          "kind": "museum",
+          "url": "https://whc.unesco.org/en/list/144",
+          "says": "Documents Kilwa Kisiwani's 14th-century golden age of Indian Ocean gold, ivory, and maritime trade and cites Ibn Battuta's eyewitness description of the island city."
+        },
+        {
+          "title": "Voyage aux frontières du monde. Topologie, narration et jeux de miroir dans la Rihla de Ibn Battûta (by F.-X. Fauvelle-Aymar & B. Hirsch, 2003)",
+          "publisher": "Afrique & histoire / Cairn.info",
+          "kind": "scholarly",
+          "url": "https://www.cairn.info/revue-afrique-et-histoire-2003-1-page-75.htm",
+          "says": "Examines Ibn Battuta's East African maritime itinerary from Mogadishu to Kilwa as a frontier narrative of Islamic trade, court hospitality, and social hierarchy."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected Mogadishu lodging from 'in the palace' to the students' hostel (dar al-talaba) fed from the palace kitchen; corroborated by Gibb (1929), Medieval Slavery Project, UNESCO, and Fauvelle-Aymar & Hirsch."
+    },
+    {
+      "id": "c09_zafar_hormuz_bahrain_al_ahsa",
+      "claim": "Sailing with the monsoon from Kilwa across the Arabian Sea, Ibn Battuta landed at Zafar in Dhofar, continued along Oman to the island emporium of New Hormuz, and crossed the Persian Gulf via Bahrain's pearl fisheries and the oasis of Al-Ahsa across Yamama back to Mecca.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: zafar, hormus, al_ahsa); content/history/ibnbattuta/journey.json (stations n=14, n=15, n=16, n=17, n=53, n=54); content/history/ibnbattuta/dossier.md (Etappe 3); web/static/story/ibnbattuta/film.json (scene 3, sentences 3–4)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Describes the sea crossing from Kilwa to Zafar (frankincense, betel, horse exports to India), the voyage via Qalhat to New Hormuz (salt hills and pearl/spice trade), and the crossing via Bahrain and Hajar (Al-Ahsa) and Yamama to Mecca."
+        },
+        {
+          "title": "Red Sea, East Africa, and the Arabian Sea: 1328 - 1330",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/red-sea-east-africa-and-arabian-sea-1328-1330",
+          "says": "Confirms the return monsoon route from Kilwa to Zafar, Oman, Hormuz, Bahrain, Al-Ahsa, and overland across Arabia to Mecca."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Traces his return from Kilwa via southern Arabia (Zafar), Oman, Hormuz, the Persian Gulf pearl fisheries at Bahrain, and central Arabia (Yamama) back to Mecca."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary Gibb translation independently corroborated by Hrbek (Britannica) and ORIAS."
+    },
+    {
+      "id": "c10_anatolia_akhi_and_enslaved_servants",
+      "claim": "Crossing from the Syrian port of Latakia to Alanya on a Genoese ship, Ibn Battuta travelled extensively across the Turkish beyliks of Anatolia—including Konya and Sinop—where urban Akhi brotherhoods hosted him and where he purchased enslaved Greek girls and servants.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: konya); content/history/ibnbattuta/journey.json (party, stations n=19, n=20); content/history/ibnbattuta/dossier.md (Etappe 4; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 4, sentences 0–1)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates the Genoese sea crossing from Latakia to Alaya (Alanya), extensive travels across Anatolian principalities including Konya and Sinop, hospitality in Akhi hospices, and his purchases of enslaved Greek girls in western Anatolia."
+        },
+        {
+          "title": "Anatolia (Turkey): 1330 - 1331",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/anatolia-1330-1331",
+          "says": "Details his Genoese passage from Latakia to Alanya, hospitality of the Akhi fityan guilds across cities including Konya, purchases of enslaved attendants in western Anatolia, and departure from Sinop across the Black Sea."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Summarizes his journey across Asia Minor via Latakia and Sinop and highlights the historical value of his account of Anatolian principalities and Akhi associations, while noting geographical disorder in his city sequence."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary Gibb edition corroborated independently by Hrbek (Britannica) and UC Berkeley ORIAS."
+    },
+    {
+      "id": "c11_crimea_kaffa_and_golden_horde_sarai",
+      "claim": "Sailing across the Black Sea from Sinop to the Genoese Crimean port of Kaffa, Ibn Battuta travelled by wagon across the Kipchak steppe to the mobile court of Özbeg Khan at Bish Dagh in the North Caucasus and to Astrakhan—remarking on the high public status of Mongol royal women—and later in winter 1332/1333 visited the Golden Horde capital Sarai (called al-Sara or Sarai Berke in the Rihla, debated between Old Sarai and New Sarai) on the frozen lower Volga.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: kaffa, sarai); content/history/ibnbattuta/journey.json (stations n=21, n=22, n=24, n=28); content/history/ibnbattuta/dossier.md (Etappe 4; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 4, sentences 1, 2, 4)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates the Black Sea crossing from Sinop to Kaffa, wagon travel via Azov to Özbeg Khan's camp at Bish Dagh, the prominence of the Mongol khatuns, the move to Astrakhan (al-Hajj Tarkhan), and the subsequent winter stay in the multi-ethnic capital al-Sara (Sarai Berke) on the frozen Volga."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Traces his Black Sea crossing to Crimea, arrival at Özbeg Khan's camp in the North Caucasus, and winter visit to the Golden Horde capital Sarai on the Volga after the Constantinople excursion."
+        },
+        {
+          "title": "Sarai",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Sarai",
+          "says": "Distinguishes Sarai Batu (Old Sarai) and Sarai Berke (New Sarai) on the lower Volga/Akhtuba river system and notes Ibn Battuta's description of the Golden Horde capital."
+        },
+        {
+          "title": "Lands of the Golden Horde & the Chagatai: 1332 - 1333",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/lands-golden-horde-chagatai-1332-1333",
+          "says": "Traces his arrival at Genoese Kaffa, wagon journey to Bish Dagh and Astrakhan, and winter stay in Sarai after returning across the steppe."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected sequence so the visit to the capital Sarai follows Bish Dagh, Astrakhan, and the Constantinople journey, and documented the Old Sarai vs. New Sarai identification debate; replaced non-specific Fordham/AFE links with Gibb (1929) and Britannica."
+    },
+    {
+      "id": "c12_bulghar_and_land_of_darkness_disputed",
+      "claim": "Ibn Battuta's claimed Ramadan side-trip up the Volga to Bulghar is widely judged by modern historians to be a chronological impossibility and fabrication, while the Arctic 'Land of Darkness' (Ard al-Zulma) was by his own statement only described from hearsay and never visited.",
+      "used_in": "content/history/ibnbattuta/spec.json (design_notes; regions: bulghar); content/history/ibnbattuta/journey.json (stations n=23); content/history/ibnbattuta/dossier.md (Etappe 4; Was unter Historikern umstritten ist; Spielbarkeit); web/static/story/ibnbattuta/film.json (scene 4, sentence 3); web/static/story/ibnbattuta/story.json (facts)",
+      "sources": [
+        {
+          "title": "Ibn Baṭūṭa's Journey to Bulghār: Is it a Fabrication? (by Stephen Janicsek, JRAS 61/4, 1929)",
+          "publisher": "Cambridge University Press / Journal of the Royal Asiatic Society",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/ibn-batutas-journey-to-bulghar-is-it-a-fabrication/9D1E8F6CEB6FA5FEFEA719D3EC58253E",
+          "says": "Proves that covering the ~2,600+ km round trip between Özbeg Khan's North Caucasian camp and Volga Bulghar within a ten- to twenty-day Ramadan window was physically impossible, concluding the visit was fabricated from geographical literature."
+        },
+        {
+          "title": "The Chronology of Ibn Baṭṭūṭa's Travels (by Ivan Hrbek, Archiv Orientální 30, 1962)",
+          "publisher": "Czech Academy of Sciences (Digital Library via Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://web.archive.org/web/20221007120338/https://kramerius.lib.cas.cz/search/i.jsp?pid=uuid:65a4a519-3e45-11e1-bdd3-005056a60003",
+          "says": "Confirms Janicsek's demonstration that Ibn Battuta could not have personally travelled to Bulghar in the time available in summer 1332."
+        },
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Shows in Ibn Battuta's own narrative that he claims to have gone to Bulghar but explicitly states that he abandoned any thought of entering the Land of Darkness forty days further north."
+        }
+      ],
+      "status": "disputed",
+      "note": "Classic peer-reviewed refutation by Janicsek (1929) corroborated by Hrbek (1962) and Gibb's primary translation."
+    },
+    {
+      "id": "c13_constantinople_bayalun_1332",
+      "claim": "Ibn Battuta reports accompanying Özbeg Khan's Byzantine wife Princess Bayalun across the Pontic steppe with an armed escort and about four hundred carts to Constantinople in 1332, meeting Emperor Andronikos III Palaiologos, and viewing the exterior of Hagia Sophia, though Bayalun's exact identity, a claimed meeting with the already deceased monk-emperor Andronikos II, and the compressed timeline make elements of the episode disputed.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: konstantinopel); content/history/ibnbattuta/journey.json (stations n=24, n=25, n=26, n=27); content/history/ibnbattuta/dossier.md (Etappe 4; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 4, sentence 4)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates the account of Princess Bayalun's retinue from Astrakhan, the audience with Emperor Andronikos III, the alleged encounter with the retired monk-emperor 'George', and Ibn Battuta's refusal to prostrate before the cross inside Hagia Sophia."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Summarizes his reported journey with one of Özbeg Khan's wives, a Byzantine princess, to Constantinople and his audience with Andronikos III before returning across the steppe to Sarai."
+        },
+        {
+          "title": "The Chronology of Ibn Baṭṭūṭa's Travels (by Ivan Hrbek, Archiv Orientální 30, 1962)",
+          "publisher": "Czech Academy of Sciences (Digital Library via Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://web.archive.org/web/20221007120338/https://kramerius.lib.cas.cz/search/i.jsp?pid=uuid:65a4a519-3e45-11e1-bdd3-005056a60003",
+          "says": "Examines the chronological and prosopographical difficulties of the 1332 Constantinople trip, including Byzantine silence on 'Bayalun' and the death of former Emperor Andronikos II in February 1332."
+        },
+        {
+          "title": "Der arabische Forschungsreisende Ibn Battuta: Zeitzeuge oder Plagiator? (on Ralf Elger)",
+          "publisher": "Qantara.de",
+          "kind": "press",
+          "url": "https://de.qantara.de/inhalt/der-arabische-forschungsreisende-ibn-battuta-zeitzeuge-oder-plagiator",
+          "says": "Presents skeptical scholarship questioning whether peripheral prestige episodes outside the Islamic world in the Rihla rest on literary construction rather than eyewitness travel."
+        }
+      ],
+      "status": "disputed",
+      "note": "Marked 'traditional'/'disputed' and framed explicitly as Ibn Battuta's report across film.json, spec.json, journey.json, and dossier.md; replaced non-matching Fordham link with Gibb (1929), Hrbek (1962), and Elger."
+    },
+    {
+      "id": "c14_central_asia_urgench_samarkand_khorasan_kabul_1333",
+      "claim": "From Sarai Ibn Battuta travelled ten days to Saraichik and thirty days across the Ust-Urt desert to Old Urgench, visited Bukhara (where he copied scholars' epitaphs later lost to Indian pirates) and Tarmashirin's Chagatai court near Samarkand, toured Khorasan (including Nishapur and Herat, in a debated city order), crossed the Hindu Kush near Kabul, and reached the Indus River on 12 September 1333 (1 Muharram 734 AH).",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: urgentsch, samarkand, nischapur, kabul); content/history/ibnbattuta/journey.json (stations n=29, n=30, n=31, n=32); content/history/ibnbattuta/dossier.md (Entstehung und Quellenwert; Etappe 5); web/static/story/ibnbattuta/film.json (scene 5, sentences 0–2); web/static/story/ibnbattuta/story.json (facts)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Records the ten-day ride to Saraichik, thirty-day wagon trek across the waterless Ust-Urt plateau to Urgench, stay with Sultan Tarmashirin, Bukhara epitaphs later lost at sea, detour into Khorasan (Nishapur, Tus, Herat), crossing of the snowy Hindu Kush via Balkh, Kabul, and Ghazni, and arrival at the Indus on 1 Muharram 734 AH (12 September 1333)."
+        },
+        {
+          "title": "The Chronology of Ibn Baṭṭūṭa's Travels (by Ivan Hrbek, Archiv Orientální 30, 1962)",
+          "publisher": "Czech Academy of Sciences (Digital Library via Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://web.archive.org/web/20221007120338/https://kramerius.lib.cas.cz/search/i.jsp?pid=uuid:65a4a519-3e45-11e1-bdd3-005056a60003",
+          "says": "Establishes 1 Muharram 734 AH (12 September 1333) at the Indus River as one of the firmest chronological anchors in the entire Rihla and critiques the compressed Khorasan and Transoxiana timeline preceding it."
+        },
+        {
+          "title": "EBN BAṬṬŪṬA (by C. F. Beckingham)",
+          "publisher": "Encyclopædia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/ebn-battuta",
+          "says": "Discusses Ibn Battuta's 733/1333 passage through Transoxiana and Khorasan (including Nishapur), the loss of his Bukhara notes to pirates, and chronological compression in eastern Iran."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Arrival at the Indus on 12 September 1333 is corroborated across Gibb, Hrbek, and Beckingham; Khorasan sequence debate is noted."
+    },
+    {
+      "id": "c15_delhi_qadi_muhammad_bin_tughluq_1334_1341",
+      "claim": "Via Multan Ibn Battuta entered the service of Sultan Muhammad bin Tughluq in Delhi as a Maliki qadi from 1334 until 1341 or 1342, documenting both lavish royal patronage and widespread torture, public executions, and slave-gifting before being appointed envoy to Yuan China with an embassy carrying two hundred enslaved people among its gifts—a departure dated in the Rihla to 17 Safar 743 AH (22 July 1342) but backdated by Ross Dunn to summer 1341.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: delhi, cambay; borders); content/history/ibnbattuta/journey.json (party, stations n=33, n=34); content/history/ibnbattuta/dossier.md (Etappe 5; Sklaverei, Herrschaftsgewalt und Seuchen; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 5, sentences 3–4; scene 6, date)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates Ibn Battuta's eyewitness description of Sultan Muhammad bin Tughluq's court in Delhi, daily executions at the palace gate, gifts of enslaved women and attendants, and departure on 17 Safar 743 AH (July 1342) with diplomatic gifts for the Chinese emperor including 100 male slaves and 100 singing and dancing slave girls."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Confirms his long judicial stay in Delhi under Muhammad bin Tughluq and gives 1342 (following the Rihla's Safar 743 AH date) for his dispatch on the diplomatic mission to the Mongol emperor of China."
+        },
+        {
+          "title": "Delhi, the Capital of Muslim India: 1334 - 1341",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/delhi-capital-muslim-india-1334-1341",
+          "says": "Details his judicial tenure in Delhi under Muhammad bin Tughluq and adjusts the departure of the China embassy from the Rihla's 1342 date back to summer 1341 to accommodate the subsequent Indian Ocean itinerary."
+        }
+      ],
+      "status": "disputed",
+      "note": "Judicial service, court violence, and the 200 enslaved people in the embassy are confirmed; the departure year (July 1342 in the Rihla/Gibb/Hrbek vs. summer 1341 in Dunn/ORIAS) is disputed and is now explicitly explained in dossier.md and reflected across spec.json, journey.json, and film.json."
+    },
+    {
+      "id": "c16_ambush_cambay_and_calicut_shipwreck",
+      "claim": "En route from Delhi to the coast Ibn Battuta's embassy was ambushed by Hindu rebels, regrouped to reach Cambay via Daulatabad, and sailed down the western Indian coast to Calicut, where a harbor storm wrecked the main embassy junk—drowning the companions and enslaved people aboard with the Sultan's gifts—while a smaller vessel (kakam) carrying Ibn Battuta's personal possessions and enslaved attendants put out to sea without him and was later seized in Sumatra.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: cambay, calicut); content/history/ibnbattuta/journey.json (stations n=34, n=35); content/history/ibnbattuta/dossier.md (Etappe 5; Etappe 6; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 6, sentences 0–1)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Narrates his capture and escape near Kol, march via Daulatabad to Cambay, participation in the attack on Sandapur (Goa) from Honavar, and the storm at Calicut harbor that wrecked the large junk carrying the Sultan's gifts and enslaved people while the kakam carrying Ibn Battuta's own baggage and slave girls sailed away."
+        },
+        {
+          "title": "Escape from Delhi to the Maldive Islands and Sri Lanka: 1341 - 1344",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/escape-delhi-maldive-islands-and-sri-lanka-1341-1344",
+          "says": "Confirms the rebel ambush outside Delhi, route through Daulatabad to Cambay, wreck of the main junk carrying the diplomatic gifts in Calicut harbor, and departure of the second vessel with Ibn Battuta's personal belongings onto the open sea."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Confirms the ambush near Delhi, the march to Cambay, and the Calicut harbor storm disaster that ended the embassy and left Ibn Battuta afraid to return to Muhammad bin Tughluq."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected across dossier.md, spec.json, journey.json, film.json, and sources.json to distinguish the wrecked main junk from the kakam carrying Ibn Battuta's own possessions that was driven/sailed out to sea."
+    },
+    {
+      "id": "c17_maldives_chief_qadi_male",
+      "claim": "Fearing to return empty-handed to Delhi, Ibn Battuta sailed to the Maldive Islands, where on the main island of Malé under Sultana Khadija he served as chief qadi, married four women of the ruling elite, tried to enforce strict dress and prayer rules, and left after political conflict with the vizier.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: male); content/history/ibnbattuta/journey.json (stations n=36); content/history/ibnbattuta/dossier.md (Etappe 6); web/static/story/ibnbattuta/film.json (scene 6, sentence 2); web/static/story/ibnbattuta/story.json (facts)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Gives Ibn Battuta's detailed first-hand account of Malé (Mahal), Queen Khadija, cowrie-shell trade, his appointment as qadi, four marriages, failed attempt to compel Maldivian women to cover their upper bodies, and rift with Vizier Abdallah."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Confirms his tenure as qadi in the Maldive Islands under Sultana Khadija, marriages into the ruling elite, and departure following political tension."
+        },
+        {
+          "title": "Escape from Delhi to the Maldive Islands and Sri Lanka: 1341 - 1344",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/escape-delhi-maldive-islands-and-sri-lanka-1341-1344",
+          "says": "Summarizes his judicial career on Malé, marriages into royal families, strict legal rulings, and departure amid conflict with the vizier."
+        }
+      ],
+      "status": "confirmed",
+      "note": "One of the best-regarded eyewitness sections of the Rihla, corroborated independently by Gibb, Hrbek (Britannica), and ORIAS."
+    },
+    {
+      "id": "c18_sri_lanka_sri_pada_and_madurai_atrocities_1344",
+      "claim": "In 1344 Ibn Battuta visited Ceylon (Sri Lanka) under the protection of the Jaffna ruler Arya Chakravarti to climb the multi-faith pilgrimage mountain Sri Pada (Adam's Peak), and thereafter stayed in the Madurai Sultanate of South India, where he recorded with revulsion how Sultan Ghiyath al-Din Muhammad Damghani impaled and murdered captured Hindu men, women, and children.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: sri_pada); content/history/ibnbattuta/journey.json (stations n=37, n=38); content/history/ibnbattuta/dossier.md (Etappe 6; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 6, sentence 3)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates the ascent of Adam's Peak (Sri Pada) via Arya Chakravarti's court, shipwreck off Ma'bar, and eyewitness condemnation of Sultan Ghiyath al-Din Muhammad Damghani's impalement of Hindu captives and slaughter of their wives and children before the Sultan's death in 1344."
+        },
+        {
+          "title": "Adam's Peak",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Adams-Peak",
+          "says": "Documents Sri Pada (Adam's Peak) in Sri Lanka as a sacred summit venerated by Buddhists, Hindus, Muslims, and Christians, noting Ibn Battuta's 14th-century pilgrimage to the peak."
+        },
+        {
+          "title": "Escape from Delhi to the Maldive Islands and Sri Lanka: 1341 - 1344",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/escape-delhi-maldive-islands-and-sri-lanka-1341-1344",
+          "says": "Documents his 1344 pilgrimage up Adam's Peak under Arya Chakravarti's escort, shipwreck and pirate robbery, and horrified stay at Sultan Ghiyath al-Din's camp in Madurai before returning to Malabar."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary Gibb translation independently corroborated by Encyclopaedia Britannica (Adam's Peak, including its multi-religious context) and UC Berkeley ORIAS."
+    },
+    {
+      "id": "c19_bengal_chittagong_sylhet_sonargaon_1345",
+      "claim": "Sailing forty-three days across the Bay of Bengal in 1345 (or 1346), Ibn Battuta landed at Chittagong, travelled inland to Sylhet/Kamrup to meet a celebrated Sufi shaykh—whom the Rihla erroneously names Shaykh Jalal al-Din al-Tabrizi (d. c. 1244/1245), conflating him with Shah Jalal of Sylhet (d. c. 1346)—descended the Meghna River for fifteen days to Sonargaon, noted Bengal's low prices for food and enslaved people, and boarded a junk bound for Sumatra.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: sonargaon); content/history/ibnbattuta/journey.json (stations n=39, n=40); content/history/ibnbattuta/dossier.md (Etappe 6; Sklaverei, Herrschaftsgewalt und Seuchen; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 6, sentence 4)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Records the 43-day voyage to Sudkawan (Chittagong), visit to 'Shaykh Jalal al-Din al-Tabrizi' in the mountains of Kamrup, 15-day river journey down to Sunurkawan (Sonargaon), the phrase 'a hell crammed with good things', purchase of an enslaved girl, and embarkation on a junk for Sumatra."
+        },
+        {
+          "title": "JALĀL-AL-DIN ABU’L-QĀSEM TABRIZI (by Farhan Nizami)",
+          "publisher": "Encyclopædia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/jalal-al-din-abul-qasem-tabrizi",
+          "says": "Shows that Jalal-al-Din Tabrizi died in Bengal around 642/1244–45 and demonstrates that Ibn Battuta confused him in the Rihla with Shah Jalal of Sylhet, whom Ibn Battuta actually visited in the mid-14th century."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Confirms his sea voyage to Chittagong in Bengal, inland journey to meet Shaykh Jalal al-Din in the Sylhet hills, and river descent to Sonargaon to embark for Sumatra."
+        }
+      ],
+      "status": "corrected",
+      "note": "Added Farhan Nizami's Encyclopaedia Iranica entry documenting Ibn Battuta's famous conflation of 13th-century Jalal al-Din Tabrizi with 14th-century Shah Jalal of Sylhet, and explained this in dossier.md and journey.json."
+    },
+    {
+      "id": "c20_samudra_pasai_and_disputed_qaqula_tawalisi",
+      "claim": "Ibn Battuta visited the Muslim Sultanate of Samudra-Pasai in northern Sumatra under Sultan al-Malik al-Zahir in 1345/1346 and again on his return in 1346/1347, whereas the subsequent Southeast Asian stops he names—the walled port of Qaqula in Mul Jawa and the maritime kingdom of Tawalisi—have disputed or unidentifiable locations.",
+      "used_in": "content/history/ibnbattuta/spec.json (design_notes; regions: samudra, qaqula); content/history/ibnbattuta/journey.json (stations n=41, n=42, n=49, n=50); content/history/ibnbattuta/dossier.md (Etappe 7; Was unter Historikern umstritten ist; Spielbarkeit); web/static/story/ibnbattuta/film.json (scene 7, sentences 0–1)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates the stay with Sultan al-Malik al-Zahir in Samudra on Sumatra, the stop at Qaqula in Mul Jawa (aloeswood, elephants, toll junks), and the enigmatic account of Tawalisi and its warrior princess Urduja, with Gibb noting the extreme geographical uncertainty of Qaqula and Tawalisi."
+        },
+        {
+          "title": "Through the Strait of Malacca to China: 1345 - 1346",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/through-strait-malacca-china-1345-1346",
+          "says": "Confirms his reception at Samudra-Pasai on Sumatra and passage through the Strait of Malacca toward China, while noting scholarly skepticism toward episodes such as Tawalisi."
+        },
+        {
+          "title": "Voyage aux frontières du monde. Topologie, narration et jeux de miroir dans la Rihla de Ibn Battûta (by F.-X. Fauvelle-Aymar & B. Hirsch, 2003)",
+          "publisher": "Afrique & histoire / Cairn.info",
+          "kind": "scholarly",
+          "url": "https://www.cairn.info/revue-afrique-et-histoire-2003-1-page-75.htm",
+          "says": "Analyzes the narrative and topological construction of Ibn Battuta's Southeast Asian and Chinese frontier episodes, explaining why attempts at strict positivist localization of places such as Tawalisi fail."
+        }
+      ],
+      "status": "disputed",
+      "note": "Samudra-Pasai is firmly attested; Qaqula's location on the Malay/Tenasserim coast vs. Java is disputed, and Tawalisi cannot be localized and is therefore omitted from spec.json."
+    },
+    {
+      "id": "c21_quanzhou_zaytun_maritime_port_1346",
+      "claim": "In Yuan-dynasty China Ibn Battuta reports landing at Quanzhou (known in Arabic as Zaytun) in Fujian in 1346, describing its immense harbor, giant junks, paper currency, porcelain and silk trade, and self-governing Muslim merchant community—a coastal landing considered plausible by moderate historians (Gibb, Hrbek, Dunn) though doubted by radical skeptics (Elger).",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: quanzhou); content/history/ibnbattuta/journey.json (stations n=43, n=48); content/history/ibnbattuta/dossier.md (Etappe 7; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 7, sentences 2, 4); web/static/story/ibnbattuta/story.json (briefing.facts)",
+      "sources": [
+        {
+          "title": "Quanzhou: Emporium of the World in Song-Yuan China",
+          "publisher": "UNESCO World Heritage Centre",
+          "kind": "museum",
+          "url": "https://whc.unesco.org/en/list/1561",
+          "says": "Documents Quanzhou (Zaytun) as one of the world's premier maritime trade ports in the 13th–14th centuries under the Song and Yuan dynasties with thriving foreign and Islamic merchant communities, mosques, and tombs."
+        },
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates Ibn Battuta's description of landing at Zaytun (Quanzhou), its huge harbor filled with junks, Yuan paper money, port registration rules, and reception by Muslim qadis and merchants."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Accepts his sea arrival at the southern Chinese port of Quanzhou (Zaytun) as plausible while questioning his subsequent inland Chinese itinerary."
+        },
+        {
+          "title": "Der arabische Forschungsreisende Ibn Battuta: Zeitzeuge oder Plagiator? (on Ralf Elger)",
+          "publisher": "Qantara.de",
+          "kind": "press",
+          "url": "https://de.qantara.de/inhalt/der-arabische-forschungsreisende-ibn-battuta-zeitzeuge-oder-plagiator",
+          "says": "Summarizes Ralf Elger's skeptical critique questioning whether Ibn Battuta personally reached China at all."
+        }
+      ],
+      "status": "disputed",
+      "note": "Both moderate acceptance of a Quanzhou landing (Gibb, Hrbek, Dunn) and radical skepticism toward any Chinese visit (Elger) are explicitly stated in dossier.md, spec.json, journey.json, film.json, and story.json."
+    },
+    {
+      "id": "c22_china_inland_guangzhou_hangzhou_khanbaliq_disputed",
+      "claim": "Ibn Battuta's claimed inland Chinese travels to Guangzhou (Sin Kalan), Qanjanfu, Hangzhou (al-Khansa), and especially via the Grand Canal to the Yuan capital Khanbaliq (Beijing)—where he describes an elaborate steppe-style funeral for a Yuan emperor supposedly killed in civil war—contain major historical and geographical errors and are widely rejected as non-eyewitness accounts.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: guangzhou, hangzhou, khanbaliq); content/history/ibnbattuta/journey.json (stations n=44, n=45, n=46, n=47); content/history/ibnbattuta/dossier.md (Etappe 7; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 7, sentences 3–4); web/static/story/ibnbattuta/story.json (facts)",
+      "sources": [
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Points out that Ibn Battuta's Chinese narrative is confused and full of errors—including an account of a Qa'an's death and funeral that never took place in 1346 (Toghon Temür reigned 1333–1368 and died 1370)—casting serious doubt on his northern trip to Beijing."
+        },
+        {
+          "title": "Der arabische Forschungsreisende Ibn Battuta: Zeitzeuge oder Plagiator? (on Ralf Elger)",
+          "publisher": "Qantara.de",
+          "kind": "press",
+          "url": "https://de.qantara.de/inhalt/der-arabische-forschungsreisende-ibn-battuta-zeitzeuge-oder-plagiator",
+          "says": "Summarizes Ralf Elger's critique that Ibn Battuta's Chinese chapters rely on literary topoi and secondhand merchant tales rather than personal travel."
+        },
+        {
+          "title": "Through the Strait of Malacca to China: 1345 - 1346",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/through-strait-malacca-china-1345-1346",
+          "says": "Concludes (following Ross E. Dunn) that Ibn Battuta's alleged journey up the Grand Canal to Khanbaliq and account of a slain Yuan emperor's funeral could not have been witnessed firsthand."
+        },
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates the Chinese chapters on Sin Kalan (Guangzhou), Qanjanfu, al-Khansa (Hangzhou), and Khanbaliq alongside Gibb's editorial notes pointing out severe geographical and historical impossibilities in the Beijing funeral narrative."
+        }
+      ],
+      "status": "disputed",
+      "note": "Replaced the UC Press publisher blurb page (dependent on Dunn/ORIAS) so the consensus rejecting Khanbaliq rests on independent evaluations by Gibb, Hrbek, Dunn/ORIAS, and Elger."
+    },
+    {
+      "id": "c23_return_voyage_and_black_death_1347_1349",
+      "claim": "Returning from Quanzhou via Sumatra, Calicut, a twenty-eight-day sea crossing to Zafar, Hormuz, and Baghdad, Ibn Battuta encountered the Black Death in Syria, Palestine, and Egypt in summer–autumn 1348—reporting interfaith prayer processions of Muslims, Christians, and Jews in Damascus where 2,000 to 2,400 died daily, while also learning there that his father had died fifteen years earlier and a son years earlier—before making a final Hajj in November 1348.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: kairo, damaskus; borders); content/history/ibnbattuta/journey.json (stations n=52 to n=59); content/history/ibnbattuta/dossier.md (Etappe 7/8; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 8, sentences 0–3); web/static/story/ibnbattuta/story.json (facts)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Records the return via Sumatra and Calicut, the 28-day crossing to Zafar in Muharram 748 (April–May 1347), overland transit through Persia and Iraq, the July 1348 Damascus rogatory procession of Muslims, Jews, and Christians during daily mortality reaching 2,000–2,400, news in Damascus of the earlier deaths of his father (15 years prior) and son, heavy plague tolls in Gaza and Cairo, and the November 1348 Hajj."
+        },
+        {
+          "title": "Return Home: 1346 - 1349",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/return-home-1346-1349",
+          "says": "Maps his westward return into the 1348 Black Death across Aleppo, Damascus, Gaza, and Cairo, including the multi-faith procession in Damascus and news that his father had died 15 years earlier and his Damascus-born son around age 10–12."
+        },
+        {
+          "title": "Ibn Battuta (by Mark Cartwright)",
+          "publisher": "World History Encyclopedia",
+          "kind": "encyclopedia",
+          "url": "https://www.worldhistory.org/Ibn_Battuta/",
+          "says": "Confirms his return through Sumatra, India, the Persian Gulf, Baghdad, and Syria during the 1348 Black Death epidemic in Damascus and Egypt prior to his final pilgrimage to Mecca."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected dossier.md and film.json so the earlier non-plague deaths of his father (~1333) and son (~1336–1338) are clearly separated from his mother's 1349 plague death."
+    },
+    {
+      "id": "c24_sardinia_morocco_return_and_granada_1349_1350",
+      "claim": "In 1349 Ibn Battuta sailed by sea from Alexandria via Djerba to Tunis and then on a Catalan ship via Cagliari on Sardinia to Tenes, reached Fez and Tangier in November 1349 (finding his mother had died of the plague a few months earlier), crossed the Strait of Gibraltar in spring 1350 intending to join its defense after the plague death of King Alfonso XI of Castile had already ended the siege, visited Nasrid Granada—where he met Ibn Juzayy—and toured plague-devastated Marrakesh.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: tanger, granada); content/history/ibnbattuta/journey.json (stations n=60, n=61, n=62, n=63, n=64); content/history/ibnbattuta/dossier.md (Etappe 8; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 8, sentences 2–4)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Describes the sea voyage from Alexandria via Jerba, Gabes, and Sfax to Tunis, the Catalan ship stop in Christian-held Sardinia to Tenes, arrival in Fez in Sha'ban 750 (November 1349), visit to his mother's grave in Tangier, peaceful 1350 crossing to Gibraltar after Alfonso XI's plague death, tour of Ronda, Malaga, and Granada (meeting Abu Abdallah Ibn Juzayy), and trip through Salé to ruined Marrakesh."
+        },
+        {
+          "title": "On to al-Andalus and Morocco: 1349 - 1350",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/al-andalus-and-morocco-1349-1350",
+          "says": "Confirms his 1349 maritime passage via Sardinia to Morocco, his mother's recent death from the Black Death in Tangier, his 1350 volunteer crossing to Gibraltar after Alfonso XI had already died of plague and the Castilian siege had ended, his meeting with Ibn Juzayy in Granada, and desolate Marrakesh."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Confirms his 1349 sea voyage from Alexandria to Tunisia and via Sardinia to Fez, followed by his 1350 excursion across the Strait of Gibraltar to the Kingdom of Granada before setting out for West Africa."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected both the 1349 Alexandria–Tunis route (by sea via Djerba rather than overland through Barqa) and the 1350 Gibraltar crossing (arrival after Alfonso XI's plague death had lifted the siege)."
+    },
+    {
+      "id": "c25_sahara_sijilmasa_taghaza_enslaved_salt_miners_1351_1352",
+      "claim": "In autumn 1351 Ibn Battuta crossed the Atlas from Fez to Sijilmasa, bought camels, and in February 1352 marched twenty-five days into the Sahara to Taghaza, where houses and the mosque were built of rock-salt blocks roofed with camel skins and enslaved workers of the Massufa dug slab salt traded for Malian gold.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: sidschilmasa, taghaza); content/history/ibnbattuta/journey.json (stations n=65, n=66); content/history/ibnbattuta/dossier.md (Etappe 8; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 9, sentence 0); web/static/story/ibnbattuta/story.json (facts)",
+      "sources": [
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates the four-month stay in Sijilmasa, departure in Muharram 753 (February 1352), twenty-five-day desert march to Taghaza, salt-block houses roofed with camel hides, brackish water, and enslaved Massufa labourers mining rock salt."
+        },
+        {
+          "title": "Journey to Mali: 1350 - 1351",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351",
+          "says": "Details his October 1351 arrival in Sijilmasa, February 1352 desert crossing to Taghaza, and description of the harsh salt-mining settlement worked by enslaved labourers."
+        },
+        {
+          "title": "The Trans-Saharan Gold Trade (7th–14th Century) (Heilbrunn Timeline of Art History)",
+          "publisher": "The Metropolitan Museum of Art",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/toah/hd/gold/hd_gold.htm",
+          "says": "Documents the medieval trans-Saharan exchange of northern Saharan rock salt from Taghaza for West African gold in the Mali Empire."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Replaced outdated/wrong Met URL (ht08wa.htm) with the verified Heilbrunn thematic essay on the trans-Saharan gold and Taghaza salt trade, paired with Gibb (1929) and ORIAS."
+    },
+    {
+      "id": "c26_mali_court_mansa_sulayman_and_niani_dispute_1352_1353",
+      "claim": "Proceeding via Walata, Ibn Battuta spent eight months (July 1352 to February 1353) at the royal capital of Mansa Sulayman of Mali—praising public security and Quranic devotion while criticizing indigenous Mande court ceremonial and unclothed female attendants—but the traditional identification of this capital with Niani in Guinea is rejected by recent archaeological and historical scholarship.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: niani); content/history/ibnbattuta/journey.json (stations n=67); content/history/ibnbattuta/dossier.md (Etappe 8; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 9, sentence 1); web/static/story/ibnbattuta/story.json (facts)",
+      "sources": [
+        {
+          "title": "Niani Redux. A Final Rejection of the Identification of the Site of Niani (Republic of Guinea) with the Capital of the Kingdom of Mali (by François-Xavier Fauvelle)",
+          "publisher": "OpenEdition Journals / Palethnologie",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4000/palethnologie.6320",
+          "says": "Demonstrates on archaeological and textual grounds—cross-checking Ibn Battuta's 1352–1353 itinerary and al-Umari's descriptions against excavations—that the site at Niani on the Sankarani in Guinea was not the 14th-century royal residence of Mansa Sulayman."
+        },
+        {
+          "title": "Medieval Sourcebook: Ibn Battuta: Travels in Asia and Africa 1325–1354",
+          "publisher": "Fordham University Internet History Sourcebooks Project",
+          "kind": "primary",
+          "url": "https://sourcebooks.fordham.edu/source/1354-ibnbattuta.asp",
+          "says": "Translates Ibn Battuta's extensive eyewitness account of Walata and the court of Mansa Sulayman, including his praise of justice and road security in Mali, indigenous Mande court griots and ceremonial, and his disapproval of court women appearing unclothed."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Confirms his 1352–1353 stay via Walata at the capital of Mansa Sulayman of Mali and underscores the exceptional value of his testimony on the 14th-century Mali Empire."
+        }
+      ],
+      "status": "disputed",
+      "note": "The 1352–1353 stay at Mansa Sulayman's court is undisputed (Gibb/Fordham and Hrbek), whereas its localization at Niani is rejected by modern scholarship (Fauvelle) and explicitly marked across all scenario files."
+    },
+    {
+      "id": "c27_timbuktu_gao_takedda_copper_and_600_enslaved_women_1353_1354",
+      "claim": "In 1353 Ibn Battuta travelled from Mali's capital to Timbuktu, descended the Niger in a dugout canoe to Gao, crossed east to Takedda—where enslaved men and women mined and smelted copper—and, on receiving Sultan Abu Inan's recall order in September 1353, returned across the Sahara via Buda in Tuwat and Sijilmasa in a caravan transporting about six hundred enslaved women, reaching Fez in early 1354.",
+      "used_in": "content/history/ibnbattuta/spec.json (regions: timbuktu, takedda, buda, sidschilmasa); content/history/ibnbattuta/journey.json (end, party, stations n=68, n=69, n=70, n=71, n=72); content/history/ibnbattuta/dossier.md (Etappe 8; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 9, sentences 2–3); web/static/story/ibnbattuta/story.json (closing, facts)",
+      "sources": [
+        {
+          "title": "Timbuktu",
+          "publisher": "UNESCO World Heritage Centre",
+          "kind": "museum",
+          "url": "https://whc.unesco.org/en/list/119",
+          "says": "Notes Timbuktu's 14th-century role under the Mali Empire on the Niger Bend and cites Ibn Battuta's visit as a landmark early historical testimony."
+        },
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Records Timbuktu, the dugout canoe voyage to Kawkaw (Gao), Takedda's copper mines worked by enslaved men and women, Sultan Abu Inan's recall letter, departure in Sha'ban 754 (September 1353) with a caravan carrying about 600 enslaved girls/women, passage via Hoggar and Buda in Tuwat (eating dates and locusts) and snowy Atlas back to Sijilmasa and Fez in early 1354."
+        },
+        {
+          "title": "Ibn Battuta (by Ivan Hrbek)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ibn-Battuta",
+          "says": "Confirms his 1353 return route via Timbuktu, Gao, the copper-mining oasis of Takedda, Sultan Abu Inan's summons, and the trans-Saharan caravan journey via Tuwat and Sijilmasa back to Fez in early 1354."
+        },
+        {
+          "title": "Journey to Mali: 1350 - 1351",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/journey-mali-1350-1351",
+          "says": "Confirms the return itinerary Timbuktu–Gao–Takedda (copper mining by enslaved laborers, September 1353 recall, caravan with 600 enslaved women)–Tuwat (Buda)–Sijilmasa–Fez (early 1354)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Four independent sources (UNESCO, Gibb primary edition, Hrbek in Britannica, and UC Berkeley ORIAS) confirm the Niger–Takedda–Tuwat route, copper mining by enslaved workers, and the ~600 enslaved women in the 1353 caravan."
+    },
+    {
+      "id": "c28_mamluk_sultan_al_nasir_muhammad_cairo_and_lamp",
+      "claim": "During Ibn Battuta's arrival in Cairo in spring 1326, Egypt and Syria were ruled by the Bahri Mamluk Sultan al-Nasir Muhammad ibn Qalawun (third reign 1310–1341), whose titles appear on surviving ca. 1340 enameled and gilded glass mosque lamps from the Mamluk realm.",
+      "used_in": "web/static/story/ibnbattuta/film.json (scene 1, sentence 2); content/history/ibnbattuta/pictures.md (Szene 1, Satz 2)",
+      "sources": [
+        {
+          "title": "Mosque Lamp Bearing the Name of the Mamluk Sultan al-Malik al-Nasir (Object 17.190.987)",
+          "publisher": "The Metropolitan Museum of Art",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/447002",
+          "says": "Catalogs a blown, enameled, and gilded glass mosque lamp dated ca. 1340 bearing the name and titles of Mamluk Sultan al-Malik al-Nasir Muhammad."
+        },
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates Ibn Battuta's 1326 account of Cairo praising the reigning Mamluk sultan al-Malik al-Nasir Muhammad and the Qalawun hospital complex."
+        },
+        {
+          "title": "Qalāʾūn complex",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Qalaun-complex",
+          "says": "Documents Mamluk architectural patronage in Cairo under Sultan Qalawun and his son al-Nasir Muhammad in the late 13th and early 14th centuries."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary Rihla text independently corroborated by Metropolitan Museum of Art object documentation and Encyclopaedia Britannica."
+    },
+    {
+      "id": "c29_isfahan_imami_madrasa_mihrab_1354",
+      "claim": "Glazed polychrome tile-mosaic architecture flourished in 14th-century Iran during Ibn Battuta's lifetime, exemplified by the prayer niche (mihrab) from the Madrasa Imami (Madrasa-ye Emamiya / Baba Qasem) in Isfahan dated 755 AH / 1354–1355 CE.",
+      "used_in": "content/history/ibnbattuta/pictures.md (Szene 2, Satz 2)",
+      "sources": [
+        {
+          "title": "Mihrab (Prayer Niche) from Madrasa Imami, Isfahan (Object 39.20)",
+          "publisher": "The Metropolitan Museum of Art",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/449537",
+          "says": "Dates the polychrome glazed cut-tile mosaic mihrab from the Madrasa Imami in Isfahan to 755 AH / 1354–55 CE."
+        },
+        {
+          "title": "EPIGRAPHY iii. Arabic inscriptions in Persia (by Sheila S. Blair)",
+          "publisher": "Encyclopædia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/epigraphy-iii",
+          "says": "Independently documents the 755 AH / 1354 CE architectural inscriptions and tilework of the Madrasa-ye Emamiya / Baba Qasem in Isfahan."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Replaced generic ORIAS link with Sheila Blair's Encyclopaedia Iranica article directly corroborating the 755/1354 Madrasa Imami in Isfahan alongside the Met Museum catalog record."
+    },
+    {
+      "id": "c30_rasulid_astrolabe_1291_and_indian_ocean_sailing_craft",
+      "claim": "The Rasulid dynasty of Yemen actively patronized astronomy and Red Sea–Indian Ocean commerce—preserved in the signed 1291 brass astrolabe crafted by Rasulid prince Umar ibn Yusuf (1242–1296)—while medieval Arab maritime travel relied on stitched sailing vessels depicted in al-Wasiti's 1237 Maqamat manuscript (BnF Arabe 5847).",
+      "used_in": "web/static/story/ibnbattuta/film.json (scene 3, sentence 0); content/history/ibnbattuta/pictures.md (Szene 3, Satz 0; Szene 3, Satz 1)",
+      "sources": [
+        {
+          "title": "Astrolabe of 'Umar ibn Yusuf ibn 'Umar ibn 'Ali ibn Rasul al-Muzaffari (Object 91.1.535a–h)",
+          "publisher": "The Metropolitan Museum of Art",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/444408",
+          "says": "Documents the brass planispheric astrolabe dated 690 AH / 1291 CE, crafted and signed in Yemen by the Rasulid prince and later Sultan al-Ashraf Umar ibn Yusuf (1242–1296)."
+        },
+        {
+          "title": "Manuscrit Arabe 5847: Al-Ḥarīrī, Les Séances (Maqāmāt), copiées et illustrées par Yaḥyā ibn Maḥmūd al-Wāsiṭī (634 AH / 1237)",
+          "publisher": "Bibliothèque nationale de France (Gallica)",
+          "kind": "archive",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b8422965p",
+          "says": "Preserves al-Wasiti's dated 634 AH / 1237 CE illustrated Maqamat manuscript containing the famous folio 119v miniature of a stitched Indian Ocean sailing ship."
+        },
+        {
+          "title": "Red Sea, East Africa, and the Arabian Sea: 1328 - 1330",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/red-sea-east-africa-and-arabian-sea-1328-1330",
+          "says": "Describes Ibn Battuta's reception by the Rasulid sultan in Yemen, Red Sea and Indian Ocean monsoon navigation, and stitched wooden dhows."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added the digitized BnF Gallica record for Arabe 5847 (1237) alongside the Met Museum astrolabe record and UC Berkeley ORIAS maritime synthesis."
+    },
+    {
+      "id": "c31_yuan_paper_currency_and_jingdezhen_export_porcelain",
+      "claim": "Yuan-dynasty China issued mandatory state paper currency and exported mid-14th-century underglaze cobalt blue-and-white Jingdezhen porcelain through ports such as Quanzhou (Zaytun), matching the commercial system described in the Rihla.",
+      "used_in": "web/static/story/ibnbattuta/film.json (scene 7, sentence 2); content/history/ibnbattuta/pictures.md (Szene 7, Satz 2; Szene 7, Satz 3)",
+      "sources": [
+        {
+          "title": "Foliated plate with rocks, plants, and melons (Object 1991.253.35)",
+          "publisher": "The Metropolitan Museum of Art",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/42495",
+          "says": "Catalogs a mid-14th-century Yuan-dynasty Jingdezhen porcelain plate painted in underglaze cobalt blue produced for export markets in the Islamic world."
+        },
+        {
+          "title": "Mongols in World History",
+          "publisher": "Asia for Educators, Columbia University",
+          "kind": "scholarly",
+          "url": "https://afe.easia.columbia.edu/mongols/",
+          "says": "Documents Mongol economic policies in Yuan China, including the empire-wide circulation of state-backed paper currency and expansion of maritime and overland trade."
+        },
+        {
+          "title": "Quanzhou: Emporium of the World in Song-Yuan China",
+          "publisher": "UNESCO World Heritage Centre",
+          "kind": "museum",
+          "url": "https://whc.unesco.org/en/list/1561",
+          "says": "Documents Quanzhou's 13th–14th-century role as the Yuan empire's principal maritime export hub for ceramics, silk, and international merchant communities."
+        },
+        {
+          "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
+          "publisher": "Internet Archive / Routledge",
+          "kind": "primary",
+          "url": "https://archive.org/details/pli.kerala.rare.27987",
+          "says": "Translates Ibn Battuta's detailed description of mandatory Yuan paper currency, porcelain manufacture, and silk trade upon landing at Zaytun (Quanzhou)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Trimmed the unverified 1287 bronze-plate parenthetical from the claim and added Columbia University AFE alongside Met Museum, UNESCO, and Gibb (1929)."
+    },
+    {
+      "id": "c32_tournai_black_death_miniature_1349_gilles_li_muisis",
+      "claim": "Pierart dou Tielt's mid-14th-century miniature in the chronicle of Gilles li Muisis (Brussels, Royal Library of Belgium MS 13076-77, fol. 24v) is a contemporary visual depiction of coffin burials during the 1349 Black Death in Tournai, illustrating the same Afro-Eurasian plague pandemic Ibn Battuta witnessed in Syria and Egypt in 1348.",
+      "used_in": "content/history/ibnbattuta/pictures.md (Szene 8, Satz 1)",
+      "sources": [
+        {
+          "title": "Bruxelles, KBR, Ms. 13076-77 (Gilles li Muisis, Annales / Chronicon)",
+          "publisher": "Biblissima+ (Observatoire du patrimoine écrit du Moyen Âge et de la Renaissance)",
+          "kind": "archive",
+          "url": "https://data.biblissima.fr/entity/Q269130",
+          "says": "Provides the verified manuscript authority record for Brussels, Royal Library of Belgium (KBR) MS 13076-77 containing Abbot Gilles li Muisis's 14th-century Tournai annals."
+        },
+        {
+          "title": "BALaT Object 20049662: Begrafenis van pestlijders te Doornik (MS 13076-77, fol. 24v)",
+          "publisher": "KIK-IRPA (Royal Institute for Cultural Heritage, Belgium)",
+          "kind": "museum",
+          "url": "https://balat.kikirpa.be/photo.php?path=X004175&objnr=20049662",
+          "says": "Documents folio 24v attributed to Pierart dou Tielt showing townspeople burying plague dead in coffins at Tournai in 1349."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Replaced unverified uurl.kbr.be link with the verified Biblissima authority record for KBR MS 13076-77 paired with KIK-IRPA BALaT."
+    },
+    {
+      "id": "c33_catalan_atlas_abraham_cresques_1375",
+      "claim": "The Catalan Atlas of 1375 (BnF Espagnol 30), attributed to the Mallorcan Jewish cartographer Abraham Cresques (1325–1387), depicts the Black Sea and Golden Horde, Central Asian trade routes and the Sultan of Delhi, and trans-Saharan camel routes via Taghaza, Timbuktu, and Gao to the gold-holding ruler of Mali.",
+      "used_in": "content/history/ibnbattuta/pictures.md (Szene 4, Satz 2; Szene 5, Satz 3; Szene 9, Satz 1)",
+      "sources": [
+        {
+          "title": "Atlas de cartes marines, dit Atlas catalan (Manuscrit Espagnol 30)",
+          "publisher": "Bibliothèque nationale de France (Gallica)",
+          "kind": "archive",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b52509636n",
+          "says": "Preserves the complete six-panel 1375 Catalan Atlas attributed to Abraham Cresques of Mallorca covering from the Atlantic and West Africa across the Black Sea and India to China."
+        },
+        {
+          "title": "Catalan Atlas",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Catalan-Atlas",
+          "says": "Confirms creation around 1375 by Abraham Cresques of the Majorcan cartographic school, preservation at the BnF, and illustrated depictions of Afro-Eurasian rulers and trade routes including Mansa Musa of Mali."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Digitized primary manuscript at the BnF corroborated by Encyclopaedia Britannica."
+    },
+    {
+      "id": "c34_ibn_juzayy_life_dates_1321_1357",
+      "claim": "Abu Abdallah Muhammad ibn Muhammad ibn Ahmad Ibn Juzayy al-Kalbi (1321–1357) was born in Nasrid Granada, met Ibn Battuta there in 1350, and edited Ibn Battuta's dictated Rihla in Fez until Safar 757 AH (February 1356) shortly before dying in Fez around 1356–1357.",
+      "used_in": "web/static/story/ibnbattuta/film.json (scene 8, sentence 4; scene 9, sentence 4); web/static/story/ibnbattuta/story.json (closing, facts); content/history/ibnbattuta/pictures.md (Szene 9, Satz 4)",
+      "sources": [
+        {
+          "title": "On to al-Andalus and Morocco: 1349 - 1350",
+          "publisher": "ORIAS, University of California, Berkeley",
+          "kind": "scholarly",
+          "url": "https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/al-andalus-and-morocco-1349-1350",
+          "says": "Documents Ibn Battuta's 1350 meeting in Granada with the young Andalusian scholar Ibn Juzayy, who later served Sultan Abu Inan in Fez and compiled the Rihla."
+        },
+        {
+          "title": "Ibn Battuta's Rihla (1904 Cairo edition, LCCN 2021666192 / former WDL 7470)",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/item/2021666192/",
+          "says": "Catalogs the 1904 Cairo printed edition of Tuhfat al-nuzzar and identifies the Andalusian scholar and poet Muhammad ibn Juzayy al-Kalbi (1321–1357) as the court editor who recorded and shaped Ibn Battuta's dictated travel account in Fez."
+        },
+        {
+          "title": "Manuscrit Arabe 2291: Tuḥfat an-nuẓẓār fī ġarāʾib al-amṣār wa-ʿaǧāʾib al-asfār",
+          "publisher": "Bibliothèque nationale de France (Gallica)",
+          "kind": "archive",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b52521475z",
+          "says": "Preserves the Safar 757 AH (February 1356) manuscript copy associated with Ibn Juzayy's redaction in Fez."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Updated Library of Congress link to canonical LCCN URL (2021666192) with accurate note on the 1904 Cairo printed edition metadata, corroborated by UC Berkeley ORIAS and BnF manuscript Arabe 2291."
+    }
+  ]
+}

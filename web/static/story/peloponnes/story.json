@@ -1,0 +1,99 @@
+{
+ "id": "peloponnes",
+ "title": "Der Peloponnesische Krieg",
+ "war": "Der Peloponnesische Krieg",
+ "dates": "431 v. Chr. – 404 v. Chr.",
+ "briefing": {
+  "headline": "Der Peloponnesische Krieg",
+  "date": "431 bis 404 v. Chr.",
+  "place": "Griechenland, Ägäis, Makedonien, Thrakien, Kleinasien, Sizilien und Unteritalien",
+  "facts": [
+   "Auslöser: Streit um Kerkyra, Potidaia und Megara bricht 432 v. Chr. den dreißigjährigen Frieden.",
+   "Siebenundzwanzig Jahre Krieg von Sizilien bis an den Hellespont und nach Kleinasien.",
+   "Ab 412 v. Chr. finanziert persisches Geld Spartas Flottenrüstung und wendet den Seekrieg."
+  ],
+  "situation": [
+   "Frühjahr 431 v. Chr.: Theben hat nachts Athens Verbündeten Plataiai überfallen, der offene Krieg beginnt. Athen beherrscht mit Flotte und Tributen die Ägäis; Sparta führt die Peloponnes an, Korinth kämpft um Potidaia. Syrakus zählt zu Spartas Seite; Argos, Makedonien, Thrakien und das Perserreich warten ab."
+  ],
+  "sides": [
+   {
+    "id": "athen",
+    "name": "Athen",
+    "leader": "Strategen der Volksversammlung; Perikles, später Kleon, Nikias, Alkibiades",
+    "line": "Seereich mit großer Flotte und Silberreserve",
+    "human": true,
+    "minor": false,
+    "color": "#2b6cb0",
+    "short": "Athen"
+   },
+   {
+    "id": "seebund",
+    "name": "Attischer Seebund",
+    "leader": "Bundesstädte und Inseln unter Athens Führung",
+    "line": "zahlt Tribut; Lesbos und Chios stellen Schiffe",
+    "human": false,
+    "minor": true,
+    "color": "#63b3ed",
+    "short": "Seebund"
+   },
+   {
+    "id": "sparta",
+    "name": "Sparta",
+    "leader": "König Archidamos II. und die Ephoren; später Brasidas, Agis II., Lysander",
+    "line": "stärkste Landmacht, Führerin der Peloponnes",
+    "human": false,
+    "minor": false,
+    "color": "#b3261e",
+    "short": "Sparta"
+   },
+   {
+    "id": "korinth",
+    "name": "Korinth",
+    "leader": "Oligarchischer Rat; Feldherr Aristeus",
+    "line": "Handels- und Seestadt am Isthmus",
+    "human": false,
+    "minor": true,
+    "color": "#22948c",
+    "short": "Korinth"
+   },
+   {
+    "id": "theben",
+    "name": "Theben",
+    "leader": "Böotarchen des Böotischen Bundes; Pythangelos und Diemporos, später Pagondas",
+    "line": "Vormacht Böotiens mit starkem Hoplitenheer",
+    "human": false,
+    "minor": true,
+    "color": "#3d8238",
+    "short": "Theben"
+   },
+   {
+    "id": "syrakus",
+    "name": "Syrakus",
+    "leader": "Volksversammlung; später Feldherr Hermokrates, ab 405 v. Chr. Tyrann Dionysios I.",
+    "line": "größte Griechenstadt Siziliens, Spartas Freund",
+    "human": false,
+    "minor": true,
+    "color": "#d9a01b",
+    "short": "Syrakus"
+   }
+  ]
+ },
+ "closing": [
+  "405 v. Chr. vernichtete Lysander bei Aigospotamoi am Hellespont die letzte athenische Flotte. Zu Land und zur See ausgehungert, kapitulierte Athen im Frühjahr 404 v. Chr.: Es musste die Langen Mauern und die Befestigungen des Piräus schleifen, bis auf zwölf alle Kriegsschiffe abgeben und Sparta Heeresfolge leisten. Das Regime der Dreißig tötete rund 1 500 Menschen, doch schon 403 v. Chr. stellte Athen die Demokratie wieder her. Im Königsfrieden von 386 v. Chr. fielen die Griechenstädte Kleinasiens an das Perserreich."
+ ],
+ "facts": [
+  "Ein 425 v. Chr. bei Pylos erbeuteter Bronzeschild der Spartaner ist erhalten. Seine eingepunzte Weiheinschrift liegt heute im Agora-Museum von Athen.",
+  "Der Geschichtsschreiber Thukydides war 424 v. Chr. selbst athenischer Flottenführer. Weil er Amphipolis nicht mehr retten konnte, musste er zwanzig Jahre ins Exil.",
+  "Thukydides erkrankte in Athen selbst an der Seuche von 430 v. Chr. und überlebte. Welcher Erreger sie auslöste, ist in der Forschung bis heute umstritten.",
+  "Sein Geschichtswerk bricht mitten im Jahr 411 v. Chr. ab. Den Ausgang des Krieges kennen wir vor allem aus den Schriften Xenophons.",
+  "Nach der Befestigung von Dekeleia 413 v. Chr. flohen laut Thukydides mehr als 20 000 Versklavte aus Attika, viele von ihnen erfahrene Handwerker.",
+  "Nach dem Sieg bei den Arginusen 406 v. Chr. verurteilte Athens Volksversammlung sechs eigene Feldherren in einer Sammelklage zum Tod. Der Philosoph Sokrates hatte sich als einziger Vorsteher geweigert, darüber abstimmen zu lassen.",
+  "In den offenen Steinbrüchen von Syrakus wurden 413 v. Chr. mindestens 7 000 Gefangene aus Athen und seinen Bundesstädten eingesperrt.",
+  "Für Mytilene widerrief Athen 427 v. Chr. am nächsten Tag den Beschluss, alle Männer zu töten. Das zweite Schiff holte das erste gerade noch ein, doch über 1 000 Gefangene wurden trotzdem hingerichtet.",
+  "Athen war eine Demokratie nur für freie männliche Bürger. Frauen, Zugewanderte ohne Bürgerrecht und Zehntausende Versklavte waren von der Volksversammlung ausgeschlossen.",
+  "Die Insel Samos hielt bis zuletzt zur athenischen Demokratie. Noch 405 v. Chr. verlieh Athen den Samiern das eigene Bürgerrecht; die 403/402 v. Chr. erneuerte Marmorstele ist erhalten.",
+  "Spartas Macht ruhte auf der Zwangsarbeit unterworfener Heloten in Lakonien und Messenien. Ob Sparta wirklich rund 2 000 Heloten nach einem Freiheitsversprechen heimlich tötete, wie Thukydides berichtet, ist in der Forschung umstritten.",
+  "425/424 v. Chr. hob Athen die Tribute seiner Seebundstädte auf einer erhaltenen Marmorstele drastisch an. Aufständischen Inseln wie Lesbos nahm es zudem Land für eigene Bürgersiedler ab.",
+  "Korinth und Theben forderten 404 v. Chr. die Zerstörung Athens. Neun Jahre später verbündeten sich beide Städte mit Athen gegen Sparta."
+ ]
+}

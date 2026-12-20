@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script src="/lang.js?d=admin"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-t>Kriegsraum · Kaiserfall</title>
+<meta name="description" data-t-attr="content" content="Der Kriegsraum: jede Partie, die die Arena gerade gespielt hat, auf einem Schirm.">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<link rel="stylesheet" href="/theme.css?v=17">
+<link rel="stylesheet" href="/site/menu.css?v=10">
+<link rel="stylesheet" href="/warroom/warroom.css?v=3">
+</head>
+<body class="bw-page">
+<script src="/site/menu.js?v=25"></script>
+<canvas id="room" aria-label="Der Kriegsraum: eine Wand aus Schirmen, auf jedem eine Partie der Arena"></canvas>
+<section id="hud" class="bw-panel" aria-live="polite">
+  <h1>Kriegsraum</h1>
+  <p id="state" class="bw-state"><i class="bw-dot"></i> <span>verbindet …</span></p>
+  <dl id="figures"></dl>
+  <p id="unusual" class="bw-quiet"></p>
+  <details id="criteria" hidden><summary>Was heißt ungewöhnlich?</summary><p id="criteria-list" class="bw-quiet"></p></details>
+  <p id="cpu" class="bw-state" title="Rechenlast der Simulation gegen ihre Grenze von 0,5 Kernen"></p>
+  <div class="row">
+    <button id="calm" class="bw-btn" type="button" aria-pressed="false" title="Ohne Kamerafahrt, Blitze und Staub">ruhig</button>
+    <button id="home" class="bw-btn" type="button" hidden>zur Übersicht</button>
+  </div>
+  <p id="perf" class="bw-quiet" hidden></p>
+</section>
+<aside id="detail" class="bw-panel" hidden></aside>
+<div id="tip" class="bw-tip" hidden></div>
+<noscript><p style="padding:16px" data-t>Diese Seite braucht JavaScript.</p></noscript>
+<script type="module" src="/warroom/warroom.js?v=10"></script>
+</body>
+</html>

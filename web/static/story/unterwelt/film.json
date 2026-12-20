@@ -1,0 +1,87 @@
+{
+ "title": "Das Reich unter dem Berg",
+ "subtitle": "Fiktives Szenario: der Kampf um zehn Brücken",
+ "scenes": [
+  {
+   "title": "Unter dem Berg",
+   "place": "Das ganze Reich",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Dieses Reich unter dem Berg steht auf keiner Karte.",
+    "Sechs Hallen liegen in einem See aus Glut. Zehn schmale Brücken halten sie zusammen.",
+    "Ein Geländer fanden die Erbauer übertrieben.",
+    "In der Mitte sitzt ein alter König. Er schläft schlecht."
+   ]
+  },
+  {
+   "title": "Die Hämmer",
+   "place": "Die Schmieden",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Osten schlagen die Hämmer, und sie machen keine Pause.",
+    "Früher wurden dort Ketten geschmiedet. Jetzt sind es Klingen.",
+    "Dann ziehen die Schmiede über die Brücke, und die Wachstube des Königs fällt beim ersten Ansturm."
+   ]
+  },
+  {
+   "title": "Was unter der Asche liegt",
+   "place": "Die Brutstätte",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Unten im Süden, in der Brutstätte, regt sich etwas unter der Asche.",
+    "Wie viele es sind, weiß niemand. Wer zählen ging, kam nicht zurück.",
+    "Jetzt kommen sie von selbst herauf, und zuerst kommen sie in die Stille Halle."
+   ]
+  },
+  {
+   "title": "Eine Brücke",
+   "place": "Kristallkluft",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Die Kristallwache hat wenige Leute, aber sie hat eine gute Brücke.",
+    "Dreimal rennt die Brut dagegen an. Dreimal hält die Brücke.",
+    "Hier unten zählt nicht, wer mehr Leute hat. Es zählt, wo sie stehen."
+   ]
+  },
+  {
+   "title": "Der Amboss",
+   "place": "Der Amboss",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fünf Brücken führen in die Halle des Königs. Das sind fünf Sorgen.",
+    "Im Osten stehen die Schmiede, im Westen rückt die Kristallwache in die Torhalle ein.",
+    "In dieser Nacht verlischt im Thronsaal das letzte Licht."
+   ]
+  },
+  {
+   "title": "Wer hält die Brücken?",
+   "place": "Das ganze Reich",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Der Thron ist leer und noch warm. Warm ist hier allerdings alles.",
+    "Drei Heere sehen einander über die Glut hinweg an.",
+    "Wer zuerst losgeht, lässt hinter sich eine Brücke offen.",
+    "Wer den ersten Schritt macht, entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "kristall": "DIE KRISTALLWACHE",
+  "schmied": "DIE SCHMIEDE",
+  "brut": "DIE BRUT",
+  "koenig": "DER KÖNIG",
+  "wache": "Wachstube",
+  "nest": "Aschennest",
+  "stille": "Stille Halle",
+  "tropf": "Tropfstein",
+  "blind": "Blindensee",
+  "thron": "Thronsaal",
+  "tor": "Torhalle",
+  "hammer": "Hammerwerk"
+ },
+ "pictures": {
+  "unterwelt-glutsee": "Brücke über die Glut",
+  "unterwelt-kristalle": "Die Kristallwache",
+  "unterwelt-bruecke": "Der Kampf am Tropfstein"
+ }
+}

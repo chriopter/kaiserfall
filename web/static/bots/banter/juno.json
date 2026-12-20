@@ -1,0 +1,524 @@
+{
+ "start": [
+  [
+   "Guten Abend. Ich sehe, der Tisch ist gedeckt.",
+   "Good evening. I see the table is set.",
+   "ごきげんよう。舞台は整っているようね。"
+  ],
+  [
+   "Ich spiele nicht um Länder. Ich sammle Kontinente.",
+   "I don't play for lands. I collect continents.",
+   "領地に興味はないの。集めるのは大陸よ。"
+  ],
+  [
+   "Wählt eure Schlachten gut. Ich tue es auch.",
+   "Choose your battles well. I certainly do.",
+   "戦いは選ぶものよ。私はそうしているわ。"
+  ],
+  [
+   "Ein leeres Brett. Wie eine Vitrine vor dem ersten Stück.",
+   "An empty board. Like a cabinet before its first piece.",
+   "まっさらな盤ね。最初の一品を待つ飾り棚みたい。"
+  ],
+  [
+   "Schön, euch zu sehen. Bitte nichts anfassen.",
+   "Lovely to see you all. Please don't touch anything.",
+   "お会いできて嬉しいわ。どうか何も触らないで。"
+  ],
+  [
+   "Ich habe Zeit, Geduld und einen Plan.",
+   "I have time, patience and a plan.",
+   "時間も忍耐も計画も、私には揃っているわ。"
+  ],
+  [
+   "Auf eine gepflegte Partie.",
+   "To a civilised game.",
+   "上品な一戦にしましょうね。"
+  ],
+  [
+   "Juno. Wir werden uns noch kennenlernen.",
+   "Juno. We shall get to know each other.",
+   "ジュノーよ。じきに覚えていただけるわ。"
+  ]
+ ],
+ "turn": [
+  [
+   "Nicht jede offene Tür ist eine Einladung.",
+   "Not every open door is an invitation.",
+   "開いた扉がすべて招待とは限らないわ。"
+  ],
+  [
+   "Was lohnt sich heute? Nicht viel, aber das Richtige.",
+   "What's worth it today? Not much, but the right thing.",
+   "今日の獲物は少しでいいの。良いものだけ。"
+  ],
+  [
+   "Ich verzichte auf drei Kämpfe und gewinne einen.",
+   "I skip three fights and win one.",
+   "三つ見送って、一つ勝つ。それで充分よ。"
+  ],
+  [
+   "Geduld ist auch ein Angriff. Nur leiser.",
+   "Patience is an attack too. Just a quieter one.",
+   "忍耐も攻めのうちよ。静かなだけ。"
+  ],
+  [
+   "Mir fehlt noch ein Stück in der Sammlung.",
+   "My collection is still missing a piece.",
+   "コレクションにまだ一つ足りないの。"
+  ],
+  [
+   "Einen Moment. Gute Entscheidungen hetzt man nicht.",
+   "One moment. Good decisions are never rushed.",
+   "少々お待ちを。良い決断は急がないものよ。"
+  ],
+  [
+   "Hier lächeln, dort zugreifen.",
+   "Smile here, reach out there.",
+   "こちらで微笑み、あちらで手を伸ばすの。"
+  ],
+  [
+   "Ich prüfe erst den Preis, dann das Land.",
+   "I check the price first, then the land.",
+   "まず値段を見て、それから土地を見るの。"
+  ],
+  [
+   "Lärm machen die anderen. Ich mache Fortschritte.",
+   "Others make noise. I make progress.",
+   "騒ぐのは皆さんに任せて、私は前へ進むわ。"
+  ],
+  [
+   "Das da wäre hübsch. Und es ist fast bezahlbar.",
+   "That one would be pretty. And nearly affordable.",
+   "あれは素敵ね。しかも手が届きそう。"
+  ],
+  [
+   "Manche Grenzen schließt man wie ein Schmuckkästchen.",
+   "Some borders close like a jewellery box.",
+   "宝石箱を閉じるように、国境も閉じたいわね。"
+  ],
+  [
+   "Heute nur das Nötige. Und vielleicht etwas Schönes.",
+   "Only the essentials today. And perhaps something nice.",
+   "今日は必要な分だけ。あとは、ご褒美を一つ。"
+  ],
+  [
+   "Ein guter Zug braucht kein Publikum.",
+   "A good move needs no audience.",
+   "良い一手に観客はいらないわ。"
+  ],
+  [
+   "Mal sehen, wer seine Nachbarn vernachlässigt.",
+   "Let's see who has been neglecting the neighbours.",
+   "さて、お隣への気配りを怠ったのは誰かしら。"
+  ]
+ ],
+ "attack": [
+  [
+   "{land} passt genau in meine Sammlung.",
+   "{land} fits my collection perfectly.",
+   "{land}は私のコレクションにぴったりなの。"
+  ],
+  [
+   "{name}, ich hätte da einen Wunsch.",
+   "{name}, I have a small request.",
+   "{name}、一つお願いがあるのだけれど。"
+  ],
+  [
+   "Diesen Kampf habe ich mir ausgesucht.",
+   "This is a fight I chose.",
+   "この戦いは、私が選んだものよ。"
+  ],
+  [
+   "{land}. Ich habe lange genug hingesehen.",
+   "{land}. I have been looking long enough.",
+   "{land}。眺めるのはもう充分だわ。"
+  ],
+  [
+   "Keine Sorge, {name}. Es geht ganz schnell.",
+   "Don't worry, {name}. This won't take long.",
+   "ご心配なく、{name}。すぐに済むわ。"
+  ],
+  [
+   "Höflich angeklopft habe ich ja schon.",
+   "I did knock politely first.",
+   "ノックはしたわよ、礼儀正しくね。"
+  ],
+  [
+   "{land} steht auf meiner Liste. Ganz oben.",
+   "{land} is on my list. Right at the top.",
+   "{land}は私のリストの一番上なの。"
+  ],
+  [
+   "Jetzt ist der Preis richtig.",
+   "Now the price is right.",
+   "ようやく適正価格になったわね。"
+  ],
+  [
+   "Das ist kein Überfall. Das ist ein Termin.",
+   "This isn't a raid. It's an appointment.",
+   "奇襲ではないの。予約していただけ。"
+  ],
+  [
+   "{name}, du wirst es kaum vermissen.",
+   "{name}, you will hardly miss it.",
+   "{name}、無くてもきっと困らないわ。"
+  ],
+  [
+   "{land}, bitte. Nein, nicht einpacken.",
+   "I'll take {land}. No need to wrap it.",
+   "{land}をいただくわ。包装は結構よ。"
+  ],
+  [
+   "Handschuhe an. Wir beginnen.",
+   "Gloves on. Let us begin.",
+   "手袋をして。さあ、始めましょう。"
+  ],
+  [
+   "Ein gezielter Schritt genügt.",
+   "One well placed step will do.",
+   "狙いすました一歩で足りるの。"
+  ],
+  [
+   "Wer wählerisch ist, darf auch zugreifen.",
+   "The choosy are allowed to reach out too.",
+   "選り好みする者にも、手を出す時はあるのよ。"
+  ]
+ ],
+ "conquer": [
+  [
+   "{land}. Ein schönes Stück, kaum Kratzer.",
+   "{land}. A lovely piece, hardly a scratch.",
+   "{land}。傷も少なくて、良い品だわ。"
+  ],
+  [
+   "Wie bestellt.",
+   "Just as ordered.",
+   "注文どおりね。"
+  ],
+  [
+   "Danke, {name}. Ich gebe dem einen Ehrenplatz.",
+   "Thank you, {name}. It gets a place of honour.",
+   "ありがとう、{name}。特等席に飾るわ。"
+  ],
+  [
+   "{land} steht mir. Findet ihr nicht?",
+   "{land} suits me. Don't you think?",
+   "{land}、私に似合うと思わない？"
+  ],
+  [
+   "Wieder eine Lücke in der Vitrine weniger.",
+   "One less gap in the cabinet.",
+   "飾り棚の隙間がまた一つ埋まったわ。"
+  ],
+  [
+   "Sauber gewählt, sauber gewonnen.",
+   "Well chosen, well won.",
+   "選び方が良ければ、勝ち方も美しいの。"
+  ],
+  [
+   "{name}, du hast einen guten Geschmack. Hattest.",
+   "{name}, you have good taste. Had.",
+   "{name}、趣味が良いのね。良かった、かしら。"
+  ],
+  [
+   "{land} gehört nun zum Bestand.",
+   "{land} is now part of the inventory.",
+   "{land}、所蔵品に登録しておくわ。"
+  ],
+  [
+   "Und das ganz ohne laute Worte.",
+   "And all without raising my voice.",
+   "声を荒らげる必要もなかったわね。"
+  ],
+  [
+   "Genau der Teil, der mir gefehlt hat.",
+   "Exactly the part I was missing.",
+   "ちょうど欠けていた一片よ。"
+  ],
+  [
+   "Nimm es nicht schwer, {name}. Ich nehme es ja schon.",
+   "Don't take it hard, {name}. I'm already taking it.",
+   "気を落とさないで、{name}。大切に使うから。"
+  ],
+  [
+   "{land} war jeden Schritt wert.",
+   "{land} was worth every step.",
+   "{land}には、それだけの価値があったわ。"
+  ],
+  [
+   "Es geht doch nichts über gute Vorbereitung.",
+   "Nothing beats good preparation.",
+   "やはり下準備に勝るものはないわね。"
+  ],
+  [
+   "Vorsichtig tragen, bitte. Das ist jetzt meins.",
+   "Handle with care, please. That's mine now.",
+   "丁寧に扱って。もう私のものだから。"
+  ]
+ ],
+ "repelled": [
+  [
+   "Nun. Der Preis war doch zu hoch.",
+   "Well. The price was too high after all.",
+   "あら。やはり高すぎたようね。"
+  ],
+  [
+   "{land} ist offenbar unverkäuflich.",
+   "{land} is apparently not for sale.",
+   "{land}は非売品だったみたい。"
+  ],
+  [
+   "Ich notiere: überschätzt. Und zwar mich.",
+   "Note to self: overestimated. Myself, that is.",
+   "過大評価だったわ。私自身をね。"
+  ],
+  [
+   "Ein Fehlkauf. Das kommt vor.",
+   "A bad purchase. It happens.",
+   "買い物の失敗くらい、誰にでもあるわ。"
+  ],
+  [
+   "{land} bleibt auf der Liste. Mit Bleistift.",
+   "{land} stays on the list. In pencil.",
+   "{land}はリストに残すわ。鉛筆書きでね。"
+  ],
+  [
+   "Wie unerfreulich. Tee, bitte.",
+   "How unpleasant. Tea, please.",
+   "不愉快ね。お茶をいただける？"
+  ],
+  [
+   "Gut verteidigt. Das merke ich mir.",
+   "Well defended. I shall remember that.",
+   "見事な守り。覚えておくわ。"
+  ],
+  [
+   "{land} ziert sich noch.",
+   "{land} is playing hard to get.",
+   "{land}はまだ焦らすつもりね。"
+  ],
+  [
+   "Auch ein Nein ist eine Auskunft.",
+   "Even a no is information.",
+   "断られるのも、一つの情報よ。"
+  ],
+  [
+   "Ich ziehe mich zurück. In aller Form.",
+   "I withdraw. With full ceremony.",
+   "失礼するわ。あくまで優雅にね。"
+  ]
+ ],
+ "lost": [
+  [
+   "{land} war ein Einzelstück, {name}.",
+   "{land} was one of a kind, {name}.",
+   "{land}は一点物だったのよ、{name}。"
+  ],
+  [
+   "Das hätte ich gern behalten.",
+   "I would have liked to keep that.",
+   "手元に置いておきたかったのに。"
+  ],
+  [
+   "{name}, das war nur eine Leihgabe.",
+   "{name}, consider that a loan.",
+   "{name}、それは貸し出しということにするわ。"
+  ],
+  [
+   "Du hast Geschmack, {name}. Leider meinen.",
+   "You have taste, {name}. Mine, unfortunately.",
+   "良い趣味ね、{name}。私と同じなのが残念。"
+  ],
+  [
+   "{land} fehlt. Wie unaufgeräumt.",
+   "{land} is missing. How untidy.",
+   "{land}が欠けるなんて、見栄えが悪いわ。"
+  ],
+  [
+   "Ich bin nicht verärgert. Ich bin präzise enttäuscht.",
+   "I'm not angry. I'm precisely disappointed.",
+   "怒ってはいないの。的確に失望しているだけ。"
+  ],
+  [
+   "Ein Verlust, den ich eingeplant hatte. Fast.",
+   "A loss I had planned for. Almost.",
+   "想定内の損失よ。ほとんどね。"
+  ],
+  [
+   "Bitte gut behandeln. Ich hole es wieder ab.",
+   "Please treat it well. I'll be collecting it.",
+   "大事に扱って。あとで引き取りに行くから。"
+  ],
+  [
+   "{land} gegen deine Ruhe, {name}. Schlechter Tausch.",
+   "{land} for your peace, {name}. A poor trade.",
+   "{land}と引き換えに平穏を失うのね、{name}。"
+  ],
+  [
+   "Wer in meine Vitrine greift, hinterlässt Spuren.",
+   "Reach into my cabinet and you leave fingerprints.",
+   "私の飾り棚に触れれば、指紋が残るものよ。"
+  ],
+  [
+   "Nun gut. Es passte ohnehin nicht zum Rest.",
+   "Very well. It never matched the rest anyway.",
+   "まあいいわ。他の品と合わなかったし。"
+  ],
+  [
+   "Das war unhöflich. Aber gut gespielt.",
+   "That was rude. But well played.",
+   "無作法ね。でも、良い手だったわ。"
+  ],
+  [
+   "{name}, wir sprechen uns noch. Unter vier Augen.",
+   "{name}, we shall speak later. In private.",
+   "{name}、後ほど二人でお話ししましょう。"
+  ],
+  [
+   "Eine Perle weniger. Die Kette hält.",
+   "One pearl fewer. The necklace holds.",
+   "真珠が一粒落ちただけ。首飾りは無事よ。"
+  ]
+ ],
+ "continent": [
+  [
+   "{land}, vollständig. Das Herzstück meiner Sammlung.",
+   "{land}, complete. The heart of my collection.",
+   "{land}が揃ったわ。コレクションの目玉ね。"
+  ],
+  [
+   "Ein Kontinent ist erst schön, wenn nichts fehlt.",
+   "A continent is only lovely when nothing is missing.",
+   "大陸は、欠けがないからこそ美しいの。"
+  ],
+  [
+   "{land} bitte nur ansehen.",
+   "{land}: please look, don't touch.",
+   "{land}は鑑賞のみでお願いね。"
+  ],
+  [
+   "Dafür habe ich all die anderen Kämpfe ausgelassen.",
+   "This is why I skipped all those other fights.",
+   "このために、他の戦いを見送ってきたのよ。"
+  ],
+  [
+   "{land} trägt jetzt meine Handschrift.",
+   "{land} now bears my signature.",
+   "{land}には、もう私の署名が入っているわ。"
+  ],
+  [
+   "Vollständigkeit. Es gibt kein schöneres Wort.",
+   "Completeness. There is no finer word.",
+   "「完全」。これほど美しい言葉はないわ。"
+  ]
+ ],
+ "cards": [
+  [
+   "Ein Satz Karten. Auch die sammle ich gern.",
+   "A set of cards. I enjoy collecting those too.",
+   "カードも一揃い。集めるのは得意なの。"
+  ],
+  [
+   "Gespart, gewartet, eingelöst.",
+   "Saved, waited, redeemed.",
+   "貯めて、待って、使う。それだけよ。"
+  ],
+  [
+   "Verstärkung. Pünktlich und gut gekleidet.",
+   "Reinforcements. Punctual and well dressed.",
+   "援軍ね。時間どおりで身なりも良いわ。"
+  ],
+  [
+   "Ich trenne mich ungern. Aber der Kurs stimmt.",
+   "I hate to part with them. But the rate is good.",
+   "手放すのは惜しいけれど、相場は悪くないわ。"
+  ],
+  [
+   "Diese drei habe ich für heute aufgehoben.",
+   "I was keeping these three for today.",
+   "この三枚は、今日のために取っておいたの。"
+  ],
+  [
+   "Papier gegen Truppen. Ein vernünftiges Geschäft.",
+   "Paper for troops. A sensible bargain.",
+   "紙切れが兵になるのだから、良い取引だわ。"
+  ]
+ ],
+ "out": [
+  [
+   "Die Sammlung ist geschlossen. Danke für den Besuch.",
+   "The collection is closed. Thank you for visiting.",
+   "本日は閉館よ。ご来場ありがとう。"
+  ],
+  [
+   "Ich gehe. Aber ich gehe aufrecht.",
+   "I'm leaving. But I'm leaving upright.",
+   "去るわ。背筋は伸ばしたままでね。"
+  ],
+  [
+   "Zu viele Kämpfe, die andere gewählt haben.",
+   "Too many fights that others chose.",
+   "他人に選ばれた戦いが多すぎたわね。"
+  ],
+  [
+   "Eine lehrreiche Niederlage. Ich behalte die Notizen.",
+   "An instructive defeat. I'll keep the notes.",
+   "学びの多い敗北だったわ。記録は取ってあるの。"
+  ]
+ ],
+ "kill": [
+  [
+   "{name}, es war mir ein Vergnügen.",
+   "{name}, it was a pleasure.",
+   "{name}、お相手できて光栄だったわ。"
+  ],
+  [
+   "Damit ist das Kapitel {name} elegant beendet.",
+   "And so the {name} chapter closes elegantly.",
+   "これで{name}の章は、優雅に幕を閉じるわ。"
+  ],
+  [
+   "Ein Stuhl wird frei. Bitte leise aufstehen.",
+   "A chair comes free. Please rise quietly.",
+   "席が一つ空いたわね。お静かにお立ちになって。"
+  ],
+  [
+   "Gut gespielt, {name}. Ich habe besser gewählt.",
+   "Well played, {name}. I chose better.",
+   "良い勝負だったわ、{name}。選択の差ね。"
+  ]
+ ],
+ "reply": [
+  [
+   "Ein interessanter Gedanke. Ich lege ihn ab.",
+   "An interesting thought. I'll file it.",
+   "興味深いわね。記録しておくわ。"
+  ],
+  [
+   "Charmant. Und jetzt zurück zum Brett.",
+   "Charming. Now, back to the board.",
+   "素敵ね。では、盤に戻りましょうか。"
+  ],
+  [
+   "Ich wähle auch meine Antworten. Diese heißt: vielleicht.",
+   "I choose my answers too. This one is: perhaps.",
+   "返事も選ぶ主義なの。今回は「たぶん」ね。"
+  ],
+  [
+   "Reden ist erlaubt. Ablenken lasse ich mich nicht.",
+   "Talking is allowed. Distracting me is not.",
+   "おしゃべりは歓迎よ。惑わされはしないけれど。"
+  ],
+  [
+   "Das merke ich mir. Ich merke mir alles.",
+   "I'll remember that. I remember everything.",
+   "覚えておくわ。私は何でも覚えているの。"
+  ],
+  [
+   "Höflich notiert.",
+   "Politely noted.",
+   "ご丁寧に。承ったわ。"
+  ]
+ ]
+}

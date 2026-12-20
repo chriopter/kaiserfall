@@ -1,0 +1,320 @@
+/* The game's HUD. The skin itself (palette, fonts, stone, paper, buttons, wells, key caps) is theme.css, shared with
+   every page of the site: nothing of it is repeated here; this file adds the game's layout and its own elements. */
+@import url("./theme.css?v=17");
+
+html, body { height: 100%; margin: 0; overflow: hidden; background: #0a1420; color: var(--text); font: 12px/1.35 var(--sans);
+             -webkit-user-select: none; user-select: none; }
+canvas#board { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+[hidden] { display: none !important; }
+
+/* === panels === */
+.stone {
+  border: var(--bw-bar-border) solid; border-color: var(--bw-lip);            /* the surface itself: theme.css */
+  box-shadow: var(--bw-shadow);
+}
+.well {
+  /* the dark inset: theme.css */
+}
+h1, h2 { font-family: var(--serif);  margin: 0; color: var(--gold); }
+h2 { font-size: 14px; letter-spacing: .08em; line-height: 1; margin-bottom: 4px; padding-bottom: 3px;
+     border-bottom: 1px solid var(--bw-head-rule); }
+
+/* === buttons === */
+button {
+  font: 700 13px/1 var(--serif); letter-spacing: .03em; color: var(--bw-btn-text); cursor: pointer;
+  padding: 7px 14px; border-radius: var(--bw-radius); white-space: nowrap;
+  background: var(--bw-btn-face);
+  border: var(--bw-border) solid; border-color: var(--bw-btn-edge);
+  box-shadow: var(--bw-btn-shadow);
+}
+button:hover { filter: brightness(1.2); }
+button:active { filter: brightness(.82); }
+button.primary { background: var(--bw-btn-gold); color: var(--bw-btn-gold-text); border-color: var(--bw-btn-gold-edge); }
+button.on { color: var(--bw-btn-on); border-color: var(--bw-btn-on-edge); box-shadow: var(--bw-btn-on-glow); }
+
+/* === top bar: title, counters === */
+#bar { position: fixed; top: 0; left: 0; right: 0; height: 40px; box-sizing: border-box; display: flex; align-items: center; gap: 14px;
+       padding: 0 10px; border-width: 0 0 var(--bw-bar-border); z-index: 3; }
+#bar h1 { font-size: 21px; letter-spacing: .2em; }
+#res { display: flex; gap: 8px; margin: 0 auto; }
+.res { display: flex; align-items: center; gap: 6px; padding: 2px 10px 2px 6px; min-width: 96px; background: var(--bw-well);
+       border: var(--bw-border) solid; border-color: var(--bw-lip-in); border-radius: var(--bw-radius); }
+.res svg { fill: var(--gold); flex: none; }
+.res b { font: 700 15px/1 var(--serif); color: var(--bw-num-color); }
+.res span { color: var(--dim); font-size: 11px; }
+#new { padding: 5px 12px; }
+/* regeln-link: the rules link in the top bar, in the look of a button (its overlay: regeln.js) */
+#regeln { font: 700 13px/1 var(--serif); letter-spacing: .03em; color: #f6e9c2; text-decoration: none;
+          padding: 5px 12px; border-radius: 2px; white-space: nowrap; background: linear-gradient(#857d70, #554f46 52%, #3d3932);
+          border: 2px solid; border-color: #c3b89f #2c2822 #1e1b16 #a0967f; box-shadow: 0 0 0 1px var(--ink), inset 0 1px 0 rgba(255, 255, 255, .2); }
+
+/* === bottom bar: minimap, rulers, orders, continents === */
+#hud { position: fixed; left: 0; right: 0; bottom: 0; height: 172px; box-sizing: border-box; border-width: var(--bw-bar-border) 0 0; z-index: 3;
+       display: grid; grid-template-columns: 240px 230px minmax(0, 1fr) 190px; gap: 10px; padding: 8px 10px; }
+#mini { position: relative; overflow: hidden; }
+#minimap { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: crosshair; touch-action: none; }
+#side, #contbox { min-width: 0; overflow: hidden; }
+.player { display: grid; grid-template-columns: 14px minmax(0, 1fr) auto auto 30px; gap: 0 7px; align-items: center; padding: 2px 5px;
+          border: 1px solid transparent; line-height: 1.5; }
+.player i, #continents i { width: 11px; height: 11px; display: inline-block; border: 1px solid #000;
+                           box-shadow: inset 1px 1px 0 rgba(255, 255, 255, .45), inset -1px -1px 0 rgba(0, 0, 0, .35); }
+.player b { font: 700 13px/1.3 var(--serif); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.player span { color: var(--dim); font-size: 11px; white-space: nowrap; }
+.player .plus { color: var(--bw-status-ok); text-align: right; }
+.player.cur { background: var(--bw-line); border-color: var(--gold); border-radius: var(--bw-radius); }
+.player.cur b { color: var(--bw-num-color); }
+.player.dead { opacity: .4; text-decoration: line-through; }
+#continents { font-size: 11px; color: var(--dim); line-height: 1.75; white-space: nowrap; }
+#continents i { margin-right: 6px; vertical-align: -1px; }
+#continents b { color: var(--text); }
+#continents em { font-style: normal; }
+
+#center { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+#phase { padding: 6px 10px; font: 14px/1.3 var(--serif); min-height: 18px; }
+#phase b { color: var(--bw-accent); }
+#phase .turn { color: var(--gold);  letter-spacing: .06em; margin-right: 8px; padding-right: 8px;
+               border-right: 1px solid var(--bw-head-rule); }
+#cmd { display: flex; gap: 8px; align-items: center; min-height: 31px; }
+#cmd .hint { color: var(--dim); font-size: 11px; margin-left: auto; text-align: right; }
+#fxq { font-size: 11px; padding: 6px 9px; }
+#cmd .hint + #fxq { margin-left: 0; }
+#log { flex: 1; min-height: 0; overflow: hidden; padding: 4px 10px; font-size: 11px; color: var(--dim);
+       display: flex; flex-direction: column; justify-content: flex-end; }
+#log div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#log div:last-child { color: var(--text); }
+
+/* === floating: dice, tooltip, the end === */
+#dice { position: fixed; right: 10px; top: 52px; padding: 8px 12px 10px; min-width: 150px; z-index: 2; }
+#dice .who { font: 700 13px/1.2 var(--serif); color: var(--gold); margin-bottom: 6px; }
+#dice .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 4px; }
+#dice .row > span:first-child { display: flex; gap: 4px; }
+.die rect { stroke: #000; stroke-width: 1.5; }
+.die.att rect { fill: #b3261e; } .die.att circle { fill: #fff; }
+.die.def rect { fill: #efe6cf; } .die.def circle { fill: #1a1510; }
+#dice .won { margin-top: 6px; text-align: center; font: 700 15px var(--serif);  letter-spacing: .12em; color: var(--bw-accent); }
+
+#tip { position: fixed; pointer-events: none; padding: 6px 10px; font-size: 12px; z-index: 5; border-width: 2px; white-space: nowrap; }
+#tip b { font: 700 14px var(--serif); color: var(--gold); }
+
+#over { position: fixed; inset: 0; display: grid; place-items: center; text-align: center; z-index: 10; background: rgba(4, 6, 10, .72); }
+#over > div { padding: 26px 48px 30px; }
+#over h2 { font-size: 46px; letter-spacing: .14em; border: 0; margin: 0 0 6px; }
+#over p { color: var(--text); font: 15px var(--serif); margin: 0 0 18px; }
+#over button { font-size: 15px; padding: 9px 20px; }
+
+@media (max-width: 1150px) {
+  #hud { grid-template-columns: 220px 232px minmax(0, 1fr); }
+  #contbox, #cmd .hint { display: none; }
+  #fxq, #cmd .hint + #fxq { margin-left: auto; }
+  .res { min-width: 0; }
+  .res span { display: none; }
+  #bar { gap: 6px; }
+  #bar > #viewmode, #bar > #minimise { font-size: 0; padding: 4px 6px; }
+  #bar h1 { font-size: 16px; }
+}
+@media (max-width: 860px) {
+  .res span { display: none; }
+  #hud { grid-template-columns: 170px 215px minmax(0, 1fr); }
+}
+/* the phone: the orders on top, the minimap and the rulers below */
+@media (max-width: 720px) {
+  #bar { height: 36px; gap: 6px; padding: 0 6px; }
+  #bar h1 { font-size: 15px; letter-spacing: .08em; }
+  #res { gap: 3px; }
+  .res { padding: 1px 5px 1px 3px; gap: 3px; }
+  .res b { font-size: 13px; }
+  .res svg { width: 14px; height: 14px; }
+  #new { padding: 4px 6px; font-size: 11px; }
+  #hud { height: auto; grid-template-columns: 112px minmax(0, 1fr); grid-template-areas: "center center" "mini side"; gap: 6px; padding: 6px; }
+  #center { grid-area: center; }
+  #mini { grid-area: mini; min-height: 84px; }
+  #side { grid-area: side; }
+  #side h2, #log { display: none; }
+  #phase { font-size: 13px; padding: 4px 8px; }
+  .player { line-height: 1.3; padding: 1px 4px; }
+  #dice { top: 46px; right: 6px; padding: 6px 8px; }
+  .die { width: 26px; height: 26px; }
+  button { padding: 8px 12px; }
+}
+
+/* === painted skin start (tools/build_assets.py) === */
+/* The look (surfaces, colours, faces) is theme.css; here: the game's own elements on its tokens, and the cursor. */
+html, body, canvas#board { cursor: url(./assets/cursor.png?v=12) 2 2, auto; }
+#side, #contbox { font-weight: 600; }
+#dice, #over > div {
+  background: var(--bw-paper); color: var(--bw-ink); border-color: var(--bw-lip); box-shadow: var(--bw-shadow); }
+/* everything that floats over the map takes the theme's corner */
+#dice, #tip, #over > div, #newgame .box, #settings-panel, #map-panel, #keys-panel, .toast { border-radius: var(--bw-radius-panel); }
+#dice .who, #over h2 { color: var(--bw-ink-head); }
+#over p { color: var(--bw-ink); }
+.res span, .player span, #continents, #log { color: var(--dim); }
+
+/* the tooltip: the territory's name, a row of symbols with numbers, and in words only what a click would do now */
+#tip { background: var(--bw-pop); color: var(--text); padding: 7px 11px 8px; border: 1px solid var(--bw-pop-edge); }
+#tip b { color: var(--gold); font: 700 14px var(--serif); }
+#tip .sym { display: flex; align-items: center; gap: 10px; margin-top: 3px; font: 700 13px var(--sans); }
+#tip .sym span { display: inline-flex; align-items: center; gap: 4px; }
+#tip .sym i { width: 11px; height: 11px; display: inline-block; border: 1px solid #000; box-shadow: inset 1px 1px 0 rgba(255, 255, 255, .45); }
+#tip .sym svg { width: 14px; height: 14px; fill: var(--gold); }
+#tip .act { margin-top: 5px; padding-top: 4px; border-top: 1px solid var(--bw-head-rule); font: 700 14px var(--serif); color: var(--bw-accent); }
+#tip .act.no { font-weight: 400; font-size: 12px; color: var(--dim); }
+#tip .bar { display: inline-block; width: 46px; height: 7px; margin-left: 8px; background: #e8dcb8; border: 1px solid #000; vertical-align: 1px; }
+#tip .bar i { display: block; height: 100%; background: #c0392b; }
+
+/* the head bar of a running game: the brand, "Neues Spiel", the counters, "minimieren". No site navigation, no map
+   picker (their blocks stay in the markup; the map is chosen when a game is started). */
+#bar { gap: 10px; }
+#bar > h1 { order: 0; }
+#bar > #new { order: 1; }
+#bar > #res { order: 3; margin: 0 auto; }
+#bar > #minimise { order: 8; padding: 4px 9px; }
+#bar > #viewmode { order: 6; padding: 4px 9px; }
+#bar > #minimise img, #bar > #viewmode img, #rail-toggle img { vertical-align: -3px; }
+#bar > h1::before { content: ""; display: inline-block; width: 24px; height: 24px; margin-right: 7px; vertical-align: -5px; background: var(--bw-emblem) center / contain no-repeat; }
+#bar > #map-picker, #bar > .map-picker, #bar > #site-menu { display: none !important; }
+#bar > #story-open { position: absolute; left: -9999px; }               /* opened from the map card in the rail */
+
+/* the helpers at the right end of the top bar (view.js builds the group and moves the helpers' own buttons into it):
+   the map card, Regeln, Ton, Einstellungen, Tasten. Icons; the label shows under the button on hover. */
+#bar > #rail { order: 7; display: flex; align-items: center; gap: 5px; }
+#rail > button, #rail > a { position: relative; width: 32px; height: 28px; padding: 0; margin: 0; display: grid; place-items: center; box-sizing: border-box;
+        font-size: 0; letter-spacing: 0; text-decoration: none; }
+#rail > a { background: var(--bw-btn-face); border: var(--bw-border) solid; border-color: var(--bw-btn-edge); border-radius: var(--bw-radius); box-shadow: var(--bw-btn-shadow); }
+#rail > *::before { content: ""; width: 18px; height: 18px; background: var(--ico) center / contain no-repeat; }
+#rail > #snd > * { display: none; }
+#rail > [aria-expanded="true"], #rail > .on { border-color: var(--bw-btn-on-edge); box-shadow: var(--bw-btn-on-glow); }
+#rail > *::after { content: attr(data-tip); position: absolute; right: 0; top: calc(100% + 7px); white-space: nowrap; pointer-events: none;
+        padding: 4px 9px; font: 700 12px/1.2 var(--serif); color: var(--text); background: var(--bw-pop); border: 1px solid var(--bw-pop-edge); border-radius: var(--bw-radius); opacity: 0; transition: opacity .1s; z-index: 9; }
+#rail > *:hover::after, #rail > *:focus-visible::after { opacity: 1; }
+#rail-toggle { display: none; order: 7; padding: 4px 8px; }
+
+/* the helpers' panels: settings, the map card, the keys, under the bar at the right */
+#settings-panel, #map-panel, #keys-panel { position: fixed; right: 10px; top: calc(var(--bar-h, 40px) + 8px); z-index: 7; padding: 10px 14px 12px; box-sizing: border-box;
+  width: min(340px, calc(100vw - 70px)); max-height: calc(100vh - var(--bar-h, 40px) - 24px); overflow: auto; }
+#settings-panel .set, #keys-panel .set { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 3px 0; }
+#settings-panel .set span { font: 600 13px var(--serif); color: var(--text); }
+#settings-panel .set button { min-width: 118px; padding: 5px 8px; font-size: 12px; }
+.gov { margin: 8px 0 0; padding-top: 6px; border-top: 1px solid var(--bw-head-rule); color: var(--dim); font-size: 11px; }
+#map-panel p { margin: 2px 0 8px; }
+#map-panel .reg { display: flex; justify-content: space-between; gap: 10px; padding: 1px 0; font-size: 12px; }
+#map-panel .reg i { width: 10px; height: 10px; display: inline-block; margin-right: 6px; border: 1px solid #000; }
+#keys-panel table { border-collapse: collapse; width: 100%; font-size: 12px; }
+#keys-panel th { text-align: left; padding: 7px 0 2px; color: var(--gold); font: 700 12px var(--serif);  letter-spacing: .08em; }
+#keys-panel td { padding: 2px 0; } #keys-panel td:last-child { text-align: right; }
+#keys-panel td button { min-width: 84px; padding: 4px 8px; font-size: 12px; }
+#keys-panel .set { margin-top: 10px; }
+
+/* the command bar: the mode buttons (gfx/ui.js); the old toggles and the key hint line are replaced by them */
+#modes { display: flex; flex-wrap: wrap; gap: 5px; }
+#modes[hidden] { display: none; }
+#modes button { padding: 5px 7px; font-size: 12px; }
+#modes kbd.cap + kbd.cap { display: none; }            /* one key on the button; the hold key stands in its explanation and under Tasten */
+#hud { height: auto; min-height: 172px; }
+#log { min-height: 48px; }
+#cmd { gap: 5px; row-gap: 5px; }
+#modes button.held { border-color: var(--bw-held-edge); box-shadow: inset 0 0 0 1px var(--bw-held-edge); color: var(--bw-held); }
+#cmd { flex-wrap: wrap; }
+
+/* the dice: the result at the top at once, the rolls below as a short feed, the newest on top */
+#dice { min-width: 190px; max-height: calc(100vh - var(--bar-h, 40px) - var(--hud-h, 172px) - 30px); overflow: hidden; }
+#dice .sum { display: flex; align-items: baseline; gap: 12px; font: 700 17px var(--serif); padding-bottom: 5px; border-bottom: 1px solid var(--bw-ink-rule); }
+#dice .sum .att { color: var(--bw-ink-bad); } #dice .sum .def { color: var(--bw-ink); }
+#dice .sum small { margin-left: auto; font: 11px var(--sans); color: var(--bw-ink-quiet); }
+#dice .sum .won { color: var(--bw-ink-head);  letter-spacing: .1em; }
+#dice .feed .row { margin-top: 4px; justify-content: flex-start; gap: 14px; transition: transform .09s ease-out, opacity .12s; }
+#dice .feed .row.in { transform: translateY(-8px) scale(1.06); opacity: 0; }
+#dice .feed .row.out { transform: translateY(10px); opacity: 0; }
+#dice .feed .row span { display: flex; gap: 3px; }
+#dice .feed .skip { margin-top: 4px; font: 11px var(--sans); color: var(--bw-ink-quiet); }
+.die { width: 26px; height: 26px; } .die.lost { opacity: .38; } .die.lost rect { stroke-dasharray: 3 2; }
+
+/* the notices ("Einblendungen"): a stack under the bar at the right; window.bollwerk.toast() puts one there */
+#toasts { position: fixed; right: 10px; top: calc(var(--bar-h, 40px) + 8px); z-index: 6; display: flex; flex-direction: column; gap: 6px; align-items: flex-end;
+          width: min(320px, calc(100vw - 70px)); pointer-events: none; }
+#dice:not([hidden]) ~ #toasts { top: calc(var(--bar-h, 40px) + 230px); }
+.toast { pointer-events: auto; display: flex; align-items: center; gap: 8px; max-width: 100%; box-sizing: border-box; padding: 6px 10px 6px 8px;
+         background: var(--bw-pop); color: var(--text); border: 1px solid var(--bw-pop-edge); border-left: 5px solid var(--c, var(--gold)); font: 600 13px/1.3 var(--serif);
+         box-shadow: 0 3px 10px rgba(0, 0, 0, .5); opacity: 0; transform: translateX(16px); transition: opacity .18s, transform .18s; }
+.toast.in { opacity: 1; transform: none; }
+.toast.go { cursor: pointer; }
+.toast .ti { flex: none; width: 18px; height: 18px; text-align: center; font: 700 15px/1 var(--serif); color: var(--c, var(--gold)); }
+.toast.old { display: none; }
+#toasts .more { pointer-events: none; font: 11px var(--sans); color: var(--dim); background: var(--bw-pop); padding: 2px 8px; border: 1px solid var(--bw-pop-edge); }
+
+/* the other modules' panels beside the rail */
+#cards, .cards-ui { left: 10px; }
+#story .story-panel.stone { background: var(--bw-stone-dark); }
+
+/* the new-game dialog (view.js builds it): paper, the map list, the choices as rows of buttons */
+#newgame { position: fixed; inset: 0; z-index: 12; display: grid; place-items: center; background: rgba(4, 6, 10, .72); }
+#newgame[hidden] { display: none; }
+#newgame .box { width: min(560px, calc(100vw - 20px)); max-height: calc(100vh - 20px); overflow: auto; box-sizing: border-box; padding: 16px 20px 18px; border: var(--bw-bar-border) solid;
+  background: var(--bw-paper); color: var(--bw-ink); border-color: var(--bw-lip); box-shadow: var(--bw-shadow); }
+#newgame h2 { color: var(--bw-ink-head); font-size: 22px; border-color: var(--bw-ink-rule); margin-bottom: 8px; }
+#newgame h3 { margin: 10px 0 4px; font: 700 13px var(--serif);  letter-spacing: .08em; color: var(--bw-ink-head); }
+#newgame .maps { display: grid; gap: 5px; }
+#newgame .maps label { display: grid; grid-template-columns: 18px 1fr; gap: 2px 6px; padding: 5px 8px; border: 1px solid var(--bw-ink-rule); border-radius: var(--bw-radius); cursor: pointer; background: var(--bw-ink-wash); }
+#newgame .maps label:has(input:checked) { border-color: var(--bw-ink-head); box-shadow: inset 0 0 0 1px var(--bw-ink-head); }
+#newgame .maps b { font: 700 14px var(--serif); } #newgame .maps small { grid-column: 2; font: 12px var(--sans); color: var(--bw-ink-quiet); }
+#newgame .opt { display: flex; flex-wrap: wrap; gap: 5px; }
+#newgame .opt button { padding: 6px 11px; }
+#newgame .why { margin: 4px 0 0; font: 12px var(--sans); color: var(--bw-ink-quiet); }
+#newgame .go { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+/* the log's tabs and the chat (gfx/ui.js): one input line, names in the players' colours, plain text only */
+#logtabs { display: flex; gap: 4px; margin-bottom: -4px; }
+#logtabs button { padding: 3px 9px; font-size: 11px; border-bottom-width: 0; }
+#logtabs .unread { display: inline-block; min-width: 14px; margin-left: 5px; padding: 0 3px; border-radius: 7px; background: #c0392b; color: #fff; font: 700 10px/14px var(--sans); text-align: center; }
+#chat { flex: 1; min-height: 0; display: flex; flex-direction: column; padding: 4px 8px; }
+#chat[hidden] { display: none; }
+#chat .lines { flex: 1; min-height: 0; overflow: auto; font-size: 12px; color: var(--text); }
+#chat .lines div { overflow-wrap: anywhere; } #chat .lines b { margin-right: 5px; }
+#chat input { margin-top: 3px; width: 100%; box-sizing: border-box; font: 12px var(--sans); color: var(--bw-input-ink); background: var(--bw-input-bg); border: 1px solid var(--bw-pop-edge); border-radius: var(--bw-radius); padding: 4px 6px; }
+#chat input::placeholder { color: var(--bw-input-hint); }
+/* the strike's flash: the screen whitens from its edges for a moment */
+#flash { position: fixed; inset: 0; z-index: 5; pointer-events: none; opacity: 0; background: radial-gradient(ellipse at center, rgba(255, 255, 255, .25) 0%, rgba(255, 255, 255, .95) 100%); }
+#flash.on { animation: flash 1.6s ease-out; }
+@keyframes flash { 0% { opacity: 0; } 6% { opacity: 1; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { #flash.on { animation: none; } }
+
+@media (max-width: 720px) {
+  /* the phone: the bar takes two rows (buttons above, counters below); the rail folds into one menu button */
+  #bar { flex-wrap: wrap; height: auto; min-height: 36px; padding: 3px 6px; row-gap: 3px; }
+  #bar > #res { order: 9; flex-basis: 100%; justify-content: center; margin: 0; }
+  #bar > h1 { margin-right: auto; }
+  #bar > #new, #bar > #minimise, #rail-toggle { padding: 4px 7px; font-size: 11px; }
+  #rail-toggle { display: inline-block; }
+  #bar > #rail { display: none; position: fixed; right: 0; top: var(--bar-h, 60px); z-index: 8; flex-direction: column; align-items: stretch; padding: 8px; background: var(--bw-stone); border: var(--bw-bar-border) solid; border-color: var(--bw-lip); }
+  #bar > #rail.open { display: flex; }
+  #rail > button, #rail > a { width: auto; height: 38px; padding: 0 12px 0 38px; font: 700 13px/34px var(--serif); color: var(--bw-btn-text); text-align: left; display: block; }
+  #rail > *::before { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); }
+  #bar > #viewmode, #bar > #minimise { font-size: 0; padding: 4px 6px; }
+  #rail > *::after { display: none; }
+  #rail > #snd > * { display: inline; }
+  #settings-panel, #map-panel, #keys-panel { left: 6px; right: 6px; width: auto; }
+  #modes button { min-height: 40px; padding: 6px 12px; }
+  kbd.cap { display: none; }
+  #cards, .cards-ui { left: 6px; }
+  #toasts { right: 6px; width: min(280px, calc(100vw - 12px)); }
+}
+/* === painted skin end === */
+
+/* === typography (theme.css: --display for headings and numbers, --sans for everything else; no shadows on text) === */
+h1, h2, #bar h1, .res b, #over h2, #newgame h2, #newgame h3, #dice .who, #dice .sum, #tip b, #phase .turn, #keys-panel th { font-family: var(--display); font-weight: 700; }
+#bar h1 { font-size: 19px; letter-spacing: var(--bw-track); text-transform: var(--bw-caps); }
+h2 { font-size: 12px; letter-spacing: .1em; }
+html, body { font: 14px/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+button { font: 600 14px/1 var(--sans); letter-spacing: .01em; }
+.player b { font: 700 14px/1.3 var(--sans); }
+/* text never stands on the bare stone of the bars: the lists get the same dark inset as the log */
+#side, #contbox { background: var(--bw-well); padding: 5px 8px; box-sizing: border-box; }
+#bar, #hud { background: linear-gradient(110deg, #0d1824, #182836 60%, #101a26); border-color: #435568; }
+#bar { box-shadow: 0 3px 14px #06111f44; }
+#hud { box-shadow: 0 -4px 20px #06111f55; }
+#hud .well, #side, #contbox { border: 1px solid #344655; border-radius: 8px; background: #0c1621; }
+#hud #phase { border-left: 3px solid var(--bw-accent); font: 14px/1.4 var(--sans); background: #1d3142; }
+#phase .turn { font: 600 12px var(--sans); color: var(--dim); }
+#hud .player.cur { background: #24394b; border-color: transparent; box-shadow: inset 2px 0 var(--bw-accent); }
+#hud #log { font-size: 12px; color: #a4b3c2; }
+#hud #log div:not(:last-child) { opacity: .8; }
+#rail > button:not(:hover):not(.on), #rail > a:not(:hover) { background: transparent; border-color: transparent; }
+@media (max-width: 720px) { #hud #phase { font-size: 13px; } }

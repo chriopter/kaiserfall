@@ -1,0 +1,641 @@
+{
+ "generator": "tools/build_map.py",
+ "maps": [
+  {
+   "id": "weltkrieg",
+   "title": "Der Erste Weltkrieg",
+   "war": "Erster Weltkrieg",
+   "dates": "1914 – 1918",
+   "grid": [
+    62,
+    58
+   ],
+   "landCells": 2147,
+   "inertCells": 360,
+   "regions": 54,
+   "groups": 9,
+   "borders": 121,
+   "landBorders": 98,
+   "seaBorders": 23,
+   "sides": 7,
+   "built": "2026-12-15T19:03:43Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Spanien und Portugal is large: 120 cells (median 29)"
+   ],
+   "notes": [
+    "region Niederlande: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Bosnien: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Zypern: topped up from 2 to 7 cells",
+    "border Schweden–Finnland: listed as a land border but the cells do not touch: kept, shown as a crossing",
+    "battle Skagerrak 1916: lies in the water, far from every region"
+   ]
+  },
+  {
+   "id": "mittelmeer",
+   "title": "Hannibals Krieg",
+   "war": "Zweiter Punischer Krieg",
+   "dates": "218 v. Chr. – 201 v. Chr.",
+   "grid": [
+    88,
+    57
+   ],
+   "landCells": 1927,
+   "inertCells": 873,
+   "regions": 36,
+   "groups": 6,
+   "borders": 65,
+   "landBorders": 49,
+   "seaBorders": 16,
+   "sides": 7,
+   "built": "2026-12-15T19:03:41Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Lusitanien is large: 154 cells (median 35)",
+    "region Reich der Masaesylier is large: 173 cells (median 35)",
+    "region Balearen lies in 3 pieces"
+   ],
+   "notes": [
+    "region Tarent und Lukanien: its point is land the grid missed: one cell forced",
+    "the window was cut down to the regions' reach: west, south, east, north = (-10.5, 31.5, 25.5, 47.0)",
+    "blocked border Keltiberien–Land der Volker: the regions do not touch anyway"
+   ]
+  },
+  {
+   "id": "mesopotamien",
+   "title": "Der Untergang Assyriens",
+   "war": "Krieg um das Assyrische Reich (medisch-babylonische Eroberung Assyriens)",
+   "dates": "626 v. Chr. – 609 v. Chr.",
+   "grid": [
+    56,
+    39
+   ],
+   "landCells": 1716,
+   "inertCells": 101,
+   "regions": 34,
+   "groups": 7,
+   "borders": 63,
+   "landBorders": 62,
+   "seaBorders": 1,
+   "sides": 7,
+   "built": "2026-12-15T19:03:40Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Nordsyrien is large: 143 cells (median 34)",
+    "region Arabien is large: 195 cells (median 34)",
+    "region Memphis has one border only"
+   ],
+   "notes": [
+    "region Phönizien: topped up from 3 to 7 cells",
+    "blocked border Suhu und Hindanu–Karkemisch: the regions do not touch anyway",
+    "blocked border Arabien–Memphis: the regions do not touch anyway"
+   ]
+  },
+  {
+   "id": "nordamerika",
+   "title": "Der Krieg um den Kontinent",
+   "war": "Siebenjähriger Krieg in Nordamerika",
+   "dates": "1754 – 1763",
+   "grid": [
+    70,
+    70
+   ],
+   "landCells": 1749,
+   "inertCells": 91,
+   "regions": 35,
+   "groups": 7,
+   "borders": 66,
+   "landBorders": 57,
+   "seaBorders": 9,
+   "sides": 7,
+   "built": "2026-12-15T19:03:42Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Michilimackinac is large: 183 cells (median 42)",
+    "region Neufundland has one border only"
+   ],
+   "notes": [
+    "region Niagara: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Havanna: its point is land the grid missed: one cell forced"
+   ]
+  },
+  {
+   "id": "bauernkrieg",
+   "title": "Der Bauernkrieg",
+   "war": "Deutscher Bauernkrieg",
+   "dates": "1524 – 1526",
+   "grid": [
+    40,
+    49
+   ],
+   "landCells": 1867,
+   "inertCells": 92,
+   "regions": 40,
+   "groups": 9,
+   "borders": 96,
+   "landBorders": 96,
+   "seaBorders": 0,
+   "sides": 7,
+   "built": "2026-12-16T07:32:22Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Erzstift Salzburg und obersteirisches Ennstal is large: 156 cells (median 32)"
+   ],
+   "notes": []
+  },
+  {
+   "id": "imjin",
+   "title": "Der Imjin-Krieg",
+   "war": "Imjin-Krieg (Ostasiatischer Krieg 1592–1598)",
+   "dates": "1592 – 1598",
+   "grid": [
+    86,
+    65
+   ],
+   "landCells": 2031,
+   "inertCells": 610,
+   "regions": 46,
+   "groups": 8,
+   "borders": 88,
+   "landBorders": 73,
+   "seaBorders": 15,
+   "sides": 5,
+   "built": "2026-12-16T13:18:49Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region West-Shandong (Jinan) is large: 120 cells (median 29)",
+    "region Nanjing (Süd-Zhili) is large: 129 cells (median 29)"
+   ],
+   "notes": [
+    "region Satsuma und Higo: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Settsu und Kii (Osaka): its point's cell is taken or water, seeded 1.0 cells away",
+    "region Jeju (Tamna): topped up from 2 to 7 cells",
+    "region Tsushima und Iki: topped up from 1 to 7 cells"
+   ]
+  },
+  {
+   "id": "kosovo",
+   "title": "Der Kosovokrieg",
+   "war": "Kosovokrieg",
+   "dates": "1998 – 1999",
+   "grid": [
+    56,
+    54
+   ],
+   "landCells": 1995,
+   "inertCells": 191,
+   "regions": 41,
+   "groups": 9,
+   "borders": 97,
+   "landBorders": 90,
+   "seaBorders": 7,
+   "sides": 5,
+   "built": "2026-12-16T07:32:22Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Ostserbien (Bor und Zaječar) is large: 190 cells (median 34)"
+   ],
+   "notes": [
+    "region Prizren und Đakovica: topped up from 5 to 7 cells",
+    "blocked border Nordmontenegro (Berane und Rožaje)–Tropoja und Kukës: the regions do not touch anyway"
+   ]
+  },
+  {
+   "id": "mongolen",
+   "title": "Die Eroberungen der Mongolen",
+   "war": "Mongolische Eroberungen in Eurasien",
+   "dates": "1206 – 1260",
+   "grid": [
+    77,
+    46
+   ],
+   "landCells": 2060,
+   "inertCells": 1111,
+   "regions": 49,
+   "groups": 8,
+   "borders": 112,
+   "landBorders": 106,
+   "seaBorders": 6,
+   "sides": 7,
+   "built": "2026-12-16T13:47:52Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": []
+  },
+  {
+   "id": "napoleon",
+   "title": "Die Napoleonischen Kriege",
+   "war": "Napoleonische Kriege",
+   "dates": "1805 – 1815",
+   "grid": [
+    60,
+    55
+   ],
+   "landCells": 1871,
+   "inertCells": 274,
+   "regions": 49,
+   "groups": 9,
+   "borders": 114,
+   "landBorders": 91,
+   "seaBorders": 23,
+   "sides": 7,
+   "built": "2026-12-16T10:28:46Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Moskau und Smolensk is large: 143 cells (median 30)",
+    "region Neurussland und Krim is large: 145 cells (median 30)"
+   ],
+   "notes": [
+    "region Malta: its point is land the grid missed: one cell forced",
+    "region Malta: topped up from 1 to 7 cells"
+   ]
+  },
+  {
+   "id": "peloponnes",
+   "title": "Der Peloponnesische Krieg",
+   "war": "Peloponnesischer Krieg",
+   "dates": "431 v. Chr. – 404 v. Chr.",
+   "grid": [
+    101,
+    62
+   ],
+   "landCells": 1964,
+   "inertCells": 481,
+   "regions": 44,
+   "groups": 7,
+   "borders": 93,
+   "landBorders": 61,
+   "seaBorders": 32,
+   "sides": 7,
+   "built": "2026-12-16T13:38:25Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Großphrygien is large: 138 cells (median 31)",
+    "region Naxos und Kykladen lies in 5 pieces",
+    "region Rhodos und Kos lies in 3 pieces"
+   ],
+   "notes": [
+    "region Euböa: its point is land the grid missed: one cell forced",
+    "region Chios: its point is land the grid missed: one cell forced",
+    "region Melos und Thera: its point is land the grid missed: one cell forced",
+    "region Kreta: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Troas und Hellespont: its point is land the grid missed: one cell forced",
+    "region Taras und Großgriechenland: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Lemnos und Imbros: topped up from 4 to 7 cells",
+    "region Chios: topped up from 4 to 7 cells",
+    "region Melos und Thera: topped up from 3 to 7 cells",
+    "the window was cut down to the regions' reach: west, south, east, north = (11.9, 34.61, 31.0, 42.5)"
+   ]
+  },
+  {
+   "id": "polo",
+   "title": "Die Reise des Marco Polo",
+   "war": "Handels- und Gesandtschaftsreise an den Hof Kublai Khans und Rückfahrt über See",
+   "dates": "1271 – 1295",
+   "grid": [
+    89,
+    50
+   ],
+   "landCells": 1831,
+   "inertCells": 1294,
+   "regions": 40,
+   "groups": 8,
+   "borders": 74,
+   "landBorders": 62,
+   "seaBorders": 12,
+   "sides": 0,
+   "built": "2026-12-16T07:32:24Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Seilan is small: 7 cells (median 45)",
+    "region Kollam is small: 7 cells (median 45)"
+   ],
+   "notes": [
+    "region Ligor: its point is land the grid missed: one cell forced",
+    "region Samudra: its point is land the grid missed: one cell forced",
+    "region Konstantinopel: its point is land the grid missed: one cell forced",
+    "region Badachschan: topped up from 6 to 7 cells",
+    "region Seilan: topped up from 4 to 7 cells",
+    "border Bagdad–Qalhat: listed as a land border but the cells do not touch: kept, shown as a crossing"
+   ]
+  },
+  {
+   "id": "sezession",
+   "title": "Der Sezessionskrieg",
+   "war": "Amerikanischer Bürgerkrieg (Sezessionskrieg)",
+   "dates": "1861 – 1865",
+   "grid": [
+    62,
+    51
+   ],
+   "landCells": 1957,
+   "inertCells": 187,
+   "regions": 48,
+   "groups": 8,
+   "borders": 117,
+   "landBorders": 108,
+   "seaBorders": 9,
+   "sides": 6,
+   "built": "2026-12-16T13:01:55Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": [
+    "region Bahamas: its point is land the grid missed: one cell forced",
+    "region Bahamas: topped up from 1 to 7 cells",
+    "blocked border Kanawha und Nordwest-Virginia–Ost-Virginia und Richmond: the regions do not touch anyway"
+   ]
+  },
+  {
+   "id": "xuanzang",
+   "title": "Xuanzangs Pilgerfahrt",
+   "war": "Pilgerreise nach Indien und zurück",
+   "dates": "629 – 645",
+   "grid": [
+    71,
+    72
+   ],
+   "landCells": 1880,
+   "inertCells": 1995,
+   "regions": 41,
+   "groups": 8,
+   "borders": 70,
+   "landBorders": 68,
+   "seaBorders": 2,
+   "sides": 0,
+   "built": "2026-12-16T12:37:39Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": [
+    "the window was cut down to the regions' reach: west, south, east, north = (62.07, 7.5, 112.5, 46.89)"
+   ]
+  },
+  {
+   "id": "zhenghe",
+   "title": "Die Fahrten des Zheng He",
+   "war": "Sieben Seefahrten der Ming-Schatzflotten",
+   "dates": "1405 – 1433",
+   "grid": [
+    112,
+    67
+   ],
+   "landCells": 1759,
+   "inertCells": 1705,
+   "regions": 41,
+   "groups": 8,
+   "borders": 65,
+   "landBorders": 29,
+   "seaBorders": 36,
+   "sides": 0,
+   "built": "2026-12-16T07:32:25Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": [
+    "region Brunei: its point is land the grid missed: one cell forced",
+    "region Malakka: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Andamanen und Nikobaren: its point is land the grid missed: one cell forced",
+    "region Andamanen und Nikobaren: its point lies in open water, no land near: an island was made for it (check the spec)",
+    "region Nagapattinam: its point is land the grid missed: one cell forced",
+    "region Galle: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Malé: its point is land the grid missed: one cell forced",
+    "region Calicut: its point is land the grid missed: one cell forced",
+    "region Dhofar: its point is land the grid missed: one cell forced",
+    "region Aden: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Ras Hafun: its point is land the grid missed: one cell forced",
+    "region Sokotra: its point is land the grid missed: one cell forced",
+    "region Malindi: its point is land the grid missed: one cell forced",
+    "region Andamanen und Nikobaren: topped up from 3 to 7 cells",
+    "region Malé: topped up from 1 to 7 cells",
+    "region Sokotra: topped up from 1 to 7 cells",
+    "border Palembang–Samudera: listed as a land border but the cells do not touch: kept, shown as a crossing",
+    "border Honavar–Cambay: listed as a land border but the cells do not touch: kept, shown as a crossing"
+   ]
+  },
+  {
+   "id": "odyssee",
+   "title": "Die Odyssee",
+   "war": "Heimfahrt des Odysseus von Troja nach Ithaka (Sage)",
+   "dates": "Griechische Sage (Epos um 700 v. Chr.)",
+   "grid": [
+    91,
+    80
+   ],
+   "landCells": 1744,
+   "inertCells": 191,
+   "regions": 33,
+   "groups": 7,
+   "borders": 57,
+   "landBorders": 25,
+   "seaBorders": 32,
+   "sides": 0,
+   "built": "2026-12-16T07:32:23Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Ismaros is large: 197 cells (median 29)",
+    "region Meninx is large: 140 cells (median 29)",
+    "region Metapontion is large: 140 cells (median 29)",
+    "region Dodona is large: 138 cells (median 29)",
+    "region Iolkos is large: 140 cells (median 29)"
+   ],
+   "notes": [
+    "region Delos: its point lies in open water, no land near: an island was made for it (check the spec)",
+    "region Kap Malea: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Lipara: its point lies in open water, no land near: an island was made for it (check the spec)",
+    "region Circeii: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Averner See: its point is land the grid missed: one cell forced",
+    "region Temesa: its point is land the grid missed: one cell forced",
+    "region Gaudos (wohl Gozo): its point is land the grid missed: one cell forced",
+    "region Metapontion: its point is land the grid missed: one cell forced",
+    "region Ithaka: its point is land the grid missed: one cell forced",
+    "region Lemnos: topped up from 3 to 7 cells",
+    "region Chios: topped up from 3 to 7 cells",
+    "region Delos: topped up from 1 to 7 cells",
+    "region Lipara: topped up from 1 to 7 cells",
+    "region Gaudos (wohl Gozo): topped up from 3 to 7 cells",
+    "region Ithaka: topped up from 6 to 7 cells"
+   ]
+  },
+  {
+   "id": "welt",
+   "title": "Schlacht um die Kontinente",
+   "war": "Ein erfundener Krieg um die ganze Erde",
+   "dates": "",
+   "grid": [
+    110,
+    48
+   ],
+   "landCells": 1713,
+   "inertCells": 0,
+   "regions": 42,
+   "groups": 6,
+   "borders": 83,
+   "landBorders": 62,
+   "seaBorders": 21,
+   "sides": 0,
+   "built": "2026-12-15T19:03:39Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": []
+  },
+  {
+   "id": "burg",
+   "title": "Der Sturm auf Grauwacht",
+   "war": "Eine erfundene Belagerung",
+   "dates": "",
+   "grid": [
+    60,
+    54
+   ],
+   "landCells": 1490,
+   "inertCells": 1204,
+   "regions": 37,
+   "groups": 6,
+   "borders": 54,
+   "landBorders": 53,
+   "seaBorders": 1,
+   "sides": 0,
+   "built": "2026-12-16T09:15:45Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Bergfried has 9 borders"
+   ],
+   "notes": []
+  },
+  {
+   "id": "drachenwinter",
+   "title": "Drachenwinter",
+   "war": "Ein erfundener Krieg um ein Reich ohne König",
+   "dates": "",
+   "grid": [
+    68,
+    53
+   ],
+   "landCells": 1874,
+   "inertCells": 0,
+   "regions": 37,
+   "groups": 7,
+   "borders": 76,
+   "landBorders": 68,
+   "seaBorders": 8,
+   "sides": 0,
+   "built": "2026-12-16T09:16:05Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": [
+    "blocked border Weiße Öde–Adlerhorst: the regions do not touch anyway",
+    "blocked border Gletschertor–Silberstollen: the regions do not touch anyway"
+   ]
+  },
+  {
+   "id": "piraten",
+   "title": "Die Kaperinseln",
+   "war": "Ein erfundener Seekrieg um die letzten freien Häfen",
+   "dates": "",
+   "grid": [
+    73,
+    57
+   ],
+   "landCells": 1225,
+   "inertCells": 0,
+   "regions": 28,
+   "groups": 6,
+   "borders": 45,
+   "landBorders": 23,
+   "seaBorders": 22,
+   "sides": 0,
+   "built": "2026-12-16T09:16:18Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": []
+  },
+  {
+   "id": "unterwelt",
+   "title": "Das Reich unter dem Berg",
+   "war": "Ein erfundener Krieg in der Tiefe",
+   "dates": "",
+   "grid": [
+    67,
+    56
+   ],
+   "landCells": 1430,
+   "inertCells": 848,
+   "regions": 30,
+   "groups": 6,
+   "borders": 50,
+   "landBorders": 50,
+   "seaBorders": 0,
+   "sides": 0,
+   "built": "2026-12-16T09:15:20Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": []
+  },
+  {
+   "id": "weltraum",
+   "title": "Krieg der Trabanten",
+   "war": "Ein erfundener Krieg zwischen den Sternen",
+   "dates": "",
+   "grid": [
+    73,
+    57
+   ],
+   "landCells": 1212,
+   "inertCells": 0,
+   "regions": 29,
+   "groups": 6,
+   "borders": 45,
+   "landBorders": 24,
+   "seaBorders": 21,
+   "sides": 0,
+   "built": "2026-12-16T09:16:31Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": []
+  },
+  {
+   "id": "zufall",
+   "title": "Zufallswelt",
+   "war": "Eine erfundene Welt, jedes Mal eine andere",
+   "dates": "",
+   "grid": [
+    84,
+    50
+   ],
+   "landCells": 1551,
+   "inertCells": 0,
+   "regions": 40,
+   "groups": 7,
+   "borders": 75,
+   "landBorders": 67,
+   "seaBorders": 8,
+   "sides": 0,
+   "built": "2026-12-16T16:20:22Z",
+   "checksPassed": false,
+   "errors": [
+    "a name that may not be"
+   ],
+   "warnings": [],
+   "notes": []
+  }
+ ]
+}

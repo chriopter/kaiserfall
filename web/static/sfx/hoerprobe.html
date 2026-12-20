@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaiserfall · Hörprobe</title>
+<style>
+  :root { --gold: #e3c067; --text: #efe4c4; --dim: #b3a685; }
+  body { margin: 0 auto; max-width: 980px; padding: 16px 18px 48px; background: #1b1915; color: var(--text); font: 14px/1.5 Tahoma, Verdana, "DejaVu Sans", sans-serif; }
+  h1, h2 { font-family: "Palatino Linotype", Palatino, "URW Palladio L", Georgia, serif; font-variant: small-caps; color: var(--gold); margin: 0; }
+  h1 { font-size: 26px; letter-spacing: .1em; } h2 { font-size: 18px; margin: 26px 0 8px; border-bottom: 1px solid rgba(227, 192, 103, .35); padding-bottom: 3px; }
+  p { margin: 6px 0 10px; color: var(--dim); } a { color: var(--gold); }
+  button { font: 700 14px/1 Georgia, serif; color: #f6e9c2; cursor: pointer; padding: 9px 14px; border-radius: 2px; background: linear-gradient(#857d70, #554f46 52%, #3d3932);
+    border: 2px solid; border-color: #c3b89f #2c2822 #1e1b16 #a0967f; }
+  button:hover { filter: brightness(1.2); } button:active { background: #3d3932; }
+  button.primary { background: linear-gradient(#f0d277, #c1932a 52%, #8f6713); color: #2a1a02; border-color: #fdeeb8 #6d4c0c #553a07 #ead285; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0; }
+  .takes { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 8px; margin: 6px 0 4px; }
+  .take { background: rgba(9, 11, 13, .55); border: 1px solid #5a4d2e; padding: 8px; }
+  .take.chosen { border-color: var(--gold); box-shadow: 0 0 8px rgba(240, 190, 60, .45); }
+  .take b { color: var(--gold); } .take span { display: block; color: var(--dim); font-size: 12.5px; margin: 2px 0 6px; min-height: 2.6em; }
+  .take label { display: inline-flex; gap: 5px; align-items: center; margin-left: 10px; cursor: pointer; }
+  #state { color: var(--gold); }
+  #top { position: sticky; top: 0; background: #1b1915; padding: 8px 0 10px; border-bottom: 2px solid #6b4f14; z-index: 2; }
+</style>
+</head>
+<body>
+<div id="top">
+  <h1>Kaiserfall · Hörprobe</h1>
+  <div class="row"><span id="state">Der Ton startet mit dem ersten Klick auf einen Knopf.</span></div>
+  <div class="row" id="demos"></div>
+</div>
+<p>Hier lässt sich jeder Klang des Spiels einzeln anhören. Alles wird im Browser berechnet; es gibt keine Tondateien, und
+jeder Druck klingt ein wenig anders. Für die drei häufigsten Klänge gibt es je drei Varianten: <b>„nehmen“</b> wählt eine aus, das Spiel benutzt sie sofort
+(die Wahl wird in diesem Browser gemerkt). Ohne eigene Wahl gilt die mit „Standard“ bezeichnete. Bitte sag, was gefällt und was stört: zu laut, zu dumpf, zu spitz, zu lang, zu künstlich.</p>
+
+<h2>Angriff, Treffer, Eroberung</h2>
+<p>Drei Klicks auf dasselbe Land: ein Treffer, eigene Verluste, die Eroberung. Neu oder wie bisher.</p>
+<div class="takes" id="t-blow"></div>
+<div class="row" id="g-blow"></div>
+
+<h2>Würfel</h2>
+<p>Der häufigste Klang: bei jedem Wurf. Drei Varianten.</p>
+<div class="takes" id="t-dice"></div>
+<div class="row" id="g-dice"></div>
+
+<h2>Angriff</h2>
+<p>Die Salve ist der Grundklang jedes Gefechts. Drei Varianten, darunter die übrigen Klänge der Schlacht.</p>
+<div class="takes" id="t-volley"></div>
+<div class="row" id="g-attack"></div>
+
+<h2>Ältere Kriege, Schiffe, Luft</h2>
+<p>Sie klingen, sobald das Gefecht im Bild sagt, womit gekämpft wird.</p>
+<div class="row" id="g-old"></div>
+
+<h2>Eroberung</h2>
+<div class="row" id="g-conquest"></div>
+
+<h2>Verstärkung</h2>
+<p>Truppen setzen: bei jedem Klick in der Verstärkungsphase. Drei Varianten.</p>
+<div class="takes" id="t-place"></div>
+<div class="row" id="g-place"></div>
+
+<h2>Karten</h2>
+<div class="row" id="g-cards"></div>
+
+<h2>Zug und Spielende</h2>
+<div class="row" id="g-turn"></div>
+
+<h2>Oberfläche</h2>
+<div class="row" id="g-ui"></div>
+
+<h2>Große Armeen</h2>
+<div class="row" id="g-big"></div>
+
+<h2>Musik</h2>
+<p>Jede Karte hat ihr eigenes Stück von etwa einer halben Stunde in sechs Sätzen. Ein zweiter Druck hält es an; darunter springen die Knöpfe an den Anfang eines Satzes.</p>
+<div class="row" id="g-music"></div>
+<div class="row" id="g-parts"></div>
+
+<h2>Umgebung</h2>
+<p>Die Umgebung (See, Wind, nachts Grillen) läuft im Spiel leise mit. Die Musik ist im Spiel ab Werk an, leise; der Schalter und der Regler sind im Ton-Feld des Spiels.</p>
+<div class="row" id="g-amb"></div>
+
+<p style="margin-top:28px"><a href="../spiel.html">zum Spiel</a> · <a href="./test.html?v=28">Messseite (Pegel, Regler, alt gegen neu)</a></p>
+<script type="module" src="./hoerprobe.js?v=28"></script>
+</body>
+</html>

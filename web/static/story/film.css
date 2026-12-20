@@ -1,0 +1,211 @@
+/* The film (film.js): a dark screen over the page, the map or a picture, the text rolling below. Its controls step back
+   while it plays; what must stay in sight (skip, whose turn it is) stays.
+   === screen === text === controls === credits === phone === */
+
+/* === screen === a box over the page it was opened on; everything inside measures itself by the box (cqw, cqh) */
+.cinema { position: fixed; inset: 0; width: min(1180px, 94vw, 150vh); height: min(664px, 53vw, 84vh); max-width: none; max-height: none; margin: auto; padding: 0; border: 0; border-radius: 8px; overflow: hidden; outline: none; container-type: size;
+  background: #050b10; color: #f7edd6; font: 400 17.5px/1.45 var(--sans, "Barlow", Arial, sans-serif); cursor: default; user-select: none; -webkit-user-select: none; touch-action: manipulation; box-sizing: border-box; --fs: clamp(20px, 1.9vw, 27px); --lh: calc(var(--fs) * 1.4); --lines: 2; box-shadow: 0 0 0 1px #b09560, 0 0 0 6px #0a131bd9, 0 0 0 7px #b0956055, 0 30px 90px #000d; }
+.cinema *, .cinema *::before { box-sizing: border-box; }
+.cinema::backdrop { background: #03080cb8; }
+.cinema[open] { animation: cinema-in .7s ease both; }
+@keyframes cinema-in { from { opacity: 0; } }
+.cinema-screen, .cinema-pics, .cinema-shade, .cinema-grain, .cinema-world { position: absolute; inset: 0; overflow: hidden; }
+.cinema-world { transition: opacity .3s; }
+.cinema-ground { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cinema-veil { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cinema-signs { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cinema[data-phase=title] .cinema-signs { opacity: 0; }
+.cinema-signs { transition: opacity 1.2s; }
+.cinema-pics { pointer-events: none; }
+.cinema-pics img { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; will-change: transform, opacity; filter: sepia(.16) saturate(.92) contrast(1.04); }
+.cinema-shade { pointer-events: none; background: radial-gradient(ellipse 90% 90% at 50% 46%, #0000 60%, #03080c70 100%), linear-gradient(#03080ca8, #03080c00 22%, #03080c00 58%, #03080c8c 80%, #03080c9e); }
+.cinema-grain { pointer-events: none; inset: -60px; opacity: .085; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1.400 0 0 0 -.35'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"); animation: cinema-grain .9s steps(5) infinite; }
+@keyframes cinema-grain { 25% { transform: translate(-31px, 17px); } 50% { transform: translate(23px, -39px); } 75% { transform: translate(-14px, -22px); } to { transform: translate(37px, 29px); } }
+
+/* the beginning: the map as it looks in the game, its name at the foot; then it gives way to the film */
+.cinema-still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; pointer-events: none; transition: opacity 1.4s; } .cinema:is([data-phase=load], [data-phase=title]) .cinema-still { opacity: 1; transition: none; }
+.cinema-card { position: absolute; inset: 0; display: grid; place-content: end start; padding: 0 clamp(14px, 3.4cqw, 64px) clamp(52px, 8cqw, 96px); pointer-events: none; opacity: 0; background: linear-gradient(#050b1000 55%, #050b10d9); transition: opacity 1.2s; }
+.cinema[data-phase=load] .cinema-card { opacity: 1; transition: none; } .cinema.small[data-phase=scene] .cinema-card { transition-duration: .4s; }
+.cinema[data-phase=title] .cinema-card { opacity: 1; }
+.cinema-card h2 { margin: 0; font: 400 clamp(30px, 4.6cqw, 72px)/1.06 var(--display, "Marcellus", Georgia, serif); letter-spacing: .015em; text-transform: none; color: #fdf0d2; text-shadow: 0 2px 28px #000c; text-wrap: balance; animation: cinema-title 3s cubic-bezier(.2, .7, .2, 1) both; }
+.cinema-card p { margin: .35em 0 0; font-size: clamp(17.5px, 1.5cqw, 23px); color: #e8cf9b; animation: cinema-title 3s .35s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes cinema-title { from { opacity: 0; letter-spacing: .09em; } }
+
+/* === text === */
+.cinema-head { position: absolute; left: clamp(20px, 3.4cqw, 64px); top: clamp(20px, 3.4cqw, 52px); right: 220px; display: grid; gap: 2px; pointer-events: none; text-shadow: 0 1px 12px #000, 0 0 3px #000a; opacity: 0; transition: opacity 1.2s; }
+.cinema[data-phase=scene] .cinema-head { opacity: 1; }
+@container (min-width: 721px) { .cinema:has(.cinema-turn:not([hidden])) .cinema-head { right: calc(50% + 100px); } }
+.cinema-head b { font: 400 clamp(23px, 2.5cqw, 42px)/1.12 var(--display, "Marcellus", Georgia, serif); color: #fdf0d2; text-wrap: balance; }
+.cinema-head span { color: #efe2c6; margin-top: 4px; }
+.cinema-head time { color: #edc786; }
+.cinema-head.in > * { animation: cinema-up 1.1s cubic-bezier(.2, .7, .2, 1) both; }
+.cinema-head.in > :nth-child(2) { animation-delay: .25s; } .cinema-head.in > :nth-child(3) { animation-delay: .45s; }
+@keyframes cinema-up { from { opacity: 0; transform: translateY(10px); } }
+.cinema-credit { position: absolute; right: clamp(20px, 3.4cqw, 64px); bottom: calc(var(--lines) * var(--lh) + 92px); max-width: min(480px, 70cqw); margin: 0; text-align: right; font-size: 16px; line-height: 1.35; color: #f3e6c8; text-shadow: 0 1px 6px #000, 0 0 2px #000; opacity: 0; transition: opacity 1s; pointer-events: none; }
+.cinema[data-phase=scene] .cinema-credit.in { opacity: 1; }
+.cinema-sub { position: absolute; left: 50%; bottom: 74px; width: min(940px, 88cqw); height: calc(var(--lines) * var(--lh)); transform: translateX(-50%); overflow: hidden; font-size: var(--fs); line-height: var(--lh); text-align: center; pointer-events: none;
+  opacity: 0; transition: opacity .8s; text-shadow: 0 0 3px #000, 0 1px 4px #000, 0 2px 14px #000; }
+.cinema[data-phase=scene] .cinema-sub { opacity: 1; }
+/* whole lines only: the sentence is leafed through, two lines at a time (film.js place()) */
+.cinema-roll { position: relative; }
+.cinema-roll p { margin: 0; text-wrap: balance; } .cinema-roll p:not(.on) { display: none; } .cinema-roll span { white-space: nowrap; }
+.cinema-roll span { color: #e3d8c0; transition: color .25s; }
+.cinema-roll .on .said { color: #ffd995; }
+.cinema-aloud { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+
+/* === controls === */
+.cinema button { font: inherit; text-transform: none; letter-spacing: 0; color: #f7edd6; background: none; border: 0; border-radius: 5px; box-shadow: none; text-shadow: none; padding: 0; min-width: 44px; min-height: 44px; display: grid; place-items: center; cursor: pointer; transform: none; filter: none; }
+.cinema button:hover { color: #ffd995; background: #ffffff14; }
+.cinema button:disabled { opacity: .6; cursor: default; }
+.cinema :is(button, a):focus-visible { outline: 2px solid #ffd995; outline-offset: -3px; }
+.cinema svg { width: 22px; height: 22px; fill: currentColor; }
+.cinema-bar { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: min(940px, 92cqw); display: flex; align-items: center; gap: 4px; }
+.cinema[data-phase=load] .cinema-bar { visibility: hidden; }
+.cinema-play svg { width: 27px; height: 27px; }
+.cinema-ticks { flex: 1; align-self: stretch; min-height: 44px; display: flex; align-items: center; gap: 4px; margin: 0 8px; padding: 0 4px; cursor: pointer; touch-action: none; border-radius: 5px; outline: none; }
+.cinema-ticks:focus-visible { outline: 2px solid #ffd995; outline-offset: -3px; }
+.cinema-part { flex: 1 1 0; min-width: 0; align-self: stretch; display: flex; align-items: center; pointer-events: none; }
+.cinema-ticks i { width: 100%; height: 5px; border-radius: 2px; background: linear-gradient(#ffd995, #ffd995) 0 / var(--p, 0%) 100% no-repeat #f7edd64d; transition: height .15s; } .cinema-ticks:hover i { height: 8px; }
+.cinema .cinema-last { min-width: 30px; padding: 0 8px; } .cinema .cinema-last[hidden] { display: none; } .cinema-last i { display: block; width: 14px; height: 14px; border-radius: 3px; border: 2px solid #edc786; } .cinema-last.now i { background: #ffd995; }
+.cinema-tip { position: absolute; bottom: calc(100% - 4px); left: 0; padding: 3px 10px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 17.5px; color: #f7edd6; background: #071019f2; border-radius: 4px; box-shadow: 0 0 0 1px #b0956066; pointer-events: none; z-index: 2; } .cinema-tip b { margin-right: 8px; color: #ffd995; font-variant-numeric: tabular-nums; } .cinema-tip[hidden] { display: none; }
+.cinema .cinema-credits-b { padding: 0 10px; font-size: 17.5px; white-space: nowrap; }
+.cinema .cinema-out { position: absolute; right: clamp(12px, 2.4cqw, 46px); top: clamp(12px, 2.4cqw, 40px); padding: 0 11px; background: #071019a8; }
+.cinema .cinema-out:not([data-sign]) { padding: 0 20px; font-size: 17.5px; border: 1px solid #edc786a6; color: #fdf0d2; background: #071019c9; }
+.cinema .cinema-out:hover { color: #201606; background: #ffd995; }
+.cinema .cinema-turn { position: absolute; left: 50%; top: clamp(12px, 2.4cqw, 40px); transform: translateX(-50%); padding: 0 20px; font-weight: 600; color: #201606; background: #f3bf68; box-shadow: 0 4px 22px #0009; white-space: nowrap; }
+.cinema .cinema-turn[hidden] { display: none; }
+.cinema .cinema-turn:hover { color: #201606; background: #ffd995; }
+.cinema .cinema-tap { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: flex; align-items: center; gap: 10px; padding: 12px 24px; font-size: 19px; white-space: nowrap; color: #201606; background: #f3bf68; box-shadow: 0 6px 30px #000b; }
+.cinema .cinema-tap:hover { color: #201606; background: #ffd995; } .cinema .cinema-tap[hidden] { display: none; }
+.cinema-mute { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); margin: 0; padding: 4px 14px; font-size: 17.5px; color: #edc786; background: #071019c9; border-radius: 5px; pointer-events: none; }
+.cinema-mute { white-space: nowrap; }
+.cinema-mute[hidden], .cinema:has(.cinema-turn:not([hidden])) .cinema-mute { display: none; }
+
+/* === credits === */
+.cinema-end { position: absolute; inset: 0; overflow: auto; padding: clamp(84px, 11cqh, 130px) max(24px, 50cqw - 470px) 40px; margin-bottom: 72px; background: #050b10; user-select: text; -webkit-user-select: text; animation: cinema-in .8s both; overscroll-behavior: contain; }
+.cinema-end h2 { margin: 0 0 1.1em; padding: 0; border: 0; font: 400 clamp(28px, 3.6cqw, 52px)/1.1 var(--display, "Marcellus", Georgia, serif); text-transform: none; letter-spacing: .01em; color: #fdf0d2; }
+.cinema-end h3 { margin: 0 0 12px; padding: 0; border: 0; font: 400 22px/1.2 var(--display, "Marcellus", Georgia, serif); text-transform: none; letter-spacing: 0; color: #edc786; }
+.cinema-end ul { list-style: none; margin: 0 0 30px; padding: 0; display: grid; gap: 15px; }
+.cinema-end li > * { display: block; width: fit-content; } .cinema-end li b { font-weight: 600; } .cinema-end li span, .cinema-end p { color: #d6cab1; }
+.cinema-end p { margin: 0 0 10px; max-width: 70ch; }
+.cinema-end a { color: #ffd995; text-underline-offset: 3px; }
+.cinema[data-phase=end] .cinema-bar::before { content: ''; position: absolute; inset: -14px -50cqw; z-index: -1; background: #050b10; }
+.cinema[data-phase=end] .cinema-grain { display: none; }
+
+/* === phone === */
+@container (max-width: 720px) or (max-height: 400px) {
+  .cinema-head { right: 18px; top: 66px; } .cinema-head span, .cinema-head time { font-size: 17.5px; }
+  .cinema-sub { width: 92cqw; bottom: 64px; }
+  .cinema-credit { bottom: calc(var(--lines) * var(--lh) + 76px); right: 18px; max-width: 80cqw; font-size: 15px; }
+  .cinema-bar { bottom: max(8px, env(safe-area-inset-bottom)); width: 96cqw; gap: 0; }
+  .cinema-ticks { gap: 2px; margin: 0 3px; }
+  .cinema .cinema-credits-b { padding: 0 8px; }
+  .cinema .cinema-turn { left: 12px; transform: none; padding: 0 12px; } .cinema .cinema-out:not([data-sign]) { padding: 0 12px; }
+  .cinema-mute { left: 12px; top: 10px; transform: none; max-width: calc(100cqw - 170px); padding: 4px 8px; font-size: 13px; white-space: normal; line-height: 1.3; }      /* beside "skip" */
+}
+@container (max-width: 330px) { .cinema .cinema-bar > button { min-width: 36px; } }      /* room for the scenes' strokes */
+@container (max-height: 400px) and (orientation: landscape) { .cinema-head { top: 14px; right: 190px; } .cinema-sub { bottom: 54px; } .cinema-credit { bottom: calc(var(--lines) * var(--lh) + 62px); } }
+@media (prefers-reduced-motion: reduce) { .cinema, .cinema-grain, .cinema-card *, .cinema-head.in > *, .cinema-end { animation: none !important; } }
+/* a phone held upright: the box is higher than wide */
+@media (orientation: portrait) { .cinema { width: 95vw; height: min(80vh, 148vw); } .cinema:not(.small) { --lines: 3; } .cinema[data-phase=last]:not(.small) { height: min(96vh, 830px); } }
+@media (max-height: 480px) { .cinema { width: min(96vw, 190vh); height: 94vh; } }
+
+/* narrow: the time bar has a row of its own above the buttons */
+@media (max-width: 720px) and (orientation: portrait) { .cinema:not(.small) .cinema-bar { flex-wrap: wrap; } .cinema:not(.small) .cinema-ticks { order: -2; flex: 1 0 100%; margin: 0; } .cinema:not(.small) .cinema-sub { bottom: 108px; } .cinema:not(.small) .cinema-credit { bottom: calc(var(--lines) * var(--lh) + 116px); } .cinema:not(.small) .cinema-play { margin-right: auto; order: -1; }
+  .cinema:not(.small) .cinema-bar > button:is(:first-child, :nth-child(3)) { display: none; } .cinema:not(.small) .cinema-lage { bottom: 104px; max-height: calc(100cqh - 172px); padding: 8px 10px; } .cinema:not(.small) .cinema-lage li { padding: 1px 6px; line-height: 1.22; } .cinema:not(.small) .cinema-lage p { margin-bottom: 6px; line-height: 1.32; } .cinema:not(.small) .cinema-lage ul { grid-template-columns: 1fr; } .cinema[data-phase=last]:not(.small) .cinema-credits-b { display: none; } }
+.cinema[data-phase=last] .cinema-head { display: none; }
+
+/* === the last picture === who stands where when the game begins: text and legend, the map stays in sight */
+.cinema-lage { position: absolute; left: 50%; bottom: 70px; transform: translateX(-50%); width: min(980px, 92cqw); max-height: 62cqh; overflow: auto; padding: 14px 18px; background: #0a141ee0; border-radius: 5px; box-shadow: 0 0 0 1px #b0956066; animation: cinema-in .9s both; }
+.cinema-lage[hidden], .cinema .cinema-home[hidden] { display: none; }
+.cinema-lage h3 { margin: 0 0 4px; padding: 0; border: 0; font: 400 21px/1.2 var(--display, "Marcellus", Georgia, serif); text-transform: none; letter-spacing: 0; color: #fdf0d2; }
+.cinema-lage p { margin: 0 0 10px; font-size: 17.5px; line-height: 1.4; color: #efe2c6; text-wrap: pretty; }
+.cinema-lage ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(210px, 46%), 1fr)); gap: 4px 12px; }
+.cinema-lage li { display: grid; grid-template-columns: 13px auto minmax(0, 1fr); gap: 0 8px; align-items: center; align-content: start; padding: 3px 7px; font-size: 17.5px; line-height: 1.28; border-radius: 4px; }
+.cinema-lage li.you { background: #edc78626; box-shadow: inset 0 0 0 1px #edc786; }
+.cinema-lage li i { width: 13px; height: 13px; border-radius: 3px; border: 1px solid #0009; box-sizing: border-box; } .cinema-lage b { font-weight: 600; color: #fdf0d2; } .cinema-lage li span { grid-column: 2 / -1; color: #d6cab1; }
+.cinema-lage em { justify-self: start; padding: 0 7px; font: 700 14px/1.4 var(--sans, "Barlow", Arial, sans-serif); color: #201606; background: #f3bf68; border-radius: 3px; text-shadow: none; }
+.cinema .cinema-home { padding: 0 18px; color: #201606; background: #f3bf68; font-weight: 600; white-space: nowrap; } .cinema .cinema-home:hover { color: #201606; background: #ffd995; }
+.cinema[data-phase=last] :is(.cinema-sub, .cinema-tap, .cinema-mute, .cinema-credit) { display: none; }
+
+/* === small === in the corner over the running game: picture, text, pause, sound, bigger, away */
+.cinema.small { inset: auto auto calc(var(--foot, 0px) + 14px) 14px; margin: 0; width: min(400px, calc(100vw - 28px)); height: min(225px, 56vw); z-index: 40; box-shadow: 0 0 0 1px #b09560, 0 12px 36px #000b; }
+.cinema.small .cinema-head { left: 12px; top: 9px; right: 92px; } .cinema.small .cinema-head b { font-size: 18px; } .cinema.small .cinema-head :is(span, time) { display: none; }
+.cinema.small .cinema-card h2 { font-size: 25px; } .cinema.small .cinema-card p { font-size: 17.5px; margin-top: .5em; }
+.cinema.small { --fs: 18px; --lh: 24px; } .cinema.small .cinema-sub { bottom: 36px; width: calc(100% - 20px); }
+.cinema.small .cinema-bar { bottom: 0; width: calc(100% - 12px); } .cinema.small .cinema-ticks { gap: 2px; margin: 0 4px; min-height: 32px; }
+.cinema.small button { min-width: 32px; min-height: 32px; }  .cinema.small svg { width: 17px; height: 17px; }
+.cinema.small .cinema-bar > button:is(:first-child, :nth-child(3), .cinema-credits-b), .cinema.small .cinema-grain { display: none; }
+/* who stands where, in the corner: the powers, their colours and "Du"; the words are for the big one */
+.cinema.small .cinema-home, .cinema.small .cinema-lage :is(p, li span) { display: none; }
+.cinema.small .cinema-lage { left: 8px; right: 8px; bottom: 36px; width: auto; transform: none; max-height: calc(100% - 78px); padding: 4px 3px; background: #0a141ecc; } .cinema.small .cinema-lage h3 { font-size: 18px; margin: 0 0 2px 7px; }
+.cinema.small .cinema-lage ul { grid-template-columns: repeat(2, auto); gap: 0 2px; } .cinema.small .cinema-lage li { grid-template-columns: 13px auto auto; justify-content: start; padding: 1px 4px; line-height: 1.2; gap: 0 5px; } .cinema.small .cinema-lage em { padding: 0 4px; } .cinema.small .cinema-lage b { white-space: nowrap; letter-spacing: -.01em; }
+.cinema.small :is(.cinema-out, .cinema-big) { position: absolute; top: 7px; right: 7px; padding: 0; background: #071019b8; } .cinema.small .cinema-big { right: 44px; }
+.cinema:not(.small) .cinema-big { display: none; }
+.cinema.small .cinema-tap { top: 42%; padding: 5px 14px; font-size: 17.5px; } .cinema.small .cinema-mute { display: none; }
+@media (max-width: 720px) { .cinema.small .cinema-head { display: none; } }
+/* a long name and two lines under it stay whole in the phone's small picture */
+@media (max-width: 720px) { .cinema.small .cinema-card h2 { font-size: 20px; } .cinema.small .cinema-card p { font-size: 14.5px; line-height: 1.25; margin-top: .3em; } }
+
+/* a finger: the bar is high */
+@media (pointer: coarse) { .cinema .cinema-ticks, .cinema.small .cinema-ticks { min-height: 44px; } .cinema-ticks i { height: 8px; } }
+/* in the game on a phone: above the armies and the button, narrower, the map stays in reach */
+@media (max-width: 960px) { body:has(#hud) .cinema.small { width: min(350px, calc(100vw - 28px)); height: 190px; bottom: calc(var(--foot, 0px) + 72px); } }
+
+/* the board can be turned by hand (film.js, handle()) */
+.cinema-screen { cursor: grab; touch-action: none; } .cinema-screen.held { cursor: grabbing; } .cinema.small .cinema-screen { touch-action: pan-y; }
+
+/* === in the game's pane === where the small map is (film.js, pane()); the tabs above it belong to the game */
+.cinema.small.docked { margin: 0; border-radius: 4px; box-shadow: 0 0 0 1px #b09560; --fs: 15px; --lh: 20px; --lines: 2; }
+.docked .cinema-sub { bottom: 25px !important; width: calc(100% - 14px) !important; } .docked .cinema-bar { bottom: -4px !important; } .docked .cinema-head { top: 5px !important; left: 9px !important; } .docked .cinema-head b { font-size: 14px !important; } .docked .cinema-out { display: none; } .cinema.small.docked .cinema-big { right: 4px; top: 4px; min-width: 28px; min-height: 28px; }
+.docked .cinema-card h2 { font-size: 20px !important; } .docked .cinema-card p { font-size: 14px !important; } .docked .cinema-lage { bottom: 24px !important; max-height: calc(100% - 28px) !important; } .docked .cinema-lage h3 { display: none; } .docked .cinema-lage li { font-size: 13px; line-height: 1.1 !important; }
+/* === whose picture === a small line at the foot, for as long as the picture is seen; in the small film too */
+.cinema .cinema-credit { font-size: 13px; color: #e9dfc9; } .cinema.small .cinema-credit { left: 12px; right: 12px; bottom: 33px; max-width: none; font-size: 11.5px; line-height: 14px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .cinema.small .cinema-sub { bottom: 49px; }
+.cinema.small.docked .cinema-credit { left: 8px; right: 8px; bottom: 22px; font-size: 10px; line-height: 12px; } .docked .cinema-sub { bottom: 35px !important; }
+
+/* (the bars are not quite opaque: Chromium leaves out what an opaque one hides of the canvas, and takes the wrong end of it)
+   === wide === the game's board has become the film (film.js, unfold()): no box, two quiet bars like in a cinema, the way back at the top right.
+   --seen: how much of the film is there, --late: its paintings and names, which come last */
+.cinema.wide.wide:not(.small) { --top: 56px; --low: 68px; inset: 0; width: 100vw; height: 100vh; height: 100dvh; border-radius: 0; box-shadow: none; background: none; animation: none; }
+.cinema.wide::backdrop { background: none; }
+.wide .cinema-screen { opacity: var(--seen,0); } .wide :is(.cinema-pics,.cinema-signs) { opacity: var(--late,0); transition: none; } .wide .cinema-still { display: none; }
+.cinema.wide::before, .cinema.wide::after { content: ''; position: absolute; z-index: 1; left: 0; right: 0; pointer-events: none; background: #04080cfa; transition: transform .9s cubic-bezier(.3,0,.2,1); }
+.cinema.wide::before { top: 0; height: var(--top); transform: translateY(-101%); } .cinema.wide::after { bottom: 0; height: var(--low); transform: translateY(101%); } .cinema.wide.on::before, .cinema.wide.on::after { transform: none; }
+.wide > :not(.cinema-screen, .cinema-still) { z-index: 2; } .cinema.wide:not(.on) > :not(.cinema-screen, .cinema-still) { opacity: 0 !important; pointer-events: none; transition: opacity .35s !important; }
+.wide > :is(.cinema-bar,.cinema-name,.cinema-back,.cinema-turn,.cinema-head,.cinema-sub,.cinema-lage,.cinema-end) { transition: opacity .7s .6s; }
+.cinema-name, .cinema .cinema-back { display: none; }
+.wide .cinema-name { display: block; position: absolute; left: 24px; top: 0; max-width: calc(50vw - 130px); margin: 0; font: 400 20px/56px var(--display,"Marcellus",Georgia,serif); color: #edc786; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; } .wide[data-phase=title] .cinema-name { opacity: 0; }
+.cinema.wide .cinema-back { display: flex; align-items: center; gap: 9px; position: absolute; right: 16px; top: 8px; min-height: 40px; padding: 0 16px 0 12px; font-size: 17px; color: #fdf0d2; border: 1px solid #edc78680; white-space: nowrap; } .cinema.wide .cinema-back:hover { color: #201606; background: #ffd995; } .wide .cinema-back svg { width: 20px; height: 20px; } .cinema.wide .cinema-out { display: none; }
+.cinema.wide .cinema-turn { top: 8px; min-height: 40px; font-weight: 400; font-size: 17px; color: #ffd995; background: none; box-shadow: none; } .cinema.wide .cinema-turn::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-right: 9px; border-radius: 50%; background: #f3bf68; } .cinema.wide .cinema-turn:not([hidden]) { display: flex; align-items: center; } .cinema.wide .cinema-turn:hover { color: #201606; background: #ffd995; }
+.cinema.wide .cinema-head { top: calc(var(--top) + 22px); left: 24px; right: 24px; } .wide .cinema-bar { bottom: 12px; } .cinema.wide .cinema-sub { bottom: calc(var(--low) + 16px); } .cinema.wide .cinema-credit { right: 24px; bottom: calc(var(--low) + 12px + var(--lines)*var(--lh) + 12px); } .wide .cinema-mute { top: calc(var(--top) + 12px); } .cinema.wide .cinema-lage { bottom: calc(var(--low) + 12px); }
+.cinema.wide .cinema-home { display: none; } .wide .cinema-card { padding-bottom: calc(var(--low) + 34px); }
+@media (max-width: 720px) {
+  .cinema.wide.wide:not(.small) { --top: 48px; } .wide .cinema-name { left: 14px; max-width: calc(100vw - 206px); font-size: 17px; line-height: 48px; } .cinema.wide .cinema-back { right: 8px; top: 4px; padding: 0 12px 0 9px; font-size: 15.5px; } .cinema.wide .cinema-head { left: 14px; right: 14px; top: calc(var(--top) + 14px); }
+  .cinema.wide .cinema-turn { left: 50%; top: auto; bottom: calc(var(--low) + var(--lines)*var(--lh) + 26px); transform: translateX(-50%); background: #04080cd0; }
+}
+@media (max-width: 720px) and (orientation: portrait) { .cinema.wide.wide:not(.small) { --low: 112px; } }
+@media (max-height: 480px) { .cinema.wide.wide:not(.small) { --top: 48px; --low: 56px; } .wide .cinema-bar { bottom: 6px; } .cinema.wide .cinema-back { top: 4px; } .wide .cinema-name { line-height: 48px; } }
+/* the game's side of it: the bars glide out, the rest fades. By their edges, not by a transform: what hangs fixed in them would jump */
+.film-way > :not(#board,.cinema,script,style,link) { transition: opacity .5s ease, top .9s cubic-bezier(.4,0,.2,1), bottom .9s cubic-bezier(.4,0,.2,1) !important; }
+.filming > :not(#board,.cinema,script,style,link) { opacity: 0 !important; pointer-events: none !important; } .filming > #bar { top: calc(-12px - var(--bar-h,48px)); } .filming > #hud { bottom: calc(-60px - var(--hud-h,152px)); }
+.cinema-ghost { z-index: 3; border-radius: 4px; pointer-events: none; } body > .cinema-ghost { z-index: 40; }
+@media (prefers-reduced-motion: reduce) { .cinema.wide::before, .cinema.wide::after, .wide > * { transition-duration: .3s !important; transition-delay: 0s !important; } .film-way > :not(#board,.cinema) { transition: opacity .3s !important; } .filming > #bar { top: 0; } .filming > #hud { bottom: 0; } }
+
+/* on the title page the film offers the war it tells of: one button under the picture */
+.cinema.offers:not(.small) { inset: 0 0 96px; overflow: visible; width: min(1180px, 94vw, calc((100vh - 150px)*1.777)); height: min(664px, 53vw, calc(100vh - 150px)); } .cinema.offers .cinema-screen { border-radius: 8px; }
+.cinema.offers .cinema-offer { position: absolute; z-index: 5; top: calc(100% + 24px); left: 50%; transform: translateX(-50%); width: max-content; max-width: 94vw; height: 52px; min-height: 0; padding: 0 34px; font: 400 20px/1 var(--display, "Marcellus", Georgia, serif); color: #231909; background: linear-gradient(110deg,#e1b46c,#ffe5ad 52%,#e8bb73); border: 1px solid #ffe6ae; border-radius: 5px; box-shadow: 0 8px 24px #000a; } .cinema.offers .cinema-offer:is(:hover,:focus-visible) { color: #231909; background: linear-gradient(110deg,#ecc27c,#fff0c6 52%,#f3c981); }
+@media (orientation: portrait) { .cinema.offers:not(.small) { width: 95vw; height: min(calc(100vh - 170px), 148vw); } }
+
+/* the film's name stands for the first seconds. A scene's title stays, quiet, at the top left; a painting's own name stands at the bottom left over the subtitles */
+.cinema .cinema-name.past { opacity: 0 !important; transition: opacity 1.4s; }
+.cinema:not(.small) .cinema-credit { left: clamp(20px, 3.4cqw, 64px); right: auto; bottom: calc(var(--lines) * var(--lh) + 92px); max-width: min(46cqw, 560px); display: grid; gap: 6px; text-align: left; text-shadow: 0 1px 12px #000, 0 0 3px #000a; } .cinema.wide:not(.small) .cinema-credit { left: 24px; right: auto; bottom: calc(var(--low) + 16px + var(--lines) * var(--lh) + 16px); }
+.cinema:not(.small) .cinema-credit b { font: 400 clamp(21px, 2.1cqw, 34px)/1.15 var(--display, "Marcellus", Georgia, serif); color: #fdf0d2; text-wrap: balance; } .cinema:not(.small) .cinema-credit span { font-size: clamp(15px, 1.3cqw, 19px); color: #edc786; }
+.cinema.small .cinema-credit b { font-weight: 400; } .cinema.small .cinema-credit span::before { content: ' · '; }
+.cinema:not(.small) .cinema-head b { font-size: clamp(19px, 1.65cqw, 28px); } .cinema:not(.small) .cinema-head :is(span, time) { font-size: clamp(14px, 1.1cqw, 17px); margin-top: 1px; }
+@media (max-width: 720px) and (orientation: portrait) { .cinema:not(.small) .cinema-credit { left: 18px; bottom: calc(var(--lines) * var(--lh) + 118px); max-width: 80cqw; } }
+.cinema.unwritten .cinema-sub { opacity: 0 !important; } .cinema .cinema-text:disabled { opacity: .35; }
+
+/* who stands against whom at the beginning: a button that says so, and shields instead of squares */
+.cinema .cinema-last { display: inline-flex; align-items: center; gap: 8px; width: auto; min-width: 44px; padding: 0 10px; font-size: 17.5px; white-space: nowrap; background: none; } .cinema .cinema-last[hidden] { display: none; } .cinema .cinema-last svg { width: 19px; height: 19px; flex: none; } .cinema .cinema-last.now { color: #ffd995; background: #ffffff14; }
+.cinema .cinema-lage li > i { width: 13px; height: 16px; border: 0; border-radius: 0; box-shadow: none; clip-path: polygon(0 0,100% 0,100% 62%,50% 100%,0 62%); }
+@media (max-width: 720px) { .cinema .cinema-last span { display: none; } } .cinema.small .cinema-last span { display: none; }

@@ -1,0 +1,1015 @@
+{
+  "claims": [
+    {
+      "id": "mesopotamien-01",
+      "claim": "Nineveh served as the capital of the Neo-Assyrian Empire from Sennacherib's reign and, covering about 750 hectares, was one of the largest cities of its time.",
+      "used_in": "film.json (scene 1, sentences 1-2; scene 6, sentence 1); spec.json (regions.ninive)",
+      "sources": [
+        {
+          "title": "Knowledge and Power: Nineveh",
+          "publisher": "ORACC / University of Pennsylvania",
+          "kind": "scholarly",
+          "url": "https://oracc.museum.upenn.edu/saao/knpp/Essentials/Nineveh/index.html",
+          "says": "Documents Nineveh as Assyria's imperial capital from Sennacherib onward, covering at least 750 hectares within its walls."
+        },
+        {
+          "title": "Nineveh",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Nineveh",
+          "says": "Describes Nineveh as the oldest and most populous city of the Assyrian Empire on the Tigris, peaking under Sennacherib and Ashurbanipal."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent scholarly/reference syntheses. Note that spec.json mentions Kalach alongside Nineveh as capital; Kalach was an earlier capital."
+    },
+    {
+      "id": "mesopotamien-02",
+      "claim": "King Ashurbanipal assembled a royal library of thousands of cuneiform tablets at Nineveh.",
+      "used_in": "film.json (scene 1, sentence 3)",
+      "sources": [
+        {
+          "title": "Knowledge and Power: Nineveh (Ashurbanipal Library Project)",
+          "publisher": "ORACC / University of Pennsylvania",
+          "kind": "scholarly",
+          "url": "https://oracc.museum.upenn.edu/saao/knpp/Essentials/Nineveh/index.html",
+          "says": "Details Ashurbanipal's collection at Kuyunjik, from which more than 30,000 tablets and fragments survive in the British Museum."
+        },
+        {
+          "title": "Ashurbanipal",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ashurbanipal",
+          "says": "Reports that Ashurbanipal collected and copied thousands of cuneiform tablets at Nineveh across literary, medical, and divinatory genres."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent sources confirm 'thousands of tablets'."
+    },
+    {
+      "id": "mesopotamien-03",
+      "claim": "Assyrian imperial power rested on tribute, a standing army, mass deportations, and public palace reliefs depicting sieges, executions, and deportations.",
+      "used_in": "film.json (scene 2, sentences 1-4; pictures.erstuermung; pictures.gefangene)",
+      "sources": [
+        {
+          "title": "Battle scene of Assyrians storming a citadel (55.121.4a, b)",
+          "publisher": "The Metropolitan Museum of Art",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/324434",
+          "says": "Gypsum alabaster relief from Sennacherib's Southwest Palace at Nineveh (ca. 704-681 BCE) depicting an Assyrian siege and storming of a citadel."
+        },
+        {
+          "title": "Relief fragment: Assyrian soldier conducting captives across the water (32.143.5)",
+          "publisher": "The Metropolitan Museum of Art",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/322612",
+          "says": "Gypsum alabaster relief from Nineveh (reign of Ashurbanipal, ca. 668-627 BCE) showing an Assyrian soldier guarding deported captives in a reed boat."
+        },
+        {
+          "title": "RINAP 5/1: The Royal Inscriptions of Ashurbanipal, Assur-etel-ilani, and Sin-sarra-iskun",
+          "publisher": "ORACC / LMU Munich",
+          "kind": "primary",
+          "url": "https://build-oracc.museum.upenn.edu/rinap/downloads/Novotny_Jeffers_RINAP_5_1.pdf",
+          "says": "Royal annals recording tribute exactions, military campaigns, executions of rebels, and deportations of conquered populations."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Check B verified Met inventory numbers 55.121.4a,b (324434) and 32.143.5 (322612) directly against metmuseum.org."
+    },
+    {
+      "id": "mesopotamien-04",
+      "claim": "After Ashurbanipal's death (ca. 631 or 627 BCE), rival claimants fought over the Assyrian throne.",
+      "used_in": "film.json (scene 3, sentence 1)",
+      "sources": [
+        {
+          "title": "RINAP 5/1: The Royal Inscriptions of Ashurbanipal (668-631 BC), Assur-etel-ilani (630-627 BC), and Sin-sarra-iskun (626-612 BC)",
+          "publisher": "ORACC / University of Pennsylvania",
+          "kind": "scholarly",
+          "url": "https://build-oracc.museum.upenn.edu/rinap/downloads/Novotny_Jeffers_RINAP_5_1.pdf",
+          "says": "Documents the disputed end of Ashurbanipal's reign (631 vs. 627 BCE) and the succession conflicts involving Assur-etel-ilani, Sin-sumu-lisir, and Sin-sarra-iskun."
+        },
+        {
+          "title": "Ashurbanipal",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Ashurbanipal",
+          "says": "Notes the traditional 627 BCE end of reign and the internal turmoil following Ashurbanipal's death."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent sources; exact death year of Ashurbanipal remains debated (631 vs. 627 BCE), which the game texts leave open."
+    },
+    {
+      "id": "mesopotamien-05",
+      "claim": "Nabopolassar expelled the Assyrian garrison from Babylon and ascended the throne there on 26 Arahsamnu (23 November) 626 BCE.",
+      "used_in": "film.json (scene 3, sentences 2-3); story.json (briefing.facts[0], facts[8]); spec.json (regions.babylon)",
+      "sources": [
+        {
+          "title": "ABC 2 (Chronicle Concerning the Early Years of Nabopolassar, BM 25127)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-2-early-years-of-nabopolassar/",
+          "says": "Records the expulsion of Assyrian forces before Babylon and Nabopolassar's accession on 26 Arahsamnu (23 November 626 BCE)."
+        },
+        {
+          "title": "Nabopolassar",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Nabopolassar",
+          "says": "States that Nabopolassar seized the throne of Babylon in 626 BCE and threw off Assyrian rule."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Accession in November 626 BCE is corroborated; the exact calendar day (23 November / 26 Arahsamnu) derives solely from ABC 2."
+    },
+    {
+      "id": "mesopotamien-06",
+      "claim": "Nabopolassar called himself 'son of a nobody' in royal inscriptions, and historians debate whether he came from southern Babylonia (Sealand) or an elite Uruk family.",
+      "used_in": "film.json (scene 3, sentence 2); story.json (facts[2]); spec.json (regions.uruk)",
+      "sources": [
+        {
+          "title": "Nabopolassar 07 (RIBo babylon7 / Q005366)",
+          "publisher": "ORACC / LMU Munich",
+          "kind": "primary",
+          "url": "https://oracc.museum.upenn.edu/ribo/babylon7/Q005366/",
+          "says": "Royal inscription in which Nabopolassar refers to himself in his youth as 'a son of a nobody' (mar la mammanama)."
+        },
+        {
+          "title": "Nabopolassar",
+          "publisher": "Livius.org (Jona Lendering)",
+          "kind": "encyclopedia",
+          "url": "https://www.livius.org/articles/person/nabopolassar/",
+          "says": "Summarizes Nabopolassar's origins and the scholarly debate between Sealand/Chaldean background and Jursa's (2007) Uruk elite hypothesis."
+        }
+      ],
+      "status": "disputed",
+      "note": "The phrase 'son of a nobody' is primary-source confirmed, while Nabopolassar's actual family origin remains debated in scholarship (represented as open in story.json and spec.json)."
+    },
+    {
+      "id": "mesopotamien-07",
+      "claim": "Babylonian and Assyrian forces fought for years over Uruk and Nippur; the Babylonian chronicle lacks years 622-617 BCE, after which Babylonia was in Nabopolassar's hands.",
+      "used_in": "film.json (scene 3, sentence 4); spec.json (regions.nippur, regions.uruk)",
+      "sources": [
+        {
+          "title": "ABC 2 (Chronicle Concerning the Early Years of Nabopolassar)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-2-early-years-of-nabopolassar/",
+          "says": "Records fighting around Nippur and Uruk in 626-623 BCE and breaks off after Nabopolassar's third regnal year."
+        },
+        {
+          "title": "Siege-Documents from Nippur (Iraq 17, 1955)",
+          "publisher": "Cambridge University Press (A. L. Oppenheim)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0021088900010688",
+          "says": "Publishes cuneiform legal texts from besieged Nippur showing desperate famine conditions during the conflict in the late 620s BCE."
+        },
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Resumes the narrative in Nabopolassar's 10th year (616 BCE), when Babylonia is unified under his rule."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Chronicle gap between ABC 2 and ABC 3 and the siege of Nippur are independently corroborated."
+    },
+    {
+      "id": "mesopotamien-08",
+      "claim": "In Addaru of his accession year (early 625 BCE), Nabopolassar returned to Susa cult statues that the Assyrians had previously carried off to Uruk (following Ashurbanipal's devastation of Elam around 646 BCE).",
+      "used_in": "story.json (facts[4]); spec.json (regions.susa)",
+      "sources": [
+        {
+          "title": "ABC 2 (Chronicle Concerning the Early Years of Nabopolassar)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-2-early-years-of-nabopolassar/",
+          "says": "Lines 16-17 state that in Addaru of his accession year Nabopolassar returned to Susa the gods of Susa whom the Assyrians had carried off and settled in Uruk."
+        },
+        {
+          "title": "RINAP 5/1: The Royal Inscriptions of Ashurbanipal",
+          "publisher": "ORACC / University of Pennsylvania",
+          "kind": "primary",
+          "url": "https://build-oracc.museum.upenn.edu/rinap/downloads/Novotny_Jeffers_RINAP_5_1.pdf",
+          "says": "Documents Ashurbanipal's campaigns devastating Elam and Susa around 647-646 BCE."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The return of Susa's statues itself is attested only in ABC 2 (which says 'the Assyrians', not Ashurbanipal by name); the devastation of Elam is corroborated in RINAP 5/1, and the political motive ('probably to win allies') is explicitly marked as conjecture in story.json."
+    },
+    {
+      "id": "mesopotamien-09",
+      "claim": "In 623 BCE (Nabopolassar's third regnal year), the border fortress of Der rebelled against Assyria.",
+      "used_in": "spec.json (regions.der)",
+      "sources": [
+        {
+          "title": "ABC 2 (Chronicle Concerning the Early Years of Nabopolassar)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-2-early-years-of-nabopolassar/",
+          "says": "Line 29 records that in Nabopolassar's third year Der rebelled against Assyria."
+        }
+      ],
+      "status": "written",
+      "note": "Single primary source only (ABC 2); no independent second source found."
+    },
+    {
+      "id": "mesopotamien-10",
+      "claim": "In 616 BCE, Nabopolassar marched up the Euphrates, received tribute from Suhu and Hindanu, defeated an Assyrian force and captured Mannaeans at Gablini, while an Egyptian-Assyrian army pursued him without catching him.",
+      "used_in": "film.json (scene 4, sentences 1-2); story.json (briefing.situation, facts[9]); spec.json (regions.mannai, regions.suhu)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Year 10 records Suhu/Hindanu tribute, the victory over Assyria and capture of Mannaeans at Gablini (12 Abu 616 BCE), and the Egyptian-Assyrian pursuit in Tasritu."
+        },
+        {
+          "title": "Mannea",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/mannea",
+          "says": "Confirms that Mannaean troops fought on the Assyrian side against Nabopolassar in 616 BCE."
+        },
+        {
+          "title": "Nabopolassar",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Nabopolassar",
+          "says": "Confirms Nabopolassar's 616 BCE Euphrates offensive and Assyria's alliance with Egypt."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent secondary/encyclopedic frameworks alongside the primary chronicle ABC 3."
+    },
+    {
+      "id": "mesopotamien-11",
+      "claim": "Nabopolassar defeated an Assyrian army at Madanu in the district of Arrapha in Addaru of his 10th year (February/March 615 BCE, not 616 BCE).",
+      "used_in": "spec.json (editions.3.borders_added)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Places the battle at Madanu near Arraphu in Month Addaru of Year 10, which corresponds to February/March 615 BCE."
+        }
+      ],
+      "status": "corrected",
+      "note": "Single primary source only (ABC 3). Text in spec.json (editions.3.borders_added) and dossier.md still says '616 v. Chr.' and needs the correction to 'Anfang 615 v. Chr.' listed in check-b.md."
+    },
+    {
+      "id": "mesopotamien-12",
+      "claim": "In 615 BCE (Iyyar), Nabopolassar marched up the Tigris and besieged Assur without success, retreating to Takrit where he withstood a ten-day Assyrian siege; in Arahsamnu (late 615 BCE), the Medes invaded Arrapha.",
+      "used_in": "film.json (scene 4, sentence 4); spec.json (editions.3.borders_removed, regions.arrapcha)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Year 11 records the failed Babylonian siege of Assur, retreat to Takritain, ten-day defense, and Median march to Arrapha."
+        },
+        {
+          "title": "Media",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/media/",
+          "says": "Corroborates the Median offensive into Assyrian territory at Arrapha in 615 BCE."
+        }
+      ],
+      "status": "corrected",
+      "note": "Events are confirmed by ABC 3 and Encyclopaedia Iranica; however, the note in spec.json editions.3.borders_removed ('der Tigrisweg trug keinen direkten Vormarsch') is misleading because Nabopolassar did march along the Tigris to Assur in 615 BCE, and needs the correction listed in check-b.md."
+    },
+    {
+      "id": "mesopotamien-13",
+      "claim": "In 614 BCE (Abu), the Medes under Cyaxares (Babylonian Umakishtar) marched against Nineveh, captured Tarbisu, and captured and sacked Assur ('terrible defeat upon a great people'), where Nabopolassar arrived late and concluded an alliance with Cyaxares.",
+      "used_in": "film.json (scene 5, sentences 1-4); story.json (briefing.facts[1], briefing.sides[2]); spec.json (regions.assur)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Year 12 states the Medes marched against Nineveh, captured Tarbisu, destroyed Assur inflicting a terrible defeat on a great people, and allied with Nabopolassar after the battle."
+        },
+        {
+          "title": "Media",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/media/",
+          "says": "Describes Cyaxares' (Umakishtar) 614 BCE capture of Tarbisu and Assur and the alliance with Nabopolassar."
+        },
+        {
+          "title": "Cyaxares",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Cyaxares",
+          "says": "Confirms Cyaxares' destruction of Assur in 614 BCE and alliance with Babylon."
+        }
+      ],
+      "status": "corrected",
+      "note": "film.json scene 5 sentence 2 currently says 'Sie ziehen an Ninive vorbei', contradicting ABC 3 ('marched against Nineveh, captured Tarbisu'); replacement text is listed in check-b.md."
+    },
+    {
+      "id": "mesopotamien-14",
+      "claim": "In 613 BCE, Suhu rebelled against Nabopolassar.",
+      "used_in": "spec.json (regions.suhu, editions.3.borders_removed)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Year 13 records the rebellion of Suhu against the king of Akkad."
+        }
+      ],
+      "status": "written",
+      "note": "Single primary source only (ABC 3); no independent second source found."
+    },
+    {
+      "id": "mesopotamien-15",
+      "claim": "In 612 BCE, Babylonians and Medes besieged Nineveh from Simanu to Abu (about three months), captured and plundered it, and turned it into a ruin heap; King Sin-shar-ishkun died.",
+      "used_in": "film.json (scene 6, sentences 1-3); story.json (briefing.facts[2], facts[1]); spec.json (regions.ninive)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Year 14 records the siege from Simanu to Abu, capture and plunder of Nineveh, turning the city into a ruin heap, and the death of Sin-shar-ishkun without specifying how."
+        },
+        {
+          "title": "Nineveh",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Nineveh",
+          "says": "Records the fall and destruction of Nineveh in 612 BCE by Babylonians and Medes following a siege."
+        },
+        {
+          "title": "What felled the great Assyrian empire? A Yale professor weighs in",
+          "publisher": "Yale News",
+          "kind": "press",
+          "url": "https://news.yale.edu/2019/11/13/what-felled-great-assyrian-empire-yale-professor-weighs",
+          "says": "Notes the three-month siege and fall of Nineveh in 612 BCE."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent sources corroborate the 612 BCE fall; ABC 3 supplies the Simanu-to-Abu duration and Sin-shar-ishkun's death."
+    },
+    {
+      "id": "mesopotamien-16",
+      "claim": "The legend of the last Assyrian king (Sardanapalus) burning himself with his court comes from the Greek historian Ctesias (via Diodorus), not from poetry.",
+      "used_in": "story.json (facts[1])",
+      "sources": [
+        {
+          "title": "Sardanapalus",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Sardanapalus",
+          "says": "Explains that the Sardanapalus pyre legend stems from the Greek historian Ctesias (preserved in Diodorus Siculus), blending late Assyrian rulers."
+        },
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "States only that Sin-shar-ishkun died at the fall of Nineveh, giving no support to the self-immolation story."
+        }
+      ],
+      "status": "corrected",
+      "note": "story.json facts[1] currently calls the story 'griechische Dichtung'; replacement attributing it to Ctesias as legend is listed in check-b.md."
+    },
+    {
+      "id": "mesopotamien-17",
+      "claim": "Excavations at Nineveh's Halzi Gate uncovered the skeletons of at least twelve individuals, including children, inside an entrance narrowed with mudbricks to about two meters.",
+      "used_in": "film.json (scene 6, sentence 4); story.json (facts[3])",
+      "sources": [
+        {
+          "title": "Excavations at Nineveh: The Halzi Gate (Iraq 67, 2005)",
+          "publisher": "ResearchGate / Cambridge University Press (Diana Pickworth)",
+          "kind": "scholarly",
+          "url": "https://www.researchgate.net/publication/305826371_Excavations_at_Nineveh_The_Halzi_Gate",
+          "says": "Reports the emergency mudbrick narrowing of the Halzi Gate passage to ca. 2 meters and human skeletal remains (12-13 individuals, including children) in the 612 BCE destruction layer."
+        },
+        {
+          "title": "Alternative Explanations for Anomalous 14C Ages on Human Skeletons Associated with the 612 BCE Destruction of Nineveh (Radiocarbon 52, 2010)",
+          "publisher": "Cambridge University Press (R. E. Taylor et al.)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0033822200045422",
+          "says": "Analyzes nine radiocarbon measurements on three skeletons from the 612 BCE Halzi Gate destruction stratum."
+        },
+        {
+          "title": "Nineveh, the Great City (2017)",
+          "publisher": "Sidestone Press (D. Stronach chapter)",
+          "kind": "scholarly",
+          "url": "https://www.sidestone.com/openaccess/9789088904967.pdf",
+          "says": "Synthesizes the UC Berkeley Halzi Gate excavations and the 612 BCE battle remains."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by independent peer-reviewed archaeological and radiocarbon publications; counts in reports range between 12 and 13, so 'at least twelve' is accurate."
+    },
+    {
+      "id": "mesopotamien-18",
+      "claim": "After the fall of Nineveh in 612 BCE, the damaged chronicle names Nasibina alongside plunder and people of Rusapu brought to Nineveh, without explicitly confirming a sack of Nasibina itself.",
+      "used_in": "spec.json (regions.nasibina)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Year 14 contains a lacuna next to Nasibina before mentioning plunder, exiles, and people of Rusapu brought to the king at Nineveh."
+        }
+      ],
+      "status": "corrected",
+      "note": "Single primary source only (ABC 3). spec.json regions.nasibina currently states '612 v. Chr. von den Babyloniern geplündert' and needs the correction listed in check-b.md."
+    },
+    {
+      "id": "mesopotamien-19",
+      "claim": "Assur-uballit II became Assyrian king at Harran in 612 BCE, abandoned the city across the Euphrates in 610 BCE, and unsuccessfully besieged Harran with a large Egyptian army in summer 609 BCE, after which no Assyrian king is named.",
+      "used_in": "film.json (scene 7, sentences 1-3, 5); story.json (briefing.sides[1], closing); spec.json (regions.harran)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Years 14, 16, and 17 document Assur-uballit's accession in Harran, retreat in 610 BCE, and failed summer 609 BCE siege (Tammuz-Ululu) with Egyptian forces."
+        },
+        {
+          "title": "Nabopolassar",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Nabopolassar",
+          "says": "Confirms Assur-uballit's stand at Harran with Egyptian support and his final defeat around 610-609 BCE."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by ABC 3 and Britannica; note that ABC 3 Year 16 refers to the allied force against Harran as Umman-manda (widely identified with Medes, though scholarship notes the literary term)."
+    },
+    {
+      "id": "mesopotamien-20",
+      "claim": "Egypt's 26th Dynasty at Sais (Psamtik I, earlier installed under Assyrian rule after campaigns of 671-663 BCE, followed by Necho II in 610 BCE) became independent and later allied with Assyria; Necho II used Riblah on the Orontes as his headquarters after 609 BCE.",
+      "used_in": "film.json (scene 4, sentence 2); story.json (briefing.sides[3], facts[9]); spec.json (regions.delta, regions.hamath)",
+      "sources": [
+        {
+          "title": "Psamtik I",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Psamtik-I",
+          "says": "Details Assyrian conquest of Memphis (671 BCE) and Thebes (664/663 BCE), Psamtik I's appointment by Ashurbanipal, his subsequent independence, and later alliance with Assyria."
+        },
+        {
+          "title": "Necho II",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Necho-II",
+          "says": "Covers Necho II's succession in 610 BCE and his 609 BCE Levantine campaign to assist Assyria."
+        },
+        {
+          "title": "Necho II",
+          "publisher": "Livius.org (Jona Lendering)",
+          "kind": "encyclopedia",
+          "url": "https://www.livius.org/articles/person/necho-ii/",
+          "says": "Documents Necho II's headquarters at Riblah on the Orontes after 609 BCE (with 2 Kings 23:33)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Also flags two date corrections needed in dossier.md ('ab 671 v. Chr.' instead of 'in den 660er Jahren', and '652-648 v. Chr.' instead of '651-648 v. Chr.')."
+    },
+    {
+      "id": "mesopotamien-21",
+      "claim": "In 609 BCE, King Josiah of Judah went to meet Pharaoh Necho II at Megiddo and was killed there; whether a battle occurred is not unambiguously stated across the biblical sources.",
+      "used_in": "film.json (scene 7, sentence 4); story.json (facts[6]); spec.json (regions.samaria)",
+      "sources": [
+        {
+          "title": "2. Könige 23,29 (Lutherbibel 1912)",
+          "publisher": "bibel-online.net",
+          "kind": "primary",
+          "url": "https://www.bibel-online.net/buch/luther_1912/2_koenige/23/",
+          "says": "States briefly that Josiah went to meet Necho and Necho killed him at Megiddo when he saw him, without describing a pitched battle."
+        },
+        {
+          "title": "Josiah",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Josiah",
+          "says": "Reports Josiah's death at Megiddo in 609 BCE while intercepting Pharaoh Necho II (contrasting Kings and Chronicles)."
+        }
+      ],
+      "status": "corrected",
+      "note": "story.json facts[6] states the ambiguity accurately; film.json ('stellt sich ... entgegen') and spec.json regions.samaria ('fiel ... gegen Necho II.') imply a battle and need the corrections listed in check-b.md."
+    },
+    {
+      "id": "mesopotamien-22",
+      "claim": "From 609/608 BCE onward, the Babylonian chronicle records Babylonian military campaigns in Urartu.",
+      "used_in": "spec.json (regions.urartu)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Years 17 and 18 record Babylonian marches to the district of Urartu starting in 609/608 BCE."
+        }
+      ],
+      "status": "written",
+      "note": "Single primary source only (ABC 3); no independent second source found."
+    },
+    {
+      "id": "mesopotamien-23",
+      "claim": "Excavations at Ziyaret Tepe (ancient Tushhan on the upper Tigris) uncovered a late Assyrian archive (ca. 614-611 BCE), including a letter by the official Mannu-ki-libbali reporting that no personnel remained to assemble chariotry.",
+      "used_in": "spec.json (regions.schubria)",
+      "sources": [
+        {
+          "title": "Ziyaret Tepe Archaeological Project",
+          "publisher": "University of Cambridge, Department of Archaeology",
+          "kind": "scholarly",
+          "url": "https://www.arch.cam.ac.uk/research/projects/ziyaret-tepe-archaeological-project",
+          "says": "Describes the identification of Ziyaret Tepe with Assyrian Tushhan and the Neo-Assyrian archive excavated there."
+        },
+        {
+          "title": "Archaeologists unearth record of ancient Assyria's demise",
+          "publisher": "Popular Archaeology",
+          "kind": "press",
+          "url": "https://popular-archaeology.com/article/archaeologists-unearth-record-of-ancient-assyrias-demise-2/",
+          "says": "Reports T. Matney and J. MacGinnis's findings on tablet ZTT 22, Mannu-ki-libbali's despairing letter from Tushhan around 611 BCE."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent sources confirm the Tushhan archive and letter; the broken uakron.edu URL from dossier.md is excluded."
+    },
+    {
+      "id": "mesopotamien-24",
+      "claim": "In 605 BCE, Babylonian crown prince Nebuchadnezzar defeated the Egyptian army at Carchemish.",
+      "used_in": "film.json (scene 8, sentence 1); story.json (closing); spec.json (regions.karkemisch)",
+      "sources": [
+        {
+          "title": "ABC 5 (Jerusalem Chronicle, BM 21946)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/",
+          "says": "Records crown prince Nebuchadnezzar crossing the Euphrates and defeating the Egyptian army at Carchemish in 605 BCE."
+        },
+        {
+          "title": "Nebuchadnezzar II",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Nebuchadnezzar-II",
+          "says": "Confirms Nebuchadnezzar's decisive victory over Pharaoh Necho II at Carchemish in 605 BCE."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by primary chronicle and independent encyclopedia."
+    },
+    {
+      "id": "mesopotamien-25",
+      "claim": "Scholars debate whether Media formed a centralized empire or a loose tribal confederation, and Ecbatana is attested as a Median royal seat only from 550 BCE (Nabonidus Chronicle) and Herodotus, not in 615-612 BCE sources.",
+      "used_in": "film.json (scene 8, sentence 2); story.json (facts[5]); spec.json (regions.medien)",
+      "sources": [
+        {
+          "title": "Media",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/media/",
+          "says": "Reviews the evidence on Median political organization and the post-Assyrian division of territories."
+        },
+        {
+          "title": "Review of Lanfranchi, Roaf, Rollinger (eds.), Continuity of Empire (?): Assyria, Media, Persia",
+          "publisher": "Bryn Mawr Classical Review (James Muhly)",
+          "kind": "scholarly",
+          "url": "https://bmcr.brynmawr.edu/2004/2004.11.11/",
+          "says": "Summarizes the scholarly challenge (Liverani, Rollinger, et al.) to the idea of a centralized Median empire."
+        },
+        {
+          "title": "Ecbatana",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/ecbatana",
+          "says": "Notes that Ecbatana is first attested as the Median royal city in the Nabonidus Chronicle for 550/549 BCE and in Herodotus."
+        }
+      ],
+      "status": "corrected",
+      "note": "film.json and story.json facts[5] accurately reflect the debate; spec.json regions.medien ('von hier führte Kyaxares seine Heere nach Westen') and dossier.md ('Folgen') need the corrections listed in check-b.md."
+    },
+    {
+      "id": "mesopotamien-26",
+      "claim": "In 597 BCE, Nebuchadnezzar II captured Jerusalem and deported captives to Babylonia.",
+      "used_in": "film.json (scene 8, sentence 3)",
+      "sources": [
+        {
+          "title": "ABC 5 (Jerusalem Chronicle, BM 21946)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/",
+          "says": "Records the capture of Jerusalem on 2 Adar (15/16 March 597 BCE), seizure of the king, and appointment of a new ruler."
+        },
+        {
+          "title": "Nebuchadnezzar II",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Nebuchadnezzar-II",
+          "says": "Confirms the 597 BCE capture of Jerusalem and the deportation of King Jehoiachin and Judean captives to Babylon."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Note: ABC 5 names the capture of Jerusalem and its king, while the broader deportations are attested in 2 Kings 24 and Britannica."
+    },
+    {
+      "id": "mesopotamien-27",
+      "claim": "In 539 BCE, Persian king Cyrus II entered Babylon.",
+      "used_in": "film.json (scene 8, sentence 4); story.json (closing)",
+      "sources": [
+        {
+          "title": "ABC 7 (Nabonidus Chronicle, BM 35382)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle/",
+          "says": "Records Cyrus's forces capturing Babylon and Cyrus entering the city in October 539 BCE."
+        },
+        {
+          "title": "Cyrus the Great",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Cyrus-the-Great",
+          "says": "Confirms Cyrus II's conquest and entry into Babylon in October 539 BCE."
+        },
+        {
+          "title": "Cyrus Cylinder (BM 90920 / 1880,0617.1941)",
+          "publisher": "The British Museum",
+          "kind": "museum",
+          "url": "https://www.britishmuseum.org/collection/object/W_1880-0617-1941",
+          "says": "Contemporary Akkadian clay cylinder commemorating Cyrus's entry into Babylon in 539 BCE."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by independent primary and encyclopedic/museum sources."
+    },
+    {
+      "id": "mesopotamien-28",
+      "claim": "Ancient Arbela, today's Erbil, has remained inhabited up to the present day.",
+      "used_in": "film.json (scene 8, sentence 5); story.json (facts[10])",
+      "sources": [
+        {
+          "title": "Erbil Citadel",
+          "publisher": "UNESCO World Heritage Centre",
+          "kind": "archive",
+          "url": "https://whc.unesco.org/en/list/1437/",
+          "says": "Documents Erbil (ancient Arbela) as one of the longest continuously inhabited settlements in the world."
+        },
+        {
+          "title": "Erbil",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Erbil",
+          "says": "Identifies modern Erbil with ancient Arbela and notes continuous habitation for millennia."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent sources confirm continuity from ancient Arbela to modern Erbil."
+    },
+    {
+      "id": "mesopotamien-29",
+      "claim": "The cuneiform tablet BM 21901 in the British Museum measures about 13.6 by 7.1 cm (132 by 69 mm in Grayson/Livius) and records the years 616-609 BCE (plus fragments to 608/607 BCE), not the entire war from 626 BCE.",
+      "used_in": "story.json (facts[0])",
+      "sources": [
+        {
+          "title": "Tablet BM 21901 / 1896,0409.6 (Fall of Nineveh Chronicle)",
+          "publisher": "The British Museum",
+          "kind": "museum",
+          "url": "https://www.britishmuseum.org/collection/object/W_1896-0409-6",
+          "says": "Catalogs BM 21901 (length ca. 13.65 cm, width ca. 7.14 cm) covering events of 616-609 BCE."
+        },
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Covers Nabopolassar's years 10-18 (616-608 BCE), listing dimensions as 132 x 69 mm."
+        }
+      ],
+      "status": "corrected",
+      "note": "story.json facts[0] currently says 'Den Verlauf des Krieges' and '13 mal 7 Zentimeter'; replacement ('Die Jahre 616 bis 609 v. Chr.' and 'knapp 14 mal 7 Zentimeter') is listed in check-b.md."
+    },
+    {
+      "id": "mesopotamien-30",
+      "claim": "A 2019 study proposed that a decades-long megadrought weakened the Assyrian heartland, though this remains a hypothesis rather than established consensus.",
+      "used_in": "story.json (facts[7])",
+      "sources": [
+        {
+          "title": "Role of climate in the rise and fall of the Neo-Assyrian Empire (Science Advances 5, 2019)",
+          "publisher": "AAAS / Science Advances (A. Sinha et al.)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1126/sciadv.aax6656",
+          "says": "Analyzes Kuna Ba cave speleothems in northern Iraq to argue that multi-decadal drought contributed to Assyria's collapse."
+        },
+        {
+          "title": "What felled the great Assyrian empire? A Yale professor weighs in",
+          "publisher": "Yale News",
+          "kind": "press",
+          "url": "https://news.yale.edu/2019/11/13/what-felled-great-assyrian-empire-yale-professor-weighs",
+          "says": "Summarizes the 2019 study with co-author Harvey Weiss while noting historical debate over causes of the collapse."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed as a published 2019 hypothesis; story.json explicitly notes 'Gesichert ist das nicht.'"
+    },
+    {
+      "id": "mesopotamien-31",
+      "claim": "The architectural reconstruction plate 'The Palaces of Nimroud Restored' in Layard's 1853 volume was designed by James Fergusson and depicts Nimrud (Kalach), whereas the remaining film picture captions match their museum and archival objects.",
+      "used_in": "film.json (pictures.palaeste, pictures.erstuermung, pictures.gefangene, pictures.pluenderung, pictures.babylon)",
+      "sources": [
+        {
+          "title": "The palaces of Nimroud [Nimrud]. Restored (after James Fergusson, in Layard 1853)",
+          "publisher": "New York Public Library Digital Collections",
+          "kind": "archive",
+          "url": "https://digitalcollections.nypl.org/items/510d47e2-9063-a3d9-e040-e00a18064a99",
+          "says": "Identifies the 1853 Plate 1 restoration of Nimrud as designed by James Fergusson for Austen Henry Layard."
+        },
+        {
+          "title": "Artist's impression of Assyrian palaces from The Monuments of Nineveh by Sir Austen Henry Layard, 1853",
+          "publisher": "Wikimedia Commons",
+          "kind": "archive",
+          "url": "https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_impression_of_Assyrian_palaces_from_The_Monuments_of_Nineveh_by_Sir_Austen_Henry_Layard,_1853.jpg",
+          "says": "Records the same plate with attribution to James Fergusson (1808-1886) and Layard (1817-1894)."
+        },
+        {
+          "title": "A Second Series of the Monuments of Nineveh, plate 40 - plunder of a city",
+          "publisher": "Wikimedia Commons",
+          "kind": "archive",
+          "url": "https://commons.wikimedia.org/wiki/File:A_Second_Series_of_the_Monuments_of_Nineveh,_plate_40_-_plunder_of_a_city,_possibly_Sidon.jpg",
+          "says": "Confirms 'pluenderung' as Layard's 1853 drawing after an Assyrian relief."
+        },
+        {
+          "title": "Philip Galle after Maarten van Heemskerck, Babylonis Muri (1572, NGA 156113)",
+          "publisher": "Wikimedia Commons / National Gallery of Art",
+          "kind": "museum",
+          "url": "https://commons.wikimedia.org/wiki/File:Philip_Galle,_after_Maerten_van_Heemskerck,_Babylonis_Muri_(The_Walls_of_Babylon),_1572,_NGA_156113.jpg",
+          "says": "Confirms 'babylon' as a 1572 16th-century engraving imagining Babylon."
+        }
+      ],
+      "status": "corrected",
+      "note": "film.json pictures.palaeste omits James Fergusson and Nimrud; replacement text is listed in check-b.md. Check B also verified Met 55.121.4a,b (324434), Met 32.143.5 (322612), pluenderung, and babylon via web/static/story/pictures.json."
+    },
+    {
+      "id": "mesopotamien-32",
+      "claim": "Describing Nabopolassar's rule as 'liberating' the south adopts his own royal inscription rhetoric rather than neutral historical language.",
+      "used_in": "story.json (briefing.sides[0].line)",
+      "sources": [
+        {
+          "title": "The Inscriptions of the Neo-Babylonian Dynasty (ribo/babylon7)",
+          "publisher": "ORACC / LMU Munich",
+          "kind": "primary",
+          "url": "https://oracc.museum.upenn.edu/ribo/babylon7/",
+          "says": "Shows Nabopolassar framing his war in royal propaganda as throwing off the Assyrian yoke with Marduk's help."
+        },
+        {
+          "title": "ABC 2 (Chronicle Concerning the Early Years of Nabopolassar)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-2-early-years-of-nabopolassar/",
+          "says": "Narrates the events soberly as armed struggles between Nabopolassar and Assyrian forces for cities like Babylon, Nippur, and Uruk."
+        }
+      ],
+      "status": "corrected",
+      "note": "story.json briefing.sides[0].line currently says 'König Nabopolassar hat den Süden befreit'; neutral replacement is listed in check-b.md."
+    },
+    {
+      "id": "mesopotamien-33",
+      "claim": "Anshan was a small kingdom in southwestern Iran ruled by Cyrus II's ancestors; whether it participated in the 626-609 BCE war is unattested.",
+      "used_in": "spec.json (regions.anschan)",
+      "sources": [
+        {
+          "title": "Cyrus the Great",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Cyrus-the-Great",
+          "says": "Notes Cyrus's ancestors (Teispes, Cyrus I, Cambyses I) as kings of Anshan in southwestern Iran."
+        },
+        {
+          "title": "ABC 7 (Nabonidus Chronicle, BM 35382)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle/",
+          "says": "Attests Cyrus II as king of Anshan in the mid-6th century BCE."
+        }
+      ],
+      "status": "corrected",
+      "note": "spec.json regions.anschan currently claims 'im Krieg unbeteiligt'; replacement stating nothing is known about participation is listed in check-b.md."
+    },
+    {
+      "id": "mesopotamien-34",
+      "claim": "Around 640 BCE, Ashurbanipal ruled an empire extending from Babylonia and the Sealand (with Ur near the Persian Gulf) through the Tigris heartland (Nineveh, Assur, Kalhu/Nimrud, Arbela) to Syria, Phoenicia (Tyre, Sidon), Samaria, and Philistia on the Mediterranean, while Egypt under Psamtik I (at Sais and Memphis) had already regained independence in the 650s BCE and Elam/Susa had been devastated around 646 BCE without permanent Assyrian provincial annexation.",
+      "used_in": "direction.json (start; scene 1, sentences 1-4: places ninive, assur, kalach, arbela, harran, karkemisch, tyros, ur, babylon, nippur, uruk, susa)",
+      "sources": [
+        {
+          "title": "Nimrud: Materialities of Assyrian Knowledge Production (Ancient Kalhu)",
+          "publisher": "ORACC / University of Pennsylvania",
+          "kind": "scholarly",
+          "url": "https://oracc.museum.upenn.edu/nimrud/",
+          "says": "Documents Kalhu (modern Nimrud) on the Tigris as the earlier Neo-Assyrian capital and military-administrative center alongside Nineveh, Assur, and Arbela."
+        },
+        {
+          "title": "ELAM i. The history of Elam",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/elam-i/",
+          "says": "Details Ashurbanipal's devastating sack of Susa around 646 BCE and the fragmented Neo-Elamite political landscape that followed prior to Persian absorption."
+        },
+        {
+          "title": "Psamtik I",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Psamtik-I",
+          "says": "Confirms that Psamtik I unified Egypt from Sais and threw off Assyrian control in the 650s BCE, well before 640 BCE."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Three independent scholarly/encyclopedic sources support the 640 BCE initial map state in direction.json."
+    },
+    {
+      "id": "mesopotamien-35",
+      "claim": "Neo-Assyrian kings enforced imperial rule through sieges and two-way mass deportations—including the conquest of Samaria (722/720 BCE, with deportations to Guzana on the Khabur and Media and counter-settlement from Babylonia), Sennacherib's siege of Lachish in Judah (701 BCE, depicted on Nineveh palace reliefs), and Esarhaddon's destruction of Sidon (677 BCE).",
+      "used_in": "direction.json (scene 2, sentences 1-4: places kalach, tyros, damaskus, sidon, samaria_stadt, lachisch, gosan; routes and battle at lachisch)",
+      "sources": [
+        {
+          "title": "Assyrian Empire Builders: Mass Deportation",
+          "publisher": "ORACC / University College London & University of Pennsylvania",
+          "kind": "scholarly",
+          "url": "http://oracc.museum.upenn.edu/saao/aebp/Essentials/Governors/Massdeportation/",
+          "says": "Explains Neo-Assyrian state-organized two-way population transfers across provinces, including deportations after Samaria's fall and depictions on palace reliefs."
+        },
+        {
+          "title": "Lachish",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Lachish",
+          "says": "Documents Sennacherib's 701 BCE siege and capture of the Judean fortress of Lachish and its commemoration on reliefs in his palace at Nineveh."
+        },
+        {
+          "title": "Sargon II",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Sargon-II",
+          "says": "Confirms the fall of Samaria, deportation of Israelites to Mesopotamia/Media, and resettlement of conquered peoples across Assyrian provinces."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corroborates the specific siege sites and two-way deportation routes drawn in direction.json scene 2."
+    },
+    {
+      "id": "mesopotamien-36",
+      "claim": "During the war for Babylonia (626-617 BCE), fighting centered on Babylon, Sippar, Nippur, and Uruk, Nabopolassar returned Susa's gods from Uruk to Susa (early 625 BCE), Der revolted against Assyria (623 BCE), and by 616 BCE Assyrian rule had receded from central/southern Syria and Samaria while Egypt extended influence over Philistia and Phoenicia.",
+      "used_in": "direction.json (scene 3, sentences 1-4: places assur, babylon, uruk, sippar, susa, nippur, der_stadt; areas 9-13, 24-27, 29)",
+      "sources": [
+        {
+          "title": "ABC 2 (Chronicle Concerning the Early Years of Nabopolassar, BM 25127)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-2-early-years-of-nabopolassar/",
+          "says": "Records fighting around Babylon, Sippar, Nippur, and Uruk, the flight of the Assyrian garrison from Babylon, the return of Susa's gods (Addaru 625 BCE), and Der's rebellion (623 BCE)."
+        },
+        {
+          "title": "Siege-Documents from Nippur (Iraq 17, 1955)",
+          "publisher": "Cambridge University Press (A. L. Oppenheim)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0021088900010688",
+          "says": "Confirms protracted siege warfare at Nippur during Nabopolassar's consolidation of Babylonia."
+        },
+        {
+          "title": "Psamtik I",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Psamtik-I",
+          "says": "Documents Egyptian expansion into Philistia (Ashdod) and the Levantine coast as Assyrian power waned."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Explains all map movements and territorial recolourings in direction.json scene 3 leading to the 616 BCE configuration."
+    },
+    {
+      "id": "mesopotamien-37",
+      "claim": "In 616 BCE Nabopolassar advanced up the Euphrates past Hindanu and defeated Assyrian and Mannaean forces at Gablini (Qablinu, near the Middle Euphrates/Khabur confluence) before an Egyptian-Assyrian army marched up to Gablini; in 615 BCE his siege of Assur failed against Sin-shar-ishkun's counteroffensive and he retreated to the fortress of Takritain (Takrit).",
+      "used_in": "direction.json (scene 4, sentences 1-4: places hindanu, gablini, sais, memphis, assur, takrit; area 7; routes, front, and battles)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Years 10-11 detail the submission of Suhu and Hindanu, the battle at Gablini (12 Abu 616 BCE), the Egyptian-Assyrian march, and the failed 615 BCE siege of Assur and retreat to Takritain."
+        },
+        {
+          "title": "Hindanu (Pleiades 894006)",
+          "publisher": "Pleiades Gazetteer of the Ancient World",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/894006",
+          "says": "Locates ancient Hindanu on the Middle Euphrates at approximately 34.39° N, 41.03° E, downstream from the Khabur confluence."
+        },
+        {
+          "title": "Mannea",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/mannea",
+          "says": "Corroborates Mannaean military aid to Assyria on the Euphrates in 616 BCE and Mannea's subsequent absorption by the Medes around 615 BCE."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Exact site of Gablini/Qablinu is unexcavated; placed on the Middle Euphrates near the Khabur confluence in accordance with scholarly historical geography."
+    },
+    {
+      "id": "mesopotamien-38",
+      "claim": "Between late 615 and 610 BCE, Median forces under Cyaxares seized Arrapha and absorbed Mannea and the Zagros borderlands, captured Tarbisu (Tell Sharif Khan, NNW of Nineveh) and sacked Assur in 614 BCE, joined Nabopolassar via the eastern Tigris plain (Arbela) to destroy Nineveh in 612 BCE, while Babylonian troops marched to Nasibina (612 BCE) and Assyrian administration on the Upper Tigris (Tushhan) collapsed around 611 BCE.",
+      "used_in": "direction.json (scenes 5-7: places ekbatana, arrapcha, tarbisu, kalach, assur, arbela, ninive, nasibina, tuschhan; areas 0-4, 15-17)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Years 11-16 record the Median invasion of Arrapha (late 615 BCE), capture of Tarbisu and sack of Assur (614 BCE), joint siege of Nineveh and Babylonian march to Nasibina (612 BCE), and campaigns toward Harran and Izalla."
+        },
+        {
+          "title": "Media",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/media/",
+          "says": "Corroborates Median advances through Arrapha, Tarbisu, Assur, and Nineveh and absorption of Mannea and northern highlands."
+        },
+        {
+          "title": "Ziyaret Tepe Archaeological Project",
+          "publisher": "University of Cambridge, Department of Archaeology",
+          "kind": "scholarly",
+          "url": "https://www.arch.cam.ac.uk/research/projects/ziyaret-tepe-archaeological-project",
+          "says": "Documents the terminal Neo-Assyrian administrative archive at Tushhan on the Upper Tigris ending around 611 BCE."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Explains the sequential loss of Assyria's eastern and northern territories on the film map from 614 to 610 BCE."
+    },
+    {
+      "id": "mesopotamien-39",
+      "claim": "After Assur-uballit II abandoned Harran across the Euphrates in 610 BCE, Pharaoh Necho II advanced north in 609 BCE past Megiddo and Riblah on the Orontes to Carchemish, failed with Assur-uballit to retake Harran from its Babylonian garrison in summer 609 BCE, and held Syria and Carchemish until Crown Prince Nebuchadnezzar defeated the Egyptians at Carchemish and pursued them through Hamath in 605 BCE.",
+      "used_in": "direction.json (scene 7, sentences 1-5; scene 8, sentences 1-2: places harran, karkemisch, megiddo, ribla, hamath_stadt; areas 5, 6, 8, 23-27, 30)",
+      "sources": [
+        {
+          "title": "ABC 3 (Fall of Nineveh Chronicle, BM 21901)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/",
+          "says": "Years 16-17 record Assur-uballit's 610 BCE withdrawal across the Euphrates and the failed summer 609 BCE Egyptian-Assyrian siege of the Babylonian garrison in Harran."
+        },
+        {
+          "title": "ABC 5 (Jerusalem Chronicle, BM 21946)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-5-jerusalem-chronicle/",
+          "says": "Records Nebuchadnezzar crossing the Euphrates at Carchemish in 605 BCE, defeating the Egyptian army, and overtaking the fleeing remnants in the district of Hamath."
+        },
+        {
+          "title": "Necho II",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Necho-II",
+          "says": "Confirms Necho II's 609 BCE march through Megiddo to Syria/Euphrates, Egyptian control in Syria (with headquarters at Riblah), and defeat by Nebuchadnezzar at Carchemish in 605 BCE."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Explains why Carchemish and Syria turn Egyptian in 609 BCE (eliminating the last Assyrian territory on the map) before turning Babylonian in 605 BCE."
+    },
+    {
+      "id": "mesopotamien-40",
+      "claim": "Cyrus II of Persia (Anshan) conquered Media (capturing Ecbatana in 550/549 BCE) and Elam, defeated Nabonidus's Babylonian army at Opis on the Tigris in October 539 BCE, took Sippar without a fight, and entered Babylon, bringing Iran, Mesopotamia, and the Levant under Persian rule while Egypt remained independent until 525 BCE.",
+      "used_in": "direction.json (scene 8, sentence 4: side persien; places anschan, susa, opis, sippar, babylon; areas 0-30)",
+      "sources": [
+        {
+          "title": "ABC 7 (Nabonidus Chronicle, BM 35382)",
+          "publisher": "Livius.org (after Grayson 1975 / Glassner 2004)",
+          "kind": "primary",
+          "url": "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle/",
+          "says": "Records Cyrus's conquest of Astyages and Ecbatana (550/549 BCE) and his October 539 BCE victory at Opis on the Tigris, bloodless capture of Sippar, and entry into Babylon."
+        },
+        {
+          "title": "CYRUS iii. Cyrus II The Great",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/cyrus-iii-cyrus-ii-the-great",
+          "says": "Details Cyrus's rise from Anshan, subjugation of Media and Elam, victory at Opis, capture of Sippar and Babylon in October 539 BCE, and acquisition of the Neo-Babylonian territories west to the Levant (prior to Cambyses' 525 BCE conquest of Egypt)."
+        },
+        {
+          "title": "Opis (Pleiades 894056)",
+          "publisher": "Pleiades Gazetteer of the Ancient World",
+          "kind": "scholarly",
+          "url": "https://pleiades.stoa.org/places/894056",
+          "says": "Locates ancient Opis on the Tigris north of Babylon at approximately 33.18° N, 44.70° E."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Explains Cyrus's route from Anshan and Susa via Opis and Sippar to Babylon and why Egypt (32, 33) stays independent in 539 BCE."
+    }
+  ]
+}

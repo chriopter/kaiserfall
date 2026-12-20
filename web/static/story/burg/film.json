@@ -1,0 +1,89 @@
+{
+ "title": "Der Sturm auf Grauwacht",
+ "subtitle": "Fiktives Szenario: zwei Heere vor einer Burg",
+ "scenes": [
+  {
+   "title": "Die Burg am See",
+   "place": "Kernburg",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Die Burg Grauwacht hat es nie gegeben.",
+    "Sie liegt an einem See, hinter einem Graben und drei Mauern.",
+    "Zweihundert Jahre lang hat sie niemand erobert.",
+    "Heute früh stehen gleich zwei Heere vor den Toren."
+   ]
+  },
+  {
+   "title": "Zelte vor der Mauer",
+   "place": "Heerlager",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Süden wächst über Nacht eine Stadt aus Zelten.",
+    "Steinschleudern rollen an den Graben. Der erste Stein trifft den Hungerturm.",
+    "Aus dem Wald im Osten kommen die Waldleute. Eingeladen hat sie niemand."
+   ]
+  },
+  {
+   "title": "Vier Brücken",
+   "place": "Vorburg",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Über den Graben führen nur vier Brücken, und hinter jeder wartet ein Tor.",
+    "Das Heer stürmt die Vorburg. Die Brücke ist so schmal, dass nur die ersten Reihen kämpfen.",
+    "Beim dritten Anlauf bricht das Tor."
+   ]
+  },
+  {
+   "title": "Von Hof zu Hof",
+   "place": "Torzwinger",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Hinter dem Tor liegt keine Beute, sondern die nächste Mauer.",
+    "Das Heer nimmt erst die Marktgasse, dann den Schmiedehof.",
+    "Wer den ganzen Zwinger hält, bekommt Verstärkung. Er muss nur alle Tore zugleich bewachen."
+   ]
+  },
+  {
+   "title": "Der Kahn am Galgenhügel",
+   "place": "Waldseite",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Die Waldleute versuchen es ohne Brücke. Am Galgenhügel liegt ein alter Kahn.",
+    "In der Nacht setzen sie zum Falkenturm über.",
+    "Am Morgen weht ihre Fahne über dem Turnierplatz. Das Heer erfährt es als Letztes."
+   ]
+  },
+  {
+   "title": "Der letzte Turm",
+   "place": "Bergfried",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "In die Kernburg führen drei Tore, in den Bergfried nur zwei.",
+    "Das Heer steht im Burghof, die Waldleute stehen im Rittersaal. Zwischen ihnen hält Grauwacht den letzten Turm.",
+    "Oben brennt noch Licht.",
+    "Wer morgen dort oben steht, entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "heer": "DAS HEER",
+  "burg": "GRAUWACHT",
+  "wald": "DIE WALDLEUTE",
+  "vorburg": "Vorburg",
+  "hunger": "Hungerturm",
+  "markt": "Marktgasse",
+  "schmiede": "Schmiedehof",
+  "galgen": "Galgenhügel",
+  "falke": "Falkenturm",
+  "turnier": "Turnierplatz",
+  "hof": "Burghof",
+  "saal": "Rittersaal",
+  "berg": "Bergfried",
+  "zelte": "Zeltstadt"
+ },
+ "pictures": {
+  "burg-mauer": "Grauwacht am Abend",
+  "burg-sturm": "Der Kampf um die Vorburg",
+  "burg-bergfried": "Nacht über dem Bergfried"
+ }
+}

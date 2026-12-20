@@ -1,0 +1,98 @@
+{
+ "id": "nordamerika",
+ "title": "Der Krieg um den Kontinent",
+ "war": "Der Siebenjährige Krieg in Nordamerika",
+ "dates": "1754 – 1763",
+ "briefing": {
+  "headline": "Der Krieg um den Kontinent",
+  "date": "1754 bis 1763",
+  "place": "Nordamerika vom Sankt-Lorenz-Golf über die Großen Seen und das Ohiotal bis zum Golf von Mexiko und nach Havanna",
+  "facts": [
+   "Mai 1754: ein Gefecht in einer Waldschlucht nahe dem Ohio. Einen der Trupps führt George Washington.",
+   "Auf einen französischen Siedler kommen etwa zwanzig britische Kolonisten.",
+   "Das Land dazwischen gehört eigenständigen indigenen Nationen mit eigenen Zielen."
+  ],
+  "situation": [
+   "Sommer 1754: Frankreich hat eine Kette von Forts bis zur Ohio-Gabelung gebaut, auf dem Land der Nationen am Ohio. Die britischen Kolonien sind volkreich, aber uneins. Neufrankreich ist dünn besiedelt und auf seine Verbündeten angewiesen."
+  ],
+  "sides": [
+   {
+    "id": "grossbritannien",
+    "name": "Großbritannien und seine Kolonien",
+    "leader": "König Georg II., ab 1760 Georg III.; 1757–1761 Minister William Pitt; dreizehn Kolonien",
+    "line": "volkreiche Kolonien, stärkste Flotte",
+    "human": true,
+    "minor": false,
+    "color": "#b3261e",
+    "short": "Großbritannien"
+   },
+   {
+    "id": "frankreich",
+    "name": "Frankreich (Neufrankreich)",
+    "leader": "König Ludwig XV.; Gouverneur Vaudreuil, General Montcalm",
+    "line": "wenige Siedler, viele Forts und Verbündete",
+    "human": false,
+    "minor": false,
+    "color": "#3b6fb6",
+    "short": "Frankreich"
+   },
+   {
+    "id": "haudenosaunee",
+    "name": "Haudenosaunee (Irokesenbund)",
+    "leader": "Großer Rat von Onondaga; sechs Nationen",
+    "line": "Bund der Sechs Nationen, lange neutral",
+    "human": false,
+    "minor": true,
+    "color": "#6a4c93",
+    "short": "Haudenosaunee"
+   },
+   {
+    "id": "westliche_nationen",
+    "name": "Nationen des Ohiolandes und der Großen Seen",
+    "leader": "Lenape, Shawnee, Odawa, Ojibwe, Potawatomi, Wyandot und Miami; keine gemeinsame Führung",
+    "line": "viele Nationen, jede für sich",
+    "human": false,
+    "minor": true,
+    "color": "#3d7a3a",
+    "short": "Ohio-Nationen"
+   },
+   {
+    "id": "cherokee",
+    "name": "Cherokee",
+    "leader": "Räte der Städte; Attakullakulla, Oconostota",
+    "line": "erst Verbündete der Briten, ab 1759 im Krieg",
+    "human": false,
+    "minor": true,
+    "color": "#c77d2e",
+    "short": "Cherokee"
+   },
+   {
+    "id": "spanien",
+    "name": "Spanien",
+    "leader": "König Ferdinand VI., ab 1759 Karl III.",
+    "line": "hält Florida und Havanna",
+    "human": false,
+    "minor": true,
+    "color": "#e0b100",
+    "short": "Spanien"
+   }
+  ]
+ },
+ "closing": [
+  "Im Februar 1763 schloss man in Paris Frieden. Frankreich trat Kanada und das Land östlich des Mississippi außer New Orleans an Großbritannien ab. Das Land westlich davon samt New Orleans hatte es schon Ende 1762 Spanien überlassen. Spanien gab Florida und erhielt Havanna zurück. Die indigenen Nationen wurden nicht gefragt. Noch im selben Jahr griffen viele von ihnen unter Führung von Obwandiyag (Pontiac) und anderen die britischen Forts an. Die Kriegsschulden führten zu Steuern, gegen die sich die Kolonien zwölf Jahre später erhoben."
+ ],
+ "facts": [
+  "Wer in der Schlucht von Jumonville zuerst schoss, weiß niemand. Washington schrieb danach, er habe die Kugeln pfeifen hören, und der Klang habe etwas Reizvolles.",
+  "Bei der Übergabe von Fort Necessity unterschrieb Washington ein französisches Schriftstück, das von der Ermordung eines Offiziers sprach. Die Stelle sei ihm falsch übersetzt worden, sagte er später.",
+  "Vor Fort Carillon schlugen 1758 etwa 3 800 Verteidiger unter Montcalm ein britisches Heer von über 15 000 Mann zurück.",
+  "In Easton verhandelten 1758 Haudenosaunee, Lenape und weitere Nationen mit den Briten. Pennsylvania gab dabei Land westlich der Alleghenies zurück.",
+  "Vor Québec standen sich 1759 zwei etwa gleich starke Heere von je rund 4 500 Mann gegenüber. Beide Befehlshaber, Wolfe und Montcalm, starben an ihren Wunden.",
+  "Havanna fiel 1762 nach zwei Monaten Belagerung an die Briten. Im Frieden tauschten sie die Stadt gegen Florida.",
+  "Viele vertriebene Akadier fanden später in Louisiana eine neue Heimat. Aus ihrem Namen wurde dort das Wort «Cajun».",
+  "Am Frieden von Paris 1763 war keine indigene Nation beteiligt. Wenige Monate später griffen mehrere von ihnen die britischen Forts an den Großen Seen an.",
+  "Die Haudenosaunee, das «Volk des Langhauses», sind ein Bund von sechs Nationen: Mohawk, Oneida, Onondaga, Cayuga, Seneca und Tuscarora.",
+  "Den Anführer Pontiac kannten die Odawa als Obwandiyag. Er bestand darauf, dass ein Frieden mit den Briten kein Verzicht auf das Land sei.",
+  "Ab 1755 ließen britische Behörden etwa 10 000 Akadier deportieren. Tausende starben.",
+  "Montréal kapitulierte am 8. September 1760. Erst der Friede von Paris beendete 1763 die französische Herrschaft in Kanada auch rechtlich."
+ ]
+}

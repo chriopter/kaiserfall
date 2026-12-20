@@ -1,0 +1,683 @@
+{
+ "scenario": "weltkrieg",
+ "checked": "2026-12-16",
+ "method_note": "Check B, independent check of the 20 key claims followed by settlement of check-a.md at the sources. No shell and no direct page-fetch tool was available; evidence comes from a web search tool returning summaries plus redirect links showing only the domain. An empty 'url' means the page address could not be resolved directly and none was invented. A url copied from the scenario's own files is marked in 'says' as 'path not opened'. See check-b.md.",
+ "claims": [
+  {
+   "id": "c01",
+   "claim": "In 1914 Germany was allied with Austria-Hungary and Italy (Triple Alliance); France, Russia and Britain had drawn together (1892/94 alliance, 1904 and 1907 understandings).",
+   "used_in": "film.json scene 1 sentence 2; dossier.md 'Bündnisse als Teams'",
+   "sources": [
+    {"title": "World War I", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "https://www.britannica.com/event/World-War-I", "says": "Overview of the alliance system and the Triple Alliance; url from dossier.md, path not opened."},
+    {"title": "The family relationships that couldn't stop World War I", "publisher": "Brookings Institution", "kind": "scholarly", "url": "https://www.brookings.edu/articles/the-family-relationships-that-couldnt-stop-world-war-i/", "says": "Mentions the Franco-Russian alliance and the Anglo-Russian entente; url from dossier.md, path not opened."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c02",
+   "claim": "On 28 June 1914 the Bosnian Serb Gavrilo Princip shot Archduke Franz Ferdinand and his wife Sophie in Sarajevo.",
+   "used_in": "film.json scene 2 sentence 1; story.json briefing.facts[0]",
+   "sources": [
+    {"title": "Attentat von Sarajewo / Julikrise (LeMO)", "publisher": "Deutsches Historisches Museum", "kind": "museum", "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/attentat-von-sarajewo", "says": "Franz Ferdinand and Sophie shot by Princip on 28 June 1914; url from quellen.md, path not opened."},
+    {"title": "Assassination of Archduke Franz Ferdinand / World War I", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Bosnian Serb Gavrilo Princip shot Archduke Franz Ferdinand and his wife Sophie in Sarajevo on 28 June 1914."},
+    {"title": "La Domenica del Corriere no. 27, 5-12 July 1914 (catalogue entry)", "publisher": "Ministero della Cultura (cultura.gov.it)", "kind": "archive", "url": "", "says": "Beltrame's cover 'L'assassinio a Serajevo dell'arciduca Francesco Ferdinando ... e di sua moglie'."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c03",
+   "claim": "Germany assured Austria-Hungary of support (5/6 July); Vienna sent an ultimatum (23 July) and declared war on Serbia on 28 July; Russia mobilised (30 July); Germany declared war on Russia (1 Aug) and France (3 Aug) and invaded neutral Belgium; Britain entered the war on 4 August.",
+   "used_in": "film.json scene 2 sentences 2-4",
+   "sources": [
+    {"title": "Juli-Krise 1914 (LeMO)", "publisher": "Deutsches Historisches Museum", "kind": "museum", "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/juli-krise-1914", "says": "Blank cheque 5/6 July, ultimatum 23 July, declarations 1 and 3 August, invasion of Belgium; url from quellen.md, path not opened."},
+    {"title": "World War I (July Crisis)", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Austria-Hungary declared war on Serbia on 28 July; Germany violated Belgian neutrality and Britain entered the war on 4 August 1914."},
+    {"title": "Course material on the outbreak of the First World War", "publisher": "The Open University (open.edu)", "kind": "scholarly", "url": "", "says": "German troops entered Belgium and Britain declared war on 4 August 1914."}
+   ],
+   "status": "confirmed",
+   "note": "Luxembourg was occupied on 2 August (see c35)."
+  },
+  {
+   "id": "c04",
+   "claim": "German troops killed about 6,500 civilians in Belgium and France in August-October 1914 (Horne and Kramer).",
+   "used_in": "film.json scene 3 sentence 1",
+   "sources": [
+    {"title": "German Atrocities, 1914: A History of Denial (Horne/Kramer 2001), referenced in 1914-1918-online", "publisher": "1914-1918-online (FU Berlin)", "kind": "scholarly", "url": "", "says": "Cites Horne and Kramer (Yale UP 2001) on German atrocities against civilians in Belgium and France in 1914."},
+    {"title": "German Atrocities, 1914: A History of Denial (J. Horne, A. Kramer, Yale UP 2001), review", "publisher": "H-Soz-Kult (hsozkult.de)", "kind": "scholarly", "url": "", "says": "Review of Horne/Kramer: about 6,500 civilians deliberately killed, franc-tireur delusion."},
+    {"title": "Horne/Kramer review", "publisher": "H-Net (h-net.org)", "kind": "scholarly", "url": "", "says": "Same finding; independent review of Horne and Kramer (2001)."}
+   ],
+   "status": "confirmed",
+   "note": "All cited reviews and summaries depend on Horne and Kramer (2001) archival findings; quellen.md cites the book only via Wikipedia 'Rape of Belgium' and should cite Horne and Kramer directly."
+  },
+  {
+   "id": "c05",
+   "claim": "French and British forces halted the German advance on the Marne in September 1914.",
+   "used_in": "film.json scene 3 sentence 2",
+   "sources": [
+    {"title": "First Battle of the Marne", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "6-12 September 1914; Franco-British counter-offensive halts German advance."},
+    {"title": "Kriegsverlauf (LeMO)", "publisher": "Deutsches Historisches Museum", "kind": "museum", "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf", "says": "Marne and transition to trench warfare; url from quellen.md, path not opened."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c06",
+   "claim": "At Tannenberg (26-30 August 1914) the Russian Second Army was encircled and defeated.",
+   "used_in": "film.json scene 3 sentence 3; spec.json features battle 'Tannenberg 1914'",
+   "sources": [
+    {"title": "Battle of Tannenberg", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Dates and encirclement of Samsonov's Second Army."},
+    {"title": "Tannenberg 1914 (LeMO)", "publisher": "Deutsches Historisches Museum", "kind": "museum", "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/tannenberg-1914", "says": "url from quellen.md, path not opened."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c07",
+   "claim": "By late 1914 the Western Front ran from the North Sea coast at Nieuwpoort to the Swiss border.",
+   "used_in": "film.json scene 3 sentence 4 ('vom Ärmelkanal')",
+   "sources": [
+    {"title": "Stad Diksmuide, history of the Yser front", "publisher": "City of Diksmuide (diksmuide.be)", "kind": "archive", "url": "", "says": "Front anchored at Nieuwpoort on the North Sea coast."},
+    {"title": "Western Front", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Continuous trench line stretched from Nieuwpoort on the North Sea to the Swiss border."},
+    {"title": "The Yser Front / Ganzepoot at Nieuwpoort", "publisher": "thebignote.com", "kind": "scholarly", "url": "", "says": "October 1914 Battle of the Yser anchored the northern end of the Western Front at Nieuwpoort on the North Sea."}
+   ],
+   "status": "disputed",
+   "note": "Historical fact is confirmed by three independent sources, but film.json still says 'Ärmelkanal' (English Channel) instead of 'Nordsee'. Correction F2 in check-b.md."
+  },
+  {
+   "id": "c08",
+   "claim": "New Zealand occupied German Samoa (29 August 1914) and Australia German New Guinea (September 1914).",
+   "used_in": "film.json scene 4 sentence 1",
+   "sources": [
+    {"title": "Samoa occupation 1914", "publisher": "NZHistory, Manatu Taonga (nzhistory.govt.nz)", "kind": "archive", "url": "", "says": "NZ force lands at Apia on 29 August 1914."},
+    {"title": "Australian Naval and Military Expeditionary Force", "publisher": "Department of Veterans' Affairs (dva.gov.au); Royal Australian Navy (navy.gov.au)", "kind": "archive", "url": "", "says": "NZ occupied Samoa 29 August 1914; Bita Paka 11 September 1914; German New Guinea surrenders in September."}
+   ],
+   "status": "confirmed",
+   "note": "quellen.md relies on Wikipedia here and should be updated."
+  },
+  {
+   "id": "c09",
+   "claim": "Japan, with a small British force, took Tsingtao (7 November 1914) and occupied the German North Pacific islands in October 1914.",
+   "used_in": "film.json scene 4 sentence 2",
+   "sources": [
+    {"title": "Siege of Tsingtao", "publisher": "National Army Museum (nam.ac.uk)", "kind": "museum", "url": "", "says": "British contingent joined the Japanese siege of Tsingtao."},
+    {"title": "Tsingtao / Kiautschou and Pacific islands", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Tsingtao surrendered 7 November 1914; Japanese capture of German Micronesian islands in 1914."},
+    {"title": "Pacific Islands / Tsingtao", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Japan occupied the Mariana, Caroline and Marshall Islands in October 1914 and captured Tsingtao on 7 November 1914."}
+   ],
+   "status": "confirmed",
+   "note": "quellen.md relies on Wikipedia here and should be updated."
+  },
+  {
+   "id": "c10",
+   "claim": "Togo (Aug 1914), South West Africa (July 1915) and Kamerun (Feb 1916) fell to the Allies by early 1916.",
+   "used_in": "film.json scene 4 sentence 3",
+   "sources": [
+    {"title": "Deutsch-Südwestafrika 1914/15 (LeMO)", "publisher": "Deutsches Historisches Museum", "kind": "museum", "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/krieg-in-deutsch-suedwestafrika-191415", "says": "Surrender July 1915; url from quellen.md, path not opened."},
+    {"title": "African campaigns (Togo, South West Africa, Kamerun)", "publisher": "National Army Museum (nam.ac.uk)", "kind": "museum", "url": "", "says": "Togo surrendered August 1914, German South West Africa 9 July 1915, Mora in Kamerun February 1916."},
+    {"title": "African theatre of World War I", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Togo 26 August 1914, German South West Africa 9 July 1915, Kamerun concluded Feb/March 1916."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c11",
+   "claim": "Fighting in East Africa lasted until November 1918; the last German force surrendered at Abercorn on 25 November 1918.",
+   "used_in": "film.json scene 4 sentence 4; story.json facts[7]; dossier.md [8]",
+   "sources": [
+    {"title": "The final hour: the end of the First World War in East Africa", "publisher": "Commonwealth War Graves Commission", "kind": "archive", "url": "https://www.cwgc.org/our-work/blog/the-final-hour-the-end-of-the-first-world-war-in-east-africa/", "says": "Ceasefire learned 14 Nov, surrender at Abercorn 25 Nov 1918; url from dossier.md, path not opened."},
+    {"title": "East Africa campaign / Abercorn", "publisher": "National Army Museum (nam.ac.uk)", "kind": "museum", "url": "", "says": "Lettow-Vorbeck surrendered at Abercorn on 25 November 1918."},
+    {"title": "Western Front Association article on Abercorn", "publisher": "westernfrontassociation.com", "kind": "scholarly", "url": "", "says": "Formal laying down of arms at Abercorn, 25 November 1918."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c12",
+   "claim": "Estimates of African carriers who died in the East Africa campaign start at about 100,000 and range up to about 300,000.",
+   "used_in": "film.json scene 4 sentence 5; story.json facts[8]",
+   "sources": [
+    {"title": "East Africa campaign", "publisher": "National Army Museum", "kind": "museum", "url": "", "says": "About 95,000 carriers died on the British side; elsewhere 'around 100,000 on both sides' (summaries disagree)."},
+    {"title": "Articles on carriers and the East Africa campaign (M. Pesek and others)", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Estimates of carrier deaths from 100,000 to 300,000."},
+    {"title": "The Carrier Corps (G. Hodges), bibliographic entry", "publisher": "africabib.org", "kind": "scholarly", "url": "", "says": "Hodges estimates at least 95,000 to over 100,000 dead on the British side alone."}
+   ],
+   "status": "disputed",
+   "note": "Range 100,000-300,000 confirmed, but film.json and story.json give only the lower bound ('rund 100 000'). Correction Z1 in check-b.md. quellen.md url nam.ac.uk/explore/east-africa-campaign not confirmed."
+  },
+  {
+   "id": "c13",
+   "claim": "The Ottoman Empire signed a secret alliance with Germany on 2 August 1914, attacked Russian ports on 29 October and was at war with Russia (2 Nov) and Britain and France (5 Nov).",
+   "used_in": "film.json scene 5 sentence 1; dossier.md 'Mittelmächte'",
+   "sources": [
+    {"title": "Warfare 1914-1918 (Ottoman Empire/Middle East)", "publisher": "1914-1918-online", "kind": "scholarly", "url": "https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-ottoman-empiremiddle-east/", "says": "Entry into the war in late October/November 1914; url from dossier.md, path not opened."},
+    {"title": "Journal article on Ottoman entry", "publisher": "historystudies.net", "kind": "scholarly", "url": "", "says": "Secret alliance of 2 August, armed neutrality, Black Sea raid."},
+    {"title": "Ottoman entry / Black Sea Raid", "publisher": "National Army Museum (nam.ac.uk)", "kind": "museum", "url": "", "says": "Secret treaty 2 August 1914 and 29 October 1914 Black Sea attack on Russian ports."}
+   ],
+   "status": "confirmed",
+   "note": "dossier.md [11] and [13] are Wikipedia; replace."
+  },
+  {
+   "id": "c14",
+   "claim": "Allied troops, including many Australians and New Zealanders, landed at Gallipoli on 25 April 1915 and withdrew by 9 January 1916.",
+   "used_in": "film.json scene 5 sentence 2",
+   "sources": [
+    {"title": "Gallipoli", "publisher": "Australian War Memorial", "kind": "museum", "url": "https://www.awm.gov.au/articles/encyclopedia/gallipoli", "says": "Landing 25 April 1915 and evacuation January 1916; url from quellen.md, path not opened."},
+    {"title": "Gallipoli campaign", "publisher": "Department of Veterans' Affairs (dva.gov.au)", "kind": "archive", "url": "", "says": "Anzac/Suvla evacuated December 1915, Helles 9 January 1916."}
+   ],
+   "status": "confirmed",
+   "note": "About eight and a half months."
+  },
+  {
+   "id": "c15",
+   "claim": "At least 664,000 and possibly as many as 1.2 million Armenians died in the genocide of 1915-16.",
+   "used_in": "film.json scene 5 sentences 3-4",
+   "sources": [
+    {"title": "The Armenian Genocide (1915-16): In Depth", "publisher": "United States Holocaust Memorial Museum", "kind": "museum", "url": "https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth", "says": "'At least 664,000 and possibly as many as 1.2 million died...'; url from quellen.md; search confirms title at this path, not opened."},
+    {"title": "Armenian Genocide Museum-Institute", "publisher": "armenian-genocide.org / genocide-museum.am", "kind": "museum", "url": "", "says": "Documents the genocide and notes estimates up to 1.5 million."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c16",
+   "claim": "The Battle of Verdun lasted from 21 February to 18 December 1916 with roughly 700,000 French and German casualties combined.",
+   "used_in": "film.json scene 6 sentences 1-2",
+   "sources": [
+    {"title": "Mémorial de Verdun", "publisher": "memorial-verdun.fr", "kind": "museum", "url": "", "says": "Ten months of battle; total casualties about 700,000 (300,000-400,000 on each side)."},
+    {"title": "Battle of Verdun", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "21 February - 18 December 1916 and casualty ranges."}
+   ],
+   "status": "confirmed",
+   "note": "quellen.md url iwm.org.uk/history/first-world-war/western-front/verdun not confirmed; its '330 000' differs from the usual 337,000."
+  },
+  {
+   "id": "c17",
+   "claim": "On 1 July 1916 the British Army suffered 57,470 casualties at the Somme, 19,240 of them dead.",
+   "used_in": "film.json scene 6 sentence 3",
+   "sources": [
+    {"title": "Somme 1916", "publisher": "Commonwealth War Graves Commission", "kind": "archive", "url": "", "says": "Bloodiest day in British military history."},
+    {"title": "Battle of the Somme", "publisher": "National Army Museum", "kind": "museum", "url": "", "says": "57,470 casualties, 19,240 killed."}
+   ],
+   "status": "confirmed",
+   "note": "quellen.md url iwm.org.uk/history/first-world-war/somme not confirmed."
+  },
+  {
+   "id": "c18",
+   "claim": "Soldiers from India and from North and West Africa fought on the Western Front.",
+   "used_in": "film.json scene 6 sentence 4",
+   "sources": [
+    {"title": "Indian Corps / Colonial troops articles", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Indian Corps (~90,000 combat troops) and French North and West African tirailleurs on the Western Front."},
+    {"title": "India in the First World War (statistics)", "publisher": "University of Manchester (manchester.ac.uk)", "kind": "scholarly", "url": "", "says": "About 138,000 Indians served in France and Flanders."},
+    {"title": "Indian Forces on the Western Front", "publisher": "Embassy of India Brussels (indianembassybrussels.gov.in) / Western Front Association", "kind": "archive", "url": "", "says": "Indian Expeditionary Force A (Lahore and Meerut divisions) landed Marseille Sept 1914; notes French North/West African tirailleurs on the Western Front."}
+   ],
+   "status": "confirmed",
+   "note": "quellen.md relies on Wikipedia for Indian and Senegalese troops; replace with 1914-1918-online."
+  },
+  {
+   "id": "c19",
+   "claim": "The Brusilov Offensive (from 4 June 1916) broke the Austro-Hungarian front at very heavy Russian cost.",
+   "used_in": "film.json scene 6 sentence 5",
+   "sources": [
+    {"title": "Brusilov Offensive", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Launch 4 June 1916; Austro-Hungarian collapse; heavy Russian losses (around 1 million casualties)."},
+    {"title": "Brussilow-Offensive 1916 (LeMO)", "publisher": "Deutsches Historisches Museum", "kind": "museum", "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/brussilow-offensive-1916", "says": "url from quellen.md, path not opened."}
+   ],
+   "status": "confirmed",
+   "note": "Russian loss estimates range from 500,000 to 1 million."
+  },
+  {
+   "id": "c20",
+   "claim": "Estimates of German civilian deaths from hunger under the blockade range from about 300,000 (Winter) via 424,000 (1928 study) to 763,000 (official 1918).",
+   "used_in": "film.json scene 7 sentence 2",
+   "sources": [
+    {"title": "Lebensmittelversorgung (LeMO)", "publisher": "Deutsches Historisches Museum", "kind": "museum", "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/alltagsleben/lebensmittelversorgung", "says": "About 750,000 hunger deaths; turnip winter 1916/17; url from quellen.md, path not opened."},
+    {"title": "Article on blockade mortality", "publisher": "Cambridge University Press (cambridge.org)", "kind": "scholarly", "url": "", "says": "Discusses lower estimates around 300,000 and their method."},
+    {"title": "Naval Blockade of Germany", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Documents the blockade, neutral trade until 1917, and mortality figures."}
+   ],
+   "status": "confirmed",
+   "note": "film.json scene 7 sentence 1 ('schneidet Deutschland vom Welthandel ab') should be softened to 'weitgehend' (Z8)."
+  },
+  {
+   "id": "c21",
+   "claim": "Nearly 1,200 people (1,198) died in the sinking of the Lusitania on 7 May 1915.",
+   "used_in": "film.json scene 7 sentence 3",
+   "sources": [
+    {"title": "Lusitania", "publisher": "National Museums Liverpool (liverpoolmuseums.org.uk)", "kind": "museum", "url": "", "says": "Death toll, other counts 1,191 or 1,197."},
+    {"title": "Lusitania memorial page", "publisher": "Public Safety Canada (publicsafety.gc.ca)", "kind": "archive", "url": "", "says": "1,959 aboard; sank in 18 minutes."},
+    {"title": "RMS Lusitania / Submarine Warfare", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Torpedoed 7 May 1915 with 1,198 deaths, including 128 Americans."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c22",
+   "claim": "Germany had already waged unrestricted submarine warfare from February to September 1915; it resumed it on 1 February 1917; the USA declared war on 6 April 1917.",
+   "used_in": "film.json scene 7 sentence 4",
+   "sources": [
+    {"title": "German war zone declaration, 4 February 1915", "publisher": "Great War Primary Documents Archive (gwpda.org)", "kind": "primary", "url": "", "says": "Waters around the British Isles declared a war zone from 18 February 1915."},
+    {"title": "Unrestricted Submarine Warfare", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "First campaign declared 4 Feb 1915, suspended after US protests, resumed 1 Feb 1917."},
+    {"title": "American entry into World War I", "publisher": "U.S. Office of the Historian", "kind": "archive", "url": "https://history.state.gov/milestones/1914-1920/wwi", "says": "Resumption 1 February 1917, declaration of war 6 April 1917; url from quellen.md, path not opened."}
+   ],
+   "status": "disputed",
+   "note": "Historical fact confirmed, but film.json implies 1917 was the first time; add 'wieder' (F3 in check-b.md)."
+  },
+  {
+   "id": "c23",
+   "claim": "In March 1917 (23 Feb O.S.) women workers in Petrograd began protests that soldiers joined; Nicholas II abdicated on 15 March 1917.",
+   "used_in": "film.json scene 8 sentences 1-2",
+   "sources": [
+    {"title": "February Revolution primary source collection", "publisher": "Michigan State University (msu.edu)", "kind": "primary", "url": "", "says": "Women's Day strike, garrison mutiny, abdication 2/15 March."},
+    {"title": "Teaching resource, Russian Revolution", "publisher": "University of Reading (reading.ac.uk)", "kind": "scholarly", "url": "", "says": "Vyborg women textile workers began the strike on 23 February (O.S.)."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c24",
+   "claim": "By the Treaty of Brest-Litovsk (3 March 1918) Russia gave up Poland, Lithuania and Courland and had to evacuate Ukraine, Finland, Estonia and Livonia.",
+   "used_in": "film.json scene 8 sentence 4",
+   "sources": [
+    {"title": "Peace Treaty of Brest-Litovsk", "publisher": "Yale Law School, Avalon Project", "kind": "primary", "url": "https://avalon.law.yale.edu/20th_century/bl34.asp", "says": "Articles III and VI text: relinquishes Poland/Lithuania/Courland, evacuates Ukraine, Finland, Esthonia and Livonia; url from quellen.md, path not opened."},
+    {"title": "Treaty of Brest-Litovsk (LeMO) & 1000dokumente.de", "publisher": "Deutsches Historisches Museum / Bayerische Staatsbibliothek", "kind": "museum", "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/friede-von-brest-litowsk-1918", "says": "Poland, Lithuania, Courland ceded; Estonia and Livonia occupied; Ukraine and Finland recognized; url from quellen.md, path not opened."},
+    {"title": "Treaty text & Soviet recognition of Finland", "publisher": "Michigan State University (msu.edu)", "kind": "primary", "url": "", "says": "Article 6 text on Ukraine, Estonia, Livonia, Finland; Soviet decree recognizing Finland 31 Dec 1917 (ratified 4 Jan 1918)."}
+   ],
+   "status": "disputed",
+   "note": "film.json ('verliert die Ukraine, Polen, Finnland und das Baltikum') is imprecise; Check A's proposed replacement omitted Livonia ('Livland'). Corrected replacement including Livland in check-b.md F4."
+  },
+  {
+   "id": "c25",
+   "claim": "The German spring offensive of 1918 reached the Marne; from 18 July the Allies, with over a million US soldiers in France by July, pushed back.",
+   "used_in": "film.json scene 9 sentences 1-2",
+   "sources": [
+    {"title": "American Battle Monuments Commission history pages", "publisher": "abmc.gov", "kind": "archive", "url": "", "says": "Château-Thierry, June 1918; counter-offensive 18 July."},
+    {"title": "U.S. Army history articles / Library of Congress", "publisher": "army.mil / loc.gov", "kind": "archive", "url": "", "says": "Second Marne; US troop build-up."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c26",
+   "claim": "Bulgaria (29 Sep), the Ottoman Empire (30 Oct) and Austria-Hungary (3 Nov 1918) signed armistices; the Kaiser's abdication was announced on 9 November; the armistice took effect on 11 November 1918 at 11 a.m.",
+   "used_in": "film.json scene 9 sentences 3-4; story.json closing",
+   "sources": [
+    {"title": "Armistice articles / Musée de l'Armée", "publisher": "Musée de l'Armée (musee-armee.fr)", "kind": "museum", "url": "", "says": "Salonica 29 Sept, Mudros 30 Oct 1918."},
+    {"title": "1918 Armistices and German Revolution", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Mudros 30 Oct, Villa Giusti 3 Nov, German Revolution and 11 Nov 1918."},
+    {"title": "Waffenstillstand 1918 (LeMO)", "publisher": "Deutsches Historisches Museum", "kind": "museum", "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/waffenstillstand-1918", "says": "url from quellen.md, path not opened."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c27",
+   "claim": "The 1918 influenza pandemic killed an estimated at least 50 million people worldwide.",
+   "used_in": "film.json scene 9 sentence 5",
+   "sources": [
+    {"title": "1918 Pandemic (H1N1 virus)", "publisher": "Centers for Disease Control and Prevention", "kind": "archive", "url": "https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-pandemic-h1n1.html", "says": "About 500 million infected, at least 50 million deaths; url from quellen.md, path not opened."},
+    {"title": "NIH article on 1918 influenza", "publisher": "National Institutes of Health (nih.gov)", "kind": "scholarly", "url": "", "says": "At least 50 million deaths globally."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c28",
+   "claim": "About nine million soldiers and more than six million civilians died in the First World War (with higher estimates depending on definitions).",
+   "used_in": "film.json scene 10 sentence 1; story.json closing",
+   "sources": [
+    {"title": "Erster Weltkrieg (LeMO)", "publisher": "Deutsches Historisches Museum", "kind": "museum", "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg", "says": "About nine million soldiers and more than six million civilians killed; url from quellen.md, path not opened."},
+    {"title": "War Losses (Antoine Prost)", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Military deaths up to ~10 million; civilian losses conjectural, often from 6 million upwards depending on definitions."},
+    {"title": "World War I (Casualties)", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "About 8.5 million military deaths and an estimated 13 million civilian deaths including disease, starvation and massacres."}
+   ],
+   "status": "confirmed",
+   "note": "Check B added two independent sources to the single DHM source in Check A. Film wording 'Rund neun Millionen ... dazu mehrere Millionen Zivilisten' is appropriately cautious."
+  },
+  {
+   "id": "c29",
+   "claim": "Article 231 of the Treaty of Versailles affirmed the responsibility of Germany and her allies 'for causing all the loss and damage' (as a consequence of the war imposed by their aggression); Article 119 took all German overseas possessions.",
+   "used_in": "film.json scene 10 sentence 3; story.json closing",
+   "sources": [
+    {"title": "Treaty of Versailles, Parts IV and VIII", "publisher": "Yale Law School, Avalon Project", "kind": "primary", "url": "", "says": "Text of Article 119 (renouncing overseas possessions)."},
+    {"title": "Article 231 / War Guilt Clause", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Full wording of Article 231 ('loss and damage ... war imposed upon them by the aggression of Germany and her allies') and its legal vs moral debate."},
+    {"title": "Versailles (LeMO) & U.S. Office of the Historian", "publisher": "Deutsches Historisches Museum / U.S. Department of State", "kind": "archive", "url": "", "says": "Legal basis for reparations; perceived and debated in Germany as war guilt."}
+   ],
+   "status": "disputed",
+   "note": "Film wording 'Verantwortung für den Krieg' is an interpretation of Art. 231; proposed wording ('für alle Kriegsschäden verantwortlich') in check-b.md Z2."
+  },
+  {
+   "id": "c30",
+   "claim": "In 1919 hundreds of thousands protested for self-determination in Egypt, India, Korea and China.",
+   "used_in": "film.json scene 10 sentence 5",
+   "sources": [
+    {"title": "The Wilsonian Moment (E. Manela)", "publisher": "Harvard University (harvard.edu)", "kind": "scholarly", "url": "", "says": "Four spring-1919 movements: Egypt, India, China, Korea."},
+    {"title": "March First Movement, May Fourth Movement, Amritsar, Egyptian Revolution 1919", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Korea: 800,000 to over 2 million participants; violent suppression in Amritsar and Korea; mass protests in Egypt and China."}
+   ],
+   "status": "confirmed",
+   "note": "The protests' violent suppression (Amritsar, Korea, Egypt) is missing in film.json; optional addition in check-b.md 1c."
+  },
+  {
+   "id": "c31",
+   "claim": "George V was a first cousin of both Wilhelm II and Nicholas II.",
+   "used_in": "story.json facts[0]; dossier.md",
+   "sources": [
+    {"title": "The family relationships that couldn't stop World War I", "publisher": "Brookings Institution", "kind": "scholarly", "url": "https://www.brookings.edu/articles/the-family-relationships-that-couldnt-stop-world-war-i/", "says": "url from dossier.md, path not opened."},
+    {"title": "Northeastern University news article", "publisher": "northeastern.edu", "kind": "scholarly", "url": "", "says": "The three monarchs were first cousins."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c32",
+   "claim": "At Christmas 1914 German and British soldiers met between the lines in parts of the front, exchanged gifts and buried their dead, while fighting continued elsewhere.",
+   "used_in": "story.json facts[1]",
+   "sources": [
+    {"title": "Christmas Truce", "publisher": "National Army Museum", "kind": "museum", "url": "", "says": "Localised truces; gifts; burials; fighting continued elsewhere."},
+    {"title": "Letter of Lt-Col L. Fisher-Rowe (collection item)", "publisher": "Imperial War Museums", "kind": "primary", "url": "", "says": "Contemporary account of the truce."}
+   ],
+   "status": "confirmed",
+   "note": "dossier.md url iwm.org.uk/history/first-world-war/christmas-truce not confirmed in search."
+  },
+  {
+   "id": "c33",
+   "claim": "SMS Emden raided merchant shipping in the Indian Ocean in 1914 and was defeated by HMAS Sydney at the Cocos Islands on 9 November 1914.",
+   "used_in": "story.json facts[2]",
+   "sources": [
+    {"title": "Battle between HMAS Sydney and SMS Emden", "publisher": "Royal Australian Navy (navy.gov.au)", "kind": "archive", "url": "", "says": "Direction Island, SOS, battle on 9 November 1914; collier Buresk scuttled."},
+    {"title": "Sydney-Emden", "publisher": "Department of Veterans' Affairs (dva.gov.au); Australian War Memorial (awm.gov.au)", "kind": "archive", "url": "", "says": "Emden beached on North Keeling Island on 9 November 1914."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c34",
+   "claim": "More than a million men of the Indian Army served overseas, most of them in Mesopotamia (official War Office figure 675,391).",
+   "used_in": "story.json facts[3]; dossier.md ('657 000')",
+   "sources": [
+    {"title": "Statistics of the Military Effort of the British Empire (1922)", "publisher": "War Office, via archive.org / memorialgates.com / exeter.ac.uk", "kind": "primary", "url": "", "says": "Overseas total over 1.1 million; Mesopotamia grand total (combatants and followers) 675,391."},
+    {"title": "India in the First World War", "publisher": "1914-1918-online / Cambridge University Press (cambridge.org)", "kind": "scholarly", "url": "", "says": "Over one million overseas; Mesopotamia the largest theatre."}
+   ],
+   "status": "disputed",
+   "note": "story.json sentence confirmed; dossier.md figure 657,000 differs from official 675,391 (likely transposition or rounded combatant count). Also dossier.md [5] archived CWGC url has a malformed single slash."
+  },
+  {
+   "id": "c35",
+   "claim": "Luxembourg was occupied by Germany on 2 August 1914, Belgium invaded on 4 August.",
+   "used_in": "spec.json region belgien note",
+   "sources": [
+    {"title": "Luxembourg in the First World War", "publisher": "Government of Luxembourg (public.lu)", "kind": "archive", "url": "", "says": "Occupation on 2 August 1914."},
+    {"title": "ww1.lu / 1914-1918-online", "publisher": "ww1.lu / 1914-1918-online", "kind": "museum", "url": "", "says": "German occupation of Luxembourg from 2 August 1914; Belgium invaded 4 August 1914."}
+   ],
+   "status": "disputed",
+   "note": "spec.json note conflates both under 4 August; see check-b.md Z6."
+  },
+  {
+   "id": "c36",
+   "claim": "Saint Petersburg was renamed Petrograd by imperial decree signed on 31 August 1914 (18 August O.S.) and published on 1 September 1914 (19 August O.S.).",
+   "used_in": "spec.json region petersburg note ('Ab September 1914')",
+   "sources": [
+    {"title": "Renaming of Saint Petersburg", "publisher": "Boris Yeltsin Presidential Library (prlib.ru)", "kind": "archive", "url": "", "says": "Decree signed 18/31 August 1914; Governing Senate order published 19 August / 1 September 1914."},
+    {"title": "Renaming decree documentation", "publisher": "tsarnicholas.org / Encyclopaedia Britannica", "kind": "scholarly", "url": "", "says": "Imperial decree 18/31 August 1914, public notice 19 August / 1 September 1914."}
+   ],
+   "status": "disputed",
+   "note": "Check A is right on the 31 August decree date; 'Ab September 1914' in spec.json matches the 1 September publication date but is imprecise without mentioning 31 August. See check-b.md F1."
+  },
+  {
+   "id": "c37",
+   "claim": "Italy declared war on Austria-Hungary on 23 May 1915 and on Germany on 28 August 1916.",
+   "used_in": "spec.json region norditalien note ('ab 1915 Gegner')",
+   "sources": [
+    {"title": "Italy in World War I", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Declaration on Austria-Hungary 23 May 1915, on Germany 28 August 1916."},
+    {"title": "Italy article", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Delay in declaring war on Germany until August 1916."}
+   ],
+   "status": "disputed",
+   "note": "spec.json note imprecise ('ab 1915 Gegner'); see check-b.md Z5."
+  },
+  {
+   "id": "c38",
+   "claim": "Britain annexed Cyprus on 5 November 1914 and declared a protectorate over Egypt on 18 December 1914; Egypt had been occupied since 1882.",
+   "used_in": "spec.json regions zypern, aegypten; story.json facts[5]; dossier.md [1]",
+   "sources": [
+    {"title": "Egypt protectorate 1914", "publisher": "U.S. Department of State (state.gov)", "kind": "archive", "url": "", "says": "Ottoman suzerainty ended, protectorate declared."},
+    {"title": "Cyprus 1878-1914", "publisher": "Foundation of the Hellenic World (ime.gr)", "kind": "scholarly", "url": "", "says": "Annexation after the Ottoman entry into the war."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c39",
+   "claim": "In January 1917 Germany offered Mexico an alliance with the prospect of Texas, New Mexico and Arizona; British codebreakers intercepted the telegram.",
+   "used_in": "story.json facts[6]",
+   "sources": [
+    {"title": "Zimmermann Telegram", "publisher": "U.S. National Archives", "kind": "archive", "url": "https://www.archives.gov/milestone-documents/zimmermann-telegram", "says": "Text and decoding; url from dossier.md, path not opened."},
+    {"title": "Zimmermann Telegram", "publisher": "National Security Agency (nsa.gov)", "kind": "archive", "url": "", "says": "Room 40 decryption."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c40",
+   "claim": "About 140,000 Chinese labourers worked for Britain and France behind the Western Front.",
+   "used_in": "story.json facts[4]",
+   "sources": [
+    {"title": "Chinese Labour Corps project", "publisher": "National Lottery Heritage Fund (heritagefund.org.uk)", "kind": "museum", "url": "", "says": "About 140,000 workers, mostly from Shandong."},
+    {"title": "Centenary (China)", "publisher": "1914-1918-online", "kind": "scholarly", "url": "https://encyclopedia.1914-1918-online.net/article/centenary-china/", "says": "url from dossier.md, path not opened."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c41",
+   "claim": "Western Kosovo (Peć, Gjakova) belonged to Montenegro and Strumica to Bulgaria in 1914.",
+   "used_in": "spec.json outlines rs (SRB, MKD, KOS)",
+   "sources": [
+    {"title": "Treaty of Bucharest 1913", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Strumica left to Bulgaria."},
+    {"title": "Project Rastko history texts / Ss. Cyril and Methodius University (ukim.edu.mk)", "publisher": "rastko.rs / ukim.edu.mk", "kind": "scholarly", "url": "", "says": "Peć and Gjakova to Montenegro 1913; Strumica to Bulgaria."}
+   ],
+   "status": "disputed",
+   "note": "Map simplification / error K1 and K2 in check-b.md."
+  },
+  {
+   "id": "c42",
+   "claim": "In 1914 the Hejaz and Yemen were Ottoman provinces.",
+   "used_in": "spec.json outlines fern; dossier.md 'Der Hedschas liegt außerhalb'",
+   "sources": [
+    {"title": "Hejaz and Yemen vilayets", "publisher": "historyatlas.com", "kind": "encyclopedia", "url": "", "says": "Ottoman provinces until the Arab Revolt and Imam Yahya's independence."},
+    {"title": "Arab Revolt article", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Hejaz under Ottoman rule until 1916."}
+   ],
+   "status": "disputed",
+   "note": "Map error K3 in check-b.md; mostly outside the map window, though Aqaba/northern border falls inside."
+  },
+  {
+   "id": "c43",
+   "claim": "The painting 'The Track of the Lusitania' by W. L. Wyllie is dated 1915-1919 by Royal Museums Greenwich and was reproduced in 1919.",
+   "used_in": "film.json pictures.lusitania ('1915')",
+   "sources": [
+    {"title": "The Track of the 'Lusitania' (PAF1553)", "publisher": "Royal Museums Greenwich (rmg.co.uk)", "kind": "museum", "url": "", "says": "Date made 1915-1919; reproduced in 'More Sea Fights of the Great War' (1919)."}
+   ],
+   "status": "disputed",
+   "note": "Only one source exists for the 1915-1919 creation date range (the holding museum); film.json says '1915', should be '1915-1919' (Z3 in check-b.md)."
+  },
+  {
+   "id": "c44",
+   "claim": "Vallotton's 'Verdun' (1917) is in the Musée de l'Armée; Sargent's 'Gassed' (1919) and Orpen's 'The Signing of Peace in the Hall of Mirrors' (1919) are in the IWM; Beltrame's Sarajevo drawing appeared in La Domenica del Corriere.",
+   "used_in": "film.json pictures",
+   "sources": [
+    {"title": "Verdun, Félix Vallotton", "publisher": "Musée de l'Armée (musee-armee.fr)", "kind": "museum", "url": "", "says": "Painted December 1917, 114 x 146 cm."},
+    {"title": "Gassed / Orpen / Domenica del Corriere", "publisher": "National WWI Museum (theworldwar.org); German History in Documents (germanhistorydocs.org); Ministero della Cultura (cultura.gov.it)", "kind": "museum", "url": "", "says": "Sargent 1919, Orpen 1919, Beltrame 5-12 July 1914."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c45",
+   "claim": "The Declaration of London of 5 September 1914 bound France, Britain and Russia not to conclude a separate peace.",
+   "used_in": "dossier.md 'Entente' [10]",
+   "sources": [
+    {"title": "World War I", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "https://www.britannica.com/event/World-War-I", "says": "url from dossier.md, path not opened."},
+    {"title": "Cambridge publication on Entente diplomacy", "publisher": "Cambridge University Press (cambridge.org)", "kind": "scholarly", "url": "", "says": "No separate peace; consultation on terms."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c46",
+   "claim": "Austria-Hungary annexed Bosnia and Herzegovina in October 1908 (Croatia and Dalmatia were already Habsburg possessions).",
+   "used_in": "spec.json region bosnien note ('Mit Kroatien und Dalmatien; 1908 annektiert.')",
+   "sources": [
+    {"title": "Bosnian crisis / Annexation of Bosnia and Herzegovina", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Bosnia and Herzegovina occupied since 1878 and annexed by Austria-Hungary in October 1908."},
+    {"title": "Bosnia-Herzegovina annexation 1908", "publisher": "history.com", "kind": "encyclopedia", "url": "", "says": "5-7 October 1908 annexation of Bosnia and Herzegovina."}
+   ],
+   "status": "disputed",
+   "note": "Wording in spec.json is ambiguous as to whether Croatia and Dalmatia were also annexed in 1908; see check-b.md Z7."
+  },
+  {
+   "id": "c47",
+   "claim": "The fortress and region of Kars belonged to the Russian Empire from 1878 until the Treaty of Brest-Litovsk in 1918.",
+   "used_in": "spec.json region kaukasus note; dossier.md",
+   "sources": [
+    {"title": "Treaty of Berlin (1878) / Treaty of Brest-Litovsk (1918)", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Kars ceded to Russia in 1878 and retroceded to the Ottoman Empire in 1918."},
+    {"title": "Kars Oblast 1878-1918", "publisher": "Fundamental Armenology (fundamentalarmenology.am)", "kind": "scholarly", "url": "", "says": "Russian administration of Kars from 1878 until Brest-Litovsk in March 1918."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c48",
+   "claim": "Bulgaria entered the war for the Central Powers in October 1915; Germany declared war on Portugal in March 1916; Romania joined the Allies in August 1916; Greece joined the Allies in June 1917.",
+   "used_in": "spec.json regions bulgarien, rumaenien, spanien, griechenland notes",
+   "sources": [
+    {"title": "Bulgaria, Portugal, Romania and Greece in World War I", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Bulgaria Oct 1915, Germany declared war on Portugal 9 March 1916, Romania 27 Aug 1916, Greece June 1917."},
+    {"title": "Portuguese and Greek war entries", "publisher": "The World Remembers (theworldremembers.org) / history-pas-de-calais.com", "kind": "archive", "url": "", "says": "Portugal entered March 1916; Greece joined Allies after Constantine I abdicated in June 1917."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c49",
+   "claim": "In summer 1914 the heads of state/government and commanders listed in story.json and spec.json (Poincaré, Joffre, George V, Asquith, Mehmed V, Enver Pasha, Wilhelm II, Bethmann Hollweg, Franz Joseph I, Conrad von Hötzendorf, Nicholas II) held those offices.",
+   "used_in": "story.json briefing.sides; spec.json sides",
+   "sources": [
+    {"title": "Leaders of World War I", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Lists Poincaré, Joffre, Asquith, Mehmed V, Enver Pasha, Conrad von Hötzendorf and monarchs in 1914."},
+    {"title": "Outbreak of World War I / Julikrise", "publisher": "Deutsches Historisches Museum (dhm.de) / 1914-1918-online", "kind": "museum", "url": "", "says": "Wilhelm II, Bethmann Hollweg, Franz Joseph I, Nicholas II, Enver Pasha in July-November 1914."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c50",
+   "claim": "During 1919 protests, British troops killed hundreds in Amritsar (379 official, over 1,000 Indian estimates) and Japanese authorities killed about 7,500 and arrested about 46,000 in Korea's March First Movement.",
+   "used_in": "check-b.md section 1c / section 2 (missing perspectives check)",
+   "sources": [
+    {"title": "Jallianwala Bagh Massacre / March First Movement", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Amritsar 13 April 1919 (379 official, >1,000 nationalist estimates); Korea March First (~7,500 dead, ~46,000 arrested)."},
+    {"title": "Amritsar 1919 / The Wilsonian Moment", "publisher": "Harvard University (harvard.edu) / 1914-1918-online", "kind": "scholarly", "url": "", "says": "Violent suppression of 1919 anti-colonial protests in India and Korea."}
+   ],
+   "status": "written",
+   "note": "Background verification for optional missing-perspective addition in check-b.md 1c; not yet in scenario text."
+  },
+  {
+   "id": "c51",
+   "claim": "From October 1916 German occupation authorities deported about 120,000 Belgians for forced labour.",
+   "used_in": "check-b.md section 2 (missing perspectives check)",
+   "sources": [
+    {"title": "Forced Labour in Occupied Belgium (1916-1918)", "publisher": "1914-1918-online", "kind": "scholarly", "url": "", "says": "Mass deportation of Belgian civilians for forced labour starting October 1916."},
+    {"title": "Belgian forced labour deportations 1916", "publisher": "American Heritage (americanheritage.com) / the-low-countries.com", "kind": "scholarly", "url": "", "says": "About 120,000 Belgian men deported to Germany or behind the front lines."}
+   ],
+   "status": "written",
+   "note": "Background verification for missing-perspective point in check-a.md / check-b.md; not yet in scenario text."
+  },
+  {
+   "id": "c52",
+   "claim": "During the August 1914 invasion of Belgium, German forces assaulted the fortress ring of Liège (5-16 August 1914), executed 674 civilians at Dinant on 23 August 1914, and burned large parts of Louvain (Leuven), including its university library, while killing civilians in late August 1914.",
+   "used_in": "direction.json scene 2 sentence 3; scene 3 sentence 1 (places luettich, loewen, dinant)",
+   "sources": [
+    {"title": "Belgium / Atrocities 1914", "publisher": "1914-1918-online (FU Berlin)", "kind": "scholarly", "url": "", "says": "Documents the assault on Liège in August 1914, the execution of 674 civilians at Dinant on 23 August 1914, and the burning of Louvain and its university library."},
+    {"title": "Siege of Liège / Louvain / World War I", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "German assault on the Liège forts from 5 August 1914 and killings and destruction in Dinant and Louvain during the August 1914 advance."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c53",
+   "claim": "Russian armies captured Lemberg (Lviv) in eastern Galicia on 3 September 1914 and besieged Przemyśl; the joint German and Austro-Hungarian Gorlice-Tarnów Offensive launched on 2 May 1915 drove Russian forces out of Galicia and led to the German capture of Warsaw in August 1915.",
+   "used_in": "direction.json scene 3 sentence 3; scene 5 sentence 2; scene 6 sentence 5 (places lemberg, przemysl, warschau; areas galizien, polen)",
+   "sources": [
+    {"title": "Galicia / Gorlice-Tarnów Offensive / Great Retreat", "publisher": "1914-1918-online (FU Berlin)", "kind": "scholarly", "url": "", "says": "Russian occupation of Lemberg on 3 September 1914, siege of Przemyśl, Mackensen's breakthrough at Gorlice-Tarnów from 2 May 1915, and the Russian retreat from Galicia and Poland including Warsaw in August 1915."},
+    {"title": "Durchbruchsschlacht von Gorlice-Tarnów 1915", "publisher": "Österreichisches Staatsarchiv (staatsarchiv.at)", "kind": "archive", "url": "", "says": "Joint Austro-Hungarian and German offensive from 2 May 1915 breaking the Russian front in Galicia."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c54",
+   "claim": "In October 1915 Austro-Hungarian, German and Bulgarian forces under August von Mackensen conquered Serbia (taking Belgrade on 9 October 1915) and occupied Serbia and Montenegro until the Allied Vardar Offensive from Salonica liberated Serbia and Belgrade by 1 November 1918.",
+   "used_in": "direction.json scene 5 sentence 2; scene 9 sentence 3 (places saloniki, sofia; areas rs, albanien, bg)",
+   "sources": [
+    {"title": "Occupation during and after the War (South East Europe)", "publisher": "1914-1918-online (FU Berlin)", "kind": "scholarly", "url": "", "says": "October 1915 Central Powers offensive with Bulgaria, partition of Serbia into Austro-Hungarian and Bulgarian occupation zones, and Allied liberation from the Macedonian front in autumn 1918."},
+    {"title": "Serbia in the First World War", "publisher": "Die Welt der Habsburger (habsburger.net) / University of Belgrade (bg.ac.rs)", "kind": "scholarly", "url": "", "says": "Fall of Belgrade in October 1915, occupation of Serbia and Montenegro, and Vardar breakthrough leading to the liberation of Belgrade in November 1918."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c55",
+   "claim": "In East Africa in 1916-1918, Allied forces under Jan Smuts captured Dar es Salaam in September 1916, the Belgian-Congolese Force Publique under Charles Tombeur occupied Ruanda and Urundi and captured Tabora on 19 September 1916, and Paul von Lettow-Vorbeck crossed into Portuguese Mozambique in late 1917 before surrendering at Abercorn on 25 November 1918.",
+   "used_in": "direction.json scene 4 sentence 4 (places daressalam, tabora, abercorn; areas ruanda, ostafrika)",
+   "sources": [
+    {"title": "East Africa campaign", "publisher": "National Army Museum (nam.ac.uk)", "kind": "museum", "url": "", "says": "Smuts' 1916 offensive from Kenya and capture of Dar es Salaam, Belgian advance from the Congo, and Lettow-Vorbeck's crossing into Portuguese Mozambique in late 1917 and surrender at Abercorn."},
+    {"title": "Force Publique and the Tabora campaign (1916)", "publisher": "Royal Museum for Central Africa (africamuseum.be)", "kind": "museum", "url": "", "says": "Belgian-Congolese Force Publique under Tombeur occupied Ruanda and Urundi and captured Tabora on 19 September 1916."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c56",
+   "claim": "During the Armenian Genocide of 1915-1916, Ottoman authorities deported Armenians from Erzurum and other Anatolian provinces on death marches southward into the Syrian Desert, with Deir ez-Zor as the primary destination and concentration site.",
+   "used_in": "direction.json scene 5 sentence 3 (places erzurum, deirezzor; deportation routes)",
+   "sources": [
+    {"title": "Deportation routes / Erzurum and Deir ez-Zor", "publisher": "Armenian Genocide Museum-Institute (genocide-museum.am)", "kind": "museum", "url": "", "says": "Deportations from Erzurum and across Anatolia from summer 1915 along routes leading to concentration and killing sites around Deir ez-Zor in the Syrian Desert."},
+    {"title": "Armenian Genocide / Syrian Desert camps documentation", "publisher": "1914-1918-online (FU Berlin) / European Holocaust Research Infrastructure (ehri-project.eu)", "kind": "scholarly", "url": "", "says": "Forced death marches into the Syrian Desert anchored by Deir ez-Zor, where hundreds of thousands died of starvation, disease and massacres."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c57",
+   "claim": "Britain enforced its distant naval blockade through the Dover Strait and the Northern Patrol between Scotland (with the Grand Fleet based at Scapa Flow) and Norway; the Battle of Jutland on 31 May - 1 June 1916 left British command of the North Sea and the blockade intact.",
+   "used_in": "direction.json scene 1 sentence 3; scene 2 sentence 4; scene 7 sentence 1 (places scapaflow, juetland, kiel; fronts sperre_nord, sperre_kanal)",
+   "sources": [
+    {"title": "Battle of Jutland / Scapa Flow", "publisher": "Encyclopaedia Britannica / National Records of Scotland (nrscotland.gov.uk)", "kind": "encyclopedia", "url": "", "says": "Grand Fleet based at Scapa Flow in Orkney; 31 May - 1 June 1916 battle off Jutland left the British blockade unbroken."},
+    {"title": "Naval Warfare / Naval Blockade of Germany", "publisher": "1914-1918-online (FU Berlin)", "kind": "scholarly", "url": "", "says": "Distant blockade enforced via the Dover closure and the Northern Patrol between Scotland and Norway; German High Seas Fleet failed to break it at Jutland."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c58",
+   "claim": "After the Russian offensive of July 1917 failed, German forces captured Riga in September 1917 and, in Operation Faustschlag (18 February - 3 March 1918), advanced into Estonia, Livonia, Belarus (Minsk) and Ukraine (Kiev) before the Treaty of Brest-Litovsk.",
+   "used_in": "direction.json scene 8 sentences 2-4 (places riga, minsk, kiew, odessa, kars; areas finnland, polen, baltikum, weissrussland, ukraine, krim, ru2)",
+   "sources": [
+    {"title": "Operation Faustschlag / Riga / Brest-Litovsk", "publisher": "1914-1918-online (FU Berlin)", "kind": "scholarly", "url": "", "says": "German capture of Riga in September 1917 and rapid advance from 18 February to 3 March 1918 across Estonia, Livonia, Minsk and Ukraine compelling Soviet signature at Brest-Litovsk."},
+    {"title": "Friede von Brest-Litowsk 1918 (LeMO)", "publisher": "Deutsches Historisches Museum (dhm.de)", "kind": "museum", "url": "", "says": "February 1918 German offensive on the Eastern Front and territorial separations under the Treaty of Brest-Litovsk."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c59",
+   "claim": "Anglo-Indian forces under Stanley Maude captured Baghdad on 11 March 1917; Allied forces under Edmund Allenby captured Jerusalem in December 1917 and, with Arab forces, Damascus on 1 October 1918; armistices were signed at Salonica (29 September), Mudros (30 October) and Villa Giusti near Padua (3 November 1918), while the Kiel sailors' mutiny of 3 November 1918 sparked the revolution reaching Berlin on 9 November.",
+   "used_in": "direction.json scene 9 sentence 3 (places bagdad, jerusalem, damaskus, saloniki, mudros, villagiusti, kiel, berlin)",
+   "sources": [
+    {"title": "Mesopotamia and Palestine campaigns (Maude and Allenby)", "publisher": "National Army Museum (nam.ac.uk)", "kind": "museum", "url": "", "says": "Capture of Baghdad on 11 March 1917 under Maude and EEF capture of Jerusalem (December 1917) and Damascus (October 1918) under Allenby."},
+    {"title": "Villa Giusti / Damascus / Kiel Mutiny and German Revolution", "publisher": "Encyclopaedia Britannica / United States Holocaust Memorial Museum (ushmm.org)", "kind": "encyclopedia", "url": "", "says": "Capture of Damascus 1 October 1918, Armistice of Villa Giusti 3 November 1918, and Kiel sailors' mutiny from 3 November 1918 sparking revolution in Berlin and the Kaiser's abdication on 9 November."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "c60",
+   "claim": "Under the Treaty of Versailles (28 June 1919) and Article 22 of the League of Nations Covenant, Germany returned Alsace-Lorraine to France and ceded most of Posen and West Prussia to Poland, while former German colonies and Ottoman Arab provinces became League of Nations mandates (Syria and Lebanon and most of Togoland and Cameroon under France; Palestine, Iraq, Tanganyika, South West Africa, New Guinea and Western Samoa under Britain and its Dominions; Ruanda-Urundi under Belgium; Micronesian North Pacific islands under Japan).",
+   "used_in": "direction.json scene 10 sentences 3-4 (places versailles, elsass, posen; areas syrien, palaestina, mesopotamien, togo, kamerun, suedwest, ostafrika, neuguinea, ruanda)",
+   "sources": [
+    {"title": "Mandate (League of Nations) / Treaty of Versailles", "publisher": "Encyclopaedia Britannica", "kind": "encyclopedia", "url": "", "says": "Retrocession of Alsace-Lorraine to France and cession of Posen and West Prussia to Poland; Class A, B and C League of Nations mandates assigned to France, Britain and Dominions, Belgium and Japan."},
+    {"title": "League of Nations Mandates", "publisher": "United Nations Library & Archives Geneva (ungeneva.org) / United Nations (un.org)", "kind": "archive", "url": "", "says": "Article 22 mandate administration over former Ottoman Arab provinces (Syria/Lebanon under France, Palestine and Iraq under Britain) and former German colonies in Africa and the Pacific."}
+   ],
+   "status": "confirmed",
+   "note": ""
+  }
+ ]
+}

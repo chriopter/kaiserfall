@@ -1,0 +1,1383 @@
+{
+  "claims": [
+    {
+      "id": "imjin-01",
+      "claim": "The war of 1592–1598 between Japan, Joseon Korea, and Ming China is called Imjin Waeran (and Jeongyu Jaeran for 1597–1598) in Korea, Bunroku-Keichō no Eki in Japan, and Wanli Chaoxian zhi yi in China.",
+      "used_in": "spec.json (title, war); dossier.md (Einleitung)",
+      "sources": [
+        {
+          "title": "The East Asian War, 1592–1598: International Relations, Violence, and Memory",
+          "publisher": "James B. Lewis (ed.), Routledge (2015)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4324/9781315767208",
+          "says": "Explains the distinct Korean, Japanese, and Chinese historiographical names for the 1592–1598 East Asian conflict."
+        },
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Covers the Bunroku (1592–1593) and Keichō (1597–1598) campaigns and their Korean and Ming designations."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent scholarly works from Korean/East Asian and Japanese historiography."
+    },
+    {
+      "id": "imjin-02",
+      "claim": "Toyotomi Hideyoshi completed the military unification of Japan in 1590 with the Siege of Odawara and the pacification of northern Honshū (Ōshū).",
+      "used_in": "spec.json (regions.musashi, regions.mutsu); dossier.md (Vorgeschichte, Die Seiten und ihre Ziele)",
+      "sources": [
+        {
+          "title": "Hideyoshi",
+          "publisher": "Mary Elizabeth Berry, Harvard University Press (1982; harvard.edu)",
+          "kind": "scholarly",
+          "url": "https://www.hup.harvard.edu/books/9780674390263",
+          "says": "Details the 1590 Odawara campaign against the Hōjō and the subsequent settlement of Ōshū that completed Hideyoshi's domestic unification."
+        },
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Links the 1590 unification of Japan directly to Hideyoshi's turn toward continental conquest."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independent monographs by Berry and Elisonas."
+    },
+    {
+      "id": "imjin-03",
+      "claim": "On February 11, 1592 (28th day of the 12th lunar month of Tenshō 19 in Japan's Senmyō-reki calendar), Toyotomi Hideyoshi transferred the office of Kampaku (imperial regent) to his adopted nephew Toyotomi Hidetsugu and assumed the title Taikō while retaining supreme political and military authority.",
+      "used_in": "spec.json (sides.japan, regions.kyoto); dossier.md (Vorgeschichte, Die Seiten und ihre Ziele)",
+      "sources": [
+        {
+          "title": "Hideyoshi",
+          "publisher": "Mary Elizabeth Berry, Harvard University Press (1982; harvard.edu)",
+          "kind": "scholarly",
+          "url": "https://www.hup.harvard.edu/books/9780674390263",
+          "says": "Documents Tsurumatsu's death, Hideyoshi's adoption of Hidetsugu, the transfer of the Kampaku title on Tenshō 19/12/28 (early 1592), and Hideyoshi's rule as Taikō."
+        },
+        {
+          "title": "Japanese Lunisolar Calendar (Senmyō-reki and historical calendar systems)",
+          "publisher": "National Astronomical Observatory of Japan (nao.ac.jp)",
+          "kind": "archive",
+          "url": "https://www.nao.ac.jp/",
+          "says": "Documents Japan's official use of the Senmyō-reki lunisolar calendar from 862 to 1684, under which Tenshō 19/12/28 converts to February 11, 1592 Gregorian (one day after 12/28 in the Ming/Joseon Datong-li)."
+        },
+        {
+          "title": "Toyotomi Hideyoshi",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Toyotomi-Hideyoshi",
+          "says": "Confirms that Hideyoshi handed the office of Kampaku to his nephew Hidetsugu in 1592 and took the title Taikō (retired regent)."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected lunar date from '1st lunar month of Tenshō 20' in dossier.md to 28th day of the 12th lunar month of Tenshō 19, and refined Gregorian conversion under Japan's Senmyō-reki to February 11, 1592 (vs. February 10 in the Chinese Datong-li)."
+    },
+    {
+      "id": "imjin-04",
+      "claim": "Hideyoshi demanded that Joseon grant passage to attack Ming China ('borrow a road to enter Ming'), and when Joseon refused, ordered an invasion of Korea.",
+      "used_in": "dossier.md (Vorgeschichte, Die Seiten und ihre Ziele)",
+      "sources": [
+        {
+          "title": "The Book of Corrections: Reflections on the National Crisis during the Japanese Invasion of Korea, 1592–1598 (Jingbirok)",
+          "publisher": "Ryu Seong-ryong, trans. Choi Byonghyon, Institute of East Asian Studies, UC Berkeley (2002; ucpress.edu)",
+          "kind": "primary",
+          "url": "https://www.ucpress.edu/books/the-book-of-corrections/paper",
+          "says": "Records the pre-war diplomatic exchanges with Tsushima and Kyoto and Joseon's rejection of Hideyoshi's demand to attack Ming China."
+        },
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Analyzes Hideyoshi's 1590 reply to King Seonjo announcing his plan to conquer Ming China and demanding Korean submission and passage."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by both Korean primary testimony and Japanese diplomatic letters analyzed by Elisonas."
+    },
+    {
+      "id": "imjin-05",
+      "claim": "In 1589–1591 Hideyoshi also demanded submission and military supplies from King Shō Nei of the Ryukyu Kingdom through the Shimazu of Satsuma; Ryukyu sent only partial provisions and warned Ming authorities of Hideyoshi's planned invasion.",
+      "used_in": "spec.json (regions.satsuma); dossier.md (Vorgeschichte)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Describes Hideyoshi's demands on Ryukyu mediated via Shimazu Yoshihisa and Ryukyu's reluctant delivery of supplies instead of troops."
+        },
+        {
+          "title": "A Dragon's Head and a Serpent's Tail: Ming China and the First Great East Asian War, 1592–1598",
+          "publisher": "Kenneth M. Swope, University of Oklahoma Press (2009)",
+          "kind": "scholarly",
+          "url": "https://oupress.com/9780806140568/a-dragons-head-and-a-serpents-tail/",
+          "says": "Documents intelligence warnings reaching Ming China before May 1592 from Ryukyuan envoys and Chinese merchants."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Explains both Satsuma's relation to Ryukyu and early intelligence reaching Beijing."
+    },
+    {
+      "id": "imjin-06",
+      "claim": "In 1591–1592 Hideyoshi built Hizen-Nagoya Castle in northwestern Kyūshū as his supreme war headquarters and mobilized roughly 158,800 men in nine invasion divisions alongside reserve forces stationed at Nagoya, Iki, and Tsushima.",
+      "used_in": "spec.json (regions.hizen, features.Hizen-Nagoya); dossier.md (Vorgeschichte, Verlauf in Phasen 1, Streitfragen 5)",
+      "sources": [
+        {
+          "title": "Saga Prefectural Nagoya Castle Museum (historical overview of Hizen-Nagoya Castle)",
+          "publisher": "Saga Prefectural Nagoya Castle Museum (saga-museum.jp)",
+          "kind": "museum",
+          "url": "https://saga-museum.jp/nagoya/",
+          "says": "Documents the construction of Hizen-Nagoya Castle in 1591–1592 as Hideyoshi's command headquarters and daimyō staging camp for the Korean invasion."
+        },
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Gives the Toyotomi mobilization roster of 158,800 men organized into nine divisions for Korea plus over 100,000 stationed in reserve at Hizen-Nagoya."
+        },
+        {
+          "title": "Crouching Tigers, Secret Weapons: Military Technology Employed During the Sino-Japanese-Korean War, 1592–1598",
+          "publisher": "Kenneth M. Swope, The Journal of Military History 69:1 (2005)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jmh.2005.0059",
+          "says": "Confirms the initial Japanese invasion mobilization of roughly 158,000–160,000 troops staged from Kyūshū."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Three independent museum and scholarly sources confirm both Hizen-Nagoya and the ~158,800 figure from Toyotomi muster rosters."
+    },
+    {
+      "id": "imjin-07",
+      "claim": "Before May 23, 1592 (13th day of the 4th lunar month), Joseon under King Seonjo governed all Eight Provinces (Paldo) of the Korean Peninsula as well as Jeju Island.",
+      "used_in": "spec.json (sides.korea, regions.busan to regions.jeju); dossier.md (Vorgeschichte, Hinweise zur Karte)",
+      "sources": [
+        {
+          "title": "Joseon Wangjo Sillok (Veritable Records of the Joseon Dynasty): Seonjo Sillok",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Official court annals documenting Joseon provincial administration across the Eight Provinces and Jeju up to the 4th lunar month of 1592."
+        },
+        {
+          "title": "The Imjin War: Japan's Sixteenth-Century Invasion of Korea and Attempt to Conquer China",
+          "publisher": "Samuel Hawley, Royal Asiatic Society Korea Branch / IEAS UC Berkeley (2005)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/imjinwarjapanssi0000hawl",
+          "says": "Maps Joseon's Eight Provinces prior to the Japanese landing of May 23, 1592."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Establishes the pre-landing Spring 1592 starting territorial holders on the Korean Peninsula."
+    },
+    {
+      "id": "imjin-08",
+      "claim": "On the recommendations of officials including Ryu Seong-ryong, Yi Sun-sin was appointed Left Naval Commander of Jeolla Province (based at Yeosu) in 1591 and strengthened warships and coastal readiness before the war.",
+      "used_in": "spec.json (sides.korea, regions.yeosu, features.Yeosu); dossier.md (Vorgeschichte)",
+      "sources": [
+        {
+          "title": "The Book of Corrections (Jingbirok)",
+          "publisher": "Ryu Seong-ryong, trans. Choi Byonghyon, IEAS UC Berkeley (2002; ucpress.edu)",
+          "kind": "primary",
+          "url": "https://www.ucpress.edu/books/the-book-of-corrections/paper",
+          "says": "Ryu Seong-ryong recounts recommending Yi Sun-sin for the post of Jeolla Left Naval Commander in 1591."
+        },
+        {
+          "title": "Nanjung Ilgi: War Diary of Admiral Yi Sun-sin",
+          "publisher": "UNESCO Memory of the World Register (2013)",
+          "kind": "archive",
+          "url": "https://www.unesco.org/en/memory-world/nanjung-ilgi-war-diary-admiral-yi-sun-sin",
+          "says": "Documents Yi Sun-sin's daily diary beginning on the 1st day of 1592 at his Jeolla naval headquarters inspecting ships and preparations before the invasion."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two contemporary Korean primary/archival witnesses."
+    },
+    {
+      "id": "imjin-09",
+      "claim": "In spring 1592 the Ming army was simultaneously engaged in suppressing Bo Bai's troop mutiny in Ningxia, delaying the dispatch of General Li Rusong's main relief force to Korea until late 1592.",
+      "used_in": "spec.json (sides.ming, regions.peking); dossier.md (Vorgeschichte, Verlauf in Phasen 2, Quellen 8); web/static/story/quellen.md (imjin 1)",
+      "sources": [
+        {
+          "title": "All Men Are Not Brothers: Ethnic Identity and Dynastic Loyalty in the Ningxia Troop Mutiny of 1592",
+          "publisher": "Kenneth M. Swope, Late Imperial China 24:1 (Johns Hopkins University Press, 2003)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/late.2003.0010",
+          "says": "Analyzes Bo Bai's 1592 Ningxia mutiny, Li Rusong's command in crushing it, and its overlap with the outbreak of the Korean crisis."
+        },
+        {
+          "title": "The Lung-ch'ing and Wan-li Reigns, 1567–1620, in The Cambridge History of China, Vol. 7, Part 1",
+          "publisher": "Ray Huang, Cambridge University Press (1988)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521243322.011",
+          "says": "Situates the Ningxia mutiny and the Korean campaign among the Wanli Emperor's Three Great Campaigns and notes the resulting military strain in 1592."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced erroneous DOI 10.1353/lit.2002.0005 in sources.json, dossier.md (source 8), and web/static/story/quellen.md (imjin 1) with verified DOI 10.1353/late.2003.0010 (2003)."
+    },
+    {
+      "id": "imjin-10",
+      "claim": "By 1591 Nurhaci had unified the core Jianzhou Jurchen tribes (including Suksuhu, Hunhe, Donggo, Wanggiya, and the Yalu River group) from his fortified seat at Fe Ala (built 1587 near Yongling in Xinbin, prior to the 1603 founding of Hetu Ala) eastward toward the Yalu, while the Haixi (Hulun) confederation (Yehe, Hada, Ula, Hoifa) and the Tumen/Donghai Jurchens remained independent.",
+      "used_in": "spec.json (sides.jurchen, regions.jianzhou, regions.changbai, regions.yehe, regions.ula, regions.orangai, features.Fe Ala); dossier.md (Vorgeschichte, Die Seiten und ihre Ziele, Mächte, Hinweise zur Karte)",
+      "sources": [
+        {
+          "title": "State Building before 1644, in The Cambridge History of China, Vol. 9, Part 1",
+          "publisher": "Gertraude Roth Li, Cambridge University Press (2002)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521243346.003",
+          "says": "Traces Nurhaci's campaigns from 1583 to 1591 establishing Fe Ala (1587–1603), unifying the Jianzhou tribes to the Yalu, and facing independent rival Hulun (Yehe, Hada, Ula, Hoifa) and Donghai tribes."
+        },
+        {
+          "title": "Turning toward Edification: Foreigners in Chosŏn Korea",
+          "publisher": "Adam Bohnet, University of Hawaiʻi Press (2020)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.36960/9780824884512",
+          "says": "Distinguishes Nurhaci's Jianzhou polity near Liaodong from autonomous Tumen-valley Jurchen communities (번호 / Orangai) bordering northern Hamgyeong."
+        },
+        {
+          "title": "Imperial Tombs of the Ming and Qing Dynasties (Yongling Tomb, Xinbin County)",
+          "publisher": "UNESCO World Heritage Centre (whc.unesco.org)",
+          "kind": "archive",
+          "url": "https://whc.unesco.org/en/list/1004",
+          "says": "Establishes the geographic setting and coordinates of Yongling Town in Xinbin County (~41.71° N, 124.80° E), adjacent to Nurhaci's 1587–1603 seat at Fe Ala."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected spec.json and dossier.md region label for spring 1592 from 'Hetu Ala (Jianzhou)' (founded 1603) to 'Fe Ala (Jianzhou)' and updated Fe Ala's coordinates in spec.json."
+    },
+    {
+      "id": "imjin-11",
+      "claim": "In 1592 Nurhaci offered to send Jianzhou Jurchen troops to help Ming China and Joseon against the Japanese invasion, an offer both Beijing and the Joseon court declined out of suspicion.",
+      "used_in": "spec.json (sides.jurchen); dossier.md (Die Seiten und ihre Ziele, Bündnisse als Teams); story.json (facts)",
+      "sources": [
+        {
+          "title": "State Building before 1644, in The Cambridge History of China, Vol. 9, Part 1",
+          "publisher": "Gertraude Roth Li, Cambridge University Press (2002)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521243346.003",
+          "says": "Notes Nurhaci's 1592 offer to lead troops against Japan in Korea as a Ming tributary commander and its rejection after Korean objections."
+        },
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok (1592 court deliberations on Jurchen aid)",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Records Border Defense Council warnings against allowing Jurchen cavalry onto Joseon soil and Joseon's request that Ming decline Nurhaci's offer."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Explains why Jianzhou-Jurchen stands in its own alliance category (ally: 3) rather than on Japan's or the Ming–Joseon team."
+    },
+    {
+      "id": "imjin-12",
+      "claim": "In autumn 1593, while Ming China was preoccupied in Korea, Nurhaci defeated a nine-tribe coalition led by the Haixi Yehe (with Hada, Ula, Hoifa, Khorchin Mongols, Sibe, Guwalca, Jušeri, and Neyen) at the Battle of Gure Mountain (northwest of Gulou in Shangjiahe, western Xinbin, west-northwest of Fe Ala).",
+      "used_in": "spec.json (regions.jianzhou, regions.yehe, regions.ula, regions.khorchin, features.Gure 1593); dossier.md (Die Seiten und ihre Ziele, Verlauf in Phasen 2, Folgen)",
+      "sources": [
+        {
+          "title": "State Building before 1644, in The Cambridge History of China, Vol. 9, Part 1",
+          "publisher": "Gertraude Roth Li, Cambridge University Press (2002)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521243346.003",
+          "says": "Details the 1593 nine-tribe coalition organized by the Yehe alongside the other Hulun states and Khorchin Mongols and Nurhaci's decisive victory at Gure."
+        },
+        {
+          "title": "The East Asian War, 1592–1598: International Relations, Violence, and Memory",
+          "publisher": "James B. Lewis (ed.), Routledge (2015)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4324/9781315767208",
+          "says": "Discusses how the Korean war absorbed Ming Liaodong attention as Nurhaci broke the rival Jurchen-Mongol coalition in 1593."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected spec.json coordinates so Mount Gure (Shangjiahe/Gulou, ~41.85° N, 124.46° E) stands west-northwest of Fe Ala (~41.69° N, 124.82° E) rather than east of it."
+    },
+    {
+      "id": "imjin-13",
+      "claim": "Eastern Mongol groups—including the Chahar under Tümen Jasagtu Khan (d. 1592) and Buyan Sechen Khan and the Khorchin further east—remained independent north of the Ming Great Wall and Liaodong frontier, constraining Ming troop deployments during 1592–1598.",
+      "used_in": "spec.json (regions.chahar, regions.khorchin, regions.guangning); dossier.md (Die Seiten und ihre Ziele, Hinweise zur Karte)",
+      "sources": [
+        {
+          "title": "The Lung-ch'ing and Wan-li Reigns, 1567–1620, in The Cambridge History of China, Vol. 7, Part 1",
+          "publisher": "Ray Huang, Cambridge University Press (1988)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521243322.011",
+          "says": "Describes ongoing Mongol pressure along the Liaodong and northern Great Wall garrisons during the Wanli reign."
+        },
+        {
+          "title": "State Building before 1644, in The Cambridge History of China, Vol. 9, Part 1",
+          "publisher": "Gertraude Roth Li, Cambridge University Press (2002)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521243346.003",
+          "says": "Documents the independent Chahar khans and Khorchin Mongol chieftains north and west of Ming Liaodong in the early 1590s."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Supports placing Chahar/Uriankhai and Khorchin steppe regions as independent (neutral) north of the Ming border."
+    },
+    {
+      "id": "imjin-14",
+      "claim": "In spring 1592 Ezochi (modern Hokkaido) was the independent homeland of the Ainu except for a small Japanese foothold of the Kakizaki (later Matsumae) clan at its southernmost tip; Kakizaki Yoshihiro visited Hideyoshi in Kyoto in 1590 and at Hizen-Nagoya in 1593 to receive a trade-monopoly charter.",
+      "used_in": "spec.json (regions.ezochi); dossier.md (Die Seiten und ihre Ziele, Hinweise zur Karte)",
+      "sources": [
+        {
+          "title": "The Conquest of Ainu Lands: Ecology and Culture in Japanese Expansion, 1590–1800",
+          "publisher": "Brett L. Walker, University of California Press (2001)",
+          "kind": "scholarly",
+          "url": "https://www.ucpress.edu/books/the-conquest-of-ainu-lands/paper",
+          "says": "Shows that Ainu communities independently controlled Ezochi while Kakizaki Yoshihiro held only southern Wajinchi and visited Hideyoshi in 1590 and at Hizen-Nagoya in 1593."
+        },
+        {
+          "title": "Review of The Conquest of Ainu Lands (Journal of Japanese Studies 29:1)",
+          "publisher": "Arne Kalland, University of California Press (2003)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1525/jjs.2003.29.1.207",
+          "says": "Corroborates Walker's monograph on Ainu political autonomy and the Kakizaki/Matsumae trading enclave."
+        },
+        {
+          "title": "History of Hokkaido / Red Brick Archives overview of Matsumae and Ezo",
+          "publisher": "Hokkaido Prefectural Archives (akarenga-h.jp)",
+          "kind": "archive",
+          "url": "https://www.akarenga-h.jp/",
+          "says": "Confirms Kakizaki Yoshihiro's 1590 and 1593 audiences with Toyotomi Hideyoshi and Ainu autonomy across Ezo."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced incorrect DOI 10.1525/9780520928930 (Mounira M. Charrad, States and Women's Rights) in both sources.json and dossier.md (source 18) with UC Press book page, JJS review DOI, and Hokkaido Prefectural Archives URL."
+    },
+    {
+      "id": "imjin-15",
+      "claim": "On May 23, 1592 (Gregorian; 13th day of the 4th lunar month), the Japanese First Division under Konishi Yukinaga and Sō Yoshitoshi landed at Busan, storming Busanjin on May 24 and Dongnae Fortress immediately afterward with heavy slaughter of defenders and residents.",
+      "used_in": "spec.json (war, regions.busan, regions.tsushima); dossier.md (Verlauf in Phasen 1, Gewalt gegen die Bevölkerung)",
+      "sources": [
+        {
+          "title": "Korea: Foreign invasions",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Korea/Foreign-invasions",
+          "says": "Dates the opening amphibious landing and storming of Busanjin and Dongnae by Konishi Yukinaga's vanguard to May 1592."
+        },
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Dates the landing of Konishi Yukinaga and Sō Yoshitoshi at Busan to the 13th day of the 4th month (May 23, 1592 Gregorian) and describes the rapid fall and massacre of Busanjin and Dongnae."
+        },
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok (4th lunar month, 1592)",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Reports the Japanese fleet's arrival off Busan on 4th month 13th day and the deaths of commanders Jeong Bal at Busanjin and Song Sang-hyeon at Dongnae."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Lunar 4th month 13th day corresponds to May 23, 1592 in the Gregorian calendar."
+    },
+    {
+      "id": "imjin-16",
+      "claim": "Armed extensively with Portuguese-derived matchlock arquebuses (teppō / tanegashima) and pike formations forged in Japan's civil wars, Japanese land divisions defeated Joseon general Sin Rip's cavalry at Chungju (Tangeumdae) in early June 1592.",
+      "used_in": "spec.json (regions.chungcheong, features.Chungju 1592); dossier.md (Verlauf in Phasen 1)",
+      "sources": [
+        {
+          "title": "Crouching Tigers, Secret Weapons: Military Technology Employed During the Sino-Japanese-Korean War, 1592–1598",
+          "publisher": "Kenneth M. Swope, The Journal of Military History 69:1 (2005)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jmh.2005.0059",
+          "says": "Analyzes the decisive tactical advantage of Japanese matchlock musketry and close-combat infantry over Korean archers and cavalry in the early battles including Chungju."
+        },
+        {
+          "title": "The Book of Corrections (Jingbirok)",
+          "publisher": "Ryu Seong-ryong, trans. Choi Byonghyon, IEAS UC Berkeley (2002; ucpress.edu)",
+          "kind": "primary",
+          "url": "https://www.ucpress.edu/books/the-book-of-corrections/paper",
+          "says": "Describes Sin Rip's deployment on the river plain at Chungju instead of holding Mungyeong Saejae pass, his defeat, and the resulting shock in Hanseong."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary Korean account corroborated by Swope's military-technology study."
+    },
+    {
+      "id": "imjin-17",
+      "claim": "King Seonjo and his court fled Hanseong northward on June 9, 1592 (30th day of the 4th lunar month), ultimately reaching Uiju on the Yalu border; before Japanese troops entered Hanseong on June 11–12, angry residents and enslaved people (nobi) burned the Jangyewon (掌隸院, Slave Administration Bureau), the Ministry of Punishments (Hyeongjo), and royal palaces to destroy slave registers.",
+      "used_in": "spec.json (regions.hanseong, regions.uiju); dossier.md (Verlauf in Phasen 1, Gewalt gegen die Bevölkerung); film.json (scene 2)",
+      "sources": [
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok and Seonjo Sujeong Sillok (4th–5th lunar months, 1592)",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=knb",
+          "says": "Records King Seonjo's departure from Hanseong on 4th month 30th day (June 9, 1592), the burning of the Jangyewon (장예원) slave registries, Ministry of Punishments, and palaces by city inhabitants, the Japanese entry on 5th month 2nd–3rd day, and the court's retreat to Uiju."
+        },
+        {
+          "title": "Encyclopedia of Korean Culture: Jangyewon (장예원, 掌隸院)",
+          "publisher": "Academy of Korean Studies (encykorea.aks.ac.kr)",
+          "kind": "encyclopedia",
+          "url": "https://encykorea.aks.ac.kr/Article/E0051759",
+          "says": "Documents the Jangyewon (掌隸院) as Joseon's central bureau administering public and private nobi (slave) registers and litigation, whose archives burned during the 1592 fall of Hanseong."
+        },
+        {
+          "title": "The East Asian War, 1592–1598: International Relations, Violence, and Memory",
+          "publisher": "James B. Lewis (ed.), Routledge (2015)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4324/9781315767208",
+          "says": "Discusses pre-war Joseon hereditary slavery (nobi), the royal flight from Hanseong in June 1592, and the deliberate burning of slave registries during the breakdown of authority."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected romanization in dossier.md and sources.json from 'Jangnyewon' (장례원) to 'Jangyewon' (장예원, 掌隸院). Lunar 4th month 30th day equals June 9, 1592 Gregorian."
+    },
+    {
+      "id": "imjin-18",
+      "claim": "On June 27, 1592 (18th day of the 5th lunar month), after learning of Hanseong's fall, Hideyoshi sent a 25-article directive from Hizen-Nagoya to Kampaku Toyotomi Hidetsugu planning to relocate Emperor Go-Yōzei to Beijing, install Hidetsugu as Kampaku of China, and base himself at Ningbo.",
+      "used_in": "spec.json (regions.hizen, regions.kyoto); dossier.md (Die Seiten und ihre Ziele, Streitfragen 1)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Translates and analyzes Hideyoshi's 25-article memorandum of 5th month 18th day, Bunroku 1 (June 27, 1592) setting out the transfer of Emperor Go-Yōzei to Beijing and Hidetsugu's installation as Chinese Kampaku."
+        },
+        {
+          "title": "Hideyoshi",
+          "publisher": "Mary Elizabeth Berry, Harvard University Press (1982; harvard.edu)",
+          "kind": "scholarly",
+          "url": "https://www.hup.harvard.edu/books/9780674390263",
+          "says": "Examines Hideyoshi's 1592 blueprint for governing China, Korea, and Japan and his planned personal residence at Ningbo."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Lunar 5th month 18th day equals June 27, 1592 Gregorian (written after the fall of Hanseong)."
+    },
+    {
+      "id": "imjin-19",
+      "claim": "In July 1592 Konishi Yukinaga's First Division captured Pyongyang while Kuroda Nagamasa's Third Division occupied Hwanghae (where Yi Jeong-am later repelled a siege at Yeonan) and Mōri Yoshinari's Fourth Division occupied Gangwon.",
+      "used_in": "spec.json (regions.pyongyang, regions.hwanghae, regions.gangwon); dossier.md (Verlauf in Phasen 1)",
+      "sources": [
+        {
+          "title": "Turning the Tide: The Strategic and Psychological Significance of the Liberation of Pyongyang in 1593",
+          "publisher": "Kenneth M. Swope, War & Society 21:2 (2003)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1179/072924703791201989",
+          "says": "Details Konishi Yukinaga's capture of Pyongyang in summer 1592, the failure of Zu Chengxun's small Ming vanguard assault, and Japanese provincial dispositions across northern and central Korea."
+        },
+        {
+          "title": "The Book of Corrections (Jingbirok)",
+          "publisher": "Ryu Seong-ryong, trans. Choi Byonghyon, IEAS UC Berkeley (2002; ucpress.edu)",
+          "kind": "primary",
+          "url": "https://www.ucpress.edu/books/the-book-of-corrections/paper",
+          "says": "Chronicles the fall of Pyongyang, the division of occupied Korean provinces among Japanese commanders, and Yi Jeong-am's successful defense of Yeonan in Hwanghae."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corroborated by Korean primary chronicle and Swope's campaign study."
+    },
+    {
+      "id": "imjin-20",
+      "claim": "Katō Kiyomasa's Second Division marched northeast through Hamgyeong to Hoeryeong, where local rebels led by Kuk Gyeong-in seized Joseon Princes Imhae and Sunhwa and handed them over on August 29, 1592 (23rd day of the 7th lunar month), and crossed the Tumen River against local Orangai Jurchens before Orangai counterattacks forced Katō back across the river and Jeong Mun-bu's righteous army reclaimed northern Hamgyeong.",
+      "used_in": "spec.json (regions.hamheung, regions.hoeryeong, regions.orangai, borders hoeryeong-orangai); dossier.md (Verlauf in Phasen 1); film.json (scene 2, scene 3)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Describes Katō Kiyomasa's march through Hamgyeong, the handover of the two Korean princes at Hoeryeong, and Katō's costly foray across the Tumen River against the Orangai Jurchens."
+        },
+        {
+          "title": "Encyclopedia of Korean Culture: Kuk Gyeong-in (국경인, 鞠景仁)",
+          "publisher": "Academy of Korean Studies (encykorea.aks.ac.kr)",
+          "kind": "encyclopedia",
+          "url": "https://encykorea.aks.ac.kr/Article/E0005393",
+          "says": "Documents Kuk Gyeong-in's revolt in Hoeryeong on the 23rd day of the 7th lunar month of 1592 (August 29, 1592 Gregorian), handing Princes Imhae and Sunhwa over to Katō Kiyomasa before his overthrow by Jeong Mun-bu's righteous army."
+        },
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok (1592–1593 Hamgyeong reports)",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Documents the seizure of Princes Imhae and Sunhwa at Hoeryeong by Kuk Gyeong-in, Katō's Tumen campaign and retreat, and Jeong Mun-bu's northern righteous army victories recovering Gilju and northern Hamgyeong."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected lunar-month mistranslation ('July 1592' for 7th lunar month 23rd day = August 29, 1592 Gregorian) in dossier.md, film.json (scene 2 date), and sources.json, and updated film.json scene 2 sentence 5 to reflect rebel handover and Orangai repulse."
+    },
+    {
+      "id": "imjin-21",
+      "claim": "In summer and autumn 1592 Admiral Yi Sun-sin defeated Japanese naval squadrons in a series of campaigns along the southern coast—culminating in the Battle of Hansando on August 14, 1592—preventing the Japanese fleet from resupplying Konishi Yukinaga via the Yellow Sea.",
+      "used_in": "spec.json (regions.yeosu, regions.jinju, features.Hansando 1592); dossier.md (Verlauf in Phasen 1, Entscheidende Momente)",
+      "sources": [
+        {
+          "title": "Nanjung Ilgi: War Diary of Admiral Yi Sun-sin",
+          "publisher": "UNESCO Memory of the World Register (2013)",
+          "kind": "archive",
+          "url": "https://www.unesco.org/en/memory-world/nanjung-ilgi-war-diary-admiral-yi-sun-sin",
+          "says": "Documents Yi Sun-sin's 1592 naval campaigns and battle logs along the Gyeongsang and Jeolla coasts."
+        },
+        {
+          "title": "Crouching Tigers, Secret Weapons: Military Technology Employed During the Sino-Japanese-Korean War, 1592–1598",
+          "publisher": "Kenneth M. Swope, The Journal of Military History 69:1 (2005)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jmh.2005.0059",
+          "says": "Shows how Korean panokseon cannon gunnery and Yi Sun-sin's victories such as Hansando (August 1592) shattered Japanese western-sea resupply plans."
+        },
+        {
+          "title": "Yi Sun-shin",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Yi-Sun-Shin",
+          "says": "Summarizes Yi Sun-sin's 1592 victories including Okpo and Hansan Island that severed Japanese maritime supply lines."
+        }
+      ],
+      "status": "confirmed",
+      "note": "August 14, 1592 is the Gregorian conversion of 7th lunar month, 8th day."
+    },
+    {
+      "id": "imjin-22",
+      "claim": "Korean righteous armies (Uibyeong) of local scholars, peasants, and Buddhist monks disrupted Japanese rear communications across the peninsula, while Joseon forces stopped Kobayakawa Takakage's push toward Jeonju at the mountain passes of Ungchi and Ichi in summer 1592 and under Kim Si-min repelled the First Siege of Jinju in November 1592, keeping Jeolla's granary out of Japanese hands.",
+      "used_in": "spec.json (regions.jeonju, regions.jinju, features.Jinju); dossier.md (Verlauf in Phasen 1, Entscheidende Momente)",
+      "sources": [
+        {
+          "title": "Jinju National Museum (permanent exhibition on the Sieges of Jinjuseong and the Imjin War)",
+          "publisher": "Jinju National Museum",
+          "kind": "museum",
+          "url": "https://jinju.museum.go.kr/",
+          "says": "Presents Kim Si-min's defense of Jinjuseong in the 10th lunar month (November 1592) and its strategic role in shielding Jeolla Province."
+        },
+        {
+          "title": "Encyclopedia of Korean Culture (Hanguk Minjok Munhwa Daebaekgwa Sajeon): Ichi Battle (이치전투)",
+          "publisher": "Academy of Korean Studies (encykorea.aks.ac.kr)",
+          "kind": "encyclopedia",
+          "url": "https://encykorea.aks.ac.kr/Article/E0045051",
+          "says": "Details Gwon Yul and Hwang Jin's defense of Ichi pass against Kobayakawa Takakage's Sixth Division, saving Jeonju and Jeolla."
+        },
+        {
+          "title": "The East Asian War, 1592–1598: International Relations, Violence, and Memory",
+          "publisher": "James B. Lewis (ed.), Routledge (2015)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4324/9781315767208",
+          "says": "Analyzes the organization of yangban, peasant, and Buddhist monk militias (Uibyeong and Seunggun) and the strategic preservation of Jeolla in 1592."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Supported by three independent museum, Korean academic encyclopedia, and Routledge scholarly sources."
+    },
+    {
+      "id": "imjin-23",
+      "claim": "After Imperial Commissioner Song Yingchang and General Li Rusong crossed the Yalu from Jiuliancheng with roughly 40,000 Ming troops—combining northern cavalry with southern Zhejiang infantry under Wu Weizhong equipped with heavy artillery—allied Ming and Joseon forces recaptured Pyongyang on February 6–8, 1593.",
+      "used_in": "spec.json (regions.jiuliancheng, regions.pyongyang, regions.nanjing, features.Pjöngjang 1593); dossier.md (Verlauf in Phasen 2, Entscheidende Momente)",
+      "sources": [
+        {
+          "title": "Turning the Tide: The Strategic and Psychological Significance of the Liberation of Pyongyang in 1593",
+          "publisher": "Kenneth M. Swope, War & Society 21:2 (2003)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1179/072924703791201989",
+          "says": "Details the Ming crossing of the Yalu under Song Yingchang and Li Rusong, the role of Wu Weizhong's southern troops and Ming cannon, and the allied storming of Pyongyang on February 6–8, 1593."
+        },
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Confirms Konishi Yukinaga's defeat at Pyongyang in early 1593 and the Japanese retreat southward toward Hanseong."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corroborated from both Ming-focused and Japan-focused academic histories."
+    },
+    {
+      "id": "imjin-24",
+      "claim": "Japanese forces under Kobayakawa Takakage and Tachibana Muneshige checked Li Rusong's cavalry vanguard at Byeokjegwan north of Hanseong on February 27, 1593, while Joseon general Gwon Yul repelled a major Japanese assault at Haengju Mountain Fortress on March 14, 1593; short of food, Japanese armies evacuated Hanseong in May 1593 and entrenched themselves in coastal fortresses (wajō) in Gyeongsang.",
+      "used_in": "spec.json (regions.hanseong, regions.busan, features.Haengju 1593); dossier.md (Verlauf in Phasen 2)",
+      "sources": [
+        {
+          "title": "Crouching Tigers, Secret Weapons: Military Technology Employed During the Sino-Japanese-Korean War, 1592–1598",
+          "publisher": "Kenneth M. Swope, The Journal of Military History 69:1 (2005)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jmh.2005.0059",
+          "says": "Analyzes Li Rusong's setback at Byeokjegwan (February 27, 1593), Gwon Yul's use of hwacha rocket carts and artillery at Haengju (March 14, 1593), and the subsequent Japanese withdrawal to southern coastal wajō."
+        },
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Documents Kobayakawa Takakage's victory at Byeokjegwan, starvation and disease in the Hanseong garrison, the negotiated withdrawal in spring 1593, and construction of the wajō coastal chain."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Gregorian dates: February 27, 1593 (1st lunar month 27th day) and March 14, 1593 (2nd lunar month 12th day)."
+    },
+    {
+      "id": "imjin-25",
+      "claim": "In July 1593 (July 20–27) Hideyoshi ordered a massive retaliatory Second Siege of Jinju, where Japanese armies under Ukita Hideie, Katō Kiyomasa, and Konishi Yukinaga stormed the fortress and massacred its garrison and civilian population.",
+      "used_in": "spec.json (regions.jinju, features.Jinju); dossier.md (Verlauf in Phasen 2, Gewalt gegen die Bevölkerung)",
+      "sources": [
+        {
+          "title": "Jinju National Museum (Second Battle of Jinjuseong exhibition)",
+          "publisher": "Jinju National Museum",
+          "kind": "museum",
+          "url": "https://jinju.museum.go.kr/",
+          "says": "Documents the 6th lunar month 1593 (July 1593) Japanese assault on Jinjuseong, the death of commanders Kim Cheon-il, Hwang Jin, and Choe Gyeong-hoe, and the mass killing of soldiers and civilians."
+        },
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Describes Hideyoshi's explicit retaliatory order against Jinju during the 1593 truce talks and the large-scale slaughter that followed the fall of the castle."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Korean claims often cite 60,000 dead at Jinju while modern historians note exact victim totals cannot be independently audited; dossier.md notes the massacre soberly without stating inflated figures as fact."
+    },
+    {
+      "id": "imjin-26",
+      "claim": "In December 1593 the Spanish Jesuit priest Gregorio de Céspedes arrived at Konishi Yukinaga's coastal fortress at Ungcheon—becoming the first documented European in Korea—and Jesuit letters describe hunger, cold, and disease among Japanese soldiers holding the southern wajō forts.",
+      "used_in": "dossier.md (Verlauf in Phasen 3, Gewalt gegen die Bevölkerung)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Documents Gregorio de Céspedes' arrival at Konishi Yukinaga's Ungcheon camp in late 1593 and cites Jesuit correspondence (including Luís Fróis) on privations inside the Japanese camps."
+        },
+        {
+          "title": "Gregorio de Céspedes in Korea (1593–1595) / Jesuit Online Bibliography entry",
+          "publisher": "Institute for Advanced Jesuit Studies, Boston College (jesuitonlinebibliography.bc.edu)",
+          "kind": "archive",
+          "url": "https://jesuitonlinebibliography.bc.edu/details?id=zenodo.3986427",
+          "says": "Indexes scholarship on Father Gregorio de Céspedes' arrival at Konishi Yukinaga's Ungcheon wajō in late December 1593 with Japanese Jesuit brother Hankan León as chaplain to Christian Japanese soldiers."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Provides a non-combatant European eyewitness perspective on the 1593–1595 stalemate."
+    },
+    {
+      "id": "imjin-27",
+      "claim": "During the 1593–1596 truce negotiations, Ming negotiator Shen Weijing and Konishi Yukinaga misled their respective courts into believing the other side had capitulated; after the September 1596 Keichō-Fushimi earthquake ruined Fushimi Castle, Hideyoshi received the Ming investiture embassy at Ōsaka Castle in autumn 1596, where talks collapsed when the Ming edict invested him merely as a tributary 'King of Japan' without territorial concessions in Korea.",
+      "used_in": "spec.json (regions.osaka); dossier.md (Verlauf in Phasen 3, Streitfragen 3); film.json (scene 5)",
+      "sources": [
+        {
+          "title": "Deceit, Disguise, and Dependence: China, Japan, and the Future of the Tributary System, 1592–1596",
+          "publisher": "Kenneth M. Swope, The International History Review 24:4 (2002)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1080/07075332.2002.9640980",
+          "says": "Traces the four-year deception conducted by Shen Weijing and Konishi Yukinaga, the 1596 Fushimi earthquake shifting the reception to Ōsaka Castle, and the breakdown when Ming edicts named Hideyoshi tributary King of Japan."
+        },
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Examines Hideyoshi's seven-point demands (including the four southern Korean provinces and a Ming princess), the autumn 1596 Ming investiture audience at Ōsaka Castle, and Hideyoshi's decision to launch the 1597 punitive campaign."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected spec.json (moving the 1596 Ming embassy breakdown from Fushimi Castle in regions.kyoto to Ōsaka Castle in regions.osaka). Elisonas also notes the historiographical debate over whether Hideyoshi feigned surprise when Korea refused territorial concessions."
+    },
+    {
+      "id": "imjin-28",
+      "claim": "In 1597 Hideyoshi launched a second invasion of roughly 140,000 troops; after court intrigue led to Yi Sun-sin's dismissal and imprisonment, his replacement Won Gyun lost almost the entire Joseon fleet at Chilcheollyang in August 1597, and Japanese forces stormed Namwon and advanced into Jeolla and Chungcheong before being checked by Ming troops near Chiksan.",
+      "used_in": "spec.json (regions.jeonju, regions.chungcheong); dossier.md (Verlauf in Phasen 4)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Gives the 1597 Keichō mobilization (~141,500 men), the destruction of Won Gyun's fleet at Chilcheollyang, the capture and massacre of Namwon, and the Ming halt of the Japanese advance at Chiksan."
+        },
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok (1597 Jeongyu campaign records)",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Documents Yi Sun-sin's removal, Won Gyun's disaster at Chilcheollyang, the fall of Namwon with its Ming-Joseon garrison, and the defense of Chiksan covering Hanseong."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Both Korean and Japanese sources agree closely on the summer–autumn 1597 sequence."
+    },
+    {
+      "id": "imjin-29",
+      "claim": "Reinstated to naval command, Yi Sun-sin used the tidal currents of the Myeongnyang Strait on October 26, 1597 with 13 remaining warships to repel a Japanese fleet of over 130 ships, halting Japanese naval entry into the Yellow Sea.",
+      "used_in": "spec.json (regions.yeosu, features.Myeongnyang 1597); dossier.md (Verlauf in Phasen 4, Entscheidende Momente)",
+      "sources": [
+        {
+          "title": "Nanjung Ilgi: War Diary of Admiral Yi Sun-sin",
+          "publisher": "UNESCO Memory of the World Register (2013)",
+          "kind": "archive",
+          "url": "https://www.unesco.org/en/memory-world/nanjung-ilgi-war-diary-admiral-yi-sun-sin",
+          "says": "Yi Sun-sin's 1597 Jeongyu diary records his reinstatement, his 12–13 surviving panokseon warships, and the battle in the Myeongnyang Strait on 9th lunar month 16th day (October 26, 1597)."
+        },
+        {
+          "title": "The Japanese Invasion of Korea, 1592-8 CE",
+          "publisher": "World History Encyclopedia (worldhistory.org)",
+          "kind": "encyclopedia",
+          "url": "https://www.worldhistory.org/article/1395/the-japanese-invasion-of-korea-1592-8-ce/",
+          "says": "Confirms Yi Sun-sin's October 1597 victory at Myeongnyang with 13 ships against more than 130 Japanese vessels."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary battlefield diary corroborated by modern reference scholarship."
+    },
+    {
+      "id": "imjin-30",
+      "claim": "In January–February 1598 allied Ming and Joseon armies under Yang Hao and Ma Gui besieged Katō Kiyomasa's starving garrison in the unfinished wajō fortress of Ulsan but retreated with heavy losses when Japanese relief forces arrived; in autumn 1598 Shimazu Yoshihiro also repelled a larger Ming–Joseon assault at Sacheon.",
+      "used_in": "spec.json (regions.busan, regions.satsuma, features.Ulsan 1597–1598); dossier.md (Verlauf in Phasen 4, Verlauf in Phasen 5)",
+      "sources": [
+        {
+          "title": "Crouching Tigers, Secret Weapons: Military Technology Employed During the Sino-Japanese-Korean War, 1592–1598",
+          "publisher": "Kenneth M. Swope, The Journal of Military History 69:1 (2005)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jmh.2005.0059",
+          "says": "Analyzes the bloody winter siege of Ulsan (early 1598) and Shimazu Yoshihiro's defensive victory over Ming–Joseon forces at Sacheon in autumn 1598."
+        },
+        {
+          "title": "Confucianism and War: The Korean Security Crisis of 1598",
+          "publisher": "Gari Ledyard, The Journal of Korean Studies 6 (1988–89)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jks.1988.0009",
+          "says": "Examines the political fallout in Beijing and Hanseong from Yang Hao's failed siege of Ulsan in early 1598 and the late-1598 three-front offensive against Ulsan, Sacheon, and Suncheon."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Shows plainly why Ming–Joseon land armies struggled to storm Japanese stone coastal wajō even in 1598."
+    },
+    {
+      "id": "imjin-31",
+      "claim": "Toyotomi Hideyoshi died at Fushimi Castle on September 18, 1598 (18th day of the 8th lunar month), whereupon the Council of Five Elders (Go-Tairō) concealed his death and ordered the evacuation of all Japanese forces from Korea; on December 16, 1598 a joint Ming–Joseon fleet under Chen Lin and Yi Sun-sin intercepted Shimazu Yoshihiro's relief fleet in the Noryang Strait, ending the war as Yi Sun-sin was killed by gunfire.",
+      "used_in": "spec.json (regions.kyoto, regions.yeosu, features.Noryang 1598); dossier.md (Verlauf in Phasen 5, Wie er endete)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Dates Hideyoshi's death at Fushimi to September 18, 1598, documents the Five Elders' secret withdrawal decree, and describes the final naval battle at Noryang in December 1598."
+        },
+        {
+          "title": "Confucianism and War: The Korean Security Crisis of 1598",
+          "publisher": "Gari Ledyard, The Journal of Korean Studies 6 (1988–89)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jks.1988.0009",
+          "says": "Details the joint Ming–Joseon naval blockade of Konishi Yukinaga at Suncheon by Chen Lin and Yi Sun-sin, the Battle of Noryang on December 16, 1598, and Yi Sun-sin's death in battle."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Gregorian dates: September 18, 1598 and December 16, 1598."
+    },
+    {
+      "id": "imjin-32",
+      "claim": "During the 1597–1598 campaign Hideyoshi ordered Japanese commanders to cut off noses instead of heads as kill tallies from Korean and Chinese combatants and civilians alike; tens of thousands of salted noses shipped to Japan were interred on November 7, 1597 (Gregorian; 28th day of the 9th lunar month of Keichō 2, with rites led by Zen abbot Seishō Jōtai) near Hōkō-ji in Kyōto in a mound originally called Hanazuka ('Nose Mound'), later renamed Mimizuka ('Ear Mound').",
+      "used_in": "spec.json (regions.kyoto); dossier.md (Gewalt gegen die Bevölkerung, Streitfragen 4); film.json (scene 8); story.json (facts); direction.json (scene 8); pictures.md (7.1)",
+      "sources": [
+        {
+          "title": "Challenges of an Untimely Monument. The 'Mimizuka' in Kyōto (1597)",
+          "publisher": "Sung-Youn Chung, Manfred Hettling, and Tino Schölz, Refubium, Freie Universität Berlin (2026)",
+          "kind": "scholarly",
+          "url": "https://refubium.fu-berlin.de/",
+          "says": "Documents Hideyoshi's nose-collection quotas, the consecration of the Hanazuka mound near Hōkō-ji in Kyōto on November 7, 1597, its Korean and Chinese victims, and its 17th-century renaming to Mimizuka."
+        },
+        {
+          "title": "The East Asian War, 1592–1598: International Relations, Violence, and Memory",
+          "publisher": "James B. Lewis (ed.), Routledge (2015)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4324/9781315767208",
+          "says": "Analyzes surviving daimyō nose-receipt vouchers (hanauke-jō) issued by Hideyoshi's inspectors, civilian mutilation, and estimates ranging from tens of thousands to over 100,000 victims across the campaign."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected dossier.md line 56 from 'im September 1597' (lunar 9th month mistranslation) to November 7, 1597 Gregorian, and specified both Korean and Chinese victims in dossier.md, film.json (scene 8), and story.json (fact 7)."
+    },
+    {
+      "id": "imjin-33",
+      "claim": "Japanese armies and slave brokers abducted tens of thousands of Korean civilians and scholars (commonly estimated at 50,000–60,000 to over 100,000), selling many through slave markets such as Nagasaki—including to Portuguese traders—while the Japanese monk-physician Keinen recorded the massacres and slave raids with horror in his 1597–1598 diary Chōsen hinikki.",
+      "used_in": "spec.json (regions.hizen); dossier.md (Gewalt gegen die Bevölkerung, Streitfragen 4)",
+      "sources": [
+        {
+          "title": "A Korean War Captive in Japan, 1597–1600: The Writings of Kang Hang",
+          "publisher": "JaHyun Kim Haboush and Kenneth R. Robinson (eds./trans.), Columbia University Press (2013)",
+          "kind": "primary",
+          "url": "https://doi.org/10.7312/columbia/9780231163705.001.0001",
+          "says": "First-hand memoir (Kanyangnok) by Joseon official Kang Hang documenting the abduction, enslavement, and conditions of Korean captives in Japan between 1597 and 1600."
+        },
+        {
+          "title": "Slavery in Medieval Japan",
+          "publisher": "Thomas Nelson, Monumenta Nipponica 59:4 (2004)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.2307/25066332",
+          "says": "Examines Japanese domestic slave dealers (hitoakibito) and Portuguese slave trading at Nagasaki involving large numbers of Korean captives taken during Hideyoshi's invasions."
+        },
+        {
+          "title": "The East Asian War, 1592–1598: International Relations, Violence, and Memory (studies of Keinen's Chōsen hinikki and Naitō Shunpo's captive research)",
+          "publisher": "James B. Lewis (ed.), Routledge (2015)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4324/9781315767208",
+          "says": "Quotes monk-physician Keinen's eyewitness diary of Japanese slave raiders binding Korean civilians at Ulsan and reviews Naitō Shunpo's estimate of at least 50,000–60,000 to over 100,000 abducted Koreans."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Triangulated across Korean captive primary source, Japanese monk eyewitness diary, and modern social history."
+    },
+    {
+      "id": "imjin-43",
+      "claim": "Western Japanese daimyō forcibly resettled skilled Korean potters in Kyūshū and western Honshū, founding or transforming regional ceramic traditions such as Satsuma, Karatsu/Arita, and Hagi ware.",
+      "used_in": "spec.json (regions.satsuma, regions.hizen, regions.aki); dossier.md (Gewalt gegen die Bevölkerung, Folgen)",
+      "sources": [
+        {
+          "title": "Korea: Foreign invasions",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Korea/Foreign-invasions",
+          "says": "Notes the forced abduction of Korean artisans and potters to Japan and their foundational impact on Japanese ceramic production."
+        },
+        {
+          "title": "The East Asian War, 1592–1598: International Relations, Violence, and Memory",
+          "publisher": "James B. Lewis (ed.), Routledge (2015)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4324/9781315767208",
+          "says": "Documents how Kyushu and Chūgoku lords including Shimazu, Nabeshima/Matsuura, and Mōri relocated Korean ceramicists to build domainal kilns."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent scholarly and encyclopedia sources."
+    },
+    {
+      "id": "imjin-34",
+      "claim": "Hunger, cold, and harsh discipline drove thousands of Japanese soldiers (called hangwae in Joseon, including the commander remembered in Korea as Kim Chung-seon / Sayaka) to defect to Joseon, where they produced matchlocks and gunpowder and fought against Japanese units.",
+      "used_in": "dossier.md (Gewalt gegen die Bevölkerung)",
+      "sources": [
+        {
+          "title": "Turning toward Edification: Foreigners in Chosŏn Korea (Ch. 2: Japanese Defectors and Ming Deserters during the Imjin War)",
+          "publisher": "Adam Bohnet, University of Hawaiʻi Press (2020)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.36960/9780824884512",
+          "says": "Documents thousands of Japanese defectors (hangwae) integrated by the Joseon state for matchlock production and combat, alongside the Kim Chung-seon (Sayaka) lineage records."
+        },
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Contains royal court deliberations on employing surrendered Japanese soldiers as firearms trainers and frontline troops."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary court annals corroborated by Bohnet's monograph."
+    },
+    {
+      "id": "imjin-44",
+      "claim": "Wartime devastation caused severe famine and epidemics in Korea, and Korean court records also document heavy grain requisitions and abuses against Korean villagers by allied Ming troops.",
+      "used_in": "dossier.md (Gewalt gegen die Bevölkerung); film.json (scene 5)",
+      "sources": [
+        {
+          "title": "Confucianism and War: The Korean Security Crisis of 1598",
+          "publisher": "Gari Ledyard, The Journal of Korean Studies 6 (1988–89)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jks.1988.0009",
+          "says": "Analyzes Joseon court disputes over the crushing grain burden of supplying Ming armies, misconduct toward Korean civilians, and widespread wartime famine."
+        },
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Records catastrophic famine and epidemic mortality in 1593–1594 and provincial memorials complaining of allied requisitions and violence."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independent primary annals and Ledyard's institutional analysis."
+    },
+    {
+      "id": "imjin-35",
+      "claim": "Tokugawa Ieyasu (transferred by Hideyoshi to Edo and the Kantō provinces in 1590) and Maeda Toshiie (lord of Kaga at Kanazawa) remained stationed at Hizen-Nagoya in Japan without deploying their armies to Korea, preserving Tokugawa military strength that helped Ieyasu defeat the western coalition at Sekigahara in 1600, establish the Tokugawa Shogunate, and normalize relations with Joseon (1607–1609) with partial repatriation of captives.",
+      "used_in": "spec.json (regions.musashi, regions.kaga); dossier.md (Die Seiten und ihre Ziele, Folgen)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Shows that eastern daimyō led by Tokugawa Ieyasu avoided overseas deployment in Korea, emerged strongest after 1598, restored diplomatic missions with Joseon from 1607, concluded the 1609 Kiyu Treaty via Tsushima, and repatriated several thousand captives."
+        },
+        {
+          "title": "Hideyoshi",
+          "publisher": "Mary Elizabeth Berry, Harvard University Press (1982; harvard.edu)",
+          "kind": "scholarly",
+          "url": "https://www.hup.harvard.edu/books/9780674390263",
+          "says": "Details Ieyasu's 1590 move to Edo, Maeda Toshiie's role at Kanazawa and Nagoya, and how the Korean war weakened western Toyotomi loyalists relative to Tokugawa Ieyasu."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Connects the domestic geography of Honshū directly to the outcome of the war."
+    },
+    {
+      "id": "imjin-36",
+      "claim": "The war devastated Joseon's farmland and tax base—reducing registered arable land to roughly one-fifth to one-third of its pre-war figure before gradual recovery—and strained Ming finances while enabling Nurhaci to found the Later Jin in 1616, whose successor Hong Taiji (Qing) forced Joseon's capitulation in 1636–1637 before the Manchu conquest of Beijing in 1644.",
+      "used_in": "dossier.md (Warum dieser Krieg, Folgen); film.json (scene 9); web/static/story/quellen.md (imjin 9)",
+      "sources": [
+        {
+          "title": "The East Asian War, 1592–1598: International Relations, Violence, and Memory",
+          "publisher": "James B. Lewis (ed.), Routledge (2015)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4324/9781315767208",
+          "says": "Quantifies the collapse of registered Korean tax-bearing land (gyeol) after 1598 and evaluates the war's fiscal cost to Ming China and geopolitical benefit to Nurhaci."
+        },
+        {
+          "title": "State Building before 1644, in The Cambridge History of China, Vol. 9, Part 1",
+          "publisher": "Gertraude Roth Li, Cambridge University Press (2002)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521243346.003",
+          "says": "Traces Nurhaci's proclamation of the Later Jin in 1616, the 1619 victory over Ming and Joseon forces at Sarhu, and Hong Taiji's 1627 and 1636–1637 invasions of Joseon culminating at Samjeondo."
+        }
+      ],
+      "status": "corrected",
+      "note": "Refined dossier.md, film.json (scene 9), and quellen.md to reflect that pre-war ~1.5–1.7M gyeol fell to ~300,000 gyeol (~one-fifth) immediately after 1598 before reaching ~540,000 gyeol (~one-third) in early 17th-century surveys."
+    },
+    {
+      "id": "imjin-37",
+      "claim": "Contemporary Korean primary sources (including Yi Sun-sin's war reports and Nanjung Ilgi) attest that Joseon's few turtle ships (geobukseon) carried a covered wooden upper deck studded with iron spikes to prevent boarding, whereas whether their roofs were plated with iron armor is disputed and doubted by many modern historians.",
+      "used_in": "dossier.md (Streitfragen 2); story.json (facts)",
+      "sources": [
+        {
+          "title": "Crouching Tigers, Secret Weapons: Military Technology Employed During the Sino-Japanese-Korean War, 1592–1598",
+          "publisher": "Kenneth M. Swope, The Journal of Military History 69:1 (2005)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jmh.2005.0059",
+          "says": "Notes that only a handful of geobukseon operated alongside standard panokseon, confirms iron anti-boarding spikes on the roof, and reviews scholarly skepticism toward full iron armor plating."
+        },
+        {
+          "title": "Historiographical review of the Korean turtle ship (geobukseon) ironclad question",
+          "publisher": "California State University ScholarWorks (scholarworks.calstate.edu)",
+          "kind": "scholarly",
+          "url": "https://scholarworks.calstate.edu/downloads/8910jw38r",
+          "says": "Demonstrates that 16th-century Korean primary sources describe a timber roof studded with iron spikes rather than iron armor plates and traces the 'ironclad' claim to later accounts."
+        }
+      ],
+      "status": "disputed",
+      "note": "Iron spikes on a covered wooden roof are confirmed, while iron armor plating remains disputed among historians and is explicitly told as disputed in dossier.md and story.json."
+    },
+    {
+      "id": "imjin-38",
+      "claim": "Ming war logistics for Liaodong and Korea depended on the Grand Canal grain-transport administration (Caoyun) centered at Huai'an, the auxiliary southern capital Nanjing, coastal fortifications established around Tianjin in 1592, and maritime supply and naval fleets staged through Dengzhou and Laizhou in Shandong across to the Liaodong Peninsula and Korea.",
+      "used_in": "spec.json (regions.peking, regions.tianjin, regions.shanhaiguan, regions.jinan, regions.dengzhou, regions.huaiyang, regions.nanjing, regions.jinzhou_liaodong, borders); dossier.md (Die Seiten und ihre Ziele, Hinweise zur Karte)",
+      "sources": [
+        {
+          "title": "The Lung-ch'ing and Wan-li Reigns, 1567–1620, in The Cambridge History of China, Vol. 7, Part 1",
+          "publisher": "Ray Huang, Cambridge University Press (1988)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521243322.011",
+          "says": "Describes Nanjing's role as auxiliary southern capital, the Grand Canal tribute-grain administration via Huai'an and Shandong to Tianjin and Beijing, and North China frontier logistics via Shanhaiguan."
+        },
+        {
+          "title": "A Dragon's Head and a Serpent's Tail: Ming China and the First Great East Asian War, 1592–1598",
+          "publisher": "Kenneth M. Swope, University of Oklahoma Press (2009)",
+          "kind": "scholarly",
+          "url": "https://oupress.com/9780806140568/a-dragons-head-and-a-serpents-tail/",
+          "says": "Details Song Yingchang's fortification of Tianjin and Shandong ports (Dengzhou, Laizhou), seaborne grain shipments across the Bohai and Yellow Seas, and Chen Lin's Ming naval operations."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Covers all seven regions of the Nord- und Ostchina group and the Liaodong Peninsula sea link."
+    },
+    {
+      "id": "imjin-39",
+      "claim": "Ming military administration in Liaodong was anchored at Liaoyang (seat of the Liaodong Regional Military Commission, Liaodong Dusi) and Guangning (western seat of the Grand Coordinator and power base of Li Chengliang and Li Rusong's family), with eastern frontier forts around Kuandian and Jiuliancheng on the Yalu opposite Uiju.",
+      "used_in": "spec.json (regions.guangning, regions.liaoyang, regions.jiuliancheng, features.Liaoyang); dossier.md (Hinweise zur Karte)",
+      "sources": [
+        {
+          "title": "State Building before 1644, in The Cambridge History of China, Vol. 9, Part 1",
+          "publisher": "Gertraude Roth Li, Cambridge University Press (2002)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521243346.003",
+          "says": "Describes Ming Liaodong's administrative centers at Liaoyang and Guangning, Li Chengliang's frontier command, Fushun trade markets, and the six Kuandian forts toward the Yalu."
+        },
+        {
+          "title": "Turning the Tide: The Strategic and Psychological Significance of the Liberation of Pyongyang in 1593",
+          "publisher": "Kenneth M. Swope, War & Society 21:2 (2003)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1179/072924703791201989",
+          "says": "Documents Liaoyang and Jiuliancheng on the Yalu as the staging centers from which Ming forces entered Korea opposite Uiju."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Covers Ming Liaodong's four regions and their borders with Shanhaiguan, Jianzhou, and Uiju."
+    },
+    {
+      "id": "imjin-40",
+      "claim": "From 1494 until the catastrophic avulsion of 1855, the lower Yellow River did not flow across Shandong into the Bohai Sea as it does today, but ran southeast past Xuzhou and Huai'an into the Yellow Sea.",
+      "used_in": "spec.json (design_notes, features.Gelber Fluss (Huanghe)); dossier.md (Hinweise zur Karte)",
+      "sources": [
+        {
+          "title": "The Yellow River: A Natural and Unnatural History",
+          "publisher": "Ruth Mostern, Yale University Press (2021)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/j.ctv1vbd1d8",
+          "says": "Maps and analyzes the 1494–1855 Ming–Qing southern channel locking the Yellow River past Xuzhou and Huai'an into the Yellow Sea to sustain the Grand Canal."
+        },
+        {
+          "title": "Yellow River (Huanghe) historical courses",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "encyclopedia",
+          "url": "https://www.chinaknowledge.de/History/Terms/huanghe.html",
+          "says": "Confirms that throughout the late Ming period until 1855 the Yellow River drained through the Huai corridor past Xuzhou and Huai'an into the Yellow Sea."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Justifies drawing the Yellow River along its actual 1592 southern course in spec.json rather than using modern Natural Earth coordinates."
+    },
+    {
+      "id": "imjin-41",
+      "claim": "Jeju Island (historical Tamna) was an integral Joseon prefecture famous for state and private war-horse ranches (including ~500 tribute horses donated in 1594 by local rancher Kim Man-il) and remained unoccupied by Japanese forces throughout the war.",
+      "used_in": "spec.json (regions.jeju); dossier.md (Hinweise zur Karte); story.json (facts)",
+      "sources": [
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok (Jeju defense and horse tribute entries)",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Records court instructions keeping Jeju's garrison on island defense and documenting war-horse shipments from Jeju pastures during the Imjin War."
+        },
+        {
+          "title": "Jeju horse-ranching heritage and Kim Man-il Memorial",
+          "publisher": "Jeju Tourism Organization (visitjeju.net)",
+          "kind": "museum",
+          "url": "https://www.visitjeju.net/en/detail/view?contentsid=CNTS_200000000012075",
+          "says": "Documents Kim Man-il's 1594 donation of ~500 warhorses during the Imjin War and later royal horse tributes under Gwanghaegun and Injo."
+        },
+        {
+          "title": "Jeju war-horse tribute and Kim Man-il",
+          "publisher": "The Korea Herald (koreaherald.com)",
+          "kind": "press",
+          "url": "https://www.koreaherald.com/article/1085025",
+          "says": "Reports Jeju's role in supplying warhorses and Kim Man-il's ranching contributions."
+        }
+      ],
+      "status": "corrected",
+      "note": "Removed the unverified figure 'tausende' ('thousands') from story.json and story-imjin.json; Jeju's uninterrupted Joseon control and warhorse deliveries from state and private ranches are confirmed."
+    },
+    {
+      "id": "imjin-42",
+      "claim": "Western Japanese invasion divisions in 1592 were drawn primarily from Kyūshū, Tsushima, and Shikoku domains, including Sō Yoshitoshi on Tsushima, Kuroda Nagamasa in Buzen alongside Ōtomo Yoshimune in Bungo and Kobayakawa Takakage in Chikuzen (Hakata), Konishi Yukinaga and Katō Kiyomasa in Higo alongside Shimazu Yoshihiro in Satsuma, and Chōsokabe Motochika and Tōdō Takatora on Shikoku.",
+      "used_in": "spec.json (regions.tsushima, regions.chikuzen, regions.satsuma, regions.shikoku, borders hizen-satsuma); dossier.md (Die Seiten und ihre Ziele, Mächte, Hinweise zur Karte)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Lists the Kyūshū, Tsushima, and Shikoku commanders and naval leaders of the nine 1592 invasion divisions and their home domains."
+        },
+        {
+          "title": "Hideyoshi",
+          "publisher": "Mary Elizabeth Berry, Harvard University Press (1982; harvard.edu)",
+          "kind": "scholarly",
+          "url": "https://www.hup.harvard.edu/books/9780674390263",
+          "says": "Documents Hideyoshi's post-1587 Kyūshū and Shikoku domain settlements and their heavy mobilization burden for Korea."
+        }
+      ],
+      "status": "corrected",
+      "note": "Unified regions.chikuzen in spec.json and dossier.md as 'Chikuzen, Buzen und Bungo (Hakata)' and annotated the hizen–satsuma border ('über Chikugo und die Ariake-Bucht') without setting sea:true on touching Kyūshū territories."
+    },
+    {
+      "id": "imjin-45",
+      "claim": "In western and central Honshū under Toyotomi rule in spring 1592, Mōri Terumoto governed Aki and western Chūgoku from Hiroshima Castle, Ukita Hideie (field commander-in-chief in Korea) governed Bizen from Okayama, Ōsaka Castle and Sakai anchored Settsu, Kuki Yoshitaka commanded a Toyotomi fleet from Toba in Shima Province, and Toyotomi vassals held Owari and Mino.",
+      "used_in": "spec.json (sides.japan, regions.aki, regions.bizen, regions.osaka, regions.kyoto, regions.owari); dossier.md (Die Seiten und ihre Ziele)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Identifies Ukita Hideie of Bizen as overall field commander in Korea, Mōri Terumoto of Aki as Seventh Division commander, and Kuki Yoshitaka as Toyotomi fleet commander."
+        },
+        {
+          "title": "Hideyoshi",
+          "publisher": "Mary Elizabeth Berry, Harvard University Press (1982; harvard.edu)",
+          "kind": "scholarly",
+          "url": "https://www.hup.harvard.edu/books/9780674390263",
+          "says": "Maps Chūgoku, Kinai (Ōsaka Castle, Sakai), and Owari-Mino fiefs under Toyotomi Hideyoshi and Toyotomi Hidetsugu's house in 1590–1592."
+        },
+        {
+          "title": "Toba Castle and Kuki Yoshitaka",
+          "publisher": "City of Toba (city.toba.mie.jp)",
+          "kind": "archive",
+          "url": "https://www.city.toba.mie.jp/soshiki/kikakuseisaku/gyomu/4/1/2/2767.html",
+          "says": "Documents Kuki Yoshitaka's lordship of Shima Province and naval headquarters at Toba Castle."
+        }
+      ],
+      "status": "corrected",
+      "note": "Removed Kuki Yoshitaka from regions.osaka (Settsu/Kii) in spec.json since his 1592 naval seat was Toba in Shima Province, and relocated the 1596 Ming embassy breakdown from Fushimi (regions.kyoto) to Ōsaka Castle (regions.osaka)."
+    },
+    {
+      "id": "imjin-46",
+      "claim": "Northern and central-eastern Honshū domains under Toyotomi suzerainty in spring 1592—including Uesugi Kagekatsu in Echigo and Gamō Ujisato and Date Masamune in Mutsu/Ōshū—assembled troops at Hizen-Nagoya, with Uesugi and Date later deploying contingents to Korea in 1593.",
+      "used_in": "spec.json (regions.echigo, regions.mutsu); dossier.md (Die Seiten und ihre Ziele)",
+      "sources": [
+        {
+          "title": "Hideyoshi",
+          "publisher": "Mary Elizabeth Berry, Harvard University Press (1982; harvard.edu)",
+          "kind": "scholarly",
+          "url": "https://www.hup.harvard.edu/books/9780674390263",
+          "says": "Details Uesugi Kagekatsu's domain in Echigo, the 1590–1591 settlement placing Gamō Ujisato at Aizu and Date Masamune at Iwadeyama in Mutsu, and their mobilization to Hizen-Nagoya."
+        },
+        {
+          "title": "Saga Prefectural Nagoya Castle Museum (daimyō encampment ruins around Hizen-Nagoya Castle)",
+          "publisher": "Saga Prefectural Nagoya Castle Museum (saga-museum.jp)",
+          "kind": "museum",
+          "url": "https://saga-museum.jp/nagoya/",
+          "says": "Preserves and documents the Hizen-Nagoya jin'ato encampments of northern lords including Date Masamune, Uesugi Kagekatsu, and Gamō Ujisato."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Covers Echigo and Mutsu/Dewa in spec.json."
+    },
+    {
+      "id": "imjin-47",
+      "claim": "On June 7, 1592 (Gregorian; 28th day of the 4th lunar month), Japanese vanguard forces under Konishi Yukinaga armed with matchlock arquebuses and pikes defeated Joseon general Sin Rip's cavalry on the river plain at Tangeumdae near Chungju, opening the road to Hanseong.",
+      "used_in": "film.json (scene 2); direction.json (scene 2); web/static/story/quellen.md (imjin 2)",
+      "sources": [
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok (4th lunar month, 28th day, 1592)",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Records Sin Rip's defeat and death at Chungju (Tangeumdae) on 4th month 28th day (June 7, 1592) and its immediate impact on the court's decision to evacuate Hanseong."
+        },
+        {
+          "title": "Crouching Tigers, Secret Weapons: Military Technology Employed During the Sino-Japanese-Korean War, 1592–1598",
+          "publisher": "Kenneth M. Swope, The Journal of Military History 69:1 (2005)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jmh.2005.0059",
+          "says": "Examines how Japanese matchlock volleys and infantry formations overwhelmed Sin Rip's Korean cavalry at Chungju."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Lunar 4th month 28th day of 1592 converts to June 7, 1592 in the Gregorian calendar."
+    },
+    {
+      "id": "imjin-48",
+      "claim": "During Japan's second invasion in 1597, Japanese naval forces annihilated almost the entire Joseon fleet under Won Gyun in a night attack at Chilcheollyang on August 27–28, 1597 (15th–16th days of the 7th lunar month), stormed Namwon on September 26, 1597, and pushed through Jeolla into Chungcheong before Ming units halted their advance near Chiksan on October 16, 1597.",
+      "used_in": "film.json (scene 6); direction.json (scene 6); web/static/story/quellen.md (imjin 6)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Chronicles the destruction of Won Gyun's fleet at Chilcheollyang in late August 1597, the capture of Namwon in September, and the Ming defensive check near Chiksan in October."
+        },
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok (7th–9th lunar months, 1597)",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Reports the naval catastrophe at Chilcheollyang on 7th month 15th–16th day (August 27–28, 1597), the fall of Namwon on 8th month 16th day (September 26), and the Ming victory at Chiksan on 9th month 7th day (October 16)."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified 'im Oktober bei Chiksan' in film.json (scene 6), story-imjin.json, and web/static/story/quellen.md so Chiksan (October 16, 1597) is not grouped under September."
+    },
+    {
+      "id": "imjin-49",
+      "claim": "Joseon scholar-official Kang Hang (1567–1618), captured with his family off the Jeolla coast in autumn 1597, was first held at Ōzu in Iyo Province on Shikoku and later transferred to Fushimi near Kyōto before returning to Korea in 1600.",
+      "used_in": "film.json (scene 8, names.shikoku_ozu); direction.json (scene 8); web/static/story/quellen.md (imjin 8)",
+      "sources": [
+        {
+          "title": "A Korean War Captive in Japan, 1597–1600: The Writings of Kang Hang",
+          "publisher": "JaHyun Kim Haboush and Kenneth R. Robinson (eds./trans.), Columbia University Press (2013)",
+          "kind": "primary",
+          "url": "https://doi.org/10.7312/columbia/9780231163705.001.0001",
+          "says": "Translates Kang Hang's Kanyangnok describing his capture off Jeolla in 1597, confinement in Ōzu (Iyo, Shikoku), transfer to Fushimi, and repatriation in 1600."
+        },
+        {
+          "title": "The East Asian War, 1592–1598: International Relations, Violence, and Memory",
+          "publisher": "James B. Lewis (ed.), Routledge (2015)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4324/9781315767208",
+          "says": "Analyzes Kang Hang's captivity on Shikoku and in Kinai alongside Japanese scholarly contacts and intelligence reports sent to Joseon."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Explains the Ōzu (Shikoku) destination drawn on the map in Scene 8."
+    },
+    {
+      "id": "imjin-50",
+      "claim": "Kanō Mitsunobu (1565–1608) painted the contemporary six-panel folding screen Hizen Nagoya-jō zu byōbu (preserved in the Saga Prefectural Nagoya Castle Museum) depicting Hideyoshi's invasion headquarters, surrounding daimyō camps, and anchored warships, while early memorial portraits of Toyotomi Hideyoshi in court dress include the inscribed Keichō 6 (1601) portrait painted shortly after his death.",
+      "used_in": "pictures.md (0.0, 0.1)",
+      "sources": [
+        {
+          "title": "Saga Prefectural Nagoya Castle Museum collection records (Hizen Nagoya-jō zu byōbu)",
+          "publisher": "Saga Prefectural Nagoya Castle Museum (saga-museum.jp)",
+          "kind": "museum",
+          "url": "https://saga-museum.jp/nagoya/",
+          "says": "Identifies the Hizen Nagoya-jō zu byōbu attributed to Kanō Mitsunobu as a contemporary Momoyama representation of Hideyoshi's castle town, daimyō camps, and ships."
+        },
+        {
+          "title": "Hideyoshi",
+          "publisher": "Mary Elizabeth Berry, Harvard University Press (1982; harvard.edu)",
+          "kind": "scholarly",
+          "url": "https://www.hup.harvard.edu/books/9780674390263",
+          "says": "Discusses contemporary Momoyama visual culture, Hideyoshi's Hizen-Nagoya headquarters, and early post-1598 memorial portraiture of the Toyotomi house."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Substantiates the dating and historical context of the two Momoyama paintings in Scene 1 of pictures.md."
+    },
+    {
+      "id": "imjin-51",
+      "claim": "Joseon's main royal palace Gyeongbokgung in Hanseong (founded in 1395) burned down in June 1592 amid the flight of King Seonjo's court and the Japanese occupation, remaining an abandoned ruin until its reconstruction began in 1867 under Regent Heungseon Daewongun.",
+      "used_in": "film.json (scene 2, scene 9); pictures.md (1.2)",
+      "sources": [
+        {
+          "title": "Joseon Wangjo Sillok: Seonjo Sillok (4th–5th lunar months, 1592)",
+          "publisher": "National Institute of Korean History",
+          "kind": "primary",
+          "url": "http://sillok.history.go.kr/search/inspectionMonthList.do?id=kna",
+          "says": "Documents the burning of Gyeongbokgung, Changdeokgung, and Changgyeonggung palaces during the June 1592 fall of Hanseong."
+        },
+        {
+          "title": "Gyeongbokgung Palace history",
+          "publisher": "Korea Heritage Service / Royal Palaces and Tombs Center (royalpalace.go.kr)",
+          "kind": "museum",
+          "url": "https://www.royalpalace.go.kr",
+          "says": "Confirms that Gyeongbokgung was founded in 1395, destroyed by fire during the Imjin War in 1592, and left unbuilt for 275 years until reconstruction began in 1867."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Explains why modern photographs of Gyeongbokgung in pictures.md must explicitly note the post-1867 reconstruction."
+    },
+    {
+      "id": "imjin-52",
+      "claim": "The earliest surviving official woodblock illustrations of Joseon turtle ships (geobukseon) appear in the royal compilation Yi Chungmugong Jeonseo (Complete Works of Yi Sun-sin), printed in 1795 under King Jeongjo nearly two centuries after the Imjin War.",
+      "used_in": "pictures.md (2.0)",
+      "sources": [
+        {
+          "title": "Crouching Tigers, Secret Weapons: Military Technology Employed During the Sino-Japanese-Korean War, 1592–1598",
+          "publisher": "Kenneth M. Swope, The Journal of Military History 69:1 (2005)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jmh.2005.0059",
+          "says": "Discusses the 1795 Yi Chungmugong Jeonseo woodblock illustrations and notes their two-century distance from the 1592–1598 vessels."
+        },
+        {
+          "title": "Nanjung Ilgi: War Diary of Admiral Yi Sun-sin",
+          "publisher": "UNESCO Memory of the World Register (2013)",
+          "kind": "archive",
+          "url": "https://www.unesco.org/en/memory-world/nanjung-ilgi-war-diary-admiral-yi-sun-sin",
+          "says": "Documents how Yi Sun-sin's surviving wartime manuscripts were compiled and published by royal order in the 1795 Yi Chungmugong Jeonseo."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Supports the critical caption note on the 1795 turtle-ship woodcut in pictures.md."
+    },
+    {
+      "id": "imjin-53",
+      "claim": "A late-Ming painted folding screen preserved in the Saga Prefectural Nagoya Castle Museum depicts the February 1593 allied storming of Pyongyang with Ming cavalry, infantry, and cannon, while Korean hwacha multiple-rocket arrow carts were deployed by Gwon Yul's defenders at Haengju Mountain Fortress on March 14, 1593.",
+      "used_in": "film.json (scene 4); pictures.md (3.1, 3.2)",
+      "sources": [
+        {
+          "title": "Turning the Tide: The Strategic and Psychological Significance of the Liberation of Pyongyang in 1593",
+          "publisher": "Kenneth M. Swope, War & Society 21:2 (2003)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1179/072924703791201989",
+          "says": "Analyzes the February 1593 allied assault on Pyongyang and Ming firearm and cannon superiority."
+        },
+        {
+          "title": "Crouching Tigers, Secret Weapons: Military Technology Employed During the Sino-Japanese-Korean War, 1592–1598",
+          "publisher": "Kenneth M. Swope, The Journal of Military History 69:1 (2005)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jmh.2005.0059",
+          "says": "Details Joseon deployment of hwacha rocket-arrow launchers during Gwon Yul's March 14, 1593 defense of Haengju."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Corroborates the weapons and battle depictions selected for Scene 4 in pictures.md."
+    },
+    {
+      "id": "imjin-54",
+      "claim": "Between 1593 and 1598 Japanese armies constructed a chain of battered dry-stone coastal fortresses (wajō / waeseong) along southern Korea—including Seosaengpo (built 1593) and Ulsan (built late 1597)—to anchor sea communications with Tsushima and Kyūshū.",
+      "used_in": "film.json (scene 5, scene 7); direction.json (scene 5, scene 7); pictures.md (4.0, 6.2)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Describes the system of coastal wajō fortresses built around Busan and southern Gyeongsang from 1593 and held until late 1598."
+        },
+        {
+          "title": "Crouching Tigers, Secret Weapons: Military Technology Employed During the Sino-Japanese-Korean War, 1592–1598",
+          "publisher": "Kenneth M. Swope, The Journal of Military History 69:1 (2005)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jmh.2005.0059",
+          "says": "Examines the defensive strength of Japanese stone wajō fortifications such as Seosaengpo, Ulsan, Sacheon, and Suncheon against Ming–Joseon siegecraft."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Supports both the map front in Scene 5 and the archaeological photographs of Seosaengpo and Ulsan Waeseong in pictures.md."
+    },
+    {
+      "id": "imjin-55",
+      "claim": "Abraham Ortelius's 1595 Antwerp map Iaponiae Insulae Descriptio (compiled from data by Portuguese Jesuit cartographer Luís Teixeira during the Imjin truce years) was the first printed European atlas map focused on Japan and Korea, but erroneously depicted Korea ('Corea Ins.') as an island.",
+      "used_in": "pictures.md (4.2)",
+      "sources": [
+        {
+          "title": "Iaponiae Insulae Descriptio. Ludoico Teisera auctore (Abraham Ortelius, Theatrum Orbis Terrarum, 1595)",
+          "publisher": "David Rumsey Historical Map Collection (davidrumsey.com)",
+          "kind": "archive",
+          "url": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~264101~90039308:Iaponiae-Insulae-Descriptio--Ludoic",
+          "says": "Preserves the 1595 Ortelius/Luís Teixeira map showing Japan and 'Corea Ins.' depicted as an island."
+        },
+        {
+          "title": "Iaponiae Insulae Descriptio, Ludoico Teisera auctore (Barry Lawrence Ruderman Map Collection)",
+          "publisher": "Stanford University Libraries (purl.stanford.edu)",
+          "kind": "archive",
+          "url": "https://purl.stanford.edu/mp684yf2282",
+          "says": "Digitized 1595 Ortelius/Teixeira copperplate map documenting European cartography of Japan and Korea rendered as an island."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by two independent digital map archives (David Rumsey Map Collection and Stanford University Libraries)."
+    },
+    {
+      "id": "imjin-56",
+      "claim": "Beginning in 1607, Joseon dispatched twelve official diplomatic missions (initially 'reply and repatriation' embassies and subsequently titled Tongsinsa) to the Tokugawa shogunate that restored peaceful relations and repatriated several thousand war captives, while most abductees—including potters whose kilns shaped Karatsu, Satsuma, and Hagi ceramics preserved in collections such as the Metropolitan Museum of Art—remained permanently in Japan.",
+      "used_in": "film.json (scene 8, scene 9); story.json (closing, facts); pictures.md (7.4, 8.3)",
+      "sources": [
+        {
+          "title": "The Inseparable Trinity: Japan's Relations with China and Korea, in The Cambridge History of Japan, Vol. 4",
+          "publisher": "Jurgis Elisonas, Cambridge University Press (1991)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CHOL9780521223553.007",
+          "says": "Details the 1607, 1617, and 1624 Joseon embassies to Tokugawa Japan, prisoner repatriation numbers, and the formal Tongsinsa diplomatic order."
+        },
+        {
+          "title": "Documents on Joseon Tongsinsa/Chosen Tsushinshi: The History of Peace Building and Cultural Exchanges between Korea and Japan from the 17th to 19th Century",
+          "publisher": "UNESCO Memory of the World Register (2017; unesco.org)",
+          "kind": "archive",
+          "url": "https://www.unesco.org/en/memory-world/documents-joseon-tongsinsachosen-tsushinshi-history-peace-building-and-cultural-exchanges-between-korea",
+          "says": "Documents the twelve Joseon diplomatic missions to Edo between 1607 and 1811 and their painted and written records."
+        },
+        {
+          "title": "Takeo-Karatsu bottle (1975.268.452) and Hagi tea bowl (29.100.636) curatorial records",
+          "publisher": "The Metropolitan Museum of Art (metmuseum.org)",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/50350",
+          "says": "Catalogues Edo-period Karatsu (Hizen) and Hagi (Nagato, https://www.metmuseum.org/art/collection/search/63116) ceramics descending from kilns established by Korean potters relocated during the 1590s invasions."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Triangulated across Cambridge scholarship, UNESCO archival register, and Metropolitan Museum of Art curatorial records."
+    }
+  ]
+}

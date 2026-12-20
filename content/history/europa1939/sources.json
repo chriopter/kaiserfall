@@ -1,0 +1,2504 @@
+{
+  "claims": [
+    {
+      "id": "c01_dachau_1933",
+      "claim": "In March 1933 the Nazi regime opened the Dachau concentration camp near Munich to imprison political opponents and persecuted groups.",
+      "used_in": "spec.json: regions[sueddeutschland].note; dossier.md: Vorgeschichte",
+      "sources": [
+        {
+          "title": "Dachau Concentration Camp",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/dachau-concentration-camp",
+          "says": "States that Dachau opened in March 1933 as one of the first Nazi concentration camps and served as a model for the SS camp system."
+        },
+        {
+          "title": "KZ Dachau",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/kz-dachau.html",
+          "says": "Documents the opening of the Dachau camp on 22 March 1933 and its role across the entire twelve-year Nazi dictatorship."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c02_buchenwald_1937",
+      "claim": "In July 1937 the SS established the Buchenwald concentration camp near Weimar.",
+      "used_in": "spec.json: regions[sueddeutschland].note; dossier.md: Vorgeschichte",
+      "sources": [
+        {
+          "title": "Buchenwald Concentration Camp",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/buchenwald-concentration-camp",
+          "says": "Establishes that Buchenwald opened in July 1937 on the Ettersberg near Weimar as one of the largest camps inside Germany."
+        },
+        {
+          "title": "KZ Buchenwald",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/kz-buchenwald.html",
+          "says": "Confirms the establishment of Buchenwald in July 1937 and the imprisonment and forced labor of political prisoners, Jews, Sinti and Roma, and foreign inmates."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c03_anschluss_austria_1938",
+      "claim": "German troops entered Austria on 12 March 1938 and annexed it to the German Reich on 13 March 1938, immediately subjecting Austria's Jewish population of around 192,000 people (roughly 185,000 in Vienna and the religious communities, over 200,000 under Nazi racial laws) to persecution and dispossession.",
+      "used_in": "spec.json: regions[oesterreich].holder, regions[oesterreich].note; dossier.md: Vorgeschichte, Hinweise zur Karte; film.json: Szene 1",
+      "sources": [
+        {
+          "title": "Anschluss",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/anschluss-1",
+          "says": "German troops marched into Austria on 12 March 1938 and proclaimed annexation on 13 March; Austria's Jewish population of about 192,000 (mostly in Vienna) faced immediate antisemitic violence, expropriation, and forced emigration."
+        },
+        {
+          "title": "Der «Anschluss» Österreichs 1938",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/anschluss-oesterreich-1938.html",
+          "says": "Details the German invasion and annexation of Austria on 12–13 March 1938 and the immediate wave of terror, disenfranchisement, and robbery against Austrian Jews and political opponents."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected pre-Anschluss Austrian Jewish population figure to USHMM's ~192,000 (~185,000 in Vienna/Israelitische Kultusgemeinden, >200,000 under the Nuremberg Laws) and removed dead Yad Vashem 1939.pdf link."
+    },
+    {
+      "id": "c04_mauthausen_1938",
+      "claim": "In summer 1938 the SS established the Mauthausen concentration camp in Upper Austria shortly after the annexation of Austria.",
+      "used_in": "spec.json: regions[oesterreich].note; dossier.md: Vorgeschichte",
+      "sources": [
+        {
+          "title": "Mauthausen Concentration Camp",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/mauthausen-concentration-camp",
+          "says": "Documents the establishment of the Mauthausen camp near Linz in August 1938 following the annexation of Austria."
+        },
+        {
+          "title": "KZ Mauthausen",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/kz-mauthausen.html",
+          "says": "Confirms that Mauthausen was set up in summer 1938 at a granite quarry in Upper Austria as one of the harshest camps in the Nazi camp system."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c05_munich_agreement_1938",
+      "claim": "Under the Munich Agreement of 29–30 September 1938, Britain, France, and Italy agreed without Czechoslovak participation to cede the Sudetenland to Germany.",
+      "used_in": "spec.json: regions[boehmen].note; dossier.md: Vorgeschichte, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Das Münchner Abkommen 1938",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/muenchner-abkommen-1938.html",
+          "says": "Describes the conference of 29–30 September 1938 in Munich at which Britain, France, Italy, and Germany forced Czechoslovakia to cede the Sudeten territories."
+        },
+        {
+          "title": "Czechoslovakia",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/czechoslovakia",
+          "says": "Confirms the September 1938 Munich Pact ceding the Sudetenland to Nazi Germany without Czechoslovak representation."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c06_bohemia_moravia_slovakia_march_1939",
+      "claim": "Under German pressure Slovakia declared independence as a German-aligned satellite state on 14 March 1939, and on 15 March 1939 German forces occupied the Czech lands and established the Protectorate of Bohemia and Moravia.",
+      "used_in": "spec.json: design_notes, regions[boehmen].holder, regions[boehmen].note; dossier.md: Vorgeschichte, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Czechoslovakia",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/czechoslovakia",
+          "says": "Details Slovakia's declaration of independence as a dependent satellite on 14 March 1939 and the German invasion of Bohemia and Moravia on 15 March 1939."
+        },
+        {
+          "title": "Jahreschronik 1939",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/jahreschronik/1939",
+          "says": "Chronicles the breakup of the remaining Czechoslovak state in mid-March 1939 and Hitler's proclamation of the Protectorate of Bohemia and Moravia."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c07_memel_annexation_march_1939",
+      "claim": "On 22 March 1939 Germany coerced Lithuania into ceding the Memel territory, annexing it to East Prussia.",
+      "used_in": "spec.json: regions[ostpreussen].note; dossier.md: Vorgeschichte, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "World War II Dates and Timeline",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
+          "says": "Lists Germany's annexation of the Memel district from Lithuania in March 1939 ahead of the outbreak of World War II."
+        },
+        {
+          "title": "Jahreschronik 1939",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/jahreschronik/1939",
+          "says": "Confirms the German-Lithuanian treaty coerced on 22 March 1939 transferring the Memel territory to the German Reich."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c08_italian_occupation_albania_1939",
+      "claim": "Fascist Italy invaded and occupied Albania between 7 and 15 April 1939, placing it under Italian rule in a personal union under King Victor Emmanuel III.",
+      "used_in": "spec.json: design_notes, regions[albanien].holder, regions[albanien].note; dossier.md: Vorgeschichte, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Axis Powers in World War II",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/axis-powers-in-world-war-ii",
+          "says": "Notes Fascist Italy's conquest and takeover of Albania in April 1939 prior to the outbreak of the European war."
+        },
+        {
+          "title": "Jahreschronik 1939",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/jahreschronik/1939",
+          "says": "Records the Italian military invasion of Albania beginning on 7 April 1939 and the personal union of Albania under the Italian crown."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified constitutional status (personal union under complete Italian rule rather than formal annexation as an Italian province)."
+    },
+    {
+      "id": "c09_british_white_paper_palestine_1939",
+      "claim": "In the May 1939 White Paper, the British government limited Jewish immigration into Mandate Palestine to 75,000 people over five years.",
+      "used_in": "spec.json: regions[palaestina].holder, regions[palaestina].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "British White Paper of 1939",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/20th_century/brwh1939.asp",
+          "says": "Primary policy text of May 1939 capping total Jewish immigration to Mandate Palestine at 75,000 persons over the following five years."
+        },
+        {
+          "title": "Refugees",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/refugees",
+          "says": "Explains that the May 1939 British White Paper restricted Jewish admission to Palestine to 75,000 over five years, closing a major escape route from Nazi Europe."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c10_pact_of_steel_may_1939",
+      "claim": "On 22 May 1939 Germany and Italy signed the formal military alliance known as the Pact of Steel.",
+      "used_in": "spec.json: sides[de].ally, sides[it].ally; dossier.md: Vorgeschichte, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Der Stahlpakt",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/der-stahlpakt.html",
+          "says": "Documents the German-Italian military alliance signed in Berlin on 22 May 1939 pledging mutual military assistance."
+        },
+        {
+          "title": "Axis Powers in World War II",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/axis-powers-in-world-war-ii",
+          "says": "Confirms that Germany and Italy concluded the Pact of Friendship and Alliance (Pact of Steel) on 22 May 1939."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c11_anglo_egyptian_treaty_1936",
+      "claim": "Under the Anglo-Egyptian Treaty of 26 August 1936, Britain maintained military forces in Egypt to defend the Suez Canal and used Egypt as its main Mediterranean military base during World War II.",
+      "used_in": "spec.json: design_notes, regions[aegypten].holder, regions[aegypten].note; dossier.md: Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Anglo-Egyptian Treaty",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Anglo-Egyptian-Treaty",
+          "says": "Signed on 26 August 1936, establishing a 20-year alliance authorizing British troops in the Suez Canal zone and British wartime use of Egyptian bases."
+        },
+        {
+          "title": "The struggle for North Africa, 1940–43",
+          "publisher": "National Army Museum (UK)",
+          "kind": "museum",
+          "url": "https://www.nam.ac.uk/explore/struggle-north-africa",
+          "says": "Describes Britain's military garrison in Egypt defending the Suez Canal and conducting the Western Desert campaigns from Egyptian territory."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c12_montreux_convention_turkish_straits_1936",
+      "claim": "Under the Montreux Convention of 20 July 1936, Turkey controlled the Bosporus and Dardanelles Straits and remained neutral in World War II until February 1945.",
+      "used_in": "spec.json: regions[tuerkei].holder, regions[tuerkei].note; dossier.md: Die Seiten und ihre Ziele",
+      "sources": [
+        {
+          "title": "Implementation of the Montreux Convention",
+          "publisher": "Ministry of Foreign Affairs of the Republic of Türkiye",
+          "kind": "archive",
+          "url": "https://www.mfa.gov.tr/implementation-of-the-montreux-convention.en.mfa",
+          "says": "Confirms Turkish sovereignty over the Straits and restrictions on belligerent warships under the Montreux Convention signed on 20 July 1936."
+        },
+        {
+          "title": "Montreux Convention",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Montreux-Convention",
+          "says": "Explains the 1936 international agreement restoring Turkish military control over the Dardanelles and Bosporus and governing naval passage in wartime."
+        },
+        {
+          "title": "Turkey: Republic, Mustafa Kemal, 1923",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Turkey/Republic-Mustafa-Kemal-1923",
+          "says": "Confirms that Turkey maintained neutrality through most of World War II before declaring war on Germany and Japan on 23 February 1945."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Turkish neutrality also independently verified in USHMM's Escape from German-Occupied Europe."
+    },
+    {
+      "id": "c13_german_soviet_nonaggression_pact_1939",
+      "claim": "On 23 August 1939 Germany and the Soviet Union signed a ten-year Non-Aggression Pact in Moscow.",
+      "used_in": "dossier.md: Warum dieser Krieg, Vorgeschichte, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Treaty of Nonaggression Between Germany and the Union of Soviet Socialist Republics",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/20th_century/nonagres.asp",
+          "says": "Primary diplomatic text signed by Ribbentrop and Molotov in Moscow on 23 August 1939 pledging mutual non-aggression and neutrality."
+        },
+        {
+          "title": "Nichtangriffsvertrag zwischen Deutschland und der Sowjetunion",
+          "publisher": "1000 Schlüsseldokumente zur deutschen Geschichte (Bayerische Staatsbibliothek)",
+          "kind": "primary",
+          "url": "https://www.1000dokumente.de/index.html?c=dokument_de&dokument=0025_pak&object=introduction",
+          "says": "Scholarly edition and commentary on the German-Soviet Non-Aggression Treaty of 23 August 1939 freeing Hitler from an immediate two-front war."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c14_secret_additional_protocol_1939",
+      "claim": "A Secret Additional Protocol to the German-Soviet Pact of 23 August 1939 divided Poland, the Baltic states, Finland, and Bessarabia into German and Soviet spheres of influence.",
+      "used_in": "spec.json: regions[ostpolen].note; dossier.md: Vorgeschichte, Hinweise zur Karte, Bündnisse als Teams; film.json: Szene 1",
+      "sources": [
+        {
+          "title": "Secret Additional Protocol (August 23, 1939)",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/20th_century/addsepro.asp",
+          "says": "Primary text assigning Finland, Estonia, Latvia, eastern Poland, and Soviet interest in Bessarabia to the USSR and western Poland and initially Lithuania to Germany."
+        },
+        {
+          "title": "German-Soviet Pact",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact",
+          "says": "Summarizes the secret protocol of 23 August 1939 partitioning Poland and Eastern Europe into German and Soviet spheres."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c15_anglo_polish_mutual_assistance_1939",
+      "claim": "On 25 August 1939 the United Kingdom and Poland signed an Agreement of Mutual Assistance in London pledging mutual military support against European aggression.",
+      "used_in": "spec.json: sides[gb].ally, sides[pl].ally; dossier.md: Vorgeschichte, Bündnisse als Teams; film.json: Szene 1",
+      "sources": [
+        {
+          "title": "No. 19: Agreement of Mutual Assistance between the United Kingdom and Poland, London, August 25, 1939",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/wwii/blbk19.asp",
+          "says": "Primary treaty text from the British War Blue Book committing Britain and Poland to mutual military assistance in case of aggression."
+        },
+        {
+          "title": "Invasion of Poland, Fall 1939",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+          "says": "Notes British and French security guarantees to Poland that led to their declarations of war on Germany on 3 September 1939."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c16_german_invasion_of_poland_september_1939",
+      "claim": "On 1 September 1939 Germany attacked Poland without a declaration of war—including shelling Westerplatte at Danzig alongside Slovak units—prompting British and French declarations of war on 3 September 1939.",
+      "used_in": "spec.json: war.start_situation, regions[westpolen].note; dossier.md: Verlauf in Phasen (1), Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Invasion of Poland, Fall 1939",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+          "says": "Documents the German assault on Poland on 1 September 1939 with Slovak participation and the British and French declarations of war on 3 September 1939."
+        },
+        {
+          "title": "Überfall auf Polen 1939",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-polen-1939.html",
+          "says": "Describes the German attack without declaration of war on the morning of 1 September 1939, starting with the bombardment of Westerplatte near Danzig."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c17_soviet_invasion_eastern_poland_september_1939",
+      "claim": "The Red Army invaded eastern Poland on 17 September 1939, and on 28 September 1939 Germany and the USSR fixed their partition boundary and assigned Lithuania to the Soviet sphere in the Boundary and Friendship Treaty.",
+      "used_in": "spec.json: regions[ostpolen].note; dossier.md: Verlauf in Phasen (1), Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "German-Soviet Boundary and Friendship Treaty (September 28, 1939)",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/20th_century/gsbound.asp",
+          "says": "Primary treaty text of 28 September 1939 defining the German-Soviet boundary across partitioned Poland."
+        },
+        {
+          "title": "German-Soviet Pact",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact",
+          "says": "Confirms the Soviet invasion of eastern Poland on 17 September 1939 and the 28 September revision transferring most of Lithuania to the Soviet sphere."
+        },
+        {
+          "title": "Überfall auf Polen 1939",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-polen-1939.html",
+          "says": "Independently confirms the Red Army entry into eastern Poland on 17 September 1939 and the German-Soviet partition treaty of 28 September 1939."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c18_winter_war_finland_1939_1940",
+      "claim": "The Soviet Union attacked Finland on 30 November 1939 in the Winter War, ending with the Moscow Peace Treaty of 12–13 March 1940 in which Finland ceded Karelian territory while preserving its independence.",
+      "used_in": "spec.json: regions[finnland].holder, regions[finnland].note; dossier.md: Verlauf in Phasen (1); film.json: Szene 2",
+      "sources": [
+        {
+          "title": "Finnland | Riss durch Europa. Die Folgen des Hitler-Stalin-Pakts",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/zeitgeschichte/russland/555136/finnland/",
+          "says": "Analyzes the Soviet attack on 30 November 1939, the Moscow Peace of 12–13 March 1940 ceding parts of Karelia, and Finland's subsequent co-belligerency in 1941–1944."
+        },
+        {
+          "title": "Russo-Finnish War",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Russo-Finnish-War",
+          "says": "Confirms the dates and terms of the 1939–1940 Winter War and the Treaty of Moscow."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c19_katyn_massacre_1940",
+      "claim": "Beginning in April 1940 the Soviet NKVD murdered approximately 22,000 captured Polish officers, policemen, and intellectuals—taken from POW camps and prisons—at Katyn Forest and other execution sites.",
+      "used_in": "spec.json: regions[ostpolen].note; dossier.md: Verbrechen auf sowjetischer Seite, Bombenkrieg sowie Flucht und Vertreibung; film.json: Szene 2",
+      "sources": [
+        {
+          "title": "Vor 85 Jahren: Verbrechen von Katyń",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/zeitgeschichte/hintergrund-aktuell/548231/vor-85-jahren-verbrechen-von-katyn/",
+          "says": "Documents the Politburo order of 5 March 1940 and the NKVD execution of around 22,000 Polish POWs (from Kozelsk, Starobelsk, and Ostashkov) and detainees at Katyn Forest and other execution sites in spring 1940."
+        },
+        {
+          "title": "Katyn Massacre",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Katyn-Massacre",
+          "says": "Confirms the Soviet secret police mass shootings of roughly 22,000 Polish military officers, police, and intelligentsia in Katyn Forest and other execution sites in spring 1940."
+        },
+        {
+          "title": "Katyn",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/katyn",
+          "says": "Independently confirms the spring 1940 NKVD executions of nearly 22,000 Polish officers and prisoners at Katyn Forest and other sites."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected film.json Scene 2 wording so Katyn is described as a forest execution site ('im Wald von Katyn und an anderen Orten') rather than a camp."
+    },
+    {
+      "id": "c20_german_invasion_denmark_norway_1940",
+      "claim": "On 9 April 1940 Germany invaded neutral Denmark and Norway (Operation Weserübung) to secure Atlantic naval access and Swedish iron-ore shipments through Narvik.",
+      "used_in": "spec.json: regions[daenemark].holder, regions[daenemark].note, regions[norwegen].holder, regions[norwegen].note; dossier.md: Verlauf in Phasen (2)",
+      "sources": [
+        {
+          "title": "Besetzung von Norwegen 1940",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/besetzung-norwegens-1940.html",
+          "says": "Details Germany's surprise invasion of Denmark and Norway on 9 April 1940 to secure naval bases and Swedish iron-ore exports via Narvik."
+        },
+        {
+          "title": "World War II: Invasion of Norway and Denmark",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/World-War-II/Invasion-Norway-Allies",
+          "says": "Confirms the German landings across Denmark and Norway on 9 April 1940 and the strategic importance of Narvik and iron-ore supplies."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c21_western_offensive_benelux_france_1940",
+      "claim": "On 10 May 1940 Germany invaded the neutral Netherlands, Belgium, and Luxembourg as well as France, breaking through the Allied front across the Ardennes.",
+      "used_in": "spec.json: regions[niederlande].holder, regions[belgien].holder, regions[belgien].note; dossier.md: Verlauf in Phasen (2)",
+      "sources": [
+        {
+          "title": "Die deutsche Westoffensive 1940",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/westoffensive-1940.html",
+          "says": "Describes the German attack of 10 May 1940 on the neutral Benelux states and France and the armored breakthrough through the Ardennes to the Channel coast."
+        },
+        {
+          "title": "World War II Dates and Timeline",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
+          "says": "Confirms the German invasion of France, Belgium, Luxembourg, and the Netherlands beginning on 10 May 1940."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c22_dunkirk_evacuation_1940",
+      "claim": "Between 26 May and 4 June 1940 more than 338,000 British, French, and Belgian soldiers were evacuated by sea from Dunkirk to Great Britain.",
+      "used_in": "spec.json: regions[nordfrankreich].note, features[Dünkirchen 1940]; dossier.md: Verlauf in Phasen (2)",
+      "sources": [
+        {
+          "title": "What You Need To Know About Dunkirk",
+          "publisher": "Imperial War Museums (IWM)",
+          "kind": "museum",
+          "url": "https://www.iwm.org.uk/history/what-you-need-to-know-about-dunkirk",
+          "says": "Records Operation Dynamo and the evacuation of over 338,000 Allied soldiers from Dunkirk harbor and beaches between 26 May and 4 June 1940."
+        },
+        {
+          "title": "Dunkirk evacuation",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Dunkirk-evacuation",
+          "says": "Confirms that more than 338,000 British, French, and Belgian troops were rescued from Dunkirk between 26 May and 4 June 1940."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c23_italian_war_entry_and_compiegne_armistice_1940",
+      "claim": "Italy entered World War II on Germany's side on 10 June 1940, and on 22 June 1940 France signed the Armistice of Compiègne dividing metropolitan France into a German-occupied zone and an unoccupied Vichy zone.",
+      "used_in": "spec.json: regions[suedfrankreich].note; dossier.md: Warum dieser Krieg, Die Seiten und ihre Ziele, Verlauf in Phasen (2)",
+      "sources": [
+        {
+          "title": "Franco-German Armistice (June 22, 1940)",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/wwii/frgearm.asp",
+          "says": "Primary text of the armistice signed on 22 June 1940 establishing German occupation of northern and western France."
+        },
+        {
+          "title": "Schlacht um Frankreich 1940",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/schlacht-um-frankreich-1940.html",
+          "says": "Documents Italy's declaration of war on 10 June 1940, Marshal Pétain's government, and the Compiègne armistice of 22 June 1940."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c24_soviet_annexation_baltics_bessarabia_1940",
+      "claim": "In summer 1940 the Soviet Union occupied and annexed Estonia, Latvia, and Lithuania and forced Romania to cede Bessarabia and northern Bukovina.",
+      "used_in": "spec.json: regions[rumaenien].note, regions[baltikum].holder, regions[baltikum].note; dossier.md: Die Seiten und ihre Ziele, Verlauf in Phasen (1)",
+      "sources": [
+        {
+          "title": "German-Soviet Pact",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact",
+          "says": "States that in June–August 1940 the Soviet Union occupied and annexed the Baltic republics and seized Bessarabia and northern Bukovina from Romania."
+        },
+        {
+          "title": "Hitler-Stalin-Pakt 1939",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/hitler-stalin-pakt-1939.html",
+          "says": "Confirms the 1940 Soviet incorporation of Estonia, Latvia, Lithuania, and eastern Romanian territories assigned under the 1939 secret protocols."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c25_battle_of_britain_1940",
+      "claim": "Between July and October 1940 the Royal Air Force defeated the German Luftwaffe in the Battle of Britain, preventing a German amphibious invasion of Great Britain.",
+      "used_in": "spec.json: regions[england].note; dossier.md: Verlauf in Phasen (2), Entscheidende Momente",
+      "sources": [
+        {
+          "title": "Die «Luftschlacht um England»",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/luftschlacht-um-england-194041.html",
+          "says": "Covers the Luftwaffe air offensive from summer to autumn 1940, British air defense, and Hitler's indefinite postponement of invasion plans."
+        },
+        {
+          "title": "The Battle of Britain",
+          "publisher": "Imperial War Museums (IWM)",
+          "kind": "museum",
+          "url": "https://www.iwm.org.uk/history/the-battle-of-britain",
+          "says": "Documents RAF Fighter Command's defense of British airspace from July to October 1940 blocking Operation Sealion."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c26_tripartite_pact_and_southeast_european_adherents",
+      "claim": "Germany, Italy, and Japan signed the Tripartite Pact on 27 September 1940, which Hungary and Romania joined in November 1940 and Bulgaria joined in March 1941.",
+      "used_in": "spec.json: regions[ungarn].note, regions[bulgarien].note; dossier.md: Die Seiten und ihre Ziele, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Three-Power Pact Between Germany, Italy, and Japan, Signed at Berlin, September 27, 1940",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/wwii/triparti.asp",
+          "says": "Primary treaty text establishing the Berlin-Rome-Tokyo Tripartite Pact on 27 September 1940."
+        },
+        {
+          "title": "Axis Powers in World War II",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/axis-powers-in-world-war-ii",
+          "says": "Lists the accession dates of Hungary (20 November 1940), Romania (23 November 1940), Slovakia (24 November 1940), and Bulgaria (1 March 1941) to the Tripartite Pact."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c27_bergen_belsen_camp",
+      "claim": "Established in 1940 as a prisoner-of-war camp in Lower Saxony, Bergen-Belsen became an SS concentration camp in 1943 where tens of thousands of prisoners perished.",
+      "used_in": "spec.json: regions[norddeutschland].note",
+      "sources": [
+        {
+          "title": "Bergen-Belsen",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/bergen-belsen",
+          "says": "Details Bergen-Belsen's origin as a POW camp in 1940, its takeover by the SS in 1943, and mass deaths from overcrowding, starvation, and typhus."
+        },
+        {
+          "title": "KZ Bergen-Belsen",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/kz-bergen-belsen.html",
+          "says": "Confirms the history of Bergen-Belsen near Celle as a Wehrmacht POW camp from 1940 and an SS concentration camp from April 1943 until liberation on 15 April 1945."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c28_balkan_campaign_yugoslavia_greece_1941",
+      "claim": "After Greece repelled Italy's invasion launched from Albania in October 1940, Germany and its allies invaded Yugoslavia and Greece on 6 April 1941.",
+      "used_in": "spec.json: regions[jugoslawien].note, regions[albanien].note, regions[griechenland].note; dossier.md: Verlauf in Phasen (3)",
+      "sources": [
+        {
+          "title": "Der Balkanfeldzug",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/balkanfeldzug-1941.html",
+          "says": "Covers Italy's failed attack from Albania in October 1940 and the German invasion and partition of Yugoslavia and conquest of Greece beginning on 6 April 1941."
+        },
+        {
+          "title": "Axis Powers in World War II",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/axis-powers-in-world-war-ii",
+          "says": "Confirms the Axis invasion and dismemberment of Yugoslavia and occupation of Greece starting on 6 April 1941."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c29_airborne_invasion_crete_may_1941",
+      "claim": "In late May 1941 German airborne and mountain troops captured Crete in a costly operation against Greek, British, and Commonwealth forces.",
+      "used_in": "spec.json: regions[griechenland].note; dossier.md: Verlauf in Phasen (3)",
+      "sources": [
+        {
+          "title": "Crete Campaign",
+          "publisher": "Australian War Memorial (AWM)",
+          "kind": "museum",
+          "url": "https://www.awm.gov.au/articles/encyclopedia/crete",
+          "says": "Documents the German airborne assault on Crete (Operation Mercury, 20 May–1 June 1941), heavy German paratrooper casualties, and Allied evacuation."
+        },
+        {
+          "title": "Battle of Crete (1941)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-Crete-1941",
+          "says": "Confirms the dates, airborne assault, and high German losses in the capture of Crete at the end of May 1941."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c30_syria_lebanon_campaign_1941",
+      "claim": "In June and July 1941 British, Australian, Indian, and Free French troops captured Vichy-administered Syria and Lebanon (Operation Exporter).",
+      "used_in": "spec.json: regions[syrien].holder, regions[syrien].note; dossier.md: Verlauf in Phasen (3)",
+      "sources": [
+        {
+          "title": "Syrian Campaign",
+          "publisher": "Australian War Memorial (AWM)",
+          "kind": "museum",
+          "url": "https://www.awm.gov.au/articles/encyclopedia/syrian_campaign",
+          "says": "Details the Allied invasion of Vichy-controlled Syria and Lebanon (Operation Exporter) from 8 June to July 1941 by Australian, British, Indian, and Free French forces."
+        },
+        {
+          "title": "World War II",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/World-War-II",
+          "says": "Confirms the June–July 1941 Allied occupation of Vichy-held Syria and Lebanon in the Middle East theater."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c31_barbarossa_jurisdiction_decree_may_1941",
+      "claim": "On 13 May 1941 the German leadership issued the Barbarossa Jurisdiction Decree stripping civilians in occupied Soviet territory of legal protection, exempting German troops from prosecution, and ordering collective reprisals.",
+      "used_in": "dossier.md: Der Mord an den europäischen Juden und der Vernichtungskrieg im Osten; film.json: Szene 5",
+      "sources": [
+        {
+          "title": "Erlass über die Ausübung der Kriegsgerichtsbarkeit im Gebiet «Barbarossa» und über besondere Maßnahmen der Truppe",
+          "publisher": "1000 Schlüsseldokumente zur deutschen Geschichte (Bayerische Staatsbibliothek)",
+          "kind": "primary",
+          "url": "https://www.1000dokumente.de/index.php?title=Erlass_%C3%BCber_die_Aus%C3%BCbung_der_Kriegsgerichtsbarkeit_im_Gebiet_%22Barbarossa%22",
+          "says": "Scholarly document edition of the decree of 13 May 1941 abolishing court-martial jurisdiction over Soviet civilians, authorizing summary executions, and waiving prosecution of offenses by Wehrmacht soldiers."
+        },
+        {
+          "title": "Vor 80 Jahren: Überfall auf die Sowjetunion",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/229431/vor-80-jahren-ueberfall-auf-die-sowjet-union/",
+          "says": "Explains how pre-invasion orders including the Barbarossa Jurisdiction Decree of 13 May 1941 and the Commissar Order removed legal protection for Soviet civilians and POWs."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c32_commissar_order_june_1941",
+      "claim": "On 6 June 1941 the German Armed Forces High Command issued the Commissar Order instructing German forces to immediately execute captured Red Army political commissars.",
+      "used_in": "dossier.md: Der Mord an den europäischen Juden und der Vernichtungskrieg im Osten; film.json: Szene 5",
+      "sources": [
+        {
+          "title": "Richtlinien für die Behandlung politischer Kommissare (Kommissarbefehl, 6. Juni 1941)",
+          "publisher": "German History in Documents and Images (GHDI), German Historical Institute Washington",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/ghdi:document-1548",
+          "says": "Scholarly primary source edition of the 6 June 1941 OKW directive (referencing the 13 May 1941 Jurisdiction Decree) ordering the Eastern Army to segregate and immediately shoot captured Soviet political commissars."
+        },
+        {
+          "title": "Richtlinien für die Behandlung politischer Kommissare (Kommissarbefehl)",
+          "publisher": "1000 Schlüsseldokumente zur deutschen Geschichte (Bayerische Staatsbibliothek)",
+          "kind": "primary",
+          "url": "https://www.1000dokumente.de/index.html?c=dokument_de&dokument=0088_kbe&l=de",
+          "says": "Scholarly edition of the 6 June 1941 directive ordering summary execution of captured Red Army political commissars."
+        },
+        {
+          "title": "Commissar Order",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/commissar-order",
+          "says": "Confirms that the OKW issued the Commissar Order on 6 June 1941 requiring the summary execution of captured Soviet political officers."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c33_operation_barbarossa_invasion_june_1941",
+      "claim": "On 22 June 1941 Germany broke the 1939 non-aggression pact and invaded the Soviet Union with more than three million (up to nearly 3.3 million) German soldiers—soon joined by Romanian, Finnish, Slovak, Hungarian, and Italian forces totaling over 3.5 million Axis troops—in a planned war of conquest and extermination.",
+      "used_in": "spec.json: regions[weissrussland].note; dossier.md: Verlauf in Phasen (4), Der Mord an den europäischen Juden und der Vernichtungskrieg im Osten; film.json: Szene 4",
+      "sources": [
+        {
+          "title": "22. Juni 1941: Überfall auf die Sowjetunion",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/335359/22-juni-1941-ueberfall-auf-die-sowjetunion/",
+          "says": "States that on 22 June 1941 over three million (nearly 3.3 million) German troops invaded the USSR without declaration of war in a racially motivated war of annihilation."
+        },
+        {
+          "title": "Invasion of the Soviet Union, June 1941",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-the-soviet-union-june-1941",
+          "says": "Documents the 22 June 1941 German invasion with over three million German soldiers and the staggered entry of Axis allies including Slovakia, Finland (25 June), Hungary (27 June), Romania, and Italy."
+        },
+        {
+          "title": "Überfall auf die Sowjetunion 1941",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-die-sowjetunion-1941.html",
+          "says": "Confirms the date, Axis allied contingents, and pre-planned ideological aims of conquest, economic plunder, and mass murder in Operation Barbarossa."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified German vs. total Axis invasion strength and the staggered entry dates of Finland, Hungary, and other Axis partners in late June and early July 1941."
+    },
+    {
+      "id": "c34a_anglo_soviet_agreement_july_1941",
+      "claim": "On 12 July 1941 the United Kingdom and the Soviet Union signed a mutual assistance agreement in Moscow pledging joint war effort against Nazi Germany and barring any separate peace.",
+      "used_in": "dossier.md: Verlauf in Phasen (4), Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Agreement Between the United Kingdom and the Union of Soviet Socialist Republics: July 12, 1941",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/wwii/ussr1.asp",
+          "says": "Primary agreement signed in Moscow on 12 July 1941 pledging mutual assistance and no separate peace against Hitlerite Germany."
+        },
+        {
+          "title": "World War II: Invasion of the Soviet Union, 1941",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/World-War-II/Invasion-of-the-Soviet-Union-1941",
+          "says": "Independently confirms the 12 July 1941 Anglo-Soviet mutual assistance pact barring a separate peace."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c34b_declaration_by_united_nations_january_1942",
+      "claim": "On 1 January 1942 the United Kingdom, the Soviet Union, the United States, China, and twenty-two other Allied governments signed the Declaration by United Nations pledging their full resources against the Tripartite Pact powers.",
+      "used_in": "dossier.md: Verlauf in Phasen (4), Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Declaration by the United Nations, January 1, 1942",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/20th_century/decade03.asp",
+          "says": "Primary declaration signed in Washington on 1 January 1942 uniting 26 Allied nations against the Tripartite Pact powers without separate armistice or peace."
+        },
+        {
+          "title": "World War II",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/World-War-II",
+          "says": "Confirms the signing of the Declaration by United Nations on 1 January 1942 formalizing the Grand Alliance."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c35_nazi_hunger_plan_1941",
+      "claim": "Nazi Germany's 1941 Hunger Plan calculated the starvation of up to 30 million inhabitants of occupied Soviet territories in order to feed the Wehrmacht and the German Reich.",
+      "used_in": "dossier.md: Der Mord an den europäischen Juden und der Vernichtungskrieg im Osten",
+      "sources": [
+        {
+          "title": "Der Hungerplan",
+          "publisher": "Studienkreis Deutscher Widerstand 1933–1945 (Gedenkorte Europa)",
+          "kind": "scholarly",
+          "url": "https://www.gedenkorte-europa.eu/content/list/108",
+          "says": "Documents the spring 1941 Nazi Hunger Plan (Backe Plan and 2 May 1941 state secretaries' meeting) explicitly calculating the starvation of up to 30 million people in occupied Soviet territories."
+        },
+        {
+          "title": "Überfall auf die Sowjetunion 1941",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-die-sowjetunion-1941.html",
+          "says": "Confirms German economic planning prior to Barbarossa accepting the starvation death of tens of millions of Soviet inhabitants."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c36_siege_of_leningrad_1941_1944",
+      "claim": "During the 872-day German blockade of Leningrad from 8 September 1941 to 27 January 1944, more than one million people died from deliberate starvation, cold, and bombardment.",
+      "used_in": "spec.json: regions[leningrad].note; dossier.md: Verlauf in Phasen (4), Der Mord an den europäischen Juden und der Vernichtungskrieg im Osten; film.json: Szene 5",
+      "sources": [
+        {
+          "title": "Leningrad: «Niemand ist vergessen»",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/deutschlandarchiv/340059/leningrad-niemand-ist-vergessen/",
+          "says": "Documents the 872-day siege of Leningrad (8 September 1941 to 27 January 1944) and the death of over one million inhabitants from hunger, cold, and shelling."
+        },
+        {
+          "title": "Siege of Leningrad",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/siege-of-leningrad",
+          "says": "Independently confirms the 872-day German blockade of Leningrad (September 1941–January 1944) and around one million civilian deaths primarily from starvation and exposure."
+        },
+        {
+          "title": "Überfall auf die Sowjetunion 1941",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-die-sowjetunion-1941.html",
+          "says": "Confirms the deliberate starvation blockade of Leningrad from September 1941 to January 1944 claiming roughly one million civilian lives."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c37_soviet_prisoners_of_war_mortality",
+      "claim": "Out of roughly 5.7 million Red Army soldiers captured by Germany, around 3 to 3.3 million died in German captivity from starvation, exposure, disease, and shootings.",
+      "used_in": "spec.json: regions[weissrussland].note; dossier.md: Der Mord an den europäischen Juden und der Vernichtungskrieg im Osten; film.json: Szene 5; story.json: facts",
+      "sources": [
+        {
+          "title": "Nazi Persecution of Soviet Prisoners of War",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/nazi-persecution-of-soviet-prisoners-of-war",
+          "says": "Establishes that about 3.3 million of some 5.7 million Soviet POWs died in German custody as a result of deliberate neglect, starvation, and executions."
+        },
+        {
+          "title": "Kriegsgefangenschaft",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/kriegsgefangenschaft.html",
+          "says": "Confirms that out of roughly 5.7 million Soviet prisoners of war in German hands, more than three million perished from hunger, exposure, epidemics, and murder."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c38_belarus_occupation_and_destroyed_villages",
+      "claim": "In occupied Belarus between 1941 and 1944, roughly 9,200 villages were wholly or partly destroyed, including 5,295 villages burned down with all or part of their inhabitants during German 'anti-bandit' (anti-partisan) reprisals.",
+      "used_in": "spec.json: regions[weissrussland].note; dossier.md: Der Mord an den europäischen Juden und der Vernichtungskrieg im Osten",
+      "sources": [
+        {
+          "title": "Überlebende der verbrannten Dörfer in Belarus",
+          "publisher": "KONTAKTE-KOHTAKTbI e.V. – Verein für Kontakte zu Ländern der ehemaligen Sowjetunion",
+          "kind": "scholarly",
+          "url": "https://kontakte-kontakty.de/projekte/ueberlebende-der-verbrannten-doerfer-in-belarus/",
+          "says": "Documents that 5,295 Belarusian villages were burned down with all or part of their population murdered during German 'anti-partisan' operations between 1941 and 1944."
+        },
+        {
+          "title": "Feuerdörfer",
+          "publisher": "dekoder – Russland und Belarus entschlüsseln",
+          "kind": "scholarly",
+          "url": "https://www.dekoder.org/de/specials/feuerdoerfer",
+          "says": "Analyzes German occupation terror in Belarus and documents both the ~9,200 destroyed settlements overall and the 5,295 villages burned with inhabitants during punitive operations."
+        },
+        {
+          "title": "The Aftermath of the War",
+          "publisher": "Archives of Belarus (Department for Archives and Records Management)",
+          "kind": "archive",
+          "url": "https://archives.gov.by/en/the-aftermath-of-the-war",
+          "says": "Archival overview recording roughly 9,200 burned and destroyed villages across Belarus during the German occupation of 1941–1944."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced misassigned bpb speech URL with independent historical and archival sources distinguishing total destroyed villages (~9,200) from those burned with all or part of their inhabitants (5,295)."
+    },
+    {
+      "id": "c39_holocaust_six_million_european_jews",
+      "claim": "Nazi Germany, its allies, and collaborators systematically murdered approximately six million European Jews—nearly two thirds of Europe's prewar Jewish population.",
+      "used_in": "dossier.md: Warum dieser Krieg, Der Mord an den europäischen Juden, Wie er endete und Folgen",
+      "sources": [
+        {
+          "title": "How Many People did the Nazis Murder?",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/how-many-people-did-the-nazis-murder",
+          "says": "Details the murder of approximately six million Jews across killing centers, mass shootings, ghettos, and camps."
+        },
+        {
+          "title": "Über den Holocaust",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/de/holocaust/about.html",
+          "says": "Documents the systematic disenfranchisement, deportation, and murder of roughly six million European Jews."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c40_ghettos_in_occupied_poland",
+      "claim": "Beginning in 1939–1940 in occupied Poland, German authorities forced Jews into closed ghettos (including Warsaw, Łódź, Lublin, and Kraków), where hundreds of thousands perished of starvation, disease, and forced labor (part of roughly 800,000 to one million Jewish deaths across all Nazi ghettos, labor camps, and concentration camps).",
+      "used_in": "spec.json: regions[zentralpolen].note; dossier.md: Der Mord an den europäischen Juden; film.json: Szene 6",
+      "sources": [
+        {
+          "title": "The Warsaw Ghetto",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-warsaw-ghetto",
+          "says": "Documents the sealing of Poland's largest ghetto in Warsaw and tens of thousands of deaths from deliberate starvation and disease prior to mass deportations."
+        },
+        {
+          "title": "How Many People did the Nazis Murder?",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/how-many-people-did-the-nazis-murder",
+          "says": "Reports that between 800,000 and one million Jews died in ghettos, labor camps, and concentration camps combined from deliberate deprivation, disease, and brutality."
+        },
+        {
+          "title": "Völkermord",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/",
+          "says": "Describes the establishment of sealed ghettos in occupied Poland from 1939/40 and mass mortality from hunger and epidemics prior to deportations to extermination camps."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected dossier.md so USHMM's 800,000–1,000,000 figure for ghettos, labor camps, and concentration camps combined is not attributed to Polish ghettos alone."
+    },
+    {
+      "id": "c41_theresienstadt_ghetto_1941",
+      "claim": "In November 1941 the SS established the Theresienstadt (Terezín) ghetto and transit camp in the Protectorate of Bohemia and Moravia.",
+      "used_in": "spec.json: regions[boehmen].note",
+      "sources": [
+        {
+          "title": "The Theresienstadt (Terezín) Ghetto",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/theresienstadt-ghetto",
+          "says": "States that Theresienstadt opened in November 1941 north of Prague as a camp-ghetto and transit camp for deportations to killing centers in the East."
+        },
+        {
+          "title": "Theresienstadt (Shoah Resource Center)",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/odot_pdf/Microsoft%20Word%20-%205869.pdf",
+          "says": "Confirms the establishment of the Theresienstadt ghetto in November 1941 in Bohemia, where over 33,000 inmates died and ~88,000 were deported eastward."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c42_einsatzgruppen_mass_shootings_eastern_europe",
+      "claim": "Following the June 1941 invasion of the USSR, German Einsatzgruppen, Order Police, Waffen-SS, Wehrmacht units, and local auxiliaries murdered roughly two million Jews in mass shootings across the Baltic states, eastern Poland, Belarus, Ukraine, and Crimea.",
+      "used_in": "spec.json: regions[ostpolen].note, regions[baltikum].note, regions[weissrussland].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Einsatzgruppen",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/einsatzgruppen",
+          "says": "Documents mobile killing squads and German police, SS, military, and auxiliary forces shooting roughly two million Jews across German-occupied Soviet and Baltic territories."
+        },
+        {
+          "title": "Online Guide of Murder Sites of Jews in the Former USSR",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/untoldstories/database/index.html",
+          "says": "Maps and documents mass shooting sites across the Baltic states, Belarus, Ukraine, eastern Poland, and Russia from June 1941 onward."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c43_babyn_yar_massacre_september_1941",
+      "claim": "On 29 and 30 September 1941 German SS, police, and auxiliary units shot 33,771 Jews from Kyiv in the Babyn Yar ravine.",
+      "used_in": "spec.json: regions[ukraine].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Mass Shootings at Babyn Yar (Babi Yar)",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/mass-shootings-at-babyn-yar-babi-yar",
+          "says": "Records that 33,771 Jews were murdered by shooting at Babyn Yar on 29–30 September 1941 according to contemporary German operational reports."
+        },
+        {
+          "title": "Babi Yar and the Jews of Kiev",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/exhibitions/kiev-babi-yar/learning-environment.html",
+          "says": "Independently confirms the murder of 33,771 Jews of Kyiv at the Babyn Yar ravine on 29–30 September 1941."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c44_romania_transnistria_mass_murder",
+      "claim": "Under Ion Antonescu, Romanian authorities and forces murdered or caused the deaths of between 280,000 and 380,000 Jews in Bessarabia, northern Bukovina, and occupied Transnistria.",
+      "used_in": "spec.json: regions[rumaenien].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Transnistria Governorate",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/transnistria-governorate",
+          "says": "Cites the International Commission on the Holocaust in Romania establishing that Romanian authorities were responsible for 280,000 to 380,000 Jewish deaths in Romania and Transnistria."
+        },
+        {
+          "title": "Transnistria (Shoah Resource Center)",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/odot_pdf/Microsoft%20Word%20-%206307.pdf",
+          "says": "Documents Romanian deportations from Bessarabia and Bukovina into Transnistria and mass deaths through shootings, starvation, and typhus under Antonescu's regime."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c45_chelmno_killing_center_december_1941",
+      "claim": "Stationary mass murder of Jews by poison gas began in December 1941 at the Chełmno (Kulmhof) killing center in German-annexed western Poland.",
+      "used_in": "spec.json: regions[westpolen].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Chełmno (Kulmhof) Killing Center",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/chelmno-killing-center",
+          "says": "Establishes that Chełmno began gassing victims in gas vans on 8 December 1941 as the first stationary Nazi killing center, murdering at least 172,000 people."
+        },
+        {
+          "title": "Chelmno (Shoah Resource Center)",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/odot_pdf/Microsoft%20Word%20-%206263.pdf",
+          "says": "Confirms that extermination operations using gas vans at Chełmno (Kulmhof) began on 8 December 1941 against Jews of the Warthegau and Łódź ghetto."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c46_wannsee_conference_january_1942",
+      "claim": "On 20 January 1942 fifteen senior officials of Reich ministries, the Nazi Party, and the SS met under Reinhard Heydrich at Wannsee in Berlin to coordinate the administrative execution and Europe-wide deportations of the 'Final Solution'.",
+      "used_in": "dossier.md: Der Mord an den europäischen Juden, Was unter Historikern umstritten ist (1)",
+      "sources": [
+        {
+          "title": "Besprechungsprotokoll der Wannsee-Konferenz (20. Januar 1942)",
+          "publisher": "Gedenk- und Bildungsstätte Haus der Wannsee-Konferenz",
+          "kind": "primary",
+          "url": "https://www.ghwk.de/fileadmin/Redaktion/PDF/Konferenz/protokoll-januar1942_barrierefrei.pdf",
+          "says": "Primary Wannsee Protocol text recording the 20 January 1942 inter-ministerial meeting of fifteen officials chaired by Heydrich to organize Europe-wide deportations."
+        },
+        {
+          "title": "Besprechungsprotokoll der Wannsee-Konferenz (20. Januar 1942)",
+          "publisher": "1000 Schlüsseldokumente zur deutschen Geschichte (Bayerische Staatsbibliothek)",
+          "kind": "primary",
+          "url": "https://www.1000dokumente.de/index.html?c=dokument_de&dokument=0127_wan&object=introduction",
+          "says": "Scholarly edition and introduction to the Wannsee Protocol of 20 January 1942."
+        },
+        {
+          "title": "Wannsee Conference and the «Final Solution»",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution",
+          "says": "Explains that Wannsee coordinated ministerial implementation rather than taking the initial decision to murder Europe's Jews."
+        },
+        {
+          "title": "The Wannsee Conference",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/holocaust/about/final-solution/wannsee-conference.html",
+          "says": "Confirms the date, fifteen participants, and coordinating purpose of the Wannsee meeting."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c47_operation_reinhard_camps_belzec_sobibor_treblinka",
+      "claim": "At the Operation Reinhard extermination camps of Belzec, Sobibor, and Treblinka in occupied Poland, the Nazi regime murdered approximately 1.7 million mostly Polish Jews.",
+      "used_in": "spec.json: regions[zentralpolen].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Operation Reinhard (Einsatz Reinhard)",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/operation-reinhard-einsatz-reinhard",
+          "says": "Documents the murder of roughly 1.7 million Jews by carbon monoxide gas at Belzec, Sobibor, and Treblinka in 1942–1943."
+        },
+        {
+          "title": "Operation Reinhard",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/holocaust/about/cluster-index/operation-reinhard.html",
+          "says": "Confirms the establishment of Belzec, Sobibor, and Treblinka to murder the Jews of the Generalgouvernement and deportees from other countries, killing around 1.7 million people."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c48_auschwitz_birkenau_death_toll",
+      "claim": "At least 1.1 million people were murdered at Auschwitz-Birkenau, including roughly one million Jews, 70,000–75,000 non-Jewish Poles, around 20,000 Sinti and Roma, and 15,000 Soviet prisoners of war.",
+      "used_in": "spec.json: regions[zentralpolen].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Ethnic origins and number of victims of Auschwitz",
+          "publisher": "State Museum Auschwitz-Birkenau",
+          "kind": "museum",
+          "url": "https://www.auschwitz.org/en/history/numeral-data-of-victims/",
+          "says": "Establishes that out of ~1.3 million deportees to Auschwitz, at least 1.1 million died: ~1 million Jews, 70,000–75,000 Poles, ~21,000 Roma, and ~15,000 Soviet POWs."
+        },
+        {
+          "title": "How Many People did the Nazis Murder?",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/how-many-people-did-the-nazis-murder",
+          "says": "Independently confirms approximately one million Jewish victims alongside tens of thousands of Polish, Roma, and Soviet POW victims at Auschwitz."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c49_deportations_from_the_netherlands",
+      "claim": "Roughly 107,000 Jews were deported from the German-occupied Netherlands—mainly to Auschwitz and Sobibor—of whom only about 5,000 to 5,200 survived.",
+      "used_in": "spec.json: regions[niederlande].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "The Netherlands",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-netherlands",
+          "says": "States that German authorities and collaborators deported around 107,000 Jews from the Netherlands, mainly via Westerbork to Auschwitz and Sobibor, with about 5,200 survivors."
+        },
+        {
+          "title": "The Netherlands During the Holocaust",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/holocaust/about/communities/netherlands.html",
+          "says": "Confirms that 107,000 Jews were deported from the Netherlands to extermination camps (primarily Auschwitz and Sobibor) and only around 5,000 returned."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c50_vichy_france_collaboration_and_deportations",
+      "claim": "In France, the authoritarian Vichy regime under Philippe Pétain enacted its own antisemitic legislation and collaborated with German authorities in rounding up and deporting tens of thousands of Jews.",
+      "used_in": "spec.json: regions[suedfrankreich].note; dossier.md: Die Seiten und ihre Ziele, Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "France",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/france",
+          "says": "Documents Vichy's autonomous antisemitic statutes from 1940 and French police collaboration in arrests and deportations of roughly 77,000 Jews from France, mostly to Auschwitz."
+        },
+        {
+          "title": "Murder of the Jews of Western Europe",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/holocaust/about/fate-of-jews/western-europe.html",
+          "says": "Confirms Vichy persecution and police participation in roundups and deportations of Jews from both occupied and unoccupied France."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c51_salonika_deportations_1943",
+      "claim": "Between March and August 1943 German authorities deported nearly the entire Jewish community of Salonika (around 46,000 to 50,000 people) in occupied Greece to Auschwitz-Birkenau.",
+      "used_in": "spec.json: regions[griechenland].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Salonika",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/salonika",
+          "says": "Reports that between March and August 1943 German authorities deported over 50,000 Jews from Salonika and surrounding areas to Auschwitz-Birkenau, where most were gassed on arrival."
+        },
+        {
+          "title": "The Jewish Community in Salonika",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/education/educational-materials/learning-environments/salonika.html",
+          "says": "Documents the 1943 deportations from Salonika to Auschwitz destroying roughly 96 percent of Salonika's historic Jewish community (over 46,000 deportees)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Dossier reports the 46,000–50,000 range reflecting community vs. regional Salonika transport counts."
+    },
+    {
+      "id": "c52_bulgaria_prewar_jews_and_occupied_territories_1943",
+      "claim": "Axis-allied Bulgaria halted the deportation of Jews from its pre-1941 territory but in March 1943 deported more than 11,000 Jews from Bulgarian-occupied Thrace and Macedonia into German custody and murder.",
+      "used_in": "spec.json: regions[bulgarien].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Bulgaria",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/bulgaria",
+          "says": "Documents Bulgaria's March 1943 roundup and deportation of over 11,300 Jews from occupied Thrace, Macedonia, and Pirot to Treblinka alongside domestic protests that stopped deportations from prewar Bulgaria."
+        },
+        {
+          "title": "Bulgaria (Shoah Resource Center)",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/odot_pdf/Microsoft%20Word%20-%205837.pdf",
+          "says": "Confirms both the survival of Bulgaria's ~50,000 prewar Jewish citizens and Bulgarian authorities' deportation of over 11,300 Jews from occupied Macedonia and Thrace to Treblinka."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c53_warsaw_ghetto_uprising_1943",
+      "claim": "In April and May 1943 Jewish resistance fighters in the Warsaw Ghetto mounted an armed uprising against German forces attempting to liquidate the ghetto.",
+      "used_in": "spec.json: regions[zentralpolen].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Warsaw Ghetto Uprising",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/warsaw-ghetto-uprising",
+          "says": "Details the armed revolt by Jewish underground organizations in the Warsaw Ghetto from 19 April to 16 May 1943."
+        },
+        {
+          "title": "Völkermord",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/",
+          "says": "Confirms armed Jewish resistance in the Warsaw Ghetto Uprising of spring 1943 and camp revolts in Treblinka and Sobibor."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c54_rescue_of_danish_jews_1943",
+      "claim": "In October 1943 the Danish resistance and citizens evacuated nearly the entire Jewish community of Denmark by boat across the Øresund to neutral Sweden.",
+      "used_in": "spec.json: regions[daenemark].note, regions[schweden].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Rescue in Denmark",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/rescue-in-Denmark",
+          "says": "Documents how Danish resistance members and citizens ferried over 7,200 Jews to safety in neutral Sweden in October 1943."
+        },
+        {
+          "title": "The Rescue of Denmark's Jews",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/holocaust/about/rescue-denmark/historical-background.html",
+          "says": "Confirms the October 1943 rescue operation across the sea to Sweden saving over 90 percent of Denmark's Jewish population."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c55_hungary_occupation_and_deportations_1944",
+      "claim": "Following Germany's occupation of Hungary in March 1944, German and Hungarian authorities deported more than 420,000 to 430,000 Jews from Hungary to Auschwitz-Birkenau between May and July 1944.",
+      "used_in": "spec.json: regions[ungarn].note; dossier.md: Der Mord an den europäischen Juden",
+      "sources": [
+        {
+          "title": "Deportations of Hungarian Jews to Auschwitz (14 May–9 July 1944)",
+          "publisher": "State Museum Auschwitz-Birkenau",
+          "kind": "museum",
+          "url": "https://lekcja.auschwitz.org/en_6_dep_zydow/",
+          "says": "Documents the deportation of over 420,000–430,000 Jews from Hungary to Auschwitz-Birkenau within less than two months between 14 May and 9 July 1944."
+        },
+        {
+          "title": "The Holocaust in Hungary",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/holocaust/about/fatality/hungary.html",
+          "says": "Confirms the German occupation of Hungary on 19 March 1944 and the deportation of over 430,000 Jews to Auschwitz between mid-May and early July 1944."
+        },
+        {
+          "title": "Hungary",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/hungary",
+          "says": "Independently confirms the deportation of roughly 440,000 Jews from Hungary, predominantly to Auschwitz-Birkenau, between May and July 1944."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c56_nazi_euthanasia_murders_t4",
+      "claim": "Beginning in autumn 1939 the Nazi regime systematically murdered hundreds of thousands of psychiatric patients and people with disabilities in its 'Euthanasia' programs (Aktion T4 and decentralized killings).",
+      "used_in": "dossier.md: Weitere NS-Massenverbrechen und Zwangsarbeit; film.json: Szene 6",
+      "sources": [
+        {
+          "title": "Euthanasia Program and Aktion T4",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/euthanasia-program-and-aktion-t4",
+          "says": "Documents the murder of around 250,000–300,000 people with disabilities by gassing, lethal medication, and starvation from 1939 to 1945 and its direct link to the killing centers."
+        },
+        {
+          "title": "1939: Beginn der NS-«Euthanasie»-Programme",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/hintergrund-aktuell/294240/1939-beginn-der-ns-euthanasie-programme/",
+          "says": "Confirms the start of organized patient murders in 1939 and a total victim count of up to 300,000 people across the Reich and occupied territories."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c57_genocide_of_european_sinti_and_roma",
+      "claim": "The Nazi regime and its collaborators perpetrated a genocide against European Sinti and Roma, murdering hundreds of thousands of people, with scholarly estimates ranging roughly between 250,000 and 500,000 victims.",
+      "used_in": "dossier.md: Weitere NS-Massenverbrechen und Zwangsarbeit, Was unter Historikern umstritten ist (4); film.json: Szene 9; story.json: closing",
+      "sources": [
+        {
+          "title": "Genocide of European Roma (Gypsies), 1939–1945",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945",
+          "says": "Documents the racial persecution and genocide of European Roma and Sinti, estimating at least 250,000 and up to 500,000 victims."
+        },
+        {
+          "title": "Europäischer Holocaust-Gedenktag für Sinti und Roma",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/517604/europaeischer-holocaust-gedenktag-fuer-sinti-und-roma/",
+          "says": "Reports estimates of up to 500,000 murdered Sinti and Roma across German-occupied Europe, including over 20,000 killed at Auschwitz-Birkenau."
+        }
+      ],
+      "status": "disputed",
+      "note": "The genocide itself is undisputed; marked 'disputed' solely for the demographic range (roughly 250,000 to 500,000) due to unrecorded shootings in Eastern and Southeastern Europe, which dossier.md states explicitly."
+    },
+    {
+      "id": "c58_nazi_forced_labor_and_ostarbeiter",
+      "claim": "Nazi Germany exploited more than 12 to 13 million foreign civilian forced laborers, prisoners of war, and concentration camp inmates in the Reich, including over three million Soviet civilian workers subjected to the discriminatory 'Ostarbeiter' decrees (more than two million of them deported into Germany).",
+      "used_in": "spec.json: regions[rheinland].note, regions[ukraine].note; dossier.md: Weitere NS-Massenverbrechen und Zwangsarbeit; film.json: Szene 5",
+      "sources": [
+        {
+          "title": "Überblick: Die nationalsozialistische Zwangsarbeit",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/ns-zwangsarbeit/lernen-mit-interviews/228604/ueberblick-die-nationalsozialistische-zwangsarbeit/",
+          "says": "States that over 13 million foreign civilians, POWs, and camp inmates performed forced labor in the German Reich, with over three million Soviet civilians placed under the discriminatory Ostarbeiter decrees of February 1942."
+        },
+        {
+          "title": "Forced Labor",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/forced-labor",
+          "says": "Documents the mass conscription, racial hierarchy, and high mortality of millions of foreign forced laborers and camp prisoners under Nazi rule."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced broken bpb link and aligned Ostarbeiter figures with the bpb NS-Zwangsarbeit dossier."
+    },
+    {
+      "id": "c59_italian_military_internees_1943",
+      "claim": "After Italy's armistice announcement on 8 September 1943, German forces disarmed and deported around 600,000 to 650,000 Italian soldiers to forced labor in the German sphere as 'Italian Military Internees'.",
+      "used_in": "spec.json: regions[norditalien].note; dossier.md: Weitere NS-Massenverbrechen und Zwangsarbeit; film.json: Szene 7; story.json: facts",
+      "sources": [
+        {
+          "title": "Italienische Militärinternierte",
+          "publisher": "Dokumentationszentrum NS-Zwangsarbeit (Stiftung Topographie des Terrors)",
+          "kind": "museum",
+          "url": "https://www.ns-zwangsarbeit.de/italienische-militaerinternierte/",
+          "says": "Documents that around 650,000 captured Italian soldiers were deported after 8 September 1943 and classified as 'Military Internees' to deny them Geneva Convention POW protections and exploit them as forced laborers."
+        },
+        {
+          "title": "Italy",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/italy",
+          "says": "Documents Germany's disarmament of Italian armed forces following the 8 September 1943 armistice announcement and occupation of northern and central Italy."
+        },
+        {
+          "title": "Krieg im eigenen Land",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/nationalsozialismus-krieg-holocaust/krieg-im-eigenen-land/54630/krieg-im-eigenen-land/",
+          "says": "Analyzes the September 1943 German takeover in Italy, the internment and deportation of hundreds of thousands of Italian soldiers to forced labor, and German war crimes in Italy."
+        }
+      ],
+      "status": "corrected",
+      "note": "Updated summary and range (600,000–650,000) to match Dokumentationszentrum NS-Zwangsarbeit (~650,000) alongside general historiography (~600,000)."
+    },
+    {
+      "id": "c60_jasenovac_ustasa_mass_murder",
+      "claim": "Between August 1941 and April 1945 the fascist Croatian Ustaša regime murdered an estimated 77,000 to 99,000 Serbs, Jews, Roma, and political opponents at the Jasenovac camp complex.",
+      "used_in": "spec.json: regions[jugoslawien].note; dossier.md: Weitere NS-Massenverbrechen und Zwangsarbeit",
+      "sources": [
+        {
+          "title": "Jasenovac",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/jasenovac",
+          "says": "Estimates that the Ustaša regime murdered between 77,000 and 99,000 people—predominantly Serbs, along with Jews, Roma, and anti-fascists—at Jasenovac."
+        },
+        {
+          "title": "Jasenovac",
+          "publisher": "Yad Vashem",
+          "kind": "museum",
+          "url": "https://www.yadvashem.org/untoldstories/database/camp.asp?cid=635",
+          "says": "Documents Jasenovac as the largest concentration and murder camp run autonomously by the Croatian Ustaša regime from August 1941 to April 1945 targeting Serbs, Jews, Roma, and opponents."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c61_north_africa_tobruk_el_alamein_torch_tunisia",
+      "claim": "In North Africa, following desert fighting including the 1941 siege of Tobruk, Allied forces defeated Axis armies at El Alamein in October–November 1942, landed in Morocco and Algeria on 8 November 1942 (Operation Torch), and took over 250,000 Axis prisoners in Tunisia in May 1943.",
+      "used_in": "spec.json: regions[marokko].note, regions[algerien].note, regions[libyen].note, regions[aegypten].note, features[Tobruk], features[El-Alamein 1942]; dossier.md: Verlauf in Phasen (3, 4), Entscheidende Momente",
+      "sources": [
+        {
+          "title": "The struggle for North Africa, 1940–43",
+          "publisher": "National Army Museum (UK)",
+          "kind": "museum",
+          "url": "https://www.nam.ac.uk/explore/struggle-north-africa",
+          "says": "Covers the Western Desert war, Tobruk, Second El Alamein, Operation Torch on 8 November 1942, and the Axis surrender of over 250,000 troops in Tunisia in May 1943."
+        },
+        {
+          "title": "North Africa campaigns",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/North-Africa-campaigns",
+          "says": "Confirms the British breakthrough at El Alamein, Anglo-American Torch landings on 8 November 1942, and the final Axis surrender on 13 May 1943 yielding over 250,000 prisoners."
+        },
+        {
+          "title": "Siege of Tobruk",
+          "publisher": "Australian War Memorial (AWM)",
+          "kind": "museum",
+          "url": "https://www.awm.gov.au/articles/encyclopedia/tobruk",
+          "says": "Documents the 1941 Allied defense of Tobruk in Cyrenaica against Rommel's Axis forces."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c62_battle_of_moscow_december_1941",
+      "claim": "In December 1941 the Red Army counteroffensive before Moscow halted the German advance and defeated Germany's plan for a rapid campaign against the Soviet Union.",
+      "used_in": "spec.json: regions[moskau].note; dossier.md: Verlauf in Phasen (4), Entscheidende Momente",
+      "sources": [
+        {
+          "title": "Angriff auf Moskau 1941",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/angriff-auf-moskau-1941.html",
+          "says": "Describes the failure of Operation Typhoon and the Red Army winter counteroffensive launched on 5 December 1941 driving the Wehrmacht back from Moscow."
+        },
+        {
+          "title": "World War II: Invasion of the Soviet Union, 1941",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/World-War-II/Invasion-of-the-Soviet-Union-1941",
+          "says": "Confirms the Soviet December 1941 counteroffensive before Moscow as the first major strategic defeat of the Wehrmacht."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c63_battle_of_stalingrad_1942_1943",
+      "claim": "After Germany's 1942 summer offensive toward the Caucasus and the Volga, the Red Army encircled the German 6th Army at Stalingrad in November 1942 and forced its surrender in early February 1943.",
+      "used_in": "spec.json: regions[stalingrad].note, regions[kaukasus].note, features[Stalingrad 1942/43]; dossier.md: Verlauf in Phasen (4), Entscheidende Momente",
+      "sources": [
+        {
+          "title": "Schlacht um Stalingrad 1942/43",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/schlacht-um-stalingrad-194243.html",
+          "says": "Documents the 1942 offensive toward the Caucasus and Stalingrad, the Soviet encirclement in November 1942, and the surrender of the 6th Army on 2 February 1943."
+        },
+        {
+          "title": "Stalingrad: Experimentation, Adaptation, Implementation",
+          "publisher": "The National WWII Museum (New Orleans)",
+          "kind": "museum",
+          "url": "https://www.nationalww2museum.org/war/articles/stalingrad-experimentation-adaptation-implementation",
+          "says": "Analyzes Operation Uranus in November 1942 and the destruction and surrender of the German Sixth Army at Stalingrad at the start of February 1943."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c64_battle_of_kursk_july_1943",
+      "claim": "In July 1943 the Red Army defeated Germany's last major offensive on the Eastern Front in the Battle of Kursk.",
+      "used_in": "spec.json: regions[moskau].note, features[Kursk 1943]; dossier.md: Verlauf in Phasen (4)",
+      "sources": [
+        {
+          "title": "Die Schlacht bei Kursk 1943",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/schlacht-bei-kursk-1943.html",
+          "says": "Details Operation Citadel beginning on 5 July 1943 and Germany's permanent loss of strategic initiative on the Eastern Front."
+        },
+        {
+          "title": "World War II",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/World-War-II",
+          "says": "Confirms the failure of the July 1943 German Kursk offensive and subsequent Soviet strategic counteroffensives."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c65_italian_campaign_sicily_armistice_1943",
+      "claim": "Allied forces landed in Sicily on 9–10 July 1943 (Operation Husky), leading to Mussolini's overthrow, the Armistice of Cassibile (signed 3 September, announced 8 September 1943), German occupation of northern and central Italy, and fighting at Monte Cassino until May 1944.",
+      "used_in": "spec.json: regions[norditalien].note, regions[sueditalien].note; dossier.md: Die Seiten und ihre Ziele, Verlauf in Phasen (5); film.json: Szene 7",
+      "sources": [
+        {
+          "title": "Italian Campaign",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Italian-Campaign",
+          "says": "Covers the Sicily landings of 9–10 July 1943, Mussolini's fall, the Cassibile armistice of 3/8 September 1943, and the Gustav Line battles at Monte Cassino until May 1944."
+        },
+        {
+          "title": "Italy",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/italy",
+          "says": "Confirms the July 1943 Allied landing in Sicily, Mussolini's removal, the 8 September 1943 armistice announcement, German occupation of northern and central Italy, Mussolini's Salò regime, and partisan resistance."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c66_battle_of_the_atlantic_and_azores_bases_1943",
+      "claim": "Allied convoy escorts and long-range air cover—supported from October 1943 by Azores air and naval base rights granted by neutral Portugal under the Anglo-Portuguese alliance to Great Britain (and subsequently opened to U.S. forces)—turned the Battle of the Atlantic against German U-boats in 1943.",
+      "used_in": "spec.json: regions[portugal].holder, regions[portugal].note; dossier.md: Verlauf in Phasen (3); story.json: facts",
+      "sources": [
+        {
+          "title": "The Battle of the Atlantic",
+          "publisher": "The National WWII Museum (New Orleans)",
+          "kind": "museum",
+          "url": "https://www.nationalww2museum.org/war/topics/battle-atlantic",
+          "says": "Explains the U-boat threat to British supply lines and the decisive 1943 Allied turn through escort carriers, radar, codebreaking, and closing the mid-Atlantic air gap."
+        },
+        {
+          "title": "Azores",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Azores",
+          "says": "Confirms that in October 1943 neutral Portugal under Salazar granted Great Britain air and naval base facilities in the Azores under their historic alliance, later extended to U.S. forces."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified that the October 1943 Azores agreement was concluded bilaterally between Portugal and Great Britain, with U.S. access following through Allied cooperation and 1944 arrangements."
+    },
+    {
+      "id": "c67_swiss_neutrality_and_refugee_policy",
+      "claim": "Neutral Switzerland maintained economic and gold transactions with the Axis sphere while admitting roughly 30,000 Jewish refugees during World War II and turning away around 20,000 civilian refugees seeking asylum at its borders.",
+      "used_in": "spec.json: regions[schweiz].holder, regions[schweiz].note; dossier.md: Die Seiten und ihre Ziele, Der Mord an den europäischen Juden; film.json: Szene 6",
+      "sources": [
+        {
+          "title": "Escape from German-Occupied Europe",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/escape-from-german-occupied-europe",
+          "says": "States that close to 30,000 Jews were admitted into neutral Switzerland during the war while an estimated 20,000 were turned away at the Swiss border."
+        },
+        {
+          "title": "Switzerland and Refugees in the Nazi Era",
+          "publisher": "Independent Commission of Experts Switzerland – Second World War (UEK / Bergier Commission)",
+          "kind": "scholarly",
+          "url": "https://www.uek.ch/en/schlussbericht/sre/uekesre.pdf",
+          "says": "Official historical commission report analyzing Swiss wartime neutrality, economic entanglement, admission of roughly 30,000 Jewish refugees, and border rejection of over 20,000 civilian refugees."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c68_irish_neutrality_and_northern_ireland",
+      "claim": "Independent Ireland (Éire) remained neutral throughout World War II, while Northern Ireland around Belfast formed part of the United Kingdom and supported North Atlantic convoy escorts.",
+      "used_in": "spec.json: design_notes, regions[irland].holder, regions[irland].note; dossier.md: Die Seiten und ihre Ziele, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Ireland: Independent Ireland to 1959",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Ireland/Independent-Ireland-to-1959",
+          "says": "Documents Éamon de Valera's policy of Irish neutrality throughout World War II while Northern Ireland participated in the war as part of the United Kingdom."
+        },
+        {
+          "title": "Escape from German-Occupied Europe",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/escape-from-german-occupied-europe",
+          "says": "Lists Ireland among the European states that remained neutral throughout World War II."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c69_spain_nonbelligerency_blue_division_and_transit",
+      "claim": "Spain under Francisco Franco remained officially neutral or non-belligerent during World War II, sending the volunteer Blue Division to fight on Germany's Eastern Front in 1941–1943 while allowing tens of thousands of refugees transit toward Portugal.",
+      "used_in": "spec.json: regions[spanien].holder, regions[spanien].note; dossier.md: Die Seiten und ihre Ziele",
+      "sources": [
+        {
+          "title": "Francisco Franco",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Francisco-Franco",
+          "says": "Describes Franco's wartime non-belligerency and neutrality and the dispatch of the volunteer Blue Division to the German Eastern Front from 1941 to 1943."
+        },
+        {
+          "title": "Escape from German-Occupied Europe",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/escape-from-german-occupied-europe",
+          "says": "Confirms Spanish neutrality and documents that tens of thousands of Jewish and other refugees crossed Spain in transit to Lisbon."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c70_deportation_of_crimean_tatars_may_1944",
+      "claim": "In May 1944 Stalin ordered the collective deportation of the entire Crimean Tatar population of roughly 180,000 to 200,000 people to Central Asia, resulting in heavy mortality.",
+      "used_in": "spec.json: regions[krim].note; dossier.md: Verbrechen auf sowjetischer Seite, Bombenkrieg sowie Flucht und Vertreibung",
+      "sources": [
+        {
+          "title": "Die Krim und die Krimtataren",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/europa/ukraine/krim/544973/die-krim-und-die-krimtataren/",
+          "says": "Documents the May 1944 NKVD deportation of around 190,000–200,000 Crimean Tatars under collective collaboration accusations and the high death toll during transit and exile."
+        },
+        {
+          "title": "Crimea",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Crimea",
+          "says": "Confirms the forced deportation of approximately 180,000–200,000 Crimean Tatars to Central Asia on 18–20 May 1944 with massive loss of life."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c71_normandy_landings_d_day_june_1944",
+      "claim": "On 6 June 1944 American, British, Canadian, and Allied troops landed in Normandy (Operation Overlord), opening the Western Front and leading to the liberation of Paris in August 1944.",
+      "used_in": "spec.json: regions[westfrankreich].note, regions[nordfrankreich].note, features[Normandie 1944]; dossier.md: Verlauf in Phasen (5), Entscheidende Momente",
+      "sources": [
+        {
+          "title": "D-Day and the Normandy Campaign",
+          "publisher": "The National WWII Museum (New Orleans)",
+          "kind": "museum",
+          "url": "https://www.nationalww2museum.org/war/topics/d-day-and-normandy-campaign",
+          "says": "Documents the 6 June 1944 Normandy landings of Allied forces across five beaches and the subsequent breakout and liberation of France."
+        },
+        {
+          "title": "Die Landung in der Normandie 1944",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/landung-in-der-normandie-1944.html",
+          "says": "Confirms the Allied amphibious and airborne landings in Normandy on 6 June 1944 and the liberation of Paris in August 1944."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c72_operation_bagration_june_1944",
+      "claim": "Beginning on 23 June 1944 the Red Army's Operation Bagration in Belarus destroyed German Army Group Center.",
+      "used_in": "spec.json: regions[weissrussland].note; dossier.md: Verlauf in Phasen (5), Entscheidende Momente",
+      "sources": [
+        {
+          "title": "Operation Bagration",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Operation-Bagration",
+          "says": "Details the Soviet offensive launched on 23 June 1944 in Belarus that shattered German Army Group Center."
+        },
+        {
+          "title": "Die sowjetische Sommeroffensive 1944",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/sommeroffensive-1944.html",
+          "says": "Confirms the Red Army offensive Operation Bagration launched on 22/23 June 1944 in Belarus that destroyed German Army Group Center."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c73_warsaw_uprising_1944",
+      "claim": "From 1 August to 2 October 1944 the Polish Home Army fought German forces in the Warsaw Uprising; while Soviet troops halted east of the Vistula, German forces crushed the uprising with massive civilian massacres and systematically razed Warsaw.",
+      "used_in": "spec.json: regions[zentralpolen].note; dossier.md: Verlauf in Phasen (5)",
+      "sources": [
+        {
+          "title": "Warsaw Polish Uprising, 1944",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/warsaw-polish-uprising-1944",
+          "says": "Documents the 63-day Home Army uprising from 1 August to 2 October 1944, mass killings of civilians, the Soviet halt on the Vistula, and German destruction of the city."
+        },
+        {
+          "title": "Der Warschauer Aufstand 1944",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/warschauer-aufstand-1944.html",
+          "says": "Confirms the dates (1 August–2 October 1944), German suppression and massacres in Warsaw, lack of Soviet intervention across the Vistula, and planned demolition of Warsaw."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c74_yalta_conference_february_1945",
+      "claim": "At the Yalta Conference in Crimea from 4 to 11 February 1945, the leaders of the United Kingdom, the United States, and the Soviet Union agreed on four-power occupation zones for defeated Germany and postwar territorial arrangements.",
+      "used_in": "spec.json: regions[krim].note; dossier.md: Verlauf in Phasen (5), Wie er endete und Folgen",
+      "sources": [
+        {
+          "title": "Protocol of Proceedings of Crimea (Yalta) Conference",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/wwii/yalta.asp",
+          "says": "Primary protocol of the 4–11 February 1945 Yalta summit setting out four-power occupation zones, demilitarization, reparations, and Polish border principles."
+        },
+        {
+          "title": "Kriegsende 1945",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/kriegsende-1945.html",
+          "says": "Summarizes the Allied decisions at Yalta in February 1945 and the four-power division of Germany."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c75_berlin_and_unconditional_surrender_may_1945",
+      "claim": "Following the Battle of Berlin and Hitler's suicide on 30 April 1945, the German military leadership signed unconditional surrender at Reims on 7 May 1945 and at Berlin-Karlshorst on 8/9 May 1945.",
+      "used_in": "spec.json: regions[brandenburg].note; dossier.md: Verlauf in Phasen (5), Wie er endete und Folgen",
+      "sources": [
+        {
+          "title": "Act of Military Surrender Signed at Rheims at 0241 on the 7th day of May 1945",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/wwii/surrenderjv.asp",
+          "says": "Primary instrument of unconditional surrender of all German armed forces signed at Reims on 7 May 1945."
+        },
+        {
+          "title": "Act of Military Surrender Signed at Berlin on the 8th day of May 1945",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/wwii/surrender.asp",
+          "says": "Primary instrument of unconditional military surrender signed at Berlin-Karlshorst on 8 May 1945."
+        },
+        {
+          "title": "Die Schlacht um Berlin 1945",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/schlacht-um-berlin-1945.html",
+          "says": "Documents the Battle of Berlin, Hitler's suicide on 30 April 1945, and the Wehrmacht's unconditional capitulation on 7 and 8/9 May 1945."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c76_strategic_bombing_of_cities_and_debate",
+      "claim": "Air warfare against cities began with German bombings such as Warsaw (1939), Rotterdam, London, and Coventry (1940) and escalated into Allied area bombings of German cities including Hamburg (July–August 1943) and Dresden (13–14 February 1945), whose military effectiveness relative to precision strikes on fuel and transport remains debated among historians.",
+      "used_in": "spec.json: regions[norddeutschland].note, regions[rheinland].note; dossier.md: Verbrechen auf sowjetischer Seite, Bombenkrieg sowie Flucht und Vertreibung, Was unter Historikern umstritten ist (3)",
+      "sources": [
+        {
+          "title": "Bombardierung von Dresden 1945",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/bombardierung-von-dresden-1945.html",
+          "says": "Covers the escalation of urban air warfare, the July 1943 Hamburg firestorm, and the 13–14 February 1945 bombing of Dresden alongside controversies over military necessity."
+        },
+        {
+          "title": "The Combined Bomber Offensive",
+          "publisher": "The National WWII Museum (New Orleans)",
+          "kind": "museum",
+          "url": "https://www.nationalww2museum.org/war/articles/combined-bomber-offensive",
+          "says": "Contrasts RAF night area bombing with USAAF daylight attacks on synthetic fuel plants, aircraft industry, and transport networks and assesses their strategic impact."
+        }
+      ],
+      "status": "disputed",
+      "note": "Marked 'disputed' regarding the historiographical assessment of whether urban area bombing significantly shortened the war compared with targeted strikes on fuel and transport."
+    },
+    {
+      "id": "c77_flight_and_expulsion_of_germans_1944_1948",
+      "claim": "Between 12 and 14 million Germans in Eastern and East-Central Europe were affected by flight, expulsion, and forced resettlement at the end of and after World War II, with death estimates debated between roughly 500,000–600,000 documented fatalities and older demographic estimates of up to two million.",
+      "used_in": "spec.json: regions[schlesien].note; dossier.md: Verbrechen auf sowjetischer Seite, Bombenkrieg sowie Flucht und Vertreibung, Wie er endete und Folgen, Was unter Historikern umstritten ist (4); film.json: Szene 9; story.json: closing",
+      "sources": [
+        {
+          "title": "Die Vertreibung der Deutschen aus den Gebieten jenseits von Oder und Neiße",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/nationalsozialismus-zweiter-weltkrieg/der-zweite-weltkrieg/199408/die-vertreibung-der-deutschen-aus-den-gebieten-jenseits-von-oder-und-neisse/",
+          "says": "Examines the flight and expulsion of 12 to 14 million Germans, violence during the 1945 advance and expulsions, and the methodological controversy between older estimates (~2 million dead) and ~600,000 documented fatalities."
+        },
+        {
+          "title": "Flucht und Vertreibung",
+          "publisher": "Stiftung Haus der Geschichte der Bundesrepublik Deutschland / DHM, LeMO",
+          "kind": "museum",
+          "url": "https://www.hdg.de/lemo/kapitel/nachkriegsjahre/alltag/flucht-und-vertreibung.html",
+          "says": "Confirms that around 12 to 14 million Germans fled or were expelled from eastern territories and East-Central Europe and discusses wartime violence and scholarly debate over casualty figures."
+        }
+      ],
+      "status": "disputed",
+      "note": "Marked 'disputed' for the historiographical divergence between older demographic balance estimates (~2 million) and directly documented death counts (~500,000–600,000), both reported in dossier.md."
+    },
+    {
+      "id": "c78_world_war_ii_death_tolls_ussr_poland_germany",
+      "claim": "World War II caused at least 24 to roughly 27 million military and civilian deaths in the Soviet Union, around 5.6 to 5.8 million deaths in Poland (about one fifth of its prewar population, including ~3 million Jews), and roughly 5.3 million German military deaths (with total German military and civilian war dead estimated between roughly 5.5 and over 6.6 million depending on borders and categories, while older narrow tallies began at 4.2 million).",
+      "used_in": "dossier.md: Wie er endete und Folgen, Was unter Historikern umstritten ist (4); film.json: Szene 9; story.json: closing, facts",
+      "sources": [
+        {
+          "title": "Worldwide Deaths in World War II",
+          "publisher": "The National WWII Museum (New Orleans)",
+          "kind": "museum",
+          "url": "https://www.nationalww2museum.org/students-teachers/student-resources/research-starters/research-starters-worldwide-deaths-world-war",
+          "says": "Lists estimated total deaths at ~24 million for the USSR, ~5.6 million for Poland, and ~5.53 million military dead (6.6–8.8 million total military and civilian dead) for Germany depending on borders and postwar inclusions."
+        },
+        {
+          "title": "Casualties of World War II",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Casualties-of-World-War-II",
+          "says": "Tabulates Soviet war dead from 24 million upward (to ~27 million in post-Soviet scholarship), Polish losses at ~5.8 million (~20% of prewar population), and older narrower German military and bombing tallies from 4.2 million upward."
+        }
+      ],
+      "status": "disputed",
+      "note": "Exact national totals vary by territorial boundaries (1937 borders vs. Greater German Reich conscripts per Overmans' ~5.3 million military dead) and civilian/expulsion category definitions; dossier.md reports the scholarly ranges."
+    },
+    {
+      "id": "c79_historiography_holocaust_decision_process",
+      "claim": "Modern Holocaust scholarship concludes that the transition to murdering all European Jews developed in several radicalizing steps between summer 1941 and spring 1942 rather than in a single foundational decision at the January 1942 Wannsee Conference.",
+      "used_in": "dossier.md: Was unter Historikern umstritten ist (1); story.json: facts",
+      "sources": [
+        {
+          "title": "Die Wannseekonferenz",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/hintergrund-aktuell/346146/die-wannseekonferenz/",
+          "says": "Summarizes historical research showing that the decision to murder all European Jews evolved incrementally during the second half of 1941 and early 1942 while Wannsee coordinated implementation."
+        },
+        {
+          "title": "Wannsee Conference and the «Final Solution»",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution",
+          "says": "Explains how mass murder began in 1941 and expanded to a Europe-wide genocide before Wannsee organized administrative cooperation."
+        }
+      ],
+      "status": "disputed",
+      "note": "Marked 'disputed' because historians continue to debate the exact timing and weight of Hitler's directives versus regional initiatives within the 1941–1942 radicalization process."
+    },
+    {
+      "id": "c80_historiography_wehrmacht_complicity",
+      "claim": "Historical scholarship has refuted the postwar myth of a 'clean Wehrmacht' by demonstrating that the German military leadership co-planned the war of extermination and regular units participated widely in war crimes and genocide.",
+      "used_in": "dossier.md: Was unter Historikern umstritten ist (2); story.json: facts",
+      "sources": [
+        {
+          "title": "Vor 20 Jahren: Eine Ausstellung über Verbrechen der Wehrmacht polarisiert Deutschland",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/hintergrund-aktuell/244302/vor-20-jahren-eine-ausstellung-ueber-verbrechen-der-wehrmacht-polarisiert-deutschland/",
+          "says": "Reviews the scholarly consensus and the 1995 Wehrmacht exhibition debate refuting the postwar legend of an uninvolved Wehrmacht."
+        },
+        {
+          "title": "Überfall auf die Sowjetunion 1941",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-die-sowjetunion-1941.html",
+          "says": "Confirms that the Wehrmacht leadership actively helped plan and execute the racial war of extermination and mass crimes in Eastern Europe."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Individual soldiers' room for maneuver remains a subject of research, as noted in dossier.md."
+    },
+    {
+      "id": "c81_nuremberg_trials_1945_1946",
+      "claim": "Beginning in November 1945 the International Military Tribunal at Nuremberg tried and convicted major Nazi leaders for crimes against peace, war crimes, and crimes against humanity.",
+      "used_in": "dossier.md: Wie er endete und Folgen",
+      "sources": [
+        {
+          "title": "The International Military Tribunal for Germany",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/subject_menus/imt.asp",
+          "says": "Primary documentary collection of the Nuremberg Charter, indictment, proceedings, and judgment (November 1945–October 1946) prosecuting crimes against peace, war crimes, and crimes against humanity."
+        },
+        {
+          "title": "International Military Tribunal at Nuremberg",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-international-military-tribunal-at-nuremberg",
+          "says": "Documents the opening of the Nuremberg trial of major German war criminals in November 1945 under the charges of crimes against peace, war crimes, and crimes against humanity."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c82_warsaw_siege_and_surrender_september_1939",
+      "claim": "On 1 September 1939 the German battleship Schleswig-Holstein bombarded the Polish garrison on Westerplatte at Danzig, and after weeks of siege, artillery fire, and heavy Luftwaffe air raids Warsaw surrendered on 28 September 1939.",
+      "used_in": "film.json: Szene 2; pictures.md: Szene 2",
+      "sources": [
+        {
+          "title": "Invasion of Poland, Fall 1939",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939",
+          "says": "Documents the German invasion of Poland on 1 September 1939, massive air and artillery bombardment of Warsaw, and Warsaw's surrender on 28 September 1939."
+        },
+        {
+          "title": "Überfall auf Polen 1939",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/ueberfall-auf-polen-1939.html",
+          "says": "Details the opening bombardment of Westerplatte on 1 September 1939 and the encirclement, bombing, and capitulation of Warsaw at the end of September 1939."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c83_mannerheim_winter_war_and_moscow_armistice_1944",
+      "claim": "Field Marshal Carl Gustaf Emil Mannerheim commanded Finland's armed forces during the 1939–1940 Winter War and in September 1944 led Finland into the Moscow Armistice ending co-belligerency with Germany.",
+      "used_in": "film.json: Szene 2, Szene 8",
+      "sources": [
+        {
+          "title": "Carl Gustaf Emil Mannerheim",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Carl-Gustaf-Emil-Mannerheim",
+          "says": "Confirms Mannerheim's command of Finnish forces in the Winter War (1939–1940) and his presidency and armistice with the Soviet Union in September 1944."
+        },
+        {
+          "title": "Finnland | Riss durch Europa. Die Folgen des Hitler-Stalin-Pakts",
+          "publisher": "Bundeszentrale für politische Bildung (bpb)",
+          "kind": "scholarly",
+          "url": "https://www.bpb.de/themen/zeitgeschichte/russland/555136/finnland/",
+          "says": "Outlines Finland's defense in the Winter War, the Continuation War alongside Germany from 1941, and the September 1944 Moscow Armistice."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c84_churchill_prime_minister_and_de_gaulle_free_france_1940",
+      "claim": "Winston Churchill succeeded Neville Chamberlain as British Prime Minister on 10 May 1940, and on 18 June 1940 General Charles de Gaulle broadcast an appeal from London rejecting the French armistice and founding Free France.",
+      "used_in": "film.json: Szene 3; story.json: briefing.sides",
+      "sources": [
+        {
+          "title": "History of Sir Winston Churchill",
+          "publisher": "UK Government (GOV.UK)",
+          "kind": "archive",
+          "url": "https://www.gov.uk/government/history/past-prime-ministers/winston-churchill",
+          "says": "Documents Churchill's appointment as Prime Minister on 10 May 1940 and leadership of Britain's war effort through 1945."
+        },
+        {
+          "title": "Les appels du général de Gaulle",
+          "publisher": "Ordre de la Libération (Musée de l'Ordre de la Libération)",
+          "kind": "museum",
+          "url": "https://www.ordredelaliberation.fr/fr/les-appels-du-general-de-gaulle",
+          "says": "Provides the primary historical record of Charles de Gaulle's 18 June 1940 BBC broadcast from London calling for continued French resistance alongside Britain."
+        },
+        {
+          "title": "Charles de Gaulle",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Charles-de-Gaulle",
+          "says": "Confirms de Gaulle's flight to London in June 1940, his 18 June appeal, and his leadership of Free France."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c85_rotterdam_bombing_may_1940",
+      "claim": "On 14 May 1940 the German Luftwaffe bombed the center of Rotterdam, destroying much of the inner city and prompting the Dutch armed forces to capitulate.",
+      "used_in": "film.json: Szene 3; pictures.md: Szene 3",
+      "sources": [
+        {
+          "title": "The Netherlands",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/the-netherlands",
+          "says": "Confirms the German invasion of the neutral Netherlands on 10 May 1940, the devastating bombing of Rotterdam on 14 May, and the Dutch surrender."
+        },
+        {
+          "title": "Die deutsche Westoffensive 1940",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/westoffensive-1940.html",
+          "says": "Details the 10 May 1940 attack on the Low Countries and France, the Luftwaffe bombing of Rotterdam on 14 May 1940, and the rapid Dutch capitulation."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c86_rommel_afrikakorps_and_montgomery_el_alamein",
+      "claim": "Germany sent the Afrikakorps under Erwin Rommel to Libya in February 1941, and in October–November 1942 the British Eighth Army under Bernard Montgomery defeated Rommel's Axis forces at El Alamein.",
+      "used_in": "film.json: Szene 4, Szene 7",
+      "sources": [
+        {
+          "title": "The struggle for North Africa, 1940–43",
+          "publisher": "National Army Museum (London)",
+          "kind": "museum",
+          "url": "https://www.nam.ac.uk/explore/struggle-north-africa",
+          "says": "Documents Rommel's arrival with the Deutsches Afrikakorps in February 1941, the siege of Tobruk, and Bernard Montgomery's Eighth Army victory at El Alamein in October–November 1942."
+        },
+        {
+          "title": "Bernard Law Montgomery, 1st Viscount Montgomery",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Bernard-Law-Montgomery-1st-Viscount-Montgomery",
+          "says": "Confirms Montgomery's command of the British Eighth Army and decisive victory over Rommel at the Second Battle of El Alamein (October–November 1942)."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c87_zhukov_moscow_and_paulus_stalingrad",
+      "claim": "General Georgy Zhukov directed the Soviet defense and December 1941 counteroffensive before Moscow, and Field Marshal Friedrich Paulus commanded the encircled German 6th Army that surrendered at Stalingrad at the end of January and start of February 1943.",
+      "used_in": "film.json: Szene 4, Szene 7",
+      "sources": [
+        {
+          "title": "Georgy Zhukov",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Georgy-Zhukov",
+          "says": "Confirms Zhukov's command of the defense of Moscow in autumn 1941 and the Soviet counteroffensive launched in December 1941, as well as his role in the Stalingrad encirclement."
+        },
+        {
+          "title": "Friedrich Paulus",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Friedrich-Paulus",
+          "says": "Confirms Paulus's command of the German 6th Army at Stalingrad, its encirclement in November 1942, and surrender on 31 January–2 February 1943."
+        },
+        {
+          "title": "Schlacht um Stalingrad 1942/43",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/schlacht-um-stalingrad-194243.html",
+          "says": "Independently confirms the encirclement of Paulus's 6th Army at Stalingrad and its final capitulation by 2 February 1943."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c88_atlantic_charter_august_1941",
+      "claim": "In August 1941 Winston Churchill and U.S. President Franklin D. Roosevelt met aboard USS Augusta off Newfoundland and issued the Atlantic Charter setting out joint war and postwar principles before formal U.S. entry into the war in December 1941.",
+      "used_in": "pictures.md: Szene 4",
+      "sources": [
+        {
+          "title": "Atlantic Charter, August 14, 1941",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/wwii/atlantic.asp",
+          "says": "Primary text of the joint Anglo-American declaration issued on 14 August 1941 after the meeting of President Roosevelt and Prime Minister Churchill at sea."
+        },
+        {
+          "title": "World War II Dates and Timeline",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
+          "says": "Confirms the August 1941 Atlantic Charter declaration and formal U.S. entry into World War II in December 1941."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c89_eisenhower_overlord_dragoon_and_liberation_of_paris_1944",
+      "claim": "Under Supreme Allied Commander Dwight D. Eisenhower, Allied forces landed in Normandy on 6 June 1944, landed in southern France on 15 August 1944 (Operation Dragoon), and with French Resistance and Free French forces liberated Paris on 25 August 1944.",
+      "used_in": "film.json: Szene 8; pictures.md: Szene 8",
+      "sources": [
+        {
+          "title": "Operation Dragoon: The Invasion of Southern France",
+          "publisher": "The National WWII Museum (New Orleans)",
+          "kind": "museum",
+          "url": "https://www.nationalww2museum.org/war/articles/operation-dragoon-invasion-southern-france",
+          "says": "Documents the 15 August 1944 Allied landing in southern France and rapid advance up the Rhône valley liberating southern France."
+        },
+        {
+          "title": "The Liberation of Paris",
+          "publisher": "The National WWII Museum (New Orleans)",
+          "kind": "museum",
+          "url": "https://www.nationalww2museum.org/war/articles/liberation-paris",
+          "says": "Documents the uprising of the French Resistance, the entry of Free French and U.S. divisions, and the German garrison's surrender of Paris on 25 August 1944."
+        },
+        {
+          "title": "Dwight D. Eisenhower",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Dwight-D-Eisenhower",
+          "says": "Confirms Eisenhower's role as Supreme Commander of the Allied Expeditionary Force directing Operation Overlord from 6 June 1944 across Western Europe."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c90_romania_bulgaria_side_switches_august_september_1944",
+      "claim": "On 23 August 1944 Romania deposed Ion Antonescu and joined the Allies against Germany, followed in September 1944 by Soviet entry into Bulgaria and Bulgaria's switch to the Allied side.",
+      "used_in": "film.json: Szene 8",
+      "sources": [
+        {
+          "title": "Romania",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/romania",
+          "says": "Confirms King Michael's coup overthrowing Ion Antonescu on 23 August 1944 and Romania's entry into the war on the Allied side."
+        },
+        {
+          "title": "Bulgaria",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/bulgaria",
+          "says": "Confirms the Red Army's entry into Bulgaria in early September 1944, the overthrow of the Axis-aligned government in Sofia, and Bulgaria's switch to the Allied side."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c91_ardennes_offensive_battle_of_the_bulge_december_1944",
+      "claim": "On 16 December 1944 Germany launched its final major Western Front offensive through the Ardennes, which Allied forces contained and defeated by January 1945.",
+      "used_in": "film.json: Szene 9",
+      "sources": [
+        {
+          "title": "Battle of the Bulge",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/battle--of-the-bulge",
+          "says": "Documents the German Ardennes counteroffensive begun on 16 December 1944 and its containment and defeat by Allied forces in January 1945."
+        },
+        {
+          "title": "Battle of the Bulge",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-the-Bulge",
+          "says": "Confirms that the Ardennes offensive (16 December 1944–January 1945) was Germany's last major offensive in the West and exhausted its remaining mobile reserves."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c92_vistula_oder_and_liberation_of_auschwitz_january_1945",
+      "claim": "In January 1945 the Red Army advanced across Poland to the Oder River and on 27 January 1945 liberated the Auschwitz camp complex, finding around 7,000 surviving prisoners left behind after SS death marches.",
+      "used_in": "film.json: Szene 9; story.json: facts",
+      "sources": [
+        {
+          "title": "Day of Liberation",
+          "publisher": "State Museum Auschwitz-Birkenau",
+          "kind": "museum",
+          "url": "https://www.auschwitz.org/en/history/liberation/",
+          "says": "Documents the January 1945 SS evacuation death marches of roughly 56,000 prisoners and the liberation of around 7,000 remaining prisoners at Auschwitz by Red Army troops on 27 January 1945."
+        },
+        {
+          "title": "Liberation of Nazi Camps",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/liberation-of-nazi-camps",
+          "says": "Independently confirms Soviet forces' liberation of Auschwitz on 27 January 1945 during the winter offensive toward the Oder."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c93_polish_and_british_enigma_codebreaking",
+      "claim": "Polish mathematicians led by Marian Rejewski broke the German military Enigma cipher in the 1930s and shared their methods and replicas with British and French intelligence in July 1939, laying a crucial foundation for British codebreaking at Bletchley Park.",
+      "used_in": "story.json: facts",
+      "sources": [
+        {
+          "title": "Early Days",
+          "publisher": "Bletchley Park Trust",
+          "kind": "museum",
+          "url": "https://www.bletchleypark.org.uk/our-story/early-days/",
+          "says": "Documents Polish cryptanalysts' prewar breaking of Enigma and the July 1939 Pyry meeting where Polish intelligence handed Enigma reconstructions and techniques to British and French counterparts."
+        },
+        {
+          "title": "What's the context? Polish cryptologists reveal they have cracked the Enigma code, 26 July 1939",
+          "publisher": "UK Government, History of Government Blog (GOV.UK)",
+          "kind": "archive",
+          "url": "https://history.blog.gov.uk/2019/07/26/whats-the-context-polish-cryptologists-reveal-they-have-cracked-the-enigma-code-26-july-1939/",
+          "says": "Details the work of Marian Rejewski, Jerzy Różycki, and Henryk Zygalski and their transfer of Enigma breakthroughs to British and French intelligence five weeks before the invasion of Poland."
+        },
+        {
+          "title": "Enigma",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Enigma-German-code-device",
+          "says": "Confirms Polish cryptanalysis of Enigma in the 1930s and its essential contribution to Alan Turing and the Allied Ultra intelligence effort at Bletchley Park."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c94_gerda_iii_danish_rescue_boat_1943",
+      "claim": "In October 1943 the Danish lighthouse tender Gerda III (built in 1926) secretly ferried Jewish refugees in small groups from Copenhagen across the Øresund to neutral Sweden during the rescue of Denmark's Jews.",
+      "used_in": "pictures.md: Szene 7",
+      "sources": [
+        {
+          "title": "Gerda III: Danish Lighthouse Tender",
+          "publisher": "Mystic Seaport Museum",
+          "kind": "museum",
+          "url": "https://mysticseaport.org/explore/historic-vessels/gerda-iii/",
+          "says": "Documents the 1926 Danish lighthouse tender Gerda III and its October 1943 voyages transporting around 300 Jewish refugees from occupied Copenhagen to Sweden."
+        },
+        {
+          "title": "Rescue in Denmark",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/rescue-in-Denmark",
+          "says": "Confirms the October 1943 boat evacuation of over 7,000 Jews from Denmark across the Øresund to neutral Sweden."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c95_siege_of_sevastopol_1941_1942",
+      "claim": "German and Romanian forces under Erich von Manstein captured the Soviet Black Sea fortress of Sevastopol at the beginning of July 1942 after an eight-month siege, completing Axis occupation of Crimea until 1944.",
+      "used_in": "film.json: Szene 5; pictures.md: Szene 5",
+      "sources": [
+        {
+          "title": "Erich von Manstein",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Erich-von-Manstein",
+          "says": "Confirms that forces of the German 11th Army under Manstein captured the Soviet fortress port of Sevastopol in July 1942 after a prolonged siege."
+        },
+        {
+          "title": "World War II Dates and Timeline",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates",
+          "says": "Documents the Axis conquest of Crimea and Sevastopol in summer 1942 prior to the drive toward Stalingrad and the Caucasus."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c96_soviet_deportations_1940_1941_and_pow_filtration",
+      "claim": "In 1940–1941 Soviet occupation authorities deported hundreds of thousands of inhabitants from eastern Poland, the annexed Baltic states (including the June 1941 mass deportations), and Bessarabia, and after 1945 subjected many repatriated Red Army POWs to NKVD filtration and forced labor camps.",
+      "used_in": "spec.json: regions[ostpolen].note, regions[baltikum].note; dossier.md: Verbrechen auf sowjetischer Seite, Bombenkrieg sowie Flucht und Vertreibung",
+      "sources": [
+        {
+          "title": "Estonia",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/estonia",
+          "says": "Documents the 1940 Soviet annexation of Estonia and the June 1941 Soviet mass deportations of thousands of civilians into the Soviet interior."
+        },
+        {
+          "title": "Nazi Persecution of Soviet Prisoners of War",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/nazi-persecution-of-soviet-prisoners-of-war",
+          "says": "Notes that surviving Soviet POWs repatriated to the USSR after liberation frequently faced suspicion of collaboration, interrogation, and sentences in Gulag labor camps."
+        },
+        {
+          "title": "German-Soviet Pact",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact",
+          "says": "Covers Soviet annexations and repression across eastern Poland, the Baltic republics, and Bessarabia in 1939–1941."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Also independently corroborated by DHM LeMO Kriegsgefangenschaft (https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/kriegsgefangenschaft.html)."
+    },
+    {
+      "id": "c97_european_and_german_anti_nazi_resistance",
+      "claim": "Across German-occupied Europe and inside the Reich, resistance took the form of large partisan movements (notably in Yugoslavia and the occupied USSR, including tens of thousands of Jewish partisans), underground armies and civilian rescue networks, and domestic German opposition groups.",
+      "used_in": "spec.json: regions[jugoslawien].note; dossier.md: Weitere NS-Massenverbrechen, Widerstand und Alltag; story.json: facts",
+      "sources": [
+        {
+          "title": "Yugoslavia",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/yugoslavia",
+          "says": "Documents the Axis partition of Yugoslavia and the large multi-ethnic Communist-led partisan resistance movement fighting Axis occupation."
+        },
+        {
+          "title": "Jewish Partisans",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/jewish-partisans",
+          "says": "Documents tens of thousands of escaped Jews fighting in partisan units and family camps in the forests of Belarus, Ukraine, Lithuania, and Poland, as well as resistance networks in Western and Southern Europe."
+        },
+        {
+          "title": "Widerstand im Zweiten Weltkrieg",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/widerstand-im-zweiten-weltkrieg.html",
+          "says": "Covers domestic German resistance during World War II across labor, church, youth/student (White Rose), and military-conservative (20 July 1944) circles alongside European resistance."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c98_commonwealth_and_colonial_forces",
+      "claim": "Allied campaigns in North Africa, the Middle East, Italy, and France relied heavily on troops from the British Commonwealth and Empire (including India, Australia, New Zealand, South Africa, and Canada) as well as North and West African soldiers forming a large part of Free French forces.",
+      "used_in": "spec.json: regions[suedfrankreich].note, regions[algerien].note; dossier.md: Die Seiten und ihre Ziele",
+      "sources": [
+        {
+          "title": "Operation Dragoon: Invasion of Southern France",
+          "publisher": "The National WWII Museum (New Orleans)",
+          "kind": "museum",
+          "url": "https://www.nationalww2museum.org/war/articles/operation-dragoon-invasion-southern-france",
+          "says": "Highlights the major role of French Army B—composed largely of North and West African colonial troops alongside Free French units—in liberating Toulon, Marseille, and southern France in August 1944."
+        },
+        {
+          "title": "Syrian Campaign",
+          "publisher": "Australian War Memorial (AWM)",
+          "kind": "museum",
+          "url": "https://www.awm.gov.au/articles/encyclopedia/syrian_campaign",
+          "says": "Details joint British, Australian, Indian, and Free French operations in the Middle East in 1941."
+        },
+        {
+          "title": "The struggle for North Africa, 1940–43",
+          "publisher": "National Army Museum (UK)",
+          "kind": "museum",
+          "url": "https://www.nam.ac.uk/explore/struggle-north-africa",
+          "says": "Documents the multinational Eighth Army including British, Indian, Australian, New Zealand, and South African divisions in North Africa."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c99_non_jewish_nazi_camp_victims_homosexuals_jehovahs_witnesses",
+      "claim": "Alongside political opponents, the Nazi regime systematically persecuted and imprisoned homosexual men and Jehovah's Witnesses in concentration camps, where thousands perished.",
+      "used_in": "spec.json: regions[sueddeutschland].note; dossier.md: Weitere NS-Massenverbrechen, Widerstand und Alltag",
+      "sources": [
+        {
+          "title": "Gay Men under the Nazi Regime",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/gay-men-under-the-nazi-regime",
+          "says": "Documents roughly 100,000 arrests, ~50,000 convictions under Paragraph 175, and thousands of homosexual men sent to concentration camps with high mortality."
+        },
+        {
+          "title": "Nazi Persecution of Jehovah's Witnesses",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/nazi-persecution-of-jehovahs-witnesses",
+          "says": "Documents the banning of Jehovah's Witnesses for refusing allegiance and military service to the Nazi regime and the imprisonment of over 10,000 in prisons and concentration camps."
+        },
+        {
+          "title": "Homosexuellenverfolgung",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/ns-regime/ausgrenzung-und-verfolgung/homosexuellenverfolgung.html",
+          "says": "Independently confirms the tightening of Paragraph 175 in 1935, tens of thousands of convictions, and lethal deportation of homosexual men to concentration camps."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c100_greek_occupation_famine_1941_1942",
+      "claim": "Under triple German, Italian, and Bulgarian occupation from 1941, requisitioning, economic plunder, and blockade conditions plunged Greece into a severe famine in 1941–1942 that killed tens of thousands to hundreds of thousands of civilians.",
+      "used_in": "spec.json: regions[griechenland].note; dossier.md: Weitere NS-Massenverbrechen, Widerstand und Alltag",
+      "sources": [
+        {
+          "title": "Greece: World War II and aftermath",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Greece",
+          "says": "Documents the triple Axis occupation of Greece from spring 1941, economic devastation, and the severe famine of winter 1941–1942 causing massive civilian mortality."
+        },
+        {
+          "title": "Der Balkanfeldzug",
+          "publisher": "Deutsches Historisches Museum (DHM), LeMO",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/balkanfeldzug-1941.html",
+          "says": "Covers the 1941 German conquest and ruthless occupation regime in Greece involving economic plunder, reprisals, and mass civilian suffering."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c101_stalin_party_designation_wkpb_1925_1952",
+      "claim": "During World War II Joseph Stalin headed the Soviet Union as General Secretary of the All-Union Communist Party (Bolsheviks), WKP(B)—renamed CPSU (KPdSU) only in October 1952—and from May 1941 also as Chairman of the Council of People's Commissars.",
+      "used_in": "spec.json: sides[su].leader; story.json: briefing.sides[su].leader",
+      "sources": [
+        {
+          "title": "Joseph Stalin",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Joseph-Stalin",
+          "says": "Documents Stalin's rule as General Secretary of the Communist Party (All-Union Communist Party [Bolsheviks] until the 19th Party Congress in October 1952) and his assumption of the premiership in May 1941."
+        },
+        {
+          "title": "Nichtangriffsvertrag zwischen Deutschland und der Sowjetunion",
+          "publisher": "1000 Schlüsseldokumente zur deutschen Geschichte (Bayerische Staatsbibliothek)",
+          "kind": "primary",
+          "url": "https://www.1000dokumente.de/index.html?c=dokument_de&dokument=0025_pak&object=introduction",
+          "says": "Contextualizes Stalin's leadership of the Soviet party-state (WKP(B)) and Soviet foreign policy in 1939–1941."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected anachronistic 'KPdSU' label in spec.json and story.json for the 1939–1945 period."
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+/* theme.css: the one skin of Kaiserfall. The game's HUD and every page of the site load this file; nothing in it needs the
+   game. A change here changes game and site together.
+
+   ONE LOOK (owner, D-8): dark slate panels, a thin bronze edge, classical capitals for headings (Marcellus), a plain
+   sans for everything else (Barlow), gold only as an accent. All of it is the tokens in :root (=== tokens ===); the
+   components below only use tokens. Contrast is measured, not guessed: tools/check_contrast.py reads the surfaces and
+   text colours and fails below 7:1 (text) / 4.5:1 (large headings, states). No shadow or outline on text anywhere.
+
+   RULES FOR A PAGE (site agent: please follow these instead of local styling)
+   - Frame: <body class="bw-page">, first child <header class="bw-bar"> with <a class="bw-brand">Kaiserfall</a> at the
+     left; the page's content in <main class="bw-main">.
+   - Surfaces: .bw-panel for every box; .bw-well for an inset that holds running text, lists or logs; .bw-paper for
+     something to read at length. Do not set background colours, borders, radii or shadows on boxes yourself.
+   - A tile: <div class="bw-tile"> with <h3 class="bw-tile-title"> (with its icon), the number in <b class="bw-num">,
+     <span class="bw-detail">, optionally <div class="bw-meter ok|warn|bad" style="--v: 62%">; in a grid: .bw-tiles.
+   - A list of things with a state: .bw-rows of .bw-row with four children: icon, <b>name</b>, <span>detail</span>,
+     <span class="bw-state ok|warn|bad"><i class="bw-dot ok"></i> läuft</span>.
+   - Buttons: .bw-btn (also on <a>); the one main action gets .primary; a chosen toggle .on; a key hint inside is
+     <kbd class="bw-key">. Tabs: .bw-tabs > .bw-tab[.on]. Tables: .bw-table. Inputs: .bw-input. Switch: .bw-switch.
+   - Badges: .bw-badge [ok|warn|bad]. Player colours only as <i class="bw-swatch"> or a left edge (style="--c:…").
+   - Headings h1–h3 use the display face; everything else the text face. Do not load other fonts.
+   - Icons: <svg class="bw-ico"><use href="/assets/icons.svg#NAME"></use></svg>. Notices: .bw-toast in .bw-toasts.
+     Dialogs: .bw-overlay > .bw-dialog. Tooltips: .bw-tip. Status colours only for states.
+
+   === faces ===  === tokens ===  === frame ===  === surfaces ===  === text ===  === buttons ===  === forms ===  === data ===  === overlays === */
+
+/* === faces ===
+   Our own copies (assets/fonts/, WOFF2, Latin with the German letters; licences beside them, sources in
+   assets/README.md). Nothing is fetched from another server; */
+@font-face { font-family: "Marcellus"; font-weight: 400 700; font-display: swap; src: url(./assets/fonts/Marcellus-400.woff2) format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 400; font-display: swap; src: url(./assets/fonts/Barlow-400.woff2) format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 600 700; font-display: swap; src: url(./assets/fonts/Barlow-600.woff2) format("woff2"); }
+/* the fallbacks while a face loads: local fonts sized to about the same width, so the layout does not jump */
+@font-face { font-family: "BW Text Fallback"; src: local("Arial"), local("Liberation Sans"), local("DejaVu Sans"); size-adjust: 94%; ascent-override: 102%; descent-override: 30%; }
+@font-face { font-family: "BW Display Fallback"; src: local("Georgia"), local("Times New Roman"), local("DejaVu Serif"); size-adjust: 112%; }
+
+/* === tokens === */
+:root {
+  --display: "Marcellus", "BW Display Fallback", Georgia, serif; --sans: "Barlow", "BW Text Fallback", Arial, sans-serif; --serif: var(--sans);
+  --bw-track: .085em; --bw-caps: uppercase; --text: #f4f4ef; --dim: #bbcbd6; --gold: #edc786; --ink: #0a0d12; --bw-accent: #f3cc87;
+  --bw-text: var(--text); --bw-gold: var(--gold); --bw-quiet: var(--dim);
+  --bw-num-color: #ffffff; --bw-on-page: #f7f4eb; --bw-on-page-quiet: #c1d0da; --bw-on-page-head: #f3d9a8; --bw-sea: #0b141e; --bw-sea-top: #172e41;
+  --bw-stone: #101d2b; --bw-stone-text: #162535; --bw-stone-dark: #0d1925; --bw-well: #0e1a26; --bw-pop: #101c27; --bw-pop-edge: #b38a53;
+  --bw-paper: #1b2c3b; --bw-ink: #f2f4f8; --bw-ink-head: #edc786; --bw-ink-bad: #ff9a8c; --bw-lip: #435260; --bw-lip-in: #314555; --bw-edge: #374959;
+  --bw-border: 1px; --bw-bar-border: 1px; --bw-radius: 6px; --bw-radius-panel: 11px; --bw-shadow: 0 8px 26px #02091240, inset 0 1px #ffffff08;
+  --bw-btn-face: #243748; --bw-btn-edge: #465e71; --bw-btn-text: #f2f4f8; --bw-btn-shadow: inset 0 1px #ffffff10; --bw-btn-gold: #efbf70; --bw-btn-gold-text: #201606;
+  --bw-btn-gold-edge: #ffda95; --bw-btn-on: #ffda95; --bw-btn-on-edge: #d3a76a; --bw-btn-on-glow: inset 0 0 14px #f4c47716; --bw-key-bg: #11161d;
+  --bw-key-ink: #bcc6d3; --bw-key-edge: #6f5630; --bw-ok: #7ee078; --bw-warn: #f7bd4a; --bw-bad: #ff9a8c; --bw-off: #8d8778;
+  --bw-status-ok: var(--bw-ok); --bw-status-warn: var(--bw-warn); --bw-status-bad: var(--bw-bad); --bw-line: rgba(255, 255, 255, .08);
+  --bw-head-rule: rgba(184, 138, 74, .6); --bw-p1: #e04848; --bw-p2: #3d8bf0; --bw-p3: #3fbf6f; --bw-p4: #e6b322; --bw-p5: #b266e0; --bw-p6: #e07a2e;
+  --bw-gap: 10px; --bw-ink-quiet: #bcc6d3; --bw-ink-rule: #6f5630; --bw-ink-wash: rgba(255, 255, 255, .05); --bw-input-bg: #0d1117;
+  --bw-input-ink: #f2f4f8; --bw-input-hint: #a9b4c2; --bw-held: #d8f3ff; --bw-held-edge: #7cc8ee; --bw-emblem: url(./assets/logo/emblem-gold.svg);
+}
+
+/* Japanese: the Latin faces first, then the system's own (nothing is loaded); no wide spacing, lines break between phrases */
+:root:lang(ja) { --display: "Marcellus", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Noto Serif CJK JP", serif; --sans: "Barlow", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+  --bw-track: .03em; line-break: strict; word-break: auto-phrase; }
+
+/* === frame === */
+.bw-page { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% 0%, var(--bw-sea-top), var(--bw-sea) 70%); color: var(--bw-on-page); font: 15px/1.55 var(--sans); font-variant-numeric: tabular-nums;
+           cursor: url(./assets/cursor.png?v=12) 2 2, auto; }
+.bw-bar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: var(--bw-gap); min-height: 40px; box-sizing: border-box; padding: 0 10px;
+          background: var(--bw-stone); border: var(--bw-bar-border) solid; border-color: var(--bw-lip); border-width: 0 0 var(--bw-bar-border); box-shadow: var(--bw-shadow); color: var(--text); }
+.bw-brand { font: 700 20px/1 var(--display); letter-spacing: var(--bw-track); text-transform: var(--bw-caps); color: var(--gold); text-decoration: none; }
+.bw-brand::before { content: ""; display: inline-block; width: 24px; height: 24px; margin-right: 7px; vertical-align: -5px; background: var(--bw-emblem) center / contain no-repeat; }
+.bw-bar .bw-spacer { margin-left: auto; }
+.bw-main { max-width: 1180px; margin: 0 auto; padding: 16px; box-sizing: border-box; }
+
+/* === surfaces === */
+.stone { background: var(--bw-stone); color: var(--text); }
+.bw-panel { background: var(--bw-stone-text); color: var(--text); border: var(--bw-border) solid; border-color: var(--bw-lip);
+            border-radius: var(--bw-radius-panel); box-shadow: var(--bw-shadow); padding: 12px 16px; box-sizing: border-box; }
+.bw-panel.dark { background: var(--bw-stone-dark); }
+.well, .bw-well { background: var(--bw-well); border: var(--bw-border) solid; border-color: var(--bw-lip-in); border-radius: var(--bw-radius); }
+.bw-well { padding: 8px 12px; color: var(--text); }
+.bw-paper { background: var(--bw-paper); color: var(--bw-ink); border: var(--bw-border) solid; border-color: var(--bw-lip); border-radius: var(--bw-radius-panel); padding: 14px 18px; box-shadow: var(--bw-shadow); }
+.bw-paper h1, .bw-paper h2, .bw-paper h3 { color: var(--bw-ink-head); }
+.bw-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: var(--bw-gap); }
+.bw-tile { position: relative; background: var(--bw-stone-text); color: var(--text); padding: 12px 14px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px;
+           border: 1px solid var(--bw-edge); border-left: 4px solid var(--c, var(--bw-edge)); border-radius: var(--bw-radius-panel); box-shadow: var(--bw-shadow); }
+a.bw-tile { text-decoration: none; }
+a.bw-tile:hover { filter: brightness(1.12); }
+.bw-tile-title { margin: 0; display: flex; align-items: center; gap: 6px; font: 700 12px/1.2 var(--display); letter-spacing: var(--bw-track); text-transform: var(--bw-caps); color: var(--gold); }
+.bw-num { display: block; font: 700 27px/1.1 var(--display); color: var(--bw-num-color); font-variant-numeric: tabular-nums; }
+.bw-detail { font-size: 12.5px; color: var(--dim); }
+.bw-meter { height: 6px; background: var(--bw-line); border: 1px solid var(--bw-edge); margin-top: 2px; border-radius: var(--bw-radius); overflow: hidden; }
+.bw-meter::before { content: ""; display: block; height: 100%; width: var(--v, 0%); background: var(--gold); }
+.bw-meter.ok::before { background: var(--bw-status-ok); } .bw-meter.warn::before { background: var(--bw-status-warn); } .bw-meter.bad::before { background: var(--bw-status-bad); }
+.bw-tile .bw-dot { position: absolute; right: 10px; top: 10px; }
+.bw-rows { display: grid; }
+.bw-row { display: grid; grid-template-columns: 22px minmax(120px, 1.2fr) minmax(0, 2fr) auto; gap: 0 12px; align-items: center; padding: 7px 4px; border-bottom: 1px solid var(--bw-line); }
+.bw-row:last-child { border-bottom: 0; }
+.bw-row > b { font-weight: 700; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bw-row > span { color: var(--dim); font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bw-state { display: inline-flex; align-items: center; gap: 6px; justify-content: flex-end; min-width: 86px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+.bw-state.ok { color: var(--bw-status-ok); } .bw-state.warn { color: var(--bw-status-warn); } .bw-state.bad { color: var(--bw-status-bad); }
+
+/* === text === */
+.bw-page h1, .bw-page h2, .bw-page h3, .bw-h { font-family: var(--display); font-weight: 700; letter-spacing: var(--bw-track); text-transform: var(--bw-caps); color: var(--bw-on-page-head); margin: 0 0 8px; }
+.bw-panel h1, .bw-panel h2, .bw-panel h3, .bw-tile h3 { color: var(--gold); }
+.bw-panel > h2 { padding-bottom: 5px; border-bottom: 1px solid var(--bw-head-rule); }
+.bw-page h1 { font-size: 24px; } .bw-page h2 { font-size: 17px; } .bw-page h3 { font-size: 14px; }
+.bw-quiet { color: var(--bw-on-page-quiet); font-size: 12.5px; }
+.bw-panel .bw-quiet, .bw-tile .bw-quiet, .bw-well .bw-quiet { color: var(--dim); }
+.bw-page a { color: var(--bw-on-page-head); } .bw-panel a:not(.bw-btn) { color: var(--bw-accent); }
+.bw-swatch { display: inline-block; width: 11px; height: 11px; border: 1px solid #000; vertical-align: -1px; }
+.bw-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(0, 0, 0, .7); background: var(--bw-off); }
+.bw-dot.ok { background: var(--bw-ok); } .bw-dot.warn { background: var(--bw-warn); } .bw-dot.bad { background: var(--bw-bad); }
+.bw-ico { width: 18px; height: 18px; vertical-align: -4px; }
+.bw-badge { display: inline-block; min-width: 16px; padding: 1px 6px; font: 700 11px/1.4 var(--sans); text-align: center; color: #1e1408; background: #e8dcb8; border: 1px solid #5a4a22; border-radius: 3px; }
+.bw-badge.ok { background: #7ee078; } .bw-badge.warn { background: #f7bd4a; } .bw-badge.bad { background: #a3231a; color: #fff; }
+
+/* === buttons === */
+.bw-btn { display: inline-block; box-sizing: border-box; font: 600 14px/1 var(--sans); letter-spacing: .01em; color: var(--bw-btn-text); text-decoration: none; cursor: pointer; padding: 7px 14px;
+          border-radius: var(--bw-radius); white-space: nowrap; background: var(--bw-btn-face); border: var(--bw-border) solid; border-color: var(--bw-btn-edge); box-shadow: var(--bw-btn-shadow); }
+.bw-btn:hover { filter: brightness(1.15); }
+.bw-btn:active, .bw-btn.pressed { filter: brightness(.82); }
+.bw-btn.primary { background: linear-gradient(175deg, #ffdb9a, var(--bw-btn-gold) 72%, #dfa961); color: var(--bw-btn-gold-text); border-color: var(--bw-btn-gold-edge); box-shadow: inset 0 1px #fff3cc99, 0 3px 12px #070d1670; }
+.bw-btn.on { color: var(--bw-btn-on); border-color: var(--bw-btn-on-edge); box-shadow: var(--bw-btn-on-glow); }
+.bw-btn:disabled, .bw-btn.disabled { opacity: .5; cursor: default; filter: none; }
+.bw-btn:focus-visible, .bw-tab:focus-visible, .bw-input:focus-visible { outline: 2px solid var(--bw-accent); outline-offset: 2px; }
+kbd.cap, .bw-key { display: inline-block; margin-left: 5px; padding: 1px 4px 2px; min-width: 9px; text-align: center; font: 700 10px/1.1 var(--sans); color: var(--bw-key-ink); background: var(--bw-key-bg);
+          border: 1px solid var(--bw-key-edge); border-bottom-width: 2px; border-radius: 3px; vertical-align: 1px; }
+.bw-tabs { display: flex; gap: 4px; border-bottom: 2px solid var(--bw-edge); }
+.bw-tab { font: 600 14px/1 var(--sans); color: var(--bw-btn-text); cursor: pointer; padding: 7px 13px 6px; background: var(--bw-btn-face); border: var(--bw-border) solid; border-color: var(--bw-btn-edge); border-bottom: 0;
+          border-radius: var(--bw-radius) var(--bw-radius) 0 0; opacity: .8; }
+.bw-tab.on { color: var(--bw-btn-on); opacity: 1; border-color: var(--bw-btn-on-edge); }
+
+/* === forms === */
+.bw-input { box-sizing: border-box; font: 14px var(--sans); color: var(--bw-input-ink); background: var(--bw-input-bg); border: var(--bw-border) solid; border-color: var(--bw-lip-in); border-radius: var(--bw-radius); padding: 5px 8px; }
+.bw-input::placeholder { color: var(--bw-input-hint); }
+.bw-switch { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+.bw-switch input { position: absolute; opacity: 0; width: 0; height: 0; }
+.bw-switch span { position: relative; width: 34px; height: 16px; background: rgba(0, 0, 0, .6); border: 1px solid var(--bw-edge); border-radius: 9px; }
+.bw-switch span::after { content: ""; position: absolute; left: 1px; top: 1px; width: 14px; height: 14px; background: #cfc5a8; border-radius: 50%; transition: left .1s; }
+.bw-switch input:checked + span { background: rgba(240, 190, 60, .45); }
+.bw-switch input:checked + span::after { left: 19px; background: #ffd978; }
+.bw-switch input:focus-visible + span { outline: 2px solid var(--bw-accent); outline-offset: 2px; }
+
+/* === data === */
+.bw-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.bw-table th { text-align: left; padding: 7px 10px 5px; font: 700 11px var(--display); letter-spacing: var(--bw-track); text-transform: var(--bw-caps); color: var(--gold); border-bottom: 1px solid var(--bw-head-rule); }
+.bw-table td { padding: 7px 10px; border-bottom: 1px solid var(--bw-line); font-variant-numeric: tabular-nums; }
+.bw-table tr:hover td { background: var(--bw-line); }
+.bw-table td.num, .bw-table th.num { text-align: right; }
+
+/* === overlays === */
+.bw-toasts { position: fixed; right: 10px; top: 50px; z-index: 30; display: flex; flex-direction: column; gap: 6px; align-items: flex-end; width: min(320px, calc(100vw - 20px)); pointer-events: none; }
+.toast, .bw-toast { pointer-events: auto; display: flex; align-items: center; gap: 8px; max-width: 100%; box-sizing: border-box; padding: 6px 10px 6px 8px; background: var(--bw-pop); color: var(--text);
+          border: 1px solid var(--bw-pop-edge); border-left: 5px solid var(--c, var(--gold)); border-radius: var(--bw-radius); font: 600 13px/1.3 var(--sans); box-shadow: 0 3px 10px rgba(0, 0, 0, .5); }
+.bw-overlay { position: fixed; inset: 0; z-index: 40; display: grid; place-items: center; background: rgba(4, 6, 10, .72); }
+.bw-dialog { width: min(560px, calc(100vw - 20px)); max-height: calc(100vh - 20px); overflow: auto; }
+.bw-tip { display: inline-block; padding: 7px 11px 8px; color: var(--text); border: 1px solid var(--bw-pop-edge); border-radius: var(--bw-radius); background: var(--bw-pop); box-shadow: 0 4px 14px rgba(0, 0, 0, .5); font-size: 13px; }
+.bw-page, .bw-panel, .bw-well, .bw-paper { scrollbar-color: #8a7a52 rgba(0, 0, 0, .4); scrollbar-width: thin; }
+@media (max-width: 720px) { .bw-main { padding: 8px; } .bw-brand { font-size: 16px; } .bw-tiles { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); } .bw-key { display: none; } }
+
+/* === the frame === as the paintings on the title page have it: a fine line of metal, a dark mat, a thread of gold; the metal is the
+   scenario's (themes.css) */
+:root { --bw-frame: none; --bw-slate: linear-gradient(#101b27,#080e15); }
+.bw-framed, .stone:is(#over > div), #break > div, #tutor, #tutor-end > div, #away, .sheet, .account-box, dialog.acct-dialog, .party > :is(.game,.who,.chat), .fr-panel, #game-menu { border: 1px solid color-mix(in srgb,var(--m-mid) 70%,transparent) !important; border-radius: 3px; box-shadow: inset 0 0 0 5px #03070d59,inset 0 0 0 6px color-mix(in srgb,var(--m-hi) 30%,transparent),0 20px 50px #000a !important; }
+
+:root { --m-edge: #140c05; --m-hi: #e9c583; --m-mid: #c99d58; --m-lo: #8d6431; --m-dark: #5b3c18; --m-plate: #a87a3e; --s-hi: #2a4054; --s-mid: #16273a; --s-low: #0b141e; --sign: #e9c25a; }

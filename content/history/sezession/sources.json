@@ -1,0 +1,1419 @@
+{
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "According to the 1860 United States Census, the total population of the United States was 31,443,321, including 3,953,760 enslaved people.",
+      "used_in": "dossier.md Vorgeschichte und Ursache: Die Sklaverei; film.json scene 1; quellen.md scene 1",
+      "sources": [
+        {
+          "title": "1860 Decennial Census Publications (Population of the United States in 1860)",
+          "publisher": "U.S. Census Bureau",
+          "kind": "primary",
+          "url": "https://www2.census.gov/library/publications/decennial/1860/",
+          "says": "Official report repository of the Eighth Census (1860) recording 31,443,321 inhabitants in the United States, of whom 3,953,760 were enslaved."
+        },
+        {
+          "title": "The Civil War: Facts",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/civilwar/facts.htm",
+          "says": "Summarizes eve-of-war U.S. population and reports nearly four million enslaved persons in 1860."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Replaced obsolete subpage 1864/dec/1860a.html and generic index with verified U.S. Census Bureau 1860 decennial publications directory."
+    },
+    {
+      "id": "c02",
+      "claim": "In 1860 the eleven states that formed the Confederacy had roughly 9 million inhabitants (about 5.5 million free and 3.5 million enslaved), the four non-seceding border slave states had about 3 million inhabitants including roughly 430,000 enslaved people (nearly half a million including D.C. and western Virginia), and the loyal free states and territories had roughly 18.5 to 22 million inhabitants.",
+      "used_in": "spec.json design_notes; dossier.md Vorgeschichte und Ursache: Die Sklaverei, Die Seiten",
+      "sources": [
+        {
+          "title": "The Civil War: Facts",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/civilwar/facts.htm",
+          "says": "Gives roughly 9 million people in the 11 Confederate states (5.5 million free, 3.5 million enslaved), about 3 million in the border states, and roughly 18.5 to 22 million in the free states and territories."
+        },
+        {
+          "title": "1860 Decennial Census Volumes (Eighth Census of the United States)",
+          "publisher": "IPUMS USA, University of Minnesota / U.S. Census Bureau",
+          "kind": "scholarly",
+          "url": "https://usa.ipums.org/usa/volhrs/find_volumes.1860.shtml",
+          "says": "Provides the state-by-state 1860 Census population tables showing 429,401 enslaved persons in DE, MD, KY, and MO (432,586 with D.C.) and more than a two-to-one Union population advantage."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified exact 1860 Census enslaved count in DE/MD/KY/MO (429,401; nearly 500,000 when D.C. and western Virginia counties are included) and added verified IPUMS scholarly edition URL."
+    },
+    {
+      "id": "c03",
+      "claim": "South Carolina seceded first on December 20, 1860, followed between January 9 and February 1, 1861 by Mississippi, Florida, Alabama, Georgia, Louisiana, and Texas.",
+      "used_in": "spec.json design_notes, regions.south_carolina, regions.florida; dossier.md Vorgeschichte und Ursache: Die Sklaverei; film.json scene 1",
+      "sources": [
+        {
+          "title": "Confederate States of America: Documents",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/19th_century/csa.asp",
+          "says": "Preserves the secession ordinances and declarations of the seven Deep South states from December 20, 1860 to February 1861."
+        },
+        {
+          "title": "The Civil War: Facts",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/civilwar/facts.htm",
+          "says": "Lists the exact secession dates of South Carolina (Dec 20, 1860), Mississippi (Jan 9, 1861), Florida (Jan 10), Alabama (Jan 11), Georgia (Jan 19), Louisiana (Jan 26), and Texas (Feb 1)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Removed unindexed scencyclopedia.org link; claim is confirmed by two independent primary and archival sources."
+    },
+    {
+      "id": "c04",
+      "claim": "The official declarations of causes adopted by South Carolina, Mississippi, Georgia, and Texas in 1860–1861 explicitly named the defense of African slavery as the central reason for secession.",
+      "used_in": "spec.json regions.south_carolina, regions.mississippi; dossier.md Vorgeschichte und Ursache: Die Sklaverei, Was unter Historikern umstritten ist; film.json scene 1; story.json facts",
+      "sources": [
+        {
+          "title": "Declarations of Causes of Seceding States (South Carolina, Mississippi, Georgia, Texas)",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/19th_century/csa_missec.asp",
+          "says": "Mississippi opens 'Our position is thoroughly identified with the institution of slavery—the greatest material interest of the world'; companion Avalon editions (csa_scarsec.asp, csa_geosec.asp, csa_texsec.asp) place fugitive-slave enforcement and chattel slavery at the center of secession."
+        },
+        {
+          "title": "The Declaration of Causes of Seceding States",
+          "publisher": "American Battlefield Trust",
+          "kind": "museum",
+          "url": "https://www.battlefields.org/learn/primary-sources/declaration-causes-seceding-states",
+          "says": "Publishes and contextualizes the full state declarations of causes, demonstrating that each explicitly cited the preservation of slavery as the reason for secession."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected Georgia's document title in dossier.md [3] to 'A Declaration of the Causes which Impel the State of Georgia to Secede from the Federal Union' and supplied verified American Battlefield Trust URL."
+    },
+    {
+      "id": "c05",
+      "claim": "Six seceded Deep South states formed the Confederate States of America in Montgomery, Alabama on February 4–8, 1861, inaugurated Jefferson Davis on February 18, 1861, admitted Texas delegates on March 2 after Texas's February 23 referendum, and moved the capital to Richmond, Virginia in May 1861.",
+      "used_in": "spec.json regions.alabama, regions.virginia; dossier.md Vorgeschichte, Die Seiten; film.json scene 1",
+      "sources": [
+        {
+          "title": "Civil War in Alabama",
+          "publisher": "Encyclopedia of Alabama, Auburn University",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediaofalabama.org/article/civil-war-in-alabama/",
+          "says": "Records the February 1861 founding convention of six states in Montgomery, Davis's inauguration on February 18, and the transfer of the Confederate capital to Richmond in May 1861."
+        },
+        {
+          "title": "Secession Convention",
+          "publisher": "Texas State Historical Association, Handbook of Texas",
+          "kind": "encyclopedia",
+          "url": "https://www.tshaonline.org/handbook/entries/secession-convention",
+          "says": "Documents Texas's February 1 secession ordinance, February 23 popular ratification, and March 2, 1861 admission into the Provisional Confederate Congress in Montgomery."
+        },
+        {
+          "title": "American Civil War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/American-Civil-War",
+          "says": "Confirms delegates of six seceded states met in Montgomery on February 4, 1861 (followed by Texas), inaugurated Jefferson Davis on February 18, and relocated the capital to Richmond in May 1861."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected film.json scene 1, dossier.md, and spec.json regions.alabama to distinguish the six states founding the Confederacy in Montgomery in February 1861 from Texas's admission in early March 1861."
+    },
+    {
+      "id": "c06",
+      "claim": "In his 'Cornerstone Speech' at Savannah on March 21, 1861, Confederate Vice President Alexander H. Stephens stated that African slavery and racial subordination were the 'corner-stone' of the Confederacy and the immediate cause of secession.",
+      "used_in": "spec.json regions.georgia_kueste; dossier.md Vorgeschichte und Ursache: Die Sklaverei; film.json scene 1",
+      "sources": [
+        {
+          "title": "Alexander H. Stephens, Cornerstone Speech (March 21, 1861)",
+          "publisher": "Teaching American History, Ashbrook Center at Ashland University",
+          "kind": "primary",
+          "url": "https://teachingamericanhistory.org/library/document/cornerstone-speech/",
+          "says": "Primary speech text delivered in Savannah declaring African slavery 'the immediate cause of the late rupture' and racial subordination the 'corner-stone' of the new government."
+        },
+        {
+          "title": "Alexander Stephens",
+          "publisher": "American Battlefield Trust",
+          "kind": "museum",
+          "url": "https://www.battlefields.org/learn/biographies/alexander-stephens",
+          "says": "Contextualizes Stephens's March 21, 1861 Savannah speech explicitly grounding Confederate statehood in white supremacy and African slavery."
+        }
+      ],
+      "status": "corrected",
+      "note": "Updated Battlefields URL from unverified primary-sources/cornerstone-speech to verified biographies/alexander-stephens."
+    },
+    {
+      "id": "c07",
+      "claim": "Kansas entered the Union as the 34th and free state on January 29, 1861.",
+      "used_in": "spec.json regions.kansas",
+      "sources": [
+        {
+          "title": "Kansas Statehood (January 29, 1861)",
+          "publisher": "U.S. National Archives and Records Administration",
+          "kind": "archive",
+          "url": "https://www.archives.gov/legislative/features/kansas",
+          "says": "Documents Congressional admission of Kansas as the 34th U.S. state under the anti-slavery Wyandotte Constitution on January 29, 1861."
+        },
+        {
+          "title": "Wyandotte Constitution",
+          "publisher": "Kansas Historical Society",
+          "kind": "archive",
+          "url": "https://www.kansashistory.gov/kansapedia/wyandotte-constitution/13884",
+          "says": "Confirms Kansas entered the Union as the 34th and free state on January 29, 1861 under the anti-slavery Wyandotte Constitution."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c07b",
+      "claim": "Congress organized the Colorado Territory on February 28, 1861.",
+      "used_in": "spec.json regions.colorado",
+      "sources": [
+        {
+          "title": "Colorado Territory",
+          "publisher": "Colorado Encyclopedia",
+          "kind": "encyclopedia",
+          "url": "https://coloradoencyclopedia.org/article/colorado-territory",
+          "says": "Confirms Congress passed and President Buchanan signed the Colorado Organic Act establishing Colorado Territory on February 28, 1861."
+        },
+        {
+          "title": "2nd Regiment, Colorado Infantry Battle Unit Details",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/civilwar/search-battle-units-detail.htm?battleUnitCode=UCO0002RI01",
+          "says": "Confirms the organization of Colorado Territory in early 1861 and recruitment of Colorado volunteer regiments."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c08",
+      "claim": "Confederate batteries under P. G. T. Beauregard bombarded Fort Sumter in Charleston Harbor on April 12–13, 1861, forcing the federal garrison to surrender and evacuate on April 13–14, 1861.",
+      "used_in": "spec.json war.start_situation, regions.south_carolina, features.Fort Sumter; dossier.md Vorgeschichte, Phase 1; film.json scene 2; story.json briefing",
+      "sources": [
+        {
+          "title": "Fort Sumter",
+          "publisher": "American Battlefield Trust",
+          "kind": "museum",
+          "url": "https://www.battlefields.org/learn/civil-war/battles/fort-sumter",
+          "says": "Documents Beauregard's April 12–13, 1861 bombardment of Fort Sumter in Charleston Harbor and Major Robert Anderson's surrender and April 14 evacuation."
+        },
+        {
+          "title": "Fort Sumter and Fort Moultrie National Historical Park – History & Culture",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/fosu/learn/historyculture/index.htm",
+          "says": "Confirms the Civil War began at Fort Sumter on April 12, 1861 with federal capitulation on April 13 and evacuation on April 14."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c09",
+      "claim": "President Abraham Lincoln called for 75,000 state militia for ninety days on April 15, 1861 and proclaimed a naval blockade of seceded Southern ports on April 19, 1861.",
+      "used_in": "spec.json design_notes; dossier.md Vorgeschichte, Phase 1; film.json scene 2",
+      "sources": [
+        {
+          "title": "Proclamation 80—Calling Forth the Militia and Convening an Extra Session of Congress (April 15, 1861)",
+          "publisher": "The American Presidency Project, University of California, Santa Barbara",
+          "kind": "primary",
+          "url": "https://www.presidency.ucsb.edu/node/202882",
+          "says": "Primary text of Lincoln's April 15, 1861 proclamation calling forth 75,000 militia for ninety days."
+        },
+        {
+          "title": "Preventing Diplomatic Recognition of the Confederacy, 1861–1865",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "archive",
+          "url": "https://history.state.gov/milestones/1861-1865/confederate-recognition",
+          "says": "Documents Lincoln's April 19, 1861 blockade proclamation against ports of the seceded states."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c10",
+      "claim": "Virginia's convention rejected secession 90 to 45 on April 4, 1861, voted 88 to 55 for secession on April 17 after Lincoln's call, seized Harpers Ferry (April 18) and the Norfolk navy yard, and signed a military alliance with the Confederacy on April 24, 1861.",
+      "used_in": "spec.json design_notes, sides.oberer_sueden, regions.virginia, regions.shenandoah; dossier.md Vorgeschichte, Die Seiten, Hinweise zur Karte; film.json scene 2",
+      "sources": [
+        {
+          "title": "Virginia Convention of 1861",
+          "publisher": "Encyclopedia Virginia, Virginia Humanities",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediavirginia.org/entries/virginia-convention-of-1861/",
+          "says": "Details the 90–45 vote against secession on April 4, the 88–55 vote for secession on April 17, the seizure of Harpers Ferry on April 18 and facilities at Norfolk, and the April 24 military alliance placing Virginia forces under Confederate control prior to the May 23 referendum."
+        },
+        {
+          "title": "The Burning of the U.S. Armory – Harpers Ferry National Historical Park",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/hafe/learn/historyculture/burning-of-the-us-armory.htm",
+          "says": "Independently documents Virginia's April 17, 1861 secession vote and Virginia forces' immediate march to seize the federal armory at Harpers Ferry on April 18, 1861."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c11",
+      "claim": "North Carolina Governor John W. Ellis refused Lincoln's April 15, 1861 troop request and ordered state troops to seize Fort Macon and the Fayetteville Arsenal in April 1861 before North Carolina formally seceded on May 20, 1861.",
+      "used_in": "spec.json sides.oberer_sueden, regions.north_carolina; dossier.md Vorgeschichte, Die Seiten",
+      "sources": [
+        {
+          "title": "Secession",
+          "publisher": "NCpedia, State Library of North Carolina",
+          "kind": "encyclopedia",
+          "url": "https://www.ncpedia.org/secession",
+          "says": "Documents Ellis's April 15 refusal to supply troops, state seizure of coastal forts and Fayetteville Arsenal in April 1861, and the May 20, 1861 secession ordinance."
+        },
+        {
+          "title": "Fort Macon",
+          "publisher": "North Carolina Historic Sites, N.C. Department of Natural and Cultural Resources",
+          "kind": "archive",
+          "url": "https://historicsites.nc.gov/all-sites/fort-macon",
+          "says": "Independently confirms North Carolina militia seizure of Fort Macon in April 1861 prior to North Carolina's May 20, 1861 secession."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c12",
+      "claim": "Arkansas state militia occupied Fort Smith on April 23, 1861 after Governor Henry M. Rector refused Lincoln's troop call, and an Arkansas convention voted to secede on May 6, 1861.",
+      "used_in": "spec.json sides.oberer_sueden, regions.arkansas; dossier.md Vorgeschichte, Die Seiten",
+      "sources": [
+        {
+          "title": "War Begins – Fort Smith National Historic Site",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/fosm/learn/historyculture/war-begins.htm",
+          "says": "Confirms federal evacuation of Fort Smith on April 23, 1861 and immediate occupation by Arkansas state militia."
+        },
+        {
+          "title": "Civil War through Reconstruction, 1861 through 1874",
+          "publisher": "Encyclopedia of Arkansas, Central Arkansas Library System",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediaofarkansas.net/entries/civil-war-through-reconstruction-1861-through-1874-790/",
+          "says": "Documents Rector's refusal of Lincoln's call and the Little Rock convention's May 6, 1861 secession vote."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c13",
+      "claim": "Tennessee Governor Isham G. Harris rejected Lincoln's April 1861 troop call and formed a military league with the Confederacy in May 1861 before voters approved secession on June 8, 1861, while East Tennessee voted roughly two-to-one against secession.",
+      "used_in": "spec.json sides.oberer_sueden, regions.ost_tennessee, regions.mittel_tennessee; dossier.md Vorgeschichte, Die Seiten, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Isham Green Harris; Civil War",
+          "publisher": "Tennessee Encyclopedia, Tennessee Historical Society",
+          "kind": "encyclopedia",
+          "url": "https://tennesseeencyclopedia.net/entries/isham-green-harris/",
+          "says": "Documents Harris's April refusal, May 1861 military alliance with the Confederacy, the June 8, 1861 referendum, and East Tennessee's roughly two-to-one vote against secession (entries/civil-war/)."
+        },
+        {
+          "title": "The Civil War: Facts",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/civilwar/facts.htm",
+          "says": "Confirms Tennessee's June 8, 1861 secession ratification as the eleventh Confederate state."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c14",
+      "claim": "On April 19, 1861 pro-secession crowds in Baltimore attacked the 6th Massachusetts Infantry passing through to Washington; slaveholding Maryland and Delaware did not secede.",
+      "used_in": "spec.json design_notes, regions.maryland; dossier.md Die Seiten, Phase 1",
+      "sources": [
+        {
+          "title": "Guide to Special Collections: Fort McHenry and the Baltimore Riots",
+          "publisher": "Maryland State Archives",
+          "kind": "archive",
+          "url": "https://msa.maryland.gov/msa/speccol/sc2200/sc2221/000028/html/fmc_hist.html",
+          "says": "Documents the deadly April 19, 1861 clash in Baltimore against the 6th Massachusetts Infantry and subsequent federal military control."
+        },
+        {
+          "title": "The Border States",
+          "publisher": "American Battlefield Trust",
+          "kind": "museum",
+          "url": "https://www.battlefields.org/learn/articles/border-states",
+          "says": "Confirms that slaveholding Delaware and Maryland remained in the Union and details the April 19, 1861 Baltimore clash."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c15",
+      "claim": "Unionist delegates from northwestern Virginia rejected secession, organized the Reorganized Government of Virginia at the First and Second Wheeling Conventions in May and June 1861, and entered the Union as West Virginia on June 20, 1863.",
+      "used_in": "spec.json design_notes, regions.nordwest_virginia; dossier.md Die Seiten, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Formation of West Virginia; First Wheeling Convention; Second Wheeling Convention",
+          "publisher": "e-WV: The West Virginia Encyclopedia",
+          "kind": "encyclopedia",
+          "url": "https://www.wvencyclopedia.org/articles/1979",
+          "says": "Details the May 13–15 and June 1861 Wheeling Conventions (articles/2102, articles/2202), Francis Pierpont's Reorganized Government, and admission of West Virginia as the 35th state on June 20, 1863."
+        },
+        {
+          "title": "Virginia Convention of 1861",
+          "publisher": "Encyclopedia Virginia, Virginia Humanities",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediavirginia.org/entries/virginia-convention-of-1861/",
+          "says": "Confirms western Virginia delegates overwhelmingly opposed secession and launched the Wheeling statehood movement."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c16",
+      "claim": "Kentucky Governor Beriah Magoffin refused Lincoln's April 15, 1861 troop call and Kentucky declared official neutrality in May 1861, which ended in September 1861 when opposing forces entered the state.",
+      "used_in": "spec.json regions.kentucky; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Prelude – Mill Springs Battlefield National Monument",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/misp/learn/historyculture/prelude.htm",
+          "says": "Documents Magoffin's April 1861 refusal, the legislature's May 16, 1861 neutrality declaration, and the end of neutrality in September 1861 after Confederate General Leonidas Polk occupied Columbus."
+        },
+        {
+          "title": "The Border States",
+          "publisher": "American Battlefield Trust",
+          "kind": "museum",
+          "url": "https://www.battlefields.org/learn/articles/border-states",
+          "says": "Corroborates Governor Magoffin's refusal of troops, Kentucky's May 1861 neutrality policy, and its end in September 1861."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c17",
+      "claim": "Missouri Governor Claiborne F. Jackson refused Lincoln's April 1861 troop call, while Union Captain Nathaniel Lyon secured the St. Louis Arsenal and captured Camp Jackson on May 10, 1861.",
+      "used_in": "spec.json regions.ost_missouri; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Claiborne Fox Jackson",
+          "publisher": "The State Historical Society of Missouri (Historic Missourians)",
+          "kind": "archive",
+          "url": "https://historicmissourians.shsmo.org/claiborne-fox-jackson/",
+          "says": "Details Governor Claiborne F. Jackson's April 1861 refusal of Lincoln's troop requisition, the struggle over the St. Louis Arsenal, and Captain Nathaniel Lyon's capture of Camp Jackson on May 10, 1861."
+        },
+        {
+          "title": "Grant's Experiences During the Camp Jackson Affair – Ulysses S. Grant National Historic Site",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/ulsg/learn/historyculture/grant-s-experiences-during-the-camp-jackson-affair.htm",
+          "says": "Independently documents Lyon's defense of the St. Louis Arsenal and the May 10, 1861 capture of the Missouri militia at Camp Jackson."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c18",
+      "claim": "On August 10, 1861 Confederate and Missouri State Guard forces defeated Union troops at the Battle of Wilson's Creek in southwestern Missouri, where Union General Nathaniel Lyon was killed.",
+      "used_in": "spec.json regions.west_missouri; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Wilson's Creek National Battlefield",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/wicr/index.htm",
+          "says": "Documents the August 10, 1861 Battle of Wilson's Creek near Springfield, Missouri, the first major battle west of the Mississippi, resulting in Confederate victory and Lyon's death."
+        },
+        {
+          "title": "Franz Sigel / Civil War in Missouri",
+          "publisher": "The State Historical Society of Missouri",
+          "kind": "archive",
+          "url": "https://historicmissourians.shsmo.org/franz-sigel",
+          "says": "Recounts the August 1861 campaign in southwestern Missouri and the Union defeat at Wilson's Creek."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c19",
+      "claim": "Federal troops under William H. Emory abandoned Fort Washita in Indian Territory in April 1861, and Confederate commissioner Albert Pike negotiated treaties of alliance between July and October 1861 with the Five Nations, culminating in the Cherokee treaty of October 7, 1861.",
+      "used_in": "spec.json design_notes, sides.fuenf_nationen, regions.cherokee_muscogee, regions.choctaw_chickasaw; dossier.md Die Seiten, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Civil War Era; Pike, Albert; Fort Washita",
+          "publisher": "The Encyclopedia of Oklahoma History and Culture, Oklahoma Historical Society",
+          "kind": "encyclopedia",
+          "url": "https://www.okhistory.org/publications/enc/entry?entry=CI011",
+          "says": "Documents federal evacuation of Fort Washita (entry FO046) and Albert Pike's 1861 Confederate alliance treaties with the Five Tribes, ending with John Ross's Cherokee treaty on October 7, 1861 (entry PI006)."
+        },
+        {
+          "title": "Forgotten Warriors: American Indian Home Guard",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/articles/forgotten-warriors-american-indian-home-guard.htm",
+          "says": "Independently documents federal withdrawal from Indian Territory forts in spring 1861 and Albert Pike's Confederate alliance treaties with the Five Nations ending with the Cherokee treaty in October 1861."
+        }
+      ],
+      "status": "confirmed",
+      "note": "spec.json, dossier.md, and story.json note that in late April 1861 the Five Nations had not yet signed treaties (concluded July–October 1861) and that ally: 2 applies only to the optional 'Historische Bündnisse' team mode."
+    },
+    {
+      "id": "c20",
+      "claim": "In late 1861 Muscogee leader Opothleyahola led thousands of pro-Union Creeks, Seminoles, and escaped enslaved people to Kansas under Confederate attack, initiating a severe refugee crisis across Indian Territory.",
+      "used_in": "spec.json design_notes, regions.cherokee_muscogee, borders.cherokee_muscogee-kansas; dossier.md Die Seiten, Gewalt; film.json scene 3",
+      "sources": [
+        {
+          "title": "Mary Jane Warde, 'Civil War Refugees'",
+          "publisher": "The Encyclopedia of Oklahoma History and Culture, Oklahoma Historical Society",
+          "kind": "encyclopedia",
+          "url": "https://www.okhistory.org/publications/enc/entry.php?entry=CI013",
+          "says": "Details Opothleyahola's late-1861 winter trek to Kansas under Confederate attack and the resulting mass displacement and mortality in refugee camps."
+        },
+        {
+          "title": "Forgotten Warriors: American Indian Home Guard",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/articles/forgotten-warriors-american-indian-home-guard.htm",
+          "says": "Independently documents Opothleyahola's late-1861 movement of pro-Union Muscogee, Seminole, and African American refugees under Confederate pursuit into winter camps in Kansas."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c21",
+      "claim": "On February 17–18, 1863 the pro-Union Cherokee National Council meeting at Cowskin Prairie repudiated the Confederate alliance and abolished slavery in the Cherokee Nation, and in July 1863 Union forces including Black and Native troops won the Battle of Honey Springs.",
+      "used_in": "spec.json regions.cherokee_muscogee; dossier.md Phase 3; film.json scene 4; story.json facts",
+      "sources": [
+        {
+          "title": "Cowskin Prairie Council (1863); Civil War Refugees",
+          "publisher": "The Encyclopedia of Oklahoma History and Culture, Oklahoma Historical Society",
+          "kind": "encyclopedia",
+          "url": "https://www.okhistory.org/publications/enc/entry?entry=CO080",
+          "says": "Confirms that on February 17–18, 1863 the loyalist Cherokee council at Cowskin Prairie revoked the Confederate treaty and abolished slavery; CI013 documents the July 1863 Union victory at Honey Springs."
+        },
+        {
+          "title": "Forgotten Warriors: American Indian Home Guard",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/articles/forgotten-warriors-american-indian-home-guard.htm",
+          "says": "Corroborates loyalist Cherokee realignment and emancipation in early 1863 and the July 17, 1863 Union victory of Native, Black, and white troops at Honey Springs."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c22",
+      "claim": "Confederate Brigadier General Stand Watie surrendered at Doaksville in the Choctaw Nation on June 23, 1865, becoming the last Confederate general to capitulate; in 1866 the federal government imposed treaties requiring land cessions from the Five Nations.",
+      "used_in": "spec.json regions.choctaw_chickasaw; dossier.md Die Seiten, Phase 5, Folgen; film.json scenes 8, 9; story.json closing, facts",
+      "sources": [
+        {
+          "title": "Watie, Stand; Civil War Era",
+          "publisher": "The Encyclopedia of Oklahoma History and Culture, Oklahoma Historical Society",
+          "kind": "encyclopedia",
+          "url": "https://www.okhistory.org/publications/enc/entry?entry=WA040",
+          "says": "Documents Stand Watie's June 23, 1865 surrender at Doaksville as the last Confederate general to lay down arms and the punitive 1866 Reconstruction treaties (entry CI011)."
+        },
+        {
+          "title": "Stand Watie",
+          "publisher": "American Battlefield Trust",
+          "kind": "museum",
+          "url": "https://www.battlefields.org/learn/biographies/stand-watie",
+          "says": "Independently confirms Stand Watie's June 23, 1865 capitulation at Doaksville as the final surrender of a Confederate general and postwar federal treaty cessions."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c23",
+      "claim": "Great Britain proclaimed neutrality on May 13, 1861; Canada served as an Underground Railroad refuge, and on October 19, 1864 Confederate operatives launched the St. Albans Raid into Vermont from Canada, heightening border tensions before Canadian Confederation in 1867.",
+      "used_in": "spec.json regions.unterkanada, regions.oberkanada; dossier.md Die Seiten, Folgen",
+      "sources": [
+        {
+          "title": "St. Albans Raid; American Civil War and Canada",
+          "publisher": "The Canadian Encyclopedia, Historica Canada",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/st-albans-raid",
+          "says": "Documents British neutrality, Underground Railroad refugees in Canada, the October 19, 1864 Confederate raid from Canada on St. Albans, Vermont, and its contribution to Confederation in 1867 (article/american-civil-war-and-canada)."
+        },
+        {
+          "title": "Preventing Diplomatic Recognition of the Confederacy, 1861–1865",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "archive",
+          "url": "https://history.state.gov/milestones/1861-1865/confederate-recognition",
+          "says": "Confirms Britain's May 1861 neutrality proclamation recognizing belligerency while withholding diplomatic recognition."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c24",
+      "claim": "In November 1861 a U.S. warship seized Confederate envoys Mason and Slidell from the British mail packet Trent, causing a war scare resolved by their release in December 1861, and in 1872 an arbitration tribunal awarded the United States $15.5 million in the Alabama Claims.",
+      "used_in": "dossier.md Phase 1, Folgen",
+      "sources": [
+        {
+          "title": "The Trent Affair, 1861; The Alabama Claims, 1862–1872",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "archive",
+          "url": "https://history.state.gov/milestones/1861-1865/trent-affair",
+          "says": "Details the November 1861 Trent interception, December release of the envoys, and the $15.5 million Geneva arbitration award over British-built raiders such as CSS Alabama (milestones/1861-1865/alabama-claims)."
+        },
+        {
+          "title": "American Civil War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/American-Civil-War",
+          "says": "Corroborates both the Trent Affair of November–December 1861 and the $15.5 million Alabama Claims arbitration award."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c25",
+      "claim": "Nassau in the neutral British Bahamas was a leading transshipment port for steam blockade runners supplying Wilmington, North Carolina until Union forces captured Fort Fisher on January 15, 1865.",
+      "used_in": "spec.json regions.north_carolina, regions.bahamas, borders.bahamas-north_carolina, features.Fort Fisher; dossier.md Phase 5; film.json scenes 4, 8",
+      "sources": [
+        {
+          "title": "Fort Fisher",
+          "publisher": "North Carolina Historic Sites, N.C. Department of Natural and Cultural Resources",
+          "kind": "archive",
+          "url": "https://historicsites.nc.gov/all-sites/fort-fisher",
+          "says": "Documents blockade-running steamships linking Nassau and Bermuda with Wilmington until Fort Fisher fell to Union assault on January 15, 1865, closing the Confederacy's last major open Atlantic port."
+        },
+        {
+          "title": "American Civil War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/American-Civil-War",
+          "says": "Confirms Nassau's central role in blockade running and the closure of Wilmington following the capture of Fort Fisher in January 1865."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced generic ncpedia.org homepage with verified N.C. Historic Sites Fort Fisher page and corrected film.json scene 8 (7.0) to distinguish Fort Fisher from the port of Wilmington."
+    },
+    {
+      "id": "c26",
+      "claim": "Matamoros in neutral Mexico across the Rio Grande from Brownsville served as the Confederacy's overland cotton-export gateway bypassing the Union blockade, while French intervention in Mexico from 1862 pushed Benito Juárez's republican government north until U.S. pressure helped bring French withdrawal in 1867.",
+      "used_in": "spec.json regions.tamaulipas, regions.chihuahua, features.Matamoros; dossier.md Die Seiten, Folgen",
+      "sources": [
+        {
+          "title": "French Intervention in Mexico and the American Civil War, 1862–1867",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "archive",
+          "url": "https://history.state.gov/milestones/1861-1865/french-intervention",
+          "says": "Documents French intervention beginning in 1862, U.S. diplomatic backing for Juárez's republic, and post-1865 U.S. pressure leading to French withdrawal in 1867."
+        },
+        {
+          "title": "Cotton Culture and the Matamoros Trade",
+          "publisher": "Texas State Historical Association (tshaonline.org) and West Virginia University (wvu.edu)",
+          "kind": "scholarly",
+          "url": "https://www.tshaonline.org/handbook/entries/cotton-culture",
+          "says": "Confirms that Texas cotton was wagoned across the Rio Grande to neutral Matamoros in exchange for munitions and supplies beyond the reach of the Union blockade."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c27",
+      "claim": "Springfield Armory in Massachusetts was the Union's principal federal small-arms manufactory, Massachusetts raised the 54th Massachusetts Infantry as one of the North's first Black regiments in 1863, Frederick Douglass led abolitionist publishing and Underground Railroad work from Rochester, New York, and Wisconsin regiments formed the core of the Union Army's Iron Brigade.",
+      "used_in": "spec.json regions.massachusetts, regions.west_new_york, regions.wisconsin",
+      "sources": [
+        {
+          "title": "54th Massachusetts Regiment; Personalized Weapons (Springfield Armory); Frederick Douglass; John Gibbon",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/articles/black-history-month-the-54th-massachusetts.htm",
+          "says": "Documents the 54th Massachusetts Regiment (1863), Springfield Armory weapon history (spar/learn/historyculture/personalized-weapons.htm), Douglass's abolitionist leadership (people/frederick-douglass.htm), and General John Gibbon (people/john-gibbon.htm)."
+        },
+        {
+          "title": "A Legend is Born at Brawner's Farm (The Iron Brigade)",
+          "publisher": "American Battlefield Trust",
+          "kind": "museum",
+          "url": "https://www.battlefields.org/learn/articles/a-legend-is-born-at-brawners-farm",
+          "says": "Independently documents the 2nd, 6th, and 7th Wisconsin regiments forming the core of the Union Army's Iron Brigade."
+        },
+        {
+          "title": "Black Soldiers in the U.S. Military During the Civil War",
+          "publisher": "U.S. National Archives and Records Administration",
+          "kind": "archive",
+          "url": "https://www.archives.gov/exhibits/featured-documents/black-soldiers",
+          "says": "Independently documents the raising and service of the 54th Massachusetts Infantry in 1863 and Frederick Douglass's abolitionist recruitment work."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced generic wisconsinhistory.org root domain with direct verified American Battlefield Trust and National Archives URLs."
+    },
+    {
+      "id": "c28",
+      "claim": "Union forces retained coastal bastions including Fort Monroe in Virginia and Fort Pickens in Florida throughout the war, and at Fort Monroe in May 1861 Major General Benjamin F. Butler refused to return escaped enslaved men, classifying them as 'contraband of war.'",
+      "used_in": "spec.json regions.virginia, regions.florida, features.Fort Monroe, features.Fort Pickens; dossier.md Entscheidende Momente, Hinweise zur Karte; film.json scene 4",
+      "sources": [
+        {
+          "title": "Fort Monroe and the 'Contrabands of War'; Fort Pickens – Gulf Islands National Seashore",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/articles/fort-monroe-and-the-contrabands-of-war.htm",
+          "says": "Documents Butler's May 1861 contraband decision at Union-held Fort Monroe and continuous federal retention of Fort Pickens off Pensacola (guis/learn/historyculture/fort-pickens.htm)."
+        },
+        {
+          "title": "Fort Monroe during the Civil War",
+          "publisher": "Encyclopedia Virginia, Virginia Humanities",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediavirginia.org/entries/fort-monroe-during-the-civil-war/",
+          "says": "Independently confirms continuous Union retention of Fort Monroe and Butler's May 23–24, 1861 contraband decision sheltering freedom seekers."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c29",
+      "claim": "Confederate forces routed the Union army at First Manassas (Bull Run) on July 21, 1861, and on November 7, 1861 a Union expedition captured Port Royal Sound in South Carolina, initiating the Port Royal Experiment.",
+      "used_in": "spec.json features.Manassas 1861; dossier.md Phase 1",
+      "sources": [
+        {
+          "title": "Manassas National Battlefield Park; The Port Royal Experiment",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/articles/000/the-port-royal-experiment.htm",
+          "says": "Documents the July 21, 1861 Confederate victory at First Manassas (nps.gov/mana/index.htm) and the November 7, 1861 capture of Port Royal Sound launching the Port Royal Experiment."
+        },
+        {
+          "title": "American Civil War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/American-Civil-War",
+          "says": "Corroborates the July 21, 1861 Union rout at Bull Run and the November 1861 Union occupation of Port Royal."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c30",
+      "claim": "In early 1862 Ulysses S. Grant captured Fort Donelson on February 16 and held the field at Shiloh on April 6–7, Union forces won at Pea Ridge in Arkansas on March 7–8, the ironclads CSS Virginia and USS Monitor fought to a draw at Hampton Roads on March 8–9, and David G. Farragut captured New Orleans in late April.",
+      "used_in": "spec.json regions.new_orleans, regions.mittel_tennessee, regions.arkansas, features.Fort Donelson, features.Shiloh 1862; dossier.md Phase 2",
+      "sources": [
+        {
+          "title": "Fort Donelson; Pea Ridge; Hampton Roads; Shiloh; New Orleans",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/fodo/index.htm",
+          "says": "Confirms Fort Donelson (Feb 16, 1862), Pea Ridge (March 7–8, nps.gov/peri/index.htm), Hampton Roads (March 8–9, battleCode=va008), Shiloh (April 6–7, nps.gov/shil/index.htm), and New Orleans (April 1862, battleCode=la001)."
+        },
+        {
+          "title": "Civil War in Louisiana; Naval Actions of 1862",
+          "publisher": "64 Parishes (Louisiana Endowment for the Humanities) and Naval History and Heritage Command (navy.mil)",
+          "kind": "encyclopedia",
+          "url": "https://64parishes.org/entry/civil-war-louisiana",
+          "says": "Confirms Farragut's April 1862 capture of New Orleans—the Confederacy's largest city—and the March 1862 Hampton Roads ironclad battle."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c31",
+      "claim": "U.S. garrisons held New Mexico Territory in April 1861; Texas Confederates under John R. Baylor seized Mesilla in late July 1861, and Union forces defeated the Confederate advance at Glorieta Pass on March 26–28, 1862.",
+      "used_in": "spec.json design_notes, regions.neu_mexiko, regions.colorado, features.Glorieta-Pass 1862; dossier.md Phase 2, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Mesilla, Battle of; Baylor, John Robert",
+          "publisher": "Texas State Historical Association, Handbook of Texas",
+          "kind": "encyclopedia",
+          "url": "https://www.tshaonline.org/handbook/entries/mesilla-battle-of",
+          "says": "Confirms Baylor's Second Texas Mounted Rifles entered Mesilla in July 1861, took Fort Fillmore's surrender on July 27, and proclaimed Confederate Arizona."
+        },
+        {
+          "title": "Battle of Glorieta Pass – Pecos National Historical Park",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/peco/learn/historyculture/battle-of-glorieta-pass.htm",
+          "says": "Confirms the March 26–28, 1862 Union victory at Glorieta Pass, where destruction of the Confederate supply train forced Confederate withdrawal from New Mexico."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c32",
+      "claim": "The Battle of Antietam on September 17, 1862 checked Lee's invasion of Maryland with roughly 22,700 to 23,000 casualties on the bloodiest single day in U.S. history, enabling Lincoln's Emancipation Proclamation of January 1, 1863, under which about 179,000 Black soldiers served in the U.S. Army and 19,000 sailors in the Navy.",
+      "used_in": "spec.json regions.maryland, features.Antietam 1862; dossier.md Die Seiten, Phase 2, Phase 3",
+      "sources": [
+        {
+          "title": "Antietam National Battlefield; The Civil War: Facts",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/anti/index.htm",
+          "says": "Records 22,726–23,000+ casualties at Antietam on September 17, 1862 and notes that halting Lee gave Lincoln the occasion to announce preliminary emancipation."
+        },
+        {
+          "title": "The Emancipation Proclamation; Black Soldiers in the U.S. Military During the Civil War",
+          "publisher": "U.S. National Archives and Records Administration",
+          "kind": "archive",
+          "url": "https://www.archives.gov/exhibits/featured-documents/black-soldiers",
+          "says": "Documents the January 1, 1863 Emancipation Proclamation (featured-documents/emancipation-proclamation) and reports approximately 179,000 Black soldiers in the Union Army and 19,000 sailors in the Navy."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c33",
+      "claim": "Union forces repelled Lee at Gettysburg on July 1–3, 1863 with over 51,000 casualties, captured Vicksburg on July 4, 1863 after a 47-day siege to split the Confederacy along the Mississippi, and broke the siege of Chattanooga in November 1863.",
+      "used_in": "spec.json regions.pennsylvania, regions.mississippi, features.Gettysburg 1863; dossier.md Phase 3, Entscheidende Momente",
+      "sources": [
+        {
+          "title": "Gettysburg Overview; Surrender (July 4) – Vicksburg; The Battles For Chattanooga",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/gett/learn/historyculture/gettysburg-overview.htm",
+          "says": "Confirms Gettysburg (July 1–3, 1863; ~51,000 casualties), Vicksburg's surrender on July 4 after 47 days (vick/learn/historyculture/surrender-july-4.htm), and Chattanooga in autumn 1863 (chch/learn/historyculture/the-campaign-for-chattanooga.htm)."
+        },
+        {
+          "title": "The Civil War in America Exhibition",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/exhibits/civil-war-in-america/december-1862-october-1863.html#obj28",
+          "says": "Independently documents the July 1863 twin turning points of Gettysburg and Vicksburg."
+        }
+      ],
+      "status": "corrected",
+      "note": "Fixed NPS Vicksburg subpath typo (vick/learn/historyculture/surrender-july-4.htm) and Chattanooga path."
+    },
+    {
+      "id": "c34",
+      "claim": "In 1864 Grant besieged Petersburg from June onward, Farragut closed Mobile Bay on August 5, Sheridan systematically burned crops and barns in the Shenandoah Valley in autumn, and Sherman took Atlanta on September 2 before marching to Savannah from November 15 to December 21, 1864.",
+      "used_in": "spec.json regions.shenandoah, regions.georgia_kueste, regions.nord_georgia, regions.alabama; dossier.md Phase 4, Entscheidende Momente",
+      "sources": [
+        {
+          "title": "Petersburg National Battlefield; The Atlanta Campaign; The Burning (Cedar Creek & Belle Grove)",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/cebe/learn/historyculture/total-war-in-the-valley.htm",
+          "says": "Confirms Sheridan's autumn 1864 'Burning' in the Shenandoah Valley, the nine-month Petersburg siege from June 1864 (nps.gov/pete/), and the Atlanta Campaign ending with the fall of Atlanta on September 2, 1864 (articles/the-atlanta-campaign.htm)."
+        },
+        {
+          "title": "Sherman's March to the Sea; Civil War in Alabama",
+          "publisher": "New Georgia Encyclopedia and Encyclopedia of Alabama",
+          "kind": "encyclopedia",
+          "url": "https://www.georgiaencyclopedia.org/articles/history-archaeology/shermans-march-to-the-sea/",
+          "says": "Confirms Sherman's March from Atlanta to Savannah between November 15 and December 21, 1864 and Farragut's August 5, 1864 victory at Mobile Bay (encyclopediaofalabama.org/article/civil-war-in-alabama/)."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected NPS URLs (cebe/.../total-war-in-the-valley.htm and articles/the-atlanta-campaign.htm) and updated migrated Encyclopedia of Alabama path."
+    },
+    {
+      "id": "c35",
+      "claim": "Large parts of Columbia, South Carolina burned on February 17–18, 1865 during Sherman's advance, and historians remain divided over the relative roles of burning cotton left by Wade Hampton's retreating Confederates, high winds, and arson by Union soldiers.",
+      "used_in": "spec.json regions.south_carolina; dossier.md Phase 5, Was unter Historikern umstritten ist; film.json scene 8; quellen.md scene 8",
+      "sources": [
+        {
+          "title": "The Civil War in America: 1865 Timeline",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/exhibits/civil-war-in-america/timeline/1865.html",
+          "says": "Confirms the February 17–18, 1865 burning of Columbia and the conflicting Union and Confederate accounts of its origin."
+        },
+        {
+          "title": "American Civil War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/American-Civil-War",
+          "says": "Independently documents Sherman's February 1865 advance into Columbia, the destruction of much of the city by fire, and the disputed responsibility among retreating Confederates, wind, and Union troops."
+        }
+      ],
+      "status": "disputed",
+      "note": "The February 17–18, 1865 fire is confirmed; responsibility for igniting and spreading it remains disputed in historiography and is presented as disputed in spec.json, dossier.md, and quellen.md. Replaced unindexed scencyclopedia.org link with verified Britannica source."
+    },
+    {
+      "id": "c36",
+      "claim": "Lee surrendered at Appomattox Court House on April 9, 1865; John Wilkes Booth shot Lincoln on April 14 (Lincoln died April 15); Johnston surrendered over 89,000 troops at Bennett Place on April 26; Kirby Smith's Trans-Mississippi surrender terms were signed May 26 and ratified by him on June 2, 1865; General Gordon Granger announced freedom for enslaved people in Texas at Galveston on June 19, 1865; and the 13th Amendment was ratified on December 6, 1865.",
+      "used_in": "spec.json regions.virginia, regions.nord_louisiana, regions.ost_texas, features.Appomattox 1865; dossier.md Phase 5, Wie er endete und Folgen; film.json scenes 8, 9; story.json closing",
+      "sources": [
+        {
+          "title": "Appomattox Court House; Ford's Theatre National Historic Site",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/apco/index.htm",
+          "says": "Confirms Lee's surrender at Appomattox on April 9, 1865 and Booth's shooting of Lincoln on April 14 and Lincoln's death on April 15, 1865 (nps.gov/foth/index.htm)."
+        },
+        {
+          "title": "13th Amendment to the U.S. Constitution; General Order No. 3 (Juneteenth)",
+          "publisher": "U.S. National Archives and Records Administration",
+          "kind": "archive",
+          "url": "https://www.archives.gov/milestone-documents/13th-amendment",
+          "says": "Confirms Congressional passage (Jan 31, 1865) and ratification (Dec 6, 1865) of the 13th Amendment and NARA holdings of Granger's General Order No. 3 at Galveston on June 19, 1865 (archives.gov/museum/exhibits/general-order-3)."
+        },
+        {
+          "title": "Civil War in Louisiana",
+          "publisher": "64 Parishes, Louisiana Endowment for the Humanities",
+          "kind": "encyclopedia",
+          "url": "https://64parishes.org/entry/civil-war-louisiana",
+          "says": "Documents Trans-Mississippi surrender terms signed in New Orleans on May 26, 1865 and ratified by Edmund Kirby Smith on June 2, 1865 alongside earlier eastern surrenders."
+        }
+      ],
+      "status": "corrected",
+      "note": "Verified NARA General Order No. 3 URL (archives.gov/museum/exhibits/general-order-3) and clarified both May 26 signing and June 2 ratification of Kirby Smith's surrender in dossier.md and spec.json, as well as Booth's April 14 fatal shooting of Lincoln in film.json scene 8."
+    },
+    {
+      "id": "c37",
+      "claim": "Following disputes over paroles and Confederate refusal to treat captured Black Union soldiers as prisoners of war, Lincoln suspended the Dix-Hill exchange cartel on July 30, 1863, and on April 12, 1864 Confederate troops under Nathan Bedford Forrest massacred surrendering Union soldiers, predominantly U.S. Colored Troops, at Fort Pillow, Tennessee.",
+      "used_in": "spec.json regions.mittel_tennessee; dossier.md Gewalt gegen die Bevölkerung, Gefangene und indigene Nationen; film.json scene 7; story.json facts",
+      "sources": [
+        {
+          "title": "Myth: Grant Stopped the Prisoner Exchange – Andersonville National Historic Site; Battle Detail: Fort Pillow (TN030)",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/ande/learn/historyculture/myth-grant.htm",
+          "says": "Documents parole disputes and Lincoln's July 30, 1863 General Order 252 suspending prisoner exchanges over Confederate refusal to treat Black troops as POWs; NPS battleCode=TN030 documents the April 12, 1864 Fort Pillow battle."
+        },
+        {
+          "title": "Fort Pillow",
+          "publisher": "Tennessee Encyclopedia, Tennessee Historical Society",
+          "kind": "encyclopedia",
+          "url": "https://tennesseeencyclopedia.net/entries/fort-pillow/",
+          "says": "Independently documents Forrest's April 12, 1864 capture of Fort Pillow, the disproportionate killing of surrendering U.S. Colored Troops, and its connection to Confederate policy refusing POW status to Black soldiers."
+        }
+      ],
+      "status": "corrected",
+      "note": "Fixed nonexistent park code 'anmh' to verified 'ande/learn/historyculture/myth-grant.htm', corrected battleCode TN005 to TN030, and replaced duplicate NPS second source from Check A with independent Tennessee Encyclopedia entry."
+    },
+    {
+      "id": "c38",
+      "claim": "During the war 30,218 Union prisoners of war—including nearly 13,000 of approximately 45,000 held at Andersonville (Camp Sumter) in Georgia—and 25,976 Confederate prisoners of war died in captivity.",
+      "used_in": "spec.json regions.nord_georgia; dossier.md Gewalt gegen die Bevölkerung, Gefangene und indigene Nationen; film.json scene 7",
+      "sources": [
+        {
+          "title": "Andersonville National Historic Site; The Civil War: Facts",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/ande/index.htm",
+          "says": "Reports nearly 13,000 deaths out of roughly 45,000 Union prisoners at Andersonville and overall prison mortality of 30,218 Union POWs and 25,976 Confederate POWs (civilwar/facts.htm)."
+        },
+        {
+          "title": "Andersonville Prison",
+          "publisher": "New Georgia Encyclopedia",
+          "kind": "encyclopedia",
+          "url": "https://georgiaencyclopedia.org/articles/history-archaeology/andersonville-prison/",
+          "says": "Independently confirms that of roughly 45,000 Union soldiers confined at Camp Sumter (Andersonville) in 1864–1865, nearly 13,000 died from disease, malnutrition, and overcrowding."
+        }
+      ],
+      "status": "corrected",
+      "note": "Supplied verified New Georgia Encyclopedia URL as independent second source and updated film.json scene 7 to state explicitly that tens of thousands died in camps on both sides."
+    },
+    {
+      "id": "c39",
+      "claim": "During the July 1863 New York City Draft Riots—triggered by conscription rules allowing a $300 commutation fee—white mobs murdered Black residents and looted and burned the Colored Orphan Asylum.",
+      "used_in": "spec.json regions.new_york; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "The Riots at New York--the rioters burning and sacking the colored orphan asylum",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/pictures/item/92522163",
+          "says": "Catalogs the August 1, 1863 Harper's Weekly wood engraving documenting the July 13, 1863 looting and burning of the Colored Orphan Asylum (companion LOC record 00650155)."
+        },
+        {
+          "title": "American Civil War (New York City Draft Riots)",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/American-Civil-War",
+          "says": "Confirms the July 1863 New York City Draft Riots over conscription and the $300 commutation clause, resulting in anti-Black mob murders."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced wrong Library of Congress URL loc.gov/item/2004669614/ (which is an 1839 lithograph 'Old Ironsides on a lee shore') with verified LOC item 92522163, and linked Britannica in place of unlinked nyhistory.org."
+    },
+    {
+      "id": "c40",
+      "claim": "In Texas in 1862 Confederate soldiers ambushed fleeing German-Texan Unionists and killed wounded prisoners at the Nueces River in August, and in North Texas at Gainesville a vigilante 'citizens' court' hanged over 40 suspected Unionists in October.",
+      "used_in": "spec.json regions.zentral_texas; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Great Hanging at Gainesville; Nueces, Battle of the",
+          "publisher": "Texas State Historical Association, Handbook of Texas",
+          "kind": "encyclopedia",
+          "url": "https://www.tshaonline.org/handbook/entries/great-hanging-at-gainesville",
+          "says": "Documents the October 1862 Gainesville hangings of over 40 suspected Unionists in Cooke County (North Texas) and the August 1862 Nueces River ambush and execution of wounded German-Texan prisoners (entries/nueces-battle-of-the)."
+        },
+        {
+          "title": "The Great Hanging at Gainesville, 1862 (Marker 5097005347) & Treue der Union Monument (Marker 2078002966)",
+          "publisher": "Texas Historical Commission Historic Sites Atlas",
+          "kind": "archive",
+          "url": "https://atlas.thc.texas.gov/Details/5097005347",
+          "says": "Independently confirms the October 1862 mass hangings of over 40 Unionists in Gainesville and the August 1862 Nueces killings of German-Texan Unionists (atlas.thc.texas.gov/Details/2078002966)."
+        }
+      ],
+      "status": "corrected",
+      "note": "Supplied verified Texas Historical Commission Atlas URLs and corrected spec.json regions.zentral_texas to rename the region 'Zentral-, Süd- und West-Texas' and explicitly locate Gainesville in North Texas near the Red River."
+    },
+    {
+      "id": "c41",
+      "claim": "On August 21, 1863 Confederate guerrillas under William Quantrill murdered between 150 and 190 unarmed men and boys in Lawrence, Kansas, and on August 25, 1863 Union General Thomas Ewing issued General Order No. 11 forcibly depopulating four western Missouri counties.",
+      "used_in": "spec.json regions.west_missouri, regions.kansas; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Quantrill's Raids",
+          "publisher": "Kansas Historical Society",
+          "kind": "archive",
+          "url": "https://www.kansashistory.gov/p/quantrills-raids-kansapedia/18195",
+          "says": "Documents Quantrill's August 21, 1863 attack on Lawrence, Kansas and the murder of roughly 150 to 190 unarmed men and boys."
+        },
+        {
+          "title": "General Orders No. 11",
+          "publisher": "Civil War on the Western Border, Kansas City Public Library",
+          "kind": "museum",
+          "url": "https://www.civilwaronthewesternborder.org/content/general-orders-no-11",
+          "says": "Documents Quantrill's August 21, 1863 Lawrence Massacre and Brig. Gen. Thomas Ewing's August 25, 1863 General Order No. 11 expelling residents from four western Missouri border counties."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c42",
+      "claim": "Following the August 1862 U.S.–Dakota War in Minnesota, 38 Dakota men were hanged simultaneously at Mankato on December 26, 1862 after Lincoln reviewed over 300 death sentences—the largest mass execution in U.S. history—and Union forces conducted punitive expeditions into Dakota and Lakota territory in 1863–1864.",
+      "used_in": "spec.json regions.minnesota, regions.dakota, regions.lakota; dossier.md Gewalt gegen die Bevölkerung; film.json scene 6",
+      "sources": [
+        {
+          "title": "The U.S.-Dakota War of 1862",
+          "publisher": "Minnesota Historical Society",
+          "kind": "archive",
+          "url": "https://www.mnhs.org/usdakotawar/",
+          "says": "Documents the August 1862 war, military commission death sentences for 303 Dakota men, Lincoln's commutation review, the December 26, 1862 hanging of 38 men at Mankato, and subsequent exile and punitive campaigns onto the Plains."
+        },
+        {
+          "title": "Execution of the Thirty-Eight Sioux Indians, at Mankato, Minnesota, December 26, 1862",
+          "publisher": "Library of Congress and Smithsonian Institution (si.edu)",
+          "kind": "archive",
+          "url": "https://www.loc.gov/pictures/item/2003672892/",
+          "says": "Independently documents the December 26, 1862 hanging of 38 Dakota men at Mankato after Lincoln's review as the largest single-day mass execution in U.S. history."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c43",
+      "claim": "In 1863–1864 U.S. troops under Kit Carson destroyed Diné (Navajo) crops and herds and forced roughly 9,000 Diné on the Long Walk to Bosque Redondo (Fort Sumner) in eastern New Mexico, where thousands died before the 1868 treaty.",
+      "used_in": "spec.json regions.dine_apachen; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "The Long Walk to Bosque Redondo – Hubbell Trading Post National Historic Site",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/hutr/learn/historyculture/navajo-long-walk-to-bosque-redondo.htm",
+          "says": "Documents Carson's scorched-earth campaign and the forced march of roughly 9,000 Diné over 300 miles to Bosque Redondo (1864–1868), where thousands died of hunger and disease."
+        },
+        {
+          "title": "Bosque Redondo Memorial",
+          "publisher": "New Mexico Historic Sites, New Mexico Department of Cultural Affairs (nm.gov)",
+          "kind": "museum",
+          "url": "https://www.nmhistoricsites.org/bosque-redondo",
+          "says": "Details the U.S. military's forced removal of Diné (Navajo) and Ndé (Mescalero Apache) peoples on the Long Walk to Bosque Redondo and severe mortality there until the 1868 treaty."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c43b",
+      "claim": "On November 25, 1864 Comanche, Kiowa, and Plains Apache forces repulsed a U.S. column under Kit Carson at the First Battle of Adobe Walls in the Texas Panhandle.",
+      "used_in": "spec.json regions.comancheria",
+      "sources": [
+        {
+          "title": "Adobe Walls, First Battle of",
+          "publisher": "Texas State Historical Association, Handbook of Texas",
+          "kind": "encyclopedia",
+          "url": "https://www.tshaonline.org/handbook/entries/adobe-walls-first-battle-of",
+          "says": "Documents Carson's November 25, 1864 attack on winter encampments along the Canadian River and the Comanche-Kiowa counteroffensive that forced his retreat."
+        },
+        {
+          "title": "First Battle of Adobe Walls (Marker 5233001690)",
+          "publisher": "Texas Historical Commission Historic Sites Atlas",
+          "kind": "archive",
+          "url": "https://atlas.thc.texas.gov/Details/5233001690",
+          "says": "Independently confirms the November 25, 1864 clash in the Texas Panhandle where Comanche and Kiowa forces repulsed Kit Carson's U.S. command."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c44",
+      "claim": "On November 29, 1864 roughly 675 Colorado volunteer cavalry under Colonel John M. Chivington attacked a peaceful Cheyenne and Arapaho winter camp at Sand Creek flying U.S. and white truce flags and murdered an estimated 150 to over 230 people, mostly women, children, and elders.",
+      "used_in": "spec.json regions.colorado, regions.cheyenne_arapaho; dossier.md Gewalt gegen die Bevölkerung; film.json scene 6; quellen.md scene 6",
+      "sources": [
+        {
+          "title": "Sand Creek Massacre National Historic Site",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/sand/index.htm",
+          "says": "Confirms that on November 29, 1864 about 675 Colorado volunteers under Chivington attacked a peaceful Cheyenne and Arapaho camp flying U.S. and white truce flags and killed more than 230 people, predominantly women, children, and elderly residents."
+        },
+        {
+          "title": "Sand Creek Massacre",
+          "publisher": "Colorado Encyclopedia",
+          "kind": "encyclopedia",
+          "url": "https://coloradoencyclopedia.org/article/sand-creek-massacre",
+          "says": "Independently confirms Chivington's November 29, 1864 dawn massacre of Cheyenne and Arapaho women, children, and elders under truce flags and notes victim estimates ranging from roughly 150 to over 230."
+        }
+      ],
+      "status": "disputed",
+      "note": "The massacre under truce flags is confirmed; because scholarly and archival victim counts range from roughly 150 to over 230, spec.json, dossier.md, film.json, story-sezession.json, and quellen.md now present the range ('nach Schätzungen 150 bis über 230') explicitly."
+    },
+    {
+      "id": "c45",
+      "claim": "Whereas 19th-century compilations counted roughly 618,000 to 620,000 soldier deaths in the Civil War, J. David Hacker's 2011 census-based demographic study estimated approximately 750,000 military deaths (within a plausible range of 650,000 to 850,000), with roughly two-thirds caused by disease.",
+      "used_in": "dossier.md Was unter Historikern umstritten ist; film.json scene 9; story.json closing, facts; quellen.md scene 9",
+      "sources": [
+        {
+          "title": "J. David Hacker, 'A Census-Based Count of the Civil War Dead', Civil War History 57, no. 4 (2011): 307–348",
+          "publisher": "National Library of Medicine (PubMed) / Kent State University Press",
+          "kind": "scholarly",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22512048/",
+          "says": "Compares two-census male survival rates (1850–1880) and estimates roughly 750,000 Civil War soldier deaths (range 650,000–850,000), about 20 percent higher than Fox and Livermore's ~618,000–620,000 count."
+        },
+        {
+          "title": "The Civil War: Facts",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/civilwar/facts.htm",
+          "says": "Presents the traditional War Department and 19th-century recorded totals (~360,000 Union and ~258,000 Confederate military deaths) and notes that roughly two-thirds died of disease."
+        }
+      ],
+      "status": "disputed",
+      "note": "Presented across dossier.md, film.json, story.json, and quellen.md as an ongoing demographic estimation range rather than a single fixed tally."
+    },
+    {
+      "id": "c46",
+      "claim": "Historians such as Mark Grimsley argue that late-war Union campaigns by Sherman and Sheridan represented 'hard war' ('directed severity') aimed at economic resources and property rather than unrestricted 'total war' against Southern civilian lives.",
+      "used_in": "dossier.md Was unter Historikern umstritten ist",
+      "sources": [
+        {
+          "title": "Mark Grimsley, The Hard Hand of War: Union Military Policy toward Southern Civilians, 1861–1865 (1995)",
+          "publisher": "Cambridge University Press (Cambridge Core)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/hard-hand-of-war/6CEE20C6EBA77DCA28186D58C0BF4A89",
+          "says": "Traces the evolution of Union policy from conciliation to 'hard war' ('directed severity' targeting Confederate war resources and property rather than indiscriminate slaughter of white civilians)."
+        },
+        {
+          "title": "Total War in the Valley – Cedar Creek & Belle Grove National Historical Park",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/cebe/learn/historyculture/total-war-in-the-valley.htm",
+          "says": "Discusses the historiographical distinction between 'total war' and targeted 'hard war' against agricultural and logistical resources in 1864."
+        }
+      ],
+      "status": "disputed",
+      "note": "Presented in dossier.md as a historiographical debate; both sources now carry verified direct URLs."
+    },
+    {
+      "id": "c47",
+      "claim": "No soldiers were killed in combat during the 34-hour Confederate bombardment of Fort Sumter on April 12–13, 1861, whereas an accidental cannon explosion during the evacuation salute on April 14 killed Union Private Daniel Hough and mortally wounded Private Edward Galloway.",
+      "used_in": "story.json facts",
+      "sources": [
+        {
+          "title": "Fort Sumter and Fort Moultrie National Historical Park – History & Culture",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/fosu/learn/historyculture/index.htm",
+          "says": "Documents the April 12–13, 1861 34-hour bombardment with no combat deaths and the fatal accidental explosion during the evacuation salute on April 14 killing Daniel Hough and mortally wounding Edward Galloway."
+        },
+        {
+          "title": "Fort Sumter",
+          "publisher": "American Battlefield Trust",
+          "kind": "museum",
+          "url": "https://www.battlefields.org/learn/civil-war/battles/fort-sumter",
+          "says": "Independently documents the bloodless 34-hour bombardment of Fort Sumter and the fatal gun explosion during Major Anderson's farewell salute on April 14, 1861."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced unindexed scencyclopedia.org entry with verified American Battlefield Trust URL alongside NPS Fort Sumter."
+    },
+    {
+      "id": "c48",
+      "claim": "On May 13, 1862 enslaved pilot Robert Smalls commandeered the Confederate transport steamer Planter in Charleston Harbor and sailed with fellow enslaved crewmen and their families past Fort Sumter to the Union blockading fleet.",
+      "used_in": "story.json facts; quellen.md facts",
+      "sources": [
+        {
+          "title": "Robert Smalls",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/people/robert-smalls.htm",
+          "says": "Details how enslaved wheelman Robert Smalls seized the Confederate steamer Planter before dawn on May 13, 1862, picked up family members, steamed past Fort Sumter, and delivered the vessel to the Union blockade."
+        },
+        {
+          "title": "SMAllS, Robert (Biographical Directory)",
+          "publisher": "History, Art & Archives, U.S. House of Representatives",
+          "kind": "archive",
+          "url": "https://history.house.gov/People/Detail/21764",
+          "says": "Independently confirms Robert Smalls's May 13, 1862 seizure of the Confederate steamer Planter in Charleston Harbor and escape with his crew and family to Union naval lines."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced unindexed scencyclopedia.org entry with verified U.S. House of Representatives Historical Office URL."
+    },
+    {
+      "id": "c49",
+      "claim": "Union forces under Major General Frederick Steele defeated Confederate defenders at Bayou Fourche and occupied Little Rock, the state capital of Arkansas, on September 10, 1863.",
+      "used_in": "film.json scene 5; direction.json scene 5",
+      "sources": [
+        {
+          "title": "Little Rock Campaign",
+          "publisher": "Encyclopedia of Arkansas, Central Arkansas Library System",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediaofarkansas.net/entries/little-rock-campaign-7089/",
+          "says": "Documents Major General Frederick Steele's summer 1863 offensive and the Union occupation of Little Rock on September 10, 1863 after Sterling Price's evacuation."
+        },
+        {
+          "title": "Battle Detail: Bayou Fourche (ar010)",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/civilwar/search-battles-detail.htm?battleCode=ar010",
+          "says": "Confirms the September 10, 1863 Union victory at Bayou Fourche that led directly to Federal occupation of Little Rock that evening."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c50",
+      "claim": "During Reconstruction the 14th (1868) and 15th (1870) Amendments granted citizenship, equal protection, and Black male voting rights, but after white paramilitary violence and the withdrawal of federal troops in 1877 Southern states systematically disenfranchised Black citizens and imposed Jim Crow segregation.",
+      "used_in": "film.json scene 9; story.json closing; pictures.md scene 9",
+      "sources": [
+        {
+          "title": "14th Amendment to the U.S. Constitution (1868); 15th Amendment to the U.S. Constitution (1870)",
+          "publisher": "U.S. National Archives and Records Administration",
+          "kind": "archive",
+          "url": "https://www.archives.gov/milestone-documents/15th-amendment",
+          "says": "Documents the citizenship and voting-rights guarantees of the 14th (milestone-documents/14th-amendment) and 15th Amendments and their post-Reconstruction nullification in the South through violence, poll taxes, literacy tests, and Jim Crow laws."
+        },
+        {
+          "title": "Reconstruction Era National Historical Park",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/reer/index.htm",
+          "says": "Traces Reconstruction civic gains by four million freedpeople and the subsequent rollback of rights through white terror and state disenfranchisement after federal troop withdrawal."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c51",
+      "claim": "In 1861 the U.S. Coast Survey published Edwin Hergesheimer's choropleth map showing the county-by-county distribution of the enslaved population of the Southern states compiled from the 1860 Census.",
+      "used_in": "pictures.md scene 1",
+      "sources": [
+        {
+          "title": "Map showing the distribution of the slave population of the southern states of the United States. Compiled from the census of 1860",
+          "publisher": "Library of Congress",
+          "kind": "primary",
+          "url": "https://lccn.loc.gov/99447026",
+          "says": "Catalogs Edwin Hergesheimer's September 1861 U.S. Coast Survey thematic map compiled from the 1860 Census returns."
+        },
+        {
+          "title": "Map showing the distribution of the slave population of the southern states of the United States (1861)",
+          "publisher": "Stanford University Libraries",
+          "kind": "archive",
+          "url": "https://purl.stanford.edu/fq432rc8899",
+          "says": "Independently documents Hergesheimer's 1861 Coast Survey map based on the Eighth Census and sold for the benefit of sick and wounded Union soldiers."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c52",
+      "claim": "Painter Eastman Johnson created 'A Ride for Liberty — The Fugitive Slaves' in 1862 based on his eyewitness observation of an enslaved family fleeing on horseback toward Union lines near Manassas, Virginia on March 2, 1862.",
+      "used_in": "pictures.md scene 4",
+      "sources": [
+        {
+          "title": "A Ride for Liberty -- The Fugitive Slaves",
+          "publisher": "Brooklyn Museum",
+          "kind": "museum",
+          "url": "https://www.brooklynmuseum.org/opencollection/objects/495/A_Ride_for_Liberty_--_The_Fugitive_Slaves",
+          "says": "Documents Eastman Johnson's 1862 painting and his inscription recording that it depicted a veritable incident seen at Centerville near Manassas on March 2, 1862."
+        },
+        {
+          "title": "The Civil War and American Art: A Ride for Liberty?",
+          "publisher": "Smithsonian American Art Museum",
+          "kind": "museum",
+          "url": "https://americanart.si.edu/blog/eye-level/2013/02/21/civil-war-and-american-art-ride-liberty",
+          "says": "Independently documents Eastman Johnson's 1862 painting and his inscription attesting that he witnessed the fleeing family near Centerville/Manassas on March 2, 1862."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced wrong PBS Dred Scott URL with verified Smithsonian American Art Museum source alongside Brooklyn Museum."
+    },
+    {
+      "id": "c53",
+      "claim": "Southern Cheyenne artist Howling Wolf (Honanistto, 1849–1927), an eyewitness to the November 29, 1864 Sand Creek Massacre, created the ledger drawing 'At the Sand Creek Massacre' around 1874–1875.",
+      "used_in": "pictures.md scene 6",
+      "sources": [
+        {
+          "title": "Howling Wolf (Honanistto), Ledger Book including 'At the Sand Creek Massacre', 1874–1875 (Acc. 1904.1180.5)",
+          "publisher": "Allen Memorial Art Museum, Oberlin College",
+          "kind": "museum",
+          "url": "https://allenartcollection.oberlin.edu/objects/5096/22-pawnees-21-blank-page-3-blank-page-4-at-the-sand-c",
+          "says": "Official Oberlin College museum catalog record for Howling Wolf's 1874–1875 ledger drawing (1904.1180.5) depicting Cheyenne defenders during the 1864 Sand Creek Massacre."
+        },
+        {
+          "title": "Sand Creek Massacre National Historic Site",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/sand/index.htm",
+          "says": "Documents the November 29, 1864 Sand Creek Massacre in which Cheyenne witnesses including Howling Wolf survived Chivington's attack."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced broken/misspelled URL with verified Allen Memorial Art Museum eMuseum object URL (object 5096)."
+    },
+    {
+      "id": "c54",
+      "claim": "Official Military Division of the Mississippi photographer George N. Barnard (1819–1902) photographed Chattanooga, the 1864 Atlanta Campaign, and wartime ruins in South Carolina, publishing his album 'Photographic Views of Sherman's Campaign' in 1866.",
+      "used_in": "pictures.md scenes 5, 7, 8",
+      "sources": [
+        {
+          "title": "George N. Barnard, Photographic Views of Sherman's Campaign (1866)",
+          "publisher": "The Metropolitan Museum of Art",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/259583",
+          "says": "Catalogs Barnard's 1866 album of sixty-one albumen silver prints documenting Chattanooga, Kennesaw Mountain, Atlanta, Savannah, Columbia, and Charleston."
+        },
+        {
+          "title": "Photographic views of Sherman's campaign, embracing scenes from the occupation of Nashville, the great battles around Chattanooga and Lookout Mountain, the campaign of Atlanta, march to the sea, and the great raid through the Carolinas",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/pictures/item/2012646654/",
+          "says": "Independently documents Barnard's 1864–1866 field negatives and 1866 published portfolio."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c55",
+      "claim": "Confederate forces defeated Opothleyahola's pro-Union Muscogee and Seminole followers at Chustenahlah on December 26, 1861, and Union Indian Home Guard forces under Colonel William A. Phillips reoccupied Fort Gibson in April 1863.",
+      "used_in": "film.json scene 4, names.chustenahlah, names.fortgibson; spec.json features.Fort Gibson",
+      "sources": [
+        {
+          "title": "Civil War Era; Civil War Refugees",
+          "publisher": "The Encyclopedia of Oklahoma History and Culture, Oklahoma Historical Society",
+          "kind": "encyclopedia",
+          "url": "https://www.okhistory.org/publications/enc/entry?entry=CI011",
+          "says": "Documents Colonel William A. Phillips's April 1863 Union reoccupation of Fort Gibson (temporarily Fort Blunt) and the late-1861 battles forcing Opothleyahola's loyalists into Kansas (entry=CI013)."
+        },
+        {
+          "title": "William Addison Phillips",
+          "publisher": "Kansas Historical Society (Kansapedia)",
+          "kind": "archive",
+          "url": "https://www.kshs.org/kansapedia/william-addison-phillips/17094",
+          "says": "Independently confirms Colonel William A. Phillips's command of the Union Indian Home Guard brigade and the April 1863 Union reoccupation of Fort Gibson in Indian Territory."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c56",
+      "claim": "Women shaped both war efforts through intelligence, nursing, and home-front protests: Harriet Tubman served as a Union scout and nurse and guided the June 2, 1863 Combahee River Raid in South Carolina liberating over 700 enslaved people, while food shortages sparked the April 2, 1863 Richmond Bread Riot.",
+      "used_in": "dossier.md Entscheidende Momente, Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Harriet Tubman and the 54th Massachusetts",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/articles/harriet-tubman-and-the-54th-massachusetts.htm",
+          "says": "Documents Harriet Tubman's service in coastal South Carolina as nurse, spy, and scout and her leadership role in the June 1863 Combahee River Raid freeing over 700 enslaved people."
+        },
+        {
+          "title": "Harriet Tubman",
+          "publisher": "American Battlefield Trust",
+          "kind": "museum",
+          "url": "https://www.battlefields.org/learn/biographies/harriet-tubman",
+          "says": "Independently confirms Tubman's Civil War nursing and intelligence work and the June 1863 Combahee River Raid liberating more than 700 enslaved persons."
+        },
+        {
+          "title": "Richmond Bread Riot",
+          "publisher": "Encyclopedia Virginia, Virginia Humanities",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediavirginia.org/entries/richmond-bread-riot/",
+          "says": "Documents the April 2, 1863 women's protest and riot in Richmond over severe wartime inflation and food shortages."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added in Check B to document women's agency and home-front crises noted in Check A Section 6."
+    },
+    {
+      "id": "c57",
+      "claim": "Black Union soldiers protested unequal pay until Congress equalized military pay in June 1864, Congress established the Freedmen's Bureau in March 1865 after the Confiscation Acts of 1861–1862, and in the North Lincoln suspended habeas corpus while facing Peace Democrat ('Copperhead') opposition.",
+      "used_in": "dossier.md Verlauf in Phasen, Wie er endete und Folgen",
+      "sources": [
+        {
+          "title": "Black History Month: The 54th Massachusetts",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/articles/black-history-month-the-54th-massachusetts.htm",
+          "says": "Documents the 54th Massachusetts soldiers' 18-month boycott of unequal pay ($10 minus $3 clothing deduction versus $13 for white soldiers) until Congress equalized pay in June 1864."
+        },
+        {
+          "title": "The Freedmen's Bureau",
+          "publisher": "U.S. National Archives and Records Administration",
+          "kind": "archive",
+          "url": "https://www.archives.gov/research/african-americans/freedmens-bureau",
+          "says": "Documents Congress's establishment of the Bureau of Refugees, Freedmen, and Abandoned Lands on March 3, 1865 to aid formerly enslaved people and war refugees."
+        },
+        {
+          "title": "Guide to Special Collections: Fort McHenry; American Civil War",
+          "publisher": "Maryland State Archives and Encyclopaedia Britannica",
+          "kind": "archive",
+          "url": "https://msa.maryland.gov/msa/speccol/sc2200/sc2221/000028/html/fmc_hist.html",
+          "says": "Documents Lincoln's April 1861 suspension of habeas corpus in Maryland and wartime detention at Fort McHenry; Britannica (britannica.com/event/American-Civil-War) corroborates Confiscation Acts, nationwide habeas corpus suspension, and Peace Democrat opposition."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added in Check B to cover institutional emancipation steps, pay equality, habeas corpus, and Northern political opposition."
+    },
+    {
+      "id": "c58",
+      "claim": "Alongside the Diné, U.S. forces fought Chiricahua Apache bands under Mangas Coloradas and Cochise in 1862–1863 (including the July 1862 Battle of Apache Pass) and forcibly interned hundreds of Mescalero Apache (Ndé) at Bosque Redondo.",
+      "used_in": "spec.json regions.dine_apachen; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "The Apache Wars Part I: Cochise",
+          "publisher": "U.S. National Park Service",
+          "kind": "archive",
+          "url": "https://www.nps.gov/articles/000/the-apache-wars-part-i-cochise.htm",
+          "says": "Documents U.S. military campaigns against the Chiricahua Apache under Cochise and Mangas Coloradas, the July 1862 Battle of Apache Pass, and the January 1863 killing of Mangas Coloradas in U.S. custody."
+        },
+        {
+          "title": "Bosque Redondo Memorial",
+          "publisher": "New Mexico Historic Sites, New Mexico Department of Cultural Affairs",
+          "kind": "museum",
+          "url": "https://www.nmhistoricsites.org/bosque-redondo",
+          "says": "Independently documents the U.S. Army's forced internment of hundreds of Ndé (Mescalero Apache) alongside the Diné at Bosque Redondo until the Mescalero escape in November 1865."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added in Check B so that Apache history named in region dine_apachen is explicitly substantiated in spec.json and dossier.md."
+    }
+  ]
+}

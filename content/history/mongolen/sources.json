@@ -1,0 +1,1311 @@
+{
+  "scenario": "mongolen",
+  "checked": "2026-12-16",
+  "method": "All claims were verified via web search (independent evidence searched before checking given URLs) against primary sources in scholarly editions and university repositories, museum publications, specialist academic reference works (Encyclopaedia Iranica, ChinaKnowledge.de, TDV Islam Ansiklopedisi, Internet Encyclopedia of Ukraine), Cambridge University Press histories, UNESCO, and Encyclopaedia Britannica. Wikipedia was used only to locate primary and academic literature and is never cited as a source. Check B (2026-12-16) independently verified the twenty core claims before reading check-a.md, settled every discrepancy at primary and scholarly sources, eliminated all remaining null URLs and single-publisher pairs, and updated statuses and notes across all edited scenario files.",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "At a kurultai near the sources of the Onon River in 1206, Temüjin was proclaimed Chinggis Khan after uniting the steppe peoples of Mongolia and reorganized his realm on a decimal military-administrative system.",
+      "used_in": "spec.json war, sides[mongolen], region onon_keruelen; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "The Secret History of the Mongols: A Mongolian Epic Chronicle of the Thirteenth Century, §§ 202-208 (trans. Igor de Rachewiltz, ed. John C. Street)",
+          "publisher": "Western Washington University, Western CEDAR (cedar.wwu.edu)",
+          "kind": "primary",
+          "url": "https://cedar.wwu.edu/cedarbooks/4/",
+          "says": "Section 202 records the assembly at the headwaters of the Onon in the Year of the Tiger (1206) proclaiming Temüjin as Chinggis Qan and organizing the people into decimal units and ninety-five thousands (mingghan)."
+        },
+        {
+          "title": "Čengīz Khan",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/cengiz-khan",
+          "says": "Confirms the 1206 quriltai on the Onon, the imperial title Chinggis Khan, and the decimal military-social reorganization."
+        },
+        {
+          "title": "The Legacy of Genghis Khan",
+          "publisher": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History (metmuseum.org)",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/toah/hd/khan1/hd_khan1.htm",
+          "says": "Summarizes Temüjin's unification of the Mongolian steppe tribes and his proclamation as Genghis Khan in 1206."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c02",
+      "claim": "Temüjin defeated the Naimans in western Mongolia by 1204, and in 1207 his eldest son Jochi subjugated the 'Forest Peoples' (Oirats, Yenisei Kirghiz and neighboring taiga tribes) west of Lake Baikal and on the upper Yenisei, receiving the Irtysh and northwestern steppes in his ulus.",
+      "used_in": "spec.json regions altai, waldvoelker, irtysch; dossier.md Vorgeschichte, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "The Secret History of the Mongols, §§ 193-196, 239 (trans. Igor de Rachewiltz)",
+          "publisher": "Western Washington University, Western CEDAR (cedar.wwu.edu)",
+          "kind": "primary",
+          "url": "https://cedar.wwu.edu/cedarbooks/4/",
+          "says": "Narrates the defeat of the Naimans in 1204 and Jochi's 1207 expedition subduing the Forest Peoples (Oirat, Buriyat, Kirghiz and others), whom Chinggis Khan granted to Jochi."
+        },
+        {
+          "title": "Joči",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/joci",
+          "says": "Details Jochi's subjugation of the Siberian Forest Peoples in 1207 and the assignment of his appanage (ulus) centered on the Irtysh and western steppes."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c03",
+      "claim": "Around 1220 Chinggis Khan established a base camp at Karakorum in the Orkhon Valley, which Ögedei Khan enclosed with walls in 1235 as the capital of the unified Mongol Empire.",
+      "used_in": "spec.json region orchon, features city Karakorum; dossier.md Verlauf in Phasen",
+      "sources": [
+        {
+          "title": "William of Rubruck's Account of the Mongols (Itinerarium, 1253-1255)",
+          "publisher": "University of Washington, Silk Road Seattle Project (depts.washington.edu)",
+          "kind": "primary",
+          "url": "https://depts.washington.edu/silkroad/texts/rubruck.html",
+          "says": "Eyewitness description of walled Karakorum, Möngke Khan's court, artisan quarters and religious diversity during Rubruck's 1254 visit (1220 camp and 1235 walls are documented in karakorum.html and Britannica rather than Rubruck)."
+        },
+        {
+          "title": "Karakorum",
+          "publisher": "University of Washington, Silk Road Seattle Project (depts.washington.edu)",
+          "kind": "scholarly",
+          "url": "https://depts.washington.edu/silkroad/cities/mongolia/karakorum.html",
+          "says": "Documents Chinggis Khan's establishment of the Orkhon supply base around 1220 and Ögedei's construction of the walled imperial capital in 1235."
+        },
+        {
+          "title": "Mongol Empire",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Mongol-empire",
+          "says": "Confirms Karakorum in the Orkhon Valley as the imperial capital built up under Ögedei."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Check A: narrowed Rubruck's 'says' to his 1254 eyewitness visit."
+    },
+    {
+      "id": "c04",
+      "claim": "In 1209 Barchuq Art Tegin, the Idiqut of the Uyghur Kingdom of Qocho and Beshbaliq, broke away from Qara Khitai overlordship and voluntarily submitted to Chinggis Khan, supplying Uyghur troops in 1219 and scribes for the Mongol administration.",
+      "used_in": "spec.json region uigurenland, features city Beschbalik; dossier.md Vorgeschichte, Die Seiten",
+      "sources": [
+        {
+          "title": "The Secret History of the Mongols, § 238 (trans. Igor de Rachewiltz)",
+          "publisher": "Western Washington University, Western CEDAR (cedar.wwu.edu)",
+          "kind": "primary",
+          "url": "https://cedar.wwu.edu/cedarbooks/4/",
+          "says": "Records the Uyghur ruler Barchuq voluntarily submitting to Chinggis Khan, who honored him as a 'fifth son' and gave him a daughter in marriage."
+        },
+        {
+          "title": "The Cambridge History of the Mongol Empire (ed. Michal Biran and Hodong Kim)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/339475953C6AECE567FA50F1AED951A7",
+          "says": "Confirms Barchuq Art Tegin's 1209 break with Qara Khitai, his voluntary submission as an autonomous allied ruler in Qocho and Beshbaliq, and Uyghur military and administrative service."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c05",
+      "claim": "Around 1211 the Karluk rulers—including Arslan Khan of Qayaliq and the ruler of Almaliq—submitted voluntarily to Chinggis Khan, while the Öngüt Turks on the Yinshan frontier north of Shanxi had also aligned with him.",
+      "used_in": "spec.json regions siebenstromland, yinshan; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "The Secret History of the Mongols, §§ 190, 235, 239 (trans. Igor de Rachewiltz)",
+          "publisher": "Western Washington University, Western CEDAR (cedar.wwu.edu)",
+          "kind": "primary",
+          "url": "https://cedar.wwu.edu/cedarbooks/4/",
+          "says": "Records Alaqush Digit Quri of the Öngüt aligning with Temüjin against the Naimans and Arslan Qan of the Karluks submitting peacefully to Chinggis Khan."
+        },
+        {
+          "title": "Qarā Ḵeṭāy",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/qara-khetay",
+          "says": "Details the defection of Qara Khitai's eastern vassals—the Uyghurs in 1209 and the Karluk rulers of Qayaliq and Almaliq in 1211—to Chinggis Khan."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c06",
+      "claim": "After raids beginning in 1205 and a siege of the Tangut capital Xingqing (Zhongxing, modern Yinchuan), Western Xia submitted as a tributary to Chinggis Khan in 1210.",
+      "used_in": "spec.json region xixia, features city Xingqing; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Western Xia Dynasty (Xixia)",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "scholarly",
+          "url": "https://www.chinaknowledge.de/History/Altera/xixia.html",
+          "says": "Documents Mongol attacks on the Tangut state from 1205 and Western Xia's tributary submission after the siege of its capital in 1209-1210."
+        },
+        {
+          "title": "Xi Xia",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Xi-Xia",
+          "says": "Confirms Mongol campaigns starting in 1205, the siege of Yinchuan (Xingqing), and the Tangut king's pledge of vassalage in 1210."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c07",
+      "claim": "In 1219 Western Xia refused to supply troops for Chinggis Khan's Khwarazmian campaign and sought anti-Mongol ties; Chinggis Khan launched a punitive final campaign in 1226-1227 that destroyed the Tangut state and its capital Xingqing.",
+      "used_in": "spec.json region xixia; dossier.md Verlauf in Phasen, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "The Secret History of the Mongols, §§ 256, 265-268 (trans. Igor de Rachewiltz)",
+          "publisher": "Western Washington University, Western CEDAR (cedar.wwu.edu)",
+          "kind": "primary",
+          "url": "https://cedar.wwu.edu/cedarbooks/4/",
+          "says": "Relates the Tangut refusal of auxiliary forces for the western campaign and Chinggis Khan's 1226-1227 campaign destroying the Tangut state and executing its last ruler."
+        },
+        {
+          "title": "Xi Xia",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Xi-Xia",
+          "says": "Confirms Western Xia's refusal to provide troops in 1219, its attempt to break away, and its destruction by the Mongols in 1227."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c08",
+      "claim": "Chinggis Khan died in August 1227 in the Liupan Mountains / Qingshui region during the final campaign against Western Xia while Mongol forces besieged Xingqing; primary sources diverge on the cause of death (The Secret History mentions a fever following a hunting fall, whereas the Yuan shi records only fatal illness in camp).",
+      "used_in": "film.json scene 4; dossier.md Verlauf in Phasen, Was unter Historikern umstritten ist; quellen.md mongolen 4",
+      "sources": [
+        {
+          "title": "The Secret History of the Mongols, §§ 265-268 (trans. Igor de Rachewiltz)",
+          "publisher": "Western Washington University, Western CEDAR (cedar.wwu.edu)",
+          "kind": "primary",
+          "url": "https://cedar.wwu.edu/cedarbooks/4/",
+          "says": "Describes Chinggis Khan falling from his horse while hunting wild horses, developing a severe fever, and dying during the Tangut campaign in 1227 shortly before the final destruction of Western Xia."
+        },
+        {
+          "title": "Čengīz Khan",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/cengiz-khan",
+          "says": "Dates Chinggis Khan's death to August 1227 during the campaign against Tangut Xia and compares the Mongolian, Chinese (Yuan shi) and Persian traditions regarding his final illness."
+        },
+        {
+          "title": "Genghis Khan",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Genghis-Khan",
+          "says": "Records his death in August 1227 in northwestern China (Liupan Mountains / Gansu-Ningxia region) during the Xi Xia campaign and notes differing accounts of the cause."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check B: corrected film.json Scene 4.1 ('vor Xingqing') and dossier.md line 40; Chinggis Khan died in the Liupan Mountains / Qingshui area south of besieged Xingqing, and his cause of death remains disputed."
+    },
+    {
+      "id": "c09",
+      "claim": "Chinggis Khan launched war against the Jurchen Jin Dynasty in 1211 (breaking through at Yehuling); in 1214 Jin Emperor Xuanzong moved his capital south from Zhongdu (Yanjing, modern Beijing) to Bianliang (Kaifeng), and Mongol forces captured and sacked Zhongdu in 1215.",
+      "used_in": "spec.json sides[jin], regions yinshan, zhongdu, bianliang, features city Zhongdu, city Bianliang, battle Yehuling 1211; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Jin Dynasty (Jurchens, 1115-1234)",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "scholarly",
+          "url": "https://www.chinaknowledge.de/History/Altera/jin.html",
+          "says": "Details the Mongol invasion from 1211, the Jin court's 1214 move from Zhongdu to Bianliang (Kaifeng), and the starvation, fall and destruction of Zhongdu in 1215."
+        },
+        {
+          "title": "Jin dynasty (1115-1234)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Jin-dynasty-China-Mongolia-1115-1234",
+          "says": "Confirms the 1211 campaign, the 1214 relocation of the Jin capital to Kaifeng (Bianliang), and the capture and sack of Zhongdu in 1215."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c10",
+      "claim": "Around 1212-1213 the Khitan noble Yelü Liuge rebelled against the Jin Dynasty in Liaodong and pledged allegiance to Chinggis Khan, governing Liaodong as an autonomous Mongol vassal.",
+      "used_in": "spec.json region liaodong; dossier.md Vorgeschichte, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "The Cambridge History of China, Vol. 6: Alien Regimes and Border States, 907-1368 (ed. Herbert Franke and Denis Twitchett)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/volume-6-alien-regimes-and-border-states-9071368",
+          "says": "Documents Yelü Liuge's Khitan uprising against Jin in Liaodong from 1212 and his submission and military support to Chinggis Khan."
+        },
+        {
+          "title": "Political History of the Yuan Period",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "scholarly",
+          "url": "https://www.chinaknowledge.de/History/Yuan/yuan-event.html",
+          "says": "Describes Khitan defections in Liaodong under Yelü Liuge and early Mongol vassal rule in southwestern Manchuria."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c11",
+      "claim": "In 1215 the former Jin commander Puxian Wannu broke away to establish the separatist Jurchen kingdom of Dongzhen / Eastern Xia (Dongxia) in eastern Manchuria, which lasted until Mongol forces under Ögedei's son Güyük captured him in 1233.",
+      "used_in": "spec.json region mandschurei; dossier.md Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "The Cambridge History of the Mongol Empire (ed. Michal Biran and Hodong Kim)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/339475953C6AECE567FA50F1AED951A7",
+          "says": "Confirms Puxian Wannu's separatist Eastern Xia (Dongxia) regime in Manchuria from 1215 until its subjugation by Güyük's Mongol expedition in 1233."
+        },
+        {
+          "title": "The Cambridge History of China, Vol. 6: Alien Regimes and Border States, 907-1368 (ed. Herbert Franke and Denis Twitchett)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/volume-6-alien-regimes-and-border-states-9071368",
+          "says": "Covers Puxian Wannu's 1215 breakaway kingdom (Dongzhen / Eastern Xia) on Jin's northeastern periphery and its elimination by the Mongols in 1233."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent Cambridge collective volumes by different chapter authors (Herbert Franke / Thomas Allsen in 1994; Biran and Kim contributors in 2023)."
+    },
+    {
+      "id": "c12",
+      "claim": "In 1217 Chinggis Khan appointed his general Muqali as guowang (prince/viceroy) in North China; relying heavily on Khitan, Jurchen and Han Chinese auxiliaries, Muqali took major Shanxi cities (Taiyuan, Pingyang) in 1218 and campaigned in Shandong in 1220-1221 before dying in 1223.",
+      "used_in": "spec.json regions zhongdu, hedong, shandong; dossier.md Vorgeschichte, Verlauf in Phasen, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Mengda beilu (蒙韃備錄, 1221, by Song envoy Zhao Gong)",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "primary",
+          "url": "https://www.chinaknowledge.de/Literature/Misc/mengdabeilu.html",
+          "says": "Eyewitness report from Zhao Gong's 1221 mission to Muqali at Yanjing describing Muqali's viceregal authority (guowang) and multi-ethnic forces campaigning against Jin."
+        },
+        {
+          "title": "The Cambridge History of China, Vol. 6: Alien Regimes and Border States, 907-1368 (ed. Herbert Franke and Denis Twitchett)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/volume-6-alien-regimes-and-border-states-9071368",
+          "says": "Details Muqali's 1217 investiture as guowang, his heavily non-Mongol auxiliary army, and his 1217-1223 campaigns across Hebei, Shanxi (1218) and Shandong (1220-1221)."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c13",
+      "claim": "From 1214-1215 Jin control in Shandong was fractured by the 'Red Coats' (Hong'ao) peasant rebellions (backed by Song from 1218) while the Jin court created 'Nine Dukes' (Jiugong) in 1220 to defend northern provinces, yet firmly retained Henan (Bianliang), Guanzhong (Jingzhao and Tongguan) and western Shaanxi (Qin-Feng) into the 1230s.",
+      "used_in": "spec.json regions shandong, bianliang, guanzhong, qinfeng; dossier.md Die Seiten, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Jin shi (金史, History of Jin), annals and biographies on the Hong'ao uprisings and the Nine Dukes (Jiugong, Xingding 4 / 1220)",
+          "publisher": "Chinese Text Project (ctext.org)",
+          "kind": "primary",
+          "url": "https://ctext.org/wiki.pl?if=en&res=469231",
+          "says": "Records the Red Coat uprisings in Shandong and Emperor Xuanzong's enfeoffment of Nine Dukes in the 2nd month of Xingding 4 (1220) across contested northern circuits while defending Henan and Shaanxi/Qin-Feng."
+        },
+        {
+          "title": "The Cambridge History of China, Vol. 6: Alien Regimes and Border States, 907-1368 (ed. Herbert Franke and Denis Twitchett)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/volume-6-alien-regimes-and-border-states-9071368",
+          "says": "Analyzes the Red Coat rebellions in Shandong (from c. 1214-1215, supported by Song from 1218), Jin's 1220 Nine Dukes policy, and Jin's entrenched defense of Henan and Shaanxi behind Tongguan until 1231-1234."
+        },
+        {
+          "title": "Jin Dynasty (Jurchens, 1115-1234)",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "scholarly",
+          "url": "https://www.chinaknowledge.de/History/Altera/jin.html",
+          "says": "Documents the loss of northern circuits, internal rebellions in Shandong, and Jin's defense of Henan and Shaanxi after 1214."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check B: supplied verified ctext.org URL for Jin shi and refined spec.json region shandong to distinguish the 1214/15 start of the Red Coat uprising from 1218 Song intervention."
+    },
+    {
+      "id": "c14",
+      "claim": "After major levee breaches in 1194 under the Jin Dynasty, a southern branch of the Yellow River shifted south of the Shandong Peninsula toward the Huai River basin.",
+      "used_in": "spec.json features river Gelber Fluss (Huang He); dossier.md Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Yellow River (Huang He) - Physical features and historical course shifts",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Yellow-River",
+          "says": "Documents the 1194 levee breaches that directed the Yellow River south of the Shandong Peninsula into the Huai drainage system, a southerly course maintained until the 1850s."
+        },
+        {
+          "title": "The Cambridge History of China, Vol. 6: Alien Regimes and Border States, 907-1368",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/volume-6-alien-regimes-and-border-states-9071368",
+          "says": "Discusses the late-12th- and early-13th-century Yellow River floods and southerly course shifts affecting Shandong and the Jin-Song borderlands."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c15",
+      "claim": "From 1217 to 1224 the Jin Dynasty and the Southern Song Dynasty fought a war along the Huai River and Qinling frontier, and in 1221 Song dispatched the envoy Zhao Gong to Muqali's Mongol headquarters at Yanjing.",
+      "used_in": "spec.json sides[song], region huainan; dossier.md Die Seiten, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Mengda beilu (蒙韃備錄, 1221)",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "primary",
+          "url": "https://www.chinaknowledge.de/Literature/Misc/mengdabeilu.html",
+          "says": "Records Zhao Gong's 1221 diplomatic mission from Southern Song to Muqali in Yanjing amid concurrent Song and Mongol hostilities against Jin."
+        },
+        {
+          "title": "The Cambridge History of China, Vol. 6: Alien Regimes and Border States, 907-1368",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/volume-6-alien-regimes-and-border-states-9071368",
+          "says": "Covers Jin's 1217 attack on Southern Song after Song withheld tribute, the Jin-Song war of 1217-1224, and Song diplomatic contacts with the Mongols."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c16",
+      "claim": "Under Ögedei Khan (elected Great Khan in 1229), Mongol forces outflanked Tongguan (1231-1232), captured Bianliang in 1233, and—in alliance with Southern Song troops—took Caizhou in early 1234, where Emperor Aizong abdicated to Wanyan Chenglin (Emperor Mo) before committing suicide and Chenglin fell in the assault, extinguishing the Jin Dynasty.",
+      "used_in": "spec.json region bianliang, features battle Caizhou 1234; dossier.md Verlauf in Phasen, Entscheidende Momente, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Jin Dynasty (Jurchens, 1115-1234)",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "scholarly",
+          "url": "https://www.chinaknowledge.de/History/Altera/jin.html",
+          "says": "Details Ögedei's final offensive, the fall of Kaifeng (Bianliang) in 1233, and the joint Mongol-Song capture of Caizhou in 1234, where Aizong abdicated to Wanyan Chenglin before hanging himself and Chenglin died in battle."
+        },
+        {
+          "title": "Jin dynasty (1115-1234)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Jin-dynasty-China-Mongolia-1115-1234",
+          "says": "Confirms the Mongol-Song alliance against Jin and the final collapse of the Jin Dynasty at Caizhou in 1234."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check A & B: corrected dossier.md Phase 2 so Emperor Aizong's abdication to Wanyan Chenglin (Emperor Mo, killed in battle hours later) precedes Aizong's suicide."
+    },
+    {
+      "id": "c17",
+      "claim": "After Jin's collapse in 1234 and Song's attempt to reclaim Henan, decades of war began between the Mongols and the Southern Song Dynasty (1235-1279), fought across Sichuan, Jinghu (including the key Han River fortress Xiangyang) and Huainan while Lin'an (Hangzhou) served as Song capital.",
+      "used_in": "spec.json sides[song], regions sichuan, jinghu, huainan, jiangnan, lingnan, features city Lin'an, fort Xiangyang; dossier.md Die Seiten, Verlauf in Phasen, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Yuan Dynasty (1271-1368) / Political History of the Yuan Period",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "scholarly",
+          "url": "https://www.chinaknowledge.de/History/Yuan/yuan-event.html",
+          "says": "Traces the outbreak of the Mongol-Song war after 1234, the protracted fighting along the Huai, Han (Xiangyang) and Sichuan fronts, and the eventual fall of Lin'an in 1276 and Song in 1279."
+        },
+        {
+          "title": "Yuan Dynasty (1271-1368)",
+          "publisher": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History (metmuseum.org)",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/toah/hd/yuan/hd_yuan.htm",
+          "says": "Summarizes the multi-decade Mongol conquest of the Southern Song Dynasty and its capital Hangzhou (Lin'an), completed only under Kublai Khan in 1279."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c18",
+      "claim": "In early 1219 Mongol and Goryeo forces jointly defeated Khitan insurgents at Kangdong; from 1231 to 1259 the Mongols launched repeated destructive invasions of Goryeo while the Choe military regime moved the royal court to Ganghwa Island until Goryeo submitted as a vassal in 1259.",
+      "used_in": "spec.json region goryeo, features city Gaegyeong; dossier.md Verlauf in Phasen, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Goryeo Dynasty",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Goryeo-dynasty",
+          "says": "Covers the Choe military dictatorship, the 1231-1259 Mongol invasions of Korea, the court's refuge on Ganghwa Island from 1232, and the 1259 submission to Mongol suzerainty."
+        },
+        {
+          "title": "The Cambridge History of the Mongol Empire (ed. Michal Biran and Hodong Kim)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/339475953C6AECE567FA50F1AED951A7",
+          "says": "Documents the 1219 Kangdong coalition against fleeing Khitans, subsequent diplomatic breakdown, repeated Mongol campaigns between 1231 and 1259, and Goryeo's eventual integration as an autonomous tributary kingdom."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c19",
+      "claim": "In 1218 the Mongol general Jebe defeated the Naiman usurper Küchlüg and annexed the Qara Khitai (Western Liao) territories of Semirechye (Balasaghun) and the Tarim Basin (Kashgar), bringing the Mongol Empire directly onto the Syr Darya frontier of the Khwarazmian Empire.",
+      "used_in": "spec.json regions siebenstromland, kaschgar, features city Balasagun, city Kaschgar; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Qarā Ḵeṭāy",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/qara-khetay",
+          "says": "Details Küchlüg's usurpation in Qara Khitai and Jebe's 1218 campaign taking Balasaghun and Kashgar, eliminating Qara Khitai and creating a shared border with Khwarazm."
+        },
+        {
+          "title": "The Secret History of the Mongols, § 237 (trans. Igor de Rachewiltz)",
+          "publisher": "Western Washington University, Western CEDAR (cedar.wwu.edu)",
+          "kind": "primary",
+          "url": "https://cedar.wwu.edu/cedarbooks/4/",
+          "says": "Independent Mongolian primary account of Chinggis Khan dispatching Jebe to pursue, defeat and kill the Naiman prince Güchülüg (Küchlüg)."
+        },
+        {
+          "title": "JAHĀNGOŠĀ-YE JOVAYNI ('Ata-Malik Juvayni, trans. J. A. Boyle, History of the World-Conqueror)",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/jahangosa-ye-jovayni",
+          "says": "Summarizes Juvayni Book I on Küchlüg's rule in Balasaghun and Kashgar and his pursuit and execution by Jebe's Mongol force in 1218."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Check A & B: fixed Iranica slug jahangosa-ye-jovayni and added independent primary source Secret History § 237."
+    },
+    {
+      "id": "c20",
+      "claim": "In spring 1219 Khwarazmshah Ala al-Din Muhammad II held Khwarazm (Gurganj/Urgench), Transoxiana (Bukhara, Samarqand, Otrar), Fergana, Khorasan (Merv, Nishapur, Herat), former Ghurid Afghanistan (Balkh, Ghazna), Mazandaran/Tabaristan (since the 1210 Bavandid collapse), Persian Iraq/Jibal (taken 1217) and tributary suzerainty over Salghurid Fars (1217-1218), while Eldiguzid Atabeg Özbeg in Azerbaijan (Tabriz) remained a locally autonomous ruler after acknowledging Khwarazmian suzerainty in 1217-1218.",
+      "used_in": "spec.json sides[choresm], regions choresm, transoxanien, fergana, chorasan, ghazna, tabaristan, dschibal, fars, aserbaidschan; dossier.md Die Seiten, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "KHWARAZMSHAHS iii. The Line of Anuštigin",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/khwarazmshah/iii-the-line-of-anustigin/",
+          "says": "Maps Muhammad II's rapid expansion across Transoxiana, Fergana, Khorasan, former Ghurid Ghazna (1215), Mazandaran and western Iran (1217) prior to the 1219 Mongol invasion."
+        },
+        {
+          "title": "ATĀBAKĀN-E FĀRS and ATĀBAKĀN-E ĀḎARBĀYJĀN (and ĀL-E BĀVAND)",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/atabakan-e-fars",
+          "says": "Confirms Salghurid Atabeg Sa'd I's 1217-1218 tributary submission in Fars, Eldiguzid Atabeg Özbeg's autonomous rule in Azerbaijan until Jalal al-Din's 1225 takeover (atabakan-e-azarbayjan), and Khwarazmian control of Tabaristan after 1210."
+        },
+        {
+          "title": "Ibn al-Athir: On The Tatars, 1220-1221 CE (excerpt from al-Kamil fi al-ta'rikh via E. G. Browne)",
+          "publisher": "Fordham University, Internet Medieval Sourcebook (sourcebooks.fordham.edu)",
+          "kind": "primary",
+          "url": "https://sourcebooks.fordham.edu/source/1220al-Athir-mongols.asp",
+          "says": "Contemporary Arabic chronicle excerpt describing Muhammad II's domains in Transoxiana and Khorasan and Mongol advances toward western Iran and Azerbaijan."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Check A: Muhammad II assigned Kerman to Ghiyath al-Din Pirshah in 1217 (confirmed via Iranica Kerman v.); narrowed Fordham Ibn al-Athir excerpt description."
+    },
+    {
+      "id": "c21",
+      "claim": "In 1218 Inalchuq (Ghayir Khan), the Khwarazmian governor of Otrar, arrested a Mongol-backed trade caravan of roughly 450 merchants and executed them; when Muhammad II then put Chinggis Khan's chief envoy to death, Chinggis Khan assembled his forces on the Irtysh and invaded Transoxiana in late 1219.",
+      "used_in": "spec.json war, regions altai, irtysch, transoxanien, features fort Otrar; dossier.md Vorgeschichte, Verlauf in Phasen",
+      "sources": [
+        {
+          "title": "Otrār",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/otrar",
+          "says": "Details Inalchuq Ghayir Khan's 1218 arrest and execution of Chinggis Khan's caravan of about 450 merchants at Otrar, the murder of the subsequent envoy, and the 1219 Mongol siege of Otrar."
+        },
+        {
+          "title": "The Secret History of the Mongols, § 254 (trans. Igor de Rachewiltz)",
+          "publisher": "Western Washington University, Western CEDAR (cedar.wwu.edu)",
+          "kind": "primary",
+          "url": "https://cedar.wwu.edu/cedarbooks/4/",
+          "says": "Independent Mongolian account recording the Khwarazmian murder of Chinggis Khan's envoy Uquna and his party, prompting Chinggis Khan's western campaign."
+        },
+        {
+          "title": "Genghis Khan",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Genghis-Khan",
+          "says": "Confirms the 1218 massacre of the Mongol trade caravan at Otrar, the execution of Chinggis Khan's ambassador, and the resulting 1219 invasion of Khwarazm."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Check B: added independent primary (Secret History § 254) and encyclopedia (Britannica) sources alongside Iranica."
+    },
+    {
+      "id": "c22",
+      "claim": "Between late 1219 and 1221 Mongol armies captured Otrar, Bukhara (February 1220), Samarqand (1220) and the Khwarazmian capital Gurganj/Urgench (1221), while Khwarazmshah Muhammad II fled across Iran and died on a Caspian island in December 1220 or January 1221.",
+      "used_in": "spec.json regions transoxanien, choresm, tabaristan, features city Buchara, city Samarkand, city Gurgandsch; dossier.md Verlauf in Phasen",
+      "sources": [
+        {
+          "title": "Bukhara iii. After the Mongol Invasion",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/bukhara-iii",
+          "says": "Dates Chinggis Khan's entry into Bukhara to February 1220 (citadel twelve days later), followed by Samarqand and the collapse of Transoxiana."
+        },
+        {
+          "title": "KHWARAZMSHAHS iii. The Line of Anuštigin",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/khwarazmshah/iii-the-line-of-anustigin",
+          "says": "Documents the fall of Otrar, Transoxiana, and Urgench (1221) and Muhammad II's flight and death on a Caspian island near Abaskun in Shawwal 617 (Dec 1220/Jan 1221)."
+        },
+        {
+          "title": "Ibn al-Athir: On The Tatars, 1220-1221 CE (excerpt)",
+          "publisher": "Fordham University, Internet Medieval Sourcebook (sourcebooks.fordham.edu)",
+          "kind": "primary",
+          "url": "https://sourcebooks.fordham.edu/source/1220al-Athir-mongols.asp",
+          "says": "Contemporary Arabic account of the fall of Bukhara and Samarqand and Jebe and Subutai's pursuit of Muhammad II toward the Caspian Sea."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check A & B: refined winter 1220/1221 dating (Shawwal 617 AH = Dec 1220/Jan 1221) across spec.json, dossier.md and story.json."
+    },
+    {
+      "id": "c23",
+      "claim": "In 1221 Tolui devastated the Khorasanian cities of Merv and Nishapur, while Muhammad II's son Jalal al-Din Mingburnu defeated a Mongol force at Parwan before Chinggis Khan crushed his army on the Indus River in November 1221; Jalal al-Din escaped across the river and fought on until his death in 1231.",
+      "used_in": "spec.json sides[choresm], regions chorasan, ghazna, features city Merw, city Nischapur, city Herat, city Ghazna, battle Indus 1221; dossier.md Verlauf in Phasen",
+      "sources": [
+        {
+          "title": "NISHAPUR i. Historical Geography and History / KHORASAN vii",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/nishapur-1-historical-geography-and-history",
+          "says": "Documents Tolui's 1221 Khorasan campaign and the devastating sacks of Nishapur and Merv."
+        },
+        {
+          "title": "KHWARAZMSHAHS iii. The Line of Anuštigin",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/khwarazmshah/iii-the-line-of-anustigin/",
+          "says": "Covers Jalal al-Din's resistance in Afghanistan (Parwan), his defeat by Chinggis Khan on the Indus in late 1221, his flight to India, and his later campaigns in Iran and the Caucasus until his death in 1231."
+        },
+        {
+          "title": "The Secret History of the Mongols, §§ 257-260 (trans. Igor de Rachewiltz)",
+          "publisher": "Western Washington University, Western CEDAR (cedar.wwu.edu)",
+          "kind": "primary",
+          "url": "https://cedar.wwu.edu/cedarbooks/4/",
+          "says": "Independent Mongolian account of Jalal al-Din's initial victory over Shigi Qutuqu near Parwan and Chinggis Khan's pursuit and defeat of Jalal al-Din at the Shin (Indus) River."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c24",
+      "claim": "From 1220 to 1223 the Mongol commanders Jebe and Subutai circled the Caspian Sea: they defeated Georgian armies under King George IV Lasha in 1220-1221, crossed the Caucasus into the Alan and Kipchak (Cuman) steppes, and raided the Crimean port of Sudak.",
+      "used_in": "spec.json regions dschibal, georgien, donsteppe, pontische_steppe; dossier.md Verlauf in Phasen",
+      "sources": [
+        {
+          "title": "Ibn al-Athir: On The Tatars, 1220-1221 CE (excerpt; plus fuller al-Kamil fi al-ta'rikh entries for 1222-1223)",
+          "publisher": "Fordham University, Internet Medieval Sourcebook (sourcebooks.fordham.edu)",
+          "kind": "primary",
+          "url": "https://sourcebooks.fordham.edu/source/1220al-Athir-mongols.asp",
+          "says": "The Fordham excerpt records the 1220-1221 advance toward Azerbaijan and the Caucasus; the 1222-1223 crossings of Derbent, Alan/Kipchak battles, and raid on Sudak appear in later years of Ibn al-Athir's al-Kamil (trans. D. S. Richards)."
+        },
+        {
+          "title": "Cumans / Kalka River",
+          "publisher": "Internet Encyclopedia of Ukraine, Canadian Institute of Ukrainian Studies (encyclopediaofukraine.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.encyclopediaofukraine.com/display.asp?linkPath=pages%5CK%5CA%5CKalkaRiver.htm",
+          "says": "Traces Jebe and Subutai's march through Transcaucasia across the Caucasus into the Cuman steppes in 1222-1223."
+        },
+        {
+          "title": "Golden Horde",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/golden-horde",
+          "says": "Covers Jebe and Subutai's 1221-1223 reconnaissance across the Caucasus against the Alans and Kipchaks and their raid on Crimea (Sudak) prior to the Battle of the Kalka River."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Check A & B: clarified scope of Fordham's 1220-1221 Ibn al-Athir excerpt and added Iranica Golden Horde alongside Internet Encyclopedia of Ukraine so the 1222-1223 phase has two independent verified online sources."
+    },
+    {
+      "id": "c25",
+      "claim": "Cuman Khan Köten (Kotyan) appealed to his son-in-law Prince Mstislav Mstislavich of Halych (who fought Hungarian forces for Halych from 1219 and finally expelled Prince Coloman in 1221 while Danylo Romanovych held Volhynia) and other Rus' princes; on 31 May 1223 Jebe and Subutai crushed the allied Cuman-Rus' army at the Kalka River, before the corps suffered a setback in Volga Bulgaria on its return eastward while Jebe disappeared from the historical record.",
+      "used_in": "spec.json sides[rus], sides[kiptschaken], regions pontische_steppe, kiew, galitsch, wolgabulgarien, features battle Kalka 1223; film.json scene 3; dossier.md Die Seiten, Verlauf in Phasen, Bündnisse als Teams, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "The Chronicle of Novgorod, 1016-1471 (trans. Robert Michell and Nevill Forbes, 1914)",
+          "publisher": "Fordham University, Internet Medieval Sourcebook (sourcebooks.fordham.edu)",
+          "kind": "primary",
+          "url": "https://sourcebooks.fordham.edu/source/novgorod1.asp",
+          "says": "Contemporary Rus' chronicle entry for 1223/1224 recording Kotyan's appeal to the Rus' princes, Mstislav Mstislavich and Mstislav Romanovich's march to the Kalka, and the catastrophic Rus'-Polovtsian defeat."
+        },
+        {
+          "title": "Kalka River (and entries on Cumans and Mstyslav Mstyslavych)",
+          "publisher": "Internet Encyclopedia of Ukraine (encyclopediaofukraine.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.encyclopediaofukraine.com/display.asp?linkPath=pages%5CK%5CA%5CKalkaRiver.htm",
+          "says": "Confirms Mstyslav's 1219-1221 struggle against Polish-Hungarian forces ending in his 1221 capture of Halych alongside Danylo in Volhynia, Kotyan's alliance with the Rus' princes, and the Mongol victory at the Kalka River on 31 May 1223."
+        },
+        {
+          "title": "Golden Horde (citing Ibn al-Athir, al-Kamil fi al-ta'rikh)",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/golden-horde",
+          "says": "Independent Islamic tradition via Ibn al-Athir records the Mongol defeat of the Kipchak-Rus' coalition and the subsequent ambush of the returning Mongols by the Volga Bulgars in late 1223."
+        }
+      ],
+      "status": "disputed",
+      "note": "Check B: corrected Halych chronology in spec.json and dossier.md (contested from 1219, Coloman finally expelled 1221) and updated film.json Scene 3.4 & dossier.md so only Subutai's return is stated as fact while Jebe's disappearance/death (1223-1224) remains open."
+    },
+    {
+      "id": "c26",
+      "claim": "At the start of Batu Khan and Subutai's western campaign (1236-1242), Mongol armies conquered and devastated Volga Bulgaria (Bolgar, Bilär) in 1236 and subdued the Kipchak/Cuman tribes and Alans across the Pontic-Caspian steppes (1236-1239).",
+      "used_in": "spec.json regions wolgabulgarien, ostkiptschak, untere_wolga, donsteppe, features city Bolgar; dossier.md Verlauf in Phasen",
+      "sources": [
+        {
+          "title": "Golden Horde",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/golden-horde",
+          "says": "Documents the 1236 destruction of Volga Bulgaria and the subjugation of the Kipchak steppes and North Caucasian Alans during Batu's western campaign."
+        },
+        {
+          "title": "Batu Khan / Cumans",
+          "publisher": "Internet Encyclopedia of Ukraine (encyclopediaofukraine.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.encyclopediaofukraine.com/display.asp?linkPath=pages%5CB%5CA%5CBatuKhan.htm",
+          "says": "Confirms Batu Khan's conquest of the Volga Bulgars in 1236 and the Cumans/Kipchaks across the southern steppes."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c27",
+      "claim": "In December 1237 Batu's army stormed and destroyed Ryazan, then in February 1238 captured Vladimir and on 4 March 1238 defeated and killed Grand Prince Yuri II of Vladimir-Suzdal at the Sit River; the spring thaw halted the march short of Novgorod, which later accepted tribute obligations.",
+      "used_in": "spec.json sides[rus], regions rjasan, wladimir, nowgorod, features city Wladimir, city Nowgorod, battle Sit 1238; dossier.md Verlauf in Phasen",
+      "sources": [
+        {
+          "title": "The Chronicle of Novgorod, 1016-1471 (trans. Robert Michell and Nevill Forbes, 1914)",
+          "publisher": "Fordham University, Internet Medieval Sourcebook (sourcebooks.fordham.edu)",
+          "kind": "primary",
+          "url": "https://sourcebooks.fordham.edu/source/novgorod1.asp",
+          "says": "Contemporary Rus' chronicle detailing the destruction of Ryazan (Dec 1237), the fall of Vladimir (Feb 1238), Grand Prince Yuri's death on the Sit River (4 March 1238), the sack of Torzhok, and the Mongol turn back before Novgorod."
+        },
+        {
+          "title": "Golden Horde",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Golden-Horde",
+          "says": "Confirms Batu's 1237-1238 conquest of Ryazan and Vladimir-Suzdal, the sparing of Novgorod from direct sack, and the imposition of Golden Horde tribute and census administration over the Rus' principalities."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c28",
+      "claim": "Batu's forces took Pereyaslavl and Chernigov in 1239, stormed and devastated Kiev on 6 December 1240, overran Galicia-Volhynia, and invaded Poland and Hungary in 1241 before withdrawing in 1242 to establish the Jochid Ulus (Golden Horde) on the lower Volga around Sarai.",
+      "used_in": "spec.json regions kiew, galitsch, untere_wolga, features city Kiew, city Galitsch; dossier.md Verlauf in Phasen, Folgen",
+      "sources": [
+        {
+          "title": "Batu Khan",
+          "publisher": "Internet Encyclopedia of Ukraine (encyclopediaofukraine.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.encyclopediaofukraine.com/display.asp?linkPath=pages%5CB%5CA%5CBatuKhan.htm",
+          "says": "Documents the 1239 capture of Pereyaslav and Chernihiv, the fall and destruction of Kyiv on 6 December 1240, the devastation of Galicia-Volhynia, the 1241 Central European campaigns, and Batu's establishment of Sarai on the lower Volga."
+        },
+        {
+          "title": "The Journey of Friar John of Pian de Carpine to the Court of Kuyuk Khan, 1245-1247",
+          "publisher": "University of Washington, Silk Road Seattle Project (depts.washington.edu)",
+          "kind": "primary",
+          "url": "https://depts.washington.edu/silkroad/texts/carpini.html",
+          "says": "Eyewitness account from 1246 describing the recent devastation of Kiev, strewn bones across the steppe, and Batu's camp on the lower Volga."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c29",
+      "claim": "From 1236 Mongol forces under Chormaqan subjugated Georgia and Greater Armenia as tributary vassals, and in late June / early July 1243 (dated 26 June or 3 July 1243 across primary chronicles) his successor Baiju defeated Sultan Kaykhusraw II of the Seljuk Sultanate of Rum at Köse Dağ east of Sivas, reducing Rum to Mongol vassalage.",
+      "used_in": "spec.json regions georgien, rum, features city Tiflis, city Konya, battle Köse Dağ 1243; film.json scene 6; dossier.md Verlauf in Phasen; quellen.md mongolen 6",
+      "sources": [
+        {
+          "title": "Bāyjū (Baiju)",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/bayju",
+          "says": "Details Chormaqan's conquest of Transcaucasia from 1236 and Baiju's decisive victory over Seljuk Sultan Kaykhusraw II at Köse Dağ on 6 Muharram 641 / 26 June 1243, reducing the Sultanate of Rum to Mongol vassalage."
+        },
+        {
+          "title": "Kösedağ Savaşı",
+          "publisher": "TDV İslâm Ansiklopedisi (islamansiklopedisi.org.tr)",
+          "kind": "scholarly",
+          "url": "https://islamansiklopedisi.org.tr/kosedag-savasi",
+          "says": "Places the Kösedağ battlefield east of Sivas (between Zara and Suşehri above the Kelkit valley, matching spec.json's 37.95 E, 39.90 N) and dates the battle after Ibn Bibi to 14 Muharram 641 / 3 July 1243."
+        },
+        {
+          "title": "Seljuq",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Seljuq",
+          "says": "Confirms the 1243 Mongol defeat of the Seljuqs of Rum at Köse Dağ and their reduction to tributary vassalage."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check B settlement: confirmed spec.json coordinates (37.95 E, 39.90 N between Zara and Suşehri east of Sivas) against Check A's confusion with modern Köse in Gümüşhane, replaced null URL with TDV İslâm Ansiklopedisi and Britannica Seljuq, and noted the 26 June vs. 3 July 1243 date variant."
+    },
+    {
+      "id": "c30",
+      "claim": "After troops dispatched by Ögedei's son Prince Köden raided central Tibet in 1240, the Tibetan Buddhist leader Sakya Pandita met Köden at Liangzhou in 1247 to establish Tibetan submission, followed by further Mongol expeditions in 1252-1253.",
+      "used_in": "spec.json region tibet; dossier.md Verlauf in Phasen, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Sakya Pandita",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Sakya-Pandita",
+          "says": "Covers Köden's 1240 intervention in Tibet and Sakya Pandita's journey to Köden's court in Liangzhou (1247), initiating Mongol overlordship through the Sakya hierarchy."
+        },
+        {
+          "title": "The Cambridge History of China, Vol. 6: Alien Regimes and Border States, 907-1368",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/volume-6-alien-regimes-and-border-states-9071368",
+          "says": "Details the 1240 Tibetan raid, the 1247 Liangzhou talks between Köden and Sakya Pandita, and Möngke's 1252-1253 military-administrative incorporation of Tibet."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c31",
+      "claim": "Elected Great Khan in 1251, Möngke Khan launched major offensives in East and West Asia; in 1253-1254 his brother Kublai and general Uriyangkhadai conquered the independent Dali Kingdom in Yunnan to outflank Southern Song.",
+      "used_in": "spec.json sides[mongolen], region dali, features city Dali; dossier.md Verlauf in Phasen",
+      "sources": [
+        {
+          "title": "Dali Kingdom (大理)",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "scholarly",
+          "url": "https://www.chinaknowledge.de/History/Altera/dali.html",
+          "says": "Documents the independent Duan-ruled Kingdom of Dali in Yunnan and its conquest in 1253-1254 by Mongol armies under Kublai and Uriyangkhadai."
+        },
+        {
+          "title": "Möngke / Mongol Empire",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Mongol-empire",
+          "says": "Confirms Möngke's 1251 election as Great Khan at Karakorum and his dispatch of Kublai against Dali (conquered 1253) and Hülegü into Southwest Asia."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c32",
+      "claim": "Marching west under Möngke's mandate, Hülegü dismantled the Nizari Ismaili network of mountain strongholds in Iran and captured and destroyed Alamut in 1256 after Imam Rukn al-Din Khurshah surrendered.",
+      "used_in": "spec.json region tabaristan, features fort Alamut; dossier.md Verlauf in Phasen",
+      "sources": [
+        {
+          "title": "Hulāgu Khan",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/hulagu-khan",
+          "says": "Details Hülegü's 1256 campaign against the Nizari Ismailis, Rukn al-Din Khurshah's surrender, and the capture and demolition of Alamut."
+        },
+        {
+          "title": "ALAMŪT",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/alamut",
+          "says": "Documents the autonomous Nizari Ismaili fortress state in the Alborz region and its destruction by Hülegü's Mongol forces in late 1256."
+        },
+        {
+          "title": "The Art of the Ilkhanid Period (1256-1353)",
+          "publisher": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History (metmuseum.org)",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/toah/hd/ilkh/hd_ilkh.htm",
+          "says": "Marks 1256 as the beginning of Hülegü's rule in Iran with the subjugation of the Ismailis at Alamut."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Check A: fixed unverified Iranica slug alamut-index -> alamut."
+    },
+    {
+      "id": "c33",
+      "claim": "In January-February 1258 Hülegü besieged, stormed and sacked Baghdad and executed the Abbasid Caliph al-Musta'sim, ending Abbasid rule in Mesopotamia.",
+      "used_in": "spec.json region bagdad, features city Bagdad; dossier.md Verlauf in Phasen, Entscheidende Momente, Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Hulāgu Khan",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/hulagu-khan",
+          "says": "Narrates the siege of Baghdad in January-February 1258, the sack of the city from February 10, and the execution of Caliph al-Musta'sim on February 20, 1258."
+        },
+        {
+          "title": "BAGHDAD ii. From the Mongol Invasion to the Ottoman Occupation",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/baghdad/baghdad-iranian-connection-ii/",
+          "says": "Examines the 1258 Mongol capture and plunder of Baghdad, the end of the Abbasid Caliphate there, and its transformation into an Ilkhanid provincial city."
+        },
+        {
+          "title": "The Art of the Ilkhanid Period (1256-1353)",
+          "publisher": "The Metropolitan Museum of Art, Heilbrunn Timeline of Art History (metmuseum.org)",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/toah/hd/ilkh/hd_ilkh.htm",
+          "says": "Independent museum overview confirming Hülegü's 1258 capture of Baghdad and overthrow of the Abbasid Caliphate."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c34",
+      "claim": "In August 1259 Great Khan Möngke died while personally besieging the Southern Song mountain fortress of Diaoyucheng (at Hezhou in Sichuan); sources give differing explanations, mostly epidemic illness (such as dysentery) in the camp and in some accounts wounds from Song siege weapons.",
+      "used_in": "spec.json region sichuan, features fort Diaoyucheng; dossier.md Verlauf in Phasen, Entscheidende Momente, Was unter Historikern umstritten ist",
+      "sources": [
+        {
+          "title": "Political History of the Yuan Period",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "scholarly",
+          "url": "https://www.chinaknowledge.de/History/Yuan/yuan-event.html",
+          "says": "Documents Möngke's personal Sichuan campaign and his death in summer 1259 during the siege of Diaoyucheng (Hezhou)."
+        },
+        {
+          "title": "The Cambridge History of China, Vol. 6: Alien Regimes and Border States, 907-1368",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/volume-6-alien-regimes-and-border-states-9071368",
+          "says": "Discusses Möngke's August 1259 death at Diaoyucheng in Sichuan, comparing accounts attributing it to dysentery/epidemic disease versus wounds inflicted during the siege."
+        }
+      ],
+      "status": "disputed",
+      "note": "Check A & B: updated film.json Scene 8.2 to state explicitly alongside dossier.md line 84 that whether epidemic disease or siege wounds caused Möngke's death is disputed."
+    },
+    {
+      "id": "c35",
+      "claim": "In early 1260 Hülegü—supported by King Het'um I of Cilician Armenia and Prince Bohemond VI of Antioch—captured Ayyubid Aleppo and dispatched Kitbuqa to occupy Damascus; after news of Möngke's death arrived, Hülegü withdrew eastward toward Azerbaijan with most of his army, leaving a smaller force under Kitbuqa.",
+      "used_in": "spec.json regions syrien, aserbaidschan, features city Damaskus, city Täbris; dossier.md Verlauf in Phasen, Wie er endete; film.json scene 8",
+      "sources": [
+        {
+          "title": "Hulāgu Khan",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/hulagu-khan",
+          "says": "Details the storming of Aleppo (Jan 1260), Kitbuqa's march to receive Damascus's surrender, the participation of Armenian and Frankish (Antioch) allies, and Hülegü's withdrawal eastward leaving Kitbuqa with a reduced corps."
+        },
+        {
+          "title": "Battle of Ain Jalut",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-Ayn-Jalut",
+          "says": "Confirms the 1260 Mongol capture of Aleppo and Damascus, Hülegü's return toward Iran upon learning of Great Khan Möngke's death, and Kitbuqa's remaining command in Syria."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check A & B: corrected film.json Scene 8.3, dossier.md Phase 4, and spec.json region syrien so Hülegü storms Aleppo while Kitbuqa occupies Damascus before Hülegü withdraws eastward."
+    },
+    {
+      "id": "c36",
+      "claim": "On 3 September 1260 the Mamluk Sultanate of Egypt under Sultan Qutuz and Kipchak-born commander Baybars defeated and killed Kitbuqa at the Battle of Ain Jalut in Galilee, halting Mongol expansion in the Levant.",
+      "used_in": "spec.json region syrien, features battle Ain Dschalut 1260; film.json scene 8; dossier.md Die Seiten, Verlauf in Phasen, Entscheidende Momente, Wie er endete",
+      "sources": [
+        {
+          "title": "Battle of Ain Jalut",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-Ayn-Jalut",
+          "says": "Dates the battle to 3 September 1260 in Galilee, detailing the victory of Mamluk Sultan Qutuz and Baybars over Kitbuqa, Kitbuqa's death, and the end of Mongol rule in Syria."
+        },
+        {
+          "title": "Baybars I",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Baybars-I",
+          "says": "Documents Baybars's Kipchak Turkic origin on the steppe prior to his enslavement and rise as Mamluk commander at Ain Jalut in 1260."
+        },
+        {
+          "title": "Hulāgu Khan",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/hulagu-khan",
+          "says": "Confirms the Mamluk defeat of Kitbuqa at 'Ayn Jalut on 25 Ramadan 658 / 3 September 1260 and the loss of Syria up to the Euphrates."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c37",
+      "claim": "In 1260 rival kurultais proclaimed Möngke's brothers Kublai and Ariq Böke as Great Khan, triggering the Toluid Civil War (1260-1264) and—together with the 1262 war between Berke of the Golden Horde and Hülegü of the Ilkhanate—permanently dividing the Mongol Empire into four autonomous khanates.",
+      "used_in": "dossier.md Warum dieser Krieg, Wie er endete, Folgen",
+      "sources": [
+        {
+          "title": "The Cambridge History of the Mongol Empire (ed. Michal Biran and Hodong Kim)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/339475953C6AECE567FA50F1AED951A7",
+          "says": "Treats 1260—with the dual enthronements of Kublai and Ariq Böke, the Toluid Civil War (1260-1264), and the Berke-Hülegü conflict—as the watershed ending the unitary Mongol Empire and inaugurating the four regional khanates."
+        },
+        {
+          "title": "Mongol Empire / Golden Horde",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Mongol-empire",
+          "says": "Confirms the 1260 succession war between Kublai and Ariq Böke, Berke's clash with Hülegü in the Caucasus, and the permanent division into the Yuan realm, Ilkhanate, Golden Horde and Chagatai Khanate."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c38",
+      "claim": "Mongol campaigns systematically inflicted massacres and mass enslavement on cities that resisted, drove captives ahead of armies as forced siege laborers and human shields (hashar), and spared tens of thousands of skilled artisans only to deport them across Eurasia.",
+      "used_in": "dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "William of Rubruck's Account of the Mongols (1253-1255)",
+          "publisher": "University of Washington, Silk Road Seattle Project (depts.washington.edu)",
+          "kind": "primary",
+          "url": "https://depts.washington.edu/silkroad/texts/rubruck.html",
+          "says": "Rubruck describes enslaved captives and deported craftsmen from Hungary, France, Rus' and Iran working at Karakorum and Bolat."
+        },
+        {
+          "title": "The Journey of Friar John of Pian de Carpine to the Court of Kuyuk Khan, 1245-1247",
+          "publisher": "University of Washington, Silk Road Seattle Project (depts.washington.edu)",
+          "kind": "primary",
+          "url": "https://depts.washington.edu/silkroad/texts/carpini.html",
+          "says": "Carpini details Mongol siege tactics driving captives before the army and mass killing or enslavement of resisting townspeople."
+        },
+        {
+          "title": "The Cambridge History of the Mongol Empire (ed. Michal Biran and Hodong Kim)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/339475953C6AECE567FA50F1AED951A7",
+          "says": "Analyzes the institutional use of hashar (conscripted captive siege levies), mass enslavement, deliberate terror against resisting cities, and empire-wide forced relocation of artisans."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Check A: separated Carpini into its own source with carpini.html URL and removed over-attribution to Fordham's short 1220al-Athir-mongols.asp excerpt (where those details derive from fuller al-Kamil passages and Juvayni)."
+    },
+    {
+      "id": "c39",
+      "claim": "Medieval chroniclers reported extreme urban death tolls (such as over 1.3 million at Merv, up to 1.7 million at Nishapur, and 200,000 to 800,000 or 2 million at Baghdad) and vast army counts, whereas modern historians (David Morgan, Peter Jackson, Michal Biran, Timothy May, Carl Sverdrup) reject those urban figures as logistically impossible and estimate Chinggis Khan's 1219 invasion force at roughly 75,000-150,000 men, while confirming severe real mortality and agricultural devastation.",
+      "used_in": "dossier.md Gewalt gegen die Bevölkerung, Was unter Historikern umstritten ist",
+      "sources": [
+        {
+          "title": "MONGOLS i / BAGHDAD ii / HISTORIOGRAPHY iv. MONGOL PERIOD",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/historiography-iv/",
+          "says": "Reviews Persian and Arabic chronicle figures (Juvayni, Rashid al-Din, Mustawfi) for Merv, Nishapur and Baghdad and summarizes modern critiques by Morgan, Jackson and Smith showing that medieval figures were rhetorical inflations despite very heavy real destruction and depopulation."
+        },
+        {
+          "title": "The Cambridge History of the Mongol Empire (ed. Michal Biran and Hodong Kim)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/339475953C6AECE567FA50F1AED951A7",
+          "says": "Synthesizes modern military and demographic scholarship (including May, Sverdrup, Jackson and Biran), revising the 1219 Mongol invasion army downward to roughly 75,000-150,000 troops and rejecting million-plus single-city death counts while underscoring lasting demographic and irrigation damage in Khorasan, Khwarazm and Iraq."
+        }
+      ],
+      "status": "disputed",
+      "note": "Check A & B: broadened Baghdad 1258 deaths in film.json Scene 7.4 to 'Zehntausende bis Hunderttausende' and noted in dossier.md that modern 1219 army estimates cluster around 70,000-110,000 core troops and up to ~150,000 including auxiliaries."
+    },
+    {
+      "id": "c40",
+      "claim": "Abbasid Caliph al-Nasir li-Din Allah (r. 1180-1225), ruling central and southern Iraq around Baghdad while Upper Mesopotamia (al-Jazira) stood under regional dynasties, was a bitter rival of Khwarazmshah Muhammad II (who marched toward Baghdad in 1217); medieval Islamic rumors recorded by Ibn al-Athir that al-Nasir invited Chinggis Khan to attack Khwarazm are viewed skeptically by modern historians.",
+      "used_in": "spec.json region bagdad; dossier.md Die Seiten, Was unter Historikern umstritten ist",
+      "sources": [
+        {
+          "title": "BAGHDAD i. The Iranian Connection: Before the Mongol Invasion",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/baghdad/baghdad-iranian-connection-i-pr-mongol",
+          "says": "Documents Caliph al-Nasir's domain in central/southern Iraq, the 1217 conflict with Khwarazmshah Muhammad II, and critical skepticism toward claims of a caliphal invitation to Chinggis Khan."
+        },
+        {
+          "title": "al-Nāṣir",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/al-Nasir",
+          "says": "Independent overview confirming al-Nasir's reign (1180-1225), revival of direct Abbasid temporal power in Iraq, and eastern conflicts against Persian and Turkic rulers."
+        },
+        {
+          "title": "KHWARAZMSHAHS iii. The Line of Anuštigin",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/khwarazmshah/iii-the-line-of-anustigin",
+          "says": "Details Muhammad II's 1217 campaign against Baghdad and the rivalry with Caliph al-Nasir."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check A & B: distinguished Abbasid central/southern Iraq from Upper Mesopotamia (al-Jazira) in spec.json region bagdad and dossier.md, added Britannica al-Nasir as independent second publisher, and removed over-attribution to Fordham's short 1220-1221 excerpt."
+    },
+    {
+      "id": "c41",
+      "claim": "While his sons Chagatai and Ögedei besieged the frontier fortress of Otrar in late 1219-early 1220, Chinggis Khan marched with Tolui across the Kyzylkum Desert into the Khwarazmian rear and appeared unexpectedly before Bukhara in February 1220.",
+      "used_in": "film.json scene 2, direction.json scene 2; story.json facts; quellen.md mongolen 2",
+      "sources": [
+        {
+          "title": "Bukhara iii. After the Mongol Invasion / Otrār",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/bukhara-iii",
+          "says": "Details Chinggis Khan's flanking march across the Kyzylkum Desert while Otrar was invested, enabling the surprise attack on Bukhara in February 1220."
+        },
+        {
+          "title": "Genghis Khan",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Genghis-Khan",
+          "says": "Confirms the multi-column 1219-1220 offensive in which Chagatai and Ögedei besieged Otrar while Chinggis Khan crossed the Kyzylkum Desert to take Bukhara and Samarqand."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check A & B: corrected film.json Scene 2.3 so 75,000-150,000 refers to the total multi-column invasion force while Chinggis Khan led one part of the army across the Kyzylkum Desert."
+    },
+    {
+      "id": "c42",
+      "claim": "After Mongol victories in Poland and Hungary in April 1241 and the death of Great Khan Ögedei in December 1241, Batu withdrew from Central Europe in 1242 to the lower Volga around Sarai and imposed census registration and tribute on the Rus' principalities; historians debate the relative weight of Ögedei's death, pasture and weather limits, and fortress resistance in the 1242 withdrawal.",
+      "used_in": "film.json scene 5, direction.json scene 5; story.json facts; quellen.md mongolen 5",
+      "sources": [
+        {
+          "title": "The Cambridge History of the Mongol Empire (ed. Michal Biran and Hodong Kim)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/339475953C6AECE567FA50F1AED951A7",
+          "says": "Reviews the 1241-1242 Central European campaign, the scholarly debate over the 1242 withdrawal from Hungary (Ögedei's death versus ecological/pasture and logistical constraints), and Batu's consolidation on the lower Volga with census-based tribute over the Rus'."
+        },
+        {
+          "title": "Golden Horde / Mongol Empire",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Golden-Horde",
+          "says": "Confirms the 1242 Mongol withdrawal after Ögedei's death, Batu's capital at Sarai on the lower Volga, and systematic Golden Horde census and tribute administration in the Rus' lands."
+        }
+      ],
+      "status": "disputed",
+      "note": "Check B: harmonized film.json Scene 5.4 and dossier.md (Phase 3 and 'Was unter Historikern umstritten ist') with story.json so the causes of Batu's 1242 withdrawal from Central Europe are consistently told as disputed."
+    },
+    {
+      "id": "c43",
+      "claim": "Salghurid Atabeg Abu Bakr b. Sa'd of Fars (r. 1226-1260, succeeding Sa'd I) preserved Shiraz from Mongol sack by voluntarily submitting and sending tribute to Great Khan Ögedei (receiving the title Qutlugh Khan), while in the post-1260 division of the empire northern Khwarazm with Urgench belonged to the Jochid Golden Horde whereas Transoxiana, Semirechye and the Tarim Basin formed the Chagatai Khanate.",
+      "used_in": "spec.json region fars; film.json scenes 6 and 9, direction.json scenes 6 and 9; quellen.md mongolen 6 and 9",
+      "sources": [
+        {
+          "title": "ATĀBAKĀN-E FĀRS (Salghurids)",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/atabakan-e-fars",
+          "says": "Documents Atabeg Sa'd I's death in 1226 and his son Abu Bakr's voluntary submission and tribute to Ögedei Khan, receiving the title Qutlugh Khan and sparing Shiraz."
+        },
+        {
+          "title": "The Cambridge History of the Mongol Empire (ed. Michal Biran and Hodong Kim)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/339475953C6AECE567FA50F1AED951A7",
+          "says": "Independent synthesis confirming Salghurid vassalage in Fars under Abu Bakr and the post-1260 boundaries between the Jochid Golden Horde (including Khwarazm/Urgench), Chagatai Khanate, and Ilkhanate."
+        },
+        {
+          "title": "Golden Horde",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Golden-Horde",
+          "says": "Confirms Jochid rule stretching across the Kipchak steppes and Khwarazm alongside the neighboring Chagatai and Ilkhanid realms."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check B: fixed spec.json region fars where Sa'd I (d. 1226) had been conflated with his successor Abu Bakr b. Sa'd, and added independent Cambridge and Britannica sources alongside Iranica."
+    },
+    {
+      "id": "c44",
+      "claim": "After defeating the Naimans in 1204, Chinggis Khan had the captured Uyghur seal-keeper Tata-tonga adapt the vertical Uyghur script for Mongolian; the empire connected its realms through horse-relay postal stations (yam / örtöö) using metal safe-conduct tablets (paiza / gerege), and Great Khan Güyük's 1246 Persian reply to Pope Innocent IV bearing the red Uyghur-script Mongol imperial seal survives in the Vatican Apostolic Archives.",
+      "used_in": "film.json scene 6; story.json facts; pictures.md scenes 5 and 6; quellen.md mongolen 6 and Wusstest du",
+      "sources": [
+        {
+          "title": "GÜYÜK KHAN",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/guyuk-khan",
+          "says": "Details Güyük's 1246 enthronement attended by John of Plano Carpini and Güyük's Persian letter to Pope Innocent IV demanding submission, stamped with the Mongolian imperial seal and preserved in the Vatican Archives."
+        },
+        {
+          "title": "Safe Conduct Pass (Paiza) with Inscription in Phakpa Script (Object 1993.256) and The Legacy of Genghis Khan",
+          "publisher": "The Metropolitan Museum of Art (metmuseum.org)",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/39624",
+          "says": "Documents metal paiza passes authorizing envoys and officials to demand fresh horses and rations along the Mongol imperial postal relay network, alongside Uyghur and later Phags-pa chancellery scripts."
+        },
+        {
+          "title": "Mongol Empire (postal relay system yam and Uyghur script)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Mongol-empire",
+          "says": "Confirms the adoption of the Uyghur script for written Mongolian after 1204 and the transcontinental yam horse-relay system."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c45",
+      "claim": "During the 1232-1233 Mongol siege of Bianliang (Kaifeng), Jin defenders used cast-iron gunpowder 'thunder-crash bombs' (zhentianlei), and on his 1256-1258 campaign against Alamut and Baghdad Hülegü deployed specialized Chinese siege engineering units alongside local Christian vassals.",
+      "used_in": "film.json scene 7; story.json facts; quellen.md mongolen 7 and Wusstest du",
+      "sources": [
+        {
+          "title": "The Cambridge History of China, Vol. 6: Alien Regimes and Border States, 907-1368 (ed. Herbert Franke and Denis Twitchett)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-china/volume-6-alien-regimes-and-border-states-9071368",
+          "says": "Describes the 1232-1233 defense of Kaifeng (Bianliang) recorded in the Jin shi, including Jin use of iron-cased gunpowder bombs (zhentianlei) and fire-lances against the Mongol besiegers."
+        },
+        {
+          "title": "Hulāgu Khan",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/hulagu-khan",
+          "says": "Confirms that Hülegü's expeditionary force in 1256-1258 included a thousand households of Chinese siege-engine and catapult specialists as well as Georgian and Armenian forces."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c46",
+      "claim": "After Mongol invaders burned Goryeo's earlier Buddhist woodblock canon in 1232, the Goryeo court on Ganghwa Island commissioned the Tripitaka Koreana on 81,258 wooden printing blocks (engraved 1237-1248 according to UNESCO; royal project completed/dedicated in 1251), today preserved at Haeinsa Temple.",
+      "used_in": "story.json facts; pictures.md scene 6; quellen.md Wusstest du",
+      "sources": [
+        {
+          "title": "Haeinsa Temple Janggyeong Panjeon, the Depositories for the Tripitaka Koreana Woodblocks",
+          "publisher": "UNESCO World Heritage Centre (whc.unesco.org)",
+          "kind": "archive",
+          "url": "https://whc.unesco.org/en/list/737",
+          "says": "Documents the ~80,000 (81,258) wooden printing blocks of the Tripitaka Koreana engraved between 1237 and 1248 during the Mongol invasions of Goryeo and housed at Haeinsa Temple."
+        },
+        {
+          "title": "Goryeo Dynasty",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Goryeo-dynasty",
+          "says": "Confirms the carving of the Tripitaka Koreana (completed by 1251) during the Goryeo court's refuge on Ganghwa Island from the Mongol invasions."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check A & B: reconciled UNESCO's 1237-1248 engraving window with the 1251 royal completion date in story.json and quellen.md."
+    },
+    {
+      "id": "c47",
+      "claim": "While commercial, diplomatic and scientific exchange continued across the Mongol successor khanates in the 13th and 14th centuries, the mid-14th-century plague pandemic (Black Death) also spread westward along the Eurasian steppe and Black Sea trade routes connecting Inner Asia with the Mediterranean.",
+      "used_in": "film.json scene 9, direction.json scene 9; story.json closing; quellen.md mongolen 9",
+      "sources": [
+        {
+          "title": "Black Death",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Black-Death",
+          "says": "Traces the mid-14th-century spread of plague across Inner Asian and Golden Horde trade routes to Black Sea ports such as Caffa (1347) and onward into the Mediterranean and Europe."
+        },
+        {
+          "title": "The Cambridge History of the Mongol Empire (ed. Michal Biran and Hodong Kim)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/339475953C6AECE567FA50F1AED951A7",
+          "says": "Analyzes both trans-Eurasian commercial and scientific exchange across the four khanates and the transmission of the 14th-century plague along those connected Eurasian networks."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c48",
+      "claim": "Rashid al-Din's universal history Jami' al-tawarikh was compiled and illustrated in Ilkhanid Tabriz in the early 14th century (and later recopied in Timurid Herat around 1430, BnF Supplément persan 1113), while the Yuan imperial portrait albums preserved in the National Palace Museum in Taipei were painted on silk at the 14th-century Yuan court.",
+      "used_in": "pictures.md scenes 1, 4, 5, 7, 9",
+      "sources": [
+        {
+          "title": "JĀMEʿ AL-TAWĀRIḴ",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/jame%ca%bf-al-tawari%e1%b8%b5/",
+          "says": "Documents Rashid al-Din's compilation and illustration of the Jami' al-tawarikh in Ilkhanid Tabriz in the early 14th century and later Timurid illustrated copies including the Herat manuscript."
+        },
+        {
+          "title": "The Age of the Great Khan: Imperial Portraits of the Yuan Dynasty",
+          "publisher": "National Palace Museum, Taipei (npm.gov.tw)",
+          "kind": "museum",
+          "url": "https://theme.npm.gov.tw/khan/Article.aspx?sNo=03009223&lang=2",
+          "says": "Museum documentation of the Yuan dynasty silk imperial portrait albums depicting Chinggis Khan, Ögedei Khan, Kublai Khan and Yuan empresses."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c49",
+      "claim": "Hülegü was succeeded in 1265 as ruler of the Ilkhanate in Iran by his son Abaqa Khan (r. 1265-1282), while in Yunnan the Three Pagodas of Chongsheng Temple at Dali had been erected in the 9th and 10th centuries under the Nanzhao and Dali kingdoms.",
+      "used_in": "pictures.md scenes 8 and 9",
+      "sources": [
+        {
+          "title": "ABAQA",
+          "publisher": "Encyclopaedia Iranica (iranicaonline.org)",
+          "kind": "scholarly",
+          "url": "https://www.iranicaonline.org/articles/abaqa",
+          "says": "Details Abaqa Khan's accession in 1265 as second Ilkhan of Iran succeeding his father Hülegü and his reign until 1282."
+        },
+        {
+          "title": "Abaqa",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Abaqa",
+          "says": "Independent biographical entry confirming Abaqa's rule over the Persian Ilkhanate from 1265 to 1282."
+        },
+        {
+          "title": "Dali Kingdom (大理) and Nanzhao",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "scholarly",
+          "url": "https://www.chinaknowledge.de/History/Altera/dali.html",
+          "says": "Covers the Nanzhao and Dali Buddhist kingdoms in Yunnan prior to the 1253-1254 Mongol conquest."
+        },
+        {
+          "title": "Dali",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Dali",
+          "says": "Documents Dali as the capital of the Nanzhao (from the 9th century) and Dali (from 937) kingdoms in Yunnan."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Check B: added independent Britannica entries for both Abaqa and Dali alongside Iranica and ChinaKnowledge (used only in pictures.md captions)."
+    },
+    {
+      "id": "c50",
+      "claim": "Under Ögedei Khan, Khitan adviser Yelü Chucai promoted regular household and land taxation in North China instead of converting farmland into pasture, while imperial succession politics between 1241 and 1251 were decisively shaped by regent Töregene Khatun (r. 1242-1246, mother of Güyük) and Tolui's widow Sorghaghtani Beki (mother of Möngke, Kublai, Hülegü and Ariq Böke).",
+      "used_in": "dossier.md Verlauf in Phasen",
+      "sources": [
+        {
+          "title": "Yelü Chucai",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Yelu-Chucai",
+          "says": "Details Yelü Chucai's administrative and fiscal reforms under Chinggis and Ögedei Khan preserving North China's agricultural population under regular taxation."
+        },
+        {
+          "title": "The Cambridge History of the Mongol Empire (ed. Michal Biran and Hodong Kim)",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/cambridge-history-of-the-mongol-empire/339475953C6AECE567FA50F1AED951A7",
+          "says": "Examines fiscal governance in conquered sedentary territories as well as Töregene Khatun's 1242-1246 regency and Sorghaghtani Beki's political coalition securing Möngke's 1251 accession."
+        },
+        {
+          "title": "Political History of the Yuan Period",
+          "publisher": "Ulrich Theobald, ChinaKnowledge.de",
+          "kind": "scholarly",
+          "url": "https://www.chinaknowledge.de/History/Yuan/yuan-event.html",
+          "says": "Covers Yelü Chucai's administrative measures under Ögedei, Töregene's regency leading to Güyük's enthronement, and the 1251 Toluid succession of Möngke."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Check B: added to support the administrative and female-regency perspectives integrated into dossier.md."
+    }
+  ]
+}

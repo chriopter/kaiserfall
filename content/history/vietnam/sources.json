@@ -1,0 +1,1115 @@
+{
+  "claims": [
+    {
+      "id": "dien-bien-phu-1954",
+      "claim": "The French garrison at Dien Bien Phu surrendered to Viet Minh forces on 7 May 1954, bringing French colonial rule in Indochina to an end.",
+      "used_in": "content/history/vietnam/spec.json (regions: tay_bac), content/history/vietnam/dossier.md (Warum dieser Krieg, Vorgeschichte), and web/static/story/vietnam/film.json (scene 1)",
+      "sources": [
+        {
+          "title": "Dien Bien Phu & the Fall of French Indochina, 1954",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "scholarly",
+          "url": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
+          "says": "Documents the 7 May 1954 surrender of French forces at Dien Bien Phu to the Viet Minh and the resulting end of French colonial authority at the Geneva Conference."
+        },
+        {
+          "title": "Vietnam War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Vietnam-War",
+          "says": "Summarizes the First Indochina War between France and the Viet Minh and the decisive Viet Minh victory under Vo Nguyen Giap at Dien Bien Phu on 7 May 1954."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent institutional and encyclopedic accounts."
+    },
+    {
+      "id": "geneva-1954-demarcation-line",
+      "claim": "The Geneva Ceasefire Agreement of 20 July 1954 established a provisional military demarcation line along the Ben Hai River near the 17th parallel with a demilitarized zone up to five kilometers wide on either side.",
+      "used_in": "content/history/vietnam/spec.json (regions: dong_hoi, quang_tri_hue; borders: dong_hoi-quang_tri_hue; features: Bến Hải), content/history/vietnam/dossier.md (Vorgeschichte), and web/static/story/vietnam/film.json (scene 1)",
+      "sources": [
+        {
+          "title": "Agreement on the Cessation of Hostilities in Viet-Nam, July 20, 1954",
+          "publisher": "The Avalon Project, Lillian Goldman Law Library, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/20th_century/indo04.asp",
+          "says": "Article 1 and the Annex fix the provisional military demarcation line along the Song Ben Hai (Cua Tung River mouth) to the Laos frontier and create a demilitarized zone not exceeding 5 km on each side."
+        },
+        {
+          "title": "Dien Bien Phu & the Fall of French Indochina, 1954",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "scholarly",
+          "url": "https://history.state.gov/milestones/1953-1960/dien-bien-phu",
+          "says": "Explains the July 1954 Geneva agreements temporarily partitioning Vietnam near the 17th parallel for military regroupment."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Directly verified against Article 1 and the Annex of the 1954 ceasefire text and an independent diplomatic history essay."
+    },
+    {
+      "id": "geneva-1954-elections-clause",
+      "claim": "The Geneva Final Declaration of 21 July 1954 stated that the military demarcation line was provisional and not a political or territorial boundary and called for nationwide elections in July 1956, which were signed by neither the United States nor the Saigon government and never took place.",
+      "used_in": "content/history/vietnam/dossier.md (Vorgeschichte), web/static/story/vietnam/film.json (scene 1), and web/static/story/vietnam/story.json (briefing, facts)",
+      "sources": [
+        {
+          "title": "Final Declaration of the Geneva Conference on the Problem of Restoring Peace in Indo-China, July 21, 1954",
+          "publisher": "The Avalon Project, Lillian Goldman Law Library, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/20th_century/indo06.asp",
+          "says": "Paragraph 6 declares the demarcation line provisional and not in any way a political or territorial boundary; Paragraph 7 schedules general elections by secret ballot in July 1956 under international supervision."
+        },
+        {
+          "title": "Vietnam's American War: A History, Chapter 3: The Interwar Period, 1954–1965",
+          "publisher": "Cambridge University Press (Pierre Asselin, 2018)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/vietnams-american-war/interwar-period-19541965/3273C8AEB9745E1B5DEE80FA2CEF578C",
+          "says": "Details U.S. and State of Vietnam non-adherence to the Geneva Final Declaration and Ngo Dinh Diem's refusal to hold the scheduled July 1956 reunification elections."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary conference text paired with Cambridge University Press academic historiography."
+    },
+    {
+      "id": "rvn-proclamation-1955-and-regroupment-migrations",
+      "claim": "Following the 1954–1955 movement of roughly 800,000 to nearly one million northern refugees (predominantly Catholics) to the South and over 100,000 Viet Minh personnel to the North, Ngo Dinh Diem deposed Bao Dai in a manipulated referendum and proclaimed the Republic of Vietnam on 26 October 1955.",
+      "used_in": "content/history/vietnam/dossier.md (Vorgeschichte, Was unter Historikern umstritten ist) and web/static/story/vietnam/film.json (scene 1)",
+      "sources": [
+        {
+          "title": "Vietnam's American War: A History, Chapter 3: The Interwar Period, 1954–1965",
+          "publisher": "Cambridge University Press (Pierre Asselin, 2018)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/vietnams-american-war/interwar-period-19541965/3273C8AEB9745E1B5DEE80FA2CEF578C",
+          "says": "Examines post-Geneva population movements between the two zones and Ngo Dinh Diem's consolidation of power and founding of the Republic of Vietnam on 26 October 1955."
+        },
+        {
+          "title": "Vietnam War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Vietnam-War",
+          "says": "Records the 1954–1955 refugee migration south, Viet Minh regroupment north, and Diem's October 1955 referendum and proclamation of the Republic of Vietnam."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified in academic historiography and Encyclopaedia Britannica."
+    },
+    {
+      "id": "north-vietnam-land-reform-1953-1956",
+      "claim": "Between 1953 and 1956 North Vietnam carried out a land reform campaign that redistributed land to poor peasants while unleashing class-struggle tribunals, misclassifications, and thousands of executions, leading Hanoi to launch a Rectification of Errors campaign in 1956.",
+      "used_in": "content/history/vietnam/dossier.md (Vorgeschichte) and web/static/story/vietnam/film.json (scene 1)",
+      "sources": [
+        {
+          "title": "Land Reform in China and North Vietnam: Consolidating the Revolution at the Village Level",
+          "publisher": "University of North Carolina Press (Edwin E. Moise, 1983; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/landreforminchin00mois",
+          "says": "Standard scholarly monograph examining the 1953–1956 North Vietnamese land reform, estimating executions at roughly 3,000 to 15,000 (most likely around 5,000), and analyzing the 1956 Rectification of Errors campaign."
+        },
+        {
+          "title": "Vietnam's American War: A History, Chapter 3: The Interwar Period, 1954–1965",
+          "publisher": "Cambridge University Press (Pierre Asselin, 2018)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/vietnams-american-war/interwar-period-19541965/3273C8AEB9745E1B5DEE80FA2CEF578C",
+          "says": "Documents land redistribution, violent class-struggle tribunals executing thousands of accused landlords and party members, and the party leadership's 1956 admission and rectification of errors."
+        },
+        {
+          "title": "Failure reframed: The Vietnamese land reforms through the lens of recapitulation reports",
+          "publisher": "Journal of Southeast Asian Studies / Cambridge University Press (Ken MacLean, 2024)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/failure-reframed-the-vietnamese-land-reforms-through-the-lens-of-recapitulation-reports/794F85EC177E71FB09EC9D5D28C63EA3",
+          "says": "Analyzes contemporary Vietnamese cadre recapitulation reports documenting misclassifications, party-cell purges, and administrative breakdowns during the 1953–1956 land reform."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Exact execution totals remain uncertain in scholarship (~3,000–15,000 in Moise and modern studies), so texts state 'thousands' without unverified extreme figures."
+    },
+    {
+      "id": "diem-repression-and-strategic-hamlets",
+      "claim": "Ngo Dinh Diem's government persecuted former Viet Minh, political opponents, and religious groups under anticommunist campaigns and Law 10/59, and from early 1962 (after late-1961 precursors) relocated rural peasants into fortified settlements under the U.S.-backed Strategic Hamlet Program.",
+      "used_in": "content/history/vietnam/dossier.md (Vorgeschichte) and web/static/story/vietnam/film.json (scene 2)",
+      "sources": [
+        {
+          "title": "Foreign Relations of the United States, 1961–1963, Volume IV, Vietnam, August–December 1963, Chapter 10",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "primary",
+          "url": "https://history.state.gov/historicaldocuments/frus1961-63v04/ch10",
+          "says": "Publishes primary U.S. assessments of the Strategic Hamlet Program's coercion, rural alienation, and breakdown by late 1963."
+        },
+        {
+          "title": "Strategic Hamlet Program",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Strategic-Hamlet-Program",
+          "says": "Describes the joint U.S.–South Vietnamese rural resettlement program developed in late 1961 and formally launched in early 1962 (Operation Sunrise in March 1962) and peasant resentment over forced relocation."
+        },
+        {
+          "title": "Vietnam's American War: A History, Chapter 3: The Interwar Period, 1954–1965",
+          "publisher": "Cambridge University Press (Pierre Asselin, 2018)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/vietnams-american-war/interwar-period-19541965/3273C8AEB9745E1B5DEE80FA2CEF578C",
+          "says": "Details Diem's 'Denounce the Communists' campaigns, marginalization of Cao Dai and Hoa Hao sects, Law 10/59 military tribunals, and the 1962 Strategic Hamlet Program."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected start date of the national Strategic Hamlet Program from 'from 1961' to 'from early 1962 (after late-1961 precursors)'."
+    },
+    {
+      "id": "vwp-resolution-15-and-group-559-1959",
+      "claim": "In January 1959, at the urging of Le Duan (who formally became First Secretary in September 1960), the Vietnam Workers' Party Central Committee adopted Resolution 15 authorizing armed struggle in South Vietnam, and on 19 May 1959 Hanoi formed Group 559 to construct the Truong Son supply corridor (Ho Chi Minh Trail) through eastern Laos.",
+      "used_in": "content/history/vietnam/spec.json (design_notes; regions: dong_hoi, xepon, attapeu), content/history/vietnam/dossier.md (Vorgeschichte, Die Seiten und ihre Ziele, Entscheidende Momente), and web/static/story/vietnam/film.json (scene 2)",
+      "sources": [
+        {
+          "title": "Vietnam's American War: A History, Chapter 3: The Interwar Period, 1954–1965",
+          "publisher": "Cambridge University Press (Pierre Asselin, 2018)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/vietnams-american-war/interwar-period-19541965/3273C8AEB9745E1B5DEE80FA2CEF578C",
+          "says": "Traces Le Duan's advocacy for VWP Resolution 15 at the 15th Central Committee Plenum in January 1959, his formal appointment as First Secretary in September 1960, and the May 1959 creation of Group 559."
+        },
+        {
+          "title": "Victory in Vietnam: The Official History of the People's Army of Vietnam, 1954–1975",
+          "publisher": "University Press of Kansas (Military History Institute of Vietnam, trans. Merle L. Pribbenow, 2002; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/victoryinvietnam0000unse_u7j3",
+          "says": "Official PAVN history documenting the January 1959 15th Plenum adoption of Resolution 15 and the establishment of Military Transportation Group 559 on 19 May 1959 to open the Truong Son supply route."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified Le Duan's formal title chronology (First Secretary from September 1960) and replaced Tran Van Tra Vol. 5 with the translated official PAVN history covering 1959."
+    },
+    {
+      "id": "nlf-founding-1960-and-cosvn-relationship",
+      "claim": "Following rural uprisings such as Dong Khoi in Ben Tre in early 1960, the National Liberation Front of South Vietnam (NLF) was established on 20 December 1960 and chaired from February 1962 by lawyer Nguyen Huu Tho (after his late-1961 escape from detention), fighting through the PLAF in strategic coordination with Hanoi via the Central Office for South Vietnam (COSVN).",
+      "used_in": "content/history/vietnam/spec.json (sides: nlf; regions: ben_tre, tay_ninh), content/history/vietnam/dossier.md (Vorgeschichte, Die Seiten und ihre Ziele, Was unter Historikern umstritten ist, Bündnisse als Teams), web/static/story/vietnam/film.json (scene 2), and web/static/story/vietnam/story.json (briefing)",
+      "sources": [
+        {
+          "title": "Nguyen Huu Tho",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Nguyen-Huu-Tho",
+          "says": "Documents Nguyen Huu Tho's detention under Diem from 1954 until his escape in 1961 and his installation as chairman of the NLF central committee (formally elected at the First Congress in early 1962)."
+        },
+        {
+          "title": "National Liberation Front",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/National-Liberation-Front-political-organization-Vietnam",
+          "says": "Gives the founding date of 20 December 1960, its anti-Diem coalition structure under communist guidance, its armed wing (PLAF), and establishment of the Provisional Revolutionary Government (PRG) in June 1969."
+        },
+        {
+          "title": "Victory in Vietnam: The Official History of the People's Army of Vietnam, 1954–1975",
+          "publisher": "University Press of Kansas (Military History Institute of Vietnam, trans. Merle L. Pribbenow, 2002; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/victoryinvietnam0000unse_u7j3",
+          "says": "Documents the 1960 Dong Khoi uprisings, the December 1960 founding of the NLF, and COSVN/B2 command in the South under Gen. Nguyen Chi Thanh (from late 1964) and Gen. Tran Van Tra."
+        },
+        {
+          "title": "Vietnam's American War: A History, Chapter 3: The Interwar Period, 1954–1965",
+          "publisher": "Cambridge University Press (Pierre Asselin, 2018)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/vietnams-american-war/interwar-period-19541965/3273C8AEB9745E1B5DEE80FA2CEF578C",
+          "says": "Explains both the indigenous southern roots of the 1960 uprisings (including Ben Tre) and Hanoi's strategic authority over COSVN and the NLF."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected chronology so Nguyen Huu Tho's chairmanship is dated from 1962 (after his late-1961 escape from detention) rather than at the 20 December 1960 founding."
+    },
+    {
+      "id": "ap-bac-and-diem-coup-1963",
+      "claim": "In January 1963 NLF forces defeated a U.S.-advised ARVN assault at Ap Bac in the upper Mekong Delta, and after the 1963 Buddhist crisis (marked by monk Thich Quang Duc's self-immolation in Saigon on 11 June 1963) South Vietnamese generals overthrew and killed Ngo Dinh Diem and Ngo Dinh Nhu on 1–2 November 1963 with Kennedy administration approval.",
+      "used_in": "content/history/vietnam/spec.json (regions: my_tho; features: Ấp Bắc 1963), content/history/vietnam/dossier.md (Vorgeschichte), and web/static/story/vietnam/film.json (scene 2)",
+      "sources": [
+        {
+          "title": "U.S. Involvement in the Vietnam War: The Gulf of Tonkin and Escalation, 1964",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "scholarly",
+          "url": "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin-escalation",
+          "says": "Details deteriorating stability under Diem, the 1963 Buddhist crisis, and the November 1963 military coup and assassination of Diem with tacit U.S. approval."
+        },
+        {
+          "title": "Foreign Relations of the United States, 1961–1963, Volume IV, Vietnam, August–December 1963, Chapter 10",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "primary",
+          "url": "https://history.state.gov/historicaldocuments/frus1961-63v04/ch10",
+          "says": "Publishes U.S. diplomatic cables on the Buddhist crisis, pagoda raids, and Washington's dealings with the South Vietnamese generals executing the 1–2 November 1963 coup."
+        },
+        {
+          "title": "Vietnam War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Vietnam-War",
+          "says": "Confirms the January 1963 Battle of Ap Bac near My Tho, Thich Quang Duc's self-immolation on 11 June 1963, and the 1–2 November 1963 coup killing Diem and Ngo Dinh Nhu."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified across FRUS primary cables, State Department historical essays, and Encyclopaedia Britannica."
+    },
+    {
+      "id": "tonkin-gulf-1964-incidents-and-resolution",
+      "claim": "North Vietnamese torpedo boats attacked the destroyer USS Maddox on 2 August 1964, whereas the reported second night attack on 4 August 1964 did not occur; Congress nonetheless passed the Tonkin Gulf Resolution on 7 August 1964 empowering President Johnson to use military force.",
+      "used_in": "content/history/vietnam/dossier.md (Vorgeschichte, Was unter Historikern umstritten ist), web/static/story/vietnam/film.json (scene 3), and web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "Tonkin Gulf Resolution (1964)",
+          "publisher": "U.S. National Archives",
+          "kind": "primary",
+          "url": "https://www.archives.gov/milestone-documents/tonkin-gulf-resolution",
+          "says": "Provides the text and legislative history of the 7 August 1964 joint resolution (signed 10 August 1964) and notes that subsequent investigations concluded the 4 August attack never happened."
+        },
+        {
+          "title": "U.S. Involvement in the Vietnam War: The Gulf of Tonkin and Escalation, 1964",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "scholarly",
+          "url": "https://history.state.gov/milestones/1961-1968/gulf-of-tonkin-escalation",
+          "says": "Explains the link to OPLAN 34A coastal raids, the 2 August engagement, the mistaken 4 August reports, and passage of the resolution."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Both NARA and the State Department Office of the Historian confirm that the reported 4 August 1964 attack did not occur."
+    },
+    {
+      "id": "rolling-thunder-and-us-marine-enclaves-1965",
+      "claim": "Following the 7 February 1965 NLF attack on Camp Holloway at Pleiku, the United States launched Operation Rolling Thunder against North Vietnam on 2 March 1965, landed the 9th Marine Expeditionary Brigade at Da Nang on 8 March 1965, and landed Marines at Chu Lai on 7 May 1965 after the 20 April Honolulu Conference.",
+      "used_in": "content/history/vietnam/spec.json (war.start_situation; regions: da_nang, kontum_pleiku), content/history/vietnam/dossier.md (Verlauf in Phasen, Entscheidende Momente, Hinweise zur Karte), and web/static/story/vietnam/film.json (scene 3)",
+      "sources": [
+        {
+          "title": "U.S. Marines in Vietnam: The Landing and the Buildup, 1965",
+          "publisher": "History and Museums Division, Headquarters, U.S. Marine Corps (Jack Shulimson and Charles M. Johnson, 1978)",
+          "kind": "scholarly",
+          "url": "https://www.marines.mil/News/Publications/MCPEL/Electronic-Library-Display/Article/899387/us-marines-in-vietnam-the-landing-and-the-buildup-1965/",
+          "says": "Chronicles the 8 March 1965 landing of the 9th MEB at Red Beach 2 and Da Nang Air Base, the 20 April 1965 Honolulu Conference enclave decisions, and the 7 May 1965 landing at Chu Lai."
+        },
+        {
+          "title": "Foreign Relations of the United States, 1964–1968, Volume II, Vietnam, January–June 1965",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "primary",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v02",
+          "says": "Publishes primary U.S. decision records on the February 1965 Pleiku raid, Operation Rolling Thunder (beginning 2 March 1965), the Da Nang deployment, and the 20 April Honolulu Conference."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Anchors the early May 1965 starting position of the U.S. Marine enclave in region da_nang."
+    },
+    {
+      "id": "us-173d-airborne-bien-hoa-vung-tau-may-1965",
+      "claim": "In early May 1965 (5–7 May) the U.S. 173d Airborne Brigade deployed from Okinawa to Bien Hoa Air Base and Vung Tau as the first major U.S. Army ground combat unit in South Vietnam, while U.S. forces began developing Cam Ranh Bay into a major logistics port (completed with deepwater piers in late 1965) and established carrier operating area Dixie Station southeast of Cam Ranh Bay on 15 May 1965.",
+      "used_in": "content/history/vietnam/spec.json (war.start_situation; regions: bien_hoa, nha_trang; borders: nha_trang-bien_hoa), content/history/vietnam/dossier.md (Verlauf in Phasen, Hinweise zur Karte), and web/static/story/vietnam/film.json (scene 3)",
+      "sources": [
+        {
+          "title": "Combat Operations: Stemming the Tide, May 1965 to October 1966 (CMH Pub 91-5)",
+          "publisher": "U.S. Army Center of Military History (John M. Carland, 2000; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/CMHPub91-5",
+          "says": "Details the arrival of Brig. Gen. Ellis W. Williamson's 173d Airborne Brigade on 5–7 May 1965 at Bien Hoa Air Base and Vung Tau and traces the 1965 logistical buildup at Cam Ranh Bay."
+        },
+        {
+          "title": "Foreign Relations of the United States, 1964–1968, Volume II, Vietnam, January–June 1965",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "primary",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v02",
+          "says": "Documents the April 1965 approval and early May 1965 deployment of the 173d Airborne Brigade to Bien Hoa and Vung Tau and logistical base construction decisions."
+        },
+        {
+          "title": "H-Gram 009: Significant U.S. Navy Operations in Vietnam (Yankee and Dixie Stations, Market Time)",
+          "publisher": "Naval History and Heritage Command, U.S. Navy",
+          "kind": "scholarly",
+          "url": "https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-009/h009-3.html",
+          "says": "Confirms Operation Market Time coastal patrols from March 1965 and the establishment of Dixie Station on 15 May 1965 southeast of Cam Ranh Bay (active until August 1966) alongside Yankee Station in the Gulf of Tonkin."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified Cam Ranh Bay's 1965 port construction timeline and relocated the Dixie Station note in spec.json to the Cam Ranh–Vung Tau sea lane."
+    },
+    {
+      "id": "south-vietnam-1965-government-and-territorial-control",
+      "claim": "In spring 1965 South Vietnam's civilian cabinet under Chief of State Phan Khac Suu and Prime Minister Phan Huy Quat (replaced in June 1965 by military leaders Nguyen Van Thieu and Nguyen Cao Ky) held major cities, coastal highways, and Central Highlands garrison towns, while the NLF controlled entrenched rural base areas including Quang Ngai's interior, War Zones C and D, the Plain of Reeds, Ben Tre, and Ca Mau / U Minh.",
+      "used_in": "content/history/vietnam/spec.json (design_notes; sides: suedvietnam, nlf; regions in groups zentralkueste, hochland, saigon_ost, mekongdelta), content/history/vietnam/dossier.md (Die Seiten und ihre Ziele, Hinweise zur Karte), and web/static/story/vietnam/story.json (briefing)",
+      "sources": [
+        {
+          "title": "Foreign Relations of the United States, 1964–1968, Volume II, Vietnam, January–June 1965",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "primary",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v02",
+          "says": "Covers the Phan Khac Suu / Phan Huy Quat government (February–June 1965), the June 1965 rise of Thieu and Ky, and intelligence assessments of widespread NLF rural control versus ARVN control of cities and highland towns."
+        },
+        {
+          "title": "Combat Operations: Stemming the Tide, May 1965 to October 1966 (CMH Pub 91-5)",
+          "publisher": "U.S. Army Center of Military History (John M. Carland, 2000; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/CMHPub91-5",
+          "says": "Describes NLF base areas in War Zone C (Tay Ninh), War Zone D, the Mekong Delta (Plain of Reeds, Ben Tre, Ca Mau / U Minh), and Quang Ngai versus ARVN control of urban centers and highland towns."
+        },
+        {
+          "title": "Victory in Vietnam: The Official History of the People's Army of Vietnam, 1954–1975",
+          "publisher": "University Press of Kansas (Military History Institute of Vietnam, trans. Merle L. Pribbenow, 2002; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/victoryinvietnam0000unse_u7j3",
+          "says": "Describes PLAF/COSVN liberated rural base zones in Tay Ninh (War Zone C), War Zone D, Dong Thap Muoi, Ben Tre, U Minh, and Central Vietnam in spring 1965."
+        }
+      ],
+      "status": "confirmed",
+      "note": "In reality many provinces had contested day-versus-night control; spec.json, story.json, and dossier.md specify Saigon's hold on cities, coastal roads, and highland towns."
+    },
+    {
+      "id": "chinese-and-soviet-support-to-north-vietnam",
+      "claim": "North Vietnam relied on extensive Soviet and Chinese weapons, economic aid, and seaborne and rail deliveries through Hai Phong and Lang Son, while China deployed engineering, railway, and anti-aircraft troops to northern Vietnam starting in 1965.",
+      "used_in": "content/history/vietnam/spec.json (regions: lang_son, haiphong), content/history/vietnam/dossier.md (Die Seiten und ihre Ziele), and web/static/story/vietnam/film.json (scene 3)",
+      "sources": [
+        {
+          "title": "77 Conversations Between Chinese and Foreign Leaders on the Wars in Indochina, 1964–77 (CWIHP Working Paper No. 22)",
+          "publisher": "Woodrow Wilson International Center for Scholars (Odd Arne Westad et al., eds., 1998)",
+          "kind": "primary",
+          "url": "https://www.wilsoncenter.org/publication/77-conversations-between-chinese-and-foreign-leaders-the-wars-indochina-1964-77",
+          "says": "Translated Chinese transcripts documenting Beijing's 1965 agreements with Ho Chi Minh, Le Duan, and Pham Van Dong to send Chinese engineering, railway, and air-defense units and material aid."
+        },
+        {
+          "title": "China's Involvement in the Vietnam War, 1964–69",
+          "publisher": "The China Quarterly, No. 142, pp. 356–387 / Cambridge University Press (Chen Jian, June 1995)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0305741000034974",
+          "says": "Analyzes Chinese archival records on Beijing's military and logistical aid across the Guangxi rail corridor and deployment of PLA support and air-defense troops from June 1965."
+        },
+        {
+          "title": "Vietnam War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Vietnam-War",
+          "says": "Describes large-scale Soviet and Chinese military and economic supplies entering North Vietnam by rail from China and by sea through Hai Phong."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified with CWIHP diplomatic transcripts (canonical URL updated), Chen Jian's China Quarterly archival study, and Britannica."
+    },
+    {
+      "id": "laos-1962-neutrality-agreement-and-1965-division",
+      "claim": "Although fourteen states signed the Declaration on the Neutrality of Laos at Geneva on 23 July 1962, the coalition collapsed by 1964, leaving the Mekong valley (and isolated southern garrison towns Attapeu and Saravane until 1970) under the Royal Lao Government of King Savang Vatthana and Prime Minister Souvanna Phouma (backed by U.S. aid and Gen. Vang Pao's Hmong forces at Long Tieng) while the Pathet Lao and PAVN controlled Phongsaly, Sam Neua (Viengxay), the Plain of Jars, and the eastern Ho Chi Minh Trail hinterland around Xepon and the upper Sekong.",
+      "used_in": "content/history/vietnam/spec.json (design_notes; sides: pathet_lao, koenigreich_laos; regions in group laos; features: Viengxay, Long Tieng), content/history/vietnam/dossier.md (Die Seiten und ihre Ziele, Gewalt gegen die Bevölkerung, Hinweise zur Karte, Bündnisse als Teams), and web/static/story/vietnam/film.json (scene 2)",
+      "sources": [
+        {
+          "title": "Declaration on the Neutrality of Laos, signed at Geneva on 23 July 1962 (UNTS Vol. 456, No. 6564)",
+          "publisher": "United Nations Treaty Series",
+          "kind": "primary",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20456/v456.pdf",
+          "says": "Official treaty text pledging respect for the neutrality, unity, and withdrawal of foreign forces from the Kingdom of Laos."
+        },
+        {
+          "title": "Foreign Relations of the United States, 1964–1968, Volume XXVIII, Laos",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "primary",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v28",
+          "says": "Documents the May 1964 Pathet Lao/PAVN capture of the Plain of Jars, communist control of Sam Neua, Phongsaly, and the eastern Ho Chi Minh Trail panhandle, RLG control of the Mekong valley and isolated southern towns, Vang Pao's Hmong forces, and U.S. operations Barrel Roll (Dec 1964) and Steel Tiger (April 1965)."
+        },
+        {
+          "title": "A History of Laos",
+          "publisher": "Cambridge University Press (Martin Stuart-Fox, 1997)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/history-of-laos/33A3DFE2F7F2936AC8F3A56D93CF08B2",
+          "says": "Chronicles the breakdown of the 1962 Geneva settlement, the wartime division between the Mekong valley (plus isolated RLG towns Saravane and Attapeu until 1970) and the Pathet Lao/PAVN mountain zones, and mass displacement of highland villagers."
+        },
+        {
+          "title": "Pathet Lao",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Pathet-Lao",
+          "says": "Confirms leadership under Prince Souphanouvong and Kaysone Phomvihane, alliance with North Vietnam, control of northern and eastern Laos, and takeover in 1975."
+        }
+      ],
+      "status": "corrected",
+      "note": "Updated Stuart-Fox Cambridge Core URL and explicitly noted in spec.json and dossier.md that RLG garrisons held the isolated valley towns of Attapeu and Saravane until 1970 while Pathet Lao/PAVN controlled the surrounding mountain trail corridors."
+    },
+    {
+      "id": "cambodia-neutrality-1965-and-sihanoukville-port",
+      "claim": "In spring 1965 the Kingdom of Cambodia under Prince Norodom Sihanouk was officially neutral and broke diplomatic relations with the United States on 3 May 1965; its deepwater port at Sihanoukville (Kampong Som, completed in 1960) later served from late 1966 until 1970 as a transit route for supplies to NLF and PAVN border sanctuaries.",
+      "used_in": "content/history/vietnam/spec.json (design_notes; group kambodscha holder: null; regions: phnom_penh, sihanoukville, svay_rieng, kompong_cham) and content/history/vietnam/dossier.md (Die Seiten und ihre Ziele, Hinweise zur Karte, Bündnisse als Teams)",
+      "sources": [
+        {
+          "title": "Foreign Relations of the United States, 1964–1968, Volume XXVII, Mainland Southeast Asia; Regional Affairs",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "primary",
+          "url": "https://history.state.gov/historicaldocuments/frus1964-68v27",
+          "says": "Documents Prince Sihanouk's neutrality policy, Cambodia's severance of diplomatic relations with Washington on 3 May 1965, and disputes over Vietnamese communist border sanctuaries and supply traffic through Sihanoukville."
+        },
+        {
+          "title": "Cambodia: Civil War, Khmer Rouge, and Genocide",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Cambodia/Civil-War-Khmer-Rouge-and-Genocide",
+          "says": "Describes Sihanouk's attempt to preserve Cambodian neutrality during the 1960s, his May 1965 break with the United States, and tolerance of NLF/PAVN border bases and port deliveries before 1970."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Justifies setting all seven Cambodian regions to holder: null ('Unabhängige') on the spring 1965 starting map."
+    },
+    {
+      "id": "allied-contingents-and-central-highlands-montagnards",
+      "claim": "South Korea, Australia, Thailand, New Zealand, and the Philippines sent military forces to South Vietnam alongside the United States, while indigenous Montagnard peoples of the Central Highlands were recruited into U.S. Special Forces CIDG programs directed from Nha Trang (headquarters of the 5th Special Forces Group from October 1964) and pressed autonomy demands through FULRO.",
+      "used_in": "content/history/vietnam/spec.json (regions: nha_trang, ban_me_thuot), content/history/vietnam/dossier.md (Die Seiten und ihre Ziele), web/static/story/vietnam/film.json (scene 3), and web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "Advice and Support: The Final Years, 1965–1973 (CMH Pub 91-3)",
+          "publisher": "U.S. Army Center of Military History (Jeffrey J. Clarke, 1988; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/advicesupportfin0000jeff",
+          "says": "Examines U.S. Special Forces / CIDG operations among Central Highlands Montagnards, FULRO tensions with Saigon, and allied troop contingents."
+        },
+        {
+          "title": "Vietnam War 1962–75",
+          "publisher": "Australian War Memorial",
+          "kind": "museum",
+          "url": "https://www.awm.gov.au/articles/encyclopedia/vietnam/war",
+          "says": "Documents Australia's deployment of roughly 60,000 personnel between 1962 and 1975 (centered in Phuoc Tuy province), with 521 Australians killed, alongside other allied contingents."
+        },
+        {
+          "title": "Vietnam War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Vietnam-War",
+          "says": "Lists allied troop contributions from South Korea (over 300,000 troops in rotation), Australia, Thailand, New Zealand, and the Philippines."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified across U.S. Army CMH scholarship (Internet Archive digital edition), the Australian War Memorial, and Britannica."
+    },
+    {
+      "id": "south-korean-troop-massacres-central-vietnam",
+      "claim": "Between 1966 and 1968 South Korean military units operating in central South Vietnam committed massacres of unarmed villagers in provinces including Binh Dinh, Quang Ngai (such as Binh Hoa in late 1966), and Quang Nam (such as Phong Nhi/Phong Nhat and Ha My in February 1968).",
+      "used_in": "content/history/vietnam/dossier.md (Gewalt gegen die Bevölkerung)",
+      "sources": [
+        {
+          "title": "After the Massacre: Commemoration and Consolation in Ha My and My Lai",
+          "publisher": "University of California Press (Heonik Kwon, 2006)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1525/california/9780520247963.001.0001",
+          "says": "Examines civilian massacres committed by South Korean Marines in central Vietnam in 1966–1968, focusing on the February 1968 killing of over 130 unarmed villagers in Ha My (Quang Nam) alongside Binh Hoa and My Lai."
+        },
+        {
+          "title": "People's Tribunal on War Crimes by South Korean Troops during the Vietnam War",
+          "publisher": "The Asia-Pacific Journal: Japan Focus 17(12) (Han Gil Jang, June 2019)",
+          "kind": "scholarly",
+          "url": "https://apjjf.org/2019/12/Jang.html",
+          "says": "Documents the historical evidence, U.S. military investigative records, and survivor testimony concerning South Korean troop massacres at Phong Nhi/Phong Nhat (12 February 1968), Ha My, Binh Hoa, and Binh Dinh."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added as a dedicated claim with two independent peer-reviewed scholarly sources replacing unsuitable general citations."
+    },
+    {
+      "id": "ia-drang-1965-and-us-troop-peak",
+      "claim": "In November 1965 U.S. airmobile forces and regular PAVN regiments fought their first major battle in the Ia Drang Valley of western Pleiku, and U.S. military strength in South Vietnam rose above 500,000 by 1968, peaking at roughly 543,400 in April 1969.",
+      "used_in": "content/history/vietnam/spec.json (regions: kontum_pleiku; features: Ia Drang 1965), content/history/vietnam/dossier.md (Verlauf in Phasen), and web/static/story/vietnam/film.json (scene 3)",
+      "sources": [
+        {
+          "title": "Combat Operations: Stemming the Tide, May 1965 to October 1966 (CMH Pub 91-5)",
+          "publisher": "U.S. Army Center of Military History (John M. Carland, 2000; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/CMHPub91-5",
+          "says": "Analyzes the July 1965 shift to search-and-destroy operations and the November 1965 Ia Drang campaign between the 1st Cavalry Division (Airmobile) and PAVN regiments."
+        },
+        {
+          "title": "MACV: The Joint Command in the Years of Withdrawal, 1968–1973 (CMH Pub 91-7)",
+          "publisher": "U.S. Army Center of Military History / U.S. Government Publishing Office (Graham A. Cosmas, 2006)",
+          "kind": "scholarly",
+          "url": "https://www.govinfo.gov/app/details/GOVPUB-D114-PURL-gpo1721",
+          "says": "Documents U.S. force levels exceeding 500,000 in 1968 and reaching their April 1969 peak of approximately 543,400 troops before Nixon's phased withdrawals."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent U.S. Army Center of Military History monographs (with Cosmas URL updated to verified GovInfo catalog record)."
+    },
+    {
+      "id": "tet-offensive-1968",
+      "claim": "Starting on 30–31 January 1968 during the Tet holiday, NLF and PAVN forces attacked more than 100 cities, provincial capitals, and bases across South Vietnam and held Hue until early March 1968; despite heavy communist losses, President Johnson on 31 March 1968 restricted bombing of North Vietnam, withdrew from reelection, and offered negotiations that opened in Paris in May 1968.",
+      "used_in": "content/history/vietnam/spec.json (regions: quang_tri_hue, ben_tre; features: Huế 1968), content/history/vietnam/dossier.md (Verlauf in Phasen, Entscheidende Momente), and web/static/story/vietnam/film.json (scene 5)",
+      "sources": [
+        {
+          "title": "Address to the Nation Announcing Steps To Limit the War in Vietnam and Reporting His Decision Not To Seek Reelection (March 31, 1968)",
+          "publisher": "The American Presidency Project, University of California, Santa Barbara",
+          "kind": "primary",
+          "url": "https://www.presidency.ucsb.edu/node/238065",
+          "says": "Primary text of President Johnson's 31 March 1968 address announcing partial restriction of bombing over North Vietnam, offering peace talks, and declaring he would not seek or accept renomination."
+        },
+        {
+          "title": "U.S. Involvement in the Vietnam War: The Tet Offensive, 1968",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "scholarly",
+          "url": "https://history.state.gov/milestones/1961-1968/tet-offensive",
+          "says": "Summarizes the coordinated January 1968 Tet attacks across over 100 targets, the Battle of Hue, heavy NLF losses, Johnson's 31 March 1968 speech, and the opening of Paris talks in May 1968."
+        },
+        {
+          "title": "U.S. Marines in Vietnam: The Defining Year, 1968",
+          "publisher": "History and Museums Division, Headquarters, U.S. Marine Corps (Jack Shulimson et al., 1997; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/USMarinesInVietnamTheDefiningYear1968",
+          "says": "Provides operational history of the siege of Khe Sanh and the month-long urban fighting by ARVN and U.S. Marines to retake Hue by 2–3 March 1968."
+        },
+        {
+          "title": "Vietnam: History of the Bulwark B2 Theatre, Vol. 5: Concluding the 30-Years War",
+          "publisher": "Văn Nghệ, Ho Chi Minh City (1982) / JPRS 82783 (1983), Combat Studies Institute Reprint, U.S. Army University Press (Col. Gen. Tran Van Tra)",
+          "kind": "primary",
+          "url": "https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-reprints/vietnam-history-bulwark-b2-theatre.pdf",
+          "says": "Retrospectively evaluates the 1968 Tet Offensive from the southern communist command perspective, noting unrealized uprising goals and severe losses alongside the strategic shock in Washington."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified in film.json that Johnson offered talks and declined renomination on 31 March 1968 while formal Paris talks began in May 1968."
+    },
+    {
+      "id": "hue-massacre-1968",
+      "claim": "During the February 1968 occupation of Hue, PAVN and NLF security teams arrested and executed South Vietnamese officials, military officers, police, religious figures, intellectuals, and foreign nationals (including four West Germans affiliated with Hue University); mass graves discovered afterward contained roughly 2,800 bodies, while total estimates including the missing reach up to roughly 5,000–6,000.",
+      "used_in": "content/history/vietnam/spec.json (regions: quang_tri_hue), content/history/vietnam/dossier.md (Gewalt gegen die Bevölkerung), and web/static/story/vietnam/film.json (scene 5)",
+      "sources": [
+        {
+          "title": "U.S. Marines in Vietnam: The Defining Year, 1968",
+          "publisher": "History and Museums Division, Headquarters, U.S. Marine Corps (Jack Shulimson et al., 1997; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/USMarinesInVietnamTheDefiningYear1968",
+          "says": "Documents targeted arrests and executions during the communist occupation of Hue and the subsequent discovery of mass graves containing roughly 2,800 bodies, with thousands more listed as missing."
+        },
+        {
+          "title": "Vietnam War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Vietnam-War",
+          "says": "Records the mass executions committed by communist forces during the 1968 occupation of Hue and the recovery of thousands of bodies from mass graves."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Dossier states the ~2,800 bodies recovered from mass graves and notes that total estimates including the missing reach higher (up to ~5,000–6,000)."
+    },
+    {
+      "id": "my-lai-massacre-16-march-1968",
+      "claim": "On 16 March 1968 soldiers of Charlie Company (1st Battalion, 20th Infantry, 11th Infantry Brigade, Americal Division) under Captain Ernest Medina and 1st Platoon leader Lt. William Calley systematically murdered unarmed civilians, burned homes, killed livestock, and fouled wells in Son My (My Lai), Quang Ngai province—with casualty counts ranging from at least 175–200 in My Lai 4 (and potentially over 400 across Son My) in the Peers Inquiry to 347 in the U.S. Army CID investigation and 504 at the Vietnamese Son My memorial; helicopter pilot Hugh Thompson Jr. intervened to rescue survivors, officers covered up the massacre until November 1969, and only Calley was convicted by court-martial in March 1971.",
+      "used_in": "content/history/vietnam/spec.json (regions: quang_ngai; features: Mỹ Lai (Sơn Mỹ) 1968), content/history/vietnam/dossier.md (Gewalt gegen die Bevölkerung), web/static/story/vietnam/film.json (scene 6), and web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "Report of the Department of the Army Review of the Preliminary Investigations into the My Lai Incident (The Peers Inquiry)",
+          "publisher": "U.S. Department of the Army / Library of Congress, Military Legal Resources (Lt. Gen. William R. Peers, 1970)",
+          "kind": "primary",
+          "url": "https://www.loc.gov/item/97042604/",
+          "says": "Official U.S. Army inquiry reconstructing Task Force Barker's illegal destruction orders (burning homes, killing livestock, closing or polluting wells), Charlie Company's mass killings and rapes (conservatively estimating no less than 175–200 killed in My Lai 4 by Charlie Company and over 400 across Son My alongside CID census figures of 347), Hugh Thompson's intervention, and command cover-up."
+        },
+        {
+          "title": "Summary of Peers Report Findings on the My Lai Incident",
+          "publisher": "Digital History, University of Houston",
+          "kind": "archive",
+          "url": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/peers_report.cfm",
+          "says": "Excerpts Vol. I of the Peers Report detailing Capt. Ernest Medina's command of Company C, Lt. William Calley's command of 1st Platoon, the conservative 175–200 Peers estimate in My Lai 4 (and >400 across Son My including Bravo Company at My Khe 4), and the 128-enemy-KIA cover story."
+        },
+        {
+          "title": "My Lai Massacre",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/My-Lai-Massacre",
+          "says": "Details the 16 March 1968 killings in Son My (citing U.S. and Vietnamese death toll figures up to ~500/504), Hugh Thompson's intervention, Ronald Ridenhour and Seymour Hersh's November 1969 exposure, and Calley's March 1971 conviction for 22 murders and reduced sentence under house arrest."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected attribution of the 347 figure to the U.S. Army CID census investigation (distinguished from the Peers Commission's 175–200 / >400 estimates and the Son My memorial's 504 count), clarified Medina's company command in film.json, and refined 'poisoned wells' to 'fouled/disabled wells' per Task Force Barker orders in the Peers Report."
+    },
+    {
+      "id": "defoliation-ranch-hand-agent-orange-1961-1971",
+      "claim": "Between 1961 and 1971 U.S. forces—primarily the U.S. Air Force in Operation Ranch Hand—sprayed approximately 76.9 million liters (over 20 million U.S. gallons) of chemical herbicides over forests, mangroves, and crops in Vietnam and border zones, including roughly 45.7 million liters (about 12.1 million gallons, or nearly three-fifths) of TCDD-dioxin-contaminated Agent Orange (plus ~3.6 million liters of Agent Orange II), causing severe ecological damage and long-term human health harms.",
+      "used_in": "content/history/vietnam/spec.json (regions: kriegszone_d, bien_hoa, ca_mau), content/history/vietnam/dossier.md (Gewalt gegen die Bevölkerung, Folgen), web/static/story/vietnam/film.json (scene 4), and web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "The extent and patterns of usage of Agent Orange and other herbicides in Vietnam",
+          "publisher": "Nature 422: 681–687 (Jeanne Mager Stellman et al., 17 April 2003; PubMed)",
+          "kind": "scholarly",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/12700752/",
+          "says": "Reconstructs HERBS and Services HERBS mission logs and procurement data, revising total military herbicides applied in Vietnam upward by >7 million liters to 76,954,806 liters (~76.9 million liters), including 45,677,937 liters (~45.7 million liters) of Agent Orange (plus ~3.6 million liters of Orange II), and nearly doubling prior TCDD dioxin estimates."
+        },
+        {
+          "title": "Veterans and Agent Orange: Health Effects of Herbicides Used in Vietnam",
+          "publisher": "Institute of Medicine, National Academy of Sciences / National Academies Press (1994)",
+          "kind": "scholarly",
+          "url": "https://nap.nationalacademies.org/catalog/2141/veterans-and-agent-orange-health-effects-of-herbicides-used-in",
+          "says": "Evaluates the chemical composition of Agent Orange (2,4-D and 2,4,5-T contaminated with TCDD), Agent White, and arsenical Agent Blue sprayed in Vietnam and reviews epidemiological evidence on cancers and health harms."
+        },
+        {
+          "title": "Operation Ranch Hand: The Air Force and Herbicides in Southeast Asia, 1961–1971",
+          "publisher": "Office of Air Force History, United States Air Force / U.S. Government Publishing Office (William A. Buckingham, Jr., 1982)",
+          "kind": "scholarly",
+          "url": "https://www.govinfo.gov/app/details/GOVPUB-D301-PURL-LPS48689",
+          "says": "Official USAF history documenting defoliation and crop-destruction missions from 1961 trials and January 1962 operational flights through 1971 across inland forests, War Zones C and D, Rung Sac, and Mekong Delta mangroves."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected misquoted volumes from '73.6–74M liters / 49M liters (two-thirds)' to Stellman et al. (2003)'s actual 76.9M liters total and 45.7M liters (about three-fifths) Agent Orange across all files."
+    },
+    {
+      "id": "phoenix-program-anti-infrastructure-campaign",
+      "claim": "Beginning in 1967–1968, the joint U.S.–South Vietnamese Phoenix Program (Phung Hoang) and Provincial Reconnaissance Units coordinated intelligence and operations against the NLF civilian infrastructure, accompanied by quota-driven arbitrary arrests, torture in interrogation centers, and extrajudicial killings.",
+      "used_in": "content/history/vietnam/dossier.md (Gewalt gegen die Bevölkerung) and web/static/story/vietnam/film.json (scene 6)",
+      "sources": [
+        {
+          "title": "Foreign Relations of the United States, 1969–1976, Volume VI, Vietnam, January 1969–July 1970, Document 74 (Status of the Phoenix and PRU Programs)",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "primary",
+          "url": "https://history.state.gov/historicaldocuments/frus1969-76v06/d74",
+          "says": "NSC memorandum describing Phoenix committees (~6,000 GVN personnel and ~500 U.S. advisors) and CIA-backed Provincial Reconnaissance Units targeting the Viet Cong Infrastructure for capture, defection, or killing ('neutralization')."
+        },
+        {
+          "title": "Advice and Support: The Final Years, 1965–1973 (CMH Pub 91-3)",
+          "publisher": "U.S. Army Center of Military History (Jeffrey J. Clarke, 1988; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/advicesupportfin0000jeff",
+          "says": "Examines CORDS pacification and the Phoenix/Phung Hoang program, noting weak intelligence verification, falsified neutralization quotas, police corruption, and abuses against detainees."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary NSC operational review paired with U.S. Army CMH scholarship."
+    },
+    {
+      "id": "laos-air-war-and-uxo-1964-1973",
+      "claim": "Between 1964 and 1973 U.S. aircraft flew approximately 580,000 bombing missions over Laos and dropped more than two million tons of ordnance, including roughly 270 million cluster submunitions of which up to 80 million failed to detonate and continue to kill and injure civilians.",
+      "used_in": "content/history/vietnam/spec.json (regions: ebene_der_tonkruege, xepon), content/history/vietnam/dossier.md (Gewalt gegen die Bevölkerung, Folgen), web/static/story/vietnam/film.json (scene 4), and web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "War Legacy Issues in Southeast Asia: Unexploded Ordnance (UXO), CRS Report R45749",
+          "publisher": "Congressional Research Service (CRS)",
+          "kind": "scholarly",
+          "url": "https://www.everycrsreport.com/reports/R45749.html",
+          "says": "Reports approximately 580,000 U.S. bombing missions and over 2 million tons of ordnance dropped on Laos (1964–1973), with roughly one-third of cluster submunitions failing to explode, leaving tens of millions (estimated up to ~80 million) unexploded 'bombies'."
+        },
+        {
+          "title": "Ending the Threat of Cluster Bombs in Laos",
+          "publisher": "COPE Visitor Centre (Cooperative Orthotic and Prosthetic Enterprise, Vientiane)",
+          "kind": "museum",
+          "url": "https://copelaos.org/ending-the-threat-of-cluster-bombs-in-laos/",
+          "says": "Documents over 580,000 bombing missions and more than 2 million tons of ordnance dropped on Laos (1964–1973), including ~270 million cluster submunitions ('bombies') of which up to 80 million failed to detonate."
+        },
+        {
+          "title": "Making More Enemies than We Kill? Calculating U.S. Bomb Tonnages Dropped on Laos and Cambodia, and Weighing Their Implications",
+          "publisher": "The Asia-Pacific Journal: Japan Focus (Ben Kiernan and Taylor Owen, 27 April 2015)",
+          "kind": "scholarly",
+          "url": "https://apjjf.org/ben-kiernan/4313",
+          "says": "Confirms over two million tons of U.S. ordnance dropped on Laos during the war and its severe impact on rural communities."
+        }
+      ],
+      "status": "corrected",
+      "note": "Added CRS Report R45749 as a second independent source for cluster-submunition UXO statistics and clarified in German film.json/story.json that the 80 million figure refers to cluster submunitions ('Kleinbomben aus Streubomben')."
+    },
+    {
+      "id": "cambodia-1970-coup-and-incursion",
+      "claim": "Following covert U.S. B-52 bombing of eastern Cambodian sanctuaries begun in March 1969 (Operation Menu), General Lon Nol deposed Prince Sihanouk on 18 March 1970—followed by violent anti-Vietnamese pogroms in Cambodia—and U.S. and ARVN ground forces conducted a cross-border incursion into eastern Cambodia starting at the end of April 1970.",
+      "used_in": "content/history/vietnam/spec.json (regions: ratanakiri, kompong_cham, phnom_penh), content/history/vietnam/dossier.md (Die Seiten und ihre Ziele, Verlauf in Phasen, Entscheidende Momente, Gewalt gegen die Bevölkerung), and web/static/story/vietnam/film.json (scene 7)",
+      "sources": [
+        {
+          "title": "Ending the Vietnam War, 1969–1973",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "scholarly",
+          "url": "https://history.state.gov/milestones/1969-1976/ending-vietnam",
+          "says": "Covers Nixon's secret bombing of Cambodia in 1969, Lon Nol's March 1970 overthrow of Sihanouk, and the late April 1970 U.S.–South Vietnamese incursion into Cambodia."
+        },
+        {
+          "title": "MACV: The Joint Command in the Years of Withdrawal, 1968–1973 (CMH Pub 91-7)",
+          "publisher": "U.S. Army Center of Military History / U.S. Government Publishing Office (Graham A. Cosmas, 2006)",
+          "kind": "scholarly",
+          "url": "https://www.govinfo.gov/app/details/GOVPUB-D114-PURL-gpo1721",
+          "says": "Details Operation Menu (1969–1970), the March 1970 coup in Phnom Penh, attacks against Cambodia's ethnic Vietnamese minority, and the April–June 1970 U.S./ARVN cross-border operations."
+        },
+        {
+          "title": "Cambodia: Civil War, Khmer Rouge, and Genocide",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Cambodia/Civil-War-Khmer-Rouge-and-Genocide",
+          "says": "Confirms the 18 March 1970 coup by Lon Nol, pogroms and expulsions targeting ethnic Vietnamese residents in Cambodia in 1970, establishment of the Khmer Republic, Sihanouk's FUNK alliance with the Khmer Rouge, and the U.S.–ARVN invasion."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified across State Department historical series, U.S. Army CMH, and Britannica."
+    },
+    {
+      "id": "cambodia-bombing-tonnage-debate",
+      "claim": "Calculations of total U.S. bomb tonnage dropped on Cambodia remain subject to archival database caveats: Taylor Owen and Ben Kiernan's 2006 figure of roughly 2.75 million tons (from October 1965 to August 1973) derived from raw CACTA/SEADAB records was shown by subsequent database audits (including Holly High, James R. Curran, and Gareth Robinson in 2013) to contain extensive duplicate entries, leading Owen and Kiernan (2010, 2015) to revise the Cambodia total back down to roughly 500,000 tons while confirming pre-1969 strikes and severe rural devastation.",
+      "used_in": "content/history/vietnam/dossier.md (Gewalt gegen die Bevölkerung, Was unter Historikern umstritten ist)",
+      "sources": [
+        {
+          "title": "Electronic Records of the Air War Over Southeast Asia: A Database Analysis",
+          "publisher": "Journal of Vietnamese Studies 8(4): 86–124 / University of California Press (Holly High, James R. Curran, and Gareth Robinson, Fall 2013)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1525/vs.2014.8.4.86",
+          "says": "Audits NARA's electronic CACTA and SEADAB sortie files, demonstrating widespread duplicate records and payload anomalies that inflated uncleaned Cambodia tonnage totals."
+        },
+        {
+          "title": "Making More Enemies than We Kill? Calculating U.S. Bomb Tonnages Dropped on Laos and Cambodia, and Weighing Their Implications",
+          "publisher": "The Asia-Pacific Journal: Japan Focus (Ben Kiernan and Taylor Owen, 27 April 2015)",
+          "kind": "scholarly",
+          "url": "https://apjjf.org/ben-kiernan/4313",
+          "says": "Acknowledges database duplication errors in their 2006 2.75-million-ton estimate, revises Cambodia bomb tonnage back to roughly 500,000 tons (comparable to earlier ~539,000-ton figures), and reaffirms earlier pre-1969 bombing and political blowback aiding the Khmer Rouge."
+        }
+      ],
+      "status": "disputed",
+      "note": "Corrected representation of Kiernan and Owen (2015) and added High, Curran, and Robinson (2013); kept 'disputed' because corrupted/duplicated CACTA/SEADAB records preclude a single exact tonnage figure."
+    },
+    {
+      "id": "lam-son-719-easter-offensive-and-linebacker-1971-1972",
+      "claim": "An ARVN incursion along Route 9 toward Xepon in southern Laos failed with heavy losses in February–March 1971 (Operation Lam Son 719); on 30 March 1972 North Vietnam launched the conventional Easter Offensive (capturing Quang Tri and besieging Kontum and An Loc), which was halted with U.S. airpower, the May 1972 mining of Hai Phong, and followed from 18 to 29 December 1972 by eleven flying days of Operation Linebacker II B-52 raids on Hanoi and Hai Phong that also struck urban neighborhoods (such as Kham Thien) and damaged Bach Mai Hospital.",
+      "used_in": "content/history/vietnam/spec.json (regions: hanoi, haiphong, xepon; features: Lam Sơn 719 (Xepon) 1971, An Lộc 1972), content/history/vietnam/dossier.md (Verlauf in Phasen, Gewalt gegen die Bevölkerung), and web/static/story/vietnam/film.json (scenes 7, 8)",
+      "sources": [
+        {
+          "title": "MACV: The Joint Command in the Years of Withdrawal, 1968–1973 (CMH Pub 91-7)",
+          "publisher": "U.S. Army Center of Military History / U.S. Government Publishing Office (Graham A. Cosmas, 2006)",
+          "kind": "scholarly",
+          "url": "https://www.govinfo.gov/app/details/GOVPUB-D114-PURL-gpo1721",
+          "says": "Chronicles Operation Lam Son 719 (Feb–March 1971), the PAVN Easter Offensive beginning 30 March 1972 at Quang Tri, Kontum, and An Loc, ARVN recapture of Quang Tri in September 1972, Operation Linebacker, and the mining of Hai Phong."
+        },
+        {
+          "title": "Ending the Vietnam War, 1969–1973",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "scholarly",
+          "url": "https://history.state.gov/milestones/1969-1976/ending-vietnam",
+          "says": "Covers Lam Son 719, the spring 1972 North Vietnamese offensive, U.S. aerial countermeasures, and the December 1972 Linebacker II bombing of Hanoi and Hai Phong preceding the final Paris agreement."
+        },
+        {
+          "title": "Victory in Vietnam: The Official History of the People's Army of Vietnam, 1954–1975",
+          "publisher": "University Press of Kansas (Military History Institute of Vietnam, trans. Merle L. Pribbenow, 2002; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/victoryinvietnam0000unse_u7j3",
+          "says": "Documents North Vietnamese urban evacuations, mobilization of women and Youth Shock Brigades along air-defense sites and the Truong Son network, the 1972 campaign, and December 1972 B-52 destruction in Hanoi including Kham Thien street and Bach Mai Hospital."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Cross-checked across U.S. Army CMH, State Department historical essays, and the translated official PAVN history."
+    },
+    {
+      "id": "paris-peace-accords-1973",
+      "claim": "On 27 January 1973 the United States, the Democratic Republic of Vietnam, the Republic of Vietnam, and the Provisional Revolutionary Government signed the Paris Peace Accords, leading to the withdrawal of the last U.S. combat troops and exchange of U.S. prisoners of war by March 1973 while PAVN forces remained in the South and fighting between Vietnamese sides persisted.",
+      "used_in": "content/history/vietnam/dossier.md (Verlauf in Phasen, Wie er endete), web/static/story/vietnam/film.json (scene 8), and web/static/story/vietnam/story.json (closing)",
+      "sources": [
+        {
+          "title": "Agreement on Ending the War and Restoring Peace in Viet-Nam, signed at Paris on 27 January 1973 (UNTS Vol. 935, No. 13295)",
+          "publisher": "United Nations Treaty Series",
+          "kind": "primary",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20935/v935.pdf",
+          "says": "Official four-party treaty text providing for a ceasefire-in-place, total withdrawal of U.S. and allied foreign troops within 60 days, and return of captured military personnel."
+        },
+        {
+          "title": "Ending the Vietnam War, 1969–1973",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "scholarly",
+          "url": "https://history.state.gov/milestones/1969-1976/ending-vietnam",
+          "says": "Explains the 27 January 1973 signing, U.S. troop withdrawal and POW release by March 1973, continued presence of PAVN troops in South Vietnam, and resumption of fighting."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Directly verified against the UN Treaty Series text and State Department historical summary."
+    },
+    {
+      "id": "collapse-of-rvn-and-fall-of-saigon-1975",
+      "claim": "Following the PAVN capture of Phuoc Long in January 1975 and Ban Me Thuot on 10–11 March 1975, South Vietnamese defenses in the Central Highlands, Hue (25–26 March), and Da Nang (29–30 March) collapsed, culminating in the Ho Chi Minh Campaign—in which four regular PAVN army corps and corps-sized Group 232 encircled Saigon—and the unconditional surrender of Saigon on 30 April 1975, followed by formal reunification as the Socialist Republic of Vietnam on 2 July 1976.",
+      "used_in": "content/history/vietnam/spec.json (regions: ban_me_thuot, saigon; features: Ban Mê Thuột 1975), content/history/vietnam/dossier.md (Verlauf in Phasen, Entscheidende Momente, Wie er endete, Folgen), web/static/story/vietnam/film.json (scene 9), and web/static/story/vietnam/story.json (closing)",
+      "sources": [
+        {
+          "title": "Vietnam: History of the Bulwark B2 Theatre, Vol. 5: Concluding the 30-Years War",
+          "publisher": "Văn Nghệ, Ho Chi Minh City (1982) / JPRS 82783 (1983), Combat Studies Institute Reprint, U.S. Army University Press (Col. Gen. Tran Van Tra)",
+          "kind": "primary",
+          "url": "https://www.armyupress.army.mil/Portals/7/combat-studies-institute/csi-reprints/vietnam-history-bulwark-b2-theatre.pdf",
+          "says": "Firsthand account by a deputy commander of the Ho Chi Minh Campaign detailing Phuoc Long (Jan 1975), Ban Me Thuot (March 1975), the encirclement of Saigon by four regular PAVN corps (1st–4th) plus corps-sized Group 232, and Duong Van Minh's surrender on 30 April 1975."
+        },
+        {
+          "title": "Victory in Vietnam: The Official History of the People's Army of Vietnam, 1954–1975",
+          "publisher": "University Press of Kansas (Military History Institute of Vietnam, trans. Merle L. Pribbenow, 2002; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/victoryinvietnam0000unse_u7j3",
+          "says": "Details the 1975 Spring Offensive from Ban Me Thuot, Hue, and Da Nang to the Ho Chi Minh Campaign executed by 1st, 2nd, 3rd, and 4th Corps alongside Group 232."
+        },
+        {
+          "title": "Fall of Saigon",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Fall-of-Saigon",
+          "says": "Chronicles the spring 1975 offensive, Thieu's 21 April resignation, Operation Frequent Wind, the 30 April 1975 capture of Saigon, its renaming to Ho Chi Minh City, and formal reunification on 2 July 1976."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified that Saigon was encircled by four regular PAVN corps plus corps-sized Group 232 (five corps-level wings), corrected Tran Van Tra's 1982 publication city to Ho Chi Minh City, and updated the Britannica URL."
+    },
+    {
+      "id": "cambodia-and-laos-1975-outcomes-and-khmer-rouge-genocide",
+      "claim": "On 17 April 1975 the Khmer Rouge captured Phnom Penh, forcibly emptied the city, and established the Democratic Kampuchea regime (1975–1979), under which roughly 1.7 to 2 million people (about one-fifth to one-quarter of Cambodia's population) died before Vietnam invaded and overthrew Pol Pot in January 1979 (triggering a brief Sino-Vietnamese border war against Vietnam in February–March 1979); in Laos the Pathet Lao took power in 1975 and proclaimed the Lao People's Democratic Republic on 2 December 1975.",
+      "used_in": "content/history/vietnam/spec.json (regions: phnom_penh), content/history/vietnam/dossier.md (Verlauf in Phasen, Gewalt gegen die Bevölkerung, Wie er endete, Folgen), web/static/story/vietnam/film.json (scene 9), and web/static/story/vietnam/story.json (closing)",
+      "sources": [
+        {
+          "title": "Cambodia 1975–1979",
+          "publisher": "United States Holocaust Memorial Museum (USHMM)",
+          "kind": "museum",
+          "url": "https://www.ushmm.org/m/ns/index.php?content=/outreach/campaigns/cambodia/index.content.php",
+          "says": "Documents the 17 April 1975 Khmer Rouge capture and forced evacuation of Phnom Penh, forced labor, terror, and the death of roughly 1.7 to nearly 2 million people before the Vietnamese overthrow of Pol Pot in January 1979."
+        },
+        {
+          "title": "Cambodia: Civil War, Khmer Rouge, and Genocide",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Cambodia/Civil-War-Khmer-Rouge-and-Genocide",
+          "says": "Documents the 17 April 1975 capture and forced evacuation of Phnom Penh, the death of roughly 1.7 to 2 million people under Pol Pot's Democratic Kampuchea (1975–1979), and the Vietnamese invasion toppling the regime on 7 January 1979."
+        },
+        {
+          "title": "Foreign Relations of the United States, 1977–1980, Volume XIII, China",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "primary",
+          "url": "https://history.state.gov/historicaldocuments/frus1977-80v13",
+          "says": "Publishes primary U.S. diplomatic and intelligence records on Vietnam's December 1978–January 1979 overthrow of Democratic Kampuchea and China's February–March 1979 border invasion of unified Vietnam."
+        },
+        {
+          "title": "A History of Laos",
+          "publisher": "Cambridge University Press (Martin Stuart-Fox, 1997)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/history-of-laos/33A3DFE2F7F2936AC8F3A56D93CF08B2",
+          "says": "Documents the Pathet Lao takeover in 1975, King Savang Vatthana's abdication, and the proclamation of the Lao People's Democratic Republic on 2 December 1975."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected 'border war against North Vietnam' in dossier.md to unified 'Vietnam', added USHMM and FRUS 1977–1980 Vol. XIII for 1979 events (replacing CWIHP 1964–77), and updated Stuart-Fox URL."
+    },
+    {
+      "id": "us-and-allied-military-fatalities",
+      "claim": "Official U.S. military fatal casualties in the Vietnam War totaled 58,220, alongside 521 Australian military dead, roughly 5,000 South Korean military dead, and an estimated 200,000 to over 250,000 South Vietnamese (ARVN) military dead.",
+      "used_in": "content/history/vietnam/dossier.md (Folgen) and web/static/story/vietnam/film.json (scene 9)",
+      "sources": [
+        {
+          "title": "Vietnam War U.S. Military Fatal Casualty Statistics",
+          "publisher": "U.S. National Archives (Defense Casualty Analysis System, DCAS)",
+          "kind": "archive",
+          "url": "https://www.archives.gov/research/military/vietnam-war/casualty-statistics",
+          "says": "Official NARA extract from Defense Casualty Analysis System records reporting 58,220 U.S. military fatal casualties (47,434 hostile and 10,786 non-hostile)."
+        },
+        {
+          "title": "Vietnam War 1962–75",
+          "publisher": "Australian War Memorial",
+          "kind": "museum",
+          "url": "https://www.awm.gov.au/articles/encyclopedia/vietnam/war",
+          "says": "Official Australian national memorial roll recording 521 Australian military deaths in the Vietnam War."
+        },
+        {
+          "title": "Advice and Support: The Final Years, 1965–1973 (CMH Pub 91-3)",
+          "publisher": "U.S. Army Center of Military History (Jeffrey J. Clarke, 1988; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/advicesupportfin0000jeff",
+          "says": "Records 254,256 South Vietnamese military deaths compiled for 1960–1974 (excluding unrecorded final losses during the spring 1975 collapse)."
+        },
+        {
+          "title": "Vietnam War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Vietnam-War",
+          "says": "Reports over 58,000 U.S. dead, roughly 5,000 South Korean dead, over 500 Australian dead, and approximately 200,000 to 250,000 South Vietnamese military dead."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Exact national archival rolls for U.S. and Australian fatalities; ARVN military dead are backed by both Clarke (1988) and Britannica."
+    },
+    {
+      "id": "vietnamese-war-deaths-debate",
+      "claim": "Estimates of total Vietnamese war deaths vary substantially between the Vietnamese government's 1995 figures of roughly 1.1 million PAVN/NLF military dead and two million civilian dead for 1954–1975 and a 1995 demographic study by Charles Hirschman, Samuel Preston, and Vu Manh Loi estimating roughly one million war deaths (point estimate 966,000, range 791,000 to 1,141,000) for 1965–1975.",
+      "used_in": "content/history/vietnam/dossier.md (Folgen, Was unter Historikern umstritten ist), web/static/story/vietnam/film.json (scene 9), and web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "Vietnamese Casualties During the American War: A New Estimate",
+          "publisher": "Population and Development Review 21(4): 783–812 (Charles Hirschman, Samuel H. Preston, and Vu Manh Loi, Dec. 1995; JSTOR)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/2137774",
+          "says": "Reconstructs war mortality from the 1991 Vietnam Life History Survey and census data, estimating 966,000 Vietnamese war deaths (bounds 791,000 to 1,141,000) between 1965 and 1975."
+        },
+        {
+          "title": "Vietnam War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Vietnam-War",
+          "says": "Reports Hanoi's April 1995 release stating roughly 1.1 million PAVN and Viet Cong fighters and nearly 2 million civilians in North and South Vietnam died between 1954 and 1975."
+        }
+      ],
+      "status": "disputed",
+      "note": "Updated dossier.md and claim with the exact 791,000–1,141,000 bounds from Hirschman et al. (1995); kept 'disputed' because demographic reconstructions and official 1995 Hanoi totals differ in methodology and period covered."
+    },
+    {
+      "id": "vietnam-war-vietnamese-and-international-names",
+      "claim": "In Vietnam the conflict is officially termed the Resistance War Against America to Save the Nation (Khang chien chong My, cuu nuoc) or the American War, whereas internationally it is known as the Vietnam War or the Second Indochina War.",
+      "used_in": "content/history/vietnam/dossier.md (Einleitung) and web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "Vietnam's American War: A History",
+          "publisher": "Cambridge University Press (Pierre Asselin, 2018)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/vietnams-american-war/interwar-period-19541965/3273C8AEB9745E1B5DEE80FA2CEF578C",
+          "says": "Explains Vietnamese official and popular nomenclature (Resistance War Against America to Save the Nation / American War) alongside international usage (Vietnam War / Second Indochina War)."
+        },
+        {
+          "title": "Vietnam War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Vietnam-War",
+          "says": "Notes that in Vietnam the conflict is known as the anti-American Resistance War to Save the Nation or American War and formed part of the Second Indochina War across Vietnam, Laos, and Cambodia."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified in Cambridge University Press academic historiography and Encyclopaedia Britannica."
+    },
+    {
+      "id": "operation-passage-to-freedom-sea-evacuation-1954-1955",
+      "claim": "During the 1954–1955 regroupment period after the Geneva Accords, U.S. Navy and French ships and aircraft transported over 300,000 northern Vietnamese refugees from Haiphong to South Vietnam in Operation Passage to Freedom as part of the broader movement of nearly one million refugees south.",
+      "used_in": "content/history/vietnam/pictures.md (Nr. 1, Nr. 2) and web/static/story/vietnam/film.json (scene 1)",
+      "sources": [
+        {
+          "title": "Vietnam's American War: A History, Chapter 3: The Interwar Period, 1954–1965",
+          "publisher": "Cambridge University Press (Pierre Asselin, 2018)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/vietnams-american-war/interwar-period-19541965/3273C8AEB9745E1B5DEE80FA2CEF578C",
+          "says": "Details the 1954–1955 migration of northern refugees (predominantly Catholics) from Tonkin via Haiphong to the South with U.S. and French naval and air transport."
+        },
+        {
+          "title": "Vietnam War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Vietnam-War",
+          "says": "Documents the post-Geneva movement of roughly 800,000 to one million northern refugees southward, including U.S. Navy transport operations from Haiphong."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Provides historical context for the U.S. Navy Operation Passage to Freedom photographs in pictures.md and the sea flight cue in scene 1."
+    },
+    {
+      "id": "group-559-naming-and-mechanized-trail",
+      "claim": "North Vietnam's Transportation Group 559 took its number from its founding month of May 1959 (19 May 1959) and expanded mountain footpaths through eastern Laos and Cambodia into an extensive mechanized logistics network of truck roads, depots, and fuel lines.",
+      "used_in": "web/static/story/vietnam/film.json (scene 2) and web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "Victory in Vietnam: The Official History of the People's Army of Vietnam, 1954–1975",
+          "publisher": "University Press of Kansas (Military History Institute of Vietnam, trans. Merle L. Pribbenow, 2002; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/victoryinvietnam0000unse_u7j3",
+          "says": "Documents the creation of Military Transportation Group 559 in May 1959 (named for the fifth month of 1959) and its expansion of the Truong Son route into an all-weather mechanized road and pipeline network."
+        },
+        {
+          "title": "Ho Chi Minh Trail",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Ho-Chi-Minh-Trail",
+          "says": "Describes the trail's initiation in May 1959 through Laos and Cambodia and its expansion from jungle footpaths and bicycle trails into a multi-route truck highway, depot, and pipeline system."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independently verified by the translated official PAVN history and Encyclopaedia Britannica."
+    },
+    {
+      "id": "viengxay-caves-pathet-lao-headquarters",
+      "claim": "During U.S. aerial bombardment of Laos from 1964 to 1973, the Pathet Lao leadership under Prince Souphanouvong and Kaysone Phomvihane operated from a network of hundreds of limestone caves around Viengxay in Houaphanh (Sam Neua) province.",
+      "used_in": "content/history/vietnam/spec.json (regions: sam_neua; features: Viengxay), content/history/vietnam/pictures.md (Nr. 5), and web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "A History of Laos",
+          "publisher": "Cambridge University Press (Martin Stuart-Fox, 1997)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/history-of-laos/33A3DFE2F7F2936AC8F3A56D93CF08B2",
+          "says": "Documents the Pathet Lao's wartime headquarters in the limestone cave complex of Viengxay in Sam Neua (Houaphanh), sheltering party leaders, administration, and thousands of people from U.S. bombing."
+        },
+        {
+          "title": "Pathet Lao",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Pathet-Lao",
+          "says": "Confirms Pathet Lao strongholds in northeastern Laos (Sam Neua / Phongsaly) under Prince Souphanouvong and Kaysone Phomvihane throughout the war until their 1975 takeover."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified with Stuart-Fox's Cambridge Core monograph (canonical URL fixed) and Encyclopaedia Britannica."
+    },
+    {
+      "id": "chinese-engineering-and-antiaircraft-troop-numbers",
+      "claim": "Between 1965 and the early 1970s China rotated roughly 320,000 engineering, railway, and anti-aircraft soldiers through North Vietnam (peaking at roughly 170,000 in 1967) to repair bombed infrastructure and defend airspace while North Vietnamese combat units deployed south.",
+      "used_in": "web/static/story/vietnam/film.json (scene 3) and web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "China's Involvement in the Vietnam War, 1964–69",
+          "publisher": "The China Quarterly, No. 142, pp. 356–387 / Cambridge University Press (Chen Jian, June 1995)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0305741000034974",
+          "says": "Establishes from Chinese archival records that over 320,000 PLA anti-aircraft, engineering, and railway troops served in North Vietnam (peaking at ~170,000 in 1967), freeing PAVN combat units to move south."
+        },
+        {
+          "title": "77 Conversations Between Chinese and Foreign Leaders on the Wars in Indochina, 1964–77 (CWIHP Working Paper No. 22)",
+          "publisher": "Woodrow Wilson International Center for Scholars (Odd Arne Westad et al., eds., 1998)",
+          "kind": "primary",
+          "url": "https://www.wilsoncenter.org/publication/77-conversations-between-chinese-and-foreign-leaders-the-wars-indochina-1964-77",
+          "says": "Primary Chinese-Vietnamese leadership transcripts documenting North Vietnam's 1965 requests and China's dispatch of anti-aircraft, railway, and engineering divisions to defend and repair northern infrastructure."
+        }
+      ],
+      "status": "corrected",
+      "note": "Added Chen Jian's 1995 China Quarterly study as the primary archival authority for the 320,000 troop figure alongside the verified CWIHP transcript collection."
+    },
+    {
+      "id": "agent-orange-drum-stripe-naming",
+      "claim": "Agent Orange took its name from the orange identifying stripe painted around the 55-gallon drums in which the herbicide mixture was shipped and stored.",
+      "used_in": "web/static/story/vietnam/story.json (facts)",
+      "sources": [
+        {
+          "title": "Agent Orange",
+          "publisher": "U.S. Department of Veterans Affairs, Public Health",
+          "kind": "archive",
+          "url": "https://www.publichealth.va.gov/exposures/agentorange/basics.asp",
+          "says": "States that Agent Orange was named after the orange band painted on the 55-gallon storage drums holding the 2,4-D and 2,4,5-T herbicide mixture."
+        },
+        {
+          "title": "Veterans and Agent Orange: Health Effects of Herbicides Used in Vietnam",
+          "publisher": "Institute of Medicine, National Academy of Sciences / National Academies Press (1994)",
+          "kind": "scholarly",
+          "url": "https://nap.nationalacademies.org/catalog/2141/veterans-and-agent-orange-health-effects-of-herbicides-used-in",
+          "says": "Explains the U.S. military color-coded drum identification system (orange, white, blue, purple stripes on 55-gallon drums) for tactical herbicides sprayed in Vietnam."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified across U.S. VA official health documentation and the National Academy of Sciences report."
+    },
+    {
+      "id": "april-1975-evacuations-eagle-pull-and-frequent-wind",
+      "claim": "In April 1975 U.S. forces carried out emergency helicopter evacuations of U.S. personnel and evacuees from Phnom Penh on 12 April 1975 (Operation Eagle Pull) and from Saigon on 29–30 April 1975 (Operation Frequent Wind, airlifting roughly 7,000 Americans, Vietnamese, and third-country nationals) to U.S. Navy ships offshore.",
+      "used_in": "content/history/vietnam/dossier.md (Wie er endete), content/history/vietnam/pictures.md (Nr. 24, Nr. 25), and web/static/story/vietnam/film.json (scene 9)",
+      "sources": [
+        {
+          "title": "U.S. Marines in Vietnam: The Bitter End, 1973–1975",
+          "publisher": "History and Museums Division, Headquarters, U.S. Marine Corps (George R. Dunham and David A. Quinlan, 1990; Internet Archive)",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/U.S.MarinesInVietnamTheBitterEnd19731975",
+          "says": "Official Marine Corps operational history detailing Operation Eagle Pull in Phnom Penh (12 April 1975) and Operation Frequent Wind in Saigon (29–30 April 1975, evacuating 1,373 Americans and 5,595 Vietnamese and other nationals)."
+        },
+        {
+          "title": "Foreign Relations of the United States, 1969–1976, Volume X, Vietnam, January 1973–July 1975",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "primary",
+          "url": "https://history.state.gov/historicaldocuments/frus1969-76v10",
+          "says": "Publishes primary U.S. diplomatic and military cables governing the final April 1975 evacuation of Saigon (Operation Frequent Wind)."
+        },
+        {
+          "title": "Fall of Saigon",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Fall-of-Saigon",
+          "says": "Summarizes Operation Frequent Wind on 29–30 April 1975 evacuating remaining Americans and thousands of South Vietnamese by helicopter before Saigon's surrender."
+        }
+      ],
+      "status": "corrected",
+      "note": "Fixed FRUS Vol. X URL (frus1969-76v10) and volume subtitle ('January 1973–July 1975') and updated Britannica Fall-of-Saigon URL."
+    },
+    {
+      "id": "post-1975-reeducation-camps-boat-people-and-hmong-flight",
+      "claim": "After 1975 hundreds of thousands of former South Vietnamese military personnel and officials were held without trial in re-education camps, hundreds of thousands of Vietnamese Boat People fled across the South China Sea, and tens of thousands of Hmong fled Laos across the Mekong to Thailand.",
+      "used_in": "content/history/vietnam/dossier.md (Folgen), content/history/vietnam/pictures.md (Nr. 25), web/static/story/vietnam/film.json (scene 9), and web/static/story/vietnam/story.json (closing)",
+      "sources": [
+        {
+          "title": "Fall of Saigon",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Fall-of-Saigon",
+          "says": "Documents the internment of hundreds of thousands of former RVN soldiers and officials in re-education camps after 1975 and the subsequent mass maritime exodus of Vietnamese Boat People."
+        },
+        {
+          "title": "A History of Laos",
+          "publisher": "Cambridge University Press (Martin Stuart-Fox, 1997)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/history-of-laos/33A3DFE2F7F2936AC8F3A56D93CF08B2",
+          "says": "Documents post-1975 internment camps in the Lao People's Democratic Republic (including the death in captivity of King Savang Vatthana) and the flight of tens of thousands of Hmong and lowland Lao across the Mekong to Thailand."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified across Stuart-Fox's Cambridge history of Laos (canonical URL updated) and Encyclopaedia Britannica (canonical URL updated)."
+    }
+  ]
+}

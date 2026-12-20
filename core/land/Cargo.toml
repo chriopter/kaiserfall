@@ -1,0 +1,17 @@
+[package]
+name = "bollwerk-land"
+version = "0.1.0"
+edition = "2021"
+description = "The board's land worked out from its cells (web/static/gfx/terrain.js): borders, shares, coast, heights. No rules in here, and nothing of it in the rules core"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = true
+panic = "abort"
+strip = true
+
+[workspace]

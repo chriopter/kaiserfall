@@ -1,0 +1,98 @@
+{
+ "id": "napoleon",
+ "title": "Die Napoleonischen Kriege",
+ "war": "Koalitionskriege in Europa",
+ "dates": "1805 – 1815",
+ "briefing": {
+  "headline": "Die Napoleonischen Kriege",
+  "date": "1805 bis 1815 (Karte: Sommer 1805)",
+  "place": "Europa vom Atlantik und Mittelmeer bis Skandinavien, Moskau und Konstantinopel",
+  "facts": [
+   "Sommer 1805: Am Kanal um Boulogne stehen über 150 000 Mann bereit; eine dritte Koalition entsteht.",
+   "Großbritannien beherrscht die See und stützt die Festlandsmächte; Frankreich dominiert den Westen.",
+   "Zehn Jahre Krieg von Portugal und Kap Trafalgar bis Wien, Moskau, Leipzig und Waterloo."
+  ],
+  "situation": [
+   "August 1805: Großbritannien, Russland und Österreich haben sich gegen Kaiser Napoleon verbündet; Spanien steht auf Frankreichs Seite. Napoleon beherrscht auch Oberitalien, Holland und Hannover. Preußen wahrt noch Neutralität, während Süddeutschland, Portugal, Skandinavien und das Osmanische Reich abwarten."
+  ],
+  "sides": [
+   {
+    "id": "fr",
+    "name": "Kaiserreich Frankreich",
+    "leader": "Kaiser Napoleon I.",
+    "line": "größtes Landheer, beherrscht Westeuropa",
+    "human": true,
+    "minor": false,
+    "color": "#26539c",
+    "short": "Frankreich"
+   },
+   {
+    "id": "gb",
+    "name": "Vereinigtes Königreich",
+    "leader": "König Georg III.; Premierminister William Pitt",
+    "line": "stärkste Flotte, finanziert die Koalitionen",
+    "human": false,
+    "minor": false,
+    "color": "#b8292f",
+    "short": "Großbritannien"
+   },
+   {
+    "id": "at",
+    "name": "Kaisertum Österreich",
+    "leader": "Kaiser Franz I.; Erzherzog Karl",
+    "line": "Großmacht an Donau, Alpen und Adria",
+    "human": false,
+    "minor": false,
+    "color": "#d9b438",
+    "short": "Österreich"
+   },
+   {
+    "id": "ru",
+    "name": "Russisches Zarenreich",
+    "leader": "Zar Alexander I.; General Michail Kutusow",
+    "line": "weite Tiefe und große Heere im Osten",
+    "human": false,
+    "minor": false,
+    "color": "#2b7a57",
+    "short": "Russland"
+   },
+   {
+    "id": "pr",
+    "name": "Königreich Preußen",
+    "leader": "König Friedrich Wilhelm III.; später Blücher",
+    "line": "1805 noch neutral, ab 1806 im Krieg",
+    "human": false,
+    "minor": false,
+    "color": "#5b4b8a",
+    "short": "Preußen"
+   },
+   {
+    "id": "es",
+    "name": "Königreich Spanien",
+    "leader": "König Karl IV.; ab 1808 Juntas, ab 1810 Cortes",
+    "line": "1805 mit Frankreich, ab 1808 im Aufstand",
+    "human": false,
+    "minor": false,
+    "color": "#d46a24",
+    "short": "Spanien"
+   }
+  ]
+ },
+ "closing": [
+  "Nach dem Untergang seines Hauptheeres in Russland 1812 unterlag Napoleon im Oktober 1813 bei Leipzig den vereinten Heeren Russlands, Preußens, Österreichs und Schwedens. Er dankte im April 1814 ab, kehrte 1815 für hundert Tage von Elba zurück und wurde am 18. Juni 1815 bei Waterloo von Wellington und Blücher endgültig geschlagen. Der Wiener Kongress und der Zweite Pariser Friede führten Frankreich auf die Grenzen von 1790 zurück, schufen die Vereinigten Niederlande sowie den Deutschen Bund und stellten den Großteil Polens unter den russischen Zaren."
+ ],
+ "facts": [
+  "Vor Kap Trafalgar kämpften am 21. Oktober 1805 genau 27 britische gegen 33 französisch-spanische Linienschiffe. Die Royal Navy verlor kein einziges Schiff, doch Admiral Nelson fiel.",
+  "Als Franz II. am 6. August 1806 die Krone des Heiligen Römischen Reiches niederlegte, blieb er Kaiser: Zwei Jahre zuvor hatte er vorsorglich das erbliche Kaisertum Österreich ausgerufen.",
+  "Nicht erst der russische Winter vernichtete 1812 Napoleons Grande Armée. Schon auf dem Sommermarsch nach Moskau verlor sie den Großteil ihrer Einsatzstärke durch Hitze, Hunger und Seuchen.",
+  "Am Massengrab tausender Soldaten von 1812 in Wilna wiesen Forscher 2006 Erreger von Fleck- und Schützengrabenfieber, 2025 in weiteren Proben Paratyphus und Rückfallfieber nach.",
+  "Als französische Truppen im November 1807 auf Lissabon vorrückten, schiffte sich der portugiesische Königshof nach Rio de Janeiro ein und regierte sein Reich dreizehn Jahre lang aus Brasilien.",
+  "Der französische Marschall Bernadotte befehligte 1805 das Besatzungskorps in Hannover. 1810 wählte ihn Schweden zum Kronprinzen, und 1813 führte er schwedische Truppen bei Leipzig gegen Napoleon.",
+  "Die Französische Republik hatte die Sklaverei 1794 abgeschafft. Napoleon führte sie 1802 in mehreren Kolonien wieder ein, scheiterte aber am Widerstand in Saint-Domingue, das 1804 als Haiti unabhängig wurde.",
+  "Allein bei der zweiten Belagerung von Saragossa 1808/09 starben geschätzt rund 54 000 spanische Soldaten und Zivilisten, die meisten nicht durch Kugeln, sondern an Hunger und Fleckfieber.",
+  "Auch Truppen der Verbündeten begingen schwere Gewalttaten gegen Zivilisten: Nach der Erstürmung der spanischen Festung Badajoz im April 1812 plünderten und mordeten britisch-portugiesische Soldaten drei Tage lang.",
+  "Der Code civil von 1804 verankerte die Gleichheit männlicher Bürger vor dem Gesetz, stellte verheiratete Frauen aber rechtlich unter die Vormundschaft ihres Ehemanns.",
+  "In vielen von Frankreich beherrschten Ländern erhielten Juden erstmals gleiche Bürgerrechte. Schon 1808 schränkte Napoleon sie im Osten Frankreichs wieder ein, und nach 1815 nahmen viele Staaten sie zurück.",
+  "Nach Jacques Houdailles Stichprobe der Militärregister für 1800 bis 1815 gab es rund 439 000 nachgewiesene Tote in Kampf und Lazarett; mitsamt Vermissten starben unter Konsulat und Kaiserreich etwa 900 000 bis eine Million französische Soldaten."
+ ]
+}

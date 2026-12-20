@@ -1,0 +1,97 @@
+{
+ "id": "vietnam",
+ "title": "Der Vietnamkrieg",
+ "war": "Der Vietnamkrieg (Zweiter Indochinakrieg)",
+ "dates": "1955 – 1975",
+ "briefing": {
+  "headline": "Der Vietnamkrieg",
+  "date": "1955 bis 1975 (Karte: Frühjahr 1965)",
+  "place": "Vietnam, Laos und Kambodscha vom Roten Fluss bis zum Mekongdelta",
+  "facts": [
+   "1954 am 17. Breitengrad vorläufig geteilt; die für 1956 vorgesehenen Wahlen fanden nie statt.",
+   "Über den Ho-Chi-Minh-Pfad durch Laos und Kambodscha versorgt Hanoi den Kampf im Süden.",
+   "Entlaubungsmittel, Flächenbombardements und Verbrechen treffen Millionen Zivilisten in drei Ländern."
+  ],
+  "situation": [
+   "Anfang Mai 1965: Nordvietnam wird aus der Luft bombardiert, erste US-Kampfbrigaden sichern Đà Nẵng, Chu Lai, Biên Hòa und Vũng Tàu. Saigons Regierung hält Städte, Küstenachsen und Hochlandstädte, die NLF weite ländliche Gebiete. Laos ist faktisch geteilt, Kambodscha unter Prinz Sihanouk noch neutral."
+  ],
+  "sides": [
+   {
+    "id": "nordvietnam",
+    "name": "Demokratische Republik Vietnam (Nordvietnam)",
+    "leader": "Präsident Hồ Chí Minh; Erster Sekretär Lê Duẩn, Verteidigungsminister Võ Nguyên Giáp",
+    "line": "kämpft für die Vereinigung unter der Partei",
+    "human": true,
+    "minor": false,
+    "color": "#b3261e",
+    "short": "Nordvietnam"
+   },
+   {
+    "id": "nlf",
+    "name": "Nationale Befreiungsfront Südvietnams (NLF)",
+    "leader": "Vorsitzender Nguyễn Hữu Thọ; Oberkommando im Süden (COSVN) unter Nguyễn Chí Thanh und Trần Văn Trà",
+    "line": "Guerilla und Basisgebiete auf dem Land im Süden",
+    "human": false,
+    "minor": false,
+    "color": "#2e7d32",
+    "short": "NLF"
+   },
+   {
+    "id": "suedvietnam",
+    "name": "Republik Vietnam (Südvietnam)",
+    "leader": "Staatsoberhaupt Phan Khắc Sửu, Premierminister Phan Huy Quát; ab Juni 1965 Nguyễn Văn Thiệu und Nguyễn Cao Kỳ",
+    "line": "hält Städte, Küstenstraßen und Hochlandstädte",
+    "human": false,
+    "minor": false,
+    "color": "#e0b116",
+    "short": "Südvietnam"
+   },
+   {
+    "id": "usa",
+    "name": "Vereinigte Staaten von Amerika",
+    "leader": "Präsident Lyndon B. Johnson; Oberbefehlshaber General William Westmoreland (MACV)",
+    "line": "Luftmacht, Flotte und erste Küstenstützpunkte",
+    "human": false,
+    "minor": false,
+    "color": "#265dab",
+    "short": "Vereinigte Staaten"
+   },
+   {
+    "id": "pathet_lao",
+    "name": "Pathet Lao",
+    "leader": "Prinz Souphanouvong; Generalsekretär Kaysone Phomvihane",
+    "line": "hält Nordostlaos und schützt den Nachschubpfad",
+    "human": false,
+    "minor": true,
+    "color": "#7b2d8b",
+    "short": "Pathet Lao"
+   },
+   {
+    "id": "koenigreich_laos",
+    "name": "Königreich Laos",
+    "leader": "König Savang Vatthana, Premierminister Prinz Souvanna Phouma; General Vang Pao",
+    "line": "hält das Mekongtal, gestützt auf Hmong-Verbände",
+    "human": false,
+    "minor": true,
+    "color": "#1f9a94",
+    "short": "Königreich Laos"
+   }
+  ]
+ },
+ "closing": [
+  "Nach dem Pariser Abkommen von 1973 zogen die letzten US-Kampftruppen ab, doch der Krieg zwischen den vietnamesischen Seiten ging weiter. Im Frühjahr 1975 brach die Verteidigung der Republik Vietnam vom Hochland her zusammen; am 30. April 1975 fiel Saigon, und 1976 wurde Vietnam vereinigt. In Kambodscha errichteten die Roten Khmer im April 1975 eine Gewaltherrschaft, unter der rund 1,7 bis zwei Millionen Menschen starben; in Laos übernahm im Dezember 1975 die Pathet Lao die Macht. Hunderttausende Menschen kamen in Lager oder flohen über den Mekong und das Südchinesische Meer."
+ ],
+ "facts": [
+  "In Vietnam heißt der Konflikt offiziell «Widerstandskrieg gegen Amerika zur Rettung des Landes» oder kurz «Amerikanischer Krieg».",
+  "Die Genfer Erklärung von 1954 hielt ausdrücklich fest, dass die Linie am 17. Breitengrad nur vorläufig und keine politische Staatsgrenze sei.",
+  "Die nordvietnamesische Transportgruppe 559 erhielt ihren Namen nach dem Gründungsmonat Mai 1959. Aus ihren Bergpfaden wuchs ein Straßennetz für Lastwagen.",
+  "Der gemeldete zweite Angriff auf US-Zerstörer im Golf von Tonkin am 4. August 1964, mit dem Washington die Kriegsvollmacht begründete, hat nie stattgefunden.",
+  "«Agent Orange» hieß nach dem orangefarbenen Streifen auf den Fässern. Von rund 77 Millionen Litern versprühter Herbizide entfielen rund drei Fünftel darauf.",
+  "Über Laos warfen US-Flugzeuge mehr als zwei Millionen Tonnen Bomben ab. Bis zu 80 Millionen Kleinbomben aus Streubomben explodierten nicht und gefährden Menschen bis heute.",
+  "Die Führung der Pathet Lao regierte jahrelang aus hunderten Kalksteinhöhlen bei Viengxay in Nordostlaos, geschützt vor den Luftangriffen.",
+  "Beim Massaker von Mỹ Lai am 16. März 1968 landete der US-Hubschrauberpilot Hugh Thompson zwischen eigenen Soldaten und Dorfbewohnern und rettete Überlebende.",
+  "Neben den USA schickten auch Südkorea, Australien, Thailand, Neuseeland und die Philippinen Truppen nach Südvietnam – allein Südkorea über 300 000 Soldaten im Wechsel.",
+  "China entsandte ab 1965 insgesamt rund 320 000 Pionier-, Eisenbahn- und Flugabwehrsoldaten nach Nordvietnam, damit Truppen Hanois nach Süden rücken konnten.",
+  "Wie viele Vietnamesen im Krieg starben, ist umstritten: Schätzungen reichen von rund einer Million für 1965 bis 1975 bis zu über drei Millionen für 1954 bis 1975."
+ ]
+}

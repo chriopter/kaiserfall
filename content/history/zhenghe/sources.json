@@ -1,0 +1,1041 @@
+{
+  "claims": [
+    {
+      "id": "yunnan_capture_castration",
+      "claim": "Zheng He was born Ma He around 1371 into a Hui Muslim family in Kunyang (Yunnan), captured during the Ming conquest of Yunnan in 1381–1382, forcibly castrated as a boy, and assigned as a household eunuch to Zhu Di, Prince of Yan, who granted him the surname Zheng in 1404.",
+      "used_in": "dossier.md (Hintergrund, Zwang und das Eunuchensystem; Gewalt, Zwangsmaßnahmen und Tributherrschaft); film.json (Szene 1, Satz 0); story.json (facts); quellen.md (zhenghe 1)",
+      "sources": [
+        {
+          "title": "Between Winds and Clouds: The Making of Yunnan (Second Century BCE to Twentieth Century CE)",
+          "publisher": "Columbia University Press (Gutenberg-e)",
+          "kind": "scholarly",
+          "url": "http://www.gutenberg-e.org/yang/index.html",
+          "says": "Documents the 1381–1382 Ming military conquest of Mongol-ruled Yunnan and the capture and forced castration of young boys including Ma He (later Zheng He) from a Muslim Hajji family in Kunyang."
+        },
+        {
+          "title": "Zheng He",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Zheng-He",
+          "says": "States that Zheng He (born Ma Sanbao / Ma He c. 1371 in Kunyang, Yunnan) was captured by Ming armies around age 10, castrated, placed in the retinue of Zhu Di (later the Yongle Emperor), and granted the surname Zheng in 1404."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independently attested by Ma Hajji's 1405 Yunnan epitaph tradition (via Bin Yang 2009) and Ming biographical records (via Jung-pang Lo, Britannica)."
+    },
+    {
+      "id": "seven_voyages_span_1405_1433",
+      "claim": "Between July 11, 1405 and July 1433, the Ming court dispatched seven large maritime expeditions into the 'Western Ocean', the first six ordered by the Yongle Emperor (1405–1422) and the seventh by the Xuande Emperor (1430/1431–1433).",
+      "used_in": "spec.json (war); journey.json (start, end, party, stations 1 and 52); dossier.md (Verlauf der sieben Fahrten); film.json (subtitle, Szene 1, Szene 9); story.json (war, dates, briefing, closing); quellen.md (zhenghe 1, 9)",
+      "sources": [
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Establishes the chronology of the seven voyages from 1405 to 1433 by translating Zheng He's 1431 Liujiagang and Changle inscriptions and cross-checking them with the Ming Shilu and Zhu Yunming's Qianwen ji."
+        },
+        {
+          "title": "The Ming Voyages (with Changle Inscription, 1431)",
+          "publisher": "Columbia University, Asia for Educators",
+          "kind": "primary",
+          "url": "https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm",
+          "says": "Presents the translated primary text of Zheng He's 1431 Changle stele recording the first six voyages under Yongle and the seventh voyage under Xuande."
+        },
+        {
+          "title": "Southeast Asia in the Ming Shi-lu: An Open Access Resource",
+          "publisher": "Asia Research Institute & Singapore E-Press, National University of Singapore",
+          "kind": "primary",
+          "url": "http://www.epress.nus.edu.sg/msl/",
+          "says": "Provides dated court entries from the Taizong (Yongle) and Xuanzong (Xuande) Veritable Records ordering and receiving the seven maritime missions between July 11, 1405 and 1433."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed independently by contemporary epigraphy (1431 steles) and court chronicles (Ming Shilu)."
+    },
+    {
+      "id": "seventh_voyage_return_taicang_beijing_1433",
+      "claim": "At the end of the seventh expedition, the fleet entered Taicang (Liujiagang) on July 7, 1433 and returned its ocean vessels to Nanjing, while the expedition leadership arrived at the imperial court in Beijing on July 22, 1433 and envoys from eleven states were received there in September 1433.",
+      "used_in": "journey.json (end, stations 51, 52); dossier.md (Verlauf der sieben Fahrten); film.json (Szene 9, Satz 2); story.json (closing); quellen.md (zhenghe 9)",
+      "sources": [
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Translates Zhu Yunming's Xia Xiyang (in Qianwen ji), recording entry into Taicang on Xuande 8, 6th month, 21st day (July 7, 1433; subsequent ship stages unrecorded) and arrival at the capital (dao jing = Beijing, primary capital since 1421) on July 22, 1433."
+        },
+        {
+          "title": "Southeast Asia in the Ming Shi-lu: An Open Access Resource",
+          "publisher": "National University of Singapore",
+          "kind": "primary",
+          "url": "http://www.epress.nus.edu.sg/msl/",
+          "says": "Records Xuande court rewards to the returned expedition personnel in Beijing in late July 1433 and the reception of foreign envoys from eleven polities in September 1433."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check B primary-source correction (overlooked by Check A 4.8): film.json (Szene 9, Satz 2), story.json (closing), journey.json (station 52), and dossier.md (line 35) previously misread Zhu Yunming's 'dao jing' (arrival at the capital Beijing on July 22, 1433) as the fleet's arrival in Nanjing."
+    },
+    {
+      "id": "nanjing_shipyards_infrastructure",
+      "claim": "The ocean-going vessels for Zheng He's expeditions were built and outfitted at two distinct imperial shipyard complexes along the Yangtze River in Nanjing: the Treasure Boat Shipyard (Baochuanchang) created for the expeditions and the older Longjiang Shipyard.",
+      "used_in": "spec.json (regions.nanjing); journey.json (station 1); dossier.md (Die Flotte, ihre Besatzung und der Streit um die Schiffsgröße); film.json (Szene 1, Satz 1); quellen.md (zhenghe 1)",
+      "sources": [
+        {
+          "title": "Two Ming Dynasty Shipyards in Nanjing and their Infrastructure",
+          "publisher": "Maritime Archaeology Program, Flinders University (Shipwreck ASIA, 2010)",
+          "kind": "scholarly",
+          "url": "http://www.shipwreckasia.org/wp-content/uploads/Chapter3.pdf",
+          "says": "Analyzes historical and 2003–2006 archaeological evidence distinguishing the Hongwu-era Longjiang Shipyard from the Treasure Boat Shipyard (Baochuanchang) basins along the Yangtze in Nanjing."
+        },
+        {
+          "title": "Zheng He: An Investigation into the Plausibility of 450-ft Treasure Ships",
+          "publisher": "Monumenta Serica",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1179/mon.2005.53.1.001",
+          "says": "Examines early Ming shipbuilding records (Longjiang chuanchang zhi) and Nanjing's Baochuanchang dockyards where Zheng He's ocean vessels were constructed."
+        },
+        {
+          "title": "The Seven Voyages of Zheng He",
+          "publisher": "World History Encyclopedia",
+          "kind": "encyclopedia",
+          "url": "https://www.worldhistory.org/article/1334/the-seven-voyages-of-zheng-he/",
+          "says": "Describes Nanjing and its Yangtze shipyards as the construction center and home port of the Ming treasure fleets."
+        }
+      ],
+      "status": "corrected",
+      "note": "Settled by Check A (1.8) and Check B: spec.json (regions.nanjing) and journey.json (station 1 place) were updated to name both the Treasure Boat Shipyard (Baochuanchang) and the Longjiang shipyards."
+    },
+    {
+      "id": "fleet_personnel_and_ship_counts",
+      "claim": "Zheng He's major expeditions carried roughly 27,000 to 28,000 men—chiefly conscripted Ming soldiers, sailors, artisans, physicians, and interpreters—aboard more than a hundred large ocean-going ships (with modern reconstructions estimating up to 250–317 vessels of all classes including 48–63 treasure ships).",
+      "used_in": "journey.json (party); dossier.md (Die Flotte, ihre Besatzung und der Streit um die Schiffsgröße); film.json (Szene 1, Satz 1); story.json (briefing.facts, facts); quellen.md (zhenghe 1)",
+      "sources": [
+        {
+          "title": "The Zheng He Voyages: A Reassessment",
+          "publisher": "Journal of the Malaysian Branch of the Royal Asiatic Society",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/41493656",
+          "says": "Cites Ming Shilu and contemporary records showing forces of roughly 27,000–28,000 military personnel and crew sailing in armadas of over a hundred large ships."
+        },
+        {
+          "title": "The Ming Voyages (Changle Inscription, 1431)",
+          "publisher": "Columbia University, Asia for Educators",
+          "kind": "primary",
+          "url": "https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm",
+          "says": "Zheng He's own 1431 inscription states that the expeditions commanded 'several tens of thousands of government soldiers' and 'more than a hundred large ocean-going ships'."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Primary 1431 inscription and Ming Shilu military muster entries independently corroborate the scale of personnel and large ships; dossier.md notes that totals of 250–317 ships are modern scholarly reconstructions from shipbuilding orders."
+    },
+    {
+      "id": "disputed_treasure_ship_dimensions",
+      "claim": "While the 1739 Ming Shi claims Zheng He's largest treasure ships measured 44 zhang long by 18 zhang wide (roughly 135–148 m by 55–60 m, with '44 zhang 4 chi' appearing in the 1597 novel Xiyang Ji), modern naval engineers and historians dispute this as structurally implausible for wooden ships and point to contemporary Nanjing inscriptions and shipyard basins indicating 2,000-liao ships of roughly 60–75 m.",
+      "used_in": "dossier.md (Die Flotte, ihre Besatzung und der Streit um die Schiffsgröße; Was unter Historikern umstritten ist); film.json (Szene 1, Satz 2); story.json (briefing.facts, facts); quellen.md (zhenghe 1)",
+      "sources": [
+        {
+          "title": "Zheng He: An Investigation into the Plausibility of 450-ft Treasure Ships",
+          "publisher": "Monumenta Serica",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1179/mon.2005.53.1.001",
+          "says": "Critically examines the 44-zhang figure in the 1739 Ming Shi and 44-zhang-4-chi in Luo Maodeng's 1597 novel Xiyang Ji against wooden shipbuilding limits and contemporary Nanjing Jinghai Temple inscriptions naming 2,000-liao vessels."
+        },
+        {
+          "title": "Two Ming Dynasty Shipyards in Nanjing and their Infrastructure",
+          "publisher": "Maritime Archaeology Program, Flinders University",
+          "kind": "scholarly",
+          "url": "http://www.shipwreckasia.org/wp-content/uploads/Chapter3.pdf",
+          "says": "Shows that excavated slipways and dock basins at the Nanjing Treasure Boat Shipyard fit narrower, moderate-sized wooden hulls rather than 18-zhang-wide leviathans."
+        },
+        {
+          "title": "Zheng He",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Zheng-He",
+          "says": "Notes both the large treasure-ship figures recorded in late Ming historiography and modern scholarly skepticism over their literal physical dimensions."
+        }
+      ],
+      "status": "disputed",
+      "note": "Actively disputed in scholarship and explicitly told as disputed in film.json, story.json, and dossier.md; dossier.md line 22 was corrected so '44 zhang' (Ming Shi) and '44 zhang 4 chi' (1597 Xiyang Ji) are no longer conflated."
+    },
+    {
+      "id": "liujiagang_and_changle_staging_and_steles_1431",
+      "claim": "The fleets assembled in the Yangtze estuary at Liujiagang (Taicang) and waited in Changle at the Min River mouth in Fujian for the winter northeast monsoon; in 1431 Zheng He erected stone steles to the sea goddess Tianfei at both ports, and in May 1417 he offered incense at the Islamic holy tombs of Lingshan in nearby Quanzhou.",
+      "used_in": "spec.json (regions.liujiagang, regions.changle); journey.json (stations 2, 3, 50, 51); dossier.md (Verlauf der sieben Fahrten; Zusammengelegte und ausgelassene Stationen); film.json (Szene 1, Satz 3; Szene 9, Satz 2); quellen.md (zhenghe 1, 9)",
+      "sources": [
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Translates and analyzes both the March 14, 1431 Liujiagang stele and the late-1431 Changle stele, documenting fleet assembly, monsoon waiting periods, and Tianfei worship."
+        },
+        {
+          "title": "Mapping the Chinese and Islamic Worlds: Cross-Cultural Exchange in Pre-Modern Asia",
+          "publisher": "Cambridge University Press",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CBO9781139088329",
+          "says": "Discusses Zheng He's Hui Muslim background, his May 1417 commemoration at the Lingshan Islamic tombs in Quanzhou, and coastal departure staging in Jiangsu and Fujian."
+        },
+        {
+          "title": "The Ming Voyages (Changle Inscription, 1431)",
+          "publisher": "Columbia University, Asia for Educators",
+          "kind": "primary",
+          "url": "https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm",
+          "says": "Provides the primary English translation of the 1431 Changle Tianfei inscription."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Attested directly by surviving stone inscriptions from 1417 and 1431."
+    },
+    {
+      "id": "mao_kun_map_china_to_east_africa_rutter",
+      "claim": "The Mao Kun navigation chart preserved in Mao Yuanyi's 1621 Wubei zhi (juan 240) traces early 15th-century Ming sailing routes with compass bearings and star altitudes from Nanjing past Guangdong, Hainan, Indochina, Nusantara, the Bay of Bengal, both coasts of India, Makran, Hormuz, Oman, South Arabia, Socotra, and East Africa.",
+      "used_in": "spec.json (regions); journey.json; dossier.md; film.json (Szene 1, 4, 6, 8); quellen.md (zhenghe 1, 4, 6, 8)",
+      "sources": [
+        {
+          "title": "Wu bei zhi (武備志, juan 240: Zheng He Navigation Chart)",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/item/2004633695/",
+          "says": "Digitized edition of Mao Yuanyi's 1621 treatise containing the full strip navigation map from Nanjing to Hormuz, Arabia, and East Africa."
+        },
+        {
+          "title": "Selected Problems Concerning the 'Zheng He Map': Questions without Answers",
+          "publisher": "Journal of Asian History",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.13173/jasiahist.53.2.0179",
+          "says": "Examines the structure, compass bearings, stellar altitudes, and coastal toponyms of the Mao Kun chart from coastal China across the Indian Ocean."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified directly from the digitized primary woodblock chart at the Library of Congress and Roderich Ptak's 2019 critical study (Tibbetts's 3-page 1973 JRAS review of Mills 1970 is no longer used as a pillar for individual map toponyms)."
+    },
+    {
+      "id": "champa_qui_nhon_first_foreign_stop",
+      "claim": "The port of Xinzhou (modern Qui Nhon) near Vijaya, capital of Champa, served as the first foreign port of call for Zheng He's main fleets after crossing the South China Sea.",
+      "used_in": "spec.json (regions.qui_nhon); journey.json (stations 6, 49); dossier.md (Verlauf der sieben Fahrten); film.json (Szene 2, Satz 0; Szene 9, Satz 2); quellen.md (zhenghe 2, 9)",
+      "sources": [
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Collates Zheng He's 1431 steles, Ma Huan, and Zhu Yunming's seventh-voyage log showing Champa (Xinzhou/Qui Nhon) as the first foreign port of call."
+        },
+        {
+          "title": "Southeast Asia in the Ming Shi-lu: An Open Access Resource",
+          "publisher": "National University of Singapore",
+          "kind": "primary",
+          "url": "http://www.epress.nus.edu.sg/msl/",
+          "says": "Records repeated Ming fleet visits, diplomatic exchanges, and mediation between Champa and Dai Viet throughout the Yongle and Xuande reigns."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independently attested across the 1431 steles/Zhu Yunming log (via Duyvendak 1939) and the Ming Shilu."
+    },
+    {
+      "id": "boni_brunei_and_gelam_borneo",
+      "claim": "The polity of Boni on Borneo exchanged embassies with the Yongle court (its ruler Maharaja Karna died on a state visit to Nanjing in 1408), though equating Boni strictly with modern Brunei and any direct visit by Zheng He's fleet remain disputed; off southwestern Borneo, chronicler Fei Xin personally anchored at Gelam Island (Jiaolan Shan).",
+      "used_in": "spec.json (regions.brunei, regions.gelam); journey.json (stations 7, 8); dossier.md (Verlauf der sieben Fahrten; Was unter Historikern umstritten ist); film.json (Szene 2, Satz 1); quellen.md (zhenghe 2)",
+      "sources": [
+        {
+          "title": "Boni in Chinese Sources from the Tenth to the Eighteenth Century",
+          "publisher": "International Journal of Asia Pacific Studies (Universiti Brunei Darussalam Repository)",
+          "kind": "scholarly",
+          "url": "https://repository.ubd.edu.bn/handle/123456789/4259",
+          "says": "Examines Ming Shilu and Ming Shi records of Boni and Maharaja Karna's 1408 visit/burial in Nanjing, while disputing rigid equation of Boni with modern Brunei and showing that direct visits by Zheng He's fleet are unverified."
+        },
+        {
+          "title": "Southeast Asia in the Ming Shi-lu: An Open Access Resource",
+          "publisher": "National University of Singapore",
+          "kind": "primary",
+          "url": "http://www.epress.nus.edu.sg/msl/",
+          "says": "Contains the 1405–1408 court entries on Boni's envoys and Maharaja Karna's reception and tomb in Nanjing (with eunuch envoy Zhang Qian escorting his heir home)."
+        },
+        {
+          "title": "Selected Problems Concerning the 'Zheng He Map': Questions without Answers",
+          "publisher": "Journal of Asian History",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.13173/jasiahist.53.2.0179",
+          "says": "Discusses Ming maritime routing around Borneo and Gelam (Jiaolan Shan, in Fei Xin's eyewitness Qianji Part I) in relation to navigation charts."
+        }
+      ],
+      "status": "disputed",
+      "note": "Boni's 1405–1408 embassies, Maharaja Karna's 1408 Nanjing tomb, and Fei Xin's visit to Gelam are confirmed; equating Boni strictly with Brunei and whether Zheng He's fleet called there are marked as disputed in spec.json, journey.json (station 7: certain='disputed'), and dossier.md."
+    },
+    {
+      "id": "java_surabaya_majapahit_170_killed_1407",
+      "claim": "Zheng He's fleets regularly traded at East Javanese ports including Surabaya under Majapahit; in 1407, in the wake of the Javanese Paregreg civil war, troops of West Javanese King Wikramawardhana killed 170 of Zheng He's men ashore, prompting Yongle to demand a 60,000-liang gold indemnity (waived after 10,000 liang).",
+      "used_in": "spec.json (regions.surabaya); journey.json (station 9); dossier.md (Gewalt, Zwangsmaßnahmen und Tributherrschaft); film.json (Szene 2, Satz 2); quellen.md (zhenghe 2)",
+      "sources": [
+        {
+          "title": "The Zheng He Voyages: A Reassessment",
+          "publisher": "Journal of the Malaysian Branch of the Royal Asiatic Society",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/41493656",
+          "says": "Details the 1407 killing of 170 Ming personnel in Java during Wikramawardhana's conflict with the Eastern Court and Yongle's coercive ultimatum and 60,000-liang gold fine."
+        },
+        {
+          "title": "Southeast Asia in the Ming Shi-lu: An Open Access Resource",
+          "publisher": "National University of Singapore",
+          "kind": "primary",
+          "url": "http://www.epress.nus.edu.sg/msl/",
+          "says": "Translates the October 1407 and 1408 Ming Taizong Shilu edicts recording the death of 170 men of Zheng He's mission in Java, the king's apology, and waiver of the remaining fine after 10,000 liang."
+        },
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Cross-checks Ming records and Ma Huan's Yingyai Shenglan with the East/West Javanese conflict (the Paregreg war of the Javanese Pararaton)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Verified through the Ming Taizong Shilu and Ma Huan, with the East–West Majapahit civil war independently attested in the Javanese Pararaton."
+    },
+    {
+      "id": "palembang_1407_chen_zuyi_battle",
+      "claim": "At Palembang (Jiugang) on Sumatra in 1407, Zheng He's fleet fought and defeated the Chinese port ruler Chen Zuyi, killing over 5,000 of his men according to Ming reports, bringing Chen Zuyi to Nanjing for execution, and appointing Shi Jinqing as Ming Pacification Commissioner.",
+      "used_in": "spec.json (regions.palembang, features); journey.json (station 10); dossier.md (Gewalt, Zwangsmaßnahmen und Tributherrschaft); film.json (Szene 2, Satz 3); story.json (briefing.facts); quellen.md (zhenghe 2)",
+      "sources": [
+        {
+          "title": "The Zheng He Voyages: A Reassessment",
+          "publisher": "Journal of the Malaysian Branch of the Royal Asiatic Society",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/41493656",
+          "says": "Examines the 1407 Battle of Palembang, reporting over 5,000 killed, 10 ships burned and 7 captured, Chen Zuyi's execution in Nanjing, and the creation of the Old Port Pacification Superintendency under Shi Jinqing."
+        },
+        {
+          "title": "Southeast Asia in the Ming Shi-lu: An Open Access Resource",
+          "publisher": "National University of Singapore",
+          "kind": "primary",
+          "url": "http://www.epress.nus.edu.sg/msl/",
+          "says": "Provides the October 1407 Ming Shilu record of Zheng He presenting the captive Chen Zuyi at court, his execution, and the appointment of Shi Jinqing at Jiugang (Palembang)."
+        },
+        {
+          "title": "The Ming Voyages (Changle Inscription, 1431)",
+          "publisher": "Columbia University, Asia for Educators",
+          "kind": "primary",
+          "url": "https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm",
+          "says": "Zheng He's 1431 Changle inscription explicitly recounts capturing Chen Zuyi alive at Palembang on the first voyage."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independently attested by the 1431 Changle inscription and Ming Shilu; the casualty figure of >5,000 is explicitly attributed to Ming reports."
+    },
+    {
+      "id": "malacca_guanchang_depot_and_protection",
+      "claim": "The Ming court elevated Malacca's ruler Parameswara to kingship under Chinese protection against Siam and Java, and Zheng He constructed a fortified stockade depot (guanchang) at Malacca to store provisions and goods.",
+      "used_in": "spec.json (regions.malakka, features); journey.json (stations 12, 48); dossier.md (Verlauf der sieben Fahrten; Spielbarkeit); film.json (Szene 3, Satz 1); story.json (briefing.facts); quellen.md (zhenghe 3)",
+      "sources": [
+        {
+          "title": "The Zheng He Voyages: A Reassessment",
+          "publisher": "Journal of the Malaysian Branch of the Royal Asiatic Society",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/41493656",
+          "says": "Describes Malacca as a key Ming strategic base where Zheng He erected a double-stockaded fortified cantonment (guanchang) with watchtowers and warehouses."
+        },
+        {
+          "title": "The Formation of Chinese Maritime Networks to Southern Asia, 1200–1450",
+          "publisher": "Journal of the Economic and Social History of the Orient",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1163/156852006779048372",
+          "says": "Explains how Ming patronage shielded Malacca from Siamese and Javanese hegemony while turning the port into the central transshipment hub of Zheng He's fleets."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Attested independently by Ma Huan's eyewitness Yingyai Shenglan and Ming Shilu court records, analyzed by Wade (2005) and Sen (2006)."
+    },
+    {
+      "id": "siam_ayutthaya_and_cambodia_angkor",
+      "claim": "Ming squadrons sailed up the Chao Phraya to Ayutthaya in Siam from the second voyage (1408) onward—trading sappanwood and spices while warning Siam not to attack Malacca—and the Ming court exchanged repeated embassies with Angkor (Zhenla), which Fei Xin included in the compiled second part (Houji) of his chronicle.",
+      "used_in": "spec.json (regions.angkor, regions.ayutthaya); journey.json (stations 14, 15); dossier.md (Verlauf der sieben Fahrten); film.json (Szene 3, Sätze 2–3); quellen.md (zhenghe 3)",
+      "sources": [
+        {
+          "title": "Southeast Asia in the Ming Shi-lu: An Open Access Resource",
+          "publisher": "National University of Singapore",
+          "kind": "primary",
+          "url": "http://www.epress.nus.edu.sg/msl/",
+          "says": "Logs early 15th-century Ming missions to Xianluo (Siam/Ayutthaya) and Zhenla (Cambodia/Angkor), including Yongle's warnings to Siam not to harass Malacca or Champa."
+        },
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Documents fleet visits to Siam from the 1407–1409 voyage onward and lists Zhenla among the polities recorded in Fei Xin's Xingcha Shenglan."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Cross-checked between Ming Shilu annals and Duyvendak's collation of Ma Huan and Fei Xin."
+    },
+    {
+      "id": "kelantan_1414_fourth_voyage",
+      "claim": "The Malay east-coast polity of Kelantan (Jilandan) sent tribute to the Ming court in 1411, received imperial rescripts and silk gifts through Zheng He's fourth expedition (ordered late 1412, sailing 1413–1415, contact ca. 1414), and is marked on the Mao Kun navigation chart.",
+      "used_in": "spec.json (regions.kelantan); journey.json (station 13); dossier.md (Verlauf der sieben Fahrten); film.json (Szene 3, Satz 2); quellen.md (zhenghe 3)",
+      "sources": [
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Establishes that the fourth voyage was ordered in December 1412 and sailed in 1413–1415, placing fourth-voyage contacts in 1414 rather than 1412."
+        },
+        {
+          "title": "Southeast Asia in the Ming Shi-lu: An Open Access Resource",
+          "publisher": "National University of Singapore",
+          "kind": "primary",
+          "url": "http://www.epress.nus.edu.sg/msl/",
+          "says": "Records Kelantan's 1411 tribute mission and Yongle's 1412 commission ordering Zheng He to bestow imperial letters and silks upon Kelantan's ruler."
+        },
+        {
+          "title": "Wu bei zhi (武備志, juan 240: Zheng He Navigation Chart)",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/item/2004633695/",
+          "says": "Marks Jilandan gang (Kelantan port) on the Malay east-coast sailing route."
+        }
+      ],
+      "status": "corrected",
+      "note": "Settled by Check A (1.4: fixing journey.json station 13 date from '1412' to '1414') and Check B (removing the false attribution of salt, cotton, betel, and unattested pepper descriptions at Kelantan to Fei Xin—Fei Xin's Xingcha Shenglan has no Kelantan chapter; salt/cotton/betel derive from Wang Dayuan's 1349 Yuan-era Daoyi Zhilüe)."
+    },
+    {
+      "id": "samudera_1415_sekandar_intervention",
+      "claim": "Samudera in northern Sumatra served as the main assembly point before crossing the Bay of Bengal; in 1415, on the fourth voyage, Zheng He intervened militarily for Sultan Zain al-Abidin, captured his rival Sekandar (Suganla), and brought him to China for execution.",
+      "used_in": "spec.json (regions.samudera, features); journey.json (stations 11, 47); dossier.md (Gewalt, Zwangsmaßnahmen und Tributherrschaft); film.json (Szene 3, Satz 0); story.json (briefing.facts); quellen.md (zhenghe 3)",
+      "sources": [
+        {
+          "title": "The Zheng He Voyages: A Reassessment",
+          "publisher": "Journal of the Malaysian Branch of the Royal Asiatic Society",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/41493656",
+          "says": "Analyzes Zheng He's 1415 armed intervention in Samudera against Sekandar and Sekandar's public execution in China as coercive Ming control over the northern Malacca Strait."
+        },
+        {
+          "title": "The Ming Voyages (Changle Inscription, 1431)",
+          "publisher": "Columbia University, Asia for Educators",
+          "kind": "primary",
+          "url": "https://afe.easia.columbia.edu/special/china_1000ce_mingvoyages.htm",
+          "says": "Zheng He's 1431 Changle inscription explicitly commemorates capturing Sekandar (Suganla) at Samudera during the fourth voyage."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independently attested by Zheng He's 1431 steles, Ma Huan, and the Ming Shilu."
+    },
+    {
+      "id": "andaman_nicobar_cuilanyu_anchorage",
+      "claim": "The Mao Kun navigation chart records both the Andaman Islands (Andeman shan) and the Nicobar Islands (Cuilanyu) across the eastern Bay of Bengal; at Cuilanyu (the Nicobars), Ming ships anchored for three days in November 1432 due to contrary winds while islanders in dugouts traded coconuts for iron.",
+      "used_in": "spec.json (regions.andamanen); journey.json (station 17); dossier.md (Verlauf der sieben Fahrten; Zusammengelegte und ausgelassene Stationen); film.json (Szene 4, Satz 0; names.andamanen); story-zhenghe.json; quellen.md (zhenghe 4)",
+      "sources": [
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Translates Zhu Yunming's Qianwen ji log recording the three-day November 1432 storm anchorage at Cuilanyu (identified with the Nicobar Islands) between Samudera and Ceylon."
+        },
+        {
+          "title": "Selected Problems Concerning the 'Zheng He Map': Questions without Answers",
+          "publisher": "Journal of Asian History",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.13173/jasiahist.53.2.0179",
+          "says": "Examines Bay of Bengal island entries on the Mao Kun Map including Andeman shan (Andamans) and Cuilanyu (Nicobars)."
+        },
+        {
+          "title": "Wu bei zhi (武備志, juan 240: Zheng He Navigation Chart)",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/item/2004633695/",
+          "says": "Depicts both Andeman shan and Cuilanyu along the Bay of Bengal sailing tracks."
+        }
+      ],
+      "status": "corrected",
+      "note": "Settled by Check A (1.2, 5.4) and Check B: the combined island territory is now named 'Andamanen und Nikobaren' (with secondary seed [93.50, 8.00] in spec.json while preserving [92.78, 12.15] for direction.json compatibility), and film.json, spec.json, journey.json, dossier.md, and quellen.md attribute Cuilanyu and the 1432 coconut-for-iron trade specifically to the Nicobars."
+    },
+    {
+      "id": "bengal_chittagong_pandua_giraffe_1414",
+      "claim": "In September 1414 Bengali envoys presented an East African giraffe to the Yongle court, celebrated as an auspicious qilin (later copied in a 16th-century silk scroll after a 1414 court original attributed to Shen Du); on separate voyages, detached Ming squadrons led by Hou Xian (1415, 1420) and a later mission including Ma Huan landed at Chittagong and traveled upriver via Sonargaon to Pandua.",
+      "used_in": "spec.json (regions.chittagong, regions.pandua); journey.json (stations 18, 19); dossier.md (Verlauf der sieben Fahrten; Quellen [10]); film.json (Szene 4, Sätze 1–2); story.json (facts); quellen.md (zhenghe 4)",
+      "sources": [
+        {
+          "title": "The Giraffe of Bengal: A Medieval Encounter in Ming China",
+          "publisher": "The Medieval History Journal, Vol. 7, No. 1 (2004), pp. 1–37",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1177/097194580400700101",
+          "says": "Reconstructs the September 1414 arrival of the giraffe brought by Bengal's own envoys to the Yongle court and distinguishes Hou Xian's 1415 and 1420 diplomatic missions from later visits to Chittagong, Sonargaon, and Pandua."
+        },
+        {
+          "title": "Tribute Giraffe with Attendant (16th-century Ming copy after 1414 Yongle composition attributed to Shen Du, Acc. 1977-42-1)",
+          "publisher": "Philadelphia Museum of Art",
+          "kind": "museum",
+          "url": "https://philamuseum.org/collection/object/181783",
+          "says": "Catalogs the surviving hanging scroll as a 16th-century Ming work by an unknown painter replicating the 1414 presentation of the giraffe from Bengal."
+        },
+        {
+          "title": "The Impact of Zheng He's Expeditions on Indian Ocean Interactions",
+          "publisher": "Bulletin of the School of Oriental and African Studies",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0041977X16001038",
+          "says": "Analyzes Ming-Bengal tributary exchanges, the 1414 giraffe, and separate Ming detachments traveling through Chittagong to Pandua."
+        }
+      ],
+      "status": "corrected",
+      "note": "Settled by Check A (1.3, 2.2) and Check B: separated Hou Xian's 1415/1420 fleets from Ma Huan's later Bengal trip in film.json (4.1), spec.json, and journey.json; separated the 1414 Bengali giraffe embassy from Hou Xian's 1415 mission in dossier.md (line 32); and corrected the Philadelphia Museum of Art scroll date to 16th century in dossier.md [10] (while confirming Church 2004 is pp. 1–37)."
+    },
+    {
+      "id": "hou_xian_jaunpur_mission_1420",
+      "claim": "According to the Ming Veritable Records, in 1420 the Yongle Emperor sent commander Hou Xian via Bengal to Sultan Ibrahim Shah Sharqi of Jaunpur to mediate peace after Bengal complained of Jaunpur's military attacks.",
+      "used_in": "spec.json (regions.jaunpur); journey.json (station 20); dossier.md (Verlauf der sieben Fahrten); film.json (Szene 4, Satz 3); quellen.md (zhenghe 4)",
+      "sources": [
+        {
+          "title": "The Impact of Zheng He's Expeditions on Indian Ocean Interactions",
+          "publisher": "Bulletin of the School of Oriental and African Studies (Cambridge University Press)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0041977X16001038",
+          "says": "Analyzes Hou Xian's 1420 diplomatic mission between the Sultanates of Bengal and Jaunpur (Zhaonafu'er) on the basis of the Ming Taizong Shilu."
+        },
+        {
+          "title": "The Giraffe of Bengal: A Medieval Encounter in Ming China",
+          "publisher": "The Medieval History Journal",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1177/097194580400700101",
+          "says": "Details Hou Xian's 1420 mission to Ibrahim Shah of Jaunpur in response to Bengali appeals to the Yongle court."
+        }
+      ],
+      "status": "written",
+      "note": "Although analyzed independently by two peer-reviewed historians (Sen 2016 and Church 2004), all historical knowledge of Hou Xian's 1420 mission derives from a single primary source tradition (the Ming Taizong Shilu, as local Sharqi chronicles of Jaunpur do not survive to corroborate it); hence marked 'written' rather than 'confirmed'."
+    },
+    {
+      "id": "ceylon_galle_trilingual_stele_1409_and_kotte_1411",
+      "claim": "For Ceylon (Sri Lanka), Zheng He commissioned a trilingual stone stele dated February 1409 in Nanjing in Chinese, Tamil, and Persian (erected on the third voyage in 1410/1411 and rediscovered at Galle in 1911), and in 1411 fought ruler Vira Alakeshvara at Kotte with around 2,000 troops, capturing him and his household and deporting them to Nanjing—an intervention also remembered in the Sinhalese Rajavaliya.",
+      "used_in": "spec.json (regions.galle, features); journey.json (stations 23, 46); dossier.md (Verlauf der sieben Fahrten; Gewalt, Zwangsmaßnahmen und Tributherrschaft); film.json (Szene 5, Sätze 0–1); story.json (briefing.facts, facts); quellen.md (zhenghe 5)",
+      "sources": [
+        {
+          "title": "The Uses of Persian in Imperial China: Translating Practices at the Ming Court",
+          "publisher": "University of California Press (The Persianate World)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1515/9780520972100-007",
+          "says": "Examines the Galle Trilingual Inscription (dated February 1409 in Nanjing and erected in Sri Lanka, now in the National Museum of Colombo), recording Ming offerings in Chinese, Tamil, and Persian."
+        },
+        {
+          "title": "Siddham Network Epigraphic Database (OB03125: IN03150 Tamil, IN03151 Persian, IN03152 Chinese)",
+          "publisher": "ERC Beyond Boundaries / Siddham Network",
+          "kind": "archive",
+          "url": "https://siddham.network/",
+          "says": "Provides epigraphic documentation and text metadata for all three inscriptions (IN03150 Tamil, IN03151 Persian, IN03152 Chinese) on the 1409 Galle stele in Colombo."
+        },
+        {
+          "title": "The Zheng He Voyages: A Reassessment",
+          "publisher": "Journal of the Malaysian Branch of the Royal Asiatic Society",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/41493656",
+          "says": "Details Zheng He's 1411 military assault with 2,000 troops on Alakeshvara's seat in Ceylon and the abduction of the ruler and his family to Nanjing."
+        },
+        {
+          "title": "The Impact of Zheng He's Expeditions on Indian Ocean Interactions",
+          "publisher": "Bulletin of the School of Oriental and African Studies",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0041977X16001038",
+          "says": "Compares Ming accounts of the 1411 Kotte intervention with Sri Lankan historical memory (Rajavaliya) and the subsequent rise of Parakramabahu VI."
+        }
+      ],
+      "status": "corrected",
+      "note": "Independently confirmed by the surviving 1409 monument in Colombo, Zheng He's 1431 steles, Ming Shilu, and the Sinhalese Rajavaliya; Check B corrected film.json (Szene 5, Satz 0) to say 'auf Februar 1409 datierte Stele' (carved in Nanjing Feb 1409, erected 1410/1411) and added the Rajavaliya perspective in dossier.md and journey.json."
+    },
+    {
+      "id": "maldives_liushan_crossroads",
+      "claim": "From the fourth voyage (1413–1415) onward, Ming fleets stopped at the Maldive Islands (Liushan) around Malé to acquire coir ropes, cowries, dried fish, and ambergris and to launch open-ocean crossings to East Africa and Arabia.",
+      "used_in": "spec.json (regions.male); journey.json (stations 24, 44); dossier.md (Verlauf der sieben Fahrten); film.json (Szene 5, Satz 2; Szene 8, Satz 3); quellen.md (zhenghe 5, 8)",
+      "sources": [
+        {
+          "title": "The Impact of Zheng He's Expeditions on Indian Ocean Interactions",
+          "publisher": "Bulletin of the School of Oriental and African Studies",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0041977X16001038",
+          "says": "Highlights the Maldives (Liushan) as a central provisioning and navigational node connecting Malabar and Ceylon with Hormuz, Arabia, and the Swahili Coast."
+        },
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Traces Liushan's appearance on the 1431 steles, Ming Shilu envoy records, and Ma Huan's Yingyai Shenglan starting with the fourth expedition."
+        },
+        {
+          "title": "Wu bei zhi (武備志, juan 240: Zheng He Navigation Chart)",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/item/2004633695/",
+          "says": "Charts the Maldive atolls (Liushan) and open-ocean compass tracks linking them to East Africa and South India."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independently attested by the 1431 inscriptions, Ma Huan, Ming Shilu, and the Mao Kun Map."
+    },
+    {
+      "id": "calicut_emporium_and_zheng_he_death_disputed",
+      "claim": "Calicut (Guli) under the Zamorin on India's Malabar Coast was the terminus of the first three voyages and primary pepper hub of all seven expeditions; by common tradition Zheng He died aged around 62 at Calicut or at sea in spring 1433, though some historians place his death in Nanjing between 1433 and 1435.",
+      "used_in": "spec.json (regions.calicut); journey.json (stations 25, 45); dossier.md (Verlauf der sieben Fahrten; Was unter Historikern umstritten ist); film.json (Szene 5, Satz 3; Szene 9, Sätze 0–1); story.json (closing); quellen.md (zhenghe 5, 9)",
+      "sources": [
+        {
+          "title": "The Impact of Zheng He's Expeditions on Indian Ocean Interactions",
+          "publisher": "Bulletin of the School of Oriental and African Studies",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0041977X16001038",
+          "says": "Documents Calicut's role under the Zamorin as principal spice port and staging base of all seven Ming voyages."
+        },
+        {
+          "title": "Zheng He",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Zheng-He",
+          "says": "Reports the widespread tradition that Zheng He died during the homeward leg of the seventh voyage in spring 1433 at Calicut."
+        },
+        {
+          "title": "The Seven Voyages of Zheng He",
+          "publisher": "World History Encyclopedia",
+          "kind": "encyclopedia",
+          "url": "https://www.worldhistory.org/article/1334/the-seven-voyages-of-zheng-he/",
+          "says": "Notes the scholarly uncertainty over whether Zheng He died on the seventh return voyage in 1433 (with a cenotaph in Nanjing) or after returning to Nanjing by 1435."
+        }
+      ],
+      "status": "disputed",
+      "note": "Calicut's role is certain; Zheng He's exact place and year of death (Calicut/at sea 1433 vs Nanjing up to 1435) remain disputed and are told as disputed in film.json, story.json, spec.json, journey.json, and dossier.md."
+    },
+    {
+      "id": "arabian_sea_crossing_and_mao_kun_west_coast_ports",
+      "claim": "While Zheng He's main fleet sailed directly across the open Arabian Sea between Calicut and Hormuz using stellar altitude navigation, the Mao Kun navigation chart also records coastal ports and landmarks along western India, Sindh, Makran, and Oman—including Honavar, Cambay, Diul-Sind, Gwadar, and Qalhat.",
+      "used_in": "spec.json (regions.honavar, regions.cambay, regions.diul_sind, regions.gwadar, regions.qalhat); journey.json (stations 26, 27, 28, 29, 31); dossier.md (Spielbarkeit); film.json (Szene 6, Sätze 0–1, 3); quellen.md (zhenghe 6)",
+      "sources": [
+        {
+          "title": "Wu bei zhi (武備志, juan 240: Zheng He Navigation Chart and Guoyang Qianxing Tu)",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/item/2004633695/",
+          "says": "Charts coastal ports along western India, the Indus mouth, Makran, and Oman alongside open-ocean stellar navigation diagrams between Calicut and Hormuz."
+        },
+        {
+          "title": "Hormuz in Yuan and Ming Sources",
+          "publisher": "Bulletin de l'École française d'Extrême-Orient",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.3406/befeo.2001.3509",
+          "says": "Analyzes Ming fleet crossings between Calicut and Hormuz (35 days outbound, 23 days homeward in Zhu Yunming's 1432–1433 log) and regional Gulf of Oman ports."
+        },
+        {
+          "title": "Selected Problems Concerning the 'Zheng He Map': Questions without Answers",
+          "publisher": "Journal of Asian History",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.13173/jasiahist.53.2.0179",
+          "says": "Distinguishes Mao Kun Map coastal toponyms from ports proven to have been visited directly by Zheng He's main squadrons."
+        }
+      ],
+      "status": "corrected",
+      "note": "Check B correction (extending Check A 3.5): film.json (Szene 6, Satz 0) previously asserted that Zheng He's main fleet ('Hauptflotte') sailed coastwise via Honavar and Cambay; corrected to attribute the coastal route along Honavar, Cambay, Diul-Sind, and Gwadar accurately to the Mao Kun sea chart."
+    },
+    {
+      "id": "hormuz_western_terminus_4th_to_7th_voyages",
+      "claim": "Hormuz Island at the entrance to the Persian Gulf served four times as the western terminus of Zheng He's main fleet on the fourth, fifth, sixth, and seventh voyages, where merchants traded pearls, rubies, carpets, and horses for Ming blue-and-white porcelain and silk.",
+      "used_in": "spec.json (regions.hormus); journey.json (station 30); dossier.md (Verlauf der sieben Fahrten); film.json (Szene 6, Sätze 2–3); quellen.md (zhenghe 6)",
+      "sources": [
+        {
+          "title": "Hormuz in Yuan and Ming Sources",
+          "publisher": "Bulletin de l'École française d'Extrême-Orient",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.3406/befeo.2001.3509",
+          "says": "Comprehensively surveys Ming Shilu, Ma Huan, Fei Xin, and Zhu Yunming's Qianwen ji on the four Ming fleet arrivals at Hormuz between 1414 and 1433 and its pearl, horse, carpet, and gem trade."
+        },
+        {
+          "title": "Mapping the Chinese and Islamic Worlds: Cross-Cultural Exchange in Pre-Modern Asia",
+          "publisher": "Cambridge University Press",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CBO9781139088329",
+          "says": "Examines Hormuz as the chief Persian Gulf terminus of Zheng He's fleets and main maritime link between Ming China and the Timurid/Islamic world."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed across Ma Huan, Zhu Yunming's daily log, the 1431 steles, Ming Shilu, and Kauz & Ptak's study."
+    },
+    {
+      "id": "dhofar_and_disputed_lasa_al_schihr",
+      "claim": "Detached Ming squadrons visited Dhofar (Salalah) in southern Oman from the fifth voyage onward to trade porcelain and silk for frankincense and myrrh, and also visited an arid coastal port called Lasa between Dhofar and Aden—usually identified with the Al-Schihr/Mukalla coast in Hadhramaut, though alternative locations are debated.",
+      "used_in": "spec.json (regions.dhofar, regions.al_schihr); journey.json (stations 32, 33); dossier.md (Was unter Historikern umstritten ist); film.json (Szene 7, Satz 0); quellen.md (zhenghe 7)",
+      "sources": [
+        {
+          "title": "Mapping the Chinese and Islamic Worlds: Cross-Cultural Exchange in Pre-Modern Asia",
+          "publisher": "Cambridge University Press",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CBO9781139088329",
+          "says": "Discusses Ming fleet contacts and envoy exchanges with Dhofar (Zufa'er), Lasa, and Aden along the southern Arabian frankincense coast."
+        },
+        {
+          "title": "Selected Problems Concerning the 'Zheng He Map': Questions without Answers",
+          "publisher": "Journal of Asian History",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.13173/jasiahist.53.2.0179",
+          "says": "Reviews cartographic placement and scholarly uncertainty surrounding western Indian Ocean toponyms on the Mao Kun Map including Lasa between Dhofar and Aden."
+        }
+      ],
+      "status": "disputed",
+      "note": "Dhofar's visits are certain; Lasa's exact identification (Al-Schihr/Mukalla in Hadhramaut vs minority proposals in Somalia or Eastern Arabia) is explicitly marked as disputed in spec.json, journey.json, film.json, and dossier.md."
+    },
+    {
+      "id": "aden_rasulid_embassy_1419",
+      "claim": "Ming detached squadrons anchored at Aden from the fifth voyage (January 1419) onward; a contemporary Rasulid Yemeni chronicle independently documents the Chinese gift exchange with Sultan al-Malik al-Nasir Ahmad and reciprocal gifts of coral, oryx, wild asses, lions, and tame cheetahs.",
+      "used_in": "spec.json (regions.aden); journey.json (stations 34, 38); dossier.md (Verlauf der sieben Fahrten); film.json (Szene 7, Satz 1); story.json (facts); quellen.md (zhenghe 7)",
+      "sources": [
+        {
+          "title": "The Impact of Zheng He's Expeditions on Indian Ocean Interactions",
+          "publisher": "Bulletin of the School of Oriental and African Studies",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0041977X16001038",
+          "says": "Highlights the independent corroboration of Zheng He's missions in the anonymous Rasulid Arabic chronicle recording the arrival of Chinese dragon ships at Aden in early 1419 and the gift exchange with Sultan al-Nasir Ahmad."
+        },
+        {
+          "title": "Mapping the Chinese and Islamic Worlds: Cross-Cultural Exchange in Pre-Modern Asia",
+          "publisher": "Cambridge University Press",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CBO9781139088329",
+          "says": "Analyzes Ma Huan's Yingyai Shenglan account of Aden (Adan) under Rasulid rule alongside Arabic and Chinese records of the diplomatic gift exchanges."
+        }
+      ],
+      "status": "corrected",
+      "note": "Independently corroborated by contemporary Arabic and Chinese primary records; settled by Check A (1.5) and Check B by replacing unattested 'zebras' in film.json (7.1), story-zhenghe.json, and journey.json (station 34) with the Rasulid chronicle's attested wild asses, coral, oryx, lions, and cheetahs."
+    },
+    {
+      "id": "mecca_jeddah_ma_huan_1432_and_disputed_medina",
+      "claim": "During the seventh voyage (1432–1433), commander Hong Bao dispatched seven Chinese interpreters and delegates from Calicut on a local ship via Jeddah to Mecca (Tianfang), bringing back a drawing of the Kaaba; both whether chronicler Ma Huan personally traveled among the seven to Mecca and whether they continued to Medina (Modina) are disputed among historians.",
+      "used_in": "spec.json (regions.mekka, regions.medina); journey.json (stations 35, 36, 37); dossier.md (Verlauf der sieben Fahrten; Was unter Historikern umstritten ist); film.json (Szene 7, Sätze 2–3); story.json (facts); quellen.md (zhenghe 7)",
+      "sources": [
+        {
+          "title": "Mapping the Chinese and Islamic Worlds: Cross-Cultural Exchange in Pre-Modern Asia",
+          "publisher": "Cambridge University Press",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/CBO9781139088329",
+          "says": "Examines Hong Bao's 1432 dispatch of seven delegates from Calicut to Jeddah and Mecca, the Kaaba painting brought back to China, and the scholarly debate over firsthand travel to Mecca and Medina."
+        },
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Discusses Ma Huan's Yingyai Shenglan account of Tianfang ('interpreters and others, seven men') and Duyvendak's critique (Ma Huan re-examined, 1933) questioning Ma Huan's personal presence in Mecca and Medina."
+        }
+      ],
+      "status": "disputed",
+      "note": "Settled by Check A (1.6) and Check B: Yingyai Shenglan does not name Ma Huan among the seven envoys, so both Ma Huan's personal trip to Mecca and any visit by the seven to Medina are now explicitly told as disputed across film.json, story.json, spec.json, journey.json, dossier.md, quellen.md, and story-zhenghe.json."
+    },
+    {
+      "id": "east_africa_mogadishu_juba_malindi_porcelain",
+      "claim": "After Malindi sent an embassy with a giraffe in 1415, detached Ming squadrons reached the East African coast from the fifth voyage (1417–1419) onward—visiting multi-storey stone-built Mogadishu, Barawa, and Juba (Zhubu)—while Mombasa and Malindi appear with cartographic uncertainty in the southern section of the Mao Kun Map and early Ming porcelain excavated along the Swahili Coast reflects multi-partner Indian Ocean trade.",
+      "used_in": "spec.json (regions.hafun, regions.sokotra, regions.mogadischu, regions.juba, regions.malindi); journey.json (stations 39–43); dossier.md (Verlauf der sieben Fahrten; Was unter Historikern umstritten ist); film.json (Szene 8, date, Sätze 0–3); quellen.md (zhenghe 8)",
+      "sources": [
+        {
+          "title": "Chinese-style ceramics in East Africa from the 9th to 16th century: A case of changing value and symbols in the multi-partner global trade",
+          "publisher": "Afriques. Débats, méthodes et terrains d'histoire",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.4000/afriques.1836",
+          "says": "Documents Chinese ceramics excavated at Swahili Coast sites as evidence of multi-partner Indian Ocean commercial networks rather than proof of direct landings by Zheng He's ships."
+        },
+        {
+          "title": "Selected Problems Concerning the 'Zheng He Map': Questions without Answers",
+          "publisher": "Journal of Asian History",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.13173/jasiahist.53.2.0179",
+          "says": "Examines Ras Hafun, Socotra, Mogadishu, Barawa, and the cartographic inversion/uncertainty of Mombasa and Malindi at the southern East African end of the Mao Kun Map."
+        },
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Confirms from the 1431 inscriptions and Ming Shilu that Malindi sent a giraffe in 1415 and Ming squadrons sailed to Mogadishu, Barawa, and Zhubu starting on the fifth voyage (1417–1419)."
+        }
+      ],
+      "status": "disputed",
+      "note": "Settled by Check A (1.7, 3.2) and Check B: Scene 8 date in film.json was corrected from '1415 bis 1422' to '1417 bis 1422', journey.json station 43 is marked 'disputed', and Ming porcelain on the Swahili Coast is described as evidence of wider ocean trade rather than direct fleet landing proof."
+    },
+    {
+      "id": "mogadishu_ming_armed_drills_misreading",
+      "claim": "Removed claim that Ming squadrons conducted armed military drills ashore at Mogadishu—an unproved assertion stemming from misreading Fei Xin's Xingcha Shenglan (Houji, Mugudushu), which actually describes the inhabitants of Mogadishu as practicing weapons and archery (cao bing xi she).",
+      "used_in": "Removed from spec.json (regions.mogadischu), film.json (Szene 8, Satz 1), dossier.md (Gewalt, Zwangsmaßnahmen und Tributherrschaft), quellen.md (zhenghe 8), and story-zhenghe.json",
+      "sources": [
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Collates Fei Xin's compiled Houji notice on Mogadishu (Mugudushu) with the 1431 steles and Ming Shilu, none of which record Ming military drills ashore at Mogadishu."
+        },
+        {
+          "title": "Zheng He: An Investigation into the Plausibility of 450-ft Treasure Ships",
+          "publisher": "Monumenta Serica",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1179/mon.2005.53.1.001",
+          "says": "Separates authentic 15th-century expedition records from fictionalized combat episodes in Luo Maodeng's 1597 novel Xiyang Ji."
+        }
+      ],
+      "status": "removed",
+      "note": "Check B primary-source correction: Fei Xin's Chinese text ('dui shi wei cheng, cao bing xi she, su shang xiao qiang') describes Mogadishu's townspeople practicing archery, not Ming troops holding armed exercises ashore. Removed from all files."
+    },
+    {
+      "id": "cessation_after_1433_and_rejection_of_1421_myth",
+      "claim": "After the seventh expedition concluded in July 1433, the Ming court ended state oceanic fleets due to heavy fiscal costs, northern Mongol frontier defense, and bureaucratic opposition to eunuch enterprises, while private Chinese trade networks in Southeast Asia persisted; modern popular claims (such as Gavin Menzies's 2002 book) that Zheng He's fleets reached the Americas or circumnavigated the globe in 1421 are rejected by historians as without evidence.",
+      "used_in": "journey.json (station 52); dossier.md (Ende und Folgen; Was unter Historikern umstritten ist); film.json (Szene 9, Satz 3); story.json (closing, facts); quellen.md (zhenghe 9)",
+      "sources": [
+        {
+          "title": "How Not to (Re)Write World History: Gavin Menzies and the Chinese Discovery of America",
+          "publisher": "Journal of World History, Vol. 15, No. 2 (2004), pp. 229–242",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jwh.2004.0018",
+          "says": "Demonstrates from primary Ming texts, navigation technology, and monsoon routing that Zheng He's fleets never sailed beyond East Africa, refutes Gavin Menzies's 1421 claims, and explains the fiscal and political end of the voyages after 1433."
+        },
+        {
+          "title": "The Impact of Zheng He's Expeditions on Indian Ocean Interactions",
+          "publisher": "Bulletin of the School of Oriental and African Studies",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0041977X16001038",
+          "says": "Analyzes the termination of official Ming naval expeditions after 1433 and the persistence of private Asian and overseas Chinese commercial networks."
+        },
+        {
+          "title": "Yiu Siu, 'The Cessation of Zheng He's Voyages and the Beginning of Private Sailings: Fiscal Competition between Emperors and Bureaucrats'",
+          "publisher": "Journal of Chinese History, Vol. 8, No. 1 (2024), pp. 95–114",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/jch.2022.45",
+          "says": "Examines fiscal competition between the imperial household/eunuchs and civil bureaucrats as a central driver of the permanent cessation of treasure voyages after 1433."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Broad consensus across peer-reviewed Ming and maritime history scholarship."
+    },
+    {
+      "id": "haijin_ban_and_state_tribute_monopoly",
+      "claim": "Early Ming maritime policy combined a strict ban on private overseas trade (haijin) with state-monopolized tributary exchange conducted by the imperial treasure fleets.",
+      "used_in": "dossier.md (Hintergrund, Zwang und das Eunuchensystem); story.json (facts); quellen.md (Wusstest du?)",
+      "sources": [
+        {
+          "title": "Yiu Siu, 'The Cessation of Zheng He's Voyages and the Beginning of Private Sailings: Fiscal Competition between Emperors and Bureaucrats'",
+          "publisher": "Journal of Chinese History, Vol. 8, No. 1 (2024), pp. 95–114",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/jch.2022.45",
+          "says": "Analyzes early Ming haijin prohibitions on private maritime trade alongside the eunuch-administered imperial tributary trade monopoly."
+        },
+        {
+          "title": "The Formation of Chinese Maritime Networks to Southern Asia, 1200–1450",
+          "publisher": "Journal of the Economic and Social History of the Orient",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1163/156852006779048372",
+          "says": "Examines how early Ming haijin laws outlawed private Chinese overseas shipping while channeling luxury trade through state tributary missions."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independently attested in the Ming Code (Da Ming lü), Ming Shilu edicts, and economic-historical studies."
+    },
+    {
+      "id": "liu_daxia_archives_episode_1477",
+      "claim": "Around 1477, War Ministry official Liu Daxia is reported to have hidden or burned archival files on Zheng He's expeditions to block proposals for a costly new eunuch-led voyage.",
+      "used_in": "dossier.md (Ende und Folgen); story.json (facts); quellen.md (Wusstest du?)",
+      "sources": [
+        {
+          "title": "Yiu Siu, 'The Cessation of Zheng He's Voyages and the Beginning of Private Sailings: Fiscal Competition between Emperors and Bureaucrats'",
+          "publisher": "Journal of Chinese History, Vol. 8, No. 1 (2024), pp. 95–114",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/jch.2022.45",
+          "says": "Discusses the Chenghua-era (c. 1477) episode in which War Ministry official Liu Daxia reportedly withheld/destroyed Zheng He's archival files during bureaucratic resistance to renewed eunuch voyages."
+        },
+        {
+          "title": "How Not to (Re)Write World History: Gavin Menzies and the Chinese Discovery of America",
+          "publisher": "Journal of World History",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1353/jwh.2004.0018",
+          "says": "Notes the late-1470s Ming report that Liu Daxia hid and burned Zheng He's expedition records in the Ministry of War."
+        }
+      ],
+      "status": "written",
+      "note": "Split from haijin by Check B: although discussed by two independent modern scholars, the story itself rests on a single late-Ming literary/administrative source tradition (Yan Congjian's 1574 Shuyu zhouzi lu / Gu Qiyuan's 1617 Kezuo zhuiyu, followed by Ming Shi) and is therefore marked 'written' and framed with 'soll' ('is said to have') in story.json and dossier.md."
+    },
+    {
+      "id": "three_eyewitness_chroniclers_ma_fei_gong",
+      "claim": "Three expedition participants wrote surviving 15th-century books on the Western Ocean voyages: the interpreters Ma Huan (Yingyai Shenglan) and Gong Zhen (Xiyang Fanguo Zhi) and the military chronicler Fei Xin (Xingcha Shenglan, divided into eyewitness Qianji and compiled Houji chapters).",
+      "used_in": "journey.json (party); dossier.md (Quellenhinweis); film.json (Szene 2, 4, 7); story.json (facts); quellen.md (zhenghe 2, 4, 7)",
+      "sources": [
+        {
+          "title": "The True Dates of the Chinese Maritime Expeditions in the Early Fifteenth Century",
+          "publisher": "T'oung Pao (Brill)",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/4527170",
+          "says": "Critically compares the three surviving participant works by Ma Huan (Yingyai Shenglan), Fei Xin (Xingcha Shenglan), and Gong Zhen (Xiyang Fanguo Zhi)."
+        },
+        {
+          "title": "The Impact of Zheng He's Expeditions on Indian Ocean Interactions",
+          "publisher": "Bulletin of the School of Oriental and African Studies",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/S0041977X16001038",
+          "says": "Analyzes the three surviving participant chronicles by Ma Huan, Fei Xin, and Gong Zhen across South Asia, Arabia, and East Africa."
+        }
+      ],
+      "status": "confirmed",
+      "note": "All three 15th-century primary works survive independently in Ming editions and modern critical translations."
+    },
+    {
+      "id": "qianxingban_stellar_navigation",
+      "claim": "On open-ocean crossings in the Indian Ocean, Zheng He's navigators determined latitude at night by measuring the altitude of Polaris and guide stars in finger-widths (zhi) above the horizon with wooden sighting boards, as preserved in the four Guoyang Qianxing Tu diagrams of the Wubei zhi and Ming navigational descriptions.",
+      "used_in": "film.json (Szene 6, Satz 1; Szene 8, Satz 0); story.json (facts); quellen.md (zhenghe 6)",
+      "sources": [
+        {
+          "title": "Wu bei zhi (武備志, juan 240: Guoyang Qianxing Tu)",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/item/2004633695/",
+          "says": "Preserves the four Guoyang Qianxing Tu stellar navigation diagrams giving star altitudes in zhi (finger-widths) above the horizon for Indian Ocean crossings."
+        },
+        {
+          "title": "Selected Problems Concerning the 'Zheng He Map': Questions without Answers",
+          "publisher": "Journal of Asian History",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.13173/jasiahist.53.2.0179",
+          "says": "Analyzes the stellar altitude measurements in zhi and Ming star-board (qianxingban) navigation practices on the Indian Ocean legs."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independently attested by the surviving Wubei zhi stellar diagrams and late-Ming descriptions of the twelve ebony star-measuring plates (Li Xu's Jie'an laoren manbi, analyzed in Ptak 2019)."
+    },
+    {
+      "id": "hongxi_suspension_and_baoen_porcelain_pagoda",
+      "claim": "After the Hongxi Emperor suspended the treasure-fleet voyages in 1424 and appointed Zheng He defender of Nanjing, Zheng He supervised construction work on Nanjing's Great Bao'en Temple and its glazed Porcelain Pagoda during the 1420s.",
+      "used_in": "dossier.md (Verlauf der sieben Fahrten); story.json (facts); quellen.md (Wusstest du?)",
+      "sources": [
+        {
+          "title": "Zheng He",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Zheng-He",
+          "says": "Documents the Hongxi Emperor's 1424 suspension of the maritime expeditions, Zheng He's appointment as garrison commander of Nanjing, and his supervision of the Great Bao'en Temple (Porcelain Pagoda)."
+        },
+        {
+          "title": "Brick from the Porcelain Pagoda, Nanjing (Ming dynasty, Yongle period, 1403–24, Acc. 89.7d)",
+          "publisher": "The Metropolitan Museum of Art",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/49925",
+          "says": "Documents the early 15th-century imperial construction of the glazed Porcelain Pagoda at the Bao'en Monastery in Nanjing."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independently corroborated by Ming court records (Ming Renzong Shilu / Britannica) and surviving architectural ceramics in the Metropolitan Museum of Art."
+    },
+    {
+      "id": "vijaya_cham_towers_and_trowulan_majapahit_monuments",
+      "claim": "Near Qui Nhon in Binh Dinh Province lay Vijaya, capital of Champa from the 11th to 15th centuries with surviving late 12th-century brick-and-sandstone temple towers such as Thap Duong Long, while Trowulan in East Java preserves 14th-century red-brick gateways such as Bajang Ratu from the Majapahit capital region.",
+      "used_in": "pictures.md (Szene 2, Satz 0; Szene 2, Satz 2)",
+      "sources": [
+        {
+          "title": "Champa (ancient kingdom, Indochina)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Champa-ancient-kingdom-Indochina",
+          "says": "Documents Vijaya in Binh Dinh as the political and temple center of Champa between the 11th and 15th centuries."
+        },
+        {
+          "title": "Trowulan - Former Capital City of Majapahit Kingdom",
+          "publisher": "UNESCO World Heritage Centre (Tentative Lists)",
+          "kind": "archive",
+          "url": "https://whc.unesco.org/en/tentativelists/5466/",
+          "says": "Documents the 14th–15th-century Majapahit capital landscape at Trowulan in East Java and its surviving red-brick ceremonial gateway Bajang Ratu."
+        },
+        {
+          "title": "Majapahit empire",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Majapahit-empire",
+          "says": "Outlines Majapahit's 14th–15th-century royal center in East Java and its maritime commercial links through northeast Javanese ports."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Supports the architectural captions in pictures.md for Scene 2."
+    },
+    {
+      "id": "jaunpur_atala_mosque_1408_ibrahim_shah",
+      "claim": "The Atala Mosque (Atala Masjid) in Jaunpur was completed in 1408 under Sultan Ibrahim Shah Sharqi (r. 1401–1440), the ruler visited by Ming envoy Hou Xian's peace mission in 1420.",
+      "used_in": "pictures.md (Szene 4, Satz 3)",
+      "sources": [
+        {
+          "title": "Atala Masjid",
+          "publisher": "District Jaunpur, Government of Uttar Pradesh",
+          "kind": "archive",
+          "url": "https://jaunpur.nic.in/tourist-place/atala-masjid/",
+          "says": "Documents the completion of the Atala Masjid in Jaunpur in 1408 CE by Sharqi ruler Ibrahim Shah Sharqi and its monumental arched pylon facade."
+        },
+        {
+          "title": "Jaunpur",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Jaunpur-India",
+          "says": "Describes Jaunpur as the capital of the Sharqi dynasty (1394–1479) and notes the Atala Mosque completed in 1408 under Ibrahim Shah."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Contemporary monument from the reign of the ruler of Jaunpur during Hou Xian's 1420 embassy."
+    },
+    {
+      "id": "fra_mauro_map_indian_ocean_junks_and_malindi_pillar",
+      "claim": "The Venetian monk Fra Mauro's world map of c. 1450 (Biblioteca Nazionale Marciana) depicts multi-masted Indian Ocean junks, and at Malindi on the Kenyan coast Vasco da Gama erected a coral-and-limestone padrão pillar in 1498–1499 overlooking the historic Swahili roadstead.",
+      "used_in": "pictures.md (Szene 8, Satz 1; Szene 8, Satz 2)",
+      "sources": [
+        {
+          "title": "Fra Mauro's World Map (Digital Exhibition)",
+          "publisher": "Museo Galileo & Biblioteca Nazionale Marciana",
+          "kind": "museum",
+          "url": "https://mostre.museogalileo.it/framauro/",
+          "says": "Presents the c. 1450 Venetian mappamundi of Fra Mauro in the Biblioteca Nazionale Marciana, including its depictions and inscriptions on Indian Ocean junks."
+        },
+        {
+          "title": "Malindi Museum (and Vasco da Gama Pillar)",
+          "publisher": "National Museums of Kenya",
+          "kind": "museum",
+          "url": "https://museums.or.ke/malindi-museum/",
+          "says": "Documents the Vasco da Gama Pillar (1498–1499) standing on the coral headland at Malindi."
+        },
+        {
+          "title": "Malindi",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Malindi",
+          "says": "Notes Malindi's early 15th-century Ming contacts and Vasco da Gama's 1498–1499 arrival and monument at the port."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Supports the captions in pictures.md for Scene 8 and explicitly dates Vasco da Gama's pillar ~80 years after the Ming voyages."
+    },
+    {
+      "id": "coerced_labor_and_eunuch_system",
+      "claim": "Building and staffing the Ming treasure fleets relied on forced child castration of border captives for palace eunuch service, hereditary artisan and military corvée labor (jianghu and weijun) for timber felling, shipyards, and crews, non-Chinese regional pilots and ships, and heavy unrecorded crew losses at sea alongside coercive interventions abroad.",
+      "used_in": "spec.json (regions.nanjing); journey.json (party, station 1); dossier.md (Hintergrund, Zwang und das Eunuchensystem; Die Flotte, ihre Besatzung...; Gewalt, Zwangsmaßnahmen und Tributherrschaft); film.json (Szene 1, Sätze 0–1); story.json (facts); quellen.md (zhenghe 1, Wusstest du?)",
+      "sources": [
+        {
+          "title": "Between Winds and Clouds: The Making of Yunnan (Second Century BCE to Twentieth Century CE)",
+          "publisher": "Columbia University Press (Gutenberg-e)",
+          "kind": "scholarly",
+          "url": "http://www.gutenberg-e.org/yang/index.html",
+          "says": "Documents the forced capture and high-mortality castration of boys during Ming frontier campaigns."
+        },
+        {
+          "title": "Two Ming Dynasty Shipyards in Nanjing and their Infrastructure",
+          "publisher": "Maritime Archaeology Program, Flinders University",
+          "kind": "scholarly",
+          "url": "http://www.shipwreckasia.org/wp-content/uploads/Chapter3.pdf",
+          "says": "Documents the compulsory mobilization of tens of thousands of hereditary artisan households (jianghu) and timber/shipyard laborers for Nanjing's Ming shipyards."
+        },
+        {
+          "title": "The Zheng He Voyages: A Reassessment",
+          "publisher": "Journal of the Malaysian Branch of the Royal Asiatic Society",
+          "kind": "scholarly",
+          "url": "https://www.jstor.org/stable/41493656",
+          "says": "Analyzes hereditary military conscription, human costs, captive deportations, and military coercion during Zheng He's expeditions."
+        }
+      ],
+      "status": "corrected",
+      "note": "Settled by Check A (6.1–6.3) and Check B: coerced shipyard/military labor, forced child castration, crew mortality, non-Chinese pilots/ships, and local chronicle perspectives (Pararaton, Rajavaliya) are now integrated across film.json, story.json, journey.json, spec.json, dossier.md, and quellen.md."
+    }
+  ]
+}

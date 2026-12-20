@@ -1,0 +1,1140 @@
+{
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "The Seven Years' War in North America ran from 1754 to 1763 (while European war declarations followed in 1756) and is called the French and Indian War in the United States and the Guerre de la Conquête or Seven Years' War in Canada.",
+      "used_in": "film.json subtitle, scene 2; story.json war/dates; dossier.md intro & §Was unter Historikern umstritten ist (6); spec.json war.name",
+      "sources": [
+        {
+          "title": "Seven Years' War",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/seven-years-war",
+          "says": "Documents North American fighting beginning in 1754 ahead of the 1756–1763 European war and explains the Canadian and U.S. names of the conflict."
+        },
+        {
+          "title": "French and Indian War/Seven Years' War, 1754–63",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "archive",
+          "url": "https://history.state.gov/milestones/1750-1775/french-indian-war",
+          "says": "Defines the 1754–1763 North American war as the theater that escalated into the global Seven Years' War upon Britain's 1756 declaration of war."
+        }
+      ],
+      "status": "corrected",
+      "note": "Dates and English/French names confirmed; spec.json line 5 still retains '(Franzosen- und Indianerkrieg)', which dossier.md line 5 rejects as a one-sided British-colonial term (see check-b.md §1.A.7 & E7)."
+    },
+    {
+      "id": "c02",
+      "claim": "By the mid-1750s the British mainland colonies approached 1.5 million inhabitants (including hundreds of thousands of enslaved Africans, up from ~1.17 million in 1750), compared with roughly 70,000 French settlers in New France (~20:1 ratio).",
+      "used_in": "film.json scene 1 (lines 12–13); story.json briefing.facts (line 12); dossier.md §Vorgeschichte (line 15) & §Was unter Historikern umstritten ist (4)",
+      "sources": [
+        {
+          "title": "Historical Statistics of the United States, Colonial Times to 1970, Chapter Z (Series Z 1–19)",
+          "publisher": "U.S. Bureau of the Census",
+          "kind": "archive",
+          "url": "https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-chz.pdf",
+          "says": "Estimates the population of the thirteen British colonies at 1,170,760 in 1750 (including ~236,420 Black inhabitants) and 1,593,625 in 1760."
+        },
+        {
+          "title": "French and Indian War 1754–1763: Teacher's Education Kit (Unit 2 Background)",
+          "publisher": "U.S. National Park Service",
+          "kind": "museum",
+          "url": "https://www.nps.gov/common/uploads/teachers/lessonplans/F&I%20teacher%20background(508)5.pdf",
+          "says": "Gives rounded mid-century colonial totals of roughly 1.5 million British colonists versus 70,000 French colonists in New France."
+        },
+        {
+          "title": "New France",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/new-france",
+          "says": "Documents mid-18th-century French colonial demographics across Canada (~55,000 in 1754) and Acadia/Île Royale (~15,000+), totaling roughly 70,000 settlers."
+        }
+      ],
+      "status": "corrected",
+      "note": "The ~20:1 demographic ratio at war's outbreak is confirmed, but film.json line 12 ('um 1750 ... über 1,5 Millionen') and dossier.md line 15 slightly predate the 1.5-million mark, which was crossed in the mid-to-late 1750s (see check-b.md §1.A.1 & E2)."
+    },
+    {
+      "id": "c03",
+      "claim": "French colonial Louisiana around 1750 is described as having roughly 10,000 additional French settlers alongside 60,000 in Canada.",
+      "used_in": "dossier.md §Vorgeschichte (line 15)",
+      "sources": [
+        {
+          "title": "French Colonial Louisiana",
+          "publisher": "64 Parishes (Louisiana Endowment for the Humanities)",
+          "kind": "encyclopedia",
+          "url": "https://64parishes.org/french-colonial-louisiana",
+          "says": "Reports 1746 colonial census figures of roughly 3,200 white settlers/soldiers and 4,730 people of African descent (~60% enslaved African majority)."
+        },
+        {
+          "title": "Indians, Settlers, and Slaves in a Frontier Exchange Economy: The Lower Mississippi Valley Before 1783",
+          "publisher": "University of North Carolina Press (Daniel H. Usner Jr.)",
+          "kind": "scholarly",
+          "url": "https://uncpress.org/book/9780807843581/indians-settlers-and-slaves-in-a-frontier-exchange-economy/",
+          "says": "Documents the demographic majority of enslaved Africans over European settlers in mid-18th-century Lower Louisiana."
+        }
+      ],
+      "status": "corrected",
+      "note": "Describing Louisiana's ~8,000–10,000 non-Indigenous inhabitants as 'French settlers' erases the enslaved African majority (~60%) recorded in mid-century censuses (see check-b.md §1.B.1 & E2)."
+    },
+    {
+      "id": "c04",
+      "claim": "On 21 June 1752 a French-led raid under Charles-Michel Mouet de Langlade destroyed the Miami trading post of Pickawillany as a prelude to the war.",
+      "used_in": "spec.json regions.miami (line 58)",
+      "sources": [
+        {
+          "title": "Mouet de Langlade, Charles-Michel",
+          "publisher": "Dictionary of Canadian Biography, Vol. 4 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/mouet_de_langlade_charles_michel_4E.html",
+          "says": "Details Langlade's June 1752 raid with Odawa and Ojibwe warriors on Memeskia's pro-British Miami town of Pickawillany."
+        },
+        {
+          "title": "French and Indian War",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/French-and-Indian-War",
+          "says": "Places the 1752 French offensive against British trade in the Ohio Country among the immediate precursors to open conflict."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c05",
+      "claim": "In 1753 France built Forts Presque Isle, Le Boeuf, and Venango southward from Lake Erie, and Virginia Governor Dinwiddie sent George Washington in winter 1753/54 to demand their withdrawal, which French officers refused.",
+      "used_in": "direction.json start & scene 2; dossier.md §Vorgeschichte (line 17); spec.json regions.venango (line 54)",
+      "sources": [
+        {
+          "title": "Fort Necessity National Battlefield",
+          "publisher": "U.S. National Park Service",
+          "kind": "museum",
+          "url": "https://www.nps.gov/fone/index.htm",
+          "says": "Documents France's 1753 fort chain from Lake Erie into the upper Ohio Country and Washington's winter 1753–1754 mission for Dinwiddie."
+        },
+        {
+          "title": "Fort Necessity",
+          "publisher": "George Washington's Mount Vernon Digital Encyclopedia",
+          "kind": "museum",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/fort-necessity/",
+          "says": "Details Washington's winter 1753/54 journey to Fort Le Boeuf and the French refusal to vacate the region."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c06",
+      "claim": "On 28 May 1754 at Jumonville Glen, 22-year-old George Washington (~40 men) and Mingo leader Tanaghrisson surrounded a French detachment; after ~15 minutes 21 Frenchmen were captured, and who fired first is unknown.",
+      "used_in": "film.json scene 2; story.json briefing.facts & facts (line 85); dossier.md §Verlauf (1) & §Was unter Historikern umstritten ist (1)",
+      "sources": [
+        {
+          "title": "George Washington to Robert Dinwiddie, 29 May 1754",
+          "publisher": "Founders Online (U.S. National Archives)",
+          "kind": "primary",
+          "url": "https://founders.archives.gov/documents/Washington/02-01-02-0056",
+          "says": "Washington's immediate after-action dispatch describing the 28 May 1754 dawn encirclement with Tanaghrisson, the ~15-minute clash, and 21 prisoners taken."
+        },
+        {
+          "title": "Jumonville Glen",
+          "publisher": "U.S. National Park Service (Fort Necessity National Battlefield)",
+          "kind": "museum",
+          "url": "https://www.nps.gov/fone/learn/historyculture/jumonville-glen.htm",
+          "says": "Confirms the 28 May 1754 date, ~40 Virginia soldiers with Tanaghrisson's warriors, ~15-minute skirmish, 21 prisoners, and uncertainty over the first shot."
+        },
+        {
+          "title": "Jumonville Glen Skirmish",
+          "publisher": "George Washington's Mount Vernon Digital Encyclopedia",
+          "kind": "museum",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/jumonville-glen-skirmish/",
+          "says": "Corroborates Washington's age (22), Tanaghrisson's participation, 21 French prisoners, and conflicting accounts of how firing began."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c07",
+      "claim": "Thirteen Frenchmen, including Ensign Jumonville, were dead after the 28 May 1754 skirmish at Jumonville Glen.",
+      "used_in": "film.json scene 2 (line 24); dossier.md §Verlauf (1) (line 32)",
+      "sources": [
+        {
+          "title": "George Washington to Robert Dinwiddie, 29 May 1754",
+          "publisher": "Founders Online (U.S. National Archives)",
+          "kind": "primary",
+          "url": "https://founders.archives.gov/documents/Washington/02-01-02-0056",
+          "says": "Reports 10 Frenchmen killed (including Jumonville), 1 wounded, and 21 prisoners."
+        },
+        {
+          "title": "Jumonville Glen",
+          "publisher": "U.S. National Park Service (Fort Necessity National Battlefield)",
+          "kind": "museum",
+          "url": "https://www.nps.gov/fone/learn/historyculture/jumonville-glen.htm",
+          "says": "Notes 13–14 French dead (or up to 17 killed and wounded) alongside 21 captured, reflecting later French counts and wounded men killed after surrender."
+        },
+        {
+          "title": "Jumonville Glen Skirmish",
+          "publisher": "George Washington's Mount Vernon Digital Encyclopedia",
+          "kind": "museum",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/jumonville-glen-skirmish/",
+          "says": "Gives 10 French soldiers killed in the initial engagement and 21 captured."
+        }
+      ],
+      "status": "corrected",
+      "note": "Primary and museum tallies range from 10 killed (Washington's report) to 13–14 killed; 'dreizehn' should be replaced by the range 'zehn bis vierzehn' (see check-b.md §1.A.2 & D1)."
+    },
+    {
+      "id": "c08",
+      "claim": "On 31 May 1754, after Jumonville Glen, George Washington wrote to his brother that he had heard bullets whistle and found something charming in the sound.",
+      "used_in": "story.json facts (line 85)",
+      "sources": [
+        {
+          "title": "George Washington to John Augustine Washington, 31 May 1754",
+          "publisher": "Founders Online (U.S. National Archives)",
+          "kind": "primary",
+          "url": "https://founders.archives.gov/documents/Washington/02-01-02-0058",
+          "says": "Contains Washington's exact postscript: 'I heard Bulletts whistle and believe me there was something charming in the sound.'"
+        },
+        {
+          "title": "Jumonville Glen Skirmish",
+          "publisher": "George Washington's Mount Vernon Digital Encyclopedia",
+          "kind": "museum",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/jumonville-glen-skirmish/",
+          "says": "Quotes and contextualizes Washington's 31 May 1754 letter to his brother John Augustine Washington."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed; URL corrected from Check A's erroneous 02-01-02-0075 (28 June 1754 Council of War) to 02-01-02-0058."
+    },
+    {
+      "id": "c09",
+      "claim": "Five weeks after Jumonville Glen (3–4 July 1754), Washington surrendered Fort Necessity and signed French articles mentioning 'l'assassinat', later claiming he had not understood the word.",
+      "used_in": "film.json scene 2 (line 25); story.json facts (line 86); dossier.md §Verlauf (1) & §Was unter Historikern umstritten ist (1)",
+      "sources": [
+        {
+          "title": "Capitulation of Fort Necessity, 3 July 1754 (II)",
+          "publisher": "Founders Online (U.S. National Archives)",
+          "kind": "primary",
+          "url": "https://founders.archives.gov/documents/Washington/02-01-02-0143",
+          "says": "Primary text and editorial notes on the 3 July 1754 French capitulation signed by Washington and Mackay and Jacob Van Braam's defective oral translation of 'l'assassinat'."
+        },
+        {
+          "title": "Fort Necessity",
+          "publisher": "George Washington's Mount Vernon Digital Encyclopedia",
+          "kind": "museum",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/fort-necessity/",
+          "says": "Confirms the 3–4 July 1754 surrender (~5 weeks after 28 May) and explains that Washington could not read French and blamed interpreter Jacob Van Braam's mistranslation."
+        }
+      ],
+      "status": "corrected",
+      "note": "Surrender timing and French 'l'assassinat' text confirmed; story.json line 86 ('Das Wort habe er nicht verstanden') should state that the passage was mistranslated to him orally by his interpreter (see check-b.md §1.A.6 & E9)."
+    },
+    {
+      "id": "c10",
+      "claim": "In 1755 Britain planned four simultaneous offensives; Braddock's army was routed near Fort Duquesne at the Monongahela on 9 July 1755 (Braddock died 13 July), while a French advance was repulsed at Lake George on 8 September 1755 where Baron Dieskau was captured and Mohawk leader Theyanoguin (Hendrick) fell.",
+      "used_in": "film.json scene 3; direction.json scene 3; dossier.md §Die Seiten & §Verlauf (2)",
+      "sources": [
+        {
+          "title": "Battle of the Monongahela",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-the-Monongahela",
+          "says": "Confirms Braddock's 9 July 1755 defeat by French, Canadian, and Indigenous forces near Fort Duquesne and his death on 13 July 1755."
+        },
+        {
+          "title": "Theyanoguin (Hendrick)",
+          "publisher": "Dictionary of Canadian Biography, Vol. 3 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/theyanoguin_3E.html",
+          "says": "Documents Mohawk leader Theyanoguin's alliance with William Johnson and death at the Battle of Lake George on 8 September 1755."
+        },
+        {
+          "title": "Johnson, Sir William",
+          "publisher": "Dictionary of Canadian Biography, Vol. 4 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/johnson_william_4E.html",
+          "says": "Documents the 1755 four-offensive plan, the 8 September 1755 Battle of Lake George, and the capture of French commander Baron Dieskau."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c11",
+      "claim": "After Fort Beauséjour fell in June 1755, Governor Charles Lawrence ordered the deportation of Acadians who refused an unconditional oath; between 1755 and 1763 roughly 10,000 Acadians were deported (beginning on the Nova Scotia peninsula) and thousands died, including ~1,649 of ~3,100 deported after Louisbourg fell in 1758.",
+      "used_in": "film.json scene 3; direction.json scene 3; story.json facts (line 95); spec.json regions.akadien & neuschottland; dossier.md §Verlauf (2) & §Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Acadian Expulsion (the Great Upheaval)",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/the-deportation-of-the-acadians-feature",
+          "says": "Confirms the June 1755 fall of Beauséjour, Lawrence's unconditional oath demand, ~10,000 Acadians deported 1755–1763, and ~1,649 deaths among ~3,100 deported in 1758."
+        },
+        {
+          "title": "History of Grand-Pré — Grand-Pré National Historic Site",
+          "publisher": "Parks Canada",
+          "kind": "museum",
+          "url": "https://parks.canada.ca/lhn-nhs/ns/grandpre",
+          "says": "Documents the September 1755 detention and deportation of Acadian families from Grand-Pré and surrounding Bay of Fundy communities in peninsular Nova Scotia."
+        }
+      ],
+      "status": "corrected",
+      "note": "All figures in film.json, story.json, and dossier.md are confirmed; spec.json line 40 ('neuschottland') should note the Bay of Fundy Acadian deportations rather than leaving the deportation note solely on French-held 'akadien' (see check-b.md §1.A.9)."
+    },
+    {
+      "id": "c12",
+      "claim": "British officer Thomas Davies painted the 1758 burning of the Acadian village of Grimross, and deported Acadians who later settled in Louisiana gave rise to the ethnonym 'Cajun'.",
+      "used_in": "film.json pictures.grimross (line 156); story.json facts (line 91)",
+      "sources": [
+        {
+          "title": "Davies, Thomas",
+          "publisher": "Dictionary of Canadian Biography, Vol. 5 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/davies_thomas_5E.html",
+          "says": "Confirms Royal Artillery officer Thomas Davies' participation in Monckton's 1758 Saint John River expedition and his eyewitness watercolor of the burning of Grimross."
+        },
+        {
+          "title": "A View of the Plundering and Burning of the City of Grymross, by Thomas Davies, 1758 (National Gallery of Canada, Acc. 6270)",
+          "publisher": "National Gallery of Canada via Wikimedia Commons",
+          "kind": "museum",
+          "url": "https://commons.wikimedia.org/wiki/File:A_View_of_the_Plundering_and_Burning_of_the_City_of_Grymross,_by_Thomas_Davies,_1758.JPG",
+          "says": "Reproduces and catalogs Davies' 1758 watercolor held by the National Gallery of Canada."
+        },
+        {
+          "title": "Spanish Colonial Louisiana",
+          "publisher": "64 Parishes (Louisiana Endowment for the Humanities)",
+          "kind": "encyclopedia",
+          "url": "https://64parishes.org/spanish-colonial-louisiana",
+          "says": "Documents the resettlement of exiled Acadians in Louisiana and the linguistic shift from 'Acadien' to 'Cajun'."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c13",
+      "claim": "Governor Vaudreuil and General Montcalm clashed over Canadian militia/allied warfare versus European tactics; in August 1756 Montcalm captured Fort Oswego (~1,700 prisoners), securing Lake Ontario.",
+      "used_in": "film.json scene 4 (line 45); direction.json scene 4; spec.json regions.oswego (line 52); dossier.md §Die Seiten & §Verlauf (2)",
+      "sources": [
+        {
+          "title": "Montcalm, Louis-Joseph de, Marquis de Montcalm",
+          "publisher": "Dictionary of Canadian Biography, Vol. 3 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/montcalm_louis_joseph_de_3E.html",
+          "says": "Details the Vaudreuil–Montcalm dispute, the August 1756 capture and destruction of Fort Oswego (~1,700 prisoners), and post-surrender killings of some prisoners before French officers intervened."
+        },
+        {
+          "title": "French and Indian War",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/French-and-Indian-War",
+          "says": "Corroborates Montcalm's August 1756 capture of Oswego, eliminating the British naval presence on Lake Ontario."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed; dossier.md line 34 can additionally note post-surrender killings of prisoners at Oswego for parity with Fort William Henry (see check-b.md §1.B.3 & D3)."
+    },
+    {
+      "id": "c14",
+      "claim": "In August 1757 Montcalm took Fort William Henry after a six-day siege and granted free withdrawal, after which Indigenous allies attacked the column; older accounts claimed up to 1,500 dead, whereas Ian K. Steele's 1990 reconstruction established 69 to 184 killed and missing.",
+      "used_in": "film.json scene 4 (lines 46–49); direction.json scene 4; dossier.md §Verlauf (2), §Gewalt gegen die Bevölkerung (line 53) & §Was unter Historikern umstritten ist (2)",
+      "sources": [
+        {
+          "title": "Betrayals: Fort William Henry and the 'Massacre'",
+          "publisher": "Oxford University Press (Ian K. Steele, 1990)",
+          "kind": "scholarly",
+          "url": "https://books.google.com/books/about/Betrayals.html?id=L7KxAAAAIAAJ",
+          "says": "Monograph reconstructing the August 1757 siege, parole terms, post-surrender attack, and casualty range of 69 to 184 killed and missing versus rumors of up to 1,500."
+        },
+        {
+          "title": "Fort William Henry Massacre",
+          "publisher": "ResearchGate (Academic Summary citing Ian K. Steele, Betrayals, 1990)",
+          "kind": "scholarly",
+          "url": "https://www.researchgate.net/publication/348270381_Fort_William_Henry_Massacre",
+          "says": "Confirms Steele's archival reconstruction placing total post-surrender deaths and missing between 69 and 184."
+        },
+        {
+          "title": "Siege of Fort William Henry",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/siege-of-fort-william-henry",
+          "says": "Documents the six-day August 1757 siege, European surrender terms denying allies expected captives/plunder, and the attack on the departing column."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed against Ian K. Steele's Betrayals (Oxford University Press, 1990), the sole primary archival reconstruction behind the 69–184 figure, and independent historical reference works on the 1757 siege; dossier.md [14] should cite Steele directly instead of Wikipedia (see check-b.md D2)."
+    },
+    {
+      "id": "c15",
+      "claim": "In 1758 Britain deployed over 20,000 regulars and blockaded French ports; Montcalm with ~3,800 men repulsed over 15,000 under Abercromby at Fort Carillon (8 July 1758), Louisbourg surrendered on 26 July 1758 after a seven-week siege, and Fort Frontenac was destroyed in August 1758.",
+      "used_in": "film.json scene 5 & pictures.louisbourg; direction.json scene 5; story.json facts (line 87); spec.json regions.frontenac, champlain, louisbourg; dossier.md §Verlauf (3) & §Entscheidende Momente",
+      "sources": [
+        {
+          "title": "Fort Carillon",
+          "publisher": "American Battlefield Trust",
+          "kind": "museum",
+          "url": "https://www.battlefields.org/learn/french-and-indian-war/battles/fort-carillon",
+          "says": "Confirms Montcalm's ~3,600–3,800 troops defeating Abercromby's >15,000-man army at Carillon on 8 July 1758."
+        },
+        {
+          "title": "Montcalm, Louis-Joseph de, Marquis de Montcalm",
+          "publisher": "Dictionary of Canadian Biography, Vol. 3 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/montcalm_louis_joseph_de_3E.html",
+          "says": "Corroborates the July 1758 Battle of Carillon forces, British reinforcement scale, and August 1758 loss of Fort Frontenac."
+        },
+        {
+          "title": "Louisbourg",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/louisbourg",
+          "says": "Confirms the seven-week 1758 British siege of Louisbourg ending in capitulation on 26 July 1758."
+        },
+        {
+          "title": "Fort Frontenac",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/fort-frontenac",
+          "says": "Confirms Bradstreet's August 1758 capture and destruction of Fort Frontenac and its supplies for western posts."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c16",
+      "claim": "At the October 1758 Treaty of Easton, Haudenosaunee, Lenape, and other nations negotiated with Pennsylvania and New Jersey; Pennsylvania relinquished land west of the Alleghenies, Ohio nations detached from France, and the French abandoned Fort Duquesne in November 1758.",
+      "used_in": "film.json scene 5 (lines 60–61); direction.json scene 5; story.json facts (line 88); spec.json regions.ohio_gabelung (line 55); dossier.md §Die Seiten, §Verlauf (3) & §Entscheidende Momente",
+      "sources": [
+        {
+          "title": "The Minutes of Conferences, Held at Easton, in October, 1758",
+          "publisher": "Encyclopedia Virginia (Primary Source Transcription)",
+          "kind": "primary",
+          "url": "https://encyclopediavirginia.org/entries/the-minutes-of-conferences-held-at-easton-in-october-1758/",
+          "says": "Primary conference minutes recording the October 1758 negotiations among colonial governors and Haudenosaunee, Lenape, and allied delegates, including the release deed for lands west of the Alleghenies."
+        },
+        {
+          "title": "Easton Treaty",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/easton-treaty",
+          "says": "Confirms Pennsylvania's retrocession of 1754 Albany Purchase lands west of the Alleghenies and the resulting withdrawal of Ohio nations' support before France abandoned Fort Duquesne in November 1758."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c17",
+      "claim": "Fort Niagara fell in July 1759; General Wolfe arrived before Québec in June 1759 with ~9,000 men, burned surrounding parishes, and on 13 September 1759 ~4,500 British troops scaled the cliffs and defeated ~4,500 under Montcalm (both commanders died of wounds, and Québec surrendered days later).",
+      "used_in": "film.json scene 6; direction.json scene 6; story.json facts (line 89); spec.json regions.quebec & niagara; dossier.md §Verlauf (4) & §Entscheidende Momente",
+      "sources": [
+        {
+          "title": "Battle of the Plains of Abraham",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/battle-of-the-plains-of-abraham",
+          "says": "Confirms Wolfe's ~9,000 troops arriving late June 1759, devastation of surrounding parishes, ~4,500 landing at L'Anse-au-Foulon on 13 September 1759 against ~4,500 under Montcalm, fatal wounds to both generals, and Québec's surrender on 18 September."
+        },
+        {
+          "title": "Battle of Quebec (North America, 1759)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-Quebec-North-America-1759",
+          "says": "Corroborates the 13 September 1759 battle forces (~4,500 on each side), deaths of Wolfe and Montcalm, and surrender of Québec."
+        },
+        {
+          "title": "Pouchot, Pierre",
+          "publisher": "Dictionary of Canadian Biography, Vol. 4 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/pouchot_pierre_4E.html",
+          "says": "Documents French commandant Pierre Pouchot's defense and surrender of Fort Niagara to British forces in July 1759."
+        },
+        {
+          "title": "Fort Niagara",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/fort-niagara",
+          "says": "Corroborates Fort Niagara's strategic portage position and capture by British forces in July 1759."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c18",
+      "claim": "In April 1760 General Lévis defeated the British at Sainte-Foy before British ships arrived in May; in summer 1760 three British armies converged on Montréal, the Seven Nations of Canada concluded peace, and Governor Vaudreuil signed the capitulation at Montréal on 8 September 1760.",
+      "used_in": "film.json scene 7; direction.json scene 7; story.json facts (line 96); spec.json regions.montreal (line 35); dossier.md §Verlauf (4)",
+      "sources": [
+        {
+          "title": "Lévis, François-Gaston de, Duc de Lévis",
+          "publisher": "Dictionary of Canadian Biography, Vol. 4 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/levis_francois_gaston_de_4E.html",
+          "says": "Documents Lévis's 28 April 1760 victory at Sainte-Foy, the arrival of British ships in May, the three-army British convergence, and Vaudreuil's 8 September 1760 capitulation at Montréal."
+        },
+        {
+          "title": "Capitulation of Montreal 1760",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/capitulation-of-montreal-1760",
+          "says": "Confirms the three converging British armies, the diplomacy of the Seven Nations, and Vaudreuil's 55-article capitulation signed on 8 September 1760."
+        },
+        {
+          "title": "Seven Nations",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/seven-nations",
+          "says": "Details the late August 1760 Treaty of Oswegatchie establishing neutrality/peace between the Seven Nations of Canada and British forces."
+        },
+        {
+          "title": "Johnson, Sir William",
+          "publisher": "Dictionary of Canadian Biography, Vol. 4 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/johnson_william_4E.html",
+          "says": "Corroborates Sir William Johnson's August 1760 negotiations with the Seven Nations at Oswegatchie during Amherst's descent to Montréal."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c19",
+      "claim": "After fighting alongside the British, the Cherokee went to war from 1759 following killings by settlers; in 1760 soldiers at Fort Prince George killed Cherokee hostages and Cherokee warriors captured Fort Loudoun (August 1760), killing part of the garrison.",
+      "used_in": "film.json scene 8 (lines 92–93); direction.json scene 8; story.json briefing.sides.cherokee; spec.json regions.cherokee_overhill; dossier.md §Die Seiten & §Verlauf (5)",
+      "sources": [
+        {
+          "title": "Cherokee War (1759–1761)",
+          "publisher": "South Carolina Encyclopedia (University of South Carolina)",
+          "kind": "encyclopedia",
+          "url": "https://www.scencyclopedia.org/sce/entries/cherokee-war-1759-1761/",
+          "says": "Documents settler murders of Cherokee allies, the February 1760 massacre of Cherokee hostages at Fort Prince George, and the August 1760 surrender of Fort Loudoun and retaliatory attack on its garrison."
+        },
+        {
+          "title": "Fort Loudoun",
+          "publisher": "Tennessee Encyclopedia (Tennessee Historical Society)",
+          "kind": "encyclopedia",
+          "url": "https://tennesseeencyclopedia.net/entries/fort-loudoun/",
+          "says": "Details Fort Loudoun among the Overhill Cherokee near Chota, the Fort Prince George hostage killings, and the August 1760 surrender and attack on the departing garrison."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c20",
+      "claim": "British campaigns in 1760 and 1761 destroyed fifteen Cherokee towns and their fields, ending in a 1761 peace in which the Cherokee lost hunting grounds.",
+      "used_in": "film.json scene 8 (line 94); spec.json regions.cherokee_tal (line 62); dossier.md §Verlauf (5) (line 40) & §Gewalt gegen die Bevölkerung (line 52)",
+      "sources": [
+        {
+          "title": "Cherokee War (1759–1761)",
+          "publisher": "South Carolina Encyclopedia (University of South Carolina)",
+          "kind": "encyclopedia",
+          "url": "https://www.scencyclopedia.org/sce/entries/cherokee-war-1759-1761/",
+          "says": "Shows Montgomery burned Lower Towns in 1760 and Grant burned 15 Middle/Out Towns and ~1,500 acres of crops in 1761, leading to peace treaties late in 1761."
+        },
+        {
+          "title": "September 1761: Cherokees Relinquish Their Hunting Lands",
+          "publisher": "South Carolina Historical Society",
+          "kind": "archive",
+          "url": "https://schistory.org/september-1761-cherokees-relinquish-their-hunting-lands/",
+          "says": "Documents Grant's 1761 destruction of 15 towns, the 23 September 1761 preliminary peace at Ashley Ferry (ratified December 1761), and Cherokee loss of hunting grounds."
+        }
+      ],
+      "status": "corrected",
+      "note": "Grant's 1761 campaign alone destroyed 15 towns after Montgomery had already burned Lower Towns in 1760, so the combined total exceeded 15 towns ('über fünfzehn Städte'); peace was initiated in September 1761 and ratified in December 1761 (see check-b.md §1.A.3, E5 & D4)."
+    },
+    {
+      "id": "c21",
+      "claim": "Spain allied with France in 1761 and entered the war in 1762; British forces besieged Havana from June to August 1762 (storming Morro Castle on 30 July 1762) while losing thousands mostly to disease, and recaptured St. John's, Newfoundland, at Signal Hill on 15 September 1762.",
+      "used_in": "film.json scene 8 (line 95) & pictures.havanna; story.json facts (line 90); spec.json regions.neufundland & havanna; dossier.md §Die Seiten & §Verlauf (5)",
+      "sources": [
+        {
+          "title": "The Siege and Capture of Havana, 1762",
+          "publisher": "Navy Records Society (ed. David Syrett)",
+          "kind": "scholarly",
+          "url": "https://www.navyrecords.org.uk/the-siege-and-capture-of-havana-1762/",
+          "says": "Documents the June–August 1762 siege of Havana, storming of El Morro, and British losses of 5,366 men (4,708 from disease)."
+        },
+        {
+          "title": "The Capture of Havana, 1762: Storming of Morro Castle, 30 July (BHC0409)",
+          "publisher": "Royal Museums Greenwich",
+          "kind": "museum",
+          "url": "https://collections.rmg.co.uk/collections/objects/11993.html",
+          "says": "Catalogs Dominic Serres' painting of the British storming of Morro Castle on 30 July 1762."
+        },
+        {
+          "title": "Signal Hill National Historic Site",
+          "publisher": "Parks Canada",
+          "kind": "museum",
+          "url": "https://parks.canada.ca/lhn-nhs/nl/signalhill",
+          "says": "Confirms the summer 1762 French occupation of St. John's and British recapture at the Battle of Signal Hill on 15 September 1762."
+        },
+        {
+          "title": "French and Indian War",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/French-and-Indian-War",
+          "says": "Confirms the 1761 Bourbon Family Compact, Britain's January 1762 declaration of war on Spain, and the 1762 capture of Havana."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c22",
+      "claim": "About 2,400 enslaved Africans took part as laborers in the 1762 British expedition against Havana.",
+      "used_in": "dossier.md §Gewalt gegen die Bevölkerung (line 54)",
+      "sources": [
+        {
+          "title": "Slavery, War, and Britain's Atlantic Empire, 1756–1763",
+          "publisher": "University of Texas at Austin, Texas ScholarWorks (Maria Alessandra Bollettino)",
+          "kind": "scholarly",
+          "url": "http://hdl.handle.net/2152/ETD-UT-2009-12-543",
+          "says": "Shows British commanders requisitioned 2,000 enslaved pioneers from Jamaica (plus contingents from the Leeward/Windward Islands) for the 1762 Havana siege, but planter resistance sharply reduced actual deliveries to roughly 600–1,000+ across Caribbean islands."
+        },
+        {
+          "title": "The Occupation of Havana: War, Trade, and Slavery in the Atlantic World",
+          "publisher": "University of North Carolina Press (Elena A. Schneider, 2018)",
+          "kind": "scholarly",
+          "url": "https://www.uncpress.org/book/9781469645353/the-occupation-of-havana/",
+          "says": "Examines enslaved and free Black soldiers defending Spanish Havana, Caribbean enslaved pioneers pressed into British siege labor, and thousands of enslaved Africans imported during the 11-month British occupation."
+        },
+        {
+          "title": "How Havana Became British … For Eleven Months",
+          "publisher": "Library of Congress, In Custodia Legis",
+          "kind": "archive",
+          "url": "https://blogs.loc.gov/law/2022/01/how-havana-became-british-for-eleven-months/",
+          "says": "Cited in dossier.md [11]; discusses the 1762–1763 British occupation of Havana without stating 2,400 enslaved laborers in the British expedition."
+        }
+      ],
+      "status": "corrected",
+      "note": "Neither source cited in dossier.md [11] supports '2,400 enslaved laborers' in the British expedition, and archival scholarship shows ~2,000 were requested from Jamaica while far fewer arrived (see check-b.md §1.B.5 & E1)."
+    },
+    {
+      "id": "c23",
+      "claim": "In the Treaty of Paris (10 February 1763), France ceded Canada and all land east of the Mississippi except New Orleans to Great Britain while keeping Saint-Pierre and Miquelon, Spain ceded Florida in exchange for Havana, and no Indigenous nation sat at the negotiating table.",
+      "used_in": "film.json scene 9 (lines 103–105); direction.json scene 9; story.json facts (line 92); spec.json regions.florida (line 67); dossier.md §Wie er endete",
+      "sources": [
+        {
+          "title": "The Definitive Treaty of Peace and Friendship … concluded at Paris the 10th day of February, 1763",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/18th_century/paris763.asp",
+          "says": "Primary treaty text ceding Canada (Art. 4), Saint-Pierre and Miquelon (Art. 6), French territory east of the Mississippi except New Orleans (Art. 7), and Florida in exchange for Havana (Arts. 19–20), signed solely by European crowns."
+        },
+        {
+          "title": "Treaty of Paris (1763)",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Treaty-of-Paris-1763",
+          "says": "Summarizes the 10 February 1763 territorial settlements among Great Britain, France, and Spain."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c24",
+      "claim": "Western Louisiana was transferred to Spain in February 1763 at the Treaty of Paris (without noting the New Orleans exception), and Louisiana including Mobile was ceded to Spain in 1762.",
+      "used_in": "story.json closing (line 82); spec.json regions.louisiana (line 66); dossier.md §Wie er endete (line 59)",
+      "sources": [
+        {
+          "title": "Treaty of Fontainebleau",
+          "publisher": "64 Parishes (Louisiana Endowment for the Humanities)",
+          "kind": "encyclopedia",
+          "url": "https://64parishes.org/treaty-of-fontainebleau",
+          "says": "Establishes that France secretly ceded New Orleans and Louisiana west of the Mississippi to Spain on 3 November 1762 in the Treaty of Fontainebleau."
+        },
+        {
+          "title": "The Definitive Treaty of Peace and Friendship … concluded at Paris the 10th day of February, 1763",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/18th_century/paris763.asp",
+          "says": "Article 7 explicitly cedes 'the river and port of the Mobile' and French territory east of the Mississippi (except the town and island of New Orleans) to Great Britain."
+        }
+      ],
+      "status": "corrected",
+      "note": "story.json line 82 wrongly places the western Louisiana transfer in Paris (Feb 1763) and omits the New Orleans exception; spec.json line 66 wrongly states Mobile was ceded to Spain in 1762 when Mobile went to Great Britain in Feb 1763 (see check-b.md §1.A.5, §1.A.10, E3 & E4)."
+    },
+    {
+      "id": "c25",
+      "claim": "In spring 1763 Odawa, Ojibwe, Potawatomi, Wyandot, and other nations rose against British forts (1763–1766), with Odawa leader Obwandiyag (Pontiac) besieging Detroit and insisting French surrender did not cede Indigenous land; in October 1764 Ohio delegates negotiated with Colonel Bouquet, depicted by Benjamin West.",
+      "used_in": "film.json scene 9 (line 106) & pictures.rat (line 159); direction.json scene 9; story.json closing & facts (line 94); dossier.md §Folgen (line 63)",
+      "sources": [
+        {
+          "title": "Obwandiyag (Pontiac)",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/pontiac",
+          "says": "Documents the spring 1763 multi-nation uprising, Obwandiyag's siege of Detroit, and his stance that French capitulation transferred no Indigenous title."
+        },
+        {
+          "title": "Amherst, Jeffery, 1st Baron Amherst",
+          "publisher": "Dictionary of Canadian Biography, Vol. 4 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/amherst_jeffery_4E.html",
+          "says": "Details how Amherst's restrictive post-1760 policies helped spark the 1763 Great Lakes and Ohio uprising."
+        },
+        {
+          "title": "The Indians Giving a Talk to Colonel Bouquet in a Conference at a Council Fire, near his Camp on the Banks of Muskingum in North America in Oct. 1764",
+          "publisher": "Library of Congress",
+          "kind": "archive",
+          "url": "https://www.loc.gov/item/2003688819/",
+          "says": "Catalogs the engraving after Benjamin West illustrating the October 1764 Muskingum council with Colonel Bouquet."
+        },
+        {
+          "title": "Colonel Bouquet at a Council Fire",
+          "publisher": "Encyclopedia Virginia",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediavirginia.org/entries/colonel-bouquet-at-a-council-fire/",
+          "says": "Corroborates Benjamin West's artwork depicting Ohio nations negotiating with Bouquet in October 1764."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c26",
+      "claim": "On 24 June 1763 officers at Fort Pitt gave Lenape emissaries blankets from the smallpox hospital in hopes of spreading infection, and General Jeffery Amherst endorsed using smallpox in July 1763 correspondence.",
+      "used_in": "dossier.md §Gewalt gegen die Bevölkerung (line 55)",
+      "sources": [
+        {
+          "title": "Excerpts from William Trent's Journal (June 24, 1763)",
+          "publisher": "Historical Society of Pennsylvania",
+          "kind": "primary",
+          "url": "https://hsp.org/sites/default/files/legacy_files/migrated/excerptsfromwilliamtrent.pdf",
+          "says": "Primary journal entry of 24 June 1763 recording that Fort Pitt gave Lenape delegates 'two Blankets and an Handkerchief out of the Small Pox Hospital. I hope it will have the desired effect.'"
+        },
+        {
+          "title": "Jeffery Amherst and Smallpox Blankets",
+          "publisher": "University of Massachusetts Amherst (Peter d'Errico)",
+          "kind": "scholarly",
+          "url": "https://people.umass.edu/derrico/amherst/lord_jeff.html",
+          "says": "Reproduces facsimiles and transcriptions of the July 1763 Amherst–Bouquet correspondence approving attempts to infect Indigenous opponents with smallpox."
+        },
+        {
+          "title": "Amherst, Jeffery, 1st Baron Amherst",
+          "publisher": "Dictionary of Canadian Biography, Vol. 4 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/amherst_jeffery_4E.html",
+          "says": "Corroborates Amherst's July 1763 endorsement of spreading smallpox via blankets during the 1763 uprising."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c27",
+      "claim": "King George III's Royal Proclamation of October 1763 reserved land west of the Appalachians to Indigenous nations; colonial anger over that boundary and new war-debt taxes contributed to the American Revolution.",
+      "used_in": "film.json scene 9 (lines 107–108); direction.json scene 9; story.json closing (line 82); dossier.md §Folgen (lines 64–65)",
+      "sources": [
+        {
+          "title": "The Royal Proclamation — October 7, 1763",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/18th_century/proc1763.asp",
+          "says": "Primary proclamation issued by King George III on 7 October 1763 reserving lands west of the Appalachian watershed as Indigenous hunting grounds closed to private purchase or settlement."
+        },
+        {
+          "title": "Proclamation of 1763",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Proclamation-of-1763",
+          "says": "Documents the Appalachian settlement boundary and colonial resentment toward British imperial restrictions."
+        },
+        {
+          "title": "French and Indian War/Seven Years' War, 1754–63",
+          "publisher": "U.S. Department of State, Office of the Historian",
+          "kind": "archive",
+          "url": "https://history.state.gov/milestones/1750-1775/french-indian-war",
+          "says": "Connects Britain's war debt, new colonial taxes, and western land restrictions after 1763 to the outbreak of the American Revolution twelve years later."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c28",
+      "claim": "The Haudenosaunee ('People of the Longhouse') are a confederacy of six nations (Mohawk, Oneida, Onondaga, Cayuga, Seneca, Tuscarora) with a central council fire at Onondaga that pursued Confederacy neutrality while Mohawk and Seneca factions diverged.",
+      "used_in": "story.json briefing.sides.haudenosaunee & facts (line 93); spec.json sides & regions.mohawk/onondaga/seneca; dossier.md §Die Seiten & §Was unter Historikern umstritten ist (5)",
+      "sources": [
+        {
+          "title": "Haudenosaunee (Iroquois)",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/iroquois",
+          "says": "Confirms the self-designation Haudenosaunee ('People of the Longhouse'), the Six Nations (Mohawk, Oneida, Onondaga, Cayuga, Seneca, and Tuscarora), and the Grand Council at Onondaga."
+        },
+        {
+          "title": "Johnson, Sir William",
+          "publisher": "Dictionary of Canadian Biography, Vol. 4 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/johnson_william_4E.html",
+          "says": "Details Onondaga Confederacy neutrality policy alongside Mohawk alignment with Johnson and Seneca leanings toward France."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c29",
+      "claim": "British leadership for the 1754–1763 war is listed solely as King George II and Minister William Pitt from 1757.",
+      "used_in": "story.json briefing.sides[0].leader (line 22); spec.json sides[0].leader (line 17)",
+      "sources": [
+        {
+          "title": "French and Indian War",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/French-and-Indian-War",
+          "says": "Documents William Pitt's wartime ministry from 1757 until his resignation in October 1761."
+        },
+        {
+          "title": "The Royal Proclamation — October 7, 1763",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/18th_century/proc1763.asp",
+          "says": "Demonstrates that King George III (who succeeded George II in October 1760) reigned during the final years and peace settlement of the war."
+        }
+      ],
+      "status": "corrected",
+      "note": "Omits George III (reigned from October 1760, named in film.json line 107) and Pitt's October 1761 resignation (see check-b.md §1.A.4, §1.A.8 & E6)."
+    },
+    {
+      "id": "c30",
+      "claim": "Halifax was founded in 1749 as a British naval base on the Nova Scotia peninsula.",
+      "used_in": "spec.json regions.neuschottland (line 40)",
+      "sources": [
+        {
+          "title": "The Citadels — Halifax Citadel National Historic Site",
+          "publisher": "Parks Canada",
+          "kind": "museum",
+          "url": "https://parks.canada.ca/lhn-nhs/ns/halifaxcitadel/culture/histoire-history/citadelles-citadels",
+          "says": "Confirms the 1749 British founding of Halifax as a fortified naval and military base in Nova Scotia."
+        },
+        {
+          "title": "Edward Cornwallis",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/edward-cornwallis",
+          "says": "Documents Cornwallis's arrival in June 1749 to establish the British settlement and naval base of Halifax."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c31",
+      "claim": "During the war era (1754–1763), Philadelphia overtook Boston to become the largest city in British North America, and Pennsylvania's frontier suffered heavy raids from 1755.",
+      "used_in": "spec.json regions.pennsylvania (line 46)",
+      "sources": [
+        {
+          "title": "Philadelphia",
+          "publisher": "Oxford Research Encyclopedia of American History (Oxford University Press)",
+          "kind": "scholarly",
+          "url": "https://oxfordre.com/americanhistory/view/10.1093/acrefore/9780199329175.001.0001/acrefore-9780199329175-e-31",
+          "says": "Documents Philadelphia surpassing Boston during the 1750s to become the most populous city in British North America by 1760."
+        },
+        {
+          "title": "Immigration and Migration (Colonial Era)",
+          "publisher": "Encyclopedia of Greater Philadelphia (Rutgers University–Camden)",
+          "kind": "encyclopedia",
+          "url": "https://philadelphiaencyclopedia.org/essays/immigration-and-migration-colonial-era/",
+          "says": "Details mid-18th-century immigration propelling Philadelphia to become the largest urban center in British North America while frontier warfare struck western Pennsylvania after 1755."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed (Boston and Philadelphia were nearly tied around 1750, with Philadelphia moving decisively ahead during the mid-1750s)."
+    },
+    {
+      "id": "c32",
+      "claim": "Virginia was the oldest and most populous British colony in North America.",
+      "used_in": "spec.json regions.virginia (line 47)",
+      "sources": [
+        {
+          "title": "Early Jamestown Settlement",
+          "publisher": "Encyclopedia Virginia",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediavirginia.org/entries/early-jamestown-settlement/",
+          "says": "Confirms Virginia's founding at Jamestown in May 1607 as the oldest permanent English colony in North America."
+        },
+        {
+          "title": "Historical Statistics of the United States, Colonial Times to 1970, Chapter Z (Series Z 1–19)",
+          "publisher": "U.S. Bureau of the Census",
+          "kind": "archive",
+          "url": "https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-chz.pdf",
+          "says": "Shows Virginia was by far the most populous British colony throughout the mid-18th century (~231,033 inhabitants in 1750; ~339,726 in 1760)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c33",
+      "claim": "The Muscogee (Creek) Confederacy maintained neutrality among Britain, France, and Spain while linked to French Louisiana via Fort Toulouse and Mobile.",
+      "used_in": "spec.json regions.creek (line 63) & borders (line 123)",
+      "sources": [
+        {
+          "title": "Muscogee (Creek) Indians",
+          "publisher": "New Georgia Encyclopedia (University of Georgia Press / Georgia Humanities)",
+          "kind": "encyclopedia",
+          "url": "https://www.georgiaencyclopedia.org/articles/history-archaeology/muscogee-creek-indians/",
+          "says": "Documents the Muscogee Confederacy's balance-of-power neutrality among British, French, and Spanish colonial neighbors in the 18th century."
+        },
+        {
+          "title": "Fort Toulouse",
+          "publisher": "Encyclopedia of Alabama (Auburn University)",
+          "kind": "encyclopedia",
+          "url": "http://www.encyclopediaofalabama.org/article/h-3041",
+          "says": "Details French Fort Toulouse (1717–1763) near the Coosa–Tallapoosa confluence connecting Muscogee country with Mobile and Louisiana."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c34",
+      "claim": "Forts Saint-Frédéric and Carillon (Ticonderoga) guarded the Lake Champlain waterway between Montréal and Albany.",
+      "used_in": "spec.json regions.champlain (line 37)",
+      "sources": [
+        {
+          "title": "Crown Point State Historic Site",
+          "publisher": "New York State Office of Parks, Recreation and Historic Preservation",
+          "kind": "museum",
+          "url": "https://parks.ny.gov/historic-sites/crownpoint/details.aspx",
+          "says": "Documents French Fort Saint-Frédéric (built 1734) at Crown Point guarding the Lake Champlain corridor north of Ticonderoga."
+        },
+        {
+          "title": "Crown Point",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/crown-point",
+          "says": "Confirms Fort Saint-Frédéric's strategic role alongside Fort Carillon on the Lake Champlain route between Montréal and Albany until its destruction in 1759."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c35",
+      "claim": "The summer 1754 start situation followed skirmishes fought 'at the Forks of the Ohio' ('nach den Gefechten an der Ohio-Gabelung').",
+      "used_in": "spec.json war.start_situation (line 5)",
+      "sources": [
+        {
+          "title": "Jumonville Glen",
+          "publisher": "U.S. National Park Service (Fort Necessity National Battlefield)",
+          "kind": "museum",
+          "url": "https://www.nps.gov/fone/learn/historyculture/jumonville-glen.htm",
+          "says": "Locates the 28 May 1754 Jumonville Glen skirmish in the Chestnut Ridge uplands of Fayette County, Pennsylvania (~50 miles southeast of the Forks of the Ohio)."
+        },
+        {
+          "title": "Fort Necessity",
+          "publisher": "George Washington's Mount Vernon Digital Encyclopedia",
+          "kind": "museum",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/fort-necessity/",
+          "says": "Shows that Virginia forces withdrew from the Forks of the Ohio without fighting in April 1754, while the May and July 1754 battles occurred at Jumonville Glen and Great Meadows (Fort Necessity)."
+        }
+      ],
+      "status": "corrected",
+      "note": "The May–July 1754 engagements occurred ~80 km southeast of the Forks of the Ohio in the upper Ohio/Allegheny country ('im oberen Ohioland'); see check-b.md §1.A.7 & E8."
+    },
+    {
+      "id": "c36",
+      "claim": "Charleston (Sullivan's Island) and the Chesapeake/Virginia ports were the two primary entry regions for enslaved Africans forcibly transported across the Atlantic into British mainland North America during the eighteenth century.",
+      "used_in": "direction.json scene 1 (sentence 2 transatlantic slave-trade routes to Charleston and Virginia); pictures.md scene 1 (0.2)",
+      "sources": [
+        {
+          "title": "African Passages, Lowcountry Adaptations — Fort Sumter and Fort Moultrie National Historical Park",
+          "publisher": "U.S. National Park Service",
+          "kind": "museum",
+          "url": "https://www.nps.gov/fosu/learn/historyculture/african-passages.htm",
+          "says": "Documents Charleston / Sullivan's Island as the largest port of entry for enslaved Africans brought to British mainland North America."
+        },
+        {
+          "title": "The Transatlantic Slave Trade and the Middle Passage",
+          "publisher": "Encyclopedia Virginia (Virginia Humanities)",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediavirginia.org/entries/the-transatlantic-slave-trade-and-the-middle-passage/",
+          "says": "Documents the forced transport of enslaved West and Central Africans into the Chesapeake Bay and Virginia plantation ports in the 17th and 18th centuries."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c37",
+      "claim": "General Edward Braddock marched against Fort Duquesne from Fort Cumberland at Will's Creek in June–July 1755, whereas General John Forbes cut a new road across Pennsylvania via Fort Ligonier to occupy the ruins of Fort Duquesne (renamed Fort Pitt) in November 1758.",
+      "used_in": "direction.json scene 3 (sentence 0), scene 5 (sentence 4) & scene 9 (sentence 3); film.json names (cumberland, ligonier, pitt); pictures.md scene 3 (2.1)",
+      "sources": [
+        {
+          "title": "Edward Braddock",
+          "publisher": "George Washington's Mount Vernon Digital Encyclopedia",
+          "kind": "museum",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/edward-braddock/",
+          "says": "Details Braddock's 1755 expedition staging at Fort Cumberland (Will's Creek) and marching over the Alleghenies to the 9 July 1755 defeat at the Monongahela."
+        },
+        {
+          "title": "History of Fort Ligonier",
+          "publisher": "Fort Ligonier Museum",
+          "kind": "museum",
+          "url": "https://www.fortligonier.org/history/",
+          "says": "Documents General John Forbes's 1758 road across Pennsylvania, construction of Fort Ligonier as final staging post, and November 1758 advance to Fort Duquesne / Fort Pitt."
+        },
+        {
+          "title": "Forbes Expedition",
+          "publisher": "George Washington's Mount Vernon Digital Encyclopedia",
+          "kind": "museum",
+          "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/forbes-expedition",
+          "says": "Corroborates Forbes's 1758 Pennsylvania route via Fort Ligonier, French destruction of Fort Duquesne on 24 November 1758, and renaming of the site as Fort Pitt."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c38",
+      "claim": "In July–August 1759 Jeffery Amherst captured Fort Carillon (Ticonderoga) and Fort Saint-Frédéric (Crown Point) on Lake Champlain while the fall of Fort Niagara compelled French forces to burn and abandon Venango, Fort Le Boeuf, and Fort Presque Isle.",
+      "used_in": "direction.json scene 6 (sentence 1 areas [3, 19, 20])",
+      "sources": [
+        {
+          "title": "Amherst, Jeffery, 1st Baron Amherst",
+          "publisher": "Dictionary of Canadian Biography, Vol. 4 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/amherst_jeffery_4E.html",
+          "says": "Confirms Amherst's late July–early August 1759 capture of Fort Carillon (Ticonderoga) and Fort Saint-Frédéric (Crown Point) on Lake Champlain."
+        },
+        {
+          "title": "Pouchot, Pierre",
+          "publisher": "Dictionary of Canadian Biography, Vol. 4 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/pouchot_pierre_4E.html",
+          "says": "Documents how the July 1759 surrender of Fort Niagara severed and forced the withdrawal of the French Allegheny–Lake Erie garrisons (Venango, Le Boeuf, Presque Isle)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c39",
+      "claim": "French Fort Michilimackinac at the Straits of Mackinac passed to British garrison control following New France's 1760 capitulation (occupied in September 1761) and was captured by Ojibwe warriors on 2 June 1763 during Pontiac's War.",
+      "used_in": "direction.json scene 1 (sentence 3), scene 7 (sentence 3) & scene 9 (sentence 3); film.json names.michilimackinac",
+      "sources": [
+        {
+          "title": "Colonial Michilimackinac",
+          "publisher": "Mackinac State Historic Parks",
+          "kind": "museum",
+          "url": "https://www.mackinacparks.com/parks-and-attractions/colonial-michilimackinac/",
+          "says": "Documents Fort Michilimackinac as an 18th-century French fur-trade post and military fort (c. 1715), handed over to British troops in 1761 and captured by Ojibwe warriors on 2 June 1763."
+        },
+        {
+          "title": "Obwandiyag (Pontiac)",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/pontiac",
+          "says": "Corroborates the capture of Fort Michilimackinac and other Great Lakes and Ohio posts during the spring–summer 1763 Indigenous offensive while Detroit and Fort Pitt held out."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c40",
+      "claim": "Chota on the Little Tennessee River served as the principal Overhill Cherokee council town near Fort Loudoun, while French Fort de Chartres in the Illinois Country remained under French command past 1760 until ceded to Great Britain in the February 1763 Treaty of Paris.",
+      "used_in": "direction.json scene 1 (sentences 1 & 3), scene 8 (sentence 0) & scene 9 (sentence 0); film.json names (chota, chartres)",
+      "sources": [
+        {
+          "title": "Chota",
+          "publisher": "Tennessee Encyclopedia (Tennessee Historical Society)",
+          "kind": "encyclopedia",
+          "url": "http://tennesseeencyclopedia.net/entries/chota/",
+          "says": "Identifies Chota on the Little Tennessee River as the foremost Overhill Cherokee political and diplomatic capital during the mid-18th century, adjacent to Fort Loudoun."
+        },
+        {
+          "title": "Fort de Chartres",
+          "publisher": "Encyclopædia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Fort-de-Chartres",
+          "says": "Confirms Fort de Chartres on the Mississippi as the seat of French civil and military government in the Illinois Country, ceded to Great Britain in the 1763 Treaty of Paris and formally transferred in 1765."
+        },
+        {
+          "title": "The Definitive Treaty of Peace and Friendship … concluded at Paris the 10th day of February, 1763",
+          "publisher": "The Avalon Project, Yale Law School",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/18th_century/paris763.asp",
+          "says": "Article 7 cedes all French possessions on the left (east) side of the Mississippi River, except the town and island of New Orleans, to Great Britain."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c41",
+      "claim": "While held hostage by the French after the July 1754 surrender of Fort Necessity, Virginia Captain Robert Stobo secretly drew and smuggled out a plan of Fort Duquesne, which Thomas Jefferys engraved and published in London in 1755.",
+      "used_in": "pictures.md scene 2 (1.4)",
+      "sources": [
+        {
+          "title": "Stobo, Robert",
+          "publisher": "Dictionary of Canadian Biography, Vol. 3 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/stobo_robert_3E.html",
+          "says": "Documents Stobo's handover as a hostage at Fort Necessity on 3 July 1754, his covert scale drawing of Fort Duquesne smuggled out via an Indigenous courier, and his subsequent espionage trial in Québec."
+        },
+        {
+          "title": "Plan of Fort Le Quesne, built by the French, at the Fork of the Ohio and Monongahela in 1754",
+          "publisher": "Bibliothèque nationale de France (Gallica)",
+          "kind": "archive",
+          "url": "https://gallica.bnf.fr/ark:/12148/btv1b53177668d",
+          "says": "Preserves Thomas Jefferys's 1755 London engraving of the covert 1754 plan of Fort Duquesne at the Forks of the Ohio and Monongahela."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c42",
+      "claim": "On 12–13 September 1759 British boats descended from upstream above Québec to land at L'Anse-au-Foulon, and Benjamin West's 1770 painting The Death of General Wolfe idealized Wolfe's death with figures—including assembled officers and an Indigenous warrior—who were not historically present.",
+      "used_in": "direction.json scene 6 (sentence 2); pictures.md scene 6 (5.4)",
+      "sources": [
+        {
+          "title": "Wolfe, James",
+          "publisher": "Dictionary of Canadian Biography, Vol. 3 (University of Toronto / Université Laval)",
+          "kind": "scholarly",
+          "url": "https://www.biographi.ca/en/bio/wolfe_james_3E.html",
+          "says": "Details Admiral Holmes's squadron upriver near Cap-Rouge, the night drift downstream to land at L'Anse-au-Foulon on 13 September 1759, Wolfe's death attended by only a few men, and his subsequent heroic mythologization."
+        },
+        {
+          "title": "James Wolfe",
+          "publisher": "The Canadian Encyclopedia (Historica Canada)",
+          "kind": "encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/james-wolfe",
+          "says": "Documents Wolfe's 13 September 1759 landing and fatal wounding on the Plains of Abraham and explains how Benjamin West's 1770 painting romanticized and invented onlookers around his death."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    },
+    {
+      "id": "c43",
+      "claim": "In March 1762 Virginia officer Henry Timberlake mapped the Overhill Cherokee towns along the Little Tennessee River (including Chota and destroyed Fort Loudoun) and escorted Cherokee leader Ostenaco to London, where Sir Joshua Reynolds painted Ostenaco's portrait in 1762.",
+      "used_in": "pictures.md scene 8 (7.0 & 7.1)",
+      "sources": [
+        {
+          "title": "Ostenaco (ca. 1715–1780)",
+          "publisher": "Encyclopedia Virginia (Virginia Humanities)",
+          "kind": "encyclopedia",
+          "url": "https://encyclopediavirginia.org/entries/ostenaco/",
+          "says": "Documents Cherokee leader Ostenaco's early alliance with Britain, role in the Anglo-Cherokee War, 1762 peace mission to London with Henry Timberlake, and 1762 portrait by Sir Joshua Reynolds."
+        },
+        {
+          "title": "Henry Timberlake",
+          "publisher": "Tennessee Encyclopedia (Tennessee Historical Society)",
+          "kind": "encyclopedia",
+          "url": "http://tennesseeencyclopedia.net/entries/henry-timberlake/",
+          "says": "Details Timberlake's 1761–1762 peace mission to the Overhill Cherokee towns, his March 1762 map 'A Draught of the Cherokee Country' published in his 1765 Memoirs, and his voyage to London with Ostenaco."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed."
+    }
+  ]
+}

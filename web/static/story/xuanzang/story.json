@@ -1,0 +1,36 @@
+{
+ "id": "xuanzang",
+ "title": "Xuanzangs Pilgerfahrt",
+ "war": "Pilgerreise nach Indien und zurück",
+ "dates": "629 – 645",
+ "briefing": {
+  "headline": "Xuanzangs Pilgerfahrt",
+  "date": "629 bis 645",
+  "place": "Von Chang'an über die Seidenstraße und den Hindukusch durch Indien und über den Pamir zurück",
+  "facts": [
+   "Herbst 629: Der Mönch Xuanzang bricht trotz kaiserlichen Ausreiseverbots ohne Pass aus Chang'an auf.",
+   "Sechzehn Jahre lang zieht er durch Oasen, Gebirge und über hundert Staaten bis nach Südindien.",
+   "645 kehrt er mit 657 Sanskrit-Schriften auf zwanzig Packpferden in die Tang-Hauptstadt zurück."
+  ],
+  "situation": [
+   "Kein Krieg, sondern eine Reise: Alle 41 Stationen auf Xuanzangs Weg von Chang'an über die Seidenstraße nach Nalanda, Kanchipuram und zurück werden zu Beginn unter den Spielern verlost. Wer eine der acht großen Reiseetappen vollständig hält, erhält jede Runde Verstärkung."
+  ],
+  "sides": []
+ },
+ "closing": [
+  "Im Februar 645 zog Xuanzang mit 657 Sanskrit-Werken in 520 Kisten auf zwanzig Packpferden wieder in Chang'an ein. Kaiser Taizong erließ ihm die Strafe für den Grenzübertritt, nutzte sein Wissen über Zentralasien und ließ ihn 646 mit Bianji den großen Bericht über die Westlande verfassen. Ein weltliches Staatsamt lehnte Xuanzang ab und leitete bis zu seinem Tod 664 eine Übersetzungswerkstatt für 75 Werke."
+ ],
+ "facts": [
+  "Ob Xuanzang 629 oder schon 627 aufbrach, war lange umstritten. Die westtürkische Chronologie spricht klar für den Herbst 629.",
+  "In der Oase Gaochang verweigerte Xuanzang laut seinem Biografen Huili drei Tage lang Essen und Wasser, bis König Qu Wentai ihn ziehen ließ.",
+  "In Bamiyan beschrieb Xuanzang 630 als erster bekannter Augenzeuge die beiden riesigen Buddha-Statuen in der Felswand.",
+  "An der Klosteruniversität Nalanda verbrachte Xuanzang nach der Reisechronologie in zwei Aufenthalten gut zwei Jahre; ein früher Nachruf rundet auf fünf.",
+  "In Kanchipuram wollte Xuanzang nach Sri Lanka übersetzen. Dreihundert geflohene Mönche warnten ihn vor Hunger und Bürgerkrieg.",
+  "In Maharashtra herrschte König Pulakeshin II. Er war der einzige Fürst Indiens, der Kaiser Harshas Heere abgewehrt hatte.",
+  "Über Harshas Lehrversammlung in Kanyakubja berichtet nur die buddhistische Seite. Eine brahmanische Darstellung ist nicht erhalten.",
+  "Bereits ab 641, noch vor seinem Treffen mit Xuanzang 643, tauschten Kaiser Harsha und der Tang-Hof offizielle Gesandtschaften aus.",
+  "Bei der Überquerung des Indus riss ein Sturm laut Huili fünfzig Handschriftenbündel und seltene indische Blumensamen ins Wasser.",
+  "Für die mitgebrachten Schriften ließ Xuanzang 652 in Chang'an die Große Wildganspagode errichten. Nach Umbauten steht sie bis heute.",
+  "Aus der historischen Pilgerfahrt machte der Ming-Roman «Die Reise nach dem Westen» im 16. Jahrhundert ein Märchen mit dem Affenkönig."
+ ]
+}

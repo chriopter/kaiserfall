@@ -1,0 +1,24 @@
+{
+ "id": "drachenwinter",
+ "title": "Drachenwinter",
+ "war": "Fiktives Szenario: ein leerer Thron und der erste Schnee",
+ "dates": "",
+ "briefing": {
+  "headline": "Drachenwinter",
+  "date": "Fiktives Szenario",
+  "place": "Ein Reich zwischen Eis und Wüste",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Die Länder des Reiches sind verlost, der Thron ist leer. Durch das Gebirge führen nur wenige Pässe. Wer ein Land ganz hält, bekommt jede Runde Verstärkung."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Durch die Steinkrone führen nur zwei Pässe nach Norden, der Zwillingspass und der Graue Pass.",
+  "Die Dracheninsel hat nur drei Gebiete, aber Schiffswege zu drei verschiedenen Ländern.",
+  "Die Eismark hat neun Gebiete, die meisten von allen. Ihre lange Grenze muss man sich leisten können."
+ ]
+}

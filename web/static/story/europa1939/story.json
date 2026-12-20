@@ -1,0 +1,98 @@
+{
+ "id": "europa1939",
+ "title": "Der Zweite Weltkrieg in Europa",
+ "war": "Zweiter Weltkrieg in Europa",
+ "dates": "1939 – 1945",
+ "briefing": {
+  "headline": "Der Zweite Weltkrieg in Europa",
+  "date": "1939 bis 1945 (Karte: 1. September 1939)",
+  "place": "Europa vom Nordatlantik bis an Wolga und Kaukasus, Nordafrika und die Levante",
+  "facts": [
+   "1. September 1939: Das Deutsche Reich überfällt Polen; am 17. September rückt auch die Sowjetunion ein.",
+   "Ab 1941 führt das NS-Regime im Osten einen Vernichtungskrieg und ermordet rund sechs Millionen Juden.",
+   "Großbritannien, die Sowjetunion, die USA und ihre Verbündeten erzwingen im Mai 1945 die Kapitulation."
+  ],
+  "situation": [
+   "1. September 1939: Deutsche Truppen greifen Polen von Westen, Norden und Süden an. Großbritannien und Frankreich haben Polen Beistand zugesagt, Italien wartet noch ab, und die Sowjetunion hat mit Hitler geheime Interessensphären vereinbart. Siebzehn Staaten in Europa sind noch unabhängig oder neutral."
+  ],
+  "sides": [
+   {
+    "id": "gb",
+    "name": "Vereinigtes Königreich",
+    "leader": "Premierminister Neville Chamberlain, ab Mai 1940 Winston Churchill",
+    "line": "beherrscht die See, hält Ägypten und Suez",
+    "human": true,
+    "minor": false,
+    "color": "#c98b27",
+    "short": "Großbritannien"
+   },
+   {
+    "id": "de",
+    "name": "Deutsches Reich (NS-Diktatur)",
+    "leader": "Adolf Hitler, Reichskanzler und Diktator",
+    "line": "hochgerüstete Diktatur im Zentrum Europas",
+    "human": false,
+    "minor": false,
+    "color": "#3b495c",
+    "short": "Deutschland"
+   },
+   {
+    "id": "fr",
+    "name": "Dritte Französische Republik",
+    "leader": "Ministerpräsident Édouard Daladier; ab Juni 1940 Freies Frankreich unter Charles de Gaulle",
+    "line": "starkes Festlandsheer und Nordafrika",
+    "human": false,
+    "minor": false,
+    "color": "#2f63b8",
+    "short": "Frankreich"
+   },
+   {
+    "id": "pl",
+    "name": "Zweite Polnische Republik",
+    "leader": "Präsident Ignacy Mościcki, Marschall Edward Rydz-Śmigły; Exilregierung unter Władysław Sikorski",
+    "line": "von drei Seiten bedroht, mit Westmächten im Bund",
+    "human": false,
+    "minor": true,
+    "color": "#8f4aa8",
+    "short": "Polen"
+   },
+   {
+    "id": "it",
+    "name": "Königreich Italien",
+    "leader": "König Viktor Emanuel III.; Ministerpräsident Benito Mussolini",
+    "line": "mit Berlin verbündet, greift im Juni 1940 ein",
+    "human": false,
+    "minor": false,
+    "color": "#358f49",
+    "short": "Italien"
+   },
+   {
+    "id": "su",
+    "name": "Sowjetunion",
+    "leader": "Josef Stalin, Generalsekretär der Kommunistischen Partei (WKP(B))",
+    "line": "1939 Pakt mit Berlin, ab 1941 Hauptlast im Osten",
+    "human": false,
+    "minor": false,
+    "color": "#b83a2e",
+    "short": "Sowjetunion"
+   }
+  ]
+ },
+ "closing": [
+  "Am 7. und 8. Mai 1945 kapitulierte die Wehrmacht bedingungslos. Große Teile Europas lagen in Trümmern: Bis zu 27 Millionen Menschen aus der Sowjetunion und fast sechs Millionen aus Polen waren tot; rund sechs Millionen europäische Jüdinnen und Juden sowie Hunderttausende Sinti und Roma waren vom NS-Regime und seinen Helfern ermordet worden. Zwölf bis 14 Millionen Deutsche flohen oder wurden aus dem Osten vertrieben. Die Siegermächte teilten Deutschland und Österreich in vier Besatzungszonen, stellten führende Täter in Nürnberg vor Gericht und gründeten die Vereinten Nationen, während Europa bald in den Kalten Krieg zerfiel."
+ ],
+ "facts": [
+  "Schon in den 1930er Jahren knackten polnische Mathematiker um Marian Rejewski frühe Versionen der deutschen Chiffriermaschine Enigma und übergaben ihr Wissen im Juli 1939 an Briten und Franzosen, eine Grundlage für Bletchley Park.",
+  "Die Sowjetunion gehörte 1939 keineswegs zu den Alliierten: Nach dem geheimen Zusatzprotokoll mit Hitler besetzte sie Ostpolen und das Baltikum und trat erst nach dem deutschen Überfall vom Juni 1941 in das Bündnis gegen Deutschland ein.",
+  "Am 29. und 30. September 1941 erschossen deutsche Einheiten in der Schlucht von Babyn Jar bei Kiew 33 771 jüdische Männer, Frauen und Kinder; insgesamt starben rund zwei Millionen Juden im Osten durch Massenerschießungen.",
+  "Die Wannsee-Konferenz vom 20. Januar 1942 beschloss den Völkermord an den europäischen Juden nicht erst, sondern stimmte unter Ministerien und SS die Durchführung eines bereits laufenden Massenmords ab.",
+  "Der Nachkriegsmythos einer unbeteiligten «sauberen Wehrmacht» ist durch die historische Forschung widerlegt: Die Wehrmachtführung plante den Vernichtungskrieg im Osten mit, und reguläre Verbände waren vielfach an Verbrechen beteiligt.",
+  "Von rund 5,7 Millionen gefangenen Soldaten der Roten Armee ließ Deutschland mehr als drei Millionen durch Hunger, Kälte, Seuchen und Erschießungen umkommen.",
+  "Im Oktober 1943 brachten Widerstandsgruppen und Fischer in Dänemark über 7 000 Jüdinnen und Juden in wenigen Nächten über den Öresund ins neutrale Schweden und retteten fast die gesamte Gemeinde.",
+  "Das neutrale Portugal überließ Großbritannien im Oktober 1943 Stützpunkte auf den Azoren, die später auch die USA nutzten, was die Abwehr deutscher U-Boote im Mittelatlantik erleichterte.",
+  "Nach dem Waffenstillstand Italiens im September 1943 entwaffnete die Wehrmacht ihre bisherigen Verbündeten und verschleppte über 600 000 italienische Soldaten als Militärinternierte zur Zwangsarbeit.",
+  "Polen verlor im Zweiten Weltkrieg mit fast sechs Millionen Toten rund ein Fünftel seiner Vorkriegsbevölkerung, darunter etwa drei Millionen polnische Jüdinnen und Juden.",
+  "Als die Rote Armee am 27. Januar 1945 das Lager Auschwitz befreite, fand sie dort rund 7 000 überlebende Häftlinge; Zehntausende andere hatte die SS zuvor auf Todesmärsche nach Westen getrieben.",
+  "In vielen besetzten Ländern kämpften große Widerstands- und Partisanenbewegungen gegen die Achsenmächte, besonders in Jugoslawien sowie in den Wäldern von Belarus, der Ukraine und Polens."
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "title": "Die Kaperinseln",
+ "subtitle": "Fiktives Szenario: ein Meer, zwei Flotten und kein freier Liegeplatz",
+ "scenes": [
+  {
+   "title": "Drei große, elf kleine",
+   "place": "Die Kaperinseln",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Die Kaperinseln fehlen auf jeder Seekarte.",
+    "Drei große Inseln und elf kleine liegen hier in warmem Wasser.",
+    "Ein Gesetz gibt es auch. Es reicht so weit wie die Kanonen von Fort Wacht."
+   ]
+  },
+  {
+   "title": "Der Angriff auf Rumhafen",
+   "place": "Feuerinsel",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Auf der Feuerinsel raucht der Berg, und an seinem Fuß rauchen die Kaperer.",
+    "Ihr Rumhafen hat den besten Ankerplatz weit und breit. Das weiß auch die Krone.",
+    "Im Morgengrauen laufen ihre Fregatten ein. Der Rum ist da schon in Sicherheit."
+   ]
+  },
+  {
+   "title": "Die Flaute",
+   "place": "Die Flaute",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Dazwischen liegt die Flaute: drei Inseln, kein Wind und kaum Wasser.",
+    "Reich wird hier keiner. Aber jedes Schiff muss vorbei.",
+    "Also setzen sich die Strandleute auf die Durstinsel und warten."
+   ]
+  },
+  {
+   "title": "Die Küste der Wracks",
+   "place": "Küste der Wracks",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "An die Küste der Wracks führen nur zwei Wege, und beide sind schlecht.",
+    "Vor ihren Klippen liegen mehr Schiffe unter Wasser als darauf.",
+    "Die Krone versucht es trotzdem. Am Abend liegen dort zwei mehr."
+   ]
+  },
+  {
+   "title": "Die Nacht ohne Laterne",
+   "place": "Laterneninsel",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "In dieser Nacht brennt auf der Laterneninsel kein Licht.",
+    "Die Kaperer segeln im Dunkeln daran vorbei, genau auf Fort Wacht zu.",
+    "Als der erste Schuss fällt, stehen sie schon am Strand."
+   ]
+  },
+  {
+   "title": "Wem gehört das Meer?",
+   "place": "Die Kaperinseln",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Die Krone sitzt jetzt in Rumhafen, die Kaperer sitzen im Fort.",
+    "Beide haben, was sie wollten, nur an der falschen Stelle.",
+    "Das Meer dazwischen gehört noch niemandem.",
+    "Das änderst du."
+   ]
+  }
+ ],
+ "names": {
+  "krone": "DIE KRONE",
+  "kaper": "DIE KAPERER",
+  "strand": "DIE STRANDLEUTE",
+  "fort": "Fort Wacht",
+  "rum": "Rumhafen",
+  "durst": "Durstinsel",
+  "friedhof": "Schiffsfriedhof",
+  "laterne": "Laterneninsel",
+  "silber": "Silberhafen"
+ },
+ "pictures": {
+  "piraten-insel": "Die Feuerinsel",
+  "piraten-landung": "Die Landung in Rumhafen",
+  "piraten-fregatten": "Vor der Küste der Wracks"
+ }
+}

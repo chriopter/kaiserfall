@@ -1,0 +1,24 @@
+{
+ "id": "piraten",
+ "title": "Die Kaperinseln",
+ "war": "Fiktives Szenario: ein Meer, zwei Flotten und kein freier Liegeplatz",
+ "dates": "",
+ "briefing": {
+  "headline": "Die Kaperinseln",
+  "date": "Fiktives Szenario",
+  "place": "Ein warmes Meer mit vierzehn Inseln",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Häfen, Buchten und Inseln sind verlost. Von Insel zu Insel führen nur die Seewege. Wer eine Gruppe ganz hält, bekommt jede Runde Verstärkung."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Auf den Kaperinseln beginnt fast jeder Angriff mit einer Überfahrt. Die gestrichelten Linien sind die einzigen Wege.",
+  "Die Küste der Wracks hat sechs Gebiete und nur zwei Zugänge.",
+  "Die Durstinsel liegt an vier Seewegen. Wer sie hält, steht allen im Weg."
+ ]
+}

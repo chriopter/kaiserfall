@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script src="/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title data-t>Kaiserfall</title>
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./assets/favicon-180.png">
+<meta property="og:image" content="https://kaiserfall.com/assets/social.jpg">
+<link rel="stylesheet" id="game-style" href="./hud.css?v=72">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+<link rel="stylesheet" href="/themes.css?v=3">
+<!-- what the view needs deep down, asked for now and not one after the other -->
+<script type="module" src="./gfx/ahead.js"></script>
+<link rel="modulepreload" href="./vendor/three.module.min.js">
+</head>
+<body>
+<canvas id="board"></canvas>
+
+<header id="bar" class="stone">
+  <div class="bar-left">
+  <h1 id="identity"><span><b id="commander" data-t>Kaiserfall</b><small id="faction"></small></span></h1>
+  <span id="turn-phase" role="status"></span><time id="tick" data-t-attr="title" title="Zeit für diesen Zug" hidden></time>
+  </div>
+  <div class="bar-mid">
+  <div data-t-attr="aria-label" id="res" role="group" aria-label="Dein Reich"></div>
+  </div>
+  <div class="bar-right"><button id="menu-open" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="game-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.500h16M4 12h16M4 17.500h16"/></svg><span data-t>Menü</span></button></div>
+  <button data-t-attr="aria-label,title" id="bonuses" type="button" aria-label="Boni der Kontinente und Reiche" title="Boni der Kontinente und Reiche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.500 12S6 5.500 12 5.500 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg></button>
+  <button data-t-attr="aria-label,title" id="hint-now" aria-label="Tipp" title="Tipp: was würdest du mir raten?" hidden><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M10 1a6 6 0 0 0-3.600 10.800c.7.6 1.100 1.300 1.100 2.200h5c0-.9.4-1.600 1.100-2.200A6 6 0 0 0 10 1zM7.500 15.200h5v1.500h-5zm1 2.600h3V19h-3z"/></svg></button>
+  <button data-t-attr="aria-label,title" id="rest" aria-label="Pause für alle" title="Pause für alle" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 5.500v13M15.500 5.500v13"/></svg></button>
+  <button data-t-attr="aria-label,title" id="regeln" aria-label="Regeln" aria-haspopup="dialog" aria-controls="rules" title="Regeln"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.300 8.300a4.700 4.700 0 1 1 6.700 4.300c-1.300.7-2 1.500-2 3M12 20v.01"/></svg></button>
+  <button data-t-attr="aria-label,title" id="rail-toggle" aria-label="Einstellungen" aria-haspopup="dialog" aria-controls="preferences" title="Einstellungen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.500h8.500M18.500 7.500H20M4 16.500h1.500M11.500 16.500H20M15.500 4.700a2.800 2.800 0 1 0 0 5.600 2.800 2.800 0 0 0 0-5.600M8.500 13.700a2.800 2.800 0 1 0 0 5.600 2.800 2.800 0 0 0 0-5.600"/></svg></button>
+  <button data-t-attr="aria-label,title" id="fullscreen" aria-label="Vollbild" title="Vollbild" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="grow" d="M4.500 9V4.500H9M15 4.500h4.500V9M19.500 15v4.500H15M9 19.500H4.500V15"/><path class="back" d="M9 4.500V9H4.500M19.500 9H15V4.500M15 19.500V15h4.500M4.500 15H9v4.500"/></svg></button>
+  <dialog data-t-attr="aria-label" id="rules" class="sheet" aria-label="Spielregeln">
+    <header><h1 data-t>Anleitung</h1><button data-t-attr="aria-label" data-shut aria-label="Schließen">×</button></header>
+    <iframe data-t-attr="title" id="rules-page" title="Spielregeln"></iframe>
+  </dialog>
+  <dialog id="preferences" class="sheet" aria-labelledby="prefs-title">
+    <header><h1 id="prefs-title" data-t>Einstellungen</h1><button data-t-attr="aria-label" data-shut aria-label="Schließen">×</button></header>
+    <div id="options">
+  <!-- sound start -->
+  <button id="snd" type="button" hidden data-t>Ton</button>
+  <section data-t-attr="aria-label" id="sndpanel" aria-label="Ton" data-inline="true">
+    <h2 data-t>Ton</h2>
+    <div class="snd-row"><label for="snd-master" data-t>Gesamt</label><input type="range" id="snd-master" min="0" max="100" step="1"><input data-t-attr="aria-label" type="checkbox" class="switch" id="snd-on" aria-label="Ton an"></div>
+    <div class="snd-row"><label for="snd-music" data-t>Musik</label><input type="range" id="snd-music" min="0" max="100" step="1"><input data-t-attr="aria-label" type="checkbox" class="switch" id="snd-music-on" aria-label="Musik an"></div>
+    <div class="snd-row"><label for="snd-amb" data-t>Umgebung</label><input type="range" id="snd-amb" min="0" max="100" step="1"><input data-t-attr="aria-label" type="checkbox" class="switch" id="snd-amb-on" aria-label="Umgebung an"></div>
+  </section>
+  <script type="module" src="./sfx/sfx.js?v=28"></script>
+  <!-- sound end -->
+      <section data-t-attr="aria-label" id="settings-panel" aria-label="Spiel">
+        <h2 data-t>Spiel</h2>
+        <div class="set"><span data-t>Grafik</span><em data-t>automatisch</em></div>
+        <div class="set"><span data-t>Sprache</span><span data-language></span></div>
+        <label class="set"><span data-t>Tipps beim Zug</span><input type="checkbox" class="switch" id="set-hints"></label>
+        <label class="set" data-story hidden><span data-t>„Wusstest du?“</span><input type="checkbox" class="switch" id="set-facts"></label>
+      </section>
+    </div>
+    <footer><button id="new" class="primary" data-t>Neues Spiel</button></footer>
+  </dialog>
+  <!-- site-menu start -->
+  <!-- nothing visible in the game (owner, 2026-10-02): menu.js only provides window.bollwerkSite (nav as data,
+       setPreview) and window.bollwerkMenu.open(url); menu.css styles those overlays -->
+  <link rel="stylesheet" href="./site/menu.css?v=10">
+  <nav id="site-menu" data-page="game" hidden></nav>
+  <script defer src="./site/menu.js?v=25"></script>
+  <!-- site-menu end -->
+</header>
+
+<footer id="hud" class="stone">
+  <button data-t-attr="aria-label,title" id="talk" type="button" aria-controls="feed" aria-expanded="false" aria-label="Chat" title="Chat" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11.500h-9L6.500 20v-3.500H4z"/></svg></button>
+  <button id="overview" type="button" aria-controls="mini side" aria-expanded="false" data-t>Übersicht</button>
+  <div id="mini" class="well"><div data-t-attr="aria-label" id="mini-tabs" role="tablist" aria-label="Karte oder Film"><button type="button" role="tab" data-mini="map" aria-selected="true" data-t-attr="aria-label,title" aria-label="Karte§Spiel" title="Karte§Spiel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.500 9 4l6 2.500L21 4v13.500L15 20l-6-2.500L3 20zM9 4v13.500M15 6.500V20"/></svg></button><button type="button" role="tab" data-mini="film" aria-selected="false" data-t-attr="aria-label,title" aria-label="Geschichte§Film" title="Geschichte§Film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 5h17v14h-17zM7.500 5v14M16.500 5v14M3.500 9.700h4M3.500 14.300h4M16.500 9.700h4M16.500 14.300h4"/></svg></button></div><canvas data-t-attr="aria-label" id="minimap" aria-label="Minikarte – zur Position springen"></canvas>
+    <span class="tools"><button data-t-attr="aria-label,title" id="open-film" aria-label="Film" title="Film zu dieser Karte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM10.500 9.500v5l4-2.500z"/></svg></button></span></div>
+  <div id="side">
+    <h2><span data-t>Spieler§viele</span><span id="round"></span></h2>
+    <div id="players"></div>
+  </div>
+  <div id="center">
+    <div id="orders">
+      <div id="phase" class="well" role="status"></div>
+      <div id="cmd">
+      </div>
+      <div id="force">
+        <div id="dice" hidden></div>
+      </div>
+    </div>
+    <div id="battle-window" hidden></div>
+    <div id="feed"><div data-t-attr="aria-label" id="log" role="log" aria-label="Ereignisse und Chat"></div></div>
+  </div>
+</footer>
+<div id="bonus-map" hidden><canvas id="bonus-edge" aria-hidden="true"></canvas><div id="continents"></div><p class="grow"></p></div>
+<div id="hand"><div id="muster" hidden><div id="ranks"></div><b></b></div><aside id="cards" hidden></aside><button id="next" class="primary" hidden></button></div>
+<div id="break" role="status" hidden><div><strong></strong><ul></ul><small></small><p></p></div></div>
+<div id="clock" role="timer" hidden><span><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><circle cx="32" cy="32" r="28" pathLength="1"/></svg><b></b></span><div><strong></strong><small></small></div></div>
+<div id="away" role="status" hidden><span><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><circle cx="32" cy="32" r="28" pathLength="1"/></svg><b></b></span><div><strong></strong><small data-t>Danach spielt der Computer weiter, bis er wieder da ist</small></div></div>
+
+<div id="tip" class="stone" hidden></div>
+
+<div id="over" hidden>
+  <div class="stone">
+    <button id="look-on" class="x" data-t-attr="aria-label" aria-label="Einklappen">×</button>
+    <h2 id="overTitle"></h2>
+    <p id="overText"></p>
+    <p id="overAsk" hidden></p>
+    <div class="row"><button id="next-map" class="primary" data-t hidden>Nächste Karte</button><button id="again" data-t>Erneut spielen</button></div>
+  </div>
+</div>
+
+<!-- story start -->
+<link rel="stylesheet" href="./story/story.css?v=14">
+<script type="module" src="./story/story.js?v=49"></script>
+<!-- story end -->
+<div id="reports">
+<!-- cards-ui start -->
+<script type="module" src="./cards.js?v=27"></script>
+<!-- cards-ui end -->
+</div>
+<!-- site-recorder start -->
+<script type="module" src="./site/recorder.js?v=10"></script>
+<!-- site-recorder end -->
+<script type="module" src="./lang/language.js?v=6"></script>
+<script type="module" src="./view.js?v=102"></script>
+</body>
+</html>

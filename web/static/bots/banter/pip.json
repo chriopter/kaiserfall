@@ -1,0 +1,524 @@
+{
+ "start": [
+  [
+   "Hallo zusammen! Wo muss ich unterschreiben?",
+   "Hi everyone! Where do I sign?",
+   "みなさん、よろしくっす！どこにサインすれば？"
+  ],
+  [
+   "Pip meldet sich zum Dienst! Helm sitzt. Fast.",
+   "Pip reporting for duty! Helmet's on. Mostly.",
+   "ピップ、着任っす！ヘルメットは…だいたい合ってるっす。"
+  ],
+  [
+   "Mein erster richtiger Feldzug! Also, seit gestern.",
+   "My first real campaign! Well, since yesterday.",
+   "初めての本格的な戦いっす！昨日ぶりの。"
+  ],
+  [
+   "Ich hab die Regeln gelesen! Die erste Seite.",
+   "I read the rules! Page one, anyway.",
+   "ルール読んできたっす！1ページ目だけ。"
+  ],
+  [
+   "Welche Farbe bin ich noch mal?",
+   "Wait, which colour am I again?",
+   "えっと、ぼくの色ってどれでしたっけ？"
+  ],
+  [
+   "Ich bin so aufgeregt, ich hab schon alles verschüttet.",
+   "I'm so excited I've already spilled everything.",
+   "緊張しすぎて、もうお茶こぼしたっす。"
+  ],
+  [
+   "Geht es schon los? Jetzt? Und jetzt?",
+   "Are we starting? Now? How about now?",
+   "もう始まったっすか？まだ？もういい？"
+  ],
+  [
+   "Heute gewinne ich! Oder ich lerne was.",
+   "Today I win! Or I learn something.",
+   "今日こそ勝つっす！負けても勉強っす！"
+  ]
+ ],
+ "turn": [
+  [
+   "Ich bin dran? Ich bin dran!",
+   "My turn? It's my turn!",
+   "ぼくの番？ぼくの番だ！"
+  ],
+  [
+   "Erst denken, dann stürmen. Oder andersrum?",
+   "Think first, then charge. Or the other way round?",
+   "考えてから突撃…あれ、逆だっけ？"
+  ],
+  [
+   "Ich hatte einen Plan. Er war eben noch da.",
+   "I had a plan. It was here a second ago.",
+   "作戦あったんすよ。さっきまでは。"
+  ],
+  [
+   "Alle Mann nach vorn! Moment, wer bleibt hinten?",
+   "Everyone forward! Hang on, who's staying back?",
+   "全員前へ！…あれ、後ろは誰が守るんすか？"
+  ],
+  [
+   "Grenze sichern stand auf meiner Liste. Wo ist die Liste?",
+   "Guard the border was on my list. Where's my list?",
+   "国境を守るってメモしたのに、メモがないっす。"
+  ],
+  [
+   "Mama sagt, ich soll nicht so viel riskieren. Hihi.",
+   "Mum says I shouldn't risk so much. Hehe.",
+   "母ちゃんに無茶するなって言われてるっす。へへ。"
+  ],
+  [
+   "Ich würfle heute richtig gut. Das spüre ich.",
+   "I'm going to roll so well today. I can feel it.",
+   "今日はサイコロの調子がいい気がするっす！"
+  ],
+  [
+   "Links oder rechts? Ich nehme beides!",
+   "Left or right? I'll take both!",
+   "右か左か…両方いくっす！"
+  ],
+  [
+   "Hab ich was vergessen? Bestimmt nichts Wichtiges.",
+   "Did I forget something? Probably nothing important.",
+   "何か忘れてる気が…まあ大丈夫っすよね。"
+  ],
+  [
+   "Diesmal passe ich auf die Grenze auf. Versprochen!",
+   "This time I'll watch the border. Promise!",
+   "今度こそ国境をちゃんと見るっす。約束！"
+  ],
+  [
+   "Die Figuren sind so schön. Ach ja, mein Zug!",
+   "These pieces are so pretty. Oh right, my turn!",
+   "この駒かっこいいなあ…あ、ぼくの番か！"
+  ],
+  [
+   "Ich mach jetzt was ganz Schlaues. Glaube ich.",
+   "I'm about to do something really clever. I think.",
+   "今からすごく賢いことするっす。たぶん。"
+  ],
+  [
+   "Keine Sorge, ich hab das schon mal gesehen!",
+   "Don't worry, I've seen someone do this before!",
+   "大丈夫、人がやってるの見たことあるっす！"
+  ],
+  [
+   "Schuhe gebunden, Helm gerade, los geht es!",
+   "Laces tied, helmet straight, here we go!",
+   "靴ひもよし、ヘルメットよし、出発っす！"
+  ]
+ ],
+ "attack": [
+  [
+   "{land}, ich komme! Bitte nicht erschrecken!",
+   "{land}, here I come! Please don't be startled!",
+   "{land}、今行くっす！びっくりしないでね！"
+  ],
+  [
+   "Attackeee! War das laut genug?",
+   "Chaaarge! Was that loud enough?",
+   "とつげきー！声、足りてました？"
+  ],
+  [
+   "Entschuldigung, {name}, ich müsste da mal durch!",
+   "Excuse me, {name}, coming through!",
+   "{name}さん、すみません、ちょっと通るっす！"
+  ],
+  [
+   "{land} sieht schwach bewacht aus. Glaube ich.",
+   "{land} looks lightly guarded. I think.",
+   "{land}は守りが薄い…ように見えるっす。"
+  ],
+  [
+   "Augen zu und los! Nein, Augen auf!",
+   "Eyes shut and go! No, eyes open!",
+   "目をつぶって突撃！あ、開けなきゃ！"
+  ],
+  [
+   "Das wird super! Was soll schon passieren?",
+   "This'll be great! What could go wrong?",
+   "絶対うまくいくっす！たぶん平気！"
+  ],
+  [
+   "Los, los, los! Wartet, ich stolpere!",
+   "Go, go, go! Wait, I'm tripping!",
+   "行け行けー！わっ、つまずいた！"
+  ],
+  [
+   "{name}, nichts Persönliches! Ich übe nur.",
+   "Nothing personal, {name}! I'm just practising.",
+   "{name}さん、恨みはないっす！練習っす！"
+  ],
+  [
+   "{land}, einmal zum Mitnehmen, bitte!",
+   "{land}, one to go, please!",
+   "{land}、お持ち帰りでお願いするっす！"
+  ],
+  [
+   "Ich stürme zuerst, dann frage ich, wohin!",
+   "I'll charge first and ask where later!",
+   "まず突撃、行き先はあとで聞くっす！"
+  ],
+  [
+   "{land}! Das konnte ich sogar buchstabieren!",
+   "{land}! I even know how to spell that one!",
+   "{land}！ちゃんと名前も書けるっすよ！"
+  ],
+  [
+   "Mein Helm rutscht, aber ich greife an!",
+   "My helmet's slipping, but I'm attacking!",
+   "ヘルメットずれたけど、攻撃するっす！"
+  ],
+  [
+   "Achtung, {name}, hier kommt Pip!",
+   "Look out, {name}, here comes Pip!",
+   "{name}さん、ピップが行くっすよ！"
+  ],
+  [
+   "Ist das der Moment für Trommelwirbel?",
+   "Is this where the drum roll goes?",
+   "ここ、太鼓の音がほしいとこっすね！"
+  ]
+ ],
+ "conquer": [
+  [
+   "{land} ist meins! Wirklich meins!",
+   "{land} is mine! Actually mine!",
+   "{land}取った！ほんとに取れたっす！"
+  ],
+  [
+   "Gewonnen! Und was mache ich jetzt damit?",
+   "I won! So what do I do with it now?",
+   "勝った！で、これからどうすれば？"
+  ],
+  [
+   "{land} gehört jetzt mir! Darf ich umdekorieren?",
+   "{land} belongs to me now! May I redecorate?",
+   "{land}はぼくのもの！模様替えしていいっすか？"
+  ],
+  [
+   "Habt ihr das gesehen? Bitte sagt, ihr habt es gesehen!",
+   "Did you see that? Please say you saw that!",
+   "今の見ました？見てましたよね！？"
+  ],
+  [
+   "Danke, {name}! Ich passe gut drauf auf!",
+   "Thanks, {name}! I'll take good care of it!",
+   "{name}さん、ありがとう！大事にするっす！"
+  ],
+  [
+   "Hui, das hat ja geklappt!",
+   "Whoa, that actually worked!",
+   "うわ、ほんとにうまくいったっす！"
+  ],
+  [
+   "{land}! Das schreib ich nach Hause!",
+   "{land}! I'm writing home about this!",
+   "{land}！実家に手紙書くっす！"
+  ],
+  [
+   "Schnell weiter! Oder lieber kurz verschnaufen?",
+   "Quick, onwards! Or maybe a little breather?",
+   "次いくっす！…ちょっと休んでからでも？"
+  ],
+  [
+   "War gar nicht schwer. Meine Knie zittern nur so.",
+   "That was easy. My knees always wobble like this.",
+   "余裕っす。ひざが震えてるのは気のせいっす。"
+  ],
+  [
+   "Tut mir leid, {name}! Also, ein bisschen.",
+   "Sorry, {name}! Well, a little bit.",
+   "{name}さん、ごめんなさい！ちょっとだけ！"
+  ],
+  [
+   "Fähnchen rein und fertig! Wo sind die Fähnchen?",
+   "Plant the flag and done! Where are the flags?",
+   "旗を立てて完了！…旗どこっすか？"
+  ],
+  [
+   "{land} ist kleiner, als ich dachte. Trotzdem toll!",
+   "{land} is smaller than I thought. Still great!",
+   "{land}、思ったより小さい。でも最高っす！"
+  ],
+  [
+   "Ich glaube, ich werde langsam richtig gut!",
+   "I think I'm getting really good at this!",
+   "ぼく、だんだん強くなってないっすか？"
+  ],
+  [
+   "Juhu! Moment, wer steht jetzt an meiner Grenze?",
+   "Yay! Hang on, who's guarding my border now?",
+   "やったー！あれ、うちの国境は今だれが？"
+  ]
+ ],
+ "repelled": [
+  [
+   "Autsch. Das sah in meinem Kopf besser aus.",
+   "Ouch. That looked better in my head.",
+   "いてて。頭の中では勝ってたのに。"
+  ],
+  [
+   "{land} hat Nein gesagt.",
+   "{land} said no.",
+   "{land}に断られたっす。"
+  ],
+  [
+   "Das war nur die Generalprobe!",
+   "That was just the dress rehearsal!",
+   "今のはリハーサルっす！"
+  ],
+  [
+   "Alle zurück! Wer hat meinen Schuh gesehen?",
+   "Everyone back! Has anyone seen my shoe?",
+   "撤退ー！だれか、ぼくの靴見ませんでした？"
+  ],
+  [
+   "{land}, dann eben morgen!",
+   "Fine, {land}, tomorrow then!",
+   "わかったっす、{land}はまた明日で！"
+  ],
+  [
+   "Würfel, wir müssen reden.",
+   "Dice, we need to talk.",
+   "サイコロさん、ちょっと話があるっす。"
+  ],
+  [
+   "{land} war doch besser bewacht. Notiert!",
+   "{land} was better guarded after all. Noted!",
+   "{land}、守り堅かったっす。メモメモ。"
+  ],
+  [
+   "Ups. Hat das jemand gesehen?",
+   "Oops. Did anybody see that?",
+   "あちゃー。今の、見てないっすよね？"
+  ],
+  [
+   "Aufstehen, Helm richten, weiterlächeln.",
+   "Get up, fix helmet, keep smiling.",
+   "立って、ヘルメット直して、笑顔っす！"
+  ],
+  [
+   "{land}, das war nicht nett!",
+   "{land}, that wasn't very nice!",
+   "{land}、ひどいっすよ！"
+  ]
+ ],
+ "lost": [
+  [
+   "Die Grenze! Ich hab die Grenze vergessen!",
+   "The border! I forgot the border!",
+   "国境！国境のこと忘れてたっす！"
+  ],
+  [
+   "{land} ist weg? Ich hab doch nur kurz geblinzelt!",
+   "{land} is gone? I only blinked!",
+   "{land}がない！？まばたきしただけなのに！"
+  ],
+  [
+   "He, {name}, da hab ich gerade gewohnt!",
+   "Hey, {name}, I was living there!",
+   "ちょっと{name}さん、そこ住んでたんすよ！"
+  ],
+  [
+   "Hätte ich da jemanden hinstellen sollen?",
+   "Should I have put someone there?",
+   "あそこ、誰か置いとくべきだったっすか？"
+  ],
+  [
+   "Gut gemacht, {name}. Ich bin nur ein wenig traurig.",
+   "Well done, {name}. I'm only a little sad.",
+   "{name}さん、お見事。ちょっとだけ悲しいっす。"
+  ],
+  [
+   "{land}! Nein! Das war mein Lieblingsplatz!",
+   "{land}! No! That was my favourite spot!",
+   "{land}が！お気に入りの場所だったのに！"
+  ],
+  [
+   "Oh. Deshalb sagen alle, man soll aufpassen.",
+   "Oh. So that's why they tell you to pay attention.",
+   "あ、だからみんな油断するなって言うんすね。"
+  ],
+  [
+   "Ich hol mir das zurück! Gleich nach dem Essen!",
+   "I'll get it back! Right after lunch!",
+   "取り返すっす！ごはん食べたら！"
+  ],
+  [
+   "{name} war schneller. Und wacher.",
+   "{name} was faster. And more awake.",
+   "{name}さんのほうが速かったっす。あと起きてた。"
+  ],
+  [
+   "Kann ich den Zug noch mal machen? Nein?",
+   "Can I have a do-over? No?",
+   "もう一回やり直していいっすか？だめ？"
+  ],
+  [
+   "{land}! Da liegt noch mein Pausenbrot!",
+   "{land}! My sandwich is still there!",
+   "{land}にお弁当置いてきちゃったっす！"
+  ],
+  [
+   "Nicht weinen, Pip. Rekruten weinen nur heimlich.",
+   "Don't cry, Pip. Recruits only cry in secret.",
+   "泣くなピップ。新兵はこっそり泣くんすよ。"
+  ],
+  [
+   "Das stand so nicht auf Seite eins!",
+   "That wasn't on page one!",
+   "そんなの1ページ目に書いてなかったっす！"
+  ],
+  [
+   "Mist! Das üben wir noch mal.",
+   "Drat! We'll have to practise that again.",
+   "くっそー！もっと練習するっす。"
+  ]
+ ],
+ "continent": [
+  [
+   "Ein ganzer Kontinent! Ich! Mit diesem Helm!",
+   "A whole continent! Me! In this helmet!",
+   "大陸まるごと！ぼくが！このヘルメットで！"
+  ],
+  [
+   "{land}, komplett! Kann das jemand malen?",
+   "{land}, the full set! Can someone paint this?",
+   "{land}制覇！だれか絵に描いてほしいっす！"
+  ],
+  [
+   "{land} ist ganz meins! Wie viele Grenzen hat das?",
+   "{land} is all mine! How many borders is that?",
+   "{land}は全部ぼくの！…国境いくつあるんすか？"
+  ],
+  [
+   "Einen Kontinent halten. Halten! Das ist das Schwere.",
+   "Hold a continent. Hold it! That's the hard part.",
+   "大陸を守る…守る！そこが難しいんすよね。"
+  ],
+  [
+   "{land}, hallo! Ich bin euer neuer Rekrut!",
+   "Hello, {land}! I'm your new recruit!",
+   "{land}のみなさん、新兵のピップっす！"
+  ],
+  [
+   "Darf ich mich jetzt Gefreiter nennen?",
+   "Do I get promoted for this?",
+   "これって昇進っすか？昇進っすよね？"
+  ]
+ ],
+ "cards": [
+  [
+   "Drei Karten! Ich hab extra nicht geknickt!",
+   "Three cards! I didn't even bend them!",
+   "カード3枚！折らずに持ってたっす！"
+  ],
+  [
+   "Tausche Karten gegen Freunde!",
+   "Trading cards for friends!",
+   "カードを仲間と交換っす！"
+  ],
+  [
+   "So viele neue Truppen! Wie heißt ihr alle?",
+   "So many new troops! What are your names?",
+   "こんなに援軍が！みんな、名前教えて！"
+  ],
+  [
+   "Ich wollte die Karten eigentlich sammeln.",
+   "I was actually collecting these.",
+   "ほんとはコレクションしたかったんすけど。"
+  ],
+  [
+   "Passen die zusammen? Die passen zusammen!",
+   "Do these match? They match!",
+   "これ、そろってる？そろってるっす！"
+  ],
+  [
+   "Verstärkung! Stellt euch bitte da hin, wo Platz ist!",
+   "Reinforcements! Please stand wherever there's room!",
+   "援軍だ！空いてるとこに並んでほしいっす！"
+  ]
+ ],
+ "out": [
+  [
+   "Das war toll! Darf ich noch zuschauen?",
+   "That was great! Can I stay and watch?",
+   "楽しかったっす！見学しててもいいっすか？"
+  ],
+  [
+   "Pip meldet sich ab. Helm bleibt auf.",
+   "Pip signing off. Helmet stays on.",
+   "ピップ、ここまでっす。ヘルメットは脱がないっす。"
+  ],
+  [
+   "Nächstes Mal lese ich Seite zwei!",
+   "Next time I'll read page two!",
+   "次は2ページ目も読んでくるっす！"
+  ],
+  [
+   "Raus bin ich. Aber mit Anlauf!",
+   "I'm out. But I went out running!",
+   "負けたっす。でも全力疾走だったっす！"
+  ]
+ ],
+ "kill": [
+  [
+   "{name} ist besiegt? Von mir? Im Ernst?",
+   "I beat {name}? Me? Seriously?",
+   "{name}さんに勝った？ぼくが？マジっすか？"
+  ],
+  [
+   "Gut gekämpft, {name}! Ich hatte richtig Angst!",
+   "Good fight, {name}! I was properly scared!",
+   "{name}さん、強かった！すごく怖かったっす！"
+  ],
+  [
+   "Das glaubt mir zu Hause keiner.",
+   "Nobody back home will believe this.",
+   "実家のみんな、絶対信じてくれないっす。"
+  ],
+  [
+   "Tschüss, {name}! Nächstes Mal wieder zusammen?",
+   "Bye, {name}! Play again next time?",
+   "{name}さん、また一緒に遊んでほしいっす！"
+  ]
+ ],
+ "reply": [
+  [
+   "Oh, du redest mit mir? Wie schön!",
+   "Oh, you're talking to me? How nice!",
+   "え、ぼくに話しかけてくれたんすか？うれしい！"
+  ],
+  [
+   "Das schreib ich mir auf. Wo ist mein Stift?",
+   "I'll write that down. Where's my pencil?",
+   "メモするっす！…ペンどこだっけ？"
+  ],
+  [
+   "Äh, ja! Nein! Was war die Frage?",
+   "Um, yes! No! What was the question?",
+   "えっと、はい！いや！なんでしたっけ？"
+  ],
+  [
+   "Das klingt klug. Ich nicke einfach mal.",
+   "That sounds clever. I'll just nod.",
+   "深いっすね。とりあえずうなずいとくっす。"
+  ],
+  [
+   "Psst, ich muss mich konzentrieren! Ach, erzähl ruhig.",
+   "Shh, I'm concentrating! Oh, go on then.",
+   "しーっ、集中してるんで！あ、やっぱ続けて。"
+  ],
+  [
+   "Hihi. Das erzähl ich den anderen Rekruten!",
+   "Hehe. I'm telling the other recruits!",
+   "へへ、ほかの新兵にも教えてあげるっす！"
+  ]
+ ]
+}

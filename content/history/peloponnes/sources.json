@@ -1,0 +1,1408 @@
+{
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Athens and Aegean allies founded the Delian League in 478/477 BC against Persia; by 454/453 BC the federal treasury stood on the Athenian Acropolis, and most members paid annual tribute instead of contributing ships.",
+      "used_in": "spec.json region kykladen; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 1.18-19 and 1.96-99 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1",
+          "says": "Describes the original assessments of tribute and ships, the Hellenotamiai at Delos, and the suppression of allies who defaulted."
+        },
+        {
+          "title": "First Athenian Tribute Quota List (IG I³ 259, 454/453 BC)",
+          "publisher": "Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/IGI3/259",
+          "says": "Acropolis marble stele from 454/453 BC onwards recording the one-sixtieth aparchai paid to Athena in Athens from allied tribute."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c02",
+      "claim": "Athens suppressed the revolt of Euboea in 446 BC, concluded the Thirty Years' Peace with Sparta in 446/445 BC, and subdued the revolt of Samos in 440-439 BC.",
+      "used_in": "spec.json regions euboea, ionien; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 1.114-117 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1",
+          "says": "Narrates Pericles' subjugation of Euboea, the Thirty Years' Truce, and the nine-month siege and capitulation of Samos (and Byzantium)."
+        },
+        {
+          "title": "Plutarch, Life of Pericles 22-28 (Clough) and Diodorus Siculus 12.7, 12.27-28 (Oldfather)",
+          "publisher": "Wikisource; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Plutarch%27s_Lives_(Clough)/Life_of_Pericles",
+          "says": "Plutarch (drawing on fifth-century witnesses Ion of Chios, Stesimbrotos, and Duris alongside Ephorus) and Diodorus recount the Euboean revolt, the Thirty Years' Peace, and the reduction of Samos."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Plutarch preserves fifth-century traditions independent of Thucydides alongside Ephorus/Diodorus."
+    },
+    {
+      "id": "c03",
+      "claim": "Civil strife in Epidamnos from 435 BC led to war between Corcyra and its mother-city Corinth; Athens formed a defensive alliance (epimachia) with Corcyra in 433 BC and fought Corinthian ships at the Sybota Islands.",
+      "used_in": "spec.json regions illyrien, kerkyra, borders kerkyra-epirus; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 1.24-55 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1",
+          "says": "Details the Epidamnos stasis, Corcyra's victory at Leucimme (435 BC), the Athenian epimachia, and the naval clash at Sybota (433 BC)."
+        },
+        {
+          "title": "Accounts of Payments for the Expeditions to Corcyra (IG I³ 364 / OR 148, 433/432 BC)",
+          "publisher": "Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/OR148/",
+          "says": "Contemporary Athenian Acropolis financial inscription recording treasury disbursements by the treasurers of Athena for the two squadrons sent to Corcyra in 433/432 BC."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c04",
+      "claim": "In 432 BC the Corinthian colony Potidaea (an Athenian tributary still receiving annual Corinthian epidamiourgoi) revolted along with the Chalcidians around Olynthos; Corinth sent 1,600 hoplites and 400 light troops under Aristeus, and Athens besieged Potidaea until its surrender in winter 430/429 BC.",
+      "used_in": "spec.json sides korinth, region chalkidike, design_notes; dossier.md Vorgeschichte, Verlauf Phase 1, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 1.56-65 and 2.70 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1",
+          "says": "Records Athens' demands concerning the walls and epidamiourgoi, Perdiccas' persuasion of the Chalcidians to fortify Olynthos, Aristeus' 2,000-man expedition, the blockade, and Book 2.70's winter 430/429 capitulation."
+        },
+        {
+          "title": "First Athenian Tribute Quota List (IG I³ 259 ff.) and Diodorus Siculus 12.34, 12.37, 12.46 (Oldfather)",
+          "publisher": "Attic Inscriptions Online; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/IGI3/259",
+          "says": "Attic quota lists independently confirm Potidaea's tributary status in the Thraceward district; Diodorus recounts the revolt, Corinthian expedition, and siege ending in capitulation."
+        }
+      ],
+      "status": "written",
+      "note": "While Attic inscriptions independently confirm Potidaea's tributary status and the 432-430/429 BC siege, the annual Corinthian epidamiourgoi detail and the exact figures of 1,600 hoplites and 400 light troops rest on a single independent primary narrative (Thucydides, followed via Ephorus by Diodorus)."
+    },
+    {
+      "id": "c05",
+      "claim": "Athens barred Megarians from the Attic market and all ports of the Athenian Empire (the Megarian Decree); modern historians debate whether its purpose and scope were primarily religious-political (de Ste. Croix 1972) or deliberate economic pressure and brinkmanship (Kagan 1969).",
+      "used_in": "spec.json region korinthia; dossier.md Vorgeschichte, Streitfragen 1; film.json scene 1",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 1.67.4 and 1.139.1-2 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1",
+          "says": "Megarians complain of exclusion from the ports of the Athenian Empire and the market of Athens; Sparta demands repeal and Athens accuses Megara of tilling sacred borderland and harbouring runaway slaves."
+        },
+        {
+          "title": "Aristophanes, Acharnians 515-539",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Acharnians",
+          "says": "Contemporary comic witness (425 BC) independently describing Athens banning Megarians from land, market, sea, and shore."
+        },
+        {
+          "title": "Jona Lendering, Megarian Decree (surveying Kagan 1969 and de Ste. Croix 1972)",
+          "publisher": "Livius.org",
+          "kind": "scholarly",
+          "url": "https://www.livius.org/articles/concept/megarian-decree/",
+          "says": "Summarises the ancient evidence (Thucydides, Aristophanes, Plutarch) and the scholarly dispute between de Ste. Croix's narrower religious-political interpretation and Kagan's view of deliberate economic-diplomatic pressure."
+        }
+      ],
+      "status": "disputed",
+      "note": "The exclusion from the Attic market and imperial ports is confirmed by Thucydides and Aristophanes, whereas its scope, intent, and weight in causing the war remain disputed among modern historians."
+    },
+    {
+      "id": "c06",
+      "claim": "In 432 BC the Spartan assembly and the Peloponnesian League congress voted that Athens had broken the Thirty Years' Peace; Thucydides (1.23.6) distinguished the immediate disputes from what he considered the truest cause: the growth of Athenian power and the fear it inspired in Sparta.",
+      "used_in": "dossier.md Vorgeschichte, Streitfragen 1",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 1.23.6, 1.87-88 and 1.118-125 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_1",
+          "says": "States the alethestate prophasis thesis (1.23.6) and records both the Spartan vote (1.87-88) and the allied congress vote for war (1.125)."
+        },
+        {
+          "title": "Peloponnesian War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Peloponnesian-War",
+          "says": "Summarises the 432 BC Peloponnesian League war decisions and Thucydides' structural explanation of Athenian expansion and Spartan fear."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c07",
+      "claim": "Open war began in early spring 431 BC when slightly more than 300 Thebans led by the Boeotarchs Pythangelos and Diemporos entered Athens' ally Plataea at night; after they were overpowered, the Plataeans executed about 180 Theban prisoners.",
+      "used_in": "spec.json war.start_situation, sides theben, region boeotien, features battle 'Plataiai 431–427'; dossier.md Die Seiten, Verlauf Phase 1, Gewalt",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.2-6 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Dates the night entry in the 15th year of the peace under Pythodorus' archonship, names Boeotarchs Pythangelos and Diemporos, and records the execution of 180 captives."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.41-42 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Narrates the Theban surprise entry into Plataea at the outbreak of the war, the street fighting, and the capture of the surviving Thebans."
+        }
+      ],
+      "status": "written",
+      "note": "While the spring 431 BC night attack on Plataea is attested across multiple traditions (Thucydides, Pseudo-Demosthenes 59.99-101, Diodorus), Diodorus 12.41.6-42.1 via Ephorus reports a truce returning the captives, and the specific count of 180 executed prisoners rests solely on Thucydides 2.5.7."
+    },
+    {
+      "id": "c08",
+      "claim": "In spring 431 BC Sparta ruled Laconia (with Kythera) and Messenia directly and led all Peloponnesian states within the Isthmus—including Arcadia, Elis, Corinth, and Sicyon—except neutral Argos and neutral Achaea (where only Pellene initially joined the war).",
+      "used_in": "spec.json regions lakonien, messenien, arkadien, elis, achaia, argolis, korinthia; dossier.md Die Seiten, Hinweise zur Karte, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.9.2-3 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Catalogues Sparta's allies inside the Peloponnese: all states except the neutral Argives and Achaeans, with Pellene as the sole Achaean polis participating at first; Elis, Corinth, Sicyon, and Pellene supplied ships."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.42.4 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Lists all inhabitants of the Peloponnese except the neutral Argives on the Lacedaemonian side at war's outbreak."
+        }
+      ],
+      "status": "written",
+      "note": "While Argos' neutrality and Sparta's Peloponnesian hegemony are multiply attested, Diodorus 12.42.4 omits the Achaean neutrality qualification and Pellene's lone initial participation, which rest on a single independent primary source (Thucydides 2.9.2)."
+    },
+    {
+      "id": "c09",
+      "claim": "Argos stayed neutral in 431 BC under a thirty-year truce concluded with Sparta in 451 BC (while eastern Argolid towns such as Epidauros were Spartan allies); after that truce expired in 421 BC, Argos formed an alliance with Athens, Mantineia, and Elis in 420 BC.",
+      "used_in": "spec.json region argolis; dossier.md Die Seiten, Verlauf Phase 2, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.9.2, 2.56, 5.14.4 and 5.47 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_5",
+          "says": "Notes Pericles' 430 BC raid on Spartan-allied Epidauros, Troizen, and Hermione (2.56), the expiration of the thirty-year Spartan-Argive peace (5.14.4), and quotes the 420 BC quadruple alliance text (5.47)."
+        },
+        {
+          "title": "Alliance of Athens, Argos, Mantineia, and Elis (IG I³ 83, 420 BC)",
+          "publisher": "Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/IGI3/83",
+          "says": "Surviving marble stele fragment from Athens independently preserving part of the 420 BC quadruple alliance treaty text recorded in Thucydides 5.47."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c10",
+      "claim": "Outside the Peloponnese, Sparta's war coalition in spring 431 BC comprised Megara, Boeotia (led by Thebes), Phocis, the eastern Locrians (and Amphissa), and the Corinthian colonies Ambracia, Leucas, and Anactorium.",
+      "used_in": "spec.json regions korinthia, boeotien, phokis, ambrakia; dossier.md Die Seiten, Hinweise zur Karte, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.9.2-3 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Names Megarians, Boeotians, Locrians, Phocians, Ambraciots, Leucadians, and Anactorians; notes ships from Megara, Ambracia, Leucas and cavalry from Boeotia, Phocis, Locris."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.42.4 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Lists Megarians, Ambraciots, Leucadians, Phocians, Boeotians, most Locrians facing Euboea, and the Amphissians."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Diodorus via Ephorus adds the explicit geographical detail distinguishing the Locrians facing Euboea and the Amphissians."
+    },
+    {
+      "id": "c11",
+      "claim": "In the Boeotian League's late-fifth-century federal system of eleven districts—each providing one Boeotarch and sixty federal councillors—Thebes originally held two districts for the city itself and controlled four of the eleven districts and four Boeotarchs after destroying and annexing Plataea and neighbouring towns in 427 BC.",
+      "used_in": "spec.json sides theben, region boeotien; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Hellenica Oxyrhynchia 16.3 (19.3)",
+          "publisher": "ToposText",
+          "kind": "primary",
+          "url": "https://topostext.org/work/89",
+          "says": "Explains the Boeotian federal constitution of eleven divisions, eleven Boeotarchs, and 660 councillors, specifying that Thebes contributed four: two for the city itself and two for Plataea, Skolos, Erythrai, Skaphai, and places formerly joined with Plataea."
+        },
+        {
+          "title": "Thucydides, History of the Peloponnesian War 4.91 (Crawley) and Boeotian League",
+          "publisher": "Wikisource; Encyclopaedia Britannica",
+          "kind": "primary",
+          "url": "https://www.britannica.com/topic/Boeotian-League",
+          "says": "Thucydides 4.91 independently attests eleven Boeotarchs in 424 BC (after Plataea's fall in 427 BC); Britannica summarises the eleven-district confederacy and Thebes' dominance."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected in Check B to distinguish spring 431 BC (when Plataea was still independent and allied with Athens, leaving Thebes with two own districts) from post-427 BC (when Thebes held four of eleven districts after annexing Plataea)."
+    },
+    {
+      "id": "c12",
+      "claim": "In spring 431 BC Spartan armies were led by Eurypontid King Archidamos II, because Agiad King Pleistoanax lived in exile from 446/445 until 427/426 BC and Cleomenes acted as regent for his minor son Pausanias.",
+      "used_in": "spec.json sides sparta; dossier.md Die Seiten, Verlauf Phase 1",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.10-12, 2.21, 3.26 and 5.16 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Records Archidamos' command in 431 BC, Pleistoanax's earlier withdrawal from Attica and nineteen-year exile (2.21, 5.16), and Cleomenes' regency for Pausanias in 427 BC (3.26)."
+        },
+        {
+          "title": "Plutarch, Life of Pericles 22-23 and 33 (Clough)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Plutarch%27s_Lives_(Clough)/Life_of_Pericles",
+          "says": "Describes Pleistoanax's fine and exile after the 446 BC withdrawal from Attica and Archidamos' leadership of the 431 BC invasion."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c13",
+      "claim": "In spring 431 BC Athens' alliance comprised autonomous ship-contributing allies Chios and Lesbos, non-tributary allies Corcyra, Zacynthus, most Acarnanians (except Oeniadae), Plataea, and the Messenians at Naupactus, plus tributary cities in coastal Caria, adjacent Doris (including Rhodes and Cos), Ionia, the Hellespont, the Thraceward coast (with Amphipolis and Thasos), Euboea, and all Cyclades except Melos and Thera.",
+      "used_in": "spec.json regions attika, euboea, akarnanien, kerkyra, zakynthos, amphipolis, chersones, lesbos, chios, kykladen, melos, rhodos, troas, ionien, karien; dossier.md Die Seiten, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.9.4-5 and 2.102.2 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Gives the complete catalogue of Athens' allies and tributary districts in spring 431 BC, explicitly excluding Melos and Thera among the Cyclades and Oeniadae in Acarnania (2.102.2)."
+        },
+        {
+          "title": "First Athenian Tribute Quota List (IG I³ 259 ff.) and Diodorus Siculus 12.42.5 (Oldfather)",
+          "publisher": "Attic Inscriptions Online; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/IGI3/259",
+          "says": "Contemporary Acropolis tribute quota lists independently document Athens' tributary cities across the Carian, Ionian, Hellespontine, Thraceward, and Island districts, excluding Melos and Thera; Diodorus 12.42.5 lists Athens' allies."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c14",
+      "claim": "Lemnos and Imbros held Athenian citizen cleruchies whose hoplites regularly served in Athens' wartime expeditions.",
+      "used_in": "spec.json region lemnos",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 3.5.1, 4.28.4, 5.8.2 and 7.57.2 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_7",
+          "says": "Repeatedly records Lemnian and Imbrian contingents fighting alongside Athenians (at Lesbos, Sphacteria, Amphipolis, and Syracuse) as colonists sharing Athenian speech and institutions."
+        },
+        {
+          "title": "Herodotus, Histories 6.136-140 (Rawlinson) and Athenian Decree Concerning Lemnos (IG II³ 1 1032)",
+          "publisher": "Wikisource; Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/IGII311032/",
+          "says": "Herodotus 6.136-140 records Miltiades' capture and settlement of Lemnos for Athens; Attic inscriptions document Athenian citizen institutions and cleruchic administration on Lemnos."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c15",
+      "claim": "At war's outbreak in 431 BC Pericles reported Athenian resources of 300 seaworthy triremes, 13,000 field hoplites, 16,000 garrison troops, 1,200 cavalry, 1,600 archers, about 600 talents of annual allied revenue, and 6,000 talents of coined silver on the Acropolis (down from 9,700).",
+      "used_in": "dossier.md Die Seiten (Athen)",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.13.3-8 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Reports Pericles' exact breakdown of financial reserves, annual tribute, hoplites, garrison forces, cavalry, archers, and 300 seaworthy triremes."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.40.1-4 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Preserves Ephorus' parallel version of Pericles' 431 BC financial and military accounting (giving 300 triremes, 12,000+ field hoplites, garrison allies/metics, and Acropolis silver reserves)."
+        }
+      ],
+      "status": "written",
+      "note": "While Diodorus 12.40 (via Ephorus, with numerical variants such as 460 talents tribute) and Attic financial inscriptions corroborate the general scale of reserves and 300 triremes, the exact itemized figures quoted in dossier.md come solely from Thucydides 2.13.3-8."
+    },
+    {
+      "id": "c16",
+      "claim": "While Zacynthus was already allied with Athens in spring 431 BC, the four cities of Cephallenia (Pale, Cranii, Same, Pronni) joined the Athenian alliance without fighting in summer 431 BC.",
+      "used_in": "spec.json region zakynthos, design_notes; dossier.md Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.9.4 and 2.30.2 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Lists Zacynthus in spring 431 BC (2.9.4) and records the summer 431 BC Athenian fleet winning over Cephallenia's four towns without force (2.30.2)."
+        },
+        {
+          "title": "Cephallenia",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Cephallenia",
+          "says": "Summarises Cephallenia's geography and alignment with Athens during the Peloponnesian War."
+        }
+      ],
+      "status": "written",
+      "note": "Only one independent ancient source (Thucydides 2.30.2) attests the exact summer 431 BC timing and bloodless accession of Cephallenia's four cities."
+    },
+    {
+      "id": "c17",
+      "claim": "In early spring 431 BC both the Odrysian Kingdom of Thrace under Sitalkes and Lower Macedonia (around its old royal seat Aigai, before Archelaos developed Pella) under Perdikkas II were outside the war alliances; in summer 431 BC Nymphodoros mediated Sitalkes' alliance and Perdikkas' brief reconciliation with Athens, and in late 429 BC Sitalkes invaded Macedonia.",
+      "used_in": "spec.json regions makedonien, odrysen, features city Aigai; dossier.md Die Seiten, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.29 and 2.95-100 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Details Nymphodoros' summer 431 BC diplomacy bringing Sitalkes into alliance and temporarily reconciling Perdikkas (restoring Therme), Sitalkes' 429 BC invasion, and Archelaos' later infrastructure reforms (2.100.2)."
+        },
+        {
+          "title": "Athenian Decrees for Methone and Perdikkas II (IG I³ 61 / OR 150) and Diodorus Siculus 12.50-51 (Oldfather)",
+          "publisher": "Attic Inscriptions Online; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/OR150/",
+          "says": "Contemporary Attic decrees (OR 150) independently attest Athens' tense diplomacy with King Perdikkas II; Diodorus 12.50-51 recounts Sitalkes' alliance with Athens and 429 BC invasion of Macedonia."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c18",
+      "claim": "Upper Macedonia consisted of autonomous highland principalities such as Lynkestis and Elimeia, and Perdikkas II and Brasidas campaigned against the Lynkestian king Arrhabaios in 424 and 423 BC.",
+      "used_in": "spec.json region obermakedonien",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.99.2, 4.83 and 4.124-128 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_4",
+          "says": "Distinguishes autonomous Upper Macedonian kingdoms (Lynkestians, Elimiots) from Lower Macedonia (2.99.2) and narrates the two expeditions of Perdikkas and Brasidas against Arrhabaios."
+        },
+        {
+          "title": "Athenian Honours for Menelaos Son of Arrhabaios (IG II² 110)",
+          "publisher": "Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/IGII2110/",
+          "says": "Attic inscription independently attesting the Upper Macedonian royal house of Arrhabaios and its diplomatic relations with Athens."
+        }
+      ],
+      "status": "written",
+      "note": "Attic inscriptions (including IG I³ 89 and IG II² 110) and Aristotle (Politics 5.1311b) independently attest the autonomous Upper Macedonian dynasty of Arrhabaios, whereas the narrative of the 424 and 423 BC campaigns rests solely on Thucydides 4.83 and 4.124-128."
+    },
+    {
+      "id": "c19",
+      "claim": "Thessaly stood outside the formal war coalitions of Thucydides 2.9 under oligarchic clan rule (dynasteia); individual cities including Larissa and Pharsalos sent cavalry to aid Athens in summer 431 BC under an older alliance, whereas Thessalian oligarchs escorted Sparta's general Brasidas across Thessaly in 424 BC.",
+      "used_in": "spec.json region thessalien; dossier.md Die Seiten, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.22.2-3 and 4.78 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_4",
+          "says": "2.22 lists Thessalian cavalry from Larissa, Pharsalos, Krannon, Pherai, Gyrton, and Pyrasos aiding Athens in 431 BC under an old treaty; 4.78 explains Thessalian dynasteia and Brasidas' 424 BC escort despite popular sympathy for Athens."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.67.1 (Oldfather) and ToposText commentary on Thessaly",
+          "publisher": "LacusCurtius, University of Chicago; ToposText (domain topostext.org)",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Confirms Brasidas' rapid march through Thessaly in 424 BC and the divided political loyalties of Thessalian cities."
+        }
+      ],
+      "status": "written",
+      "note": "Only one independent ancient narrative (Thucydides 2.22 and 4.78, summarised via Ephorus in Diodorus 12.67.1) preserves the specific details of the 431 BC Thessalian cavalry contingent and Brasidas' 424 BC escort."
+    },
+    {
+      "id": "c20",
+      "claim": "Crete's independent Dorian poleis (such as Knossos, Gortyn, and Kydonia) stood outside both alliance blocs; an Athenian squadron ravaged Kydonia's territory in 429 BC, and Cretan archers served as paid mercenaries.",
+      "used_in": "spec.json region kreta; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.85.5-6, 6.43 and 7.57.9 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Narrates the 429 BC Athenian raid on Kydonia at the instigation of Polichna and a Gortynian proxenos (2.85), and notes 80 Cretan mercenary archers hired for Sicily (6.43, 7.57.9)."
+        },
+        {
+          "title": "Crete",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Crete",
+          "says": "Outlines the history of Crete's autonomous Dorian city-states in the Classical period outside the major mainland alliance systems."
+        }
+      ],
+      "status": "written",
+      "note": "Only one independent ancient source (Thucydides 2.85.5-6) attests the 429 BC Athenian raid on Kydonia."
+    },
+    {
+      "id": "c21",
+      "claim": "The Epirote tribes (Chaonians, Thesprotians, Molossians) were outside the war alliances in spring 431 BC, though tribal contingents joined Ambracia and the Spartan commander Knemos in the unsuccessful 429 BC attack on Acarnania.",
+      "used_in": "spec.json region epirus; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.9 and 2.80-82 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Omits Epirus from the 431 BC alliance lists (2.9) and details the Chaonian, Thesprotian, and Molossian contingents defeated at Stratos in Acarnania in 429 BC (2.80-82)."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.47.4-5 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Records Knemos' 429 BC expedition with Ambraciots and northwestern tribes into Acarnania and its repulse."
+        }
+      ],
+      "status": "written",
+      "note": "Diodorus 12.47.4-5 summarises the same 429 BC Acarnanian campaign via Ephorus in dependence on Thucydides 2.80-82, leaving Thucydides as the sole independent primary narrative."
+    },
+    {
+      "id": "c22",
+      "claim": "In 433/432 BC Athens renewed formal treaties of alliance with the Chalcidian cities Rhegion in Calabria (IG I³ 53) and Leontinoi in northeastern Sicily (IG I³ 54).",
+      "used_in": "spec.json regions katane, rhegion",
+      "sources": [
+        {
+          "title": "Reaffirmed Athenian Alliances with Rhegion (IG I³ 53 / OR 149A) and Leontinoi (IG I³ 54 / OR 149B, 433/432 BC)",
+          "publisher": "Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/IGI3/53",
+          "says": "Contemporary Attic stone decrees dated to the archonship of Apseudes (433/432 BC; companion Leontinoi stele at https://www.atticinscriptions.com/inscription/OR149B/) recording alliances with Rhegion and Leontinoi."
+        },
+        {
+          "title": "Thucydides, History of the Peloponnesian War 3.86.3 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_3",
+          "says": "States that Leontinoi appealed to Athens in 427 BC on the basis of an old alliance and Ionian kinship, and Athens operated from Rhegion."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c23",
+      "claim": "Syracuse—governed as a democracy in 431 BC—and all Dorian cities of Sicily except Camarina had been counted on Sparta's side from the start of the war in 431 BC without initially entering Aegean fighting; in 424 BC Hermokrates urged Sicilian unity at the Congress of Gela, and from 412 BC Syracusan warships fought alongside Sparta in the Aegean.",
+      "used_in": "spec.json sides syrakus, region syrakus; dossier.md Die Seiten, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.7.2, 3.86.2, 4.58-65 and 8.26 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_3",
+          "says": "2.7.2: Sparta requests ships from friendly cities in Italy and Sicily in 431 BC; 3.86.2: Dorian cities except Camarina counted with Sparta from the war's start; 4.58-65: Congress of Gela; 8.26: Syracusan squadron under Hermokrates arrives in Ionia in 412 BC."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.53-54 and 13.34, 13.63 (Oldfather); Britannica (Syracuse)",
+          "publisher": "LacusCurtius, University of Chicago; Encyclopaedia Britannica (domain britannica.com)",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Covers Syracusan democratic politics, the 427-424 Sicilian war, and Syracusan squadrons serving in the Aegean from 412 BC."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c24",
+      "claim": "During the Sicilian Expedition (415-413 BC), Akragas remained strictly neutral, Selinus fought alongside Syracuse against Athens' ally Segesta, Katane became Athens' Sicilian base, Spartan-founded Taras and Lokroi Epizephyrioi refused the Athenian fleet water and anchorage in 415 BC while Rhegion stayed neutral, and Thurii and Metapontion supported Athens in 413 BC.",
+      "used_in": "spec.json regions katane, akragas, rhegion, taras; dossier.md Die Seiten, Verlauf Phase 3",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 6.6, 6.44, 6.50-51, 7.33 and 7.57-58 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_6",
+          "says": "Details Segesta's dispute with Selinus (6.6), the cold reception at Taras, Lokroi, and neutral Rhegion (6.44), the seizure of Katane as base (6.51), alliances with Metapontion and Thurii (7.33), and Akragas' neutrality (7.58)."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 13.3-4 and 13.11-12 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Corroborates Segesta's appeal against Selinus, the Italian coastal voyage past Taras to Rhegion, the Athenian base at Katane, and Akragas' neutrality."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c25",
+      "claim": "In spring 431 BC the Achaemenid Empire was ruled by Artaxerxes I (succeeded in 424/423 BC by Darius II), with western Anatolian satrapies centred at Sardis in Lydia (governed in 431 BC by Pissuthnes, from c. 415 BC by Tissaphernes) and Daskyleion in Hellespontine Phrygia (governed in 431 BC by Pharnakes II, from c. 413 BC by his son Pharnabazos II), backed by Greater Phrygia around Kelainai.",
+      "used_in": "spec.json sides persien, regions daskyleion, lydien, grossphrygien; dossier.md Die Seiten; story.json briefing.sides",
+      "sources": [
+        {
+          "title": "Encyclopaedia Iranica: Artaxerxes I, Darius II, and Dascylium",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/dascylium",
+          "says": "Documents the Pharnacid satraps at Daskyleion—specifically Pharnakes II in 431/430-422 BC succeeded by Pharnabazos II before 413 BC—alongside Artaxerxes I and Darius II."
+        },
+        {
+          "title": "Thucydides 1.115, 2.67.1, 3.31, 4.50, 5.1, 8.5-6 (Crawley) and Jona Lendering, Pissuthnes",
+          "publisher": "Wikisource; Livius.org",
+          "kind": "primary",
+          "url": "https://www.livius.org/articles/person/pissuthnes/",
+          "says": "Thucydides attests Pissuthnes at Sardis (1.115, 3.31), Pharnakes at Daskyleion (2.67.1, 5.1), Artaxerxes' death in 424/423 BC (4.50.3), and Tissaphernes and Pharnabazos II under Darius II (8.5-6)."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected in Check B so dossier.md, spec.json, and story.json explicitly name Pharnakes II as satrap of Daskyleion in 431 BC before Pharnabazos II."
+    },
+    {
+      "id": "c26",
+      "claim": "By 431 BC the Lycian dynasts around Xanthos stood outside the Delian League under Persian suzerainty (whereas coastal Phaselis remained tied to Athenian trade and tribute); in 430/429 BC Lycians defeated and killed the Athenian general Melesander, and in 411 BC Tissaphernes kept 147 Phoenician warships at Aspendos in Pamphylia.",
+      "used_in": "spec.json region lykien; dossier.md Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.9.4, 2.69 and 8.87 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_8",
+          "says": "2.9.4 omits Lycia from Athens' 431 BC tributaries; 2.69 records Melesander's expedition protecting Phaselis shipping and his defeat and death in Lycia; 8.87 discusses the 147 Phoenician ships at Aspendos."
+        },
+        {
+          "title": "First Athenian Tribute Quota List (IG I³ 259) and Encyclopaedia Iranica, Anatolia i. The Achaemenid Era",
+          "publisher": "Attic Inscriptions Online; Encyclopaedia Iranica",
+          "kind": "primary",
+          "url": "https://www.iranicaonline.org/articles/anatolia-i",
+          "says": "Attic tribute records show collective Lycian payments ceasing after the mid-fifth century while Phaselis continued paying; Iranica documents Achaemenid rule and indigenous dynastic monuments at Xanthos in Lycia."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Lycia's Achaemenid alignment around Xanthos and Phaselis' continued tribute are independently confirmed epigraphically; the death of Melesander (2.69) and the specific count of 147 ships at Aspendos (8.87) rest on Thucydides."
+    },
+    {
+      "id": "c27",
+      "claim": "Whether Athens and King Artaxerxes I concluded a formal Peace of Callias around 449 BC (as reported by fourth-century orators and Diodorus 12.4) or only reached a de facto cessation of hostilities was disputed already in antiquity by Theopompus and remains unresolved because Thucydides never mentions it.",
+      "used_in": "dossier.md Streitfragen 2",
+      "sources": [
+        {
+          "title": "Diodorus Siculus, Library of History 12.4.4-6 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Sets out the purported treaty terms negotiated by Callias with Artaxerxes I guaranteeing autonomy to the Greek cities of Asia."
+        },
+        {
+          "title": "Greece i. Greco-Persian Political Relations",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/greece-i/",
+          "says": "Reviews Thucydides' silence, Theopompus' epigraphic critique of the Ionic lettering, and modern debate between formal treaty and de facto truce."
+        }
+      ],
+      "status": "disputed",
+      "note": "Whether a formal royal treaty existed c. 449 BC or only an informal cessation of hostilities remains unresolved in scholarship and is presented as disputed."
+    },
+    {
+      "id": "c28",
+      "claim": "An epidemic broke out in overcrowded Athens in summer 430 BC (recurring in 427/426 BC), leading to Pericles' death in autumn 429 BC and killing in total across both outbreaks at least 4,400 hoplites from the ranks, 300 cavalrymen, and an uncounted multitude according to Thucydides; a 2006 Kerameikos dental-DNA study proposing typhoid fever (Papagrigorakis et al.) was challenged on methodological grounds (Shapiro et al. 2006), leaving the pathogen unsettled.",
+      "used_in": "spec.json region attika; dossier.md Verlauf Phase 1, Streitfragen 3; film.json scene 2; story.json facts",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.47-54, 2.65 and 3.87.1-3 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_3",
+          "says": "Describes the plague symptoms from firsthand experience (2.47-54), Pericles' death two and a half years into the war (2.65), and the cumulative total loss of >=4,400 hoplites and 300 horsemen across both waves (3.87.1-3)."
+        },
+        {
+          "title": "M. J. Papagrigorakis et al., 'DNA examination of ancient dental pulp incriminates typhoid fever as a probable cause of the Plague of Athens', Int. J. Infect. Dis. 10 (2006)",
+          "publisher": "PubMed / National Library of Medicine",
+          "kind": "scholarly",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16412683/",
+          "says": "Reports DNA sequences attributed to Salmonella enterica serovar Typhi from teeth in a fifth-century BC Kerameikos mass grave."
+        },
+        {
+          "title": "B. Shapiro, A. Rambaut, and M. T. P. Gilbert, 'No proof that typhoid caused the Plague of Athens', Int. J. Infect. Dis. 10 (2006)",
+          "publisher": "PubMed / National Library of Medicine",
+          "kind": "scholarly",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16730469/",
+          "says": "Demonstrates that phylogenetic and methodological flaws prevent identifying the amplified sequence as Salmonella Typhi, leaving the cause of the Plague of Athens unproven."
+        }
+      ],
+      "status": "disputed",
+      "note": "Corrected in dossier.md so Thucydides 3.87.3 is cited as the cumulative military death toll across both outbreaks (not the 427/426 BC resurgence alone; those exact figures rest solely on Thucydides 3.87.3), while the pathogen remains disputed."
+    },
+    {
+      "id": "c29",
+      "claim": "In 429 BC the Athenian admiral Phormio won two naval engagements from Naupactus at the mouth of the Corinthian Gulf; in 426 BC the Aetolians defeated Demosthenes at Aegitium, after which Demosthenes and the Acarnanians routed Ambraciot and Peloponnesian forces at Olpai and Idomene in winter 426/425 BC.",
+      "used_in": "spec.json regions aitolien, akarnanien, ambrakia, borders aitolien-achaia; dossier.md Verlauf Phase 1",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.83-92, 3.94-98 and 3.105-114 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_3",
+          "says": "Narrates Phormio's two victories off Rhion/Naupactus (2.83-92), Demosthenes' defeat in Aetolia (3.94-98), and the heavy Ambraciot losses at Olpai and Idomene (3.105-114)."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.48 and 12.60 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Recounts Phormio's sea victories in the Gulf of Corinth and Demosthenes' campaigns in Aetolia and Ambracia/Amphilochia."
+        }
+      ],
+      "status": "written",
+      "note": "Diodorus 12.48 and 12.60 summarises these campaigns via Ephorus in dependence on Thucydides (though Pausanias 10.11.6 independently attests Athenian offerings at Delphi from Phormio's victories)."
+    },
+    {
+      "id": "c30",
+      "claim": "From the outset of the war Sparta put to death crews and traders captured at sea around the Peloponnese—both Athenian allies and neutrals—and in 430 BC Athens retaliated by executing without trial intercepted Peloponnesian envoys to Persia, including the Corinthian commander Aristeus.",
+      "used_in": "dossier.md Gewalt gegen die Bevölkerung und Sklaverei",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.67.1-4 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_2",
+          "says": "Reports Sadokos handing the envoys (including Aristeus) to Athens, their summary execution and disposal in pits, and Sparta's prior practice of killing all Allied and neutral seafarers captured off the Peloponnese."
+        },
+        {
+          "title": "Herodotus, Histories 7.137 (Rawlinson)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/The_History_of_Herodotus_(Rawlinson)/Book_7",
+          "says": "Independently recounts the 430 BC capture in Thrace and summary execution at Athens of the Spartan envoys Nikolaos and Aneristos and the Corinthian Aristeus, thrown into a pit."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Herodotus 7.137 is a rare contemporary witness independent of Thucydides."
+    },
+    {
+      "id": "c31",
+      "claim": "After Mytilene on Lesbos revolted in 428 BC and surrendered in 427 BC, the Athenian assembly revoked its initial vote to kill all adult men and enslave the women and children, but on Kleon's motion executed slightly more than 1,000 ringleaders and divided Lesbos' land (except Methymna) into cleruchic lots.",
+      "used_in": "spec.json region lesbos; dossier.md Verlauf Phase 1, Gewalt, Streitfragen 5",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 3.2-50 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_3",
+          "says": "Details the revolt, the Mytilenian Debate between Kleon and Diodotos, the second trireme cancelling the mass slaughter, the execution of slightly over 1,000 prisoners (3.50.1), and the 3,000 land lots."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.55.8-10 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Confirms the repentance of the Athenian assembly, the dispatch of the second ship, the execution of a little over 1,000 guilty Mytileneans, demolition of walls, and allotment of the land."
+        }
+      ],
+      "status": "written",
+      "note": "Diodorus 12.55.8-10 corroborates the manuscript figure >1,000 against modern textual conjectures, but draws on Thucydides via Ephorus rather than an independent archival count."
+    },
+    {
+      "id": "c32",
+      "claim": "When Plataea surrendered in summer 427 BC, Spartan judges—acting to satisfy Thebes—asked each defender whether he had rendered any service to Sparta and its allies in the war, executed at least 200 Plataeans and 25 Athenians, enslaved the women, and razed the city.",
+      "used_in": "spec.json region boeotien; dossier.md Verlauf Phase 1, Gewalt",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 3.52-68 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_3",
+          "says": "Narrates the Plataean Debate, the single question put by the five Spartan judges, the execution of not fewer than 200 Plataeans and 25 Athenians, enslavement of the women, and razing of Plataea."
+        },
+        {
+          "title": "Isocrates, Plataicus (Or. 14) and Diodorus Siculus, Library of History 12.56.5-6 (Oldfather)",
+          "publisher": "Perseus Digital Library, Tufts University; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.1448",
+          "says": "Isocrates' fourth-century Plataean speech and Diodorus confirm the Spartan trial, execution of the surviving defenders, enslavement of the women, and destruction of Plataea at Theban urging."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Isocrates (and Pseudo-Demosthenes 59.103) preserves independent Attic-Plataean tradition alongside Thucydides; the exact breakdown of >=200 Plataeans and 25 Athenians comes from Thucydides 3.68.2."
+    },
+    {
+      "id": "c33",
+      "claim": "Civil war (stasis) erupted on Corcyra in 427 BC (ending in 425 BC), in which Corcyraean democrats massacred hundreds of oligarchic opponents while Athenian fleets stood by.",
+      "used_in": "spec.json region kerkyra; dossier.md Verlauf Phase 1, Gewalt",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 3.70-85 and 4.46-48 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_3",
+          "says": "Describes the 427 BC seven-day slaughter under Eurymedon's watch (3.81) and the 425 BC massacre of the remaining oligarchic prisoners at Mount Istone (4.46-48)."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.57 and 13.48 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Recounts the bloody factional massacres between democrats and oligarchs on Corcyra."
+        }
+      ],
+      "status": "written",
+      "note": "For the 427-425 BC Corcyraean massacres, Diodorus 12.57 summarises Ephorus' dependence on Thucydides 3.70-85 (while 13.48 covers renewed strife in 410 BC)."
+    },
+    {
+      "id": "c34",
+      "claim": "In 425 BC Demosthenes fortified Pylos in Messenia and, with Kleon, captured 292 Peloponnesian hoplites (including about 120 Spartiates) on Sphacteria—attested physically by an inscribed bronze shield in the Athenian Agora Museum (IG I³ 522)—and in 425/424 BC Athens sharply raised allied tribute assessments under Thoudippos' decree (IG I³ 71).",
+      "used_in": "spec.json region messenien, features battle 'Sphakteria 425'; dossier.md Verlauf Phase 1, Entscheidende Momente; film.json scene 3; story.json facts",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 4.3-41 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_4",
+          "says": "Narrates the fortification of Pylos, the Battle of Sphacteria, and the capture of 292 survivors, about 120 of whom were Spartiates (4.38.5), halting Spartan invasions of Attica."
+        },
+        {
+          "title": "Captured Spartan Bronze Shield from Pylos (IG I³ 522 / Agora Inv. B 262) and Thoudippos' Tribute Reassessment Decree (IG I³ 71 / OR 153)",
+          "publisher": "Attic Inscriptions Online",
+          "kind": "museum",
+          "url": "https://www.atticinscriptions.com/inscription/IGi3/522",
+          "says": "Bronze hoplite shield excavated in the Athenian Agora inscribed 'The Athenians from the Lacedaemonians from Pylos'; IG I³ 71 records the 425/424 BC tribute reassessment."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c35",
+      "claim": "In 424 BC Athens under Nikias occupied the Laconian island of Kythera and captured Thyrea, executing the surviving Aeginetans settled there; in 417 BC Sparta captured Hysiai in Argolis and killed all free men it took.",
+      "used_in": "spec.json region lakonien; dossier.md Gewalt gegen die Bevölkerung und Sklaverei",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 4.53-57 and 5.83.2 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_4",
+          "says": "4.53-57 recounts Nikias' seizure of Kythera and the burning of Thyrea with the execution of the Aeginetan captives; 5.83.2 records Agis' capture of Hysiai and execution of all free captives."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.65.8-9 and 12.80.1 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Confirms Nikias' capture of Kythera, the storming of Thyrea and fate of the Aeginetans, and the 417 BC Spartan destruction of Hysiai and slaughter of its inhabitants."
+        }
+      ],
+      "status": "written",
+      "note": "Diodorus 12.65.8-9 and 12.80.1 summarises these operations via Ephorus in dependence on Thucydides (while IG I³ 71 independently reflects Athens' 425/424 BC Aegean tribute reach)."
+    },
+    {
+      "id": "c36",
+      "claim": "Spartan rule rested on the subjugation of the Helots of Laconia and Messenia (while also employing freed Neodamodeis as soldiers); Thucydides (4.80) reports that Sparta selected around 2,000 distinguished Helots under the promise of freedom and secretly murdered them, an episode defended as historical by Paul Cartledge and doubted by revisionist scholars such as Annalisa Paradiso.",
+      "used_in": "spec.json regions lakonien, messenien; dossier.md Die Seiten, Gewalt, Streitfragen 4; film.json scene 3; story.json facts",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 4.80.2-5, 5.34.1 and 7.19.3 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_4",
+          "says": "4.80 reports the selection and secret killing of ~2,000 Helots and the dispatch of 700 Helot hoplites with Brasidas; 5.34 and 7.19 attest Neodamodeis."
+        },
+        {
+          "title": "Annalisa Paradiso, 'The Logic of Terror: Thucydides, Spartan Duplicity and an Improbable Massacre' (2004, surveying Paul Cartledge's position)",
+          "publisher": "Redalyc / Tekmeria",
+          "kind": "scholarly",
+          "url": "https://www.redalyc.org/journal/511/51155694017/html/",
+          "says": "Contrasts traditional acceptance of Thucydides 4.80 as institutional Spartan terror (e.g. Cartledge) with revisionist doubts about secretly killing 2,000 men right before arming 700 Helots for Brasidas."
+        },
+        {
+          "title": "Helot",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/helot",
+          "says": "Documents the subjugated agricultural bondage of Laconia's and Messenia's Helots as the foundation of Sparta's military-economic system."
+        }
+      ],
+      "status": "disputed",
+      "note": "Helot bondage and Neodamodeis service are multiply confirmed, whereas the historicity of the secret massacre of 2,000 Helots in Thucydides 4.80 (repeated in dependence on Thucydides by Diodorus 12.67.4 and Plutarch, Lycurgus 28) remains disputed among modern historians."
+    },
+    {
+      "id": "c37",
+      "claim": "In 424 BC the Boeotians under Pagondas defeated Athens at Delion, and in winter 424/423 BC Brasidas captured Athens' colony Amphipolis on the Strymon (founded 437/436 BC), resulting in the general Thucydides' exile lasting twenty years until 404 BC; after both Brasidas and Kleon fell at Amphipolis in 422 BC, Athens and Sparta signed the Peace of Nicias in spring 421 BC over the objections of Corinth, Boeotia, Megara, and Elis.",
+      "used_in": "spec.json regions boeotien, amphipolis, features battles 'Delion 424', 'Amphipolis 422'; dossier.md Warum dieser Krieg, Verlauf Phase 1-2, Entscheidende Momente; film.json scene 4; story.json facts",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 4.89-108 and 5.6-26 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_5",
+          "says": "4.89-108 covers Pagondas' victory at Delion, Hagnon's foundation of Amphipolis 29 years earlier (4.102), Brasidas' capture of Amphipolis, and Thucydides' command; 5.6-26 covers the 422 battle, the 421 Peace of Nicias, allied refusals (5.17.2), and Thucydides spending 20 years in exile (5.26.5)."
+        },
+        {
+          "title": "Plutarch, Life of Nicias 9-10 (Clough) and Diodorus Siculus 12.68-70, 12.73-75 (Oldfather)",
+          "publisher": "Wikisource; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Plutarch%27s_Lives_(Clough)/Nicias",
+          "says": "Plutarch (using fourth-century historians including Theopompus alongside Thucydides) and Diodorus recount Delion, Amphipolis, the deaths of Brasidas and Kleon in 422 BC, and the 421 BC Peace of Nicias opposed by Boeotians, Corinthians, Eleans, and Megarians."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected in dossier.md to clarify that Thucydides' exile lasted twenty years (424-404 BC) rather than representing a fixed twenty-year sentence."
+    },
+    {
+      "id": "c38",
+      "claim": "Elis broke with Sparta in 420 BC, and in summer 418 BC King Agis II defeated the coalition of Argos, Mantineia, and Athens at the Battle of Mantineia.",
+      "used_in": "spec.json regions arkadien, elis, features battle 'Mantineia 418'; dossier.md Verlauf Phase 2",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 5.47-50 and 5.64-75 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_5",
+          "says": "Records Elis' dispute and quadruple alliance against Sparta (5.47-50) and Agis II's decisive victory at Mantineia (5.64-75)."
+        },
+        {
+          "title": "Alliance of Athens, Argos, Mantineia, and Elis (IG I³ 83, 420 BC) and Diodorus Siculus 12.77-79 (Oldfather)",
+          "publisher": "Attic Inscriptions Online; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/IGI3/83",
+          "says": "IG I³ 83 independently preserves on marble Elis' 420 BC alliance with Athens, Argos, and Mantineia after breaking with Sparta; Diodorus 12.77-79 recounts the coalition and Spartan victory at Mantineia."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c39",
+      "claim": "Athens enslaved the women and children of recaptured Torone in 422 BC, killed all adult men and enslaved the women and children of Skione in 421 BC, and in 416/415 BC besieged non-aligned Melos (already raided by Nikias in 426 BC and listed on a Laconian war-fund inscription of disputed date), killed all captured adult men, enslaved the women and children, and settled 500 Athenian colonists.",
+      "used_in": "spec.json region melos; dossier.md Verlauf Phase 2, Gewalt, Streitfragen 5; film.json scene 5",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 3.91, 5.3.4, 5.32.1 and 5.84-116 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_5",
+          "says": "Records Nikias' 426 BC raid turning Melos to open hostility (3.91, 5.84.2), the enslavements at Torone (5.3.4), the slaughter and enslavement at Skione (5.32.1), and the 416/415 BC Melian Dialogue and destruction of Melos (5.84-116)."
+        },
+        {
+          "title": "Xenophon, Hellenica 2.2.3 and 2.2.9 (Dakyns); Diodorus Siculus 12.76.3 and 12.80.5 (Oldfather)",
+          "publisher": "Wikisource; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Hellenica_(Dakyns)/Book_2",
+          "says": "Xenophon independently attests Athenian fear in 404 BC for what they had done to the Melians and Scionaeans, and Lysander's restoration of surviving Melians; Diodorus confirms the massacres and enslavements."
+        },
+        {
+          "title": "Review of W. T. Loomis, The Spartan War Fund: IG V 1, 1 and a New Fragment (1992)",
+          "publisher": "Bryn Mawr Classical Review",
+          "kind": "scholarly",
+          "url": "https://bmcr.brynmawr.edu/1992/1992.06.12/",
+          "says": "Discusses the Laconian Spartan War Fund inscription (IG V 1, 1) recording Melian monetary contributions to Sparta and the scholarly debate over dating those payments to c. 427 BC versus c. 416 BC or later."
+        }
+      ],
+      "status": "disputed",
+      "note": "The mass executions and enslavements at Skione and Melos are confirmed by Thucydides and Xenophon; whether Melos remained strictly neutral before 416 BC or funded Sparta earlier (IG V 1, 1) is disputed and now reflected in dossier.md and film.json."
+    },
+    {
+      "id": "c40",
+      "claim": "In 415 BC Athens launched the Sicilian Expedition (amid the mutilation of the Herms and Alkibiades' recall and defection to Sparta); reinforced by the Spartan Gylippos in 414 BC, Syracuse defeated the Athenian fleet and army in 413 BC (destroying over 200 triremes), executed Nikias and Demosthenes, and imprisoned at least 7,000 captives in open stone quarries (latomiai) before enslaving nearly all survivors.",
+      "used_in": "spec.json region syrakus, features battle 'Syrakus 415–413'; dossier.md Verlauf Phase 3, Entscheidende Momente, Gewalt; film.json scene 6; story.json facts",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 6.27-29, 6.61, 6.88-93, 7.2 and 7.71-87 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_7",
+          "says": "Recounts the Herms affair, Alkibiades' flight and advice at Sparta, Gylippos' arrival, the Great Harbour and Assinaros disasters, execution of Nikias and Demosthenes, and >=7,000 captives in the quarries (7.87)."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 13.2-33 (Oldfather) and Plutarch, Life of Nicias 28-29 (Clough)",
+          "publisher": "LacusCurtius, University of Chicago; Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Plutarch%27s_Lives_(Clough)/Nicias",
+          "says": "Draw on Sicilian traditions (Philistus/Timaeus) alongside Ephorus, confirming Gylippos' command, Diocles' decree executing the generals, mortality in the quarries, and enslavement of survivors."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c41",
+      "claim": "In spring 413 BC King Agis II permanently fortified Dekeleia in Attica, crippling Attic agriculture and Laurion mining and prompting the flight of more than 20,000 enslaved people (largely skilled artisans); in the same summer dismissed Thracian mercenaries under the Athenian Diitrephes sacked Boeotian Mykalessos and slaughtered inhabitants including all the children in a school.",
+      "used_in": "spec.json region attika; dossier.md Die Seiten, Verlauf Phase 4, Gewalt, Streitfragen 5",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 7.19, 7.27-30 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_7",
+          "says": "7.19 and 7.27-28 describe Agis' fortification of Dekeleia and the desertion of >20,000 slaves, largely cheirotechnai; 7.29-30 narrates the Thracian slaughter at Mykalessos including the boys' school."
+        },
+        {
+          "title": "Hellenica Oxyrhynchia 17 (12)",
+          "publisher": "ToposText",
+          "kind": "primary",
+          "url": "https://topostext.org/work/89",
+          "says": "Independently records Thebes and Boeotia growing rich by buying cheap enslaved people and plunder taken from Attica during the Dekeleian War."
+        },
+        {
+          "title": "Pausanias, Description of Greece 1.23.3",
+          "publisher": "Theoi Classical Texts Library",
+          "kind": "primary",
+          "url": "https://www.theoi.com/Text/Pausanias1B.html",
+          "says": "Describes Diitrephes' bronze statue on the Athenian Acropolis and confirms his Thracian mercenaries' annihilation of Boeotian Mykalessos."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The specific numerical estimate of 'more than 20,000' runaway slaves is attested solely by Thucydides 7.27.5."
+    },
+    {
+      "id": "c42",
+      "claim": "Chios (which Thucydides notes had the largest enslaved population of any Greek city after Lacedaemon) revolted from Athens to Sparta in 412 BC and was heavily ravaged; the three tribute-paying poleis of Rhodes (Lindos, Ialysos, Kameiros) went over to Sparta in winter 412/411 BC and founded the unified city of Rhodes by synoecism in 408/407 BC.",
+      "used_in": "spec.json regions chios, rhodos, features city Lindos; dossier.md Verlauf Phase 4, Gewalt, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 8.14, 8.24, 8.40.2 and 8.44 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_8",
+          "says": "Narrates Chios' revolt and devastation, remarks on Chios' massive slave population deserting during the siege (8.40.2), and records the defection of Ialysos, Lindos, and Kameiros on Rhodes to the Peloponnesians (8.44)."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 13.75.1 (Oldfather) and First Athenian Tribute Quota List (IG I³ 259)",
+          "publisher": "LacusCurtius, University of Chicago; Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Athenian Tribute Lists (https://www.atticinscriptions.com/inscription/IGI3/259) log Lindos, Ialysos, and Kameiros separately in the fifth century BC; Diodorus 13.75.1 dates their joint foundation of the city of Rhodes to 408/407 BC."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The comparative statement on Chian slave numbers comes from Thucydides 8.40.2."
+    },
+    {
+      "id": "c43",
+      "claim": "In 412/411 BC Sparta and Darius II / Tissaphernes concluded three treaties (at Miletos and in the Maeander plain) recognizing Persian claim to Asia Minor (and captured the rebel Amorges at Iasos); in 411 BC oligarchs staged the coup of the Four Hundred in Athens and Euboea revolted, while the democratic fleet at Samos (later granted Athenian citizenship in 405/404 BC, IG I³ 127) recalled Alkibiades and won naval victories at Kynossema (411 BC) and Kyzikos (410 BC).",
+      "used_in": "spec.json regions euboea, troas, ionien, karien, features battle 'Kyzikos 410'; dossier.md Die Seiten, Verlauf Phase 4, Entscheidende Momente, Bündnisse als Teams; film.json scene 7",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 8.5, 8.18, 8.28, 8.37, 8.58, 8.63-77, 8.95-96 and 8.104-106 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_8",
+          "says": "Preserves the texts of the three Spartan-Persian treaties (8.18 and 8.37 around Miletos; 8.58.1 explicitly in the plain of the Maeander), the capture of Amorges at Iasos, the Four Hundred vs. Samos democracy, the loss of Euboea, and the victory at Kynossema."
+        },
+        {
+          "title": "Xenophon, Hellenica 1.1.11-23 (Dakyns); Rüdiger Schmitt, 'ČIΘRAFARNAH' (Tissaphernes)",
+          "publisher": "Wikisource; Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/ciothrafarnah",
+          "says": "Iranica analyses Tissaphernes' 412/411 BC treaties with Sparta and Darius II's tribute demands; Xenophon 1.1.11-23 (https://en.wikisource.org/wiki/Hellenica_(Dakyns)/Book_1) narrates Alkibiades' 410 BC victory at Kyzikos."
+        },
+        {
+          "title": "Honours for the Samians (IG I³ 127 / IG II² 1 / AIO 796)",
+          "publisher": "Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/AIO/796",
+          "says": "Contemporary Athenian marble decree stele honouring democratic Samos' loyalty."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected in Check B to note that the third treaty of 412/411 BC was concluded in the plain of the Maeander (Thuc. 8.58.1) rather than all three at Miletos, and fixed the Encyclopaedia Iranica URL."
+    },
+    {
+      "id": "c44",
+      "claim": "From 407 BC Prince Cyrus the Younger at Sardis funded the fleet of Spartan navarch Lysander at Ephesos; after Notion (407/406 BC) Alkibiades lost command, and after winning at the Arginusae islands (406 BC) the Athenian assembly unlawfully tried en bloc and executed the six returning victorious generals despite Socrates' refusal as prytanis to put the motion to a vote.",
+      "used_in": "spec.json regions lesbos, ionien, lydien, features battle 'Arginusen 406'; dossier.md Verlauf Phase 4; film.json scene 8; story.json facts",
+      "sources": [
+        {
+          "title": "Xenophon, Hellenica 1.5.1-17, 1.6.24-38 and 1.7.1-35 (Dakyns)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Hellenica_(Dakyns)/Book_1",
+          "says": "Details Cyrus' arrival and pay subsidies to Lysander at Ephesos (1.5), Notion, the Arginusae victory (1.6), Socrates' lone constitutional objection, and the execution of the six present generals (1.7)."
+        },
+        {
+          "title": "Rüdiger Schmitt, 'CYRUS vi. Cyrus the Younger'",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/cyrus-vi-younger/",
+          "says": "Documents Cyrus the Younger's 407 BC appointment as karanos at Sardis and his financial backing of Lysander's Peloponnesian fleet."
+        },
+        {
+          "title": "Plato, Apology 32b (Jowett) and Diodorus Siculus 13.70-71, 13.97-103 (Oldfather)",
+          "publisher": "Wikisource; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Apology_(Jowett)",
+          "says": "Plato's Apology 32b independently confirms Socrates' lone stand as prytanis against the illegal collective trial of the generals; Diodorus covers Notion and Arginusae."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected Notion's date to 407/406 BC (disputed between late 407 and spring 406 BC) and corrected the author (Rüdiger Schmitt) and URL of the Encyclopaedia Iranica article on Cyrus the Younger."
+    },
+    {
+      "id": "c45",
+      "claim": "In late summer 405 BC Lysander surprised and captured the Athenian fleet at Aigospotamoi in the Hellespont—only Konon escaping to Cyprus with eight triremes while the state vessel Paralos sailed to Athens—and on allied resolution executed the Athenian citizen captives (3,000 men according to Plutarch, 4,000 according to Pausanias) except the general Adeimantos.",
+      "used_in": "spec.json region chersones, features battle 'Aigospotamoi 405'; dossier.md Verlauf Phase 4, Entscheidende Momente, Gewalt, Streitfragen 5; film.json scene 8",
+      "sources": [
+        {
+          "title": "Xenophon, Hellenica 2.1.20-32 (Dakyns)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Hellenica_(Dakyns)/Book_2",
+          "says": "Narrates Lysander's surprise capture of the beached fleet at Aigospotamoi, Konon's flight with nine ships in all (eight to Evagoras in Cyprus and the Paralos to Athens, 2.1.28-29), and the allied vote executing all Athenian citizen captives except Adeimantos (2.1.31-32)."
+        },
+        {
+          "title": "Plutarch, Life of Lysander 11-13 (Clough) and Diodorus Siculus 13.106 (Oldfather)",
+          "publisher": "Wikisource; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Plutarch%27s_Lives_(Clough)/Lysander",
+          "says": "Plutarch specifies 3,000 Athenian captives executed with Philokles (11.6, 13.1); Diodorus 13.106 corroborates the surprise defeat and Konon's escape."
+        },
+        {
+          "title": "Pausanias, Description of Greece 9.32.9",
+          "publisher": "Theoi Classical Texts Library",
+          "kind": "primary",
+          "url": "https://www.theoi.com/Text/Pausanias9B.html",
+          "says": "Reports that Lysander put to death the Athenian commander Philokles together with 4,000 Athenian prisoners after Aigospotamoi."
+        }
+      ],
+      "status": "disputed",
+      "note": "The surprise capture, Konon's escape, and the mass execution of Athenian citizen prisoners are multiply confirmed, whereas the exact prisoner death toll is unnumbered in Xenophon and differs between Plutarch (3,000) and Pausanias (4,000)."
+    },
+    {
+      "id": "c46",
+      "claim": "Amid Carthaginian invasions of Sicily from 409 BC, Dionysios I seized sole power as tyrant of Syracuse in 405 BC.",
+      "used_in": "spec.json sides syrakus, region syrakus; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Diodorus Siculus, Library of History 13.91-96 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Recounts the Carthaginian destruction of Selinus, Himera, and Akragas and Dionysios' rise to sole command and bodyguard-backed tyranny in Syracuse in 405 BC."
+        },
+        {
+          "title": "Dionysius I",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Dionysius-I",
+          "says": "Confirms Dionysios I's seizure of tyrannical power in Syracuse in 405 BC during the war against Carthage."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Aristotle, Politics 5.1305a and 1310b also independently cites Dionysios' demagogic rise to tyranny at Syracuse."
+    },
+    {
+      "id": "c47",
+      "claim": "Besieged by land and sea and starving, Athens capitulated in spring 404 BC; Sparta rejected demands by Corinth and Thebes to destroy the city and enslave its people, requiring instead demolition of the Long Walls and Piraeus fortifications, surrender of all warships except twelve, recall of exiles, and subordination to Spartan foreign policy.",
+      "used_in": "dossier.md Die Seiten (Theben), Wie er endete",
+      "sources": [
+        {
+          "title": "Xenophon, Hellenica 2.2.10-23 (Dakyns)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Hellenica_(Dakyns)/Book_2",
+          "says": "Records the starvation blockade, the Corinthian and Theban demand to destroy Athens, Sparta's refusal, and the exact peace terms (Long Walls, Piraeus walls, all ships but twelve, exiles, same friends and enemies, following Sparta)."
+        },
+        {
+          "title": "Plutarch, Life of Lysander 14-15 (Clough) and Diodorus Siculus 13.107.4 (Oldfather)",
+          "publisher": "Wikisource; LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Plutarch%27s_Lives_(Clough)/Lysander",
+          "says": "Plutarch quotes the Spartan ephors' dispatch and notes the allied demand to enslave Athens; Diodorus 13.107 confirms demolition of the walls, limitation to ten/twelve ships, and Spartan hegemony."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c48",
+      "claim": "After 404 BC Sparta installed harmosts, oligarchic decarchies, and the rule of the Thirty in Athens—who executed about 1,500 people without proper trial before democratic restoration and amnesty in 403 BC—and within a decade Thebes, Corinth, Argos, and Athens allied with Persian backing against Sparta in the Corinthian War (395-387/386 BC), ending in the King's Peace ceding Asia Minor's Greek cities to Persia.",
+      "used_in": "dossier.md Gewalt, Folgen, Streitfragen 6",
+      "sources": [
+        {
+          "title": "Xenophon, Hellenica 2.3-4 (Dakyns)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Hellenica_(Dakyns)/Book_2",
+          "says": "Narrates the terror of the Thirty in Athens, Thrasybulos' democratic resistance from Phyle and Piraeus, and the 403 BC reconciliation and amnesty."
+        },
+        {
+          "title": "Aristotle, Athenian Constitution (Athenaion Politeia) 34-40 (esp. 35.4, Kenyon)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Athenian_Constitution",
+          "says": "Independently states (35.4, alongside Isocrates 7.67 and 20.11) that the Thirty killed no fewer than 1,500 people without trial and details the 403 BC democratic settlement."
+        },
+        {
+          "title": "Greece i. Greco-Persian Political Relations and Peloponnesian War",
+          "publisher": "Encyclopaedia Iranica; World History Encyclopedia",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/greece-i/",
+          "says": "Documents Spartan harmosts in Asia Minor, Persian financial support for the anti-Spartan coalition in the Corinthian War (395-386 BC), and the King's Peace of 387/386 BC."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c49",
+      "claim": "In summer 417 BC Sparta reorganized political affairs in Achaea in its own interest, bringing Achaea onto the Lacedaemonian side, while popular democrats in Argos overthrew the brief pro-Spartan oligarchy installed after Mantineia and renewed their alliance with Athens.",
+      "used_in": "web/static/story/peloponnes/direction.json scene 5",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 5.81-82 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_5",
+          "says": "5.82.1 records Sparta settling affairs in Achaea favourably to Lacedaemonian interests in summer 417 BC, while 5.82.2-6 narrates the Argive democratic uprising and renewed Athenian alliance."
+        },
+        {
+          "title": "Diodorus Siculus, Library of History 12.80.2-3 (Oldfather)",
+          "publisher": "LacusCurtius, University of Chicago",
+          "kind": "primary",
+          "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/home.html",
+          "says": "Recounts the democratic overthrow of the oligarchy in Argos and the resumption of cooperation with Athens."
+        }
+      ],
+      "status": "written",
+      "note": "Only one independent ancient source (Thucydides 5.82.1) preserves Sparta's summer 417 BC settlement in Achaea."
+    },
+    {
+      "id": "c50",
+      "claim": "Under the King's Peace (Peace of Antalkidas) of 387/386 BC, the Greek powers recognized Persian sovereignty over the cities in Asia while declaring all other Greek cities small and great autonomous, except Lemnos, Imbros, and Skyros, which remained Athenian.",
+      "used_in": "web/static/story/peloponnes/film.json scene 9; web/static/story/peloponnes/direction.json scene 9; web/static/story/peloponnes/story.json closing; web/static/story/quellen.md peloponnes 9",
+      "sources": [
+        {
+          "title": "Xenophon, Hellenica 5.1.31 (Dakyns)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Hellenica_(Dakyns)/Book_5",
+          "says": "Quotes the royal rescript of Artaxerxes II claiming the cities in Asia for the King, declaring all other Greek cities autonomous, and assigning Lemnos, Imbros, and Skyros to Athens."
+        },
+        {
+          "title": "Greece i. Greco-Persian Political Relations",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/greece-i/",
+          "says": "Analyses the 387/386 BC King's Peace negotiated by Antalkidas and Tiribazos and its territorial terms for Asia Minor and the Aegean islands."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c51",
+      "claim": "Thucydides' History breaks off unfinished in mid-411 BC, leaving Xenophon's Hellenica (supplemented by Diodorus Siculus, Plutarch, the Oxyrhynchus historian, and Attic inscriptions) as the main surviving continuous narrative for 411-404 BC.",
+      "used_in": "story.json facts; dossier.md Streitfragen 6",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 8.109 (Crawley) and Xenophon, Hellenica 1.1.1 (Dakyns)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_8",
+          "says": "Thucydides Book 8 ends abruptly with Tissaphernes' journey to Ephesos in 411 BC; Xenophon's Hellenica 1.1.1 begins directly 'After this, not many days later' in the Hellespont."
+        },
+        {
+          "title": "Jona Lendering, Peloponnesian War (Sources)",
+          "publisher": "Livius.org",
+          "kind": "scholarly",
+          "url": "https://www.livius.org/sources/about/peloponnesian-war/",
+          "says": "Surveys the abrupt break in Thucydides in 411 BC and the continuation by Xenophon, Ephorus/Diodorus, and the Hellenica Oxyrhynchia."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c52",
+      "claim": "Classical Athenian democracy restricted citizenship and participation in the Assembly to free adult male citizens of Athenian parentage, excluding women, resident foreigners (metics), and tens of thousands of enslaved people.",
+      "used_in": "story.json facts; dossier.md Die Seiten (Athen)",
+      "sources": [
+        {
+          "title": "Aristotle, Athenian Constitution (Athenaion Politeia) 26.4 and 42.1 (Kenyon)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Athenian_Constitution",
+          "says": "Documents Pericles' 451/450 BC dual-citizen-parentage law and male citizen registration at age eighteen."
+        },
+        {
+          "title": "Thucydides, History of the Peloponnesian War 2.13 and 7.27.5 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_7",
+          "says": "Attests resident foreigners (metics) in military service without political rights and more than 20,000 enslaved people fleeing Attica after 413 BC."
+        },
+        {
+          "title": "Peloponnesian War",
+          "publisher": "Encyclopaedia Britannica",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Peloponnesian-War",
+          "says": "Contextualises fifth-century Athenian democratic institutions alongside imperial tribute and chattel slavery."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c53",
+      "claim": "Around 425-420 BC the Messenians and Naupaktians dedicated the Parian marble statue of Nike by Paionios of Mende at Olympia from enemy spoils, which Messenian tradition recorded by Pausanias (5.26.1) linked to their victory alongside Athens over Sparta on Sphacteria in 425 BC.",
+      "used_in": "content/history/peloponnes/pictures.md scene 3",
+      "sources": [
+        {
+          "title": "Dedicatory base of the Nike of Paionios at Olympia (IG V 1, 1568) and statue in the Archaeological Museum of Olympia",
+          "publisher": "Wikimedia Commons / Archaeological Museum of Olympia",
+          "kind": "museum",
+          "url": "https://commons.wikimedia.org/wiki/File:Nike_of_Paionios,_Olympia_Archaeological_Museum_(16335918655).jpg",
+          "says": "Preserves the late-fifth-century marble Nike and base inscription dedicating a tithe from the enemies by the Messenians and Naupaktians, sculpted by Paionios of Mende."
+        },
+        {
+          "title": "Pausanias, Description of Greece 5.26.1",
+          "publisher": "Theoi Classical Texts Library",
+          "kind": "primary",
+          "url": "https://www.theoi.com/Text/Pausanias5B.html",
+          "says": "Reports the Messenians' own account that the offering commemorated their action with the Athenians on Sphacteria and omitted Sparta's name out of caution."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c54",
+      "claim": "Classical ore-washing installations (ergasteria) in the Soureza valley of the Laurion mining district processed silver-bearing lead ore worked by enslaved labourers until Sparta's fortification of Dekeleia in 413 BC disrupted Attic mining.",
+      "used_in": "web/static/story/peloponnes/direction.json scene 7; content/history/peloponnes/pictures.md scene 7",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 6.91.7 and 7.27.5 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_6",
+          "says": "6.91.7 records Alkibiades advising Sparta that fortifying Dekeleia would cut off Athens' revenues from the Laurion silver mines; 7.27.5 describes the resulting economic paralysis and flight of >20,000 slaves."
+        },
+        {
+          "title": "Classical Silver-Ore Washery in Soureza, Lavrion (documented by Dr. Petros Tzeferis)",
+          "publisher": "Wikimedia Commons",
+          "kind": "archive",
+          "url": "https://commons.wikimedia.org/wiki/File:Level_Washery_in_Soureza_Lavrion_Greece.jpg",
+          "says": "Documents the preserved fifth- to fourth-century BC plastered ore-washing table and cistern system in the Soureza valley of Laurion."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c55",
+      "claim": "The late-fifth-century BC Lenormant marble relief from the Acropolis (Acropolis Museum Inv. 1339) depicts the three banks of rowers of an Athenian trireme, and the inscribed relief stele IG I³ 127 / IG II² 1 (Acropolis Museum Inv. 1333, 405/404 and 403/402 BC) depicts Athena and Hera clasping hands over Athens' decrees granting citizenship to loyal democratic Samos.",
+      "used_in": "web/static/story/peloponnes/story.json facts; web/static/story/quellen.md peloponnes 9; content/history/peloponnes/pictures.md scenes 8 and 9",
+      "sources": [
+        {
+          "title": "Honours for the Samians (IG I³ 127 / IG II² 1 / AIO 796)",
+          "publisher": "Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/AIO/796",
+          "says": "Publishes and translates the 405/404 and 403/402 BC Athenian decrees praising the Samians' loyalty after Aigospotamoi and reaffirming their grant of Athenian citizenship below the Athena-Hera relief."
+        },
+        {
+          "title": "Acropolis Museum Classical Collection (Lenormant Trireme Relief Inv. 1339 and Samian Decree Stele Inv. 1333)",
+          "publisher": "Acropolis Museum, Athens / Wikimedia Commons",
+          "kind": "museum",
+          "url": "https://www.theacropolismuseum.gr/en/content/from-5th-century-bc-end-antiquity",
+          "says": "Dates the Lenormant trireme relief to c. 410-400 BC and documents the Acropolis Museum holdings of late-fifth-century Attic reliefs."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c56",
+      "claim": "The Eetioneia headland guarding the entrance of Piraeus harbour carried Classical fortifications expanded by the oligarchic Four Hundred in 411 BC and demolished along with the Long Walls and Piraeus walls after Athens' surrender in 404 BC (before fourth-century rebuilding).",
+      "used_in": "web/static/story/peloponnes/film.json scene 9; web/static/story/peloponnes/story.json closing; content/history/peloponnes/pictures.md scene 9",
+      "sources": [
+        {
+          "title": "Thucydides, History of the Peloponnesian War 8.90-92 (Crawley)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/History_of_the_Peloponnesian_War/Book_8",
+          "says": "Describes the geography of the Eetioneia mole commanding the mouth of Piraeus harbour and the wall built there by the Four Hundred in 411 BC."
+        },
+        {
+          "title": "Xenophon, Hellenica 2.2.20-23 (Dakyns)",
+          "publisher": "Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Hellenica_(Dakyns)/Book_2",
+          "says": "Records the 404 BC peace requirement and execution of tearing down the Long Walls and the fortifications around Piraeus."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c57",
+      "claim": "The twenty-year-old Athenian cavalryman Dexileos of Thorikos (born 414/413 BC) fell at Corinth in 394/393 BC fighting against Sparta in the Corinthian War and was commemorated both on his family's marble relief stele in the Kerameikos (IG II² 6217) and on the public cavalry memorial (IG II² 5222).",
+      "used_in": "content/history/peloponnes/pictures.md scene 9",
+      "sources": [
+        {
+          "title": "Grave Monument of Dexileos, Son of Lysanias, of Thorikos (IG II² 6217)",
+          "publisher": "Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/IGII2/6217",
+          "says": "Gives the archon-dated epitaph recording Dexileos' birth under Teisandros (414/413 BC) and death at Corinth under Euboulides (394/393 BC) among 'the five horsemen'."
+        },
+        {
+          "title": "State Memorial for Athenian Cavalry Killed at Corinth and Koroneia (IG II² 5222)",
+          "publisher": "Attic Inscriptions Online",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/IGII2/5222",
+          "says": "Independently lists Dexileos on the public polis casualty monument for cavalrymen killed in the Corinthian War in 394/393 BC."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c58",
+      "claim": "Surviving fifth-century BC material witnesses—including Melian terracotta reliefs from c. 450 BC (Met 25.78.26), Classical Attic marble herms (Met 59.11.24), Illyrian-type bronze helmets (Met Object 256132), Thoudippos' 425/424 BC tribute reassessment stele (IG I³ 71), and civic/satrapal coins of Athens, Corinth, Thebes, Mende, Elis/Olympia, Syracuse, Chios, and Tissaphernes—attest the autonomous coinage, military equipment, and imperial administration of the warring states.",
+      "used_in": "web/static/story/peloponnes/story.json facts; content/history/peloponnes/pictures.md scenes 1-7",
+      "sources": [
+        {
+          "title": "Metropolitan Museum of Art Open Access Collection: Melian Terracotta Plaque (25.78.26), Marble Head from a Herm (59.11.24), and Illyrian-Type Bronze Helmet (Object 256132)",
+          "publisher": "The Metropolitan Museum of Art",
+          "kind": "museum",
+          "url": "https://www.metmuseum.org/art/collection/search/251812",
+          "says": "Catalogues and dates the Melian terracotta plaque to c. 450 BC (with companion records 255016 for the late-5th-century BC marble herm head and 256132 for the early-5th-century BC bronze helmet)."
+        },
+        {
+          "title": "Thoudippos' Tribute Reassessment Decrees (IG I³ 71 / AIO 959) and Classical Numismatic Group / Wikimedia Commons Coin Archives",
+          "publisher": "Attic Inscriptions Online; Wikimedia Commons",
+          "kind": "primary",
+          "url": "https://www.atticinscriptions.com/inscription/AIO/959",
+          "says": "AIO 959 publishes the 425/424 BC tribute reassessment inscription; CNG/Commons records document fifth-century coin issues of Athens, Corinth, Thebes, Mende, Olympia, Syracuse, Chios, and Tissaphernes."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    }
+  ]
+}

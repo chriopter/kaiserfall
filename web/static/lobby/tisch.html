@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script src="/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-t>Spiel vorbereiten · Kaiserfall</title>
+<meta name="description" data-t-attr="content" content="Du bist zu einer Partie Kaiserfall eingeladen.">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<meta property="og:title" data-t-attr="content" content="Einladung zu Kaiserfall">
+<meta property="og:description" data-t-attr="content" content="Öffne den Link und nimm Platz.">
+<meta property="og:image" content="https://kaiserfall.com/assets/social.jpg">
+<link rel="stylesheet" href="/theme.css?v=17">
+<link rel="stylesheet" href="/site/site.css?v=12">
+<link rel="stylesheet" href="/lobby/tisch.css?v=72">
+<link rel="stylesheet" href="/lobby/corner.css?v=1">
+<link rel="stylesheet" href="/themes.css?v=3">
+</head>
+<body class="bw-page table">
+<!-- A room before its game: who sits at the table and what will be played. The server sends this page under the room's
+     own address while the table is open, and the game page after the start. -->
+<main id="table"><p class="muted" data-t>Lädt …</p></main>
+<noscript><p data-t>Diese Seite braucht JavaScript.</p></noscript>
+<script defer src="/site/account.js?v=19"></script>
+<script defer src="/site/friends.js?v=19"></script>
+<script type="module" src="/lobby/tisch.js?v=109"></script>
+</body>
+</html>

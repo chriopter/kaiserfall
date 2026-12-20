@@ -1,0 +1,97 @@
+{
+ "id": "bauernkrieg",
+ "title": "Der Bauernkrieg",
+ "war": "Der Deutsche Bauernkrieg",
+ "dates": "1524 – 1526",
+ "briefing": {
+  "headline": "Der Bauernkrieg",
+  "date": "1524 bis 1526",
+  "place": "Südwest-, Mittel- und Alpenraum des Heiligen Römischen Reiches",
+  "facts": [
+   "Juni 1524: In Stühlingen beginnt der Aufstand; 1525 erheben sich weite Teile Süd- und Mitteldeutschlands.",
+   "März 1525: Die Memminger Zwölf Artikel fordern mit der Bibel das Ende der Leibeigenschaft.",
+   "Nicht nur Bauern kämpfen: Auch Handwerker, Stadtbürger und Bergknappen schließen sich an."
+  ],
+  "situation": [
+   "Ostern, 16. April 1525: Der Schwäbische Bund hat bei Leipheim gesiegt und steht vor Weingarten dem Seehaufen gegenüber. Um Ostern fallen Weinsberg, Bamberg, das Unterelsass und in der Osterwoche Fulda an die Haufen; in Mühlhausen regiert ein neuer Rat. Tirol, Salzburg, Lothringen und die Eidgenossen stehen abseits."
+  ],
+  "sides": [
+   {
+    "id": "christliche_vereinigung",
+    "name": "Christliche Vereinigung",
+    "leader": "Ulrich Schmid, Hans Jakob Humpis, Dietrich Hurlewagen und Hans Müller von Bulgenbach; Erasmus Gerber im Elsass",
+    "line": "Bauernbünde am Bodensee, Allgäu und Oberrhein",
+    "human": true,
+    "minor": false,
+    "color": "#2f7d4a",
+    "short": "Christlicher Bund"
+   },
+   {
+    "id": "fraenkische_haufen",
+    "name": "Fränkische Haufen",
+    "leader": "Georg Metzler, Wendel Hipler, Jakob Köhl und Florian Geyer; Matern Feuerbacher",
+    "line": "Haufen an Neckar, Tauber, Main und in Bamberg",
+    "human": false,
+    "minor": false,
+    "color": "#d06a28",
+    "short": "Fränkische Haufen"
+   },
+   {
+    "id": "thueringer_haufen",
+    "name": "Thüringer Haufen",
+    "leader": "Thomas Müntzer und Heinrich Pfeiffer in Mühlhausen; Hans Sippel an der Werra",
+    "line": "Ewiger Rat in Mühlhausen, Aufstand in Fulda",
+    "human": false,
+    "minor": true,
+    "color": "#9b3b72",
+    "short": "Thüringer Haufen"
+   },
+   {
+    "id": "schwaebischer_bund",
+    "name": "Schwäbischer Bund",
+    "leader": "Georg III. Truchsess von Waldburg, oberster Feldhauptmann; Bundesrat in Ulm",
+    "line": "Fürsten und Reichsstädte mit starkem Söldnerheer",
+    "human": false,
+    "minor": false,
+    "color": "#b3261e",
+    "short": "Schwäbischer Bund"
+   },
+   {
+    "id": "habsburg",
+    "name": "Haus Habsburg",
+    "leader": "Erzherzog Ferdinand I. von Österreich, Statthalter im Reich",
+    "line": "regiert Tirol, Vorderösterreich und Württemberg",
+    "human": false,
+    "minor": false,
+    "color": "#d4a62a",
+    "short": "Habsburg"
+   },
+   {
+    "id": "sachsen_hessen",
+    "name": "Sachsen und Hessen",
+    "leader": "Landgraf Philipp I. von Hessen; Herzog Georg von Sachsen; ab Mai Kurfürst Johann",
+    "line": "Fürstenbündnis über die Konfessionsgrenze hinweg",
+    "human": false,
+    "minor": false,
+    "color": "#2f5fa8",
+    "short": "Sachsen und Hessen"
+   }
+  ]
+ },
+ "closing": [
+  "Im Mai und Juni 1525 zerschlugen die Berufsheere des Schwäbischen Bundes, Lothringens, Hessens und Sachsens die Haufen bei Böblingen, Frankenhausen, Zabern, Königshofen und Pfeddersheim. Im Alpenraum kämpften Bergknappen und Bauern unter Michael Gruber und Michael Gaismair bis Juli 1526 weiter. Mehrere Zehntausend Aufständische kamen ums Leben, Hunderte wurden hingerichtet, Städte entmachtet und die Reformation den Landesfürsten unterstellt. Doch vielerorts scheuten Herren fortan willkürliche neue Lasten, und Gemeinden stritten häufiger vor Reichsgerichten um ihr Recht."
+ ],
+ "facts": [
+  "Die Zwölf Artikel von Memmingen wurden im Frühjahr 1525 binnen zwei Monaten rund fünfundzwanzigmal im Reich gedruckt.",
+  "Im zwölften Artikel erklärten sich die Bauern bereit, jede Forderung fallenzulassen, die man ihnen aus der Bibel widerlege.",
+  "Bei Leipheim fanden Archäologen 1994 ein Massengrab mit 26 Skeletten aus der Schlacht vom 4. April 1525, das einzige bisher bekannte des Krieges.",
+  "Vor der Schlacht bei Frankenhausen am 15. Mai 1525 stand ein farbiger Lichtring um die Sonne. Thomas Müntzer deutete ihn als Zeichen Gottes.",
+  "Gegen die Thüringer Bauern verbündeten sich der der Reformation zuneigende Landgraf Philipp von Hessen und der streng katholische Herzog Georg von Sachsen.",
+  "Der Würzburger Bildhauer Tilman Riemenschneider wurde 1525 auf der Festung Marienberg gefoltert. Dass man ihm beide Hände brach, ist eine Legende des 19. Jahrhunderts.",
+  "Das Bild einer schwarz gekleideten Elitetruppe um Florian Geyer entstand erst im 19. und frühen 20. Jahrhundert. Zeitgenössische Quellen nennen ihn vor allem als Unterhändler und Hauptmann im Tauberhaufen.",
+  "Im böhmischen Sankt Joachimsthal erhoben sich im Mai 1525 Tausende Silberbergknappen und erreichten ohne Blutvergießen eine neue Bergordnung.",
+  "Bei Schladming im Ennstal gelang Knappen und Bauern am 3. Juli 1525 einer der wenigen Feldsiege der Aufständischen: Sie nahmen den steirischen Landeshauptmann gefangen.",
+  "Albrecht Dürer veröffentlichte 1525 in Nürnberg den Entwurf einer Denksäule aus Bauerngerät, gekrönt von einem sitzenden Bauern mit einem Schwert im Rücken.",
+  "Amtliche Verlustlisten gab es 1525 nicht. Die oft genannte Zahl von 70 000 bis 100 000 Toten beruht auf Hochrechnungen aus Chroniken und Strafberichten."
+ ]
+}

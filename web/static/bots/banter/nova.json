@@ -1,0 +1,524 @@
+{
+ "start": [
+  [
+   "Anschnallen! Nova ist da!",
+   "Buckle up! Nova's here!",
+   "しっかりつかまって！ノヴァ様の登場よ！"
+  ],
+  [
+   "Wer will zuerst? Egal, ich komme zu allen!",
+   "Who wants to go first? Never mind, I'll visit everyone!",
+   "誰からいく？ま、全員回るけどね！"
+  ],
+  [
+   "Ich bin warmgelaufen. Ihr hoffentlich auch!",
+   "I'm all warmed up. Hope you are too!",
+   "こっちは準備運動バッチリ！そっちは？"
+  ],
+  [
+   "Eine Lücke reicht mir. Mehr brauche ich nicht.",
+   "One gap is all I need.",
+   "隙間ひとつで充分。それがあたし！"
+  ],
+  [
+   "Endlich! Ich sitze hier seit drei Sekunden!",
+   "Finally! I've been waiting three whole seconds!",
+   "やっとね！三秒も待ったんだから！"
+  ],
+  [
+   "Merkt euch den Namen. Ihr hört ihn gleich öfter.",
+   "Remember the name. You'll be hearing it a lot.",
+   "名前、覚えといて。すぐ何度も聞くから！"
+  ],
+  [
+   "Flügel poliert, Laune blendend. Los!",
+   "Wings polished, mood brilliant. Go!",
+   "羽もピカピカ、気分も最高！いくよ！"
+  ],
+  [
+   "Das wird ein Feuerwerk. Ich bringe die Funken.",
+   "This will be fireworks. I'm bringing the sparks.",
+   "花火みたいにいこう！火花はあたし担当！"
+  ]
+ ],
+ "turn": [
+  [
+   "Bühne frei!",
+   "Clear the stage!",
+   "はい、どいたどいた！主役の番よ！"
+  ],
+  [
+   "Wer hat da eine Lücke gelassen? Wie aufmerksam!",
+   "Who left a gap there? How thoughtful!",
+   "あら、隙間発見！気が利くじゃない！"
+  ],
+  [
+   "Bremsen? Hab ich ausbauen lassen.",
+   "Brakes? I had them removed.",
+   "ブレーキ？とっくに外したわ！"
+  ],
+  [
+   "Stillsitzen liegt mir einfach nicht.",
+   "Sitting still just isn't me.",
+   "じっとしてるの、ほんと無理！"
+  ],
+  [
+   "Ich sehe eine Tür. Und einen Teppich dahinter.",
+   "I see a door. And a carpet behind it.",
+   "扉が見える。その奥の赤じゅうたんもね！"
+  ],
+  [
+   "Schneller, höher, meins!",
+   "Faster, higher, mine!",
+   "もっと速く、もっと高く、全部あたしの！"
+  ],
+  [
+   "Verteidigung ist, wenn die anderen dran sind.",
+   "Defence is what happens on other people's turns.",
+   "守り？それは他の人の番にやることよ。"
+  ],
+  [
+   "Kurz gucken, kräftig zuschlagen.",
+   "Quick look, big hit.",
+   "ちらっと見て、ドカンと決める！"
+  ],
+  [
+   "Heute glänze ich besonders. Schaut ruhig hin!",
+   "I'm extra shiny today. Feel free to stare!",
+   "今日のあたし、いつもよりキラキラでしょ？"
+  ],
+  [
+   "So viele Ziele, nur eine Nova. Arme Ziele!",
+   "So many targets, only one Nova. Poor targets!",
+   "的は山ほど、ノヴァは一人。的も大変ね！"
+  ],
+  [
+   "Achtung, es wird windig!",
+   "Careful, it's about to get windy!",
+   "気をつけて、突風が来るよ！"
+  ],
+  [
+   "Wer blinzelt, verpasst meinen Zug.",
+   "Blink and you'll miss my turn.",
+   "まばたきしたら見逃しちゃうよ！"
+  ],
+  [
+   "Planen? Ich nenne das Anlauf nehmen.",
+   "Planning? I call it a run-up.",
+   "計画？あたしは助走って呼んでる。"
+  ],
+  [
+   "Da vorne ist es dünn. Da vorne bin ich gleich.",
+   "It's thin over there. I'll be over there shortly.",
+   "あそこ手薄ね。すぐ行くから待ってて！"
+  ]
+ ],
+ "attack": [
+  [
+   "{land}, mach Platz für mich!",
+   "{land}, make some room for me!",
+   "{land}、場所あけて！あたしが通る！"
+  ],
+  [
+   "{name}, du hast was offen gelassen!",
+   "{name}, you left something open!",
+   "{name}、開けっぱなしだよ！"
+  ],
+  [
+   "Volle Kraft voraus!",
+   "Full power ahead!",
+   "全速前進！"
+  ],
+  [
+   "Da ist die Lücke! Da bin ich!",
+   "There's the gap! There I am!",
+   "隙間みっけ！はい、到着！"
+  ],
+  [
+   "{land} braucht dringend etwas Glanz!",
+   "{land} badly needs some sparkle!",
+   "{land}には輝きが足りないわ！"
+  ],
+  [
+   "Hallo, {name}! Überraschung von links!",
+   "Hello, {name}! Surprise from the left!",
+   "やっほー{name}！左からサプライズ！"
+  ],
+  [
+   "Sturzflug! Haare festhalten!",
+   "Nosedive! Hold on to your hair!",
+   "急降下！髪型、押さえといて！"
+  ],
+  [
+   "Wie ein Komet. Nur hübscher.",
+   "Like a comet. Only prettier.",
+   "彗星みたいでしょ？あたしの方が綺麗だけど！"
+  ],
+  [
+   "{land}? Schaffe ich vor dem Frühstück!",
+   "{land}? I'll have it before breakfast!",
+   "{land}？朝ごはん前に片付ける！"
+  ],
+  [
+   "{name}, schau mal kurz weg! Oder nicht, egal!",
+   "{name}, look away a moment! Or don't, whatever!",
+   "{name}、ちょっとよそ見してて！しなくてもいいけど！"
+  ],
+  [
+   "Zögern können die anderen!",
+   "Let the others hesitate!",
+   "迷うのは他の人に任せた！"
+  ],
+  [
+   "Tempo, Tempo, Treffer!",
+   "Speed, speed, strike!",
+   "速攻、速攻、命中！"
+  ],
+  [
+   "{land} steht gleich auf meiner Autogrammkarte!",
+   "{land} is about to be on my autograph card!",
+   "{land}、もうすぐあたしのサイン入りよ！"
+  ],
+  [
+   "Applaus bitte erst nach der Landung!",
+   "Please hold your applause until I land!",
+   "拍手は着地のあとでお願いね！"
+  ]
+ ],
+ "conquer": [
+  [
+   "{land}! Zack! Und wer kommt jetzt? Wieder ich!",
+   "{land}! Bam! Who's next? Me again!",
+   "{land}、ゲット！次は？もちろんまたあたし！"
+  ],
+  [
+   "Zu einfach! Noch mal!",
+   "Too easy! Again!",
+   "簡単すぎ！もう一回！"
+  ],
+  [
+   "Danke für die offene Tür, {name}!",
+   "Thanks for leaving the door open, {name}!",
+   "{name}、扉を開けといてくれてありがと！"
+  ],
+  [
+   "{land} leuchtet schon viel schöner!",
+   "{land} is glowing already!",
+   "{land}、もう輝き始めてる！"
+  ],
+  [
+   "Das war mein langsamer Angriff.",
+   "That was my slow attack.",
+   "今のはゆっくりバージョンだから。"
+  ],
+  [
+   "Punktlandung!",
+   "Perfect landing!",
+   "着地、満点！"
+  ],
+  [
+   "{name}, warst du gerade Kaffee holen?",
+   "{name}, were you off getting coffee?",
+   "{name}、コーヒーでも取りに行ってた？"
+  ],
+  [
+   "Autogramme gibt es am Ausgang!",
+   "Autographs at the exit!",
+   "サインは出口で配ってまーす！"
+  ],
+  [
+   "{land} in Rekordzeit! Schreibt das jemand auf?",
+   "{land} in record time! Is anyone writing this down?",
+   "{land}、新記録！誰か記録してる？"
+  ],
+  [
+   "Gesehen, geflogen, gewonnen!",
+   "Saw it, flew in, won it!",
+   "見た、飛んだ、勝った！"
+  ],
+  [
+   "Nicht ärgern, {name}! Ich bin eben ich!",
+   "Don't be cross, {name}! I'm just being me!",
+   "怒らないで{name}！あたしってこうなの！"
+  ],
+  [
+   "Und weiter! Der Wind steht gut!",
+   "And on we go! The wind is perfect!",
+   "まだまだ！いい風が吹いてる！"
+  ],
+  [
+   "{land}? Meins! Nächste Frage!",
+   "{land}? Mine! Next question!",
+   "{land}？あたしの！はい次の質問！"
+  ],
+  [
+   "Ich sollte Eintritt verlangen.",
+   "I should be charging admission.",
+   "そろそろ入場料もらおうかな。"
+  ]
+ ],
+ "repelled": [
+  [
+   "Pff. Das war nur der Probeflug.",
+   "Pff. That was just the test flight.",
+   "ふん。今のは試験飛行だから。"
+  ],
+  [
+   "{land} hat Glück. Ich hatte Gegenwind!",
+   "{land} got lucky. I had a headwind!",
+   "{land}は運がいいね。向かい風だったの！"
+  ],
+  [
+   "Autsch, mein Flügel! Der war frisch poliert!",
+   "Ouch, my wing! I'd just polished that!",
+   "いたっ、羽が！磨いたばっかりなのに！"
+  ],
+  [
+   "Ich habe absichtlich gewackelt. Für die Spannung.",
+   "I wobbled on purpose. For the suspense.",
+   "わざとよ、わざと。盛り上げるため！"
+  ],
+  [
+   "{land}, wir zwei sind noch nicht fertig!",
+   "{land}, you and I aren't finished!",
+   "{land}、まだ終わってないからね！"
+  ],
+  [
+   "Wer hat diese Mauer da hingestellt?",
+   "Who put that wall there?",
+   "ちょっと、誰がこんな所に壁を？"
+  ],
+  [
+   "Landung verschoben!",
+   "Landing postponed!",
+   "着陸、延期！"
+  ],
+  [
+   "{land} wollte wohl eine Zugabe!",
+   "{land} clearly wants an encore!",
+   "{land}はアンコールがほしいのね！"
+  ],
+  [
+   "Sogar mein Abprallen sah gut aus.",
+   "Even my bounce looked good.",
+   "跳ね返され方まで絵になるでしょ？"
+  ],
+  [
+   "Na schön. Nächstes Mal mit mehr Schwung!",
+   "All right. More momentum next time!",
+   "いいわ。次はもっと勢いつける！"
+  ]
+ ],
+ "lost": [
+  [
+   "He! Ich war gerade woanders glänzen!",
+   "Hey! I was busy shining elsewhere!",
+   "ちょっと！よそで輝いてる最中だったのに！"
+  ],
+  [
+   "{name}! Das ist doch mein Trick!",
+   "{name}! That's my trick!",
+   "{name}！それ、あたしの得意技！"
+  ],
+  [
+   "{land}? Da war ich eh schon durch!",
+   "{land}? I was finished with it anyway!",
+   "{land}？もう飽きてたからいいもん！"
+  ],
+  [
+   "Frech. Gefällt mir. Gibt trotzdem Ärger!",
+   "Cheeky. I like it. You're still in trouble!",
+   "生意気ね。好きだけど、覚悟して！"
+  ],
+  [
+   "Warte nur, {name}, ich bin gleich zurück!",
+   "Just wait, {name}, I'll be right back!",
+   "待ってなさい{name}、すぐ戻るから！"
+  ],
+  [
+   "Eine Lücke bei mir? Unerhört!",
+   "A gap in my lines? Outrageous!",
+   "あたしに隙間？ありえない！"
+  ],
+  [
+   "{land} weg, Laune weg, Anlauf!",
+   "{land} gone, mood gone, run-up time!",
+   "{land}が消えた、機嫌も消えた、助走開始！"
+  ],
+  [
+   "{name}, genieß es. Du hast einen Zug lang Zeit!",
+   "Enjoy it, {name}. You've got one turn!",
+   "{name}、楽しんで。一ターンだけね！"
+  ],
+  [
+   "Verteidigen ist so langweilig. Da habt ihr es!",
+   "Defending is so boring. And there you have it!",
+   "だって守るの退屈なんだもん。ほらこうなる！"
+  ],
+  [
+   "Das zählt nicht, die Sonne hat geblendet!",
+   "Doesn't count, the sun was in my eyes!",
+   "ノーカウント！太陽がまぶしかったの！"
+  ],
+  [
+   "Nicht schlecht, {name}! Fast wie ich!",
+   "Not bad, {name}! Almost like me!",
+   "やるじゃない、{name}！あたしの次にね！"
+  ],
+  [
+   "{land} hole ich mir im Vorbeiflug zurück!",
+   "{land}? I'll grab it back on the fly-by!",
+   "{land}は通りすがりに取り返す！"
+  ],
+  [
+   "Grrr! Wo ist mein Helm?",
+   "Grrr! Where's my helmet?",
+   "むきーっ！あたしの兜どこ！？"
+  ],
+  [
+   "Auch Sterne flackern mal kurz.",
+   "Even stars flicker now and then.",
+   "星だってたまには瞬くものよ。"
+  ]
+ ],
+ "continent": [
+  [
+   "{land}! Alles meins! Scheinwerfer an!",
+   "{land}! All mine! Spotlights on!",
+   "{land}は全部あたしの！照明さん、ライト！"
+  ],
+  [
+   "Ein ganzer Kontinent? Guter Anfang!",
+   "A whole continent? Good start!",
+   "大陸ひとつ？出だしは上々ね！"
+  ],
+  [
+   "{land} im Sturm! Wie denn sonst?",
+   "{land} by storm! How else?",
+   "{land}を一気に制覇！他にやり方ある？"
+  ],
+  [
+   "Jetzt auch noch gut im Sammeln! Unfassbar, ich!",
+   "Now I'm good at collecting too! Unbelievable, me!",
+   "集めるのまで上手いなんて、あたしって何者？"
+  ],
+  [
+   "{land} wird umbenannt. Novaland klingt gut!",
+   "{land} gets a new name. Novaland sounds good!",
+   "{land}は改名ね。「ノヴァランド」とか！"
+  ],
+  [
+   "Hoch die Flügel, das war Weltklasse!",
+   "Wings up, that was world class!",
+   "羽を上げて！今のは世界レベル！"
+  ]
+ ],
+ "cards": [
+  [
+   "Karten auf den Tisch, Motor an!",
+   "Cards on the table, engines on!",
+   "カードどーん！エンジン始動！"
+  ],
+  [
+   "Nachtanken! Jetzt wird es richtig schnell!",
+   "Refuelled! Now it gets really fast!",
+   "燃料満タン！ここから本気の速さよ！"
+  ],
+  [
+   "Mein Fanclub ist da!",
+   "My fan club has arrived!",
+   "あたしのファンクラブが到着！"
+  ],
+  [
+   "Drei Asse im Ärmel. Na ja, drei Karten!",
+   "Three aces up my sleeve. Well, three cards!",
+   "切り札三枚！まあ、普通のカードだけど！"
+  ],
+  [
+   "Neue Truppen! Könnt ihr mithalten?",
+   "New troops! Can you keep up?",
+   "新入りたち、あたしについて来れる？"
+  ],
+  [
+   "Sparen war gestern. Heute wird ausgegeben!",
+   "Saving was yesterday. Today we spend!",
+   "貯金は昨日まで。今日はパーッといくよ！"
+  ]
+ ],
+ "out": [
+  [
+   "Abgang mit Salto! Vergesst mich nicht!",
+   "Exit with a somersault! Don't forget me!",
+   "宙返りで退場！忘れないでよね！"
+  ],
+  [
+   "Sternschnuppen sind kurz, aber alle schauen hin.",
+   "Shooting stars are brief, but everyone looks.",
+   "流れ星は短いけど、みんな見上げるでしょ？"
+  ],
+  [
+   "Ich gehe nicht unter. Ich hole nur weit aus!",
+   "I'm not going down. Just a very long run-up!",
+   "負けじゃない。すっごく長い助走よ！"
+  ],
+  [
+   "Na gut! Aber Zugabe beim nächsten Spiel!",
+   "Fine! But there's an encore next game!",
+   "もう！次の試合でアンコールだからね！"
+  ]
+ ],
+ "kill": [
+  [
+   "{name}, toller Kampf! Autogramm gefällig?",
+   "{name}, great fight! Want an autograph?",
+   "{name}、最高の勝負だった！サインいる？"
+  ],
+  [
+   "Und damit verlässt {name} die Bühne! Applaus!",
+   "And with that, {name} leaves the stage! Applause!",
+   "ここで{name}が退場！みんな拍手！"
+  ],
+  [
+   "Eine Konkurrenz weniger, mehr Licht für mich!",
+   "One rival fewer, more light for me!",
+   "ライバルが減って、照明はあたしに集中！"
+  ],
+  [
+   "Kopf hoch, {name}! Gegen mich ist das normal!",
+   "Chin up, {name}! Against me, that's normal!",
+   "元気出して{name}！相手があたしじゃ仕方ない！"
+  ]
+ ],
+ "reply": [
+  [
+   "Fanpost! Ich liebe Fanpost!",
+   "Fan mail! I love fan mail!",
+   "ファンレター？大好き！"
+  ],
+  [
+   "Red ruhig weiter, ich nehme derweil Anlauf!",
+   "Keep talking, I'll take my run-up!",
+   "続けて続けて！その間に助走するから！"
+  ],
+  [
+   "Ha! Du gefällst mir!",
+   "Ha! I like you!",
+   "あはは！気に入った！"
+  ],
+  [
+   "Kurzfassung bitte, ich bin im Anflug!",
+   "Short version please, I'm on approach!",
+   "手短にお願い、いま飛行中なの！"
+  ],
+  [
+   "Klar! Was auch immer du gesagt hast!",
+   "Sure! Whatever it was you said!",
+   "オッケー！何の話か知らないけど！"
+  ],
+  [
+   "Mutig, mich mitten im Flug anzusprechen!",
+   "Brave of you to talk to me in mid-flight!",
+   "飛んでるあたしに話しかけるとは、度胸あるね！"
+  ]
+ ]
+}

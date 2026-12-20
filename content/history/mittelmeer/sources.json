@@ -1,0 +1,867 @@
+{
+  "scenario": "mittelmeer",
+  "checked": "2026-12-16",
+  "method": "Check A settled and updated by Check B. Only web search and repository files were available (no shell, no browser). Exact URLs appear only where confirmed verbatim in search results or repository files (quellen.md, pictures.json, dossier.md); otherwise 'url' is null and 'publisher' names the confirmed domain. All Wikipedia citations from Check A were replaced with primary, scholarly, museum, or encyclopedia sources. Claims are 'confirmed' only where two independent (or clearly noted partially dependent) sources support them; errors in film.json, story.json, spec.json, or dossier.md remain 'disputed' with replacements listed in check-b.md.",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Carthage lost Sicily in the First Punic War (241 BC) and was forced to cede Sardinia and Corsica to Rome in 238/237 BC during or after the Mercenary War.",
+      "used_in": "film.json scene 1 sentence 2; spec.json region sardinien; dossier.md Vorgeschichte",
+      "sources": [
+        {"title": "Polybius, Histories 1.88 (Paton)", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html", "says": "After the mercenary revolt Rome threatened war; Carthage ceded Sardinia and paid an extra 1,200 talents."},
+        {"title": "Livy, Periochae 20 / Overview of the Mercenary War and Sardinia", "publisher": "livius.org; corvinus.nl (domains seen in search)", "kind": "primary", "url": null, "says": "Rome took Sardinia and Corsica in 238/237 BC and later created a praetor for Sardinia alongside Sicily."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius himself calls the seizure of Sardinia unjust; this belongs in a balanced account."
+    },
+    {
+      "id": "c02",
+      "claim": "Hamilcar Barca went to Spain in 237 BC and took his nine-year-old son Hannibal with him; the story of the oath comes from Hannibal's own later account as reported by Polybius.",
+      "used_in": "dossier.md Vorgeschichte",
+      "sources": [
+        {"title": "Polybius, Histories 3.11 and 15.19", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Hannibal tells Antiochus that at nine he swore at the altar never to be a friend of Rome before going to Spain with his father (15.19 confirms he left aged nine)."},
+        {"title": "Livy 21.1 and Cornelius Nepos, Hannibal 2", "publisher": "Wikisource; attalus.org / dickinson.edu (domains seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Livy relates the tradition of nine-year-old Hannibal's oath; Nepos repeats the story told to Antiochus."}
+      ],
+      "status": "confirmed",
+      "note": "All accounts trace back to Hannibal's own story to Antiochus; there is no independent Carthaginian witness for the oath itself, as dossier.md notes."
+    },
+    {
+      "id": "c03",
+      "claim": "Hasdrubal (Hamilcar's son-in-law) agreed with Rome around 226/225 BC that Carthaginians would not cross the Ebro in arms; he was murdered in 221 BC.",
+      "used_in": "dossier.md Vorgeschichte; spec.json region ilergeten",
+      "sources": [
+        {"title": "Polybius, Histories 2.13 and 3.27", "publisher": "LacusCurtius, University of Chicago (domain seen in search for 2.13)", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Treaty with Hasdrubal: not to cross the Iberus in arms; 3.27 repeats it."},
+        {"title": "Hannibal Barca", "publisher": "Jona Lendering, Livius.org", "kind": "scholarly", "url": "https://www.livius.org/articles/person/hannibal-3-barca/", "says": "Hasdrubal expanded mostly by diplomacy, was murdered in 221; the army acclaimed Hannibal."},
+        {"title": "Hasdrubal the Fair", "publisher": "britannica.com (domain seen in search)", "kind": "encyclopedia", "url": null, "says": "Governed eight years after Hamilcar, murdered in 221 BC."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c04",
+      "claim": "In 221 BC the army in Spain acclaimed Hannibal as commander at the age of 26.",
+      "used_in": "film.json scene 2 sentence 1; dossier.md Vorgeschichte",
+      "sources": [
+        {"title": "Polybius, Histories 15.19", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html", "says": "Past forty-five in 202 BC, which puts his birth around 247 and makes him 25 or 26 in 221."},
+        {"title": "Cornelius Nepos, Hannibal 3.2", "publisher": "gottwein.de (domain seen in search)", "kind": "primary", "url": null, "says": "Made commander when younger than 25 (minor quinque et viginti annis natus)."}
+      ],
+      "status": "disputed",
+      "note": "Exact age not attested; check-b.md proposes 'etwa 25-jährig'."
+    },
+    {
+      "id": "c05",
+      "claim": "Hannibal took Saguntum by storm after eight months; captives were distributed to the soldiers, goods sent to Carthage, and according to Livy all adults were ordered killed.",
+      "used_in": "film.json scene 2 sentences 2-3; dossier.md Vorgeschichte, Gewalt gegen die Bevölkerung",
+      "sources": [
+        {"title": "Polybius, Histories 3.17", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Eight months of siege; money kept for the war, captives distributed by rank, goods sent to Carthage."},
+        {"title": "Livy, From the Founding of the City 21.14-15 (Roberts)", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Order to kill all adults; prisoners given to soldiers; some writers give eight months."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent; Livy adds the order to kill all adults."
+    },
+    {
+      "id": "c06",
+      "claim": "Whether the attack on Saguntum broke a treaty, and what kind of bond Saguntum had with Rome, was disputed already in antiquity.",
+      "used_in": "film.json scene 2 sentence 5; dossier.md Streitfragen 4",
+      "sources": [
+        {"title": "Polybius, Histories 3.29-30", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Sets out Carthaginian and Roman arguments; says Saguntum had put itself under Roman protection years before Hannibal."},
+        {"title": "Hannibal Barca", "publisher": "Jona Lendering, Livius.org", "kind": "scholarly", "url": "https://www.livius.org/articles/person/hannibal-3-barca/", "says": "Discusses the war-guilt question around Saguntum and the Ebro treaty."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c07",
+      "claim": "Rome sent an embassy to Carthage demanding Hannibal's surrender; the Carthaginian council refused and war was declared.",
+      "used_in": "film.json scene 2 sentence 4; story.json briefing.facts 1; dossier.md Vorgeschichte",
+      "sources": [
+        {"title": "Livy 21.18", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Embassy asks whether Hannibal acted on public authority; toga scene; war declared."},
+        {"title": "Polybius, Histories 3.33", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "The Roman envoy declares war in the Carthaginian senate."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent."
+    },
+    {
+      "id": "c08",
+      "claim": "In spring 218 BC Syracuse, the Celts of the Po valley, Macedon and the Numidians were all waiting to see which side fortune favoured.",
+      "used_in": "story.json briefing.situation",
+      "sources": [
+        {"title": "Livy 21.49-51; 22.37", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Hiero II warns the consul of the Carthaginian fleet in 218, promises grain and clothing; in 216 sends grain and troops to Ostia (Book 22)."},
+        {"title": "Polybius, Histories 3.34 and 3.40", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Celtic envoys promise Hannibal support before he leaves; the Boii rise in 218 against Placentia and Cremona."}
+      ],
+      "status": "disputed",
+      "note": "Error for Syracuse (active Roman ally) and the Celts (already promised support and Boii revolted in 218); see check-b.md for replacement."
+    },
+    {
+      "id": "c09",
+      "claim": "Rome planned to fight in Spain (Publius Scipio) and to invade Africa from Sicily (Sempronius).",
+      "used_in": "film.json scene 3 sentence 1; dossier.md Die Seiten",
+      "sources": [
+        {"title": "Livy 21.17", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Lots: Spain to P. Cornelius Scipio, Africa with Sicily to Ti. Sempronius."},
+        {"title": "Polybius, Histories 3.41", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Publius sails for Iberia with 60 ships and Tiberius Sempronius for Africa (via Sicily) with 160 quinqueremes."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent."
+    },
+    {
+      "id": "c10",
+      "claim": "Hannibal had 37 elephants at the Rhône and ferried them across on rafts.",
+      "used_in": "film.json scene 3 sentence 2; story.json facts 9; dossier.md Phase 1",
+      "sources": [
+        {"title": "Polybius, Histories 3.42 and 3.46", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "How to get the elephants, thirty-seven in number, across; rafts covered with earth."},
+        {"title": "Appian, Hannibalic War 4", "publisher": "Loeb Classical Library (domain loebclassics.com seen in search)", "kind": "primary", "url": null, "says": "Hannibal set out with thirty-seven elephants."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c11",
+      "claim": "Polybius gives fifteen days for the crossing of the Alps and five months for the whole march from New Carthage.",
+      "used_in": "film.json scene 3 sentence 3; dossier.md Phase 1",
+      "sources": [
+        {"title": "Polybius, Histories 3.56", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Five months from New Carthage, fifteen days in the Alps."},
+        {"title": "Livy 21.38", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Cites authorities giving five months from New Carthage and fifteen days crossing the Alps."}
+      ],
+      "status": "confirmed",
+      "note": "Livy relies on Polybius or shared tradition for the fifteen-day and five-month counts."
+    },
+    {
+      "id": "c12",
+      "claim": "Hannibal reached the Po valley with 12,000 African and 8,000 Iberian foot and no more than 6,000 horse, figures Polybius took from Hannibal's bronze tablet at Cape Lacinium.",
+      "used_in": "film.json scene 3 sentence 5; story.json facts 2; dossier.md Phase 1",
+      "sources": [
+        {"title": "Polybius, Histories 3.33 and 3.56", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "3.33: bronze tablet at the Lacinian promontory; 3.56: 12,000 Libyan and 8,000 Iberian foot, <=6,000 horse, as stated in Hannibal's inscription."},
+        {"title": "Livy 21.38", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Lowest estimate of the arrival: 20,000 foot and 6,000 horse."}
+      ],
+      "status": "confirmed",
+      "note": "Livy 21.38 gives the same minimum figure; 3.56 explicitly states the arrival numbers came from the Lacinium inscription."
+    },
+    {
+      "id": "c13",
+      "claim": "Livy found the figures for Hannibal's army 'hopelessly at variance': from 20,000 foot and 6,000 horse up to 100,000 foot and 20,000 horse (26,000 to 120,000 men).",
+      "used_in": "story.json facts 3; dossier.md Streitfragen 2",
+      "sources": [
+        {"title": "Livy 21.38 (Roberts)", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "'The authorities are hopelessly at variance'; highest 100,000 + 20,000, lowest 20,000 + 6,000; Cincius 80,000 + 10,000."},
+        {"title": "Polybius, Histories 3.56", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Corroborates the lower figure (20,000 foot and <=6,000 horse)."}
+      ],
+      "status": "confirmed",
+      "note": "The full variance range up to 100,000 + 20,000 is reported solely by Livy 21.38."
+    },
+    {
+      "id": "c14",
+      "claim": "Modern accounts give higher figures for the arrival, e.g. Lendering 38,000 foot and 8,000 horse.",
+      "used_in": "dossier.md Streitfragen 2",
+      "sources": [
+        {"title": "Polybius, Histories 3.60", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Hannibal started from the Rhône with 38,000 foot and more than 8,000 horse and lost about half in the passes."},
+        {"title": "Hannibal Barca", "publisher": "Jona Lendering, Livius.org", "kind": "scholarly", "url": "https://www.livius.org/articles/person/hannibal-3-barca/", "says": "States 38,000 infantry and 8,000 cavalry reached the Po near Turin after crossing the Alps."}
+      ],
+      "status": "disputed",
+      "note": "Error: the figure is Polybius' number for departing the Rhône, not a modern estimate for the arrival. Replacement in check-b.md."
+    },
+    {
+      "id": "c15",
+      "claim": "Which Alpine pass Hannibal used is unresolved; candidates include Little St Bernard, Col du Clapier, Mont Cenis, Montgenèvre and Col de la Traversette; the 2016 soil study for the Traversette is not generally accepted.",
+      "used_in": "film.json scene 3 sentence 4; story.json facts 1; dossier.md Streitfragen 1; spec.json region alpen",
+      "sources": [
+        {"title": "Hannibal in the Alps", "publisher": "Jona Lendering, Livius.org", "kind": "scholarly", "url": "https://www.livius.org/articles/person/hannibal-3-barca/hannibal-in-the-alps/", "says": "Discusses the route and the competing passes."},
+        {"title": "W. C. Mahaney et al. 2016 (Archaeometry) and M. & S. Kuhle critique (Archaeometry)", "publisher": "researchgate.net; cambridge.org (domains seen in search)", "kind": "scholarly", "url": null, "says": "Mahaney et al. 2016 report mass animal deposition layer below the Traversette; Kuhle & Kuhle and classicists dispute the geomorphology and attribution."}
+      ],
+      "status": "confirmed",
+      "note": "dossier.md should cite Mahaney et al. 2016 and Kuhle & Kuhle instead of Wikipedia."
+    },
+    {
+      "id": "c16",
+      "claim": "Many Celts recently subdued by Rome joined Hannibal; the Insubres had been defeated in 222 BC and the Boii rose in 218 against the new colonies Placentia and Cremona.",
+      "used_in": "film.json scene 3 sentence 6; spec.json regions insubrer, boier; story.json side kelten",
+      "sources": [
+        {"title": "Polybius, Histories 2.34, 3.40 and 3.67", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Consuls of 222 defeat the Insubres and take Mediolanum (2.34); Boii revolt against Placentia and Cremona (3.40); Celtic desertions after Ticinus (3.67)."},
+        {"title": "Livy 21.25 and Plutarch, Life of Marcellus", "publisher": "Wikisource; biblico.it (domain seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Livy 21.25 details the Boii uprising against Placentia and flight to Mutina; Plutarch covers Marcellus' 222 BC campaign against the Insubres."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c17",
+      "claim": "About 14,000 Gauls joined Hannibal after the first cavalry engagement.",
+      "used_in": "dossier.md Die Seiten (Kelten)",
+      "sources": [
+        {"title": "Hannibal Barca", "publisher": "Jona Lendering, Livius.org", "kind": "scholarly", "url": "https://www.livius.org/articles/person/hannibal-3-barca/", "says": "Claims 14,000 Gauls volunteered after the Ticinus."},
+        {"title": "Polybius 3.67 and Livy 21.48", "publisher": "LacusCurtius, University of Chicago; Wikisource", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Both give 2,000 Celtic foot and 200 horse deserting from the Roman camp after Ticinus; neither gives 14,000."}
+      ],
+      "status": "disputed",
+      "note": "Only Lendering gives 14,000; no ancient passage found. Replacement in check-b.md."
+    },
+    {
+      "id": "c18",
+      "claim": "Hannibal defeated a Roman army at the Trebia in December 218 BC.",
+      "used_in": "film.json scene 4 sentence 1; dossier.md Phase 2; spec.json features",
+      "sources": [
+        {"title": "Polybius, Histories 3.72", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Battle around the winter solstice in snow and sleet."},
+        {"title": "Livy 21.54-56 and Britannica", "publisher": "Wikisource; britannica.com (domain seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Livy narrates the battle in freezing winter weather; Britannica dates it to December 218 BC."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent."
+    },
+    {
+      "id": "c19",
+      "claim": "In 217 BC Hannibal ambushed a Roman army at Lake Trasimene; the consul Flaminius was killed.",
+      "used_in": "film.json scene 4 sentence 2; dossier.md Phase 2; spec.json region etrurien",
+      "sources": [
+        {"title": "Livy 22.4-7", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_22", "says": "Ambush in the fog by the lake; Flaminius falls."},
+        {"title": "Polybius, Histories 3.82-84", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Ambush in morning mist between hills and Lake Trasimene; Flaminius and most of the Roman force killed."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent; Britannica also confirms 217 BC."
+    },
+    {
+      "id": "c20",
+      "claim": "In August 216 BC Hannibal enveloped and destroyed a much larger Roman army at Cannae (about 80,000 Romans against about 50,000).",
+      "used_in": "film.json scene 4 sentence 3; dossier.md Phase 2",
+      "sources": [
+        {"title": "Polybius, Histories 3.113-114", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Romans about 80,000 foot and over 6,000 horse; Hannibal about 40,000 foot and 10,000 horse."},
+        {"title": "Livy 22.44-49 and Aulus Gellius, Noctes Atticae 5.17", "publisher": "Wikisource; topostext.org (domain seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_22", "says": "Livy recounts the envelopment and destruction; Gellius 5.17 dates the battle to 2 August (Roman calendar)."}
+      ],
+      "status": "confirmed",
+      "note": "'August' is the pre-Julian Roman calendar date, which did not necessarily match solar August; check-b.md proposes 'Im Sommer 216 v. Chr.'."
+    },
+    {
+      "id": "c21",
+      "claim": "Livy gives about 48,000 dead at Cannae (45,500 foot, 2,700 horse), Polybius about 70,000; modern scholars tend towards the lower figure.",
+      "used_in": "film.json scene 4 sentence 4; story.json facts 10; dossier.md Phase 2, Streitfragen 3",
+      "sources": [
+        {"title": "Livy 22.49", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_22", "says": "45,500 infantry and 2,700 cavalry killed (~48,200 total)."},
+        {"title": "Polybius, Histories 3.117", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "About 70,000 fell, about 10,000 captured."},
+        {"title": "J. F. Lazenby, Hannibal's War / A. Goldsworthy, Cannae", "publisher": "acoup.blog; dickinson.edu (domains seen in search)", "kind": "scholarly", "url": null, "says": "Lazenby notes mathematical discrepancies in Polybius' 70,000 and prefers Livy's breakdown or total loss reading; Goldsworthy reviews the ~48,000-50,000+ range."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c22",
+      "claim": "After Cannae Capua and much of southern Italy went over to Hannibal; Philip V of Macedon made an alliance with him in 215 BC, whose text Polybius preserves and which assumes Rome survives the war.",
+      "used_in": "film.json scene 5 sentences 1-2; story.json facts 4, side makedonien; dossier.md Die Seiten, Phase 3",
+      "sources": [
+        {"title": "Polybius, Histories 7.9", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/7*.html", "says": "Oath of Hannibal and Philip; if Rome asks for peace, it must give up Corcyra, Apollonia, Epidamnus, Pharos and other places and never make war on Philip."},
+        {"title": "Livy, Book 23 and First Macedonian War overview", "publisher": "Wikisource; historyofwar.org (domain seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_23", "says": "Defection of Capua and southern Italian cities; treaty of 215 BC between Hannibal and Philip V."}
+      ],
+      "status": "confirmed",
+      "note": "That the treaty shows Hannibal's war aims is an interpretation, though a standard one."
+    },
+    {
+      "id": "c23",
+      "claim": "Hiero II of Syracuse remained Rome's ally until his death in 215 BC; his grandson Hieronymus turned to Carthage and was murdered in 214, after which Syracuse went over to Carthage.",
+      "used_in": "story.json side syrakus; spec.json region syrakus; dossier.md Die Seiten",
+      "sources": [
+        {"title": "Livy, Book 24", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_24", "says": "Hieronymus, the envoys Hippocrates and Epicydes, his murder at Leontini, and the defection."},
+        {"title": "Hiero II", "publisher": "oxfordreference.com; britannica.com (domains seen in search)", "kind": "encyclopedia", "url": null, "says": "Loyal ally of Rome, died 215 BC."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c24",
+      "claim": "A Carthaginian-backed revolt on Sardinia in 215 BC failed.",
+      "used_in": "spec.json region sardinien; dossier.md Phase 3",
+      "sources": [
+        {"title": "Livy 23.40-41", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_23", "says": "Hampsicora and Hasdrubal the Bald defeated by T. Manlius Torquatus near Caralis."},
+        {"title": "Bellum Sardum", "publisher": "sardegnacultura.it; romanbattles.org (domains seen in search)", "kind": "museum", "url": null, "says": "Same events."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c25",
+      "claim": "Tarentum was betrayed to Hannibal in 212 (or 213) BC; the citadel stayed Roman; Rome retook the city in 209 BC and according to Livy enslaved 30,000 people.",
+      "used_in": "film.json scene 6 sentence 4; story.json facts 11; spec.json region tarent; dossier.md Gewalt",
+      "sources": [
+        {"title": "Livy 25.8-11 and 27.16", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_27", "says": "25.8-11 notes disagreement over 213 vs 212; 27.16 reports armed and unarmed killed, 30,000 slaves taken, 3,080 pounds of gold."},
+        {"title": "Polybius 8.24-34", "publisher": "uchicago.edu; romanbattles.org (domains seen in search)", "kind": "primary", "url": null, "says": "Philemenus and Nico betray the city; citadel held by the Romans."}
+      ],
+      "status": "confirmed",
+      "note": "The 30,000 figure is Livy 27.16 only; the film rightly says it cannot be checked."
+    },
+    {
+      "id": "c26",
+      "claim": "Archimedes helped defend Syracuse; when Marcellus took the city in 212 BC a soldier killed him, and the city was plundered.",
+      "used_in": "film.json scene 6 sentence 1; story.json facts 5; dossier.md Phase 4, Gewalt",
+      "sources": [
+        {"title": "Livy 25.31", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_25", "says": "City given up to plunder; Archimedes killed by a soldier who did not know him; Marcellus grieved."},
+        {"title": "Polybius 8.5-7", "publisher": "LacusCurtius, University of Chicago (domain seen in search)", "kind": "primary", "url": null, "says": "Archimedes' machines repel Marcellus' attacks by land and sea."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c27",
+      "claim": "Capua surrendered in 211 BC; Rome executed leading senators and sold most citizens into slavery.",
+      "used_in": "film.json scene 6 sentence 2; spec.json region kampanien; dossier.md Gewalt",
+      "sources": [
+        {"title": "Livy 26.16", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_26", "says": "Seventy leading senators executed, about 300 nobles imprisoned, the rest of the citizens sold; Capua kept without senate or magistrates."},
+        {"title": "Hannibal Barca", "publisher": "Jona Lendering, Livius.org", "kind": "scholarly", "url": "https://www.livius.org/articles/person/hannibal-3-barca/", "says": "Fall of Capua in 211."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c28",
+      "claim": "In 211 BC Hannibal marched to Rome to relieve Capua but never attacked the city.",
+      "used_in": "spec.json region latium; dossier.md Phase 4",
+      "sources": [
+        {"title": "Livy 26.7-11", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_26", "says": "Camp near the Anio about three miles from Rome; no assault; siege of Capua not lifted."},
+        {"title": "Polybius 9.5-7", "publisher": "uchicago.edu (domain seen in search)", "kind": "primary", "url": null, "says": "March through Samnium, camp near Rome, failure to draw off the besiegers."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c29",
+      "claim": "In 211 BC both elder Scipios were defeated and killed in Spain after their Celtiberian mercenaries had been bribed to leave.",
+      "used_in": "spec.json region keltiberien; dossier.md Phase 4",
+      "sources": [
+        {"title": "Livy 25.33-36", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_25", "says": "Hasdrubal bribes the Celtiberians to go home; both Publius and Gnaeus Scipio are defeated and killed."},
+        {"title": "Appian, The Spanish Wars (Iberica) 16", "publisher": "Loeb Classical Library (domain loebclassics.com seen in search)", "kind": "primary", "url": null, "says": "Both Scipios defeated and killed in Iberia in 211 BC."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c30",
+      "claim": "Publius Cornelius Scipio took New Carthage, Carthage's main base in Spain, in 209 BC.",
+      "used_in": "film.json scene 6 sentence 3; spec.json region neukarthago; dossier.md Phase 4, Entscheidende Momente",
+      "sources": [
+        {"title": "Polybius 10.8-16", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10*.html", "says": "Capture in one day; arsenal, money and hostages."},
+        {"title": "Capture of New Carthage, chronology", "publisher": "loebclassics.com; britannica.com (domains seen in search)", "kind": "scholarly", "url": null, "says": "Modern consensus 209 BC; Livy's chronology gives 210."}
+      ],
+      "status": "confirmed",
+      "note": "film.json and dossier.md leave out the massacre that Scipio ordered (Polybius 10.15); see check-b.md."
+    },
+    {
+      "id": "c31",
+      "claim": "In 207 BC Hasdrubal brought a second army over the Alps; two consuls defeated him at the Metaurus, he fell, and according to Livy his head was thrown before Hannibal's outposts.",
+      "used_in": "film.json scene 7 sentences 1-3; spec.json region umbrien; dossier.md Phase 4",
+      "sources": [
+        {"title": "Livy 27.47-51", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_27", "says": "Nero and Livius Salinator defeat Hasdrubal; Nero has Hasdrubal's head thrown before Hannibal's outposts."},
+        {"title": "Second Punic War", "publisher": "Mark Cartwright, World History Encyclopedia (29 May 2016); britannica.com", "kind": "encyclopedia", "url": "https://www.worldhistory.org/Second_Punic_War/", "says": "Consuls C. Claudius Nero and M. Livius Salinator defeat and kill Hasdrubal at the Metaurus in 207 BC."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c32",
+      "claim": "Scipio won at Ilipa in 206 BC, ending Carthaginian rule in Spain.",
+      "used_in": "film.json scene 7 sentence 4; spec.json region turdetanien; dossier.md Phase 4",
+      "sources": [
+        {"title": "Livy 28.12-16", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_28", "says": "Battle of Ilipa and collapse of the Carthaginian position."},
+        {"title": "Polybius 11.20-24", "publisher": "uchicago.edu (domain seen in search)", "kind": "primary", "url": null, "says": "Same battle; Carthaginian army about 70,000 foot."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c33",
+      "claim": "Hannibal's brother Mago landed in Liguria (Genua) in 205 BC after wintering on Minorca.",
+      "used_in": "spec.json region ligurien",
+      "sources": [
+        {"title": "Livy 28.46", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_28", "says": "Mago sails from Minorca and takes Genua."},
+        {"title": "Mago", "publisher": "livius.org (domain seen in search)", "kind": "scholarly", "url": null, "says": "Winter at Portus Magonis, landing in Liguria 205."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c34",
+      "claim": "Of the Numidian kingdoms, the eastern Massylii under Gala sided with Carthage and the western Masaesylii under Syphax allied with Rome in 213 BC; later Massinissa went over to Rome (206) and Syphax to Carthage.",
+      "used_in": "film.json scene 8 sentence 2; story.json side numider, facts 6; spec.json regions massylier, masaesylier; dossier.md Die Seiten",
+      "sources": [
+        {"title": "Livy 24.48-49", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_24", "says": "Scipios' envoys win Syphax; Carthage turns to Gala; young Massinissa defeats Syphax."},
+        {"title": "Syphax", "publisher": "Jona Lendering, Livius.org", "kind": "scholarly", "url": "https://www.livius.org/articles/person/syphax/", "says": "King of the Masaesylians, first courted by Rome, later Carthage's ally, captured 203."}
+      ],
+      "status": "confirmed",
+      "note": "dossier.md's 'nach Galas Tod 206 tauschten beide die Seite' is imprecise: Gala died c. 207, Massinissa switched 206, and Syphax c. 205/204 (check-b.md)."
+    },
+    {
+      "id": "c35",
+      "claim": "Scipio crossed to Africa in 204 BC, burned the camps of Syphax and the Carthaginians and won on the Great Plains in 203; Carthage recalled Hannibal in 203 after about fifteen years in Italy.",
+      "used_in": "film.json scene 8 sentences 1, 3; dossier.md Phase 5",
+      "sources": [
+        {"title": "Livy, Books 29-30", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30", "says": "Crossing 204 (Book 29); camp fires, Great Plains, recall of Hannibal (Book 30)."},
+        {"title": "Second Punic War in Africa", "publisher": "britannica.com (domain seen in search)", "kind": "encyclopedia", "url": null, "says": "Landing 204, victories 203, recall 203."}
+      ],
+      "status": "confirmed",
+      "note": "dossier.md compresses 204 and 203 events into one paragraph."
+    },
+    {
+      "id": "c36",
+      "claim": "At Zama in 202 BC the Roman and Numidian cavalry decided the battle by falling on the rear of Hannibal's infantry; the exact site and day are uncertain.",
+      "used_in": "film.json scene 8 sentences 4-5; story.json closing; dossier.md Phase 5, Streitfragen 5-6",
+      "sources": [
+        {"title": "Polybius 15.14 and Livy 30.29, 30.35", "publisher": "LacusCurtius, University of Chicago; Wikisource", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html", "says": "Laelius and Massinissa return and charge Hannibal's rear; Livy 30.29 mentions Naraggara/Zama discrepancy."},
+        {"title": "Battle of Zama", "publisher": "britannica.com (domain seen in search)", "kind": "encyclopedia", "url": null, "says": "Notes uncertainty over the exact battle site (Zama vs Naraggara) and modern reconstruction of the date."}
+      ],
+      "status": "confirmed",
+      "note": "dossier.md should cite Livy 30.29 instead of Wikipedia."
+    },
+    {
+      "id": "c37",
+      "claim": "Peace of 201 BC: Carthage surrendered all warships but ten triremes and all elephants, could make no war outside Africa and in Africa only with Rome's consent, paid 10,000 talents over fifty years and gave 100 hostages.",
+      "used_in": "film.json scene 9 sentences 1-2; story.json closing, facts 7; dossier.md Wie er endete",
+      "sources": [
+        {"title": "Polybius 15.18", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html", "says": "The terms as listed (ten triremes, elephants, war ban, 10,000 talents over 50 years, 100 hostages)."},
+        {"title": "Livy 30.37", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30", "says": "Records the same 201 BC peace conditions."}
+      ],
+      "status": "confirmed",
+      "note": "Livy draws partly on Polybius; both preserve the core terms."
+    },
+    {
+      "id": "c38",
+      "claim": "In the peace of 201 BC Carthage lost Spain and the islands.",
+      "used_in": "story.json closing; dossier.md Wie er endete",
+      "sources": [
+        {"title": "Polybius 15.18 and 1.88", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html", "says": "The terms of 201 do not mention Sicily or Sardinia/Corsica, which were lost in 241 and 238/237."},
+        {"title": "Livy 30.16 and 30.37", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30", "says": "The preliminary terms of 203 (30.16) demand withdrawal from Italy, Gaul, Spain and islands between Italy and Africa; 30.37 gives the 201 terms."}
+      ],
+      "status": "disputed",
+      "note": "Misleading: Sicily (241) and Sardinia/Corsica (238/237) were already Roman. Replacement in check-b.md."
+    },
+    {
+      "id": "c39",
+      "claim": "Hannibal was elected sufete in 196 BC, fled east in 195, and around 183 BC (or 182/181) took poison in exile when Rome demanded his surrender.",
+      "used_in": "film.json scene 9 sentence 4; story.json closing; dossier.md Folgen",
+      "sources": [
+        {"title": "Livy 39.51; 33.46-49", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_39", "says": "Flamininus' embassy to Prusias; Hannibal takes poison. Book 33: sufeteship and flight."},
+        {"title": "Hannibal", "publisher": "britannica.com (domain seen in search)", "kind": "encyclopedia", "url": null, "says": "Death at Libyssa, usually dated 183, some say 182 or 181."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c40",
+      "claim": "In 146 BC Rome destroyed Carthage and enslaved the survivors.",
+      "used_in": "film.json scene 9 sentence 5; story.json closing; dossier.md Folgen",
+      "sources": [
+        {"title": "Carthage / Third Punic War", "publisher": "britannica.com (domain seen in search)", "kind": "encyclopedia", "url": null, "says": "About 50,000 survivors sold into slavery."},
+        {"title": "Appian, Punica", "publisher": "liverpool.ac.uk; livius.org (domains seen in search)", "kind": "primary", "url": null, "says": "Appian's account of the final siege and the enslavement of about 50,000 survivors."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c41",
+      "claim": "Rome had 'inexhaustible reserves'.",
+      "used_in": "story.json side rom, line",
+      "sources": [
+        {"title": "Livy 22.57 and Polybius 2.24", "publisher": "Wikisource; uchicago.edu (domain seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_22", "says": "Polybius 2.24 lists >700,000 foot and ~70,000 horse on rolls in 225 BC, yet Livy 22.57 shows Rome buying 8,000 slaves (volones) after Cannae due to dearth of freeborn men."},
+        {"title": "Volones in the Second Punic War", "publisher": "oapen.org (domain seen in search)", "kind": "scholarly", "url": null, "says": "State purchase of 8,000 slaves; freed after Beneventum 214."}
+      ],
+      "status": "disputed",
+      "note": "Exaggeration; check-b.md proposes 'Republik mit großen Reserven an Wehrfähigen' (43 chars, <=50 limit in story_check.mjs)."
+    },
+    {
+      "id": "c42",
+      "claim": "Sicily west of Syracuse was a Roman province from 241 BC.",
+      "used_in": "spec.json region westsizilien",
+      "sources": [
+        {"title": "Livy, Periochae 20", "publisher": "livius.org (domain seen in search)", "kind": "primary", "url": null, "says": "Praetors doubled from two to four in 227 BC for Sicily and Sardinia."},
+        {"title": "Roman Sicily and Sardinia administration", "publisher": "corvinus.nl; brill.com (domains seen in search)", "kind": "scholarly", "url": null, "says": "Acquired 241 BC; organized as regular provinces under annual praetors from 227 BC."}
+      ],
+      "status": "disputed",
+      "note": "Imprecise; replacement in check-b.md."
+    },
+    {
+      "id": "c43",
+      "claim": "The Aetolian League allied with Rome against Philip V around 211 BC (some date it 212); the Achaeans sided with Philip; the First Macedonian War ended with the peace of Phoenice in 205 BC.",
+      "used_in": "spec.json regions mittelgriechenland, peloponnes; dossier.md Die Seiten",
+      "sources": [
+        {"title": "Livy 26.24 and 29.12", "publisher": "Wikisource; loebclassics.com (domain seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_26", "says": "26.24: Laevinus' treaty with the Aetolians; 29.12: Peace of Phoenice in 205 BC ending the First Macedonian War."},
+        {"title": "Treaty inscription from Thyrrheion (IG IX 1² 2, 241)", "publisher": "unive.it; columbia.edu (domains seen in search)", "kind": "primary", "url": null, "says": "Greek epigraphic text of the Roman-Aetolian treaty (212 or 211 BC): land to the Aetolians, movable booty including people to Rome."}
+      ],
+      "status": "confirmed",
+      "note": "dossier.md should cite Livy 29.12 for Phoenice instead of Wikipedia."
+    },
+    {
+      "id": "c44",
+      "claim": "Rome held a protectorate in Illyria around Apollonia from 229 BC; Philip V held Demetrias in Thessaly.",
+      "used_in": "spec.json regions illyrien, thessalien; dossier.md Hinweise zur Karte",
+      "sources": [
+        {"title": "Polybius 2.11 and 18.11", "publisher": "uchicago.edu (domain seen in search)", "kind": "primary", "url": null, "says": "2.11: Apollonia, Epidamnus, Corcyra taken under Roman protection in 229 BC; 18.11: Demetrias, Chalcis and Corinth as Philip's 'fetters of Greece'."},
+        {"title": "Appian, Illyrian Wars (Illyrica) 7", "publisher": "livius.org (domain seen in search)", "kind": "primary", "url": null, "says": "First Illyrian War of 229 BC and Roman protection over Apollonia, Epidamnus, and Corcyra."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c45",
+      "claim": "Capua was the second city of Italy.",
+      "used_in": "spec.json region kampanien",
+      "sources": [
+        {"title": "Livy, Book 23 (defection of Capua)", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_23", "says": "Capua, chief city of Campania, after Cannae seen as able to lead Italy."},
+        {"title": "Florus, Epitome", "publisher": "scribd.com (domain seen in search)", "kind": "primary", "url": null, "says": "Capua once counted among the three greatest cities with Rome and Carthage."}
+      ],
+      "status": "confirmed",
+      "note": "Rhetorical rankings, not a census; acceptable as a description."
+    },
+    {
+      "id": "c46",
+      "claim": "Mauretania supplied horsemen.",
+      "used_in": "spec.json region mauretanien",
+      "sources": [
+        {"title": "Livy 21.22", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Hasdrubal kept about 1,800 Numidian and Moorish horsemen in Spain in 218."},
+        {"title": "Polybius 3.33", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Lists 1,800 horsemen drawn from the Masylii, Masaesylii, Maccoei and Maurusi (Moors) left with Hasdrubal."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy likely share the same underlying army list; Numidians and Moors are counted together."
+    },
+    {
+      "id": "c47",
+      "claim": "The Lusitanians supplied mercenaries to both sides.",
+      "used_in": "spec.json region lusitanien",
+      "sources": [
+        {"title": "Livy 21.43 and 21.57 (Lusitanian and Celtiberian troops in Hannibal's army)", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Attests Lusitanians serving in Hannibal's Carthaginian army in Italy as light mountain and raiding troops."},
+        {"title": "Iberian and Lusitanian contingents in the Second Punic War", "publisher": "corvinus.nl; brill.com (domains seen in search)", "kind": "scholarly", "url": null, "says": "Confirms Lusitanian skirmishers (caetrati) in Carthaginian service and no attestation of service on Rome's side during 218-201 BC."}
+      ],
+      "status": "disputed",
+      "note": "Service on Rome's side in 218-201 BC is unsupported; check-b.md proposes restricting the note to Carthaginian service."
+    },
+    {
+      "id": "c48",
+      "claim": "The Balearics were a Carthaginian base (Ebusus) and home of the famous slingers.",
+      "used_in": "spec.json region balearen (holder karthago)",
+      "sources": [
+        {"title": "Livy 28.37 and 28.46", "publisher": "Wikisource; topostext.org (domain seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_28", "says": "Ebusus was Punic-allied (though it shut its gates to Mago in 206); Mallorca repulsed Mago with slings; Mago recruited ~2,000 slingers and wintered on Minorca."},
+        {"title": "Livy 21.22", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Balearic slingers in Carthaginian service."}
+      ],
+      "status": "disputed",
+      "note": "Map simplification: only Ebusus was Punic, Mallorca and Menorca were independent Talayotic islands. Replacement in check-b.md. Only Livy verified here."
+    },
+    {
+      "id": "c49",
+      "claim": "The Strait of Messina connects the kingdom of Syracuse with Bruttium.",
+      "used_in": "spec.json borders syrakus-bruttium",
+      "sources": [
+        {"title": "Polybius 1.10-11 and 1.16", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/1*.html", "says": "Messana entered Roman protection in 264 BC; Hiero II's kingdom lay in southeastern Sicily."},
+        {"title": "Messina / Hiero II", "publisher": "britannica.com (domain seen in search)", "kind": "encyclopedia", "url": null, "says": "Messana remained Roman-allied; Hiero II ruled southeastern Sicily."}
+      ],
+      "status": "disputed",
+      "note": "Map error: Messana was not Syracusan. Note fix in check-b.md."
+    },
+    {
+      "id": "c50",
+      "claim": "Cirta lies in the realm of the Massylii.",
+      "used_in": "spec.json features (city Cirta) and region massylier",
+      "sources": [
+        {"title": "Livy 30.12", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30", "says": "Cirta, capital of Syphax's kingdom, surrenders to Massinissa in 203."},
+        {"title": "Cirta", "publisher": "livius.org; topostext.org (domains seen in search)", "kind": "scholarly", "url": null, "says": "Royal city of Syphax, later Massinissa's capital."}
+      ],
+      "status": "disputed",
+      "note": "Uncertain for 218 BC; note fix in check-b.md."
+    },
+    {
+      "id": "c51",
+      "claim": "Hamilcar's family ruled from New Carthage, with harbour, arsenal and silver mines.",
+      "used_in": "film.json scene 1 sentence 3; spec.json region neukarthago",
+      "sources": [
+        {"title": "Polybius 10.8-10", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10*.html", "says": "Description of New Carthage, its harbour and its importance to Carthage."},
+        {"title": "Strabo 3.2.10 quoting Polybius", "publisher": "LacusCurtius, University of Chicago (domain seen in search)", "kind": "primary", "url": null, "says": "Silver mines near New Carthage employed 40,000 workers in Polybius' day."}
+      ],
+      "status": "confirmed",
+      "note": "The 40,000 workers refer to the Roman period (about 150 BC), not to the Barcids."
+    },
+    {
+      "id": "c52",
+      "claim": "Almost everything known about the war was written by Greeks and Romans; no Carthaginian account survives.",
+      "used_in": "film.json scene 1 sentence 4; story.json facts 8; dossier.md Streitfragen 7",
+      "sources": [
+        {"title": "Hannibal Barca (sources section)", "publisher": "Jona Lendering, Livius.org", "kind": "scholarly", "url": "https://www.livius.org/articles/person/hannibal-3-barca/", "says": "Our narrative depends on Polybius and Livy."},
+        {"title": "Second Punic War", "publisher": "Mark Cartwright, World History Encyclopedia (29 May 2016)", "kind": "encyclopedia", "url": "https://www.worldhistory.org/Second_Punic_War/", "says": "Main sources are Polybius and Livy."}
+      ],
+      "status": "confirmed",
+      "note": "See c61 for Silenus and Sosylus, Hannibal's Greek historians whose works are lost."
+    },
+    {
+      "id": "c53",
+      "claim": "Picture credits: Turner, Snow Storm: Hannibal and his Army Crossing the Alps (1812, Tate); Trumbull, Death of Paulus Aemilius at Cannae (1773, Yale); Degeorge, La mort d'Archimède (1815, MARQ Clermont-Ferrand); Tiepolo, Hannibal contemplating the head of Hasdrubal (c. 1728-30, KHM Vienna); Cornelis Cort, Battle of Zama after Giulio Romano (1550-1578, Met).",
+      "used_in": "film.json pictures; web/static/story/pictures.json",
+      "sources": [
+        {"title": "Snow Storm: Hannibal and his Army Crossing the Alps, N00490", "publisher": "Tate", "kind": "museum", "url": "https://www.tate.org.uk/art/work/N00490", "says": "Turner, exhibited 1812."},
+        {"title": "Repository picture registry (pictures.json) and museum entries", "publisher": "web/static/story/pictures.json; khm.at; metmuseum.org (domains seen in search)", "kind": "museum", "url": null, "says": "Trumbull (1773, Yale 1832.100); Degeorge (1815, MARQ); Tiepolo (c. 1728-30, KHM); Cort engraving after Giulio Romano (1550-1578, Met DP874322)."}
+      ],
+      "status": "confirmed",
+      "note": "All five Wikimedia Commons file URLs and PD/CC0 statuses are documented in web/static/story/pictures.json."
+    },
+    {
+      "id": "c54",
+      "claim": "After Cannae Rome buried alive a Gallic and a Greek couple in the Forum Boarium.",
+      "used_in": "missing from all files (check-b.md)",
+      "sources": [
+        {"title": "Livy 22.57", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_22", "says": "Gallic man and woman, Greek man and woman buried alive in a stone chamber; a rite 'barely Roman'."},
+        {"title": "Human sacrifice in Rome 216 BC", "publisher": "philipharland.com (domain seen in search, academic site)", "kind": "scholarly", "url": null, "says": "Same event in the context of Roman religion."}
+      ],
+      "status": "written",
+      "note": "Suggested addition to dossier.md."
+    },
+    {
+      "id": "c55",
+      "claim": "After storming New Carthage Scipio ordered his troops to kill everyone they met; about 2,000 artisans became public slaves of Rome.",
+      "used_in": "missing from film.json scene 6 and dossier.md (check-b.md)",
+      "sources": [
+        {"title": "Polybius 10.15 and 10.17", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10*.html", "says": "Order to kill all encountered, as Roman custom to inspire terror; artisans made public slaves with promise of freedom."},
+        {"title": "Teaching material on Polybius 10.15", "publisher": "amherst.edu (domain seen in search)", "kind": "scholarly", "url": null, "says": "Quotes the passage on dogs cut in two."}
+      ],
+      "status": "written",
+      "note": "Required addition to film.json scene 6 and dossier.md."
+    },
+    {
+      "id": "c56",
+      "claim": "Rome refused to ransom the prisoners of Cannae; Hannibal sold them, and in 194 BC 1,200 enslaved Romans were found in Achaea alone.",
+      "used_in": "missing from all files (check-b.md)",
+      "sources": [
+        {"title": "Livy 22.58-61 and 34.50", "publisher": "Wikisource; loebclassics.com (domain seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_22", "says": "22.58-61: Senate refuses ransom; 34.50: Achaeans ransom 1,200 enslaved Romans in Greece for Flamininus in 194 BC."},
+        {"title": "Plutarch, Life of Flamininus 13", "publisher": "lexundria.com (domain seen in search)", "kind": "primary", "url": null, "says": "Independently recounts the Achaeans ransoming 1,200 Romans sold into slavery in Greece during the war with Hannibal at five minas per man."}
+      ],
+      "status": "written",
+      "note": "Suggested addition to dossier.md; Plutarch corroborates Livy 34.50 (both draw on Hellenistic/Polybius traditions)."
+    },
+    {
+      "id": "c57",
+      "claim": "In 205 BC Scipio's legate Pleminius plundered Locri and the sanctuary of Persephone; Locrian envoys complained to the senate.",
+      "used_in": "missing from all files (check-b.md)",
+      "sources": [
+        {"title": "Livy 29.8-9, 16-22", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_29", "says": "Atrocities, sacrilege, Scipio's leniency, commission of inquiry."},
+        {"title": "Diodorus Siculus 27.4; Valerius Maximus 1.1.21; Appian, Hannibalic War 55", "publisher": "uchicago.edu; topostext.org (domains seen in search)", "kind": "primary", "url": null, "says": "Diodorus and Appian confirm Pleminius' outrages and looting of Persephone's temple; Valerius Maximus confirms Senate restitution."}
+      ],
+      "status": "written",
+      "note": "Suggested addition to dossier.md."
+    },
+    {
+      "id": "c58",
+      "claim": "Livy reports that Hannibal's Italian soldiers were killed in the sanctuary of Hera Lacinia at Croton when he left Italy in 203 BC.",
+      "used_in": "missing from all files (check-b.md)",
+      "sources": [
+        {"title": "Livy 30.20", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30", "says": "Italians who refused to follow were killed in the inviolate sanctuary."},
+        {"title": "Commentary on Livy 30.20 and Diodorus 27.9", "publisher": "loebclassics.com (domain seen in search)", "kind": "scholarly", "url": null, "says": "Diodorus gives 20,000; Polybius is silent; modern scholars doubt or reject the story."}
+      ],
+      "status": "disputed",
+      "note": "If mentioned, only as a doubtful Roman tradition."
+    },
+    {
+      "id": "c59",
+      "claim": "Massalia lay about 40 km east of the mouths of the Rhône, not at the Rhône mouth itself.",
+      "used_in": "spec.json region massalia",
+      "sources": [
+        {"title": "Strabo, Geography 4.1.7-8", "publisher": "topostext.org (domain seen in search)", "kind": "primary", "url": null, "says": "Places the plain of La Crau between Massalia and the mouths of the Rhône."},
+        {"title": "spec.json features", "publisher": "repository spec.json", "kind": "scholarly", "url": null, "says": "Places Massalia at 5.37 E and the Rhône mouth at 4.8 E."}
+      ],
+      "status": "disputed",
+      "note": "Minor phrasing inaccuracy in spec.json; replacement in check-b.md."
+    },
+    {
+      "id": "c60",
+      "claim": "The battlefield of Zama (202 BC) did not lie in the hinterland of Byzacium (Hadrumetum), but five days' march inland west of Carthage near Numidia.",
+      "used_in": "spec.json region byzacium",
+      "sources": [
+        {"title": "Livy 30.29", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30", "says": "Hannibal landed at Hadrumetum and marched inland to Zama, five days' march from Carthage."},
+        {"title": "Polybius 15.14 and Britannica", "publisher": "LacusCurtius, University of Chicago; britannica.com (domain seen in search)", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html", "says": "Places Zama inland west of Carthage toward Naraggara, outside coastal Byzacium."}
+      ],
+      "status": "disputed",
+      "note": "Map note error in spec.json region byzacium; replacement in check-b.md."
+    },
+    {
+      "id": "c61",
+      "claim": "Hannibal was accompanied on campaign by the Greek historians Silenus of Calacte and Sosylus of Sparta, whose works are lost.",
+      "used_in": "missing from dossier.md Streitfragen 7 (check-b.md)",
+      "sources": [
+        {"title": "Cornelius Nepos, Hannibal 13", "publisher": "topostext.org; loebclassics.com (domains seen in search)", "kind": "primary", "url": null, "says": "Attests Silenus and Sosylus the Lacedaemonian (Hannibal's Greek tutor) lived with Hannibal in camp and wrote histories."},
+        {"title": "Polybius 3 and Diodorus Siculus on Sosylus", "publisher": "attalus.org; oxfordreference.com (domains seen in search)", "kind": "primary", "url": null, "says": "Diodorus notes Sosylus' seven-book history of Hannibal; Polybius critiques Sosylus."}
+      ],
+      "status": "written",
+      "note": "Suggested addition to dossier.md Streitfragen 7."
+    },
+    {
+      "id": "c62",
+      "claim": "In 218 BC Gnaeus Cornelius Scipio landed at Emporion and secured the coast to Tarraco.",
+      "used_in": "spec.json region emporion; dossier.md Phase 1",
+      "sources": [
+        {"title": "Polybius, Histories 3.76", "publisher": "LacusCurtius, University of Chicago (domain uchicago.edu seen in search)", "kind": "primary", "url": null, "says": "Gnaeus Scipio sails from the Rhône mouth, lands at Emporiae, and secures the coast down to the Ebro."},
+        {"title": "Livy 21.60", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Same landing at Emporiae and Roman foothold in northeastern Spain."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent."
+    },
+    {
+      "id": "c63",
+      "claim": "After Trasimene (217 BC) Quintus Fabius Maximus avoided pitched battles while Rome raised new armies.",
+      "used_in": "film.json scene 5 sentence 4; dossier.md Phase 2",
+      "sources": [
+        {"title": "Polybius, Histories 3.89", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Explains Fabius Maximus' strategy of shadowing Hannibal and avoiding decisive battle."},
+        {"title": "Livy 22.12", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_22", "says": "Fabius avoids general engagement and shadows Hannibal."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent."
+    },
+    {
+      "id": "c64",
+      "claim": "In 237 BC Hamilcar Barca crossed to Gades and conquered Turdetania and the Baetis valley; his son-in-law Hasdrubal succeeded him around 229/228 BC and founded New Carthage as the Barcid capital.",
+      "used_in": "direction.json scene 1 sentence 2 (places gades, neukarthago; routes; areas 0, 3)",
+      "sources": [
+        {"title": "Polybius, Histories 2.1 and 2.13", "publisher": "LacusCurtius, University of Chicago (domain uchicago.edu seen in search)", "kind": "primary", "url": null, "says": "Hamilcar crossed the Pillars of Heracles in 237 BC, campaigned nine years in Iberia, and was succeeded by Hasdrubal, who founded New Carthage."},
+        {"title": "Diodorus Siculus, Library of History 25.10 and 25.12", "publisher": "LacusCurtius, University of Chicago / Loeb Classical Library (domains uchicago.edu, loebclassics.com seen in search)", "kind": "primary", "url": null, "says": "25.10 recounts Hamilcar's campaigns against Iberian/Tartessian forces as far as Gades; 25.12 records Hasdrubal's consolidation and foundation of New Carthage."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c65",
+      "claim": "In 221-220 BC Hannibal campaigned into central Hispania and defeated a coalition led by the Carpetani at the Tagus River.",
+      "used_in": "direction.json scene 2 sentence 1 (place tagus; route; battle; areas 2)",
+      "sources": [
+        {"title": "Polybius, Histories 3.13-14", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Hannibal subdued the Olcades and Vaccaei and routed the Carpetani coalition at the Tagus crossing using the river and his forty elephants."},
+        {"title": "Livy 21.5", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Narrates Hannibal's 221-220 BC interior campaigns and victory over the Carpetani at the Tagus before the siege of Saguntum."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent."
+    },
+    {
+      "id": "c66",
+      "claim": "After crossing the Ebro in spring 218 BC, Hannibal subdued the Ilergetes and other tribes between the Ebro and the Pyrenees and left Hanno with 10,000 foot and 1,000 horse to hold the region north of the Ebro.",
+      "used_in": "direction.json scene 3 sentence 2 (route; areas 6)",
+      "sources": [
+        {"title": "Polybius, Histories 3.35", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Hannibal crossed the Ebro, subdued the Ilergetes, Bargusii, Ausetani and Lacetania up to the Pyrenees, and left Hanno in command."},
+        {"title": "Livy 21.23", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Records the subjugation of the Ilergetes and neighbouring tribes north of the Ebro and Hanno's garrison command."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent."
+    },
+    {
+      "id": "c67",
+      "claim": "In late 218 BC Hannibal won the first cavalry engagement in Italy at the Ticinus, while Consul Ti. Sempronius Longus, recalled from Lilybaeum, marched his legions via Ariminum and Placentia to join P. Scipio at the Trebia.",
+      "used_in": "direction.json scene 3 sentences 1, 5, 6; scene 4 sentence 1 (places lilybaeum, massalia, ticinus, placentia, ariminum, trebia; routes; areas 12, 13)",
+      "sources": [
+        {"title": "Polybius, Histories 3.41, 3.61, 3.65-74", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Sempronius recalled from Lilybaeum to Ariminum (3.61), Ticinus cavalry battle (3.65), and junction near Placentia before the Battle of the Trebia (3.68-74)."},
+        {"title": "Livy 21.45-56 and Britannica (Battle of the Trebbia River)", "publisher": "Wikisource; britannica.com (domain seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_21", "says": "Same movements from Lilybaeum via Ariminum to Placentia and the Trebia after the Ticinus engagement."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent."
+    },
+    {
+      "id": "c68",
+      "claim": "In spring 217 BC Consul Gaius Flaminius broke camp at Arretium in Etruria to pursue Hannibal into the ambush on the north shore of Lake Trasimene.",
+      "used_in": "direction.json scene 4 sentence 2 (places arretium, trasimen; routes; battle)",
+      "sources": [
+        {"title": "Polybius, Histories 3.77-84", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3*.html", "says": "Hannibal bypassed Flaminius' army at Arretium and lured him into the lakeside defile at Trasimene."},
+        {"title": "Livy 22.2-7", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_22", "says": "Flaminius broke camp at Arretium against his war council's advice and marched into the ambush at Lake Trasimene."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent."
+    },
+    {
+      "id": "c69",
+      "claim": "After allying with Hannibal in 215 BC, King Philip V of Macedon attacked Apollonia in the Roman Illyrian protectorate in 214 BC; Roman praetor M. Valerius Laevinus crossed from Brundisium, relieved Apollonia, and forced Philip to retreat.",
+      "used_in": "direction.json scene 5 sentence 2 (places pella, apollonia, brundisium; routes; battle)",
+      "sources": [
+        {"title": "Livy 24.40", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_24", "says": "Philip V sailed up the Aous to besiege Apollonia; Laevinus crossed from Brundisium, stormed Philip's camp by night, and forced him to burn his ships and retreat."},
+        {"title": "First Macedonian War / Apollonia campaign (214 BC)", "publisher": "epfl.ch; yorku.ca (domains seen in search)", "kind": "scholarly", "url": null, "says": "Confirms Philip V's 214 BC expedition against Oricum and Apollonia and Laevinus' crossing from Brundisium."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c70",
+      "claim": "In 215 BC the Carthaginian commander Bomilcar landed soldiers, war elephants, and supplies for Hannibal at Locri (Lokroi) in Bruttium, one of the few direct reinforcements from Carthage to reach him in Italy.",
+      "used_in": "direction.json scene 5 sentence 5 (place lokroi; sea route)",
+      "sources": [
+        {"title": "Livy 23.41 (23.38/41)", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_23", "says": "Bomilcar landed troops, elephants, and provisions from Carthage at Locri and joined Hanno in Bruttium before Appius Claudius arrived from Messana."},
+        {"title": "Hannibal Barca (reinforcements at Locri)", "publisher": "Jona Lendering, Livius.org", "kind": "scholarly", "url": "https://www.livius.org/articles/person/hannibal-3-barca/", "says": "Notes that Carthage rarely reinforced Hannibal directly in Italy apart from Bomilcar's landing at Locri in 215 BC."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c71",
+      "claim": "In 212 BC Publius and Gnaeus Cornelius Scipio advanced south of the Ebro, expelled the Carthaginian garrison from Saguntum, and restored the city to its surviving inhabitants.",
+      "used_in": "direction.json scene 5 sentence 4 (places tarraco, sagunt; route; areas 4)",
+      "sources": [
+        {"title": "Livy 24.42", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_24", "says": "Roman forces recaptured Saguntum after nearly eight years of Carthaginian occupation and restored it to the surviving Saguntines."},
+        {"title": "Campaigns of the Scipios in Spain (212 BC)", "publisher": "yorku.ca (domain seen in search)", "kind": "scholarly", "url": null, "says": "Confirms the recapture and restoration of Saguntum in 212 BC under the elder Scipios."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c72",
+      "claim": "In 209 BC young P. Cornelius Scipio marched rapidly south from Tarraco and the Ebro while Gaius Laelius brought the Roman fleet by sea to assault New Carthage; in the same year Quintus Fabius Maximus retook Tarentum.",
+      "used_in": "direction.json scene 6 sentences 3-4 (places tarraco, neukarthago, tarent, brundisium; routes; battles; areas 3, 20)",
+      "sources": [
+        {"title": "Polybius 10.6-15 and Livy 26.42", "publisher": "LacusCurtius, University of Chicago; Wikisource", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10*.html", "says": "Scipio planned the expedition at Tarraco and marched rapidly overland while Laelius commanded the fleet to converge simultaneously on New Carthage."},
+        {"title": "Livy 27.15-16 and Plutarch, Life of Fabius Maximus 21-22", "publisher": "Wikisource; LacusCurtius, University of Chicago (domain uchicago.edu seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_27", "says": "Both Livy and Plutarch recount Q. Fabius Maximus' 209 BC recapture of Tarentum by combined land and sea pressure and betrayal within the garrison."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius, Livy, and Plutarch draw partly on shared Hellenistic/Roman traditions."
+    },
+    {
+      "id": "c73",
+      "claim": "In 207 BC Consul Gaius Claudius Nero made a forced march north from Canusium in Apulia to join M. Livius Salinator at the Metaurus against Hasdrubal (who had marched from Baecula via the western Pyrenees); in 206 BC after Ilipa, Mago fled Gades toward the Balearics, where Ebusus shut its gates and Mallorca repulsed him, and Rome did not conquer the Balearics until Q. Caecilius Metellus Balearicus in 123-121 BC.",
+      "used_in": "direction.json scene 7 sentences 1, 2, 4 (places baecula, ariminum, canusium, metaurus, ilipa, gades; routes; areas 0, 2, 6, 25)",
+      "sources": [
+        {"title": "Livy 27.43-49, 28.37, and Periochae 60", "publisher": "Wikisource; Loeb Classical Library (domain loebclassics.com seen in search)", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_27", "says": "27.43-49: Nero's secret march from Canusium to Sena Gallica / Metaurus; 28.37: Gades' surrender, Ebusus shutting its gates to Mago, and Mallorca repulsing him; Periochae 60: Metellus' conquest of the Balearics in 123 BC."},
+        {"title": "Strabo, Geography 3.5.1", "publisher": "LacusCurtius, University of Chicago (domain uchicago.edu seen in search)", "kind": "primary", "url": null, "says": "Accounts for Q. Caecilius Metellus Balearicus' 123-121 BC conquest of the Balearic Islands and foundation of Palma and Pollentia."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c74",
+      "claim": "In 204 BC Scipio sailed from Lilybaeum to Utica; after Syphax allied with Carthage and was defeated and captured with his capital Cirta in 203 BC by Laelius and Massinissa, Carthage recalled Hannibal, who sailed from Croton in Bruttium (leaving Bruttium to Rome) to Hadrumetum before marching inland to Zama in 202 BC.",
+      "used_in": "direction.json scene 8 sentences 1-4 (places lilybaeum, utica, cirta, kroton, hadrumetum, zama; routes; areas 29, 21)",
+      "sources": [
+        {"title": "Livy 29.24-35 and 30.11-12, 30.20, 30.29", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_30", "says": "Book 29: departure from Lilybaeum and siege of Utica; 30.11-12: capture of Syphax and surrender of Cirta; 30.20 and 30.29: Hannibal's departure from Croton in Bruttium to Hadrumetum and five-day march inland to Zama."},
+        {"title": "Polybius, Histories 14.1-9 and 15.1-14", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html", "says": "Operations around Utica and the Great Plains (Book 14), Massinissa's cavalry joining Scipio, and Hannibal's inland march from Hadrumetum to Zama (Book 15)."}
+      ],
+      "status": "confirmed",
+      "note": "Polybius and Livy are partly dependent."
+    },
+    {
+      "id": "c75",
+      "claim": "Between 193 and 152 BC Massinissa encroached on Carthaginian territory, seizing the Emporia on the Lesser Syrtis and inland plains; in 195 BC Hannibal fled Carthage by sea via Cercina to Tyre and Antiochus III (later Crete and Bithynia); in 146 BC Scipio Aemilianus destroyed Carthage, enslaved about 50,000 survivors, and annexed northeastern Tunisia east of the Fossa Regia as the Roman province of Africa.",
+      "used_in": "direction.json scene 9 sentences 3-5 (place emporia; routes; areas 27, 26)",
+      "sources": [
+        {"title": "Polybius 31.21 and Livy 33.47-49, 34.62", "publisher": "LacusCurtius, University of Chicago; Cambridge / Livius.org (domains uchicago.edu, cambridge.org, livius.org seen in search)", "kind": "primary", "url": null, "says": "Polybius 31.21 and Livy 34.62 detail Massinissa's seizure of the Emporia from Carthage; Livy 33.47-49 recounts Hannibal's 195 BC flight by sea via Cercina to Tyre and Antiochus III."},
+        {"title": "Cornelius Nepos, Hannibal 9 and Appian, Punica (Fossa Regia / 146 BC)", "publisher": "Dickinson College Commentaries; OpenEdition / Britannica (domains dickinson.edu, openedition.org, britannica.com seen in search)", "kind": "primary", "url": null, "says": "Nepos 9 details Hannibal's stay at Gortyn on Crete before Bithynia; Appian and North African boundary studies document the 146 BC destruction of Carthage, enslavement of survivors, and the Fossa Regia separating Roman Africa Vetus from Numidia."}
+      ],
+      "status": "confirmed",
+      "note": "Map simplification on region 27 (byzacium): Massinissa annexed the Emporia on the Lesser Syrtis and southern/inland plains (most of hex region 27), whereas coastal Hadrumetum down to Thaenae remained east of the Fossa Regia and joined Roman Africa Vetus in 146 BC."
+    },
+    {
+      "id": "c76",
+      "claim": "During its alliance with Hannibal (216-211 BC), Capua issued autonomous bronze coins inscribed 'kapu' in the Oscan alphabet, contemporary with Rome's silver quadrigatus (c. 225-214 BC) and Barcid silver quarter-shekels from Hispania showing Melqart and a war elephant (c. 237-209 BC).",
+      "used_in": "pictures.md scene 1 sentences 1, 3; scene 5 sentence 1",
+      "sources": [
+        {"title": "AR Quadrigatus (Crawford 28/3), Barcid Spain Quarter Shekel (SNG BM Spain 102), and Capua Æ Uncia (HN Italy 492)", "publisher": "Classical Numismatic Group, Inc. via Wikimedia Commons", "kind": "museum", "url": "https://commons.wikimedia.org/wiki/File:Capua_%C3%86_Uncia_590024.jpg", "says": "Catalogues Rome's c. 225-214 BC quadrigatus, Punic Spain's c. 237-209 BC Melqart/elephant quarter-shekel, and Capua's 216-211 BC bronze uncia inscribed KAPU in retrograde Oscan letters."},
+        {"title": "Livy 23.6-10 and 26.16 (defection and subjugation of Capua, 216-211 BC)", "publisher": "Wikisource", "kind": "primary", "url": "https://en.wikisource.org/wiki/From_the_Founding_of_the_City/Book_23", "says": "Documents Capua's autonomous treaty with Hannibal in 216 BC and the abolition of its civic autonomy upon Roman reconquest in 211 BC, defining the 216-211 BC window of autonomous Oscan issues."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c77",
+      "claim": "Archaeological excavations in Cartagena preserve the late-3rd-century BC Barcid casemate defensive wall of Qart Hadasht (New Carthage), founded under Hasdrubal around 228/227 BC and stormed by Scipio in 209 BC.",
+      "used_in": "pictures.md scene 6 sentence 3",
+      "sources": [
+        {"title": "Polybius, Histories 2.13 and 10.8-15", "publisher": "LacusCurtius, University of Chicago", "kind": "primary", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/10*.html", "says": "Describes Hasdrubal's foundation of New Carthage, its peninsular fortifications, and Scipio's storming of the walls in 209 BC."},
+        {"title": "Centro de Interpretación de la Muralla Púnica (Cartagena)", "publisher": "Región de Murcia / murciaturistica.es (domain seen in search)", "kind": "museum", "url": null, "says": "Documents the excavated late-3rd-century BC double-faced Punic sandstone defensive wall built at Qart Hadasht under Hasdrubal."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c78",
+      "claim": "On the southern slope of Carthage's Byrsa hill, excavations uncovered a planned early-2nd-century BC Punic residential quarter built after the 201 BC peace and destroyed during the Roman sack of 146 BC.",
+      "used_in": "pictures.md scene 9 sentence 5",
+      "sources": [
+        {"title": "Serge Lancel, Fouilles françaises à Carthage. La colline de Byrsa et l'occupation punique (VIIe siècle – 146 av. J.-C.), CRAI 125/2 (1981), pp. 156-193", "publisher": "Académie des Inscriptions et Belles-Lettres / Persée", "kind": "scholarly", "url": "https://www.persee.fr/doc/crai_0065-0536_1981_num_125_2_13828", "says": "Reports the French archaeological excavations of the regular early-2nd-century BC Punic residential grid on the Byrsa slope sealed beneath the 146 BC Roman destruction layer."},
+        {"title": "Appian, Punica (destruction of Carthage and the Byrsa in 146 BC)", "publisher": "livius.org; liverpool.ac.uk (domains seen in search)", "kind": "primary", "url": null, "says": "Narrates the six-day street-by-street Roman assault up to the Byrsa citadel and burning of Carthage in 146 BC."}
+      ],
+      "status": "confirmed",
+      "note": ""
+    }
+  ]
+}

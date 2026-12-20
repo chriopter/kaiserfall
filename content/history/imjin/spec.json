@@ -1,0 +1,1706 @@
+{
+  "id": "imjin",
+  "version": 1,
+  "title": "Der Imjin-Krieg",
+  "war": {
+    "name": "Imjin-Krieg (Ostasiatischer Krieg 1592–1598)",
+    "from": "1592",
+    "to": "1598",
+    "start_situation": "Frühjahr 1592, vor der Landung der japanischen Flotte bei Busan am 23. Mai 1592"
+  },
+  "window": {
+    "west": 114.2,
+    "east": 143.6,
+    "south": 30.0,
+    "north": 45.2
+  },
+  "design_notes": [
+    "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und See); was dort nicht steht, ist nicht benachbart.",
+    "Ausgangslage ist das Frühjahr 1592 vor dem 23. Mai (13. Tag des 4. Mondmonats): Joseon hält alle acht Provinzen Koreas samt Jeju, Toyotomi Hideyoshi hat Japan geeint und sein Invasionsheer bei Hizen-Nagoya versammelt.",
+    "Nurhaci beherrscht im Frühjahr 1592 erst die geeinten Jianzhou-Stämme zwischen Fe Ala und dem oberen Yalu. Die rivalisierenden Haixi-Jurchen (Yehe, Hada, Ula, Hoifa), die autonomen Tumen-Jurchen (Orangai), die östlichen Mongolen (Chahar, Khorchin) sowie das Ainu-Land Ezochi sind unabhängig ('neutral').",
+    "Der Gelbe Fluss (Huanghe) ist in seinem tatsächlichen Südverlauf der Ming-Zeit (1494–1855) über Xuzhou und Huai'an ins Gelbe Meer eingezeichnet, nicht im heutigen Lauf durch Shandong.",
+    "Geteilt: die großen koreanischen Provinzen Gyeongsang, Jeolla, Pyeongan und Hamgyeong entsprechend ihren historischen Verwaltungs- und Frontabschnitten (Ost/West bzw. Nord/Süd). Zusammengelegt: benachbarte japanische Provinzen (kuni) zu vierzehn Domänenräumen von Kyūshū bis Mutsu.",
+    "Die Truppenstärken (1 bis 7) bilden die strategische Ausgangslage und das Spielgleichgewicht ab, keine wörtlichen Heereszahlen (siehe dossier.md).",
+    "Ausschnitt und Zusatzpunkte ('points'), 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Die Flächen sind Spielflächen und keine vermessenen Grenzen; an den Rändern enden sie nach einer festen Entfernung (reachKm), das Land dahinter ist Umgebung.",
+    "Vereinfachung für das Spiel: Das unter Hideyoshi geeinte Japan ist auf zwei stets verbündete Seiten verteilt (beide 'ally: 1'). 'Japan (Toyotomi)' führt den Westen bis Owari und Kaga, 'Ostjapan (Tokugawa und Daimyō)' den Kantō, Echigo und Ōshū. Auch die östlichen Daimyō waren 1592 Hideyoshis Vasallen und kein eigener Staat; Tokugawa Ieyasu setzte sein Heer aber nicht in Korea ein. Als eine einzige Macht gewann Japan fast jede Probepartie.",
+    "Die Truppenzahlen und Gruppenboni sind nach Probepartien der Computer angepasst und keine Heeresstärken; Kantō, Echigo und Ōshū gehören zur neuen Seite Ostjapan.",
+    "Die Jianzhou-Jurchen sind keine eigene Macht: Nurhaci bot 1592 Hilfe gegen Japan an, doch Joseon und Peking lehnten ab, und er kämpfte in diesem Krieg auf keiner Seite. Fe Ala und das Changbai-Gebiet beginnen deshalb unabhängig und stark besetzt; es ist sein Land, nicht herrenloses.",
+    "Ostasiens Maßstab ist einheitlich: Koreas Provinzen sind deshalb kleiner als die chinesischen und mongolischen Gebiete. Iki, Oki, Sado und andere Inseln sind vereinfacht, Tsushima und Jeju größer gezeichnet, als sie sind."
+  ],
+  "sides": [
+    {
+      "id": "korea",
+      "ally": 2,
+      "name": "Joseon (Korea)",
+      "colour": "#2b5fa8",
+      "leader": "König Seonjo; Kanzler Ryu Seong-ryong, Admiral Yi Sun-sin",
+      "human": true
+    },
+    {
+      "id": "japan",
+      "ally": 1,
+      "name": "Japan (Toyotomi)",
+      "colour": "#b83b2a",
+      "leader": "Taikō Toyotomi Hideyoshi; Kampaku Toyotomi Hidetsugu, Oberbefehlshaber Ukita Hideie",
+      "human": false
+    },
+    {
+      "id": "ostjapan",
+      "ally": 1,
+      "name": "Ostjapan (Tokugawa und Daimyō)",
+      "colour": "#e07a3f",
+      "leader": "Tokugawa Ieyasu im Kantō; Uesugi Kagekatsu in Echigo, Gamō Ujisato und Date Masamune in Ōshū",
+      "human": false,
+      "minor": true
+    },
+    {
+      "id": "ming",
+      "ally": 2,
+      "name": "Ming-Reich (China)",
+      "colour": "#d49b1a",
+      "leader": "Kaiser Wanli; Kommissar Song Yingchang, General Li Rusong",
+      "human": false
+    },
+    {
+      "id": "neutral",
+      "name": "Unabhängige",
+      "colour": "#8a8478",
+      "leader": "",
+      "human": false,
+      "neutral": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "nordchina",
+      "name": "Nord- und Ostchina",
+      "bonus": 5
+    },
+    {
+      "id": "liaodong",
+      "name": "Liaodong und Steppe",
+      "bonus": 3
+    },
+    {
+      "id": "mandschurei",
+      "name": "Mandschurei",
+      "bonus": 3
+    },
+    {
+      "id": "nordjoseon",
+      "name": "Nördliches Joseon",
+      "bonus": 4
+    },
+    {
+      "id": "suedjoseon",
+      "name": "Mittleres und Südliches Joseon",
+      "bonus": 5
+    },
+    {
+      "id": "kyushu",
+      "name": "Kyūshū, Shikoku und Tsushima",
+      "bonus": 4
+    },
+    {
+      "id": "kinai",
+      "name": "West-Honshū und Kinai",
+      "bonus": 5
+    },
+    {
+      "id": "ostjapan",
+      "name": "Ostjapan und Ezochi",
+      "bonus": 3
+    }
+  ],
+  "regions": [
+    {
+      "id": "peking",
+      "name": "Peking (Shuntian)",
+      "lon": 116.4,
+      "lat": 39.95,
+      "group": "nordchina",
+      "holder": "ming",
+      "strength": 5,
+      "note": "Hauptstadt des Ming-Reiches unter Kaiser Wanli; im Frühjahr 1592 band die Meuterei des Bo Bai in Ningxia zunächst Teile des Grenzheeres.",
+      "points": [
+        [
+          115.9,
+          40.7
+        ]
+      ]
+    },
+    {
+      "id": "tianjin",
+      "name": "Tianjin und Baoding",
+      "lon": 116.5,
+      "lat": 38.6,
+      "group": "nordchina",
+      "holder": "ming",
+      "strength": 2,
+      "note": "Küstentor zur Hauptstadt am Golf von Bohai; Song Yingchang ließ Tianjin 1592 gegen eine befürchtete japanische Landung befestigen.",
+      "weight": 1.1
+    },
+    {
+      "id": "shanhaiguan",
+      "name": "Shanhaiguan und Yongping",
+      "lon": 119.1,
+      "lat": 39.95,
+      "group": "nordchina",
+      "holder": "ming",
+      "strength": 3,
+      "note": "Festungspass zwischen Großer Mauer und Meer; einziger Landweg der Ming-Heere von Nordchina nach Liaodong und Korea."
+    },
+    {
+      "id": "jinan",
+      "name": "West-Shandong (Jinan)",
+      "lon": 117.1,
+      "lat": 36.6,
+      "group": "nordchina",
+      "holder": "ming",
+      "strength": 3,
+      "note": "Provinzhauptstadt Jinan und der Große Kanal, über den Getreide und Silber nach Norden an die Front gelangten.",
+      "points": [
+        [
+          117.1,
+          35.3
+        ]
+      ]
+    },
+    {
+      "id": "dengzhou",
+      "name": "Ost-Shandong (Dengzhou)",
+      "lon": 120.5,
+      "lat": 37.15,
+      "group": "nordchina",
+      "holder": "ming",
+      "strength": 2,
+      "note": "Halbinsel mit den Kriegshäfen Dengzhou und Laizhou; Ausgangspunkt des Seewegs für Getreide und Flotten nach Liaodong und Korea.",
+      "points": [
+        [
+          119.2,
+          35.7
+        ]
+      ],
+      "weight": 1.1
+    },
+    {
+      "id": "huaiyang",
+      "name": "Huaiyang und Großer Kanal",
+      "lon": 119.4,
+      "lat": 33.55,
+      "group": "nordchina",
+      "holder": "ming",
+      "strength": 1,
+      "note": "Kreuzung von Großem Kanal, Huai und damaligem Gelbem Fluss bei Huai'an; Sitz der kaiserlichen Getreidetransportbehörde (Caoyun).",
+      "points": [
+        [
+          118.4,
+          34.2
+        ],
+        [
+          119.1,
+          34.5
+        ]
+      ]
+    },
+    {
+      "id": "nanjing",
+      "name": "Nanjing (Süd-Zhili)",
+      "lon": 118.8,
+      "lat": 31.9,
+      "group": "nordchina",
+      "holder": "ming",
+      "strength": 3,
+      "note": "Südliche Nebenhauptstadt des Ming-Reiches; aus Jiangnan und dem nahen Zhejiang kamen die im Kampf gegen Küstenpiraten geschulten Südtruppen.",
+      "points": [
+        [
+          118.0,
+          32.6
+        ]
+      ],
+      "weight": 1.1
+    },
+    {
+      "id": "guangning",
+      "name": "Guangning",
+      "lon": 121.6,
+      "lat": 41.55,
+      "group": "liaodong",
+      "holder": "ming",
+      "strength": 3,
+      "note": "Westliches Liaodong und Sitz des Ming-Gouverneurs; Hausmacht der Grenzfamilie Li Chengliangs und seines Sohnes Li Rusong."
+    },
+    {
+      "id": "liaoyang",
+      "name": "Liaoyang und Shenyang",
+      "lon": 123.3,
+      "lat": 41.45,
+      "group": "liaodong",
+      "holder": "ming",
+      "strength": 3,
+      "note": "Hauptquartier der Militärkommission von Liaodong (Liaodong Dusi) und wichtigster Sammelplatz der Ming-Armeen für den Koreafeldzug."
+    },
+    {
+      "id": "jinzhou_liaodong",
+      "name": "Liaodong-Halbinsel (Jinzhou)",
+      "lon": 122.15,
+      "lat": 39.75,
+      "group": "liaodong",
+      "holder": "ming",
+      "strength": 2,
+      "note": "Südspitze Liaodongs mit Fuzhou, Jinzhou und Lüshun; nahm über die Bohai-Straße den Nachschub aus Shandong auf."
+    },
+    {
+      "id": "jiuliancheng",
+      "name": "Jiuliancheng (Yalu-Grenze)",
+      "lon": 124.2,
+      "lat": 40.45,
+      "group": "liaodong",
+      "holder": "ming",
+      "strength": 1,
+      "note": "Östliche Grenzfestungen Liaodongs am Yalu gegenüber von Uiju; hier überschritt Li Rusongs Hauptheer zum Jahreswechsel 1592/93 den Strom."
+    },
+    {
+      "id": "chahar",
+      "name": "Chahar- und Uriankhai-Mongolen",
+      "lon": 118.2,
+      "lat": 42.3,
+      "group": "liaodong",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Unabhängige östliche Mongolen nördlich der Großen Mauer; die Gefahr ihrer Einfälle band während des ganzen Krieges starke Ming-Garnisonen."
+    },
+    {
+      "id": "khorchin",
+      "name": "Khorchin-Mongolen",
+      "lon": 121.6,
+      "lat": 43.2,
+      "group": "liaodong",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Reiterstämme am Westlichen Liao; verbündeten sich 1593 mit den Haixi-Jurchen gegen Nurhaci und unterlagen am Berg Gure."
+    },
+    {
+      "id": "jianzhou",
+      "name": "Fe Ala (Jianzhou)",
+      "lon": 124.6,
+      "lat": 41.75,
+      "group": "mandschurei",
+      "holder": "neutral",
+      "strength": 6,
+      "note": "Kernland Nurhacis um seine 1587 erbaute Festung Fe Ala (nahe dem späteren Hetu Ala); im Herbst 1593 schlug er westlich davon am Berg Gure ein Neun-Stämme-Bündnis."
+    },
+    {
+      "id": "changbai",
+      "name": "Changbai-Jurchen",
+      "lon": 127.0,
+      "lat": 41.85,
+      "group": "mandschurei",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Flusstäler der Donggo-, Wanggiya- und Yalu-Stämme, die Nurhaci bis 1591 seinem Jianzhou-Verband angeschlossen hatte."
+    },
+    {
+      "id": "yehe",
+      "name": "Yehe und Hada (Haixi)",
+      "lon": 124.5,
+      "lat": 43.15,
+      "group": "mandschurei",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Westliche Staaten des Hulun-Bundes der Haixi-Jurchen nördlich von Kaiyuan; schärfste Rivalen Nurhacis und Anführer der Koalition von 1593."
+    },
+    {
+      "id": "ula",
+      "name": "Ula und Hoifa (Songhua)",
+      "lon": 126.7,
+      "lat": 43.6,
+      "group": "mandschurei",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Östliche Hulun-Herrschaften am Songhua-Fluss; kämpften 1593 gegen Nurhaci und blieben bis ins frühe 17. Jahrhundert selbständig."
+    },
+    {
+      "id": "orangai",
+      "name": "Orangai (Tumen-Jurchen)",
+      "lon": 129.6,
+      "lat": 43.15,
+      "group": "mandschurei",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Eigenständige Jurchen-Sippen nördlich des Tumen; im Sommer 1592 fiel Katō Kiyomasa hier ein und zog sich nach heftigem Gegenangriff zurück."
+    },
+    {
+      "id": "uiju",
+      "name": "Nord-Pyeongan (Uiju)",
+      "lon": 125.4,
+      "lat": 40.1,
+      "group": "nordjoseon",
+      "holder": "korea",
+      "strength": 5,
+      "note": "Grenzstadt Uiju am Yalu; ab Sommer 1592 Zufluchtsort König Seonjos und Einmarschtor der verbündeten Ming-Armeen."
+    },
+    {
+      "id": "pyongyang",
+      "name": "Süd-Pyeongan (Pjöngjang)",
+      "lon": 125.95,
+      "lat": 39.15,
+      "group": "nordjoseon",
+      "holder": "korea",
+      "strength": 4,
+      "note": "Alte Metropole am Daedong; im Juli 1592 von Konishi Yukinaga besetzt und im Februar 1593 von Ming- und Joseon-Truppen zurückerobert."
+    },
+    {
+      "id": "hwanghae",
+      "name": "Hwanghae (Haeju)",
+      "lon": 125.85,
+      "lat": 38.25,
+      "group": "nordjoseon",
+      "holder": "korea",
+      "strength": 1,
+      "note": "Durchmarschland zwischen Hanseong und Pjöngjang, 1592 Kuroda Nagamasa zugeteilt; die Festung Yeonan unter Yi Jeong-am hielt der Belagerung stand."
+    },
+    {
+      "id": "hamheung",
+      "name": "Süd-Hamgyeong (Hamheung)",
+      "lon": 127.5,
+      "lat": 40.05,
+      "group": "nordjoseon",
+      "holder": "korea",
+      "strength": 2,
+      "note": "Küstenebene um Wonsan und Hamheung, im Sommer 1592 von Katō Kiyomasa und Nabeshima Naoshige besetzt.",
+      "points": [
+        [
+          127.2,
+          39.3
+        ],
+        [
+          128.6,
+          40.8
+        ]
+      ]
+    },
+    {
+      "id": "hoeryeong",
+      "name": "Nord-Hamgyeong (Hoeryeong)",
+      "lon": 129.35,
+      "lat": 41.85,
+      "group": "nordjoseon",
+      "holder": "korea",
+      "strength": 3,
+      "note": "Die Sechs Garnisonen am Tumen; in Hoeryeong lieferten Aufständische Ende August 1592 zwei Königssöhne an Katō Kiyomasa aus, ehe Jeong Mun-bus Miliz das Land zurückgewann."
+    },
+    {
+      "id": "hanseong",
+      "name": "Gyeonggi (Hanseong)",
+      "lon": 127.15,
+      "lat": 37.55,
+      "group": "suedjoseon",
+      "holder": "korea",
+      "strength": 5,
+      "note": "Königsstadt Hanseong; nach der Flucht des Hofes am 9. Juni 1592 verbrannten Einwohner und Unfreie die Sklavenregister, am 11./12. Juni rückten japanische Truppen ein.",
+      "points": [
+        [
+          127.1,
+          37.95
+        ]
+      ],
+      "weight": 1.1
+    },
+    {
+      "id": "gangwon",
+      "name": "Gangwon (Wonju und Gangneung)",
+      "lon": 128.35,
+      "lat": 37.65,
+      "group": "suedjoseon",
+      "holder": "korea",
+      "strength": 4,
+      "note": "Gebirgsprovinz am Taebaek-Kamm, 1592 von Mōri Yoshinaris Vierter Division durchzogen und Schauplatz zähen Guerillakriegs.",
+      "points": [
+        [
+          128.2,
+          38.25
+        ]
+      ]
+    },
+    {
+      "id": "chungcheong",
+      "name": "Chungcheong (Chungju)",
+      "lon": 127.35,
+      "lat": 36.7,
+      "group": "suedjoseon",
+      "holder": "korea",
+      "strength": 3,
+      "note": "Bei Chungju unterlag Anfang Juni 1592 Sin Rips Reiterei den japanischen Arkebusieren; 1597 stoppten Ming-Truppen bei Chiksan den zweiten Vorstoß."
+    },
+    {
+      "id": "jeonju",
+      "name": "Nord-Jeolla (Jeonju und Namwon)",
+      "lon": 127.2,
+      "lat": 35.7,
+      "group": "suedjoseon",
+      "holder": "korea",
+      "strength": 5,
+      "note": "Stammsitz des Königshauses in Jeonju, 1592 an den Pässen Ungchi und Ichi erfolgreich verteidigt; Namwon fiel im zweiten Feldzug 1597.",
+      "weight": 1.15
+    },
+    {
+      "id": "yeosu",
+      "name": "Süd-Jeolla (Yeosu und Naju)",
+      "lon": 127.05,
+      "lat": 34.9,
+      "group": "suedjoseon",
+      "holder": "korea",
+      "strength": 5,
+      "note": "Kornkammer und Sitz von Yi Sun-sins Marinehauptquartier in Yeosu; an den Küsten lagen Myeongnyang (1597), Suncheon und Noryang (1598).",
+      "points": [
+        [
+          126.6,
+          34.7
+        ]
+      ],
+      "weight": 1.1
+    },
+    {
+      "id": "jinju",
+      "name": "West-Gyeongsang (Jinju und Sangju)",
+      "lon": 128.1,
+      "lat": 35.75,
+      "group": "suedjoseon",
+      "holder": "korea",
+      "strength": 3,
+      "note": "Festung Jinju, im November 1592 von Kim Si-min gehalten und im Juli 1593 von einem japanischen Vergeltungsheer erstürmt, mit Massaker an den Eingeschlossenen.",
+      "points": [
+        [
+          128.2,
+          35.1
+        ]
+      ]
+    },
+    {
+      "id": "busan",
+      "name": "Ost-Gyeongsang (Busan und Gyeongju)",
+      "lon": 129.1,
+      "lat": 35.75,
+      "group": "suedjoseon",
+      "holder": "korea",
+      "strength": 1,
+      "note": "Landungsort der Invasion am 23. Mai 1592 bei Busan und Dongnae; bis 1598 Gürtel japanischer Küstenfestungen (Wajō), darunter Ulsan.",
+      "points": [
+        [
+          128.9,
+          36.6
+        ]
+      ]
+    },
+    {
+      "id": "jeju",
+      "name": "Jeju (Tamna)",
+      "lon": 126.53,
+      "lat": 33.36,
+      "group": "suedjoseon",
+      "holder": "korea",
+      "strength": 3,
+      "note": "Südinsel Joseons mit staatlichen und privaten Kriegspferdegestüten; blieb den ganzen Krieg über unbesetzt."
+    },
+    {
+      "id": "tsushima",
+      "name": "Tsushima und Iki",
+      "lon": 129.29,
+      "lat": 34.22,
+      "group": "kyushu",
+      "holder": "japan",
+      "strength": 2,
+      "note": "Inselherrschaft Sō Yoshitoshis, traditioneller Vermittler des Koreahandels und vorgeschobenes Sprungbrett der Flotte nach Busan."
+    },
+    {
+      "id": "hizen",
+      "name": "Hizen (Nagoya)",
+      "lon": 130.15,
+      "lat": 33.32,
+      "group": "kyushu",
+      "holder": "japan",
+      "strength": 7,
+      "note": "Hideyoshis Hauptquartier Burg Hizen-Nagoya mit dem versammelten Invasionsheer; über den Hafen Nagasaki lief auch Sklavenhandel mit Verschleppten."
+    },
+    {
+      "id": "chikuzen",
+      "name": "Chikuzen, Buzen und Bungo (Hakata)",
+      "lon": 131.15,
+      "lat": 33.35,
+      "group": "kyushu",
+      "holder": "japan",
+      "strength": 6,
+      "note": "Nachschubhafen Hakata (Chikuzen) sowie Buzen unter Kuroda Nagamasa und Bungo unter Ōtomo Yoshimune in der Dritten Division."
+    },
+    {
+      "id": "satsuma",
+      "name": "Satsuma und Higo",
+      "lon": 130.75,
+      "lat": 32.25,
+      "group": "kyushu",
+      "holder": "japan",
+      "strength": 4,
+      "note": "Lehen Shimazu Yoshihiros (Satsuma) sowie Higo, geteilt zwischen den Rivalen Katō Kiyomasa und Konishi Yukinaga; Zielort verschleppter koreanischer Töpfer.",
+      "points": [
+        [
+          130.6,
+          31.6
+        ]
+      ]
+    },
+    {
+      "id": "shikoku",
+      "name": "Shikoku (Tosa und Iyo)",
+      "lon": 133.45,
+      "lat": 33.7,
+      "group": "kyushu",
+      "holder": "japan",
+      "strength": 2,
+      "note": "Domänen von Chōsokabe Motochika, Fukushima Masanori, Hachisuka Iemasa und des Flottenführers Tōdō Takatora.",
+      "points": [
+        [
+          132.8,
+          33.4
+        ],
+        [
+          134.2,
+          34.0
+        ]
+      ]
+    },
+    {
+      "id": "aki",
+      "name": "Nagato und Aki (Hiroshima)",
+      "lon": 132.35,
+      "lat": 34.65,
+      "group": "kinai",
+      "holder": "japan",
+      "strength": 4,
+      "note": "Westliches Chūgoku unter Mōri Terumoto mit seiner neuen Burg Hiroshima als Etappenbasis; verschleppte Keramiker begründeten in Nagato die Hagi-Ware."
+    },
+    {
+      "id": "bizen",
+      "name": "Bizen und Izumo (Okayama)",
+      "lon": 133.8,
+      "lat": 35.05,
+      "group": "kinai",
+      "holder": "japan",
+      "strength": 4,
+      "note": "Sitz Ukita Hideies in Okayama, den Hideyoshi zum nominellen Oberbefehlshaber der japanischen Truppen in Korea ernannte.",
+      "points": [
+        [
+          134.6,
+          34.95
+        ]
+      ]
+    },
+    {
+      "id": "osaka",
+      "name": "Settsu und Kii (Osaka)",
+      "lon": 135.65,
+      "lat": 34.3,
+      "group": "kinai",
+      "holder": "japan",
+      "strength": 4,
+      "note": "Residenzfestung Burg Ōsaka, wo im Herbst 1596 die Ming-Belehnungsgesandtschaft scheiterte, Handelsstadt Sakai sowie die Häfen von Settsu und Kii.",
+      "points": [
+        [
+          135.9,
+          33.9
+        ],
+        [
+          136.15,
+          34.5
+        ],
+        [
+          135.15,
+          34.6
+        ]
+      ]
+    },
+    {
+      "id": "kyoto",
+      "name": "Yamashiro und Ōmi (Kyōto)",
+      "lon": 135.72,
+      "lat": 35.1,
+      "group": "kinai",
+      "holder": "japan",
+      "strength": 4,
+      "note": "Kaiserstadt Kyōto und Burg Fushimi, wo Hideyoshi im September 1598 starb; im November 1597 entstand bei Hōkō-ji der Nasenhügel Hanazuka (Mimizuka).",
+      "points": [
+        [
+          135.1,
+          35.45
+        ]
+      ]
+    },
+    {
+      "id": "owari",
+      "name": "Owari und Mino",
+      "lon": 137.05,
+      "lat": 35.55,
+      "group": "kinai",
+      "holder": "japan",
+      "strength": 2,
+      "note": "Fruchtbare Nōbi-Ebene um Kiyosu und Gifu, Kernland des Hauses Toyotomi; südlich an der Küste von Shima lag auf Burg Toba der Flottenstützpunkt Kuki Yoshitakas."
+    },
+    {
+      "id": "kaga",
+      "name": "Kaga und Echizen (Hokuriku)",
+      "lon": 136.6,
+      "lat": 36.35,
+      "group": "kinai",
+      "holder": "japan",
+      "strength": 2,
+      "note": "Domäne Maeda Toshiies in Kanazawa; seine Truppen blieben als Reserve bei Hizen-Nagoya in Japan."
+    },
+    {
+      "id": "musashi",
+      "name": "Musashi und Kantō (Edo)",
+      "lon": 139.45,
+      "lat": 36.0,
+      "group": "ostjapan",
+      "holder": "ostjapan",
+      "strength": 5,
+      "note": "Seit 1590 Herrschaftsgebiet Tokugawa Ieyasus um Edo; sein geschontes Ostheer blieb in Japan und entschied 1600 nach Hideyoshis Tod den Machtkampf.",
+      "points": [
+        [
+          140.3,
+          36.4
+        ]
+      ]
+    },
+    {
+      "id": "echigo",
+      "name": "Echigo und Shinano",
+      "lon": 138.55,
+      "lat": 36.95,
+      "group": "ostjapan",
+      "holder": "ostjapan",
+      "strength": 4,
+      "note": "Gebirgsprovinzen unter Uesugi Kagekatsu, der 1592 nach Hizen-Nagoya zog und 1593 zeitweise nach Südkorea übersetzte.",
+      "points": [
+        [
+          138.0,
+          36.4
+        ]
+      ]
+    },
+    {
+      "id": "mutsu",
+      "name": "Mutsu und Dewa (Ōshū)",
+      "lon": 140.55,
+      "lat": 38.75,
+      "group": "ostjapan",
+      "holder": "ostjapan",
+      "strength": 2,
+      "note": "Erst 1590–1591 befriedeter Norden Honshūs unter Gamō Ujisato und Date Masamune, die Kontingente nach Hizen-Nagoya und 1593 nach Korea führten.",
+      "points": [
+        [
+          140.9,
+          40.6
+        ],
+        [
+          141.2,
+          39.6
+        ]
+      ]
+    },
+    {
+      "id": "ezochi",
+      "name": "Ezochi (Land der Ainu)",
+      "lon": 140.2,
+      "lat": 41.95,
+      "points": [
+        [
+          141.1,
+          42.95
+        ]
+      ],
+      "group": "ostjapan",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Eigenständiges Siedlungsgebiet der Ainu; nur an der äußersten Südspitze hielt die Sippe Kakizaki (Matsumae) einen kleinen japanischen Handelsstützpunkt."
+    }
+  ],
+  "borders": [
+    {
+      "a": "nanjing",
+      "b": "huaiyang",
+      "note": "Jangtse-Übergang und Großer Kanal"
+    },
+    {
+      "a": "nanjing",
+      "b": "jinan"
+    },
+    {
+      "a": "huaiyang",
+      "b": "jinan",
+      "note": "Großer Kanal über Xuzhou"
+    },
+    {
+      "a": "huaiyang",
+      "b": "dengzhou"
+    },
+    {
+      "a": "jinan",
+      "b": "dengzhou"
+    },
+    {
+      "a": "jinan",
+      "b": "tianjin",
+      "note": "Großer Kanal über Linqing"
+    },
+    {
+      "a": "tianjin",
+      "b": "peking"
+    },
+    {
+      "a": "tianjin",
+      "b": "shanhaiguan"
+    },
+    {
+      "a": "peking",
+      "b": "shanhaiguan"
+    },
+    {
+      "a": "peking",
+      "b": "chahar",
+      "note": "Pässe der Großen Mauer (Gubeikou)"
+    },
+    {
+      "a": "shanhaiguan",
+      "b": "chahar",
+      "note": "Yan-Gebirge und Große Mauer"
+    },
+    {
+      "a": "shanhaiguan",
+      "b": "guangning",
+      "note": "Liaoxi-Korridor durch Shanhaiguan"
+    },
+    {
+      "a": "chahar",
+      "b": "guangning"
+    },
+    {
+      "a": "chahar",
+      "b": "khorchin"
+    },
+    {
+      "a": "guangning",
+      "b": "khorchin"
+    },
+    {
+      "a": "guangning",
+      "b": "liaoyang",
+      "note": "Übergang über den Liao-Fluss"
+    },
+    {
+      "a": "khorchin",
+      "b": "liaoyang"
+    },
+    {
+      "a": "khorchin",
+      "b": "yehe"
+    },
+    {
+      "a": "liaoyang",
+      "b": "yehe",
+      "note": "Grenzposten bei Kaiyuan und Tieling"
+    },
+    {
+      "a": "liaoyang",
+      "b": "jianzhou",
+      "note": "Grenzmarkt und Pass von Fushun"
+    },
+    {
+      "a": "liaoyang",
+      "b": "jiuliancheng"
+    },
+    {
+      "a": "liaoyang",
+      "b": "jinzhou_liaodong"
+    },
+    {
+      "a": "jinzhou_liaodong",
+      "b": "jiuliancheng"
+    },
+    {
+      "a": "jiuliancheng",
+      "b": "jianzhou"
+    },
+    {
+      "a": "jiuliancheng",
+      "b": "changbai"
+    },
+    {
+      "a": "jiuliancheng",
+      "b": "uiju",
+      "note": "Übergang über den unteren Yalu (Amnok)"
+    },
+    {
+      "a": "jianzhou",
+      "b": "yehe"
+    },
+    {
+      "a": "jianzhou",
+      "b": "ula"
+    },
+    {
+      "a": "jianzhou",
+      "b": "changbai"
+    },
+    {
+      "a": "yehe",
+      "b": "ula"
+    },
+    {
+      "a": "ula",
+      "b": "changbai"
+    },
+    {
+      "a": "ula",
+      "b": "orangai"
+    },
+    {
+      "a": "changbai",
+      "b": "orangai"
+    },
+    {
+      "a": "changbai",
+      "b": "uiju",
+      "note": "Oberer Yalu bei Manpo"
+    },
+    {
+      "a": "changbai",
+      "b": "hamheung",
+      "blocked": true,
+      "note": "Baekdu-Hochland und Kaema-Plateau"
+    },
+    {
+      "a": "changbai",
+      "b": "hoeryeong",
+      "blocked": true,
+      "note": "Baekdu-Gebirge (Changbai Shan)"
+    },
+    {
+      "a": "orangai",
+      "b": "hoeryeong",
+      "note": "Übergang über den Tumen (Duman); Katō Kiyomasas Vorstoß 1592"
+    },
+    {
+      "a": "uiju",
+      "b": "pyongyang"
+    },
+    {
+      "a": "uiju",
+      "b": "hamheung",
+      "blocked": true,
+      "note": "Rangrim-Gebirge"
+    },
+    {
+      "a": "pyongyang",
+      "b": "hwanghae",
+      "note": "Übergang über den Daedong"
+    },
+    {
+      "a": "pyongyang",
+      "b": "hamheung",
+      "note": "Gebirgspass nach Wonsan"
+    },
+    {
+      "a": "hwanghae",
+      "b": "hanseong",
+      "note": "Kaesong und Übergang über den Imjin"
+    },
+    {
+      "a": "hamheung",
+      "b": "hoeryeong",
+      "note": "Ostküstenstraße über Bukcheong und Gilju"
+    },
+    {
+      "a": "hamheung",
+      "b": "gangwon",
+      "note": "Anbyeon-Korridor am Ostmeer"
+    },
+    {
+      "a": "hanseong",
+      "b": "gangwon"
+    },
+    {
+      "a": "hanseong",
+      "b": "chungcheong",
+      "note": "Übergang über den Han-Fluss"
+    },
+    {
+      "a": "gangwon",
+      "b": "chungcheong"
+    },
+    {
+      "a": "gangwon",
+      "b": "busan",
+      "note": "Ostküstenstraße"
+    },
+    {
+      "a": "chungcheong",
+      "b": "busan",
+      "note": "Juknyeong-Pass nach Nord-Gyeongsang"
+    },
+    {
+      "a": "chungcheong",
+      "b": "jinju",
+      "note": "Pass Mungyeong Saejae zwischen Chungju und Sangju"
+    },
+    {
+      "a": "chungcheong",
+      "b": "jeonju",
+      "note": "Pässe Ungchi und Ichi bei Geumsan"
+    },
+    {
+      "a": "jeonju",
+      "b": "jinju",
+      "note": "Jirisan-Übergänge bei Namwon"
+    },
+    {
+      "a": "jeonju",
+      "b": "yeosu"
+    },
+    {
+      "a": "yeosu",
+      "b": "jinju",
+      "note": "Seomjin-Fluss und Noryang-Enge"
+    },
+    {
+      "a": "jinju",
+      "b": "busan",
+      "note": "Übergang über den Nakdong"
+    },
+    {
+      "a": "hizen",
+      "b": "chikuzen"
+    },
+    {
+      "a": "hizen",
+      "b": "satsuma",
+      "note": "über Chikugo und die Ariake-Bucht"
+    },
+    {
+      "a": "chikuzen",
+      "b": "satsuma"
+    },
+    {
+      "a": "aki",
+      "b": "bizen"
+    },
+    {
+      "a": "bizen",
+      "b": "osaka"
+    },
+    {
+      "a": "bizen",
+      "b": "kyoto"
+    },
+    {
+      "a": "osaka",
+      "b": "kyoto"
+    },
+    {
+      "a": "osaka",
+      "b": "owari",
+      "note": "über Ise und Iga"
+    },
+    {
+      "a": "kyoto",
+      "b": "owari",
+      "note": "Tōkaidō und Nakasendō über Ōmi"
+    },
+    {
+      "a": "kyoto",
+      "b": "kaga",
+      "note": "Hokuriku-Straße"
+    },
+    {
+      "a": "owari",
+      "b": "kaga"
+    },
+    {
+      "a": "owari",
+      "b": "echigo",
+      "note": "Shinano-Täler"
+    },
+    {
+      "a": "owari",
+      "b": "musashi",
+      "note": "Tōkaidō entlang der Pazifikküste"
+    },
+    {
+      "a": "kaga",
+      "b": "echigo",
+      "note": "Hokuriku-Küste über Etchū"
+    },
+    {
+      "a": "musashi",
+      "b": "echigo",
+      "note": "Mikuni- und Usui-Pässe"
+    },
+    {
+      "a": "musashi",
+      "b": "mutsu",
+      "note": "Ōshū-Kaidō über Shirakawa"
+    },
+    {
+      "a": "echigo",
+      "b": "mutsu",
+      "note": "über Aizu und Dewa"
+    },
+    {
+      "a": "dengzhou",
+      "b": "tianjin",
+      "sea": true,
+      "note": "Golf von Bohai"
+    },
+    {
+      "a": "dengzhou",
+      "b": "jinzhou_liaodong",
+      "sea": true,
+      "note": "Bohai-Straße (Miaodao-Inseln), Ming-Nachschublinie"
+    },
+    {
+      "a": "dengzhou",
+      "b": "hwanghae",
+      "sea": true,
+      "note": "Gelbes Meer, Seeweg der Ming-Flotte nach Korea"
+    },
+    {
+      "a": "yeosu",
+      "b": "jeju",
+      "sea": true,
+      "note": "Jeju-Straße"
+    },
+    {
+      "a": "jeju",
+      "b": "hizen",
+      "sea": true,
+      "note": "Ostchinesisches Meer"
+    },
+    {
+      "a": "yeosu",
+      "b": "hizen",
+      "sea": true,
+      "note": "Seeweg zwischen Süd-Jeolla und Nordwest-Kyūshū"
+    },
+    {
+      "a": "jinju",
+      "b": "tsushima",
+      "sea": true,
+      "note": "Gewässer um Geoje und Hansando"
+    },
+    {
+      "a": "busan",
+      "b": "tsushima",
+      "sea": true,
+      "note": "Koreastraße, Hauptroute der japanischen Invasionsflotte 1592"
+    },
+    {
+      "a": "busan",
+      "b": "aki",
+      "sea": true,
+      "note": "Südwestliches Japanisches Meer (Ostmeer)"
+    },
+    {
+      "a": "tsushima",
+      "b": "hizen",
+      "sea": true,
+      "note": "Iki- und Tsushima-Straße nach Hizen-Nagoya"
+    },
+    {
+      "a": "tsushima",
+      "b": "chikuzen",
+      "sea": true,
+      "note": "Genkai-See nach Hakata"
+    },
+    {
+      "a": "chikuzen",
+      "b": "aki",
+      "sea": true,
+      "note": "Kanmon-Meerenge (Shimonoseki)"
+    },
+    {
+      "a": "chikuzen",
+      "b": "shikoku",
+      "sea": true,
+      "note": "Bungo-Kanal"
+    },
+    {
+      "a": "satsuma",
+      "b": "shikoku",
+      "sea": true,
+      "note": "Südlicher Bungo-Kanal"
+    },
+    {
+      "a": "shikoku",
+      "b": "aki",
+      "sea": true,
+      "note": "Westliche Seto-Inlandsee"
+    },
+    {
+      "a": "shikoku",
+      "b": "bizen",
+      "sea": true,
+      "note": "Mittlere Seto-Inlandsee"
+    },
+    {
+      "a": "shikoku",
+      "b": "osaka",
+      "sea": true,
+      "note": "Kii-Kanal und Insel Awaji"
+    },
+    {
+      "a": "mutsu",
+      "b": "ezochi",
+      "sea": true,
+      "note": "Tsugaru-Straße"
+    },
+    {
+      "a": "kaga",
+      "b": "ezochi",
+      "sea": true,
+      "note": "Nordroute über das Japanische Meer nach Matsumae"
+    }
+  ],
+  "features": [
+    {
+      "type": "city",
+      "name": "Hanseong",
+      "lon": 126.98,
+      "lat": 37.57
+    },
+    {
+      "type": "city",
+      "name": "Pjöngjang",
+      "lon": 125.75,
+      "lat": 39.02
+    },
+    {
+      "type": "city",
+      "name": "Jeonju",
+      "lon": 127.15,
+      "lat": 35.82
+    },
+    {
+      "type": "city",
+      "name": "Busan",
+      "lon": 129.04,
+      "lat": 35.18
+    },
+    {
+      "type": "city",
+      "name": "Gyeongju",
+      "lon": 129.22,
+      "lat": 35.85
+    },
+    {
+      "type": "city",
+      "name": "Peking",
+      "lon": 116.4,
+      "lat": 39.9
+    },
+    {
+      "type": "city",
+      "name": "Nanjing",
+      "lon": 118.78,
+      "lat": 32.06
+    },
+    {
+      "type": "city",
+      "name": "Jinan",
+      "lon": 117.0,
+      "lat": 36.67
+    },
+    {
+      "type": "city",
+      "name": "Liaoyang",
+      "lon": 123.17,
+      "lat": 41.27
+    },
+    {
+      "type": "city",
+      "name": "Kyōto",
+      "lon": 135.77,
+      "lat": 35.01
+    },
+    {
+      "type": "city",
+      "name": "Osaka",
+      "lon": 135.53,
+      "lat": 34.69
+    },
+    {
+      "type": "city",
+      "name": "Edo",
+      "lon": 139.75,
+      "lat": 35.68
+    },
+    {
+      "type": "city",
+      "name": "Hiroshima",
+      "lon": 132.46,
+      "lat": 34.4
+    },
+    {
+      "type": "city",
+      "name": "Hakata",
+      "lon": 130.41,
+      "lat": 33.59
+    },
+    {
+      "type": "city",
+      "name": "Kagoshima",
+      "lon": 130.56,
+      "lat": 31.6
+    },
+    {
+      "type": "city",
+      "name": "Kanazawa",
+      "lon": 136.66,
+      "lat": 36.56
+    },
+    {
+      "type": "fort",
+      "name": "Hizen-Nagoya",
+      "lon": 129.88,
+      "lat": 33.53
+    },
+    {
+      "type": "fort",
+      "name": "Jinju",
+      "lon": 128.08,
+      "lat": 35.19
+    },
+    {
+      "type": "fort",
+      "name": "Yeosu",
+      "lon": 127.74,
+      "lat": 34.74
+    },
+    {
+      "type": "fort",
+      "name": "Uiju",
+      "lon": 124.53,
+      "lat": 40.19
+    },
+    {
+      "type": "fort",
+      "name": "Hoeryeong",
+      "lon": 129.75,
+      "lat": 42.44
+    },
+    {
+      "type": "fort",
+      "name": "Shanhaiguan",
+      "lon": 119.75,
+      "lat": 40.0
+    },
+    {
+      "type": "fort",
+      "name": "Dengzhou",
+      "lon": 120.75,
+      "lat": 37.81
+    },
+    {
+      "type": "fort",
+      "name": "Fe Ala",
+      "lon": 124.82,
+      "lat": 41.69
+    },
+    {
+      "type": "battle",
+      "name": "Chungju 1592",
+      "lon": 127.9,
+      "lat": 36.99
+    },
+    {
+      "type": "battle",
+      "name": "Hansando 1592",
+      "lon": 128.48,
+      "lat": 34.78
+    },
+    {
+      "type": "battle",
+      "name": "Pjöngjang 1593",
+      "lon": 125.75,
+      "lat": 39.03
+    },
+    {
+      "type": "battle",
+      "name": "Haengju 1593",
+      "lon": 126.83,
+      "lat": 37.6
+    },
+    {
+      "type": "battle",
+      "name": "Gure 1593",
+      "lon": 124.46,
+      "lat": 41.85
+    },
+    {
+      "type": "battle",
+      "name": "Myeongnyang 1597",
+      "lon": 126.31,
+      "lat": 34.57
+    },
+    {
+      "type": "battle",
+      "name": "Ulsan 1597–1598",
+      "lon": 129.32,
+      "lat": 35.55
+    },
+    {
+      "type": "battle",
+      "name": "Noryang 1598",
+      "lon": 127.88,
+      "lat": 34.94
+    },
+    {
+      "type": "river",
+      "name": "Yalu (Amnok)",
+      "points": [
+        [
+          128.1,
+          42.0
+        ],
+        [
+          126.9,
+          41.75
+        ],
+        [
+          126.2,
+          41.0
+        ],
+        [
+          125.1,
+          40.45
+        ],
+        [
+          124.35,
+          40.0
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Tumen (Duman)",
+      "points": [
+        [
+          128.2,
+          42.05
+        ],
+        [
+          129.2,
+          42.35
+        ],
+        [
+          129.85,
+          42.95
+        ],
+        [
+          130.65,
+          42.35
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Liao-Fluss",
+      "points": [
+        [
+          123.6,
+          42.9
+        ],
+        [
+          123.3,
+          42.2
+        ],
+        [
+          122.7,
+          41.5
+        ],
+        [
+          122.25,
+          40.75
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Songhua",
+      "points": [
+        [
+          127.6,
+          42.6
+        ],
+        [
+          126.55,
+          43.85
+        ],
+        [
+          125.6,
+          44.1
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Daedong",
+      "points": [
+        [
+          126.9,
+          39.8
+        ],
+        [
+          126.1,
+          39.25
+        ],
+        [
+          125.75,
+          39.0
+        ],
+        [
+          125.25,
+          38.7
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Han-Fluss",
+      "points": [
+        [
+          128.5,
+          37.3
+        ],
+        [
+          127.8,
+          37.0
+        ],
+        [
+          127.3,
+          37.55
+        ],
+        [
+          126.95,
+          37.55
+        ],
+        [
+          126.55,
+          37.75
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Nakdong",
+      "points": [
+        [
+          128.75,
+          36.6
+        ],
+        [
+          128.25,
+          36.4
+        ],
+        [
+          128.4,
+          35.8
+        ],
+        [
+          128.55,
+          35.35
+        ],
+        [
+          128.95,
+          35.1
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Gelber Fluss (Huanghe)",
+      "points": [
+        [
+          115.6,
+          34.6
+        ],
+        [
+          117.2,
+          34.26
+        ],
+        [
+          118.95,
+          33.62
+        ],
+        [
+          119.85,
+          34.02
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Jangtsekiang (Changjiang)",
+      "points": [
+        [
+          117.2,
+          31.05
+        ],
+        [
+          118.75,
+          32.08
+        ],
+        [
+          119.9,
+          32.2
+        ],
+        [
+          121.2,
+          31.75
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Yan-Gebirge (Große Mauer)",
+      "points": [
+        [
+          115.8,
+          40.5
+        ],
+        [
+          117.6,
+          40.65
+        ],
+        [
+          119.65,
+          40.05
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Baekdu-Gebirge (Changbai Shan)",
+      "points": [
+        [
+          126.8,
+          41.3
+        ],
+        [
+          128.05,
+          42.0
+        ],
+        [
+          129.0,
+          42.1
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Rangrim-Gebirge",
+      "points": [
+        [
+          126.9,
+          41.2
+        ],
+        [
+          126.8,
+          40.3
+        ],
+        [
+          126.85,
+          39.5
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Taebaek-Gebirge",
+      "points": [
+        [
+          128.0,
+          38.6
+        ],
+        [
+          128.55,
+          37.7
+        ],
+        [
+          128.95,
+          36.8
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Sobaek-Gebirge",
+      "points": [
+        [
+          128.4,
+          36.9
+        ],
+        [
+          127.95,
+          36.6
+        ],
+        [
+          127.7,
+          35.9
+        ],
+        [
+          127.55,
+          35.35
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Japanische Alpen",
+      "points": [
+        [
+          137.4,
+          36.6
+        ],
+        [
+          137.7,
+          36.1
+        ],
+        [
+          138.1,
+          35.5
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Ōu-Gebirge",
+      "points": [
+        [
+          140.0,
+          37.6
+        ],
+        [
+          140.5,
+          38.8
+        ],
+        [
+          140.8,
+          40.2
+        ]
+      ]
+    }
+  ],
+  "options": {
+    "landCells": 2000,
+    "reachKm": 175
+  }
+}

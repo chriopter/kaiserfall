@@ -1,0 +1,24 @@
+{
+ "id": "burg",
+ "title": "Der Sturm auf Grauwacht",
+ "war": "Fiktives Szenario: zwei Heere vor einer Burg",
+ "dates": "",
+ "briefing": {
+  "headline": "Der Sturm auf Grauwacht",
+  "date": "Fiktives Szenario",
+  "place": "Die Burg Grauwacht",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Die Höfe, Türme und Lager von Grauwacht sind verlost. Mauern trennen, nur Tore und Brücken verbinden. Wer eine Gruppe ganz hält, bekommt jede Runde Verstärkung."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Auf Grauwacht trennt jede Mauer. Wo zwischen zwei Höfen kein Tor steht, kommt niemand hinüber.",
+  "Die Kernburg hat zehn Gebiete, aber nur drei Tore nach draußen.",
+  "Zwischen Galgenhügel und Falkenturm fährt ein Kahn. Er ist der einzige Weg in die Burg ohne Brücke."
+ ]
+}

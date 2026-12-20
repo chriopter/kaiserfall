@@ -1,0 +1,181 @@
+{
+ "title": "Die Napoleonischen Kriege",
+ "subtitle": "Koalitionen um Europa, 1805 bis 1815",
+ "scenes": [
+  {
+   "title": "Gebrochener Frieden",
+   "place": "Malta und Boulogne",
+   "date": "1803 – Sommer 1805",
+   "sentences": [
+    "Im Mai 1803 zerbricht der Frieden zwischen Großbritannien und Frankreich am Streit um Malta.",
+    "1802 hatte Napoleon in Übersee die Sklaverei erneuert, scheiterte aber in Saint-Domingue, das 1804 als Haiti unabhängig wurde.",
+    "Seit 1803 sammelt er am Kanal um Boulogne über 150 000 Mann gegen Großbritannien.",
+    "Ende 1804 krönt sich Napoleon in Paris zum Kaiser der Franzosen.",
+    "1805 schließen Russland und Österreich mit Großbritannien ein Bündnis gegen ihn."
+   ]
+  },
+  {
+   "title": "Ulm, Trafalgar, Austerlitz",
+   "place": "Donau, Kap Trafalgar, Mähren",
+   "date": "August bis Dezember 1805",
+   "sentences": [
+    "Ende August 1805 zieht Napoleons Heer von der Küste an die Donau, wo sich Bayern anschließt.",
+    "Im Oktober schließt er bei Ulm ein österreichisches Heer ein, das kapitulieren muss.",
+    "Tags darauf schlägt Nelson vor Kap Trafalgar die französisch-spanische Flotte und sichert Großbritanniens Seeherrschaft.",
+    "Zu Land aber schlägt Napoleon am 2. Dezember bei Austerlitz das russisch-österreichische Heer.",
+    "Ende Dezember muss Österreich Frieden schließen und Venetien sowie Dalmatien abtreten."
+   ]
+  },
+  {
+   "title": "Preußens Sturz und die Sperre",
+   "place": "Jena, Berlin, Tilsit",
+   "date": "1806 – 1807",
+   "sentences": [
+    "Im Sommer 1806 entsteht der Rheinbund, und Kaiser Franz II. legt die Krone des alten Reiches ab.",
+    "Das bisher neutrale Preußen zieht in den Krieg und unterliegt am 14. Oktober bei Jena und Auerstedt.",
+    "In Berlin verhängt Napoleon im November die Kontinentalsperre gegen den Handel mit Großbritannien.",
+    "Im Frieden von Tilsit verliert Preußen 1807 die Hälfte seines Gebiets, im Westen wie um Warschau."
+   ]
+  },
+  {
+   "title": "Krieg auf der Iberischen Halbinsel",
+   "place": "Lissabon, Madrid, Saragossa",
+   "date": "1807 – 1811",
+   "sentences": [
+    "Um die Sperre zu schließen, besetzt Frankreich Ende 1807 Portugal, dessen Hof nach Brasilien flieht.",
+    "Am 2. Mai 1808 erhebt sich Madrid gegen die Besatzer, Tage bevor Napoleon das Königshaus zum Thronverzicht zwingt.",
+    "Im August 1808 landet ein britisches Heer in Portugal und behauptet 1810 Lissabon.",
+    "In Spanien bindet ein erbitterter Guerillakrieg jahrelang die Besatzer.",
+    "Allein die zweite Belagerung von Saragossa kostet geschätzt 54 000 Spaniern das Leben, meist durch Fleckfieber."
+   ]
+  },
+  {
+   "title": "Ein Reich auf dem Gipfel",
+   "place": "Finnland, Wagram, Rom",
+   "date": "1808 – 1811",
+   "sentences": [
+    "Im Norden erobert Russland bis 1809 Finnland vom Königreich Schweden.",
+    "1809 wagt Österreich einen neuen Krieg, unterliegt aber im Juli bei Wagram und verliert weitere Gebiete.",
+    "Napoleon gliedert 1809 den Kirchenstaat und 1810 auch Holland in sein Reich ein.",
+    "Sein Code civil gibt Männern gleiches Recht vor dem Gesetz, stellt Ehefrauen aber unter Vormundschaft.",
+    "Überall in seinem Machtbereich drücken ständige Aushebungen für neue Feldzüge die Bevölkerung."
+   ]
+  },
+  {
+   "title": "Der Zug nach Moskau",
+   "place": "Von der Memel an die Beresina",
+   "date": "Juni bis Dezember 1812",
+   "sentences": [
+    "Als Zar Alexander I. die Handelssperre lockert, führt Napoleon im Juni 1812 rund 450 000 Mann über die Memel.",
+    "Schon auf dem langen Sommermarsch verliert sein vielsprachiges Heer Hunderttausende durch Hunger, Hitze und Seuchen.",
+    "Nach über 70 000 Opfern bei Borodino besetzt Napoleon das brennende Moskau, doch der Zar schließt keinen Frieden.",
+    "Auf dem Rückzug über die Beresina vernichten Hunger, Seuchen und Frost fast das ganze Heer."
+   ]
+  },
+  {
+   "title": "Vitoria und Leipzig",
+   "place": "Spanien, Sachsen, Paris",
+   "date": "1812 – April 1814",
+   "sentences": [
+    "In Spanien töten Wellingtons Truppen 1812 nach dem Sturm auf Badajoz auch zahlreiche Einwohner.",
+    "Im Juni 1813 siegt Wellington bei Vitoria und drängt die Besatzer über die Pyrenäen zurück.",
+    "Im Osten verbünden sich 1813 Preußen, Österreich und Schweden mit dem Heer des Zaren.",
+    "Im Oktober schlagen sie Napoleon bei Leipzig, worauf seine deutschen Bündnisse zerfallen.",
+    "Ende März 1814 fällt Paris, und Napoleon muss auf die Insel Elba ins Exil."
+   ]
+  },
+  {
+   "title": "Hundert Tage und Waterloo",
+   "place": "Wien, Paris, Waterloo",
+   "date": "Herbst 1814 – Sommer 1815",
+   "sentences": [
+    "Während die Sieger auf dem Kongress in Wien beraten, kehrt Napoleon im März 1815 nach Frankreich zurück.",
+    "Geächtet von den Großmächten, rückt er im Juni nach Belgien vor, um ihre Heere einzeln zu schlagen.",
+    "Am 18. Juni hält Wellingtons Heer bei Waterloo stand, bis Blüchers Truppen am Nachmittag in die Flanke stoßen.",
+    "Napoleon dankt erneut ab und wird von den Briten auf die ferne Insel Sankt Helena verbannt."
+   ]
+  },
+  {
+   "title": "Die Ordnung von Wien",
+   "place": "Wien und Europa",
+   "date": "1815 und danach",
+   "sentences": [
+    "Frankreich kehrt in seine Grenzen von 1790 zurück, und aus Belgien und Holland entsteht ein Königreich.",
+    "Preußen wächst im Westen, Österreich erhält Oberitalien, und ein Staatenbund ersetzt das alte Reich.",
+    "Russland behält Finnland und regiert fortan auch den größten Teil Polens.",
+    "Der Kongress ächtet zwar den Sklavenhandel, doch die Sklaverei selbst besteht fort.",
+    "Schätzungen nennen rund drei Millionen tote Soldaten, meist durch Seuchen, und über eine Million tote Zivilisten."
+   ]
+  }
+ ],
+ "names": {
+  "london": "London",
+  "paris": "Paris",
+  "valletta": "Malta",
+  "brest": "Brest",
+  "boulogne": "Boulogne",
+  "wien": "Wien",
+  "petersburg": "Sankt Petersburg",
+  "muenchen": "München",
+  "ulm": "Ulm",
+  "cadiz": "Cádiz",
+  "trafalgar": "Kap Trafalgar",
+  "austerlitz": "Austerlitz",
+  "venedig": "Venedig",
+  "jena": "Jena und Auerstedt",
+  "berlin": "Berlin",
+  "tilsit": "Tilsit",
+  "warschau": "Warschau",
+  "lissabon": "Lissabon",
+  "madrid": "Madrid",
+  "saragossa": "Saragossa",
+  "abo": "Åbo",
+  "stockholm": "Stockholm",
+  "wagram": "Wagram",
+  "rom": "Rom",
+  "amsterdam": "Amsterdam",
+  "mailand": "Mailand",
+  "koenigsberg": "Königsberg",
+  "smolensk": "Smolensk",
+  "borodino": "Borodino",
+  "moskau": "Moskau",
+  "beresina": "Beresina",
+  "badajoz": "Badajoz",
+  "vitoria": "Vitoria",
+  "breslau": "Breslau",
+  "prag": "Prag",
+  "leipzig": "Leipzig",
+  "elba": "Elba",
+  "bruessel": "Brüssel",
+  "waterloo": "Waterloo",
+  "rheinbund": "RHEINBUND",
+  "herzogtum_warschau": "HERZOGTUM WARSCHAU",
+  "finnland": "FINNLAND",
+  "memel": "Memel",
+  "pyrenaeen": "PYRENÄEN",
+  "niederlande": "VEREINIGTE NIEDERLANDE",
+  "deutscher_bund": "DEUTSCHER BUND",
+  "kongresspolen": "KONGRESSPOLEN"
+ },
+ "pictures": {
+  "napoleon-pudding": "James Gillray: Pitt und Napoleon teilen sich die Welt, britische Karikatur, 1805",
+  "napoleon-toussaint": "Toussaint Louverture empfängt 1798 den britischen General Maitland, Lithografie von 1821",
+  "napoleon-kroenung": "Jacques-Louis David: Die Krönung Napoleons, Auftragsbild des Kaisers, 1805–1807",
+  "napoleon-trafalgar": "William Turner: Nelsons „Victory“ in der Schlacht von Trafalgar, gemalt 1822–1824",
+  "napoleon-austerlitz": "François Gérard: Die Schlacht bei Austerlitz, französisches Staatsgemälde, 1810",
+  "napoleon-berlin": "Charles Meynier: Napoleon zieht in Berlin ein, französisches Staatsgemälde, 1810",
+  "napoleon-brasilien": "Portugals Hof schifft sich bei Lissabon nach Brasilien ein, November 1807",
+  "napoleon-mai": "Francisco de Goya: Die Erschießung der Aufständischen von Madrid, 1814",
+  "napoleon-valor": "Francisco de Goya: Eine Frau am Geschütz von Saragossa, um 1810–1814",
+  "napoleon-porvoo": "Emanuel Thelning: Zar Alexander I. eröffnet den finnischen Landtag, 1812",
+  "napoleon-code": "Die erste Seite des Code civil, amtliche Ausgabe von 1804",
+  "napoleon-minard": "Charles Joseph Minard: Das schwindende Heer, hin (hell) und zurück (schwarz), 1869",
+  "napoleon-borodino": "Louis-François Lejeune, selbst Teilnehmer: Die Schlacht bei Borodino, 1822",
+  "napoleon-beresina": "Soldaten an der Beresina, nach der Skizze des Augenzeugen Faber du Faur",
+  "napoleon-vitoria": "George Jones: Die Schlacht bei Vitoria, um 1820–1832",
+  "napoleon-leipzig": "Wladimir Moschkow: Die Schlacht bei Leipzig, 1815",
+  "napoleon-waterloo": "Jan Willem Pieneman: Wellington erfährt, dass die Preußen kommen, 1824",
+  "napoleon-bellerophon": "Charles Lock Eastlake: Napoleon als Gefangener an Bord der „Bellerophon“, 1815",
+  "napoleon-kongress": "Der Wiener Kongress, Kupferstich nach Jean-Baptiste Isabey, 1819"
+ }
+}

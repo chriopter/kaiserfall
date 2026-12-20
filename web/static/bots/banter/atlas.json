@@ -1,0 +1,524 @@
+{
+ "start": [
+  [
+   "Meine Herrschaften, die Karte liegt richtig herum.",
+   "Ladies and gentlemen, the map is the right way up.",
+   "諸君、地図の向きは正しいようじゃな。"
+  ],
+  [
+   "Zunächst ein Überblick. Dann noch ein Überblick.",
+   "First an overview. Then another overview.",
+   "まずは全体を見る。それからもう一度、全体を見る。"
+  ],
+  [
+   "Zirkel, Lineal, Lupe. Es kann beginnen.",
+   "Compass, ruler, magnifier. We may begin.",
+   "コンパス、定規、虫眼鏡。よし、始めよう。"
+  ],
+  [
+   "Ich habe das Brett vermessen. Es ist vollständig.",
+   "I have measured the board. It is complete.",
+   "盤は測っておいた。欠けはないぞ。"
+  ],
+  [
+   "Atlas, zu Diensten. Der Bart ist echt.",
+   "Atlas, at your service. The beard is real.",
+   "アトラスじゃ。ひげは本物じゃよ。"
+  ],
+  [
+   "Zu meiner Zeit zeichnete man die Grenzen noch selbst.",
+   "In my day we drew the borders ourselves.",
+   "わしの若い頃は、国境は自分で描いたものじゃ。"
+  ],
+  [
+   "Setzt euch. Rücken gerade. Blick aufs Ganze.",
+   "Sit down. Backs straight. Eyes on the whole.",
+   "座りなさい。背筋を伸ばし、全体を見るのじゃ。"
+  ],
+  [
+   "Ein guter Feldzug beginnt mit einer guten Legende.",
+   "A good campaign starts with a good map legend.",
+   "良い遠征は、良い凡例から始まるのじゃ。"
+  ]
+ ],
+ "turn": [
+  [
+   "Treten wir einen Schritt zurück und schauen.",
+   "Let us take a step back and look.",
+   "一歩下がって、眺めてみようかの。"
+  ],
+  [
+   "Punkt eins: die Lage. Punkt zwei: siehe Punkt eins.",
+   "Item one: the situation. Item two: see item one.",
+   "第一に戦況。第二に、第一を参照じゃ。"
+  ],
+  [
+   "Wer nur ein Land sieht, sieht zu wenig.",
+   "Who sees only one land sees too little.",
+   "一国しか見ぬ者は、何も見ておらん。"
+  ],
+  [
+   "Im Norden ruhig. Im Süden auch. Verdächtig.",
+   "Quiet in the north. The south too. Suspicious.",
+   "北は静か。南も静か。実に怪しい。"
+  ],
+  [
+   "Ich erkläre es kurz. Also in sieben Kapiteln.",
+   "I shall explain briefly. In seven chapters, that is.",
+   "手短に説明しよう。全七章じゃ。"
+  ],
+  [
+   "Genau genommen ist dies der entscheidende Zug.",
+   "Strictly speaking, this is the decisive move.",
+   "厳密に言えば、これが決定的な一手じゃ。"
+  ],
+  [
+   "Maßstab beachten! Das ist weiter, als es aussieht.",
+   "Mind the scale! That's farther than it looks.",
+   "縮尺に注意！見た目より遠いのじゃ。"
+  ],
+  [
+   "Wer hat Kaffee auf meine Karte gestellt?",
+   "Who put coffee on my map?",
+   "わしの地図にコーヒーを置いたのは誰じゃ？"
+  ],
+  [
+   "Das große Ganze besteht aus vielen kleinen Fahnen.",
+   "The big picture is made of many little flags.",
+   "大局とは、小さな旗の集まりなのじゃよ。"
+  ],
+  [
+   "Jede Grenze hat zwei Seiten. Ich notiere beide.",
+   "Every border has two sides. I note both.",
+   "国境には両側がある。わしは両方記録する。"
+  ],
+  [
+   "Ruhe im Kartenzimmer, bitte.",
+   "Quiet in the map room, please.",
+   "地図室では静粛に願おう。"
+  ],
+  [
+   "Ordnung in die Reihen, dann Ordnung in die Welt.",
+   "Order in the ranks, then order in the world.",
+   "まず隊列を整え、それから世界を整える。"
+  ],
+  [
+   "Ich streiche den Bart. Das ist der schwierige Teil.",
+   "I'm stroking my beard. That's the hard part.",
+   "今ひげを撫でておる。ここが肝心なのじゃ。"
+  ],
+  [
+   "Nach meiner Uhr ist es Zeit für Strategie.",
+   "By my watch, it is time for strategy.",
+   "わしの時計によれば、戦略の時間じゃ。"
+  ]
+ ],
+ "attack": [
+  [
+   "{land}, Planquadrat vier. Vorrücken.",
+   "{land}, grid square four. Advance.",
+   "{land}、座標四番。前進せよ。"
+  ],
+  [
+   "{name}, hier ist dir ein Kartenfehler unterlaufen.",
+   "{name}, you have made a cartographic error.",
+   "{name}よ、ここに地図の誤りがあるぞ。"
+  ],
+  [
+   "Der Pfeil auf der Karte zeigt dorthin. Also los.",
+   "The arrow on the map points there. So, off we go.",
+   "地図の矢印がそちらを向いておる。進め。"
+  ],
+  [
+   "{land} ist von strategischem Wert. Siehe Anhang.",
+   "{land} is of strategic value. See appendix.",
+   "{land}は戦略上の要地じゃ。付録を参照せよ。"
+  ],
+  [
+   "Nach Vorschrift: erst zielen, dann erläutern.",
+   "By the book: aim first, explain afterwards.",
+   "規定どおり、まず狙い、説明はその後じゃ。"
+  ],
+  [
+   "{name}, ich darf kurz korrigieren.",
+   "{name}, allow me a small correction.",
+   "{name}、少々訂正させてもらおう。"
+  ],
+  [
+   "Von oben betrachtet ist das ganz logisch.",
+   "Seen from above, this is perfectly logical.",
+   "上から見れば、実に理にかなっておる。"
+  ],
+  [
+   "Bleistift gespitzt, Truppen bereit.",
+   "Pencil sharpened, troops ready.",
+   "鉛筆は削った。部隊も整った。"
+  ],
+  [
+   "{land} verbindet drei Wege. Einer ist meiner.",
+   "{land} joins three roads. One of them is mine.",
+   "{land}は道の交わる所。一本はわしの道じゃ。"
+  ],
+  [
+   "Verzeihung, {name}, die Geografie verlangt es.",
+   "Forgive me, {name}, geography demands it.",
+   "すまんな{name}、地理がそう求めるのじゃ。"
+  ],
+  [
+   "Ein klassisches Manöver. Lehrbuch, Seite 212.",
+   "A classic manoeuvre. Textbook, page 212.",
+   "古典的な機動じゃ。教本の二百十二頁じゃな。"
+  ],
+  [
+   "{land} bitte in meiner Farbe einzeichnen.",
+   "{land}: kindly shade it in my colour.",
+   "{land}は、わしの色で塗ってくれたまえ。"
+  ],
+  [
+   "Die Uhren sind gestellt. Vormarsch!",
+   "Watches are synchronised. Advance!",
+   "時計は合わせたな。進軍じゃ！"
+  ],
+  [
+   "Man nennt das einen Flankenstoß. Schön, nicht wahr?",
+   "This is called a flanking move. Lovely, isn't it?",
+   "これを側面攻撃という。美しいじゃろう？"
+  ]
+ ],
+ "conquer": [
+  [
+   "{land}. Datum, Uhrzeit, Unterschrift. Erledigt.",
+   "{land}. Date, time, signature. Done.",
+   "{land}。日付、時刻、署名。これで完了じゃ。"
+  ],
+  [
+   "Die Karte muss neu gedruckt werden.",
+   "The map will have to be reprinted.",
+   "地図を刷り直さねばならんのう。"
+  ],
+  [
+   "{name}, bitte den Empfang quittieren.",
+   "{name}, please sign for receipt.",
+   "{name}、受領の署名を頼むぞ。"
+  ],
+  [
+   "{land} ist kartiert, katalogisiert und meins.",
+   "{land} is mapped, catalogued and mine.",
+   "{land}は測量済み、登録済み、わしのものじゃ。"
+  ],
+  [
+   "Man beachte die saubere Linienführung.",
+   "Do note the tidy line work.",
+   "この線の美しさに注目されたい。"
+  ],
+  [
+   "Erwartungsgemäß. Mit zwei Minuten Verspätung.",
+   "As expected. Two minutes late.",
+   "予想どおりじゃ。二分遅れたがの。"
+  ],
+  [
+   "{name}, du standest etwas außerhalb des Rasters.",
+   "{name}, you were standing slightly off the grid.",
+   "{name}は、少々枠からはみ出しておったのう。"
+  ],
+  [
+   "Eine Fahne mehr. Jetzt stimmt die Symmetrie.",
+   "One more flag. Now the symmetry is right.",
+   "旗が一本増えた。これで左右対称じゃ。"
+  ],
+  [
+   "{land}: Dazu habe ich schon 14 Notizen.",
+   "I already have 14 notes on {land}.",
+   "{land}については、すでに覚書が十四件ある。"
+  ],
+  [
+   "Das Ganze gewinnt, wenn ein Teil hinzukommt.",
+   "The whole gains when a part is added.",
+   "一部が加われば、全体が豊かになるのじゃ。"
+  ],
+  [
+   "{land} rundet das Gesamtbild ab.",
+   "{land} rounds off the overall picture.",
+   "{land}で全体像がぐっと締まったわい。"
+  ],
+  [
+   "Fürs Protokoll: Das war vorzüglich.",
+   "For the record: that was excellent.",
+   "記録のために言う。今のは見事であった。"
+  ],
+  [
+   "Haltung gezeigt, {name}. Das wird vermerkt.",
+   "Good bearing, {name}. It will be noted.",
+   "立派な態度じゃった、{name}。記しておこう。"
+  ],
+  [
+   "Radiergummi, bitte. Diese Grenze ist veraltet.",
+   "Eraser, please. This border is out of date.",
+   "消しゴムを。この国境はもう古い。"
+  ]
+ ],
+ "repelled": [
+  [
+   "Offenbar war das Gelände anders eingezeichnet.",
+   "Evidently the terrain was drawn differently.",
+   "どうやら地形の描き方が違っておったな。"
+  ],
+  [
+   "{land}: Höhenlinien übersehen. Mein Fehler.",
+   "{land}: missed the contour lines. My mistake.",
+   "{land}の等高線を見落とした。わしの誤りじゃ。"
+  ],
+  [
+   "Eine Fußnote im großen Plan.",
+   "A footnote in the grand plan.",
+   "大計画の中の、脚注にすぎん。"
+  ],
+  [
+   "{land} leistet Widerstand. Ordnungsgemäß sogar.",
+   "{land} resists. And quite properly, too.",
+   "{land}の抵抗、実に規律正しい。"
+  ],
+  [
+   "Das steht so nicht im Lehrbuch. Ich schreibe nach.",
+   "That isn't in the textbook. I shall amend it.",
+   "教本にはないのう。書き足しておこう。"
+  ],
+  [
+   "Rückzug, aber bitte in Zweierreihen.",
+   "Withdraw, but in pairs, please.",
+   "撤退じゃ。ただし二列で頼む。"
+  ],
+  [
+   "{land} bleibt vorerst schraffiert.",
+   "{land} stays hatched for now.",
+   "{land}は当面、斜線のままにしておく。"
+  ],
+  [
+   "Selbst mein Bart hat das nicht kommen sehen.",
+   "Even my beard didn't see that coming.",
+   "わしのひげでさえ予見できなんだ。"
+  ],
+  [
+   "{land} bekommt ein Fragezeichen. Ein kleines.",
+   "{land} gets a question mark. A small one.",
+   "{land}には疑問符をつけよう。小さめのな。"
+  ],
+  [
+   "Der Überblick stimmt. Nur die Würfel nicht.",
+   "The overview is right. Only the dice are wrong.",
+   "大局観は正しい。間違っておるのはサイコロじゃ。"
+  ]
+ ],
+ "lost": [
+  [
+   "{land} war soeben frisch beschriftet!",
+   "{land} had only just been labelled!",
+   "{land}は文字を入れたばかりじゃったのに！"
+  ],
+  [
+   "Beachtlich, {name}. Fast wie aus dem Lehrbuch.",
+   "Remarkable, {name}. Nearly textbook.",
+   "大したものじゃ、{name}。ほぼ教本どおりよ。"
+  ],
+  [
+   "Ich sah es kommen. Ich war beim Umblättern.",
+   "I saw it coming. I was turning the page.",
+   "見えてはおった。頁をめくっておったのじゃ。"
+  ],
+  [
+   "{name}, die Karte gibst du bitte unzerknittert zurück.",
+   "{name}, kindly return the map uncreased.",
+   "{name}、地図は折らずに返してくれたまえ。"
+  ],
+  [
+   "Im Ganzen betrachtet ist das ein kleiner Fleck.",
+   "On the whole, it is a small spot.",
+   "全体から見れば、小さな点にすぎん。"
+  ],
+  [
+   "{land} verloren. Überblick behalten.",
+   "{land} lost. Overview retained.",
+   "{land}は失った。大局は失っておらん。"
+  ],
+  [
+   "Wer das Ganze sieht, sieht leider auch das.",
+   "He who sees the whole sees this too, alas.",
+   "全体が見えると、こういう物まで見えてしまう。"
+  ],
+  [
+   "Das gibt einen sehr langen Eintrag ins Protokoll.",
+   "This will be a very long entry in the log.",
+   "記録がずいぶん長くなりそうじゃ。"
+  ],
+  [
+   "Tadellos ausgeführt, {name}. Ich bin verstimmt.",
+   "Flawlessly executed, {name}. I am displeased.",
+   "非の打ち所がない、{name}。実に不愉快じゃ。"
+  ],
+  [
+   "{land} wird nur vorübergehend anders gefärbt.",
+   "{land} is only temporarily another colour.",
+   "{land}の色が変わるのは、一時のことじゃ。"
+  ],
+  [
+   "Nun ist die ganze Symmetrie dahin.",
+   "Now the whole symmetry is ruined.",
+   "せっかくの対称が台無しじゃ。"
+  ],
+  [
+   "{name} hat die Abkürzung gefunden. Gut beobachtet.",
+   "{name} found the short cut. Well spotted.",
+   "{name}は近道を見つけたか。良い観察じゃ。"
+  ],
+  [
+   "Haltung bewahren. Hut richten. Neu zeichnen.",
+   "Keep composure. Straighten hat. Redraw.",
+   "動じるな。帽子を直せ。描き直すのじゃ。"
+  ],
+  [
+   "Ich brauche einen größeren Radiergummi.",
+   "I need a bigger eraser.",
+   "もっと大きな消しゴムが要るのう。"
+  ]
+ ],
+ "continent": [
+  [
+   "{land}, lückenlos erfasst. Ein erhabener Anblick.",
+   "{land}, fully charted. A noble sight.",
+   "{land}、余すところなく掌握。壮観じゃ。"
+  ],
+  [
+   "Man rahme diese Karte!",
+   "Somebody frame this map!",
+   "誰か、この地図を額に入れてくれ！"
+  ],
+  [
+   "{land} erhält eine eigene Seite im Atlas.",
+   "{land} gets its own page in the atlas.",
+   "{land}には地図帳の一頁を割こう。"
+  ],
+  [
+   "Ein Kontinent, eine Farbe. So soll es sein.",
+   "One continent, one colour. As it should be.",
+   "一つの大陸に一つの色。かくあるべしじゃ。"
+  ],
+  [
+   "Korrekt heißt es nun: {land}, Bezirk Atlas.",
+   "The correct term is now: {land}, Atlas district.",
+   "正しくはこうじゃ。「{land}、アトラス管区」。"
+  ],
+  [
+   "Aus der Höhe erkennt man endlich das Muster.",
+   "From up high you can finally see the pattern.",
+   "高みから見れば、ようやく模様が見えてくる。"
+  ]
+ ],
+ "cards": [
+  [
+   "Karten gegen Karten. Ich behalte die mit Maßstab.",
+   "Cards for maps? I keep the ones with a scale.",
+   "札は渡そう。縮尺入りの地図は渡さんぞ。"
+  ],
+  [
+   "Drei Belege, ordentlich abgeheftet. Bitte sehr.",
+   "Three vouchers, neatly filed. Here you are.",
+   "証書三枚、きちんと綴じてある。どうぞ。"
+  ],
+  [
+   "Die Reserve tritt an. Der Größe nach, bitte.",
+   "The reserves report. By height, please.",
+   "予備隊、整列。背の順で頼むぞ。"
+  ],
+  [
+   "Verstärkung laut Plan, Absatz drei.",
+   "Reinforcements as planned, paragraph three.",
+   "計画書第三項のとおり、増援じゃ。"
+  ],
+  [
+   "Vorrat ist die halbe Feldherrnkunst.",
+   "Supplies are half of generalship.",
+   "蓄えこそ、将の技の半分よ。"
+  ],
+  [
+   "Vollzählig? Ich zähle lieber selbst noch einmal.",
+   "All present? I'd rather count again myself.",
+   "全員おるか？念のため、わしも数えよう。"
+  ]
+ ],
+ "out": [
+  [
+   "Die Karte falte ich ordentlich. Lebt wohl.",
+   "I shall fold the map neatly. Farewell.",
+   "地図はきちんと畳んでいく。さらばじゃ。"
+  ],
+  [
+   "Den Überblick behalte ich auch vom Rand aus.",
+   "I keep the overview even from the sidelines.",
+   "盤の外からでも、大局は見えるものじゃ。"
+  ],
+  [
+   "Ein würdiger Schluss. Ich schreibe das Nachwort.",
+   "A worthy ending. I shall write the afterword.",
+   "見事な幕切れ。あとがきはわしが書こう。"
+  ],
+  [
+   "Niederlage, Komma, lehrreich, Punkt.",
+   "Defeat, comma, instructive, full stop.",
+   "敗北。読点。学び多し。句点。"
+  ]
+ ],
+ "kill": [
+  [
+   "{name}, ich ziehe den Hut. Und der ist schwer.",
+   "{name}, I raise my hat. And it's a heavy one.",
+   "{name}に脱帽じゃ。この帽子、重いのじゃよ。"
+  ],
+  [
+   "Die Legende wird kürzer. {name} bleibt in Erinnerung.",
+   "The map legend gets shorter. {name} is remembered.",
+   "凡例は短くなるが、{name}の名は残るじゃろう。"
+  ],
+  [
+   "Ehrenvoll gekämpft, {name}. So steht es im Bericht.",
+   "Honourably fought, {name}. The report says so.",
+   "名誉ある戦いじゃった、{name}。報告書にもそう書く。"
+  ],
+  [
+   "Eine Farbe weniger. Das spart Tinte.",
+   "One colour fewer. That saves ink.",
+   "色が一つ減った。インクの節約じゃな。"
+  ]
+ ],
+ "reply": [
+  [
+   "Darf ich das ins Protokoll aufnehmen?",
+   "May I enter that in the minutes?",
+   "それは議事録に載せてもよいかの？"
+  ],
+  [
+   "Im größeren Zusammenhang ergibt das Sinn.",
+   "In the wider context, that makes sense.",
+   "大きな文脈で見れば、意味が通るのう。"
+  ],
+  [
+   "Sehr wohl. Das erinnert mich an eine lange Geschichte.",
+   "Quite so. That reminds me of a long story.",
+   "うむ。それで思い出す長い話があってな。"
+  ],
+  [
+   "Wortmeldung notiert. Bitte nächstes Mal aufzeigen.",
+   "Remark noted. Please raise your hand next time.",
+   "発言は記録した。次からは挙手を頼む。"
+  ],
+  [
+   "Dazu habe ich eine Meinung und zwei Diagramme.",
+   "On that I have one opinion and two diagrams.",
+   "その件には、意見が一つと図が二枚ある。"
+  ],
+  [
+   "Genau genommen: ja und nein.",
+   "Strictly speaking: yes and no.",
+   "厳密に言うと、是でもあり否でもある。"
+  ]
+ ]
+}

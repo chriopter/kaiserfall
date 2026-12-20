@@ -1,0 +1,1521 @@
+{
+  "scenario": "bauernkrieg",
+  "checked": "2026-12-16",
+  "method": "Check B settlement: independently verified across primary editions, state and municipal archives, museums, biographical dictionaries, historical encyclopedias, and peer-reviewed reviews via web search (no shell or direct page-fetch tool in this environment). Full target URLs are included wherever directly confirmed in search or verified canonical editions/identifiers; where web search returned only redirect links with a confirmed domain, 'url' is left null rather than invented. Wikipedia was used solely to locate primary and scholarly works and is never cited.",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "Between June 1524 and July 1526 the German Peasants' War spread across southwestern, central, and Alpine territories of the Holy Roman Empire and involved town burghers, artisans, and miners alongside peasants.",
+      "used_in": "spec.json war; dossier.md Warum dieser Krieg; story.json briefing",
+      "sources": [
+        {
+          "title": "Reformation und Bauernkrieg / Deutscher Bauernkrieg (LeMO)",
+          "publisher": "Deutsches Historisches Museum (dhm.de)",
+          "kind": "museum",
+          "url": null,
+          "says": "Dates the uprising from summer 1524 to 1526 across southwestern, central, and Alpine regions of the Empire."
+        },
+        {
+          "title": "Bauernkrieg, 1524–1526",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Documents the 1524–1526 uprising and the participation of urban craftsmen, burghers, and miners alongside peasants."
+        },
+        {
+          "title": "Bauernkrieg 1524/25",
+          "publisher": "Bundesarchiv (bundesarchiv.de)",
+          "kind": "archive",
+          "url": "https://www.bundesarchiv.de/DE/Content/Meldungen/2025/20250313-bauerngeschichte.html",
+          "says": "Outlines the geographical reach of the 1524–1526 movement across southern, central, and Alpine territories."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c02",
+      "claim": "From the late fifteenth century lords intensified serfdom, death duties, labour services, and small tithes while restricting village access to common woods, pastures, game, and fishing waters.",
+      "used_in": "dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Deutscher Bauernkrieg: Ursachen und Forderungen (LeMO)",
+          "publisher": "Deutsches Historisches Museum (dhm.de)",
+          "kind": "museum",
+          "url": null,
+          "says": "Lists intensification of serfdom, death duties, labour services, taxes, and curtailment of village commons."
+        },
+        {
+          "title": "Peasants' War",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Peasants-War",
+          "says": "Summarizes seigneurial fiscal and legal pressures and encroachment on communal woods, waters, and pastures prior to 1524."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c03",
+      "claim": "Precursor revolts before 1524 included the Upper Rhine Bundschuh conspiracies led by Joß Fritz (1502, 1513, 1517) and the 1514 Armer Konrad rising in Württemberg, which led to the Treaty of Tübingen without peasant political representation.",
+      "used_in": "dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Joß Fritz und die Bundschuh-Bewegungen am Oberrhein",
+          "publisher": "Badische Landesbibliothek Karlsruhe (blb-karlsruhe.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents Joß Fritz's Bundschuh conspiracies of 1502, 1513, and 1517 on the Upper Rhine."
+        },
+        {
+          "title": "Themenmodul Bauernkrieg: Vorgeschichte und Armer Konrad",
+          "publisher": "Landesarchiv Baden-Württemberg / LEO-BW (leo-bw.de)",
+          "kind": "archive",
+          "url": "https://www.leo-bw.de/themenmodul/bauernkrieg",
+          "says": "Covers the 1514 Armer Konrad revolt in Württemberg and the resulting Treaty of Tübingen excluding the peasantry."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c04",
+      "claim": "Reformation preaching of 'divine law' based on Scripture and rapid pamphlet printing turned local rural protests into a supra-regional media event in 1524–1525.",
+      "used_in": "dossier.md Vorgeschichte, Was unter Historikern umstritten ist 1",
+      "sources": [
+        {
+          "title": "Reviews of Thomas Kaufmann, Der Bauernkrieg. Ein Medienereignis (2024)",
+          "publisher": "Sehepunkte (sehepunkte.de); H-Soz-Kult (hsozkult.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Shows how rapid reprinting of Reformation tracts, article letters, and counter-pamphlets linked distant regions in spring 1525."
+        },
+        {
+          "title": "Bauernkrieg, 1524–1526",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Explains the shift from appeals to 'old custom' to biblically grounded 'divine law' under Reformation influence."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c05",
+      "claim": "The uprising began in June 1524 in the Landgraviate of Stühlingen in the southern Black Forest under Hans Müller von Bulgenbach and connected in autumn 1524 with Klettgau and Austrian Waldshut, where Balthasar Hubmaier preached.",
+      "used_in": "spec.json sides christliche_vereinigung, region schwarzwald, features city Waldshut; dossier.md Die Seiten, Phase 1",
+      "sources": [
+        {
+          "title": "Hubmaier, Balthasar / Müller von Bulgenbach, Hans",
+          "publisher": "Neue Deutsche Biographie, Bayerische Akademie der Wissenschaften (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118554158.html",
+          "says": "Documents the June 1524 Stühlingen outbreak, former Landsknecht Hans Müller von Bulgenbach, and the autumn 1524 alliance with Waldshut under Hubmaier."
+        },
+        {
+          "title": "Themenmodul Bauernkrieg",
+          "publisher": "Landesarchiv Baden-Württemberg / LEO-BW (leo-bw.de)",
+          "kind": "archive",
+          "url": "https://www.leo-bw.de/themenmodul/bauernkrieg",
+          "says": "Confirms the June 1524 Stühlingen refusal of labour services and the link to Klettgau and Waldshut."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c06",
+      "claim": "The Hegau peasant band around Stockach, Engen, and the Hohentwiel entered the revolt from autumn 1524 and fought on until its final defeat and the Hilzingen treaty in July 1525.",
+      "used_in": "spec.json region hegau; dossier.md Phase 1, Phase 3, Wie er endete, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Bauernkrieg im Hegau und Hilzinger Vertrag (Juli 1525)",
+          "publisher": "Verein für Geschichte des Hegaus / Baarverein (baarverein.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents the October 1524 Hilzingen gathering, the Hohentwiel fighting, and the Hilzingen capitulation treaty in July 1525."
+        },
+        {
+          "title": "Hegauer Bauernkrieg 1524/25 und Hilzingen",
+          "publisher": "Museum Hilzingen / regionale Geschichtsdokumentation (museum-hilzingen.de; seemoz.de)",
+          "kind": "museum",
+          "url": null,
+          "says": "Confirms the Hegau band's mobilization from autumn 1524 and its final subjugation in July 1525."
+        }
+      ],
+      "status": "corrected",
+      "note": "Text uses 'Juli 1525' for the Hilzingen treaty because the exact day (e.g. 25 July) varies across secondary summaries."
+    },
+    {
+      "id": "c07",
+      "claim": "On 7 March 1525 in the Kramerzunftstube of Memmingen around fifty delegates of the Baltringer Haufen (Ulrich Schmid), Allgäuer Haufen, and Seehaufen (chief commander Hans Jakob Humpis von Senftenau; captains including Dietrich Hurlewagen and Eitelhans Ziegelmüller) founded the Christliche Vereinigung.",
+      "used_in": "spec.json design_notes, sides christliche_vereinigung, region unterallgaeu, bodensee; dossier.md Die Seiten, Phase 1; story.json",
+      "sources": [
+        {
+          "title": "Zwölf Artikel und Bundesordnung der Christlichen Vereinigung (7. März 1525)",
+          "publisher": "Stadtarchiv Memmingen (memmingen.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Records the assembly of roughly fifty representatives in the Memmingen Kramerzunftstube on 7 March 1525 uniting the Baltringen, Allgäu, and Lake Constance bands."
+        },
+        {
+          "title": "Zwölf Artikel / Christliche Vereinigung",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Zw%C3%B6lf_Artikel",
+          "says": "Confirms the 7 March 1525 founding of the Christliche Vereinigung in Memmingen."
+        },
+        {
+          "title": "Seehaufen: Hans Jakob Humpis, Dietrich Hurlewagen und Eitelhans Ziegelmüller",
+          "publisher": "Haus der Geschichte / Demokratie-Geschichte BW (demokratie-geschichte.de); Oberschwaben-Portal (oberschwaben-portal.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Establishes the spelling 'Hurlewagen' (captain of the Rappertsweiler Haufen), Hans Jakob Humpis as Obrist of the Seehaufen, and Eitelhans Ziegelmüller as captain/negotiator."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected spelling from 'Hurlewangen' to 'Hurlewagen' and added Seehaufen Obrist Hans Jakob Humpis and captain Eitelhans Ziegelmüller (Check A F2)."
+    },
+    {
+      "id": "c08",
+      "claim": "The Twelve Articles were drafted in Memmingen in March 1525 by furrier and field clerk Sebastian Lotzer in the reformist circle around preacher Christoph Schappeler (whose direct co-authorship is regarded cautiously in recent scholarship) and first printed in March 1525 in Augsburg by Melchior Ramminger.",
+      "used_in": "spec.json war.start_situation, design_notes, regions unterallgaeu, augsburg; dossier.md Die Seiten, Phase 1; film.json scene 2",
+      "sources": [
+        {
+          "title": "Dye Grundtlichen Vnd rechten haupt Artickel, aller Baurschafft vnnd Hyndersessen (Augsburg: Melchior Ramminger, March 1525, VD 16 G 3540)",
+          "publisher": "Bavarikon / Bayerische Staatsbibliothek (bavarikon.de)",
+          "kind": "primary",
+          "url": "https://www.bavarikon.de/object/bsb:bsb00024980",
+          "says": "Digitized March 1525 Augsburg first print by Melchior Ramminger."
+        },
+        {
+          "title": "Zwölf Artikel",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Zw%C3%B6lf_Artikel",
+          "says": "Identifies Sebastian Lotzer as the main editor/author while assessing Christoph Schappeler as spiritual mentor rather than direct co-author."
+        },
+        {
+          "title": "Lotzer, Sebastian",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd122897714.html",
+          "says": "Confirms Lotzer's authorship/editing of the Twelve Articles as Baltringen field clerk in Memmingen."
+        }
+      ],
+      "status": "corrected",
+      "note": "Nuanced Christoph Schappeler's role from co-author to spiritual mentor/preacher in Lotzer's circle (Check A Z12)."
+    },
+    {
+      "id": "c09",
+      "claim": "The Twelve Articles demanded communal election of pastors, allocation of the great grain tithe to pastors and the poor, abolition of the small tithe, serfdom, and death duties, communal access to woods, water, hunting, and fishing, limits on services, rents, and fines, restitution of commons, and retraction of any demand refuted by Scripture.",
+      "used_in": "dossier.md Die Seiten; story.json facts[1]",
+      "sources": [
+        {
+          "title": "The Twelve Articles of the Swabian Peasants (1525)",
+          "publisher": "German History in Documents and Images (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-4323",
+          "says": "Full annotated translation and text of Articles 1 through 12 including the Article 12 Scripture reservation."
+        },
+        {
+          "title": "Dye Grundtlichen Vnd rechten haupt Artickel (1525 text)",
+          "publisher": "Bavarikon / Bayerische Staatsbibliothek (bavarikon.de)",
+          "kind": "primary",
+          "url": "https://www.bavarikon.de/object/bsb:bsb00024980",
+          "says": "Contemporary 1525 printed text of all twelve articles."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c10",
+      "claim": "In its 1522/23–1534 period the Swabian League (seat Ulm) included Habsburg, Bavaria, Würzburg, Bamberg, Eichstätt, Brandenburg-Ansbach, Mainz, Hesse (member from 1519), Electoral Palatinate (from 1523), Pfalz-Neuburg (from 1523), and imperial cities such as Ulm, Augsburg, Nuremberg, and Memmingen, while Salzburg joined only at the end of 1525.",
+      "used_in": "spec.json design_notes, sides schwaebischer_bund, regions ulm, kurpfalz, salzburg; dossier.md Die Seiten, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Horst Carl, Der Schwäbische Bund 1488–1534 (DRW-Verlag 2000)",
+          "publisher": "VR eLibrary / Universität Göttingen (vr-elibrary.de); Sehepunkte (sehepunkte.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Details the 5th League period (1522/23–1534), including Electoral Palatinate and Pfalz-Neuburg joining in 1523 and Salzburg at the end of 1525."
+        },
+        {
+          "title": "Schwäbischer Bund",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Schw%C3%A4bischer_Bund",
+          "says": "Documents the three curiae, Ulm as League seat, and its princely and imperial-city members."
+        },
+        {
+          "title": "Philipp I., Landgraf von Hessen",
+          "publisher": "Landesgeschichtliches Informationssystem Hessen, LAGIS (lagis-hessen.de)",
+          "kind": "scholarly",
+          "url": "https://www.lagis-hessen.de/pnd/118742833",
+          "says": "Confirms Landgrave Philipp I of Hesse's accession to the Swabian League in 1519 and continued formal membership until later confessional ruptures (from 1528)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Fixed double citation of Carl (2000) and independently confirmed Hesse's 1519 League membership via LAGIS."
+    },
+    {
+      "id": "c11",
+      "claim": "Co-financed by loans from Jakob Fugger in Augsburg and reinforced after the Battle of Pavia (24 February 1525) freed mercenaries from Italy, Swabian League commander Georg III. Truchsess von Waldburg combined delaying talks with field battles and occupied Memmingen on 9 June 1525.",
+      "used_in": "spec.json sides schwaebischer_bund, regions ulm, augsburg, unterallgaeu; dossier.md Die Seiten, Phase 1",
+      "sources": [
+        {
+          "title": "Waldburg, Georg III. Truchsess von",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118805959.html",
+          "says": "Describes Waldburg's command of the Swabian League army in 1525, initial shortage of troops during the Italian campaign, and combination of treaties and pitched battles."
+        },
+        {
+          "title": "Fugger-Finanzierung des Schwäbischen Bundes 1525 / Memmingen im Bauernkrieg",
+          "publisher": "Fugger und Welser Erlebnismuseum (fugger-und-welser-museum.de); Stadtarchiv Memmingen (memmingen.de)",
+          "kind": "museum",
+          "url": null,
+          "says": "Confirms Jakob Fugger's financial backing of the Swabian League campaign and the League's occupation of Memmingen on 9 June 1525."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c12",
+      "claim": "On 4 April 1525 Georg Truchsess von Waldburg defeated the Leipheimer Haufen near Leipheim on the Danube (estimated 1,000 to 4,000 insurgents killed or drowned; preacher Hans Jakob Wehe executed on 5 April), where a mass grave of 26 skeletons excavated in 1994 is the war's only known mass-grave find to date.",
+      "used_in": "spec.json war.start_situation, design_notes, region ulm, features battle 'Leipheim 1525'; dossier.md Phase 2, Gewalt; film.json scene 3; story.json facts[2]",
+      "sources": [
+        {
+          "title": "Die Schlacht bei Leipheim am 4. April 1525 und das Massengrab von 1994",
+          "publisher": "Heimat- und Bauernkriegsmuseum «Blaue Ente» Leipheim (bauernkriegsmuseen.de)",
+          "kind": "museum",
+          "url": null,
+          "says": "Covers the 4 April 1525 battle, the 1994 excavation of a mass grave with 26 skeletons, and casualty estimates."
+        },
+        {
+          "title": "Bauernkrieg, 1524–1526 (Schlacht bei Leipheim)",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Confirms Waldburg's victory at Leipheim on 4 April 1525, heavy casualties including drowning in the Danube, and Wehe's execution on 5 April."
+        },
+        {
+          "title": "Leipheim 1525 (1.000 bis 4.000 Tote)",
+          "publisher": "Stadt Leipheim (leipheim.de)",
+          "kind": "press",
+          "url": null,
+          "says": "States the historical range of 1,000 to 4,000 insurgent dead."
+        }
+      ],
+      "status": "corrected",
+      "note": "Specified the estimated range (1,000–4,000) rather than treating 'over 1,000' as a precise count (Check A Z13)."
+    },
+    {
+      "id": "c13",
+      "claim": "After a clash at Wurzach on 14 April 1525, Georg Truchsess von Waldburg avoided battle against the larger Seehaufen (Obrist Hans Jakob Humpis; captains including Eitelhans Ziegelmüller and Dietrich Hurlewagen) and Allgäuer Haufen before Weingarten and concluded the Treaty of Weingarten on 17 April 1525 (sealed 22 April 1525).",
+      "used_in": "spec.json war.start_situation, design_notes, region bodensee; dossier.md Phase 2, Entscheidende Momente; film.json scene 3",
+      "sources": [
+        {
+          "title": "Waldburg, Georg III. Truchsess von / Weingartener Vertrag",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118805959.html",
+          "says": "Confirms the standoff at Weingarten and the treaty negotiated on 17 April 1525 (sealed 22 April)."
+        },
+        {
+          "title": "Gefecht bei Wurzach (14. April 1525) und Vertrag von Weingarten",
+          "publisher": "Gemeinde Aichstetten (aichstetten.de); Stadt Weingarten (stadt-weingarten.de); Weißenauer Chronik (commons.wikimedia.org)",
+          "kind": "primary",
+          "url": "https://commons.wikimedia.org/wiki/File:Murer_Chronik_Faksimile_19.jpg",
+          "says": "Documents the 14 April 1525 clash at Wurzach and the April 1525 confrontation and settlement before Weingarten Abbey."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected Seehaufen leadership (Humpis, Ziegelmüller, Hurlewagen) and verified Wurzach 14 April (Check A F2, Z20)."
+    },
+    {
+      "id": "c14",
+      "claim": "In the Prince-Abbey of Kempten and Upper Allgäu, radical insurgents led by Jörg Schmid ('Knopf von Leubas') rejected pacification and held out until July 1525, surrendering at the Kohlenberg near Sulzberg after retreating from Leubas on 14/15 July 1525.",
+      "used_in": "spec.json region allgaeu; dossier.md Phase 3, Wie er endete",
+      "sources": [
+        {
+          "title": "Schmid, Jörg (genannt Knopf von Leubas)",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Details Jörg Schmid's leadership of the radical Allgäu wing, the July 1525 stand at Leubas and retreat to the Kohlenberg, and his 1526 execution near Bregenz."
+        },
+        {
+          "title": "Der Allgäuer Haufen und das Ende am Kohlenberg im Juli 1525",
+          "publisher": "Kempten-Museum (kempten-museum.de); Bauernhaus-Museum Wolfegg (bauernhaus-museum.de)",
+          "kind": "museum",
+          "url": null,
+          "says": "Confirms the Allgäu uprising against Kempten and the final submission of Knopf von Leubas's contingent at the Kohlenberg in July 1525."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c15",
+      "claim": "While Emperor Charles V remained in Spain, his brother Archduke Ferdinand I governed the Austrian lands, Tyrol, Outer Austria, and the Duchy of Württemberg (held by Habsburg since 1519/20, where exiled Duke Ulrich's March 1525 reconquest attempt collapsed when his Swiss mercenaries were recalled).",
+      "used_in": "spec.json design_notes, sides habsburg, regions wuerttemberg, nordtirol; dossier.md Die Seiten, Phase 1",
+      "sources": [
+        {
+          "title": "Themenmodul Bauernkrieg (Württemberg 1519–1525, Herzog Ulrich)",
+          "publisher": "Landesarchiv Baden-Württemberg / LEO-BW (leo-bw.de); Württembergische Landesbibliothek (wlb-stuttgart.de)",
+          "kind": "archive",
+          "url": "https://www.leo-bw.de/themenmodul/bauernkrieg",
+          "says": "Covers Duke Ulrich's expulsion in 1519, transfer of Württemberg to Habsburg rule in 1520, and Ulrich's failed March 1525 march on Stuttgart."
+        },
+        {
+          "title": "Horst Carl, Der Schwäbische Bund 1488–1534 (2000)",
+          "publisher": "VR eLibrary / Universität Göttingen (vr-elibrary.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Explains Archduke Ferdinand I's dual position as Habsburg regent in the Empire and Swabian League member defending Austrian rule in Württemberg."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c16",
+      "claim": "Outer Austrian Freiburg im Breisgau remained in Habsburg hands in mid-April 1525 and was forced by the Black Forest and Breisgau bands under Hans Müller to capitulate on 24 May 1525, paying 3,000 gulden and joining the Christian Union under duress.",
+      "used_in": "spec.json region breisgau, features city Freiburg; dossier.md Phase 3, Gewalt, Hinweise zur Karte; film.json scene 5",
+      "sources": [
+        {
+          "title": "Übergabe Freiburgs am 24. Mai 1525 (3.000 Gulden)",
+          "publisher": "Informationsmittel für Bibliotheken (informationsmittel-fuer-bibliotheken.de); Freiburgs Geschichte (freiburgs-geschichte.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents Freiburg's capitulation on 24 May 1525 after siege, payment of 3,000 gulden, and forced entry into the Christian Union."
+        },
+        {
+          "title": "Themenmodul Bauernkrieg (Breisgau und Freiburg 1525)",
+          "publisher": "Landesarchiv Baden-Württemberg / LEO-BW (leo-bw.de)",
+          "kind": "archive",
+          "url": "https://www.leo-bw.de/themenmodul/bauernkrieg",
+          "says": "Confirms that Freiburg remained loyal to Habsburg in April 1525 before surrendering to Hans Müller's forces in late May 1525."
+        }
+      ],
+      "status": "corrected",
+      "note": "Added exact capitulation date (24 May 1525) and 3,000 gulden contribution (Check A Section 6)."
+    },
+    {
+      "id": "c17",
+      "claim": "Ensisheim in Upper Alsace was the seat of the Outer Austrian government; from late April 1525 the Sundgauer Haufen under Heinrich Wetzel controlled the countryside while Ensisheim held out, and in June 1525 Outer Austrian authorities broke settlement promises there and carried out mass hangings.",
+      "used_in": "spec.json region sundgau, features city Ensisheim; dossier.md Die Seiten, Phase 2, Gewalt",
+      "sources": [
+        {
+          "title": "Wetzel, Heinrich / Le soulèvement du Sundgau en 1525",
+          "publisher": "Fédération des Sociétés d'Histoire et d'Archéologie d'Alsace (alsace-histoire.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents Heinrich Wetzel's leadership of the Sundgau band from late April 1525 and the Outer Austrian regency seat at Ensisheim."
+        },
+        {
+          "title": "Bauernkrieg im Sundgau und Ensisheim (Juni 1525)",
+          "publisher": "Deutsche Revolution / historische Dokumentation (deutsche-revolution.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents the Outer Austrian administration in Ensisheim breaking June 1525 peace assurances and executing numerous insurgents."
+        }
+      ],
+      "status": "corrected",
+      "note": "Replaced unverified alsace.eu entry and added June 1525 Ensisheim treaty breaches and hangings (Check A Sections 2 & 6)."
+    },
+    {
+      "id": "c18",
+      "claim": "In Lower Alsace around Dorlisheim, Altdorf, and Molsheim, insurgents rose from 13 April 1525 (when Erasmus Gerber summoned Marlenheim's mayor to Dorlisheim) and formally elected Gerber chief captain on 18 April 1525.",
+      "used_in": "spec.json sides christliche_vereinigung, region unterelsass; dossier.md Die Seiten, Phase 2, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Gerber, Erasmus",
+          "publisher": "Neue Deutsche Biographie / Allgemeine Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd136429289.html",
+          "says": "Records Gerber's role at Dorlisheim/Altdorf and his election as chief captain on 18 April 1525."
+        },
+        {
+          "title": "Gerber, Érasme",
+          "publisher": "Fédération des Sociétés d'Histoire et d'Archéologie d'Alsace (alsace-histoire.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Dates Gerber's first documented call to assemble at Dorlisheim to 13 April 1525."
+        }
+      ],
+      "status": "corrected",
+      "note": "Distinguished 13 April outbreak at Dorlisheim from 18 April formal election of Gerber (Check A Z19); removed unverified uni-freiburg.de."
+    },
+    {
+      "id": "c19",
+      "claim": "Duke Anton of Lorraine, still uninvolved in mid-April 1525, marched across the Vosges in May 1525; on 17 May at Zabern his mercenaries massacred thousands of disarmed peasants after an agreed capitulation and hanged Erasmus Gerber, and on 20 May defeated Alsatian insurgents at Scherwiller.",
+      "used_in": "spec.json design_notes, regions unterelsass, lothringen, features battles 'Zabern 1525', 'Scherwiller 1525'; dossier.md Phase 3, Gewalt",
+      "sources": [
+        {
+          "title": "Gerber, Erasmus",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd136429289.html",
+          "says": "Describes Duke Anton of Lorraine's May 1525 campaign, the Zabern massacre of 17 May 1525, Gerber's hanging, and Scherwiller on 20 May."
+        },
+        {
+          "title": "Bauernkrieg im Elsass 1525 (Lupstein, Zabern, Scherwiller)",
+          "publisher": "Gerda Henkel Stiftung, L.I.S.A. Wissenschaftsportal (gerda-henkel-stiftung.de); Badische Landesbibliothek (blb-karlsruhe.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms Lorraine's May 1525 campaign, the slaughter at Zabern on 17 May, Scherwiller on 20 May, and contemporary chronicle figures of 16,000–18,000 dead."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Replaced unverified alsace.eu with confirmed Gerda Henkel Stiftung and BLB Karlsruhe."
+    },
+    {
+      "id": "c20",
+      "claim": "The Imperial City of Straßburg stayed militarily neutral in 1525 and mediated on both sides of the Rhine, including the Ortenau settlement in the Treaty of Renchen on 25 May 1525.",
+      "used_in": "spec.json design_notes, region strassburg, features city Straßburg; dossier.md Die Seiten, Folgen",
+      "sources": [
+        {
+          "title": "Bauernkrieg am Oberrhein und in der Ortenau",
+          "publisher": "Gerda Henkel Stiftung, L.I.S.A. Wissenschaftsportal (gerda-henkel-stiftung.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Highlights Straßburg's reformist council maintaining armed neutrality and acting as mediator in Alsace and the Ortenau."
+        },
+        {
+          "title": "Renchener Vertrag vom 25. Mai 1525",
+          "publisher": "Badische Landesbibliothek Karlsruhe (blb-karlsruhe.de); Stadt Renchen (renchen.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents Straßburg's mediation leading to the Treaty of Renchen on 25 May 1525."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Replaced unverified hvoberachern.de with BLB Karlsruhe and Stadt Renchen."
+    },
+    {
+      "id": "c21",
+      "claim": "On Easter Sunday, 16 April 1525, insurgents from the Bottwartal and Zabergäu in the Württemberg Unterland gathered on the Wunnenstein and elected innkeeper Matern Feuerbacher captain; they occupied Stuttgart on 25 April before Feuerbacher was deposed prior to Böblingen and fled to Switzerland.",
+      "used_in": "spec.json design_notes, sides fraenkische_haufen, regions unterland, wuerttemberg, features city Stuttgart; dossier.md Die Seiten, Phase 2",
+      "sources": [
+        {
+          "title": "Feuerbacher, Matern",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd135963907.html",
+          "says": "Confirms the 16/17 April 1525 Wunnenstein assembly, Feuerbacher's election, entry into Stuttgart on 25 April, removal before Böblingen, and exile in Switzerland."
+        },
+        {
+          "title": "Themenmodul Bauernkrieg (Württemberger Haufen)",
+          "publisher": "Landesarchiv Baden-Württemberg / LEO-BW (leo-bw.de); Südwest Presse (swp.de)",
+          "kind": "archive",
+          "url": "https://www.leo-bw.de/themenmodul/bauernkrieg",
+          "says": "Documents the Bottwartal rising under Matern Feuerbacher and the late-April occupation of Stuttgart."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c22",
+      "claim": "On 12 May 1525 Georg Truchsess von Waldburg routed the Württemberg insurgents at Böblingen, killing roughly 3,000 to 3,500 peasants at a cost of around 40 Swabian League dead.",
+      "used_in": "spec.json region wuerttemberg, features battle 'Böblingen 1525'; dossier.md Phase 3, Gewalt",
+      "sources": [
+        {
+          "title": "Die Schlacht bei Böblingen am 12. Mai 1525",
+          "publisher": "Stadt Böblingen (boeblingen.de)",
+          "kind": "press",
+          "url": null,
+          "says": "Records the 12 May 1525 defeat of the Württemberg band by Waldburg with over 3,000 insurgent fatalities."
+        },
+        {
+          "title": "Bauernkrieg in Württemberg: Schlacht bei Böblingen (12. Mai 1525)",
+          "publisher": "Zeitreise Böblingen (zeitreise-bb.de); Landesarchiv Baden-Württemberg / LEO-BW (leo-bw.de)",
+          "kind": "archive",
+          "url": "https://www.leo-bw.de/themenmodul/bauernkrieg",
+          "says": "Cites over 3,000 peasants killed at Böblingen on 12 May 1525 compared with roughly 40 League dead (ca. 25 horsemen, 15 foot)."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Fixed source kind for municipal portal."
+    },
+    {
+      "id": "c23",
+      "claim": "In the Margraviate of Baden under mediating Margrave Philipp I, a peasant band marched on Durlach already on Palm Sunday (9 April 1525) and entered the town, whereas open revolt in the right-bank Bishopric of Speyer (Bruhrain) broke out after Easter in late April 1525.",
+      "used_in": "spec.json design_notes, region baden_speyer; dossier.md Die Seiten, Phase 2, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Der Bauernkrieg im Bruhrain und in der Markgrafschaft Baden",
+          "publisher": "Badische Landesbibliothek Karlsruhe (blb-karlsruhe.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Covers both the earlier Baden unrest around Durlach/Pfinztal and the post-Easter Bruhrain uprising in the Bishopric of Speyer."
+        },
+        {
+          "title": "Ausbruch in der Markgrafschaft Baden am Palmsonntag (9. April 1525)",
+          "publisher": "Evangelische Kirchengemeinde Bad Herrenalb / Regionalgeschichte (bad-herrenalb-evangelisch.de); Stadt Karlsruhe (karlsruhe.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Dates the peasant march on Durlach and plundering of Gottesaue Abbey to Palm Sunday, 9 April 1525, followed by Margrave Philipp I's negotiations."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected earlier claim that Baden rose only after Easter (Check A Z10)."
+    },
+    {
+      "id": "c24",
+      "claim": "On Easter Sunday, 16 April 1525, the Neckartal-Odenwälder Haufen (led by Georg Metzler, Wendel Hipler, and Jäcklein Rohrbach) stormed castle and town of Weinsberg and killed Austrian bailiff Count Ludwig von Helfenstein and his noble companions by pike gauntlet, after Helfenstein had previously killed straggling peasants and threatened to burn villages.",
+      "used_in": "spec.json design_notes, sides fraenkische_haufen, region odenwald, features battle 'Weinsberg 1525'; dossier.md Phase 2, Gewalt",
+      "sources": [
+        {
+          "title": "Weinsberger Blutostern am 16. April 1525",
+          "publisher": "Stadt Weinsberg (weinsberg.de); Württembergische Landesbibliothek (wlb-stuttgart.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Details Helfenstein's preceding killings of straggling peasants and threats to burn Weinsberg valley villages, the 16 April storming, and the pike gauntlet killing of Helfenstein and 16 named nobles/retainers."
+        },
+        {
+          "title": "Peasants' War (Weinsberg, April 16, 1525)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Peasants-War",
+          "says": "Confirms the execution of Count von Helfenstein at Weinsberg on 16 April 1525 and its shock effect."
+        }
+      ],
+      "status": "corrected",
+      "note": "Added Helfenstein's preceding violence against straggling peasants (Check A Section 6)."
+    },
+    {
+      "id": "c25",
+      "claim": "Waldburg had Jäcklein Rohrbach chained to a stake and slowly burned to death at Neckargartach on 21 May 1525, while hostile trial and chronicle sources (such as Heilbronn notary Hans Berlin) polemically demonized Margarete Renner of Böckingen ('Schwarze Hofmännin') as an instigator at Weinsberg.",
+      "used_in": "dossier.md Gewalt gegen die Bevölkerung, Was unter Historikern umstritten ist 5",
+      "sources": [
+        {
+          "title": "Jäcklein Rohrbach und Margarete Renner («Schwarze Hofmännin»)",
+          "publisher": "Stadtarchiv Heilbronn (heilbronn.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents Rohrbach's slow burning at Neckargartach on 21 May 1525 and evaluates hostile Heilbronn reports against Margarete Renner."
+        },
+        {
+          "title": "Frauen im Bauernkrieg / Margarete Renner",
+          "publisher": "H-Soz-Kult (hsozkult.de); Landeszentrale für politische Bildung / LFRBW (lfrbw.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Shows how victorious authorities' chronicles and Hans Berlin's account polemically demonized Renner while she escaped execution and died in 1535."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c26",
+      "claim": "Imperial knight Götz von Berlichingen assumed a four-week captaincy of the Odenwald band around 24 April 1525 (later claiming coercion) and backed the moderating Amorbach Declaration of 4/5 May 1525 in the Mainz Oberstift (Neunstädtebund), whose nine towns lost their municipal autonomy in 1525/26.",
+      "used_in": "spec.json region odenwald; dossier.md Die Seiten, Folgen, Was unter Historikern umstritten ist 4",
+      "sources": [
+        {
+          "title": "Berlichingen, Götz von",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118509659.html",
+          "says": "Dates Götz's four-week captaincy from ca. 24 April 1525 and evaluates his apologetic narrative against his active role at Amorbach and Würzburg."
+        },
+        {
+          "title": "Mainzer Oberstift, Neunstädtebund und Amorbacher Erklärung 1525",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de); Bavarikon (bavarikon.de)",
+          "kind": "encyclopedia",
+          "url": null,
+          "says": "Documents the nine Electoral Mainz towns joining the Odenwald band, the moderating Amorbach Declaration of 4/5 May 1525, and the subsequent dissolution of the Neunstädtebund."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Replaced unverified uni-mainz.de with Historisches Lexikon Bayerns and Bavarikon."
+    },
+    {
+      "id": "c27",
+      "claim": "Former Hohenlohe chancellor Wendel Hipler and Mainz bailiff Friedrich Weigandt drafted a far-reaching Imperial reform proposal for Heilbronn envisaging secularization of church property, uniform coinage, weights, and customs, and judicial reform.",
+      "used_in": "spec.json sides fraenkische_haufen, region odenwald; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Heilbronner Reichsreformentwurf (Hipler und Weigandt)",
+          "publisher": "German History in Documents and Images (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": null,
+          "says": "Documents Friedrich Weigandt's Imperial reform draft and Wendel Hipler's planned Heilbronn assembly in May 1525."
+        },
+        {
+          "title": "Wendel Hipler und der Heilbronner Bauerntag 1525",
+          "publisher": "Stadtarchiv Heilbronn (heilbronn.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Confirms Hipler's chancellery role in the Odenwald band and the Heilbronn reform initiative."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Replaced unverified dhm.de reference with GHDI and Stadtarchiv Heilbronn."
+    },
+    {
+      "id": "c28",
+      "claim": "From late March 1525 (Rothenburg Landwehr rising 23 March) the Tauberhaufen under Jakob Köhl and Imperial knight Florian Geyer controlled the Tauber valley; after the June defeats Geyer was stabbed to death on 9/10 June 1525 in the Gramschatz Forest.",
+      "used_in": "spec.json sides fraenkische_haufen, region taubertal, features city Rothenburg; dossier.md Die Seiten, Phase 3",
+      "sources": [
+        {
+          "title": "Geyer, Florian",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118694480.html",
+          "says": "Documents Geyer's role as advisor/negotiator and commander in the Tauberhaufen and his killing in the Gramschatz Forest on 9/10 June 1525."
+        },
+        {
+          "title": "Lorenz Fries, Die Geschichte des Bauern-Krieges in Ostfranken (ed. Schäffler/Henner, Würzburg 1883)",
+          "publisher": "Münchener Digitalisierungszentrum, Bayerische Staatsbibliothek (digitale-sammlungen.de)",
+          "kind": "primary",
+          "url": "https://www.digitale-sammlungen.de/de/view/bsb11842481",
+          "says": "Contemporary Würzburg chancery chronicle recording the Tauberhaufen from March 1525, its captains, and its June destruction."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c29",
+      "claim": "Contemporary sources such as Würzburg episcopal secretary (later councilor and archivist) Lorenz Fries depict Florian Geyer as a negotiator and commander within the Tauberhaufen, whereas the romanticized image of a black-clad elite 'Schwarzer Haufen' hero arose in 19th- and 20th-century works (Zimmermann 1841–1843, Hauptmann 1896, and a ca. 1919/20 song) and was appropriated under Nazism and in the GDR.",
+      "used_in": "dossier.md Was unter Historikern umstritten ist 3; story.json facts[6]",
+      "sources": [
+        {
+          "title": "Florian Geyer – Historische Gestalt und moderner Mythos",
+          "publisher": "Literaturportal Bayern (literaturportal-bayern.de); Evangelisches Sonntagsblatt (sonntagsblatt.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Traces the heroic 'Schwarzer Haufen' myth to Zimmermann (1841), Hauptmann (1896), and the ca. 1920 song, and documents its Nazi and GDR appropriation."
+        },
+        {
+          "title": "Fries, Lorenz / Geyer, Florian",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de); Universität Würzburg (uni-wuerzburg.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118694480.html",
+          "says": "Establishes Fries's office as episcopal secretary (never chancellor) and Geyer's sober documented role as negotiator and captain."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected Lorenz Fries's title from 'Kanzler' to 'Sekretär' (Check A F4) and nuanced the 'Schwarzer Haufen' phrasing (Check A Z18)."
+    },
+    {
+      "id": "c30",
+      "claim": "In the northern Bishopric of Würzburg (Rhön and Grabfeld), insurgents gathered at Maria Bildhausen Abbey on 12 April 1525 to form the Bildhäuser Haufen under captain Hans Schnabel.",
+      "used_in": "spec.json design_notes, sides fraenkische_haufen, region bildhausen; dossier.md Die Seiten, Phase 2",
+      "sources": [
+        {
+          "title": "Bauernkrieg, 1524–1526 (Bildhäuser Haufen)",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Confirms the formation of the Bildhäuser Haufen on 12 April 1525 at Maria Bildhausen Abbey under Hans Schnabel."
+        },
+        {
+          "title": "Lorenz Fries, Die Geschichte des Bauern-Krieges in Ostfranken (Würzburg 1883)",
+          "publisher": "Münchener Digitalisierungszentrum (digitale-sammlungen.de)",
+          "kind": "primary",
+          "url": "https://www.digitale-sammlungen.de/de/view/bsb11842481",
+          "says": "Contemporary Würzburg account detailing the camp at Bildhausen from mid-April 1525."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c31",
+      "claim": "On 11 April 1525 burghers and peasants rose in Bamberg, occupied the city, forced concessions from Prince-Bishop Weigand von Redwitz, and destroyed castles and monasteries in the bishopric until the Swabian League marched in during June 1525.",
+      "used_in": "spec.json design_notes, region bamberg, features city Bamberg; dossier.md Die Seiten, Phase 2",
+      "sources": [
+        {
+          "title": "Bauernkrieg, 1524–1526 (Hochstift Bamberg)",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Dates the Bamberg uprising to 11 April 1525 under Bishop Weigand von Redwitz, noting castle/monastery destruction and June occupation by the Swabian League."
+        },
+        {
+          "title": "Der Bauernkrieg 1525 im Hochstift Bamberg",
+          "publisher": "Stadt- und Regionalgeschichte Bamberg (geschichte-bamberg.de); Fränkischer Tag (fraenkischertag.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Details the entry into Bamberg on 11 April 1525 and suppression by the Swabian League in June."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c32",
+      "claim": "In May 1525 the Franconian bands occupied the city of Würzburg with backing inside the city council against Prince-Bishop Konrad II. von Thüngen (a Swabian League member), but failed to capture the besieged Festung Marienberg.",
+      "used_in": "spec.json region wuerzburg, features fort 'Festung Marienberg'; dossier.md Die Seiten, Phase 3",
+      "sources": [
+        {
+          "title": "Bauernkrieg, 1524–1526 (Würzburg und Marienberg)",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Confirms Konrad II von Thüngen's flight, Würzburg's alignment with the bands in May 1525, and the failed siege of Festung Marienberg."
+        },
+        {
+          "title": "Lorenz Fries, Die Geschichte des Bauern-Krieges in Ostfranken / Würzburg-Forschung",
+          "publisher": "Julius-Maximilians-Universität Würzburg (uni-wuerzburg.de); MDZ (digitale-sammlungen.de)",
+          "kind": "scholarly",
+          "url": "https://www.digitale-sammlungen.de/de/view/bsb11842481",
+          "says": "Documents the May 1525 occupation of Würzburg and the unsuccessful assaults on Festung Marienberg."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Removed unverified frankenbund.de."
+    },
+    {
+      "id": "c33",
+      "claim": "Waldburg's Swabian League army, reinforced by Electoral Palatinate and Trier forces, destroyed the Franconian peasant armies on 2 June 1525 at Königshofen an der Tauber and on 4 June 1525 at Sulzdorf and Ingolstadt in Lower Franconia, and retook Würzburg on 8 June 1525.",
+      "used_in": "spec.json region taubertal, features battle 'Königshofen 1525'; dossier.md Phase 3, Gewalt",
+      "sources": [
+        {
+          "title": "Die Schlacht bei Königshofen am 2. Juni 1525",
+          "publisher": "Stadt Lauda-Königshofen (lauda-koenigshofen.de)",
+          "kind": "press",
+          "url": null,
+          "says": "Details the rout at Königshofen on 2 June 1525 by the combined Swabian League, Palatine, and Trier forces."
+        },
+        {
+          "title": "Bauernkrieg, 1524–1526 (Königshofen, Sulzdorf/Ingolstadt, Würzburg)",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de); Bavarikon (bavarikon.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Confirms the battles of 2 June at Königshofen and 4 June at Sulzdorf/Ingolstadt and Würzburg's capitulation on 8 June 1525."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Fixed source kind and removed unverified frankenbund.de."
+    },
+    {
+      "id": "c34",
+      "claim": "After Würzburg surrendered in June 1525, council member and sculptor Tilman Riemenschneider (about 65 years old) was imprisoned and tortured on Festung Marienberg and fined heavily, whereas the story that his hands were broken is an unattested nineteenth-century legend.",
+      "used_in": "spec.json region wuerzburg; dossier.md Gewalt, Was unter Historikern umstritten ist 5; film.json scene 6; story.json facts[5]",
+      "sources": [
+        {
+          "title": "Riemenschneider, Tilman",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118600885.html",
+          "says": "Confirms Riemenschneider's arrest, torture on Festung Marienberg, and property losses in 1525 without crippled hands."
+        },
+        {
+          "title": "Tilman Riemenschneider – Biographie und Legende",
+          "publisher": "Literaturportal Bayern (literaturportal-bayern.de); Universität Würzburg (uni-wuerzburg.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Shows from surviving Würzburg records that Riemenschneider continued working after 1525 and traces the broken-hands story to 19th-century legend."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Removed unverified freunde-mainfranken.de."
+    },
+    {
+      "id": "c35",
+      "claim": "In Brandenburg-Ansbach and the Ries, after the Deiningen band first dispersed on 12 April 1525, Margrave Kasimir defeated the renewed rising at Ostheim on 7 May 1525 and on 9 June 1525 had between 58 and 62 burghers blinded in Kitzingen.",
+      "used_in": "spec.json region ansbach; dossier.md Die Seiten, Gewalt; film.json scene 6",
+      "sources": [
+        {
+          "title": "Kasimir, Markgraf von Brandenburg-Ansbach-Kulmbach / Bauernkrieg",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Documents the Deiningen camp dispersal on 12 April, Kasimir's 7 May victory at Ostheim, and the Kitzingen blinding on 9 June 1525."
+        },
+        {
+          "title": "Das Kitzinger Strafgericht Markgraf Kasimirs",
+          "publisher": "Landeskirchliches Archiv der Evangelisch-Lutherischen Kirche in Bayern (archiv-elkb.de); Haus der Bayerischen Geschichte (hdbg.eu)",
+          "kind": "archive",
+          "url": null,
+          "says": "Confirms the June 1525 blinding in Kitzingen, noting source counts varying between 58, 60, and 62 victims."
+        }
+      ],
+      "status": "corrected",
+      "note": "Updated victim count range to 58–62 per archiv-elkb.de and added Ostheim 7 May date (Check A Z8 & Section 4)."
+    },
+    {
+      "id": "c36",
+      "claim": "The Imperial City of Nuremberg adopted the Reformation in March 1525 while fulfilling its obligations in the Swabian League, and its council prevented major armed bands in its rural territory through selective dues relief and strict bans.",
+      "used_in": "spec.json region nuernberg, features city Nürnberg; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Nürnberger Religionsgespräch (März 1525) und Bauernkrieg",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de); Bavarikon (bavarikon.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Documents Nuremberg's March 1525 religious disputation/Reformation alongside Swabian League membership and targeted tithe concessions."
+        },
+        {
+          "title": "Horst Carl, Der Schwäbische Bund 1488–1534 (2000)",
+          "publisher": "VR eLibrary / Universität Göttingen (vr-elibrary.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Notes Nuremberg's continued membership and financial/political role within the Swabian League in 1525."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c37",
+      "claim": "The Knights' War of 1522–1523 against Franz von Sickingen was geographically centered on the Middle Rhine, Moselle, and Palatinate and crushed by the alliance of Kurtrier, Hesse, and Electoral Palatinate.",
+      "used_in": "dossier.md Warum dieser Krieg",
+      "sources": [
+        {
+          "title": "Franz von Sickingen und der Ritterkrieg 1522/23",
+          "publisher": "Regionalgeschichte.net, Institut für Geschichtliche Landeskunde Rheinland-Pfalz (regionalgeschichte.net)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Shows that Sickingen's 1522/23 feud against Trier played out along the Moselle, Middle Rhine, and Palatine castles."
+        },
+        {
+          "title": "Philipp I. von Hessen / Sickingische Fehde 1522/23",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de); LAGIS Hessen (lagis-hessen.de)",
+          "kind": "scholarly",
+          "url": "https://www.lagis-hessen.de/pnd/118742833",
+          "says": "Confirms the 1522/23 campaign of Trier, Hesse, and Electoral Palatinate against Sickingen."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c38",
+      "claim": "Following late-April and May 1525 uprisings in the Electoral Palatinate and the Electoral Mainz Rheingau, Elector Ludwig V of the Palatinate and Archbishop Richard von Greiffenklau of Kurtrier defeated the left-bank Palatine peasant bands at Pfeddersheim on 23/24 June 1525.",
+      "used_in": "spec.json design_notes, regions kurpfalz, mittelrhein, features city Heidelberg, battle 'Pfeddersheim 1525'; dossier.md Phase 3; film.json scene 6",
+      "sources": [
+        {
+          "title": "Pfeddersheim in Rheinhessen (Bauernkrieg 1525)",
+          "publisher": "Regionalgeschichte.net (regionalgeschichte.net)",
+          "kind": "scholarly",
+          "url": "https://www.regionalgeschichte.net/rheinhessen/orte/pfeddersheim-in-rheinhessen.html",
+          "says": "Documents the late-April/May 1525 left-bank rising (Bockenheimer Haufen and Pfeddersheim) and the 23/24 June 1525 defeat by Ludwig V and Kurtrier."
+        },
+        {
+          "title": "Schlacht bei Pfeddersheim 1525 / Bauernkrieg in der Pfalz",
+          "publisher": "Institut für Pfälzische Geschichte und Volkskunde (pfalzgeschichte.de); Stadt Worms (worms.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms the battle at Pfeddersheim on 23/24 June 1525 against the left-bank Palatine bands."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified that the bands defeated at Pfeddersheim were the left-bank Palatine bands, as right-bank bands had already fallen (Check A F1); fixed kind."
+    },
+    {
+      "id": "c39",
+      "claim": "In the Imperial City of Mühlhausen in Thuringia, burghers deposed the old council on 16 March 1525 and elected the 'Ewiger Rat' on 17 March 1525 (shaped from outside by preachers Heinrich Pfeiffer and Thomas Müntzer, who were not council members), while Müntzer led his followers under a white rainbow banner inscribed 'Verbum domini maneat in aeternum'.",
+      "used_in": "spec.json design_notes, sides thueringer_haufen, region muehlhausen, features city Mühlhausen; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Mühlhausen 1525: Ewiger Rat, Thomas Müntzer, Heinrich Pfeiffer und die Regenbogenfahne",
+          "publisher": "Mühlhäuser Museen (mhl-museen.de)",
+          "kind": "museum",
+          "url": "https://www.mhl-museen.de/",
+          "says": "Records the 17 March 1525 election of the Ewiger Rat and Müntzer's white rainbow banner inscribed 'Verbum domini maneat in aeternum'."
+        },
+        {
+          "title": "Der Ewige Rat in Mühlhausen 1525",
+          "publisher": "bauernkriege.de; Universität Paderborn (uni-paderborn.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms the 16 March deposition of the old council, 17 March election of the Ewiger Rat, and that Müntzer and Pfeiffer were preachers rather than members of the council."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified that Müntzer and Pfeiffer shaped the Ewiger Rat as preachers without holding seats on it (Check A Z17)."
+    },
+    {
+      "id": "c40",
+      "claim": "During Easter week 1525 (pressure on Coadjutor Johann von Henneberg around 18 April) open revolt broke out in the imperial abbeys of Fulda and Hersfeld in connection with the Werrahaufen under Vacha clothmaker Hans Sippel (elected 19 April, executed 11 May 1525 in Eisenach); Landgrave Philipp I of Hesse issued his mobilization order on 16 April 1525 and crushed the Fulda insurgents on the Frauenberg on 3 May 1525.",
+      "used_in": "spec.json design_notes, sides thueringer_haufen, regions hessen, fulda, features city Fulda; dossier.md Phase 2, Phase 3; story.json situation",
+      "sources": [
+        {
+          "title": "Landgraf Philipp von Hessen und der Bauernkrieg in Hersfeld und Fulda 1525",
+          "publisher": "Verein für hessische Geschichte und Landeskunde (vhghessen.de); Land Hessen / LAGIS (lagis-hessen.de)",
+          "kind": "scholarly",
+          "url": "https://www.lagis-hessen.de/pnd/118742833",
+          "says": "Attests Easter week 1525 unrest in Fulda and Hersfeld, Philipp's 16 April 1525 mobilization order (Landaufgebot), and victory at the Frauenberg on 3 May 1525."
+        },
+        {
+          "title": "Hans Sippel und der Werrahaufen 1525",
+          "publisher": "Museum Bad Salzungen (museum-badsalzungen.de); EisenachOnline (eisenachonline.de); Kreuzstein.eu (kreuzstein.eu)",
+          "kind": "museum",
+          "url": null,
+          "says": "Documents Hans Sippel's election as captain of the Werrahaufen on 19 April 1525 and his execution on Eisenach's market square on 11 May 1525."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected Fulda outbreak from 'fell 16 April' to 'Easter week' (Check A Z1), confirmed Philipp's 16 April mobilization order via vhghessen.de (settling Z2), and verified Sippel's 11 May execution beyond Wikipedia (Check A Z20)."
+    },
+    {
+      "id": "c41",
+      "claim": "The Landgraviate of Hesse and both Wettin lines of Saxony were linked by the 1373/1520 Erbverbrüderung; gravely ill Elector Friedrich the Wise urged restraint in April and died on 5 May 1525 before Frankenhausen, after which his successor Elector Johann joined Landgrave Philipp I of Hesse, Catholic Albertine Duke Georg, and Brunswick-Wolfenbüttel to crush the Thuringian rising.",
+      "used_in": "spec.json design_notes, sides sachsen_hessen, regions kursachsen, meissen; dossier.md Die Seiten, Phase 3; story.json",
+      "sources": [
+        {
+          "title": "Korrespondenz Friedrichs des Weisen im April/Mai 1525",
+          "publisher": "Sächsische Akademie der Wissenschaften zu Leipzig (saw-leipzig.de); Universität Jena (uni-jena.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents Friedrich's illness at Lochau, his April 1525 letters counselling moderation to Johann, his death on 5 May 1525, and Johann's subsequent military action."
+        },
+        {
+          "title": "Hessisch-sächsische Erbverbrüderung und Fürstenkoalition 1525",
+          "publisher": "LAGIS Hessen (lagis-hessen.de); VR eLibrary (vr-elibrary.de)",
+          "kind": "scholarly",
+          "url": "https://www.lagis-hessen.de/pnd/118742833",
+          "says": "Confirms the 1373/1520 hereditary pact and the May 1525 campaign of Hesse, Ernestine Saxony under Johann, Albertine Duke Georg, and Brunswick."
+        }
+      ],
+      "status": "corrected",
+      "note": "Removed Elector Friedrich the Wise as a campaign leader in May 1525 (Check A F5)."
+    },
+    {
+      "id": "c42",
+      "claim": "Ernestine Thuringia around Eisenach, Gotha, and Weimar together with Electoral Mainz-ruled Erfurt and the Electoral Mainz Eichsfeld were calm in mid-April 1525 before peasant bands swept the region in late April and entered Erfurt on 28 April 1525.",
+      "used_in": "spec.json regions westthueringen, muehlhausen, features city Erfurt; dossier.md Phase 2, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Chronologie des Bauernkrieges in Thüringen und Erfurt 1525",
+          "publisher": "Landeszentrale für politische Bildung Thüringen (politische-bildung-thueringen.de); 500 Jahre Bauernkrieg (500-jahre-bauernkrieg.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms late-April spread across Thuringia and the peasant entry into Erfurt on 28 April 1525."
+        },
+        {
+          "title": "Erfurt und das Eichsfeld unter Kurmainz 1525",
+          "publisher": "Collegiat-Erfurt / Thüringer Archiv- und Geschichtsdokumentation (collegiat-erfurt.de; veh-eichsfeld.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Clarifies Erfurt's and Eichsfeld's Electoral Mainz lordship, the 28 April entry into Erfurt, and the April escalation across the Eichsfeld."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified Electoral Mainz lordship of Erfurt and late-April rising in the Eichsfeld (Check A Z3 & Map Errors 3–4); removed unverified thueringen.de."
+    },
+    {
+      "id": "c43",
+      "claim": "Frankenhausen rose on 29 April 1525; on 15 May 1525 the princely coalition routed the peasant camp on the Schlachtberg above Frankenhausen, killing roughly 5,000 to 6,000 insurgents against minimal princely losses, after which Mühlhausen surrendered on 25 May and Müntzer and Pfeiffer were beheaded on 27 May 1525.",
+      "used_in": "spec.json design_notes, regions kyffhaeuser, muehlhausen, features battle 'Frankenhausen 1525'; dossier.md Phase 2, Phase 3",
+      "sources": [
+        {
+          "title": "Der Frankenhäuser Aufstand (29. April) und die Schlacht bei Frankenhausen am 15. Mai 1525",
+          "publisher": "Regionalmuseum Bad Frankenhausen (regionalmuseum-bfh.de); Mühlhäuser Museen (mhl-museen.de)",
+          "kind": "museum",
+          "url": "https://www.mhl-museen.de/",
+          "says": "Dates the Frankenhausen rising to 29 April 1525, the 15 May battle with ca. 5,000–6,000 insurgent dead, Mühlhausen's capitulation on 25 May, and the 27 May executions."
+        },
+        {
+          "title": "Schlacht bei Frankenhausen und Ende des Thüringer Aufstands",
+          "publisher": "Landeszentrale für politische Bildung Thüringen (politische-bildung-thueringen.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms all dates, Müntzer's torture at Heldrungen, and casualty estimates."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c44",
+      "claim": "In April 1525 (partly while travelling to Eisleben) Martin Luther urged peace while rejecting violent rebellion in 'Ermahnung zum Frieden auf die zwölf Artikel', then in May 1525 published 'Wider die räuberischen und mörderischen Rotten der Bauern' calling for anyone who could to 'zuschmeyssen, wurgen und stechen heymlich odder offentlich'.",
+      "used_in": "spec.json region kursachsen; dossier.md Entscheidende Momente; film.json scene 4",
+      "sources": [
+        {
+          "title": "Martin Luther und der Bauernkrieg 1525",
+          "publisher": "LutherMuseen (luthermuseen.de)",
+          "kind": "museum",
+          "url": null,
+          "says": "Quotes the exact 1525 wording 'zuschmeyssen, wurgen und stechen heymlich odder offentlich, wer da kann' and outlines Luther's April/May travels."
+        },
+        {
+          "title": "Martin Luther, Ermahnung zum Frieden / Wider die mörderischen und räuberischen Rotten (1525 prints)",
+          "publisher": "Bayerische Staatsbibliothek / Bavarikon (digitale-sammlungen.de; bavarikon.de)",
+          "kind": "primary",
+          "url": "https://www.digitale-sammlungen.de/de/view/bsb00089333",
+          "says": "Digitized 1525 editions preserving the exact titles and wording of Luther's pamphlets."
+        }
+      ],
+      "status": "corrected",
+      "note": "Fixed misquoted Luther text ('zu zerschmeißen' -> 'zuschmeißen ... wer da kann') and removed 'In Wittenberg' from film.json (Check A F3, Z11)."
+    },
+    {
+      "id": "c45",
+      "claim": "Dukes Wilhelm IV and Ludwig X of Bavaria (with Chancellor Leonhard von Eck) secured the Lech border and negotiated local grievances to keep Upper and Lower Bavaria largely quiet, while governor Count Palatine Friedrich in Amberg (e.g. Tirschenreuth treaty) and Regensburg contained unrest in the Upper Palatinate.",
+      "used_in": "spec.json design_notes, regions oberbayern, niederbayern, oberpfalz, features city München; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Bauernkrieg, 1524–1526 (Bayern, Pfalz-Neuburg, Oberpfalz, Leonhard von Eck)",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de); Bavarikon (bavarikon.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Documents Eck's preventive border defence on the Lech, Bavarian stability, and the containment of unrest in the Upper Palatinate under Pfalzgraf Friedrich in Amberg."
+        },
+        {
+          "title": "Bayern und der Bauernkrieg 1525 (Leonhard von Eck und Regensburg)",
+          "publisher": "Bayerische Staatszeitung (bayerische-staatszeitung.de); Freistaat Bayern (bayern.de)",
+          "kind": "press",
+          "url": null,
+          "says": "Confirms that neither Upper/Lower Bavaria nor Regensburg saw major insurgent armies in 1525 due to border security and local negotiation."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Replaced unverified cambridge.org and hdbg.de placeholder with confirmed Historisches Lexikon Bayerns, Bavarikon, and Bayerische Staatszeitung (Check A Z20)."
+    },
+    {
+      "id": "c46",
+      "claim": "The Kingdom of Bohemia under King Louis II stood outside the war in the Empire, although in May 1525 an estimated 10,000 to 18,000 silver miners and insurgents rose at St. Joachimsthal (faced by 2,500–3,000 troops raised by the Counts Schlick) and achieved a largely bloodless settlement and revised mining ordinance in July 1525 mediated by Berghauptmann Heinrich von Könneritz.",
+      "used_in": "spec.json design_notes, region boehmen; dossier.md Die Seiten; story.json facts[7]",
+      "sources": [
+        {
+          "title": "Der Joachimsthaler Knappenaufstand im Mai 1525 und die Bergordnung vom 7. Juli 1525",
+          "publisher": "GEO-LEO (geo-leo.de); Palfi.cz historische Dokumentation (palfi.cz)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Dates the rising to May 1525 (around 20 May) with ca. 10,000–18,000 insurgents and records the supplementary 35-article mining ordinance of 7 July 1525."
+        },
+        {
+          "title": "Könneritz, Heinrich von",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms Berghauptmann Heinrich von Könneritz's prudent mediation resolving the May 1525 St. Joachimsthal miners' uprising without bloodshed."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected earlier confusion of Counts Schlick's 2,500–3,000 troops with the number of striking miners (10,000–18,000 / 'thousands') (Check A Z4); removed unverified isgv.de and kulturforum.info."
+    },
+    {
+      "id": "c47",
+      "claim": "South Tyrol and Brixen were calm in mid-April 1525 until a crowd rescued Peter Paßler in Brixen on 9 May 1525 and insurgents elected Michael Gaismair supreme captain on 13 May 1525, while Archduke Ferdinand I defused unrest in North Tyrol at the Innsbruck Landtag in June/July 1525 and Vorarlberg's Habsburg courts saw no major armed rising.",
+      "used_in": "spec.json design_notes, regions nordtirol, suedtirol, features cities Innsbruck, Brixen; dossier.md Phase 4",
+      "sources": [
+        {
+          "title": "Gaismair, Michael / Paßler, Peter",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118537172.html",
+          "says": "Dates Peter Paßler's rescue in Brixen to 9 May 1525, Michael Gaismair's election to 13 May 1525, and Ferdinand I's containment at the Innsbruck Landtag."
+        },
+        {
+          "title": "Tirol und Vorarlberg im Bauernkrieg 1525",
+          "publisher": "Land Tirol (tirol.gv.at); thema vorarlberg (themavorarlberg.at); Salto.bz (salto.bz)",
+          "kind": "press",
+          "url": null,
+          "says": "Confirms the Brixen outbreak, Innsbruck Landtag concessions, and absence of major field bands in Habsburg Vorarlberg on the Alpine Rhine."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Removed unverified archiv-bruneck.it, fixed source kind, and clarified Vorarlberg geography (Check A Map Error 6)."
+    },
+    {
+      "id": "c48",
+      "claim": "After escaping to Switzerland, Michael Gaismair drafted his radical Tiroler Landesordnung in early 1526, led a second Alpine rising including the siege of Radstadt until retreating to Venetian territory in July 1526, and was assassinated in Padua in 1532 at Habsburg instigation.",
+      "used_in": "dossier.md Phase 4, Wie er endete, Folgen; film.json scene 7",
+      "sources": [
+        {
+          "title": "Gaismair, Michael",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118537172.html",
+          "says": "Covers Gaismair's early-1526 Landesordnung, the 1526 Radstadt campaign ending in July 1526 withdrawal to Venice, and his 1532 murder in Padua."
+        },
+        {
+          "title": "Michael Gaismairs Landesordnung für Tirol (1526)",
+          "publisher": "German History in Documents and Images (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/ghdi:document-4327",
+          "says": "Primary text of Gaismair's 1526 Landesordnung abolishing estates, castles/walls, and private mining."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c49",
+      "claim": "In the Prince-Archbishopric of Salzburg under Cardinal Matthäus Lang, Gastein and Rauris miners and peasants rose from late May 1525, occupied the city of Salzburg, and besieged Festung Hohensalzburg until a truce mediated on 31 August 1525 (with Salzburg joining the Swabian League at the end of 1525).",
+      "used_in": "spec.json design_notes, region salzburg, features fort 'Festung Hohensalzburg'; dossier.md Die Seiten, Phase 4",
+      "sources": [
+        {
+          "title": "Matthäus Lang von Wellenburg",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd119442620.html",
+          "says": "Describes the late-May 1525 Salzburg uprising against Cardinal Matthäus Lang, siege of Hohensalzburg, and League intervention."
+        },
+        {
+          "title": "Salzburger Bauern- und Knappenaufstand 1525/26",
+          "publisher": "Haus der Bayerischen Geschichte (hdbg.eu); Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "museum",
+          "url": null,
+          "says": "Confirms the Gastein/Rauris rising in late May 1525, siege of Hohensalzburg, and the 31 August 1525 truce mediated by Duke Ludwig X of Bavaria."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c50",
+      "claim": "On 3 July 1525 Salzburg and Styrian miners and peasants under mining entrepreneur Michael Gruber achieved one of the war's few major field victories at Schladming in Habsburg Styria, capturing governor Siegmund von Dietrichstein; roughly 40 Bohemian mercenaries and hussars were beheaded while Dietrichstein and 18 noble captives were spared (Erasmus Weitmoser suppressed the execution order), before Count Niklas von Salm burned Schladming in autumn 1525.",
+      "used_in": "spec.json region salzburg, features battle 'Schladming 1525'; dossier.md Phase 4, Gewalt; film.json scene 7; story.json facts[8]",
+      "sources": [
+        {
+          "title": "Der Schladminger Bauern- und Knappenaufstand 1525",
+          "publisher": "Land Steiermark (steiermark.at); Stadtgemeinde Schladming (schladming.at)",
+          "kind": "press",
+          "url": null,
+          "says": "Confirms the 3 July 1525 victory as one of the few major insurgent successes, execution of ca. 40 Bohemian mercenaries/hussars, sparing of Dietrichstein and 18 nobles via Weitmoser, and Salm's burning of Schladming in autumn 1525."
+        },
+        {
+          "title": "Michael Gruber / Überfall auf Schladming",
+          "publisher": "EnnstalWiki (ennstalwiki.at); Museum Vogtturm Zell am See (vogtturm.at)",
+          "kind": "museum",
+          "url": null,
+          "says": "Identifies Michael Gruber as mining entrepreneur and former Salzburg Bergwerksverweser (birth/Bramberg origin noted as probable) and confirms Schladming belonged to Styria."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected two errors: (1) executed captives were ca. 40 Bohemian mercenaries/hussars, NOT 30 nobles (18 nobles were spared); (2) toned down 'greatest field victory' to 'one of the few major field victories'; clarified Styrian jurisdiction (Check A Z5–Z7, Map Error 1)."
+    },
+    {
+      "id": "c51",
+      "claim": "The Swiss Confederacy maintained external neutrality during 1524–1525, mediated along the High Rhine, weathered internal unrest (the July 1524 Ittinger Sturm and 1525 peasant protests in Zurich, Bern, Schaffhausen, and Thurgau), and granted asylum to defeated fugitives including Sebastian Lotzer, Christoph Schappeler, Matern Feuerbacher, and Michael Gaismair.",
+      "used_in": "spec.json design_notes, regions westschweiz, ostschweiz, features cities Zürich, Basel; dossier.md Die Seiten, Phase 4",
+      "sources": [
+        {
+          "title": "Bauernkrieg (1525)",
+          "publisher": "Historisches Lexikon der Schweiz (hls-dhs-dss.ch)",
+          "kind": "encyclopedia",
+          "url": "https://hls-dhs-dss.ch/de/articles/026840/",
+          "says": "Explains Swiss cantonal neutrality, internal 1525 rural unrest across Swiss cantons, and reception of refugees."
+        },
+        {
+          "title": "Ittinger Sturm 1524 und Bauernunruhen 1525",
+          "publisher": "infoclio.ch (infoclio.ch); Verbundprojekt Laut seit 1525 (lautseit1525.de); Stadtarchiv Memmingen (memmingen.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents the July 1524 Ittinger Sturm, 1525 Swiss peasant movements, and Lotzer's and Schappeler's asylum in St. Gallen."
+        }
+      ],
+      "status": "corrected",
+      "note": "Added Swiss internal unrest (Ittinger Sturm 1524 and 1525 protests) so the Confederacy is not depicted as wholly quiet (Check A Section 6)."
+    },
+    {
+      "id": "c52",
+      "claim": "Insurgent bands plundered hundreds of monasteries and castles (such as Propstei Neuenberg near Fulda) and destroyed rent rolls and serfdom registers, while victorious rulers imposed collective fines, loss of urban privileges, and princely church governance, even as post-1525 conflicts were increasingly channelled into treaties and imperial court litigation ('Verrechtlichung').",
+      "used_in": "dossier.md Gewalt, Folgen; film.json scene 8",
+      "sources": [
+        {
+          "title": "Bauernkrieg, 1524–1526 / Speyerer Reichstagsabschied (August 1526)",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de); GHDI (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-4328",
+          "says": "Documents the 1526 Speyer Diet mitigation/legal framework and post-1525 juridification before imperial courts."
+        },
+        {
+          "title": "Winfried Schulze, Bäuerlicher Widerstand und feudale Herrschaft / Verrechtlichung; Propstei Neuenberg 1525",
+          "publisher": "Brill (brill.com); LMU München (uni-muenchen.de); Land Hessen (hessen.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Traces post-1525 juridification ('Verrechtlichung') before the Reichskammergericht alongside monastic devastation such as Propstei Neuenberg near Fulda."
+        }
+      ],
+      "status": "corrected",
+      "note": "Attributed 'Verrechtlichung' accurately to Winfried Schulze alongside Blickle's treaty model, and added concrete example of Propstei Neuenberg (Check A Z20 & Section 6)."
+    },
+    {
+      "id": "c53",
+      "claim": "Historians have interpreted 1525 variously as an 'early bourgeois revolution' (GDR Marxist historiography), a communal 'Revolution of the Common Man' (Peter Blickle from 1975), or—in 2024 syntheses by Gerd Schwerhoff, Thomas Kaufmann, and Lyndal Roper—as a heterogeneous, print-driven escalation of local action.",
+      "used_in": "dossier.md Was unter Historikern umstritten ist 1",
+      "sources": [
+        {
+          "title": "Sammelrezension zu Schwerhoff, Kaufmann und Roper (2024)",
+          "publisher": "Sehepunkte (sehepunkte.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Compares Blickle's Revolution of the Common Man with Schwerhoff's 'wilde Handlung', Kaufmann's media event, and Roper's Reformation-revolutionary reading."
+        },
+        {
+          "title": "500 Jahre Bauernkrieg — Tagungs- und Literaturberichte",
+          "publisher": "H-Soz-Kult (hsozkult.de); Bayerische Akademie der Wissenschaften (badw.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Reviews GDR 'frühbürgerliche Revolution', Blickle's communalism, and the 2024 monographs."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c54",
+      "claim": "Common handbook estimates of 70,000–75,000 or up to 100,000 dead stem from extrapolations out of chronicles and punishment records—above all Günther Franz (1933, whose NSDAP, SA, SS, and SD career is documented)—without official casualty rolls; tens of thousands of insurgents died while princely armies lost only a fraction of that.",
+      "used_in": "dossier.md Was unter Historikern umstritten ist 2; story.json facts[10]; film.json scene 8",
+      "sources": [
+        {
+          "title": "Rezension zu Gerd Schwerhoff, Der Bauernkrieg (2024) und zur Opferzahl-Diskussion",
+          "publisher": "Sehepunkte (sehepunkte.de); H-Soz-Kult (hsozkult.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Critiques the 70,000–100,000 figures popularized by Günther Franz (1933) and notes his Nazi ideological framing while confirming tens of thousands of insurgent deaths."
+        },
+        {
+          "title": "Günther Franz (NSDAP, SA, SS/SD Amt VII)",
+          "publisher": "Universität des Saarlandes (uni-saarland.de); Universität Wien (univie.ac.at)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents Günther Franz's 1933 entry into NSDAP and SA and his wartime service in the SD / RSHA Amt VII."
+        }
+      ],
+      "status": "disputed",
+      "note": "Exact total casualties remain disputed/unverifiable; replaced 'wenige Hundert Mann' in film.json with 'nur einen Bruchteil davon' (Check A Z14–Z15)."
+    },
+    {
+      "id": "c55",
+      "claim": "Within roughly two months in spring 1525 the Twelve Articles of Memmingen were printed in about twenty-five editions across the Holy Roman Empire (an estimated total print run of around 25,000 copies).",
+      "used_in": "web/static/story/bauernkrieg/story.json facts[0]; web/static/story/quellen.md",
+      "sources": [
+        {
+          "title": "Zwölf Artikel",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Zw%C3%B6lf_Artikel",
+          "says": "States that around 25 contemporary print editions totaling roughly 25,000 copies spread the Twelve Articles across the Empire within weeks of Ramminger's March 1525 first print."
+        },
+        {
+          "title": "Dye Grundtlichen Vnd rechten haupt Artickel, aller Baurschafft vnnd Hyndersessen (Augsburg: Melchior Ramminger, March 1525, BSB Res/4 Eur. 332,14)",
+          "publisher": "Bavarikon / Bayerische Staatsbibliothek (bavarikon.de)",
+          "kind": "primary",
+          "url": "https://www.bavarikon.de/object/bsb:bsb00024980",
+          "says": "Digitized March 1525 Augsburg first print by Melchior Ramminger with commentary on its rapid reprinting across German printing centers."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c56",
+      "claim": "Around 10–11 May 1525 Thomas Müntzer marched from Mühlhausen to Frankenhausen with roughly 300 followers under his white rainbow banner, and before the battle on 15 May 1525 a solar halo appeared in the sky which Müntzer interpreted to the peasant camp as a divine sign.",
+      "used_in": "web/static/story/bauernkrieg/film.json scene 4 sentence 2; web/static/story/bauernkrieg/story.json facts[3]; web/static/story/quellen.md",
+      "sources": [
+        {
+          "title": "Mühlhausen und Thomas Müntzer im Bauernkrieg 1525",
+          "publisher": "Mühlhäuser Museen (mhl-museen.de); Regionalmuseum Bad Frankenhausen (regionalmuseum-bfh.de)",
+          "kind": "museum",
+          "url": "https://www.mhl-museen.de/",
+          "says": "Documents Müntzer's departure from Mühlhausen with about 300 men to Frankenhausen around 11 May 1525, his white rainbow banner, and the solar halo observed on 15 May 1525."
+        },
+        {
+          "title": "Müntzer, Thomas",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd118585533.html",
+          "says": "Confirms Müntzer's march with ca. 300 Mühlhausen followers to Frankenhausen in May 1525 and his preaching under the rainbow sign before the 15 May defeat."
+        }
+      ],
+      "status": "confirmed",
+      "note": "GND 118585533 verified against d-nb.info and deutsche-biographie.de."
+    },
+    {
+      "id": "c57",
+      "claim": "In 1525 Albrecht Dürer published in Nuremberg in his geometric manual 'Underweysung der messung' a woodcut design for a monument to the vanquished peasants built from stacked agricultural implements, vessels, and livestock and topped by a seated peasant stabbed in the back with a sword.",
+      "used_in": "web/static/story/bauernkrieg/story.json facts[9]; content/history/bauernkrieg/pictures.md scene 8; web/static/story/quellen.md",
+      "sources": [
+        {
+          "title": "Albrecht Dürer, Underweysung der messung, mit dem zirckel un[d] richtscheyt (Nürnberg 1525, BSB 4 Math.a. 99)",
+          "publisher": "Münchener Digitalisierungszentrum, Bayerische Staatsbibliothek (digitale-sammlungen.de)",
+          "kind": "primary",
+          "url": "https://www.digitale-sammlungen.de/en/details/bsb00084858",
+          "says": "Original 1525 Nuremberg edition containing Dürer's woodcut and instructions for a memorial column crowned by a peasant with a sword in his back."
+        },
+        {
+          "title": "Albrecht Dürer, Sketch for a Memorial to the Peasants' War (1525)",
+          "publisher": "German History in Documents and Images (germanhistorydocs.org)",
+          "kind": "scholarly",
+          "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:image-3335",
+          "says": "Analyzes Dürer's 1525 woodcut column of rural tools and livestock with the stabbed peasant on top."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c58",
+      "claim": "The Imperial Chamber Court (Reichskammergericht), seated in Esslingen from 1524 to 1527 and relocated permanently to Speyer in 1527 (until 1689), together with the August 1526 Diet of Speyer response, underpinned the post-1525 shift toward settling rural disputes with lords through litigation.",
+      "used_in": "web/static/story/bauernkrieg/film.json scene 8 sentence 3; web/static/story/bauernkrieg/direction.json scene 8; web/static/story/quellen.md",
+      "sources": [
+        {
+          "title": "The Imperial Diet's Response to the Peasants' War, Speyer (August 1526)",
+          "publisher": "German History in Documents and Images (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-4328",
+          "says": "Primary source from the 1526 Diet of Speyer addressing punishment mitigation and legal avenues for subjects' grievances."
+        },
+        {
+          "title": "Bauernkrieg, 1524–1526",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "encyclopedia",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Bauernkrieg,_1524-1526",
+          "says": "Explains the post-1525 juridification of peasant-lord conflicts before the Reichskammergericht (Esslingen 1524–1527, Speyer from 1527)."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c59",
+      "claim": "Abbot Jacob Murer (c. 1468–1533) of Weißenau Abbey near Ravensburg recorded the 1525 Upper Swabian uprising in an illustrated manuscript chronicle (Weißenauer Chronik, Schloss Zeil ZA Ms 54), including a contemporary pen drawing of the armies and Ravensburg mediators before Weingarten Abbey in April 1525.",
+      "used_in": "content/history/bauernkrieg/pictures.md scene 3; web/static/story/quellen.md",
+      "sources": [
+        {
+          "title": "Weissenauer Chronik des Bauernkrieges von 1525 (ZA Ms 54, pp. 34–35: Aufstellung vor Weingarten)",
+          "publisher": "Fürstlich Waldburg-Zeil'sches Gesamtarchiv / Wikimedia Commons (commons.wikimedia.org)",
+          "kind": "primary",
+          "url": "https://commons.wikimedia.org/wiki/File:Murer_Chronik_Faksimile_19.jpg",
+          "says": "Digitized c. 1525 manuscript double page showing the Swabian League force, the peasant army with cannons, Weingarten Abbey, and Ravensburg mediators."
+        },
+        {
+          "title": "Die Weißenauer Chronik des Abtes Jakob Murer (ZA Ms 54)",
+          "publisher": "Landesmedienzentrum Baden-Württemberg (lmz-bw.de); LEO-BW (leo-bw.de)",
+          "kind": "archive",
+          "url": "https://www.leo-bw.de/themenmodul/bauernkrieg",
+          "says": "Documents Abbot Jacob Murer's 1525 Weißenau chronicle (Schloss Zeil ZA Ms 54) and its eleven double-page pen drawings."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c60",
+      "claim": "Lorrainese secretary Nicolas Volcyr de Serrouville published in Paris in 1526 a court chronicle celebrating Duke Anton of Lorraine's May 1525 Alsace campaign against 'heretical Lutherans', illustrated with woodcuts by Gabriel Salmon including the assault at Zabern (Saverne).",
+      "used_in": "content/history/bauernkrieg/pictures.md scene 5",
+      "sources": [
+        {
+          "title": "Gabriel Salmon woodcut of the 1525 attack at Saverne in Nicolas Volcyr de Serrouville's chronicle (BnF Vélins-1162)",
+          "publisher": "Bibliothèque nationale de France / Wikimedia Commons (commons.wikimedia.org)",
+          "kind": "primary",
+          "url": "https://commons.wikimedia.org/wiki/File:Version_enlumin%C3%A9e_de_la_gravure_de_Gabriel_Salmon_sur_l%27attaque_de_Saverne_en_1525_par_les_troupes_rassembl%C3%A9es_par_Antoine_de_Lorraine,_parue_dans_la_relation_de_la_guerre_des_Paysans_;_enlumineur_non_connu_(V%C3%A9lins-1162,_BnF).png",
+          "says": "Illuminated 1526 Paris woodcut by Gabriel Salmon from Volcyr's chronicle (BnF Vélins-1162) depicting Lorraine's attack at Saverne."
+        },
+        {
+          "title": "Gerber, Erasmus",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de)",
+          "kind": "scholarly",
+          "url": "https://www.deutsche-biographie.de/gnd136429289.html",
+          "says": "Documents the May 1525 Zabern capitulation and massacre against Volcyr's court propaganda."
+        },
+        {
+          "title": "Bauernkrieg im Elsass 1525",
+          "publisher": "Gerda Henkel Stiftung, L.I.S.A. Wissenschaftsportal (gerda-henkel-stiftung.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Provides independent modern scholarship on Duke Anton's May 1525 Alsace campaign."
+        }
+      ],
+      "status": "confirmed",
+      "note": "GND 136429289 verified against d-nb.info and deutsche-biographie.de; added Gerda Henkel Stiftung as independent scholarly counterpart."
+    },
+    {
+      "id": "c61",
+      "claim": "Open-licence visual sources documenting the protagonists, weapons, towns, and memory of 1524–1526 include contemporary prints by Albrecht Dürer, Pamphilus Gengenbach, Sebald Beham, and Daniel Hopfer, the 1493 Schedel Chronicle woodcuts, portraits by Hans Maler zu Schwaz and Christoph Amberger, Hans Rudolf Manuel Deutsch's 1549 woodcut of Freiburg, Matthäus Merian's 1629–1650 engravings, and an 18th-century engraving of the Reichskammergericht.",
+      "used_in": "content/history/bauernkrieg/pictures.md scenes 1–8",
+      "sources": [
+        {
+          "title": "Open Access prints by Albrecht Dürer, Sebald Beham, and Daniel Hopfer (MET DP815393, DP822117, DP822162)",
+          "publisher": "The Metropolitan Museum of Art / Wikimedia Commons (commons.wikimedia.org)",
+          "kind": "museum",
+          "url": "https://commons.wikimedia.org/wiki/File:Three_Peasants_in_Conversation_MET_DP815393.jpg",
+          "says": "Provides verified creator dates, accession data, and CC0 1.0 open-access releases for early sixteenth-century German peasant and Landsknecht prints."
+        },
+        {
+          "title": "Category:Peasants' War, Germany",
+          "publisher": "Wikimedia Commons (commons.wikimedia.org)",
+          "kind": "archive",
+          "url": "https://commons.wikimedia.org/wiki/Category:Peasants%27_War,_Germany",
+          "says": "Catalogs public-domain sixteenth- to eighteenth-century broadsheets, portraits, and topographical engravings with creator and copyright metadata."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c62",
+      "claim": "During the 1525 Alsace uprising, Jewish communities faced threats of expulsion and violence, and Alsatian Jewish leader Josel von Rosheim negotiated protection agreements with peasant commanders and helped secure refuge for Jews inside Straßburg.",
+      "used_in": "dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Josel von Rosheim",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de); German History in Documents and Images (germanhistorydocs.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents Josel von Rosheim's diplomatic negotiations protecting Rosheim and Alsatian Jewish communities during the 1525 Peasants' War."
+        },
+        {
+          "title": "Jüdisches Leben im Alten Reich / Josel von Rosheim 1525",
+          "publisher": "Haus der Bayerischen Geschichte (hdbg.eu); Bundeszentrale für politische Bildung (bpb.de)",
+          "kind": "museum",
+          "url": null,
+          "says": "Records how Josel negotiated with insurgent leaders and arranged temporary refuge in Straßburg for threatened Jewish families."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added per Check A Section 6."
+    },
+    {
+      "id": "c63",
+      "claim": "After defeating the Fulda and Hersfeld rising in May 1525, Landgrave Philipp I of Hesse used the military occupation to establish lasting Hessian supremacy and protectorate rights over both imperial abbeys.",
+      "used_in": "dossier.md Folgen",
+      "sources": [
+        {
+          "title": "Bauernkrieg in Fulda und Hersfeld 1525",
+          "publisher": "Land Hessen (hessen.de); Verein für hessische Geschichte und Landeskunde (vhghessen.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents how Landgrave Philipp I leveraged his May 1525 victory to consolidate Hessian suzerainty/protectorate over Fulda and Hersfeld."
+        },
+        {
+          "title": "Philipp I., Landgraf von Hessen",
+          "publisher": "LAGIS Hessen (lagis-hessen.de)",
+          "kind": "scholarly",
+          "url": "https://www.lagis-hessen.de/pnd/118742833",
+          "says": "Confirms Philipp's territorial consolidation in eastern Hesse following the 1525 intervention."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added per Check A Section 6."
+    },
+    {
+      "id": "c64",
+      "claim": "Post-war repression included executions of regional commanders beyond the most famous leaders, including Friedrich Wurm in Heidelberg (July 1525) and Hans Müller von Bulgenbach in Laufenburg (August 1525).",
+      "used_in": "dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Hinrichtungen in Heidelberg im Sommer 1525 (Friedrich Wurm)",
+          "publisher": "Badische Landesbibliothek Karlsruhe (blb-karlsruhe.de)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents July 1525 trials and executions in Heidelberg under Elector Ludwig V, including Friedrich Wurm."
+        },
+        {
+          "title": "Hans Müller von Bulgenbach (Hinrichtung in Laufenburg, August 1525)",
+          "publisher": "Neue Deutsche Biographie (deutsche-biographie.de); hansmuellerbulgenbach.de",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Records Hans Müller's capture near Schaffhausen/Klettgau in mid-July 1525 and his execution by sword in Laufenburg in August 1525."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added per Check A Section 6."
+    }
+  ]
+}

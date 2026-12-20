@@ -1,0 +1,55 @@
+/* The tutorial's box, its mark and its last card; the colours and faces are the game's (theme.css, hud.css). */
+.tutor :is(#toasts,#bonuses,#open-film,#mini-tabs,#hint-now,#over,#viewmode,#regeln,#fullscreen,#rest,#feed,#side,#preferences footer,#options label:has(#set-hints),#res .res:nth-child(4)) { display: none !important; }
+.tutor:not([data-tutor=next],[data-tutor=free]) #next, .tutor:is([data-tutor=attack],[data-tutor=bonus],[data-tutor=trade]) #muster { display: none; }
+.tutor:not([data-tutor=free],[data-tutor=trade]) #cards .spread { display: none; } .tutor[data-tutor=trade] #cards .spread { visibility: visible; opacity: 1; pointer-events: auto; } .tutor[data-tutor=trade] #cards .spread i { transform: rotate(calc(var(--at)*7deg)) translateY(calc(var(--off)*1px)); }
+.tutor #hand .spread { right: 0; } .tutor #muster.placing #ranks i { animation: none; }
+
+#tutor { position: fixed; z-index: 5; top: calc(var(--bar-h,48px) + 10px); left: 50%; transform: translateX(-50%); box-sizing: border-box; width: max-content; min-width: 300px; max-width: calc(100vw - 20px); padding: 12px 18px 9px;
+  color: #f3e7cc; background: var(--bw-slate); }
+#tutor p { display: flex; align-items: center; gap: 10px; margin: 0; }
+#tutor p img { flex: none; width: 22px; height: 22px; }
+#tutor p b { font: 400 20px/1.2 var(--display); color: #ffe9bf; }
+.tutor-also { display: block; max-width: 400px; margin: 4px 0 0 32px; font: 400 14.5px/1.35 var(--sans); color: #c7d0d6; }
+#tutor footer { display: flex; align-items: center; gap: 14px; margin: 8px 0 0 32px; }
+.tutor-step { margin-right: auto; font: 400 13px/1 var(--sans); font-variant-numeric: tabular-nums; color: #8f9ba4; }
+#tutor .tutor-skip { padding: 4px 2px; font: 400 13.5px/1 var(--sans); color: #adb8c0; background: none; border: 0; box-shadow: none; } #tutor .tutor-skip:hover { color: #ffe2aa; }
+#tutor .primary { min-height: 32px; padding: 0 15px; font-size: 15px; }
+.tutor-dice { display: flex; justify-content: flex-start; gap: 24px; margin: 8px 0 0 32px; }
+.tutor-dice span { display: flex; align-items: center; gap: 8px; } .tutor-dice b { width: 14px; text-align: center; font: 400 21px/1 var(--display); color: #ffe2a1; }
+.tutor-dice .die { width: 30px; height: 30px; } .tutor-dice :is(.won .def,.held .att) { opacity: .4; }
+#tutor.nudge { animation: tutor-nudge .26s; } @keyframes tutor-nudge { 25% { translate: -5px; } 75% { translate: 5px; } }
+
+/* the mark: a calm ring on the land, a pointer above it; .tutor-lit frames the HUD part that is meant */
+#tutor-mark { position: fixed; z-index: 2; left: 0; top: 0; width: 0; height: 0; pointer-events: none; }
+#tutor-mark::before { content: ""; position: absolute; left: -36px; top: -22px; width: 72px; height: 44px; box-sizing: border-box; border: 2.5px solid #f0c978; border-radius: 50%; box-shadow: 0 0 0 1px #000a,0 0 12px #f0c97855; }
+#tutor-mark::after { content: ""; position: absolute; left: -13px; top: -84px; width: 26px; height: 26px; background: linear-gradient(#ffe9b8,#dfa64e); clip-path: polygon(32% 0,68% 0,68% 48%,100% 48%,50% 100%,0 48%,32% 48%); filter: drop-shadow(0 2px 3px #000c); }
+#tutor-mark.bonus::before, #tutor-mark.bonus::after { display: none; }
+#tutor-mark.bonus { display: grid; place-items: center; width: 60px; height: 60px; margin: -30px; box-sizing: border-box; border-radius: 50%; font: 400 30px/1 var(--display); color: #fff6e0; background: #5d4c1c; border: 2px solid #f0c978; box-shadow: 0 0 0 4px #3d8bf0,0 6px 20px #000b; }
+.tutor-lit { outline: 2px solid #f0c978 !important; outline-offset: 4px; border-radius: 4px; box-shadow: 0 0 14px #f0c97844; }
+
+#tutor-end { position: fixed; inset: 0; z-index: 14; display: grid; place-items: center; background: #040b13a8; animation: tutor-in .25s; } @keyframes tutor-in { from { opacity: 0; } }
+#tutor-end > div { box-sizing: border-box; max-width: calc(100vw - 24px); padding: 30px 46px 34px; text-align: center; background: var(--bw-slate); }
+#tutor-end h2 { margin: 0; padding: 0; border: 0; font: 400 44px/1.1 var(--display); letter-spacing: .01em; color: #ffe2aa; }
+#tutor-end small { display: block; margin-top: 14px; font: 16px/1.4 var(--sans); color: #c3ced7; } #tutor-end dl { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 520px; margin: 16px auto 0; text-align: left; } #tutor-end dl div { padding: 14px 16px; border: 1px solid #c9a26240; border-radius: 4px; } #tutor-end dt { display: flex; align-items: center; gap: 9px; font: 400 19px/1.2 var(--display); color: #ffe2a8; } #tutor-end dt svg { width: 20px; height: 20px; fill: none; stroke: #d9b273; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; } #tutor-end dd { margin: 7px 0 0; font: 15px/1.4 var(--sans); color: #d5dde2; } @media (max-width: 520px) { #tutor-end dl { grid-template-columns: 1fr; } }
+#tutor-end p { display: flex; justify-content: center; gap: 12px; margin: 24px 0 0; }
+#tutor-end a { display: grid; place-items: center; min-height: 44px; padding: 0 22px; box-sizing: border-box; font: 600 16px var(--sans); text-decoration: none; color: var(--bw-btn-text); background: var(--bw-btn-face); border: 1px solid #496077; border-radius: 2px; }
+#tutor-end a.primary { color: #231909; background: var(--bw-btn-gold); border-color: #ffe4a3; } #tutor-end a:hover { filter: brightness(1.15); } #tutor-end a:focus-visible { outline: 2px solid #fff0c8; outline-offset: 2px; }
+
+/* the popup (1100 x 620 up to 1500 x 910): minimap left, box in the middle below the sea, troops and cards right */
+@media (min-width:961px) and (min-height:551px) {
+  .tutor #bar #res { grid-template-columns: 74px 50px 50px !important; }
+  .tutor #bar #turn-phase { flex: 0 1 auto; padding-right: 6px; }
+  .tutor #hud:has(#force) { grid-template-columns: clamp(190px,20vw,260px) 1fr; grid-template-rows: 140px; }
+  .tutor #hud :is(#mini,#battle-window:not([hidden])) { grid-area: 1/1; height: 124px; align-self: end; }
+  .tutor #hand { right: 14px; bottom: 16px !important; width: auto; } .tutor #hand #ranks { width: auto; }
+  .tutor #hud #orders #dice:not([hidden]) { right: 14px; bottom: 72px; width: 290px; }
+  #tutor { top: auto; bottom: 12px; left: 50%; transform: translateX(-50%); max-width: min(450px,calc(100vw - 500px)); }
+}
+@media (max-width:720px) {
+  #tutor { top: calc(var(--bar-h,48px) + 8px); width: calc(100vw - 16px); min-width: 0; padding: 10px 13px 7px; } #tutor p { gap: 9px; } #tutor p b { font-size: 18px; } #tutor p img { width: 20px; height: 20px; }
+  .tutor-also, #tutor footer, .tutor-dice { margin-left: 29px; } .tutor-also { max-width: none; font-size: 13.5px; }
+  #cards .tutor-lit { outline-offset: -1px !important; } #tutor-end > div { padding: 26px 24px 28px; } #tutor-end h2 { font-size: 36px; }
+}
+@media (prefers-reduced-motion: reduce) { #tutor.nudge, #tutor-end { animation: none; } }
+/* a phone lying down: the board stands at the left, the land stays free */
+@media (max-height: 550px) { #tutor { left: 8px; transform: none; width: 232px; min-width: 0; padding: 10px 12px 7px; } #tutor p b { font-size: 17px; } }

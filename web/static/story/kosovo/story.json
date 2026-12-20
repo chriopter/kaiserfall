@@ -1,0 +1,78 @@
+{
+ "id": "kosovo",
+ "title": "Der Kosovokrieg",
+ "war": "Der Kosovokrieg",
+ "dates": "1998 – 1999",
+ "briefing": {
+  "headline": "Der Kosovokrieg",
+  "date": "1998 bis 1999",
+  "place": "Kosovo, Serbien, Montenegro, Albanien, Mazedonien, Süditalien und Nordgriechenland",
+  "facts": [
+   "Auslöser: Polizeiangriffe auf Likošane und Prekaz im Frühjahr 1998 weiten den Aufstand der UÇK aus.",
+   "Ab März 1999 fliegt die NATO 78 Tage Luftangriffe, während Belgrads Kräfte über 800 000 Albaner vertreiben.",
+   "Juni 1999: Rückzug Belgrads, Einmarsch der KFOR, Rückkehr der Albaner und Flucht vieler Serben und Roma."
+  ],
+  "situation": [
+   "Ende März 1998: Nach Prekaz und dem Gefecht von Glodjane hält die UÇK ländliche Gebiete in der Drenica, um Mališevo und im westlichen Dukagjin. Jugoslawiens Truppen kontrollieren die Städte und Grenzen des Kosovo; die NATO steht in Süditalien und Nordgriechenland, Albanien bildet das Hinterland im Gebirge."
+  ],
+  "sides": [
+   {
+    "id": "nato",
+    "name": "NATO",
+    "leader": "Generalsekretär Javier Solana; Oberbefehlshaber Europa General Wesley Clark",
+    "line": "Luft- und Seemacht jenseits der Adria",
+    "human": true,
+    "minor": false,
+    "color": "#2b5fa6",
+    "short": "NATO"
+   },
+   {
+    "id": "jugoslawien",
+    "name": "Bundesrepublik Jugoslawien",
+    "leader": "Präsident Slobodan Milošević; Generalstabschefs Momčilo Perišić und Dragoljub Ojdanić",
+    "line": "Armee und Sonderpolizei in Serbien und im Kosovo",
+    "human": false,
+    "minor": false,
+    "color": "#8f3d2e",
+    "short": "Jugoslawien"
+   },
+   {
+    "id": "uck",
+    "name": "Befreiungsarmee des Kosovo (UÇK)",
+    "leader": "Generalstab der UÇK; politische Führung ab 1999 Hashim Thaçi, Stabschef Agim Çeku",
+    "line": "Aufständische in den Hügeln des inneren Kosovo",
+    "human": false,
+    "minor": false,
+    "color": "#c98a24",
+    "short": "UÇK"
+   },
+   {
+    "id": "albanien",
+    "name": "Albanien",
+    "leader": "Präsident Rexhep Meidani; Ministerpräsidenten Fatos Nano und Pandeli Majko",
+    "line": "Nachbarstaat und Rückhalt an der Gebirgsgrenze",
+    "human": false,
+    "minor": true,
+    "color": "#3d7a47",
+    "short": "Albanien"
+   }
+  ]
+ },
+ "closing": [
+  "Am 9. Juni 1999 regelte das Abkommen von Kumanovo den vollständigen Abzug der jugoslawischen und serbischen Sicherheitskräfte; am Tag darauf stellte UN-Resolution 1244 das Kosovo unter zivile UN-Übergangsverwaltung und den Schutz der KFOR. Bis zum Spätsommer kehrten rund 800 000 vertriebene Kosovo-Albaner zurück, während bei Vergeltungsgewalt über 164 000 Serben, Roma und Angehörige weiterer Minderheiten flohen. Für 1998 bis 2000 sind namentlich 13 535 Getötete und Verschwundene dokumentiert; über 1 600 Menschen gelten weiter als vermisst. 2008 erklärte das Kosovo seine Unabhängigkeit; die Erklärung verletzte laut IGH kein Völkerrecht. Über hundert Staaten erkannten sie an, Serbien bestreitet dies."
+ ],
+ "facts": [
+  "Über fast ein Jahrzehnt vor Kriegsausbruch unterhielten Kosovo-Albaner unter Ibrahim Rugova ein gewaltfreies Parallelsystem aus Unterricht in Privathäusern und eigenen Ambulanzen.",
+  "Als 1997 in Albanien betrügerische Finanzpyramiden kollabierten, wurden über eine halbe Million Militärwaffen geplündert; Zehntausende gelangten über das Gebirge an die UÇK.",
+  "Montenegro gehörte zur Bundesrepublik Jugoslawien, doch Präsident Milo Đukanović hielt seine Republikpolizei aus dem Krieg heraus und nahm Zehntausende Flüchtlinge aus dem Kosovo auf.",
+  "Das NATO-Mitglied Griechenland beteiligte sich mit Rücksicht auf die eigene Bevölkerung nicht an Luftangriffen, stellte aber den Hafen Thessaloniki für den Aufmarsch der KFOR bereit.",
+  "Die NATO führte die 78-tägige Operation Allied Force 1999 ohne Mandat des UN-Sicherheitsrats. Eine internationale Kommission nannte den Einsatz später völkerrechtlich „illegal, aber legitim“.",
+  "An den Grenzübergängen nahmen Behörden vielen vertriebenen Kosovo-Albanern 1999 Ausweise, Urkunden und Nummernschilder ab, um ihre Rückkehr zu erschweren.",
+  "Auf einem Polizeigelände in Batajnica bei Belgrad wurden ab 2001 über 700 Leichen ermordeter Kosovo-Albaner ausgegraben, die 1999 in Lastwagen aus dem Kosovo gebracht worden waren.",
+  "Human Rights Watch zählte bei 90 Vorfällen der NATO-Luftoffensive 488 bis 528 getötete Zivilisten, mehr als die Hälfte davon im Kosovo selbst.",
+  "In der Nacht zum 12. Juni 1999 besetzten rund 200 russische SFOR-Soldaten aus Bosnien überraschend den Flugplatz Slatina bei Priština, noch bevor die ersten KFOR-Einheiten eintrafen.",
+  "Das namentliche Kosovo Memory Book verzeichnet für 1998 bis 2000 (Stand 2014) 13 535 Getötete und Verschwundene, darunter 10 317 Zivilisten aller Gruppen; über 1 600 Menschen gelten weiter als vermisst.",
+  "Im Berufungsurteil gegen Nikola Šainović und Mitangeklagte (2014) stellte der ICTY auch Verfolgung durch sexuelle Gewalt an Kosovo-Albanerinnen als Kriegsfolge fest.",
+  "Neben zwei Verurteilungen durch den ICTY sprachen die Kosovo-Sonderkammern in Den Haag seit 2022 Kriegsverbrechen-Urteile gegen frühere UÇK-Führer, 2026 in erster Instanz auch gegen Hashim Thaçi."
+ ]
+}

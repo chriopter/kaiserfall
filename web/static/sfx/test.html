@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaiserfall · Klänge</title>
+<style>
+  :root { --gold: #e3c067; --text: #efe4c4; --dim: #b3a685; }
+  body { margin: 0; padding: 16px 18px 40px; background: #1b1915; color: var(--text); font: 13px/1.45 Tahoma, Verdana, "DejaVu Sans", sans-serif; }
+  h1, h2 { font-family: "Palatino Linotype", Palatino, "URW Palladio L", Georgia, serif; font-variant: small-caps; color: var(--gold); margin: 0; }
+  h1 { font-size: 24px; letter-spacing: .12em; } h2 { font-size: 17px; margin: 22px 0 8px; border-bottom: 1px solid rgba(227, 192, 103, .35); padding-bottom: 3px; }
+  p { margin: 4px 0 10px; color: var(--dim); max-width: 900px; }
+  a { color: var(--gold); }
+  button { font: 700 13px/1 Georgia, serif; color: #f6e9c2; cursor: pointer; padding: 7px 12px; border-radius: 2px; background: linear-gradient(#857d70, #554f46 52%, #3d3932);
+    border: 2px solid; border-color: #c3b89f #2c2822 #1e1b16 #a0967f; }
+  button:hover { filter: brightness(1.2); } button:active { background: #3d3932; }
+  button.big { font-size: 16px; padding: 10px 18px; }
+  .cmp { display: grid; grid-template-columns: 1fr auto auto; gap: 6px; align-items: center; background: rgba(9, 11, 13, .55); border: 1px solid #5a4d2e; padding: 5px 8px; }
+  button.primary { background: linear-gradient(#f0d277, #c1932a 52%, #8f6713); color: #2a1a02; border-color: #fdeeb8 #6d4c0c #553a07 #ead285; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 8px; }
+  .snd { display: grid; grid-template-columns: 112px 1fr; gap: 8px; align-items: start; background: rgba(9, 11, 13, .55); border: 1px solid #5a4d2e; padding: 6px; }
+  .snd span { color: var(--dim); font-size: 11.5px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 6px 0; }
+  .row label { display: inline-flex; gap: 6px; align-items: center; }
+  input[type=range] { accent-color: #e3c067; width: 130px; }
+  #top { position: sticky; top: 0; z-index: 2; background: #1b1915; padding: 8px 0 10px; border-bottom: 2px solid #6b4f14; }
+  #meters { display: grid; grid-template-columns: 70px minmax(120px, 420px) 90px; gap: 3px 8px; align-items: center; margin-top: 8px; }
+  #meters .bar { height: 10px; background: #0b0c0d; border: 1px solid #5a4d2e; position: relative; }
+  #meters .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: linear-gradient(90deg, #4f9d5a, #d8c040 80%, #d05030); }
+  #meters .bar b { position: absolute; top: -1px; bottom: -1px; width: 2px; background: #fff; }
+  #meters output { font-variant-numeric: tabular-nums; color: var(--dim); }
+  #state { color: var(--gold); }
+  table { border-collapse: collapse; font-size: 12px; } td, th { border: 1px solid #5a4d2e; padding: 2px 7px; text-align: right; } td:first-child, th:first-child { text-align: left; }
+</style>
+</head>
+<body>
+<div id="top">
+  <h1>Kaiserfall · Klänge</h1>
+  <div class="row">
+    <button id="go" class="primary">Ton starten</button> <span id="state">Der Ton startet mit dem ersten Klick.</span>
+    <a href="../spiel.html">zum Spiel</a>
+  </div>
+  <div class="row" id="demos" title="Ein Klick: so klingt ein Gefecht im Spiel, wenn das Bild es zeigt"></div>
+  <div class="row">
+    <label>Gesamt <input type="range" id="v-master" min="0" max="100" value="70"></label>
+    <label>Effekte <input type="range" id="v-sfx" min="0" max="100" value="80"></label>
+    <label>Oberfläche <input type="range" id="v-ui" min="0" max="100" value="70"></label>
+    <label>Umgebung <input type="range" id="v-amb" min="0" max="100" value="50"></label>
+    <label>Musik <input type="range" id="v-music" min="0" max="100" value="32"></label>
+  </div>
+  <div id="meters">
+    <span>Links</span><div class="bar"><i id="m-l"></i><b id="p-l"></b></div><output id="o-l">–</output>
+    <span>Rechts</span><div class="bar"><i id="m-r"></i><b id="p-r"></b></div><output id="o-r">–</output>
+    <span>Begrenzer</span><div class="bar"><i id="m-c"></i></div><output id="o-c">–</output>
+    <span>Stimmen</span><div class="bar"><i id="m-v"></i></div><output id="o-v">–</output>
+  </div>
+</div>
+
+<p>Alle Klänge entstehen hier im Browser aus Oszillatoren, Rauschen, Filtern und Hüllkurven; es gibt keine Tondateien.
+Jeder Knopf klingt bei jedem Druck etwas anders. Größe, Ort und Entfernung gelten für die Schlachtklänge.</p>
+<div class="row">
+  <label>Größe <input type="range" id="size" min="0" max="100" value="50"></label>
+  <label>Ort links – rechts <input type="range" id="pan" min="0" max="100" value="50"></label>
+  <label>Entfernung (herausgezoomt) <input type="range" id="zoom" min="0" max="100" value="30"></label>
+  <label><input type="checkbox" id="off"> außerhalb des Bildes</label>
+</div>
+
+<h2>Alt gegen neu</h2>
+<p>Der erste Wurf der Klänge (2. Oktober, früh) gegen den zweiten: mehrere Schichten je Klang (Anschlag, Körper, Tiefe, Ausklang, Echo), ein Raum um alles,
+weniger Bass und mehr Mitte, Würfel und Knöpfe als kleine Klopfer statt Töne. Die Musik des ersten Wurfs gibt es nicht mehr; die neue ist sparsamer und ab Werk leise an.</p>
+<div class="grid" id="g-cmp"></div>
+<h2>Schlacht</h2><div class="grid" id="g-sfx"></div>
+<h2>Abläufe</h2>
+<p>Ein Gefecht ist ein Ablauf aus vielen Klängen. Ein Blitz dauert so lange, wie er Runden hat, und wird mit den Verlusten dichter und lauter.</p>
+<div class="grid" id="g-seq"></div>
+<h2>Oberfläche</h2><div class="grid" id="g-ui"></div>
+<h2>Umgebung</h2>
+<div class="row">
+  <button id="amb-on">Umgebung an / aus</button>
+  <label>See <input type="range" id="a-sea" min="0" max="100" value="60"></label>
+  <label>herausgezoomt <input type="range" id="a-zoom" min="0" max="100" value="40"></label>
+  <label>Nacht <input type="range" id="a-night" min="0" max="100" value="0"></label>
+</div>
+<div class="grid" id="g-amb"></div>
+<h2>Musik</h2>
+<p>Eine eigene Partitur in d-Moll, 60 Schläge je Minute, langsam und sparsam: Streicher halten einen Akkord über zwei Takte, eine gezupfte Saite spielt ein Motiv
+von vier, fünf Tönen, dann ist Stille über den Streichern; manchmal antwortet ein Horn. Unter Spannung kommen tiefe gezupfte Viertel, Pauken, eine leise Trommel und
+Hörner dazu. Die Spannung steigt mit Gefechten und klingt in etwa 20 Sekunden ab. Im Spiel ist die Musik ab Werk leise an (Schalter im Ton-Feld).</p>
+<div class="row">
+  <button id="mus-on">Musik an / aus</button>
+  <button id="mus-bump">Gefecht (Spannung +)</button>
+  <label>Spannung halten <input type="range" id="m-hold" min="0" max="100" value="0"></label>
+  <span id="mus-now"></span>
+  <button id="narr">Erzähler spricht (leiser) an / aus</button>
+</div>
+<h2>Messung</h2>
+<p>Jeder Klang lässt sich ohne Lautsprecher rechnen (OfflineAudioContext): Spitze, Mittel (RMS), Länge.</p>
+<div class="row"><button id="measure">Alle messen</button> <span id="mnote"></span></div>
+<table id="mtable"></table>
+<script type="module" src="./test.js?v=28"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+/* The closing text in the end panel (#story-closing); on a page without one a card in the corner, on a dark ground of its own:
+   body text #efe4c4 on #17140f is 14:1. The film has its own styles (film.css). */
+#story-closing.card { --story-ground: #17140f; --story-text: #efe4c4; --story-gold: #e3c067; }
+
+/* === closing (inside the game's end panel: its colours; as a card of its own: the story's ground) === */
+#story-closing { max-height: 34vh; overflow: auto; margin: 10px 0; padding: 0 4px; text-align: left; max-width: 560px;
+                 font: 14px/1.5 var(--serif, Georgia, serif); -webkit-user-select: text; user-select: text; }
+#story-closing h3 { font: 700 14px/1.2 var(--serif, Georgia, serif); font-variant: small-caps; letter-spacing: .08em; color: inherit; margin: 0 0 6px; }
+#story-closing p { margin: 0 0 8px; }
+#story-closing button { font-size: 12px; padding: 5px 10px; }
+#story-closing.card { position: fixed; right: 8px; bottom: 8px; z-index: 5; box-sizing: border-box; width: min(420px, calc(100vw - 16px));
+                      max-height: 46vh; margin: 0; padding: 10px 34px 10px 12px; color: var(--story-text); background: var(--story-ground);
+                      border: 1px solid var(--story-gold); text-shadow: none; }
+#story-closing.card .x { position: absolute; top: 6px; right: 6px; padding: 2px 7px 4px; font-size: 14px; }
+/* a map without a film (the fictional battle for the continents) */
+.no-film #mini-tabs, .no-film #open-film { display: none !important; }

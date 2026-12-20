@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<script src="/lang.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-t>Kaiserfall · Spielregeln</title>
+<!--
+  How to play, derived from core/src/lib.rs and core/src/play.rs (the rules) and web/static/view.js, gfx/ui.js, cards.js
+  (the controls). No script. One page for both places: the main menu ("Regeln", lobby.js) and the game's rules
+  sheet (view.js, openRules) show it in a frame of their own.
+
+    one sheet, dense as the booklet in a game's box: goal and map ─ the turn in three steps ─ controls ─ battle │ cards ─ live │ field post; each part on a card of its own
+
+  The pictures (assets/regeln/) are cut from the running game, seed 519. Corner cases (the late seats' extra armies,
+  the turn limit, the neutral garrisons) are left out on purpose: nothing here may be wrong, not everything is said.
+-->
+<style>
+@font-face { font-family: "Marcellus"; font-display: swap; src: url(./assets/fonts/Marcellus-400.woff2) format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 400; font-display: swap; src: url(./assets/fonts/Barlow-400.woff2) format("woff2"); }
+@font-face { font-family: "Barlow"; font-weight: 600 700; font-display: swap; src: url(./assets/fonts/Barlow-600.woff2) format("woff2"); }
+:root { --display: "Marcellus", Georgia, serif; --sans: "Barlow", Arial, sans-serif;
+  --ink: #2b2015; --wine: #7a2a1a; --rule: #8f744566; }
+:root:lang(ja) { --display: "Marcellus", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Noto Serif CJK JP", serif; --sans: "Barlow", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Noto Sans CJK JP", sans-serif; }
+* { box-sizing: border-box; }
+html { background: #e9dab6; scrollbar-color: #a58a5c #e2d1a8; scrollbar-width: thin; }
+body { margin: 0; color: var(--ink); background: linear-gradient(90deg,#b58d5233,#b58d5200 60px calc(100% - 60px),#b58d5233),url(./assets/parchment.png) center/512px,#ecdfc0; background-blend-mode: multiply; font: 18px/1.5 var(--sans); }
+h2, h3, p, ul, ol, figure { margin: 0; padding: 0; } ul, ol { list-style: none; }
+b { font-weight: 600; }
+img { display: block; width: 100%; height: auto; }
+
+.sheet { max-width: 1180px; margin: 0 auto; padding: 26px clamp(16px,3vw,40px) 34px; }
+h2 { margin: 0 0 14px; font: 400 31px/1.15 var(--display); color: var(--wine); }
+h3 { font: 400 23px/1.2 var(--display); color: var(--ink); } b { color: var(--wine); }
+p, li { font-size: 18px; line-height: 1.5; text-wrap: pretty; } h2, h3, figcaption, .duel span { text-wrap: balance; }
+/* the goal: what it is about, beside the map that shows it */
+#ziel { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.75fr); gap: 30px; align-items: center; } #ziel p::first-letter { float: left; margin: 4px 7px 0 0; font: 400 49px/38px var(--display); color: var(--wine); } #ziel p { font-size: 19px; line-height: 1.5; }
+.world { position: relative; overflow: hidden; border: 1px solid #5b3a1c; box-shadow: 0 0 0 3px #efe3c4,0 0 0 4px #a5804d; } .world ul { position: absolute; inset: 0; } .world li { position: absolute; left: var(--x); top: var(--y); display: flex; align-items: center; gap: 6px; padding-left: 7px; white-space: nowrap; font: 600 12.5px/20px var(--sans); color: #f4ead2; background: #17110bd9; border: 1px solid #b3935a; border-radius: 3px; } .world b { padding: 0 6px; color: #2a2113; background: #eed9a6; }
+/* the turn: three steps that follow each other */
+/* the cards: one thin frame each, lighter than the sheet they lie on */
+#ziel, .steps > li, #zug > .facts, #kampf, #karten, #zusammen .spread > section, .hands > div { padding: 22px 24px 24px; background: linear-gradient(160deg,#fff9e8d9,#f7ebcbb8); border: 1px solid #a5804d73; border-radius: 8px; box-shadow: 0 1px 0 #fff8 inset,0 6px 18px #5b3a1c1f; }
+.steps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
+.steps h3 { display: flex; align-items: center; gap: 9px; margin-bottom: 4px; } .steps i { display: grid; place-items: center; flex: none; width: 25px; height: 25px; border-radius: 50%; font: 400 15px/1 var(--display); color: #f7ecd0; background: var(--wine); }
+.steps img { height: 104px; margin-top: 8px; object-fit: cover; border: 1px solid #5b3a1c; } .sum { display: grid; gap: 4px; margin-top: 12px; } .sum span { display: flex; align-items: center; gap: 11px; padding: 3px 0; font-size: 18px; } .sum svg { flex: none; width: 19px; height: 19px; fill: var(--wine); } .sum b { margin-left: 6px; }
+/* battle and cards: the two facing pages */
+.spread { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.duels { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; } .duel { display: flex; align-items: center; gap: 6px; } .duel span { margin-left: 5px; font: 400 19px/1.2 var(--display); } .duel small { display: block; margin-top: 3px; font: 16px/1.3 var(--sans); color: #5d4a35; } .duel em { width: 10px; text-align: center; font: 400 18px var(--display); }
+.die { flex: none; width: 35px; height: 35px; border-radius: 6px; background: linear-gradient(140deg,#c5352b,#8c180f); box-shadow: 0 1px 3px #0007; } .die circle { fill: #fff; } .die.def { background: linear-gradient(140deg,#fffdf4,#e4d8b8); box-shadow: 0 0 0 1px #8b7650,0 1px 3px #0006; } .die.def circle { fill: #1a1510; }
+#kampf > img { width: 100%; height: 190px; object-fit: cover; object-position: 50% 55%; margin: 16px 0 0; border: 1px solid #5b3a1c; } .facts { margin-top: 14px; } .facts li { position: relative; padding: 4px 0 4px 18px; } .facts li::before { content: ''; position: absolute; left: 1px; top: 15px; width: 6px; height: 6px; background: var(--wine); transform: rotate(45deg); }
+.sets { display: flex; justify-content: space-between; gap: 12px; } .sets figure { display: flex; align-items: center; gap: 12px; } .sets figure > div { display: flex; } .sets figcaption { font: 400 18px/1.2 var(--display); } .sign { width: 29px; height: 41px; margin: 0 -3px; border-radius: 3px; fill: #2b3034; background: linear-gradient(#fffaea,#e6cf9b); border: 1px solid #8f7445; box-shadow: 0 1px 3px #0005; } .sign:first-child:not(:only-child) { transform: rotate(-6deg); } .sign:last-child:not(:only-child) { transform: rotate(6deg); }
+.worth { display: flex; margin: 12px 0 5px; border-radius: 4px; overflow: hidden; } .worth li { flex: 1; padding: 2px 0; text-align: center; font: 400 18px/1.35 var(--display); color: #2a1a08; background: color-mix(in srgb,#d9a75c var(--h),#f5e8c6); } 
+/* two ways to play together */
+#zusammen h3 { display: flex; align-items: center; gap: 9px; margin-bottom: 4px; } .pace { width: 26px; height: 26px; fill: none; stroke: var(--wine); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+/* the controls: what is held, the keys, the clicks */
+.hands { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 18px; } .hands > div { grid-column: span 2; } .hands > div:nth-child(n+4) { grid-column: span 3; } .hands h3 { margin-bottom: 6px; font-size: 21px; } .hands li span:first-child:has(kbd) { white-space: nowrap; } .hands li { display: grid; align-items: center; gap: 14px; min-height: 36px; font-size: 18px; line-height: 1.3; } .hands li span:last-child { color: #5d4a35; } .hands ul { display: grid; grid-template-columns: max-content minmax(0,1fr); } .hands li { grid-column: 1/-1; grid-template-columns: subgrid !important; }
+kbd { display: inline-grid; place-items: center; min-width: 28px; height: 27px; padding: 0 8px; font: 600 15px/1 var(--sans); color: #2a2113; white-space: nowrap; background: #fffaf0; border: 1px solid #8f7445; border-bottom-width: 2px; border-radius: 4px; }
+.sheet > * + * { margin-top: 34px; } #play-it + #ziel { margin-top: 20px; } #zug > .facts { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4px 34px; margin-top: 18px; padding-block: 14px; }
+.framed .sheet { max-width: none; }
+@media (max-width: 1000px) { .steps { grid-template-columns: minmax(0,1fr); } .steps img { height: 150px; } .hands { grid-template-columns: repeat(2,minmax(0,1fr)); } .hands > div, .hands > div:nth-child(n+4) { grid-column: auto; } .sets { flex-wrap: wrap; justify-content: flex-start; gap: 14px 26px; } .duels { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { #ziel, .steps, .spread, .hands, #zug > .facts { grid-template-columns: minmax(0,1fr); gap: 14px; } #ziel, .steps > li, #zug > .facts, #kampf, #karten, #zusammen .spread > section, .hands > div { padding: 18px 16px 20px; } .sheet { padding: 16px 16px 30px; } .steps img { height: 130px; } }
+@media (max-width: 480px) { .duels { grid-template-columns: 1fr; } .world li { gap: 3px; padding-left: 3px; font-size: 9px; line-height: 14px; } .world b { padding: 0 3px; } }
+/* a phone has no keys (the settings leave them out too) */
+@media (hover: none) and (pointer: coarse) { .keyboard { display: none; } }
+#play-it { display: flex; align-items: center; gap: 16px; padding: 13px 18px; color: #f7ecd0; text-decoration: none; background: linear-gradient(100deg,#7a2a1a,#54190f); border: 1px solid #3d130b; border-radius: 4px; box-shadow: 0 0 0 3px #efe3c4,0 0 0 4px #a5804d; } #play-it svg { width: 30px; height: 30px; fill: #f3d08a; } #play-it span { display: grid; gap: 3px; } #play-it b { font: 400 21px/1.1 var(--display); color: #ffe9bd; } #play-it small { font-size: 17px; color: #e6cfa8; } #play-it:hover { filter: brightness(1.14); } #play-it + * { border-top: 0 !important; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sword" viewBox="0 0 24 24"><path d="M12 1l3 5-1 10h4v2h-5v3h1v2h-4v-2h1v-3H6v-2h4L9 6z"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2l9 3v6q0 7-9 12Q3 18 3 11V5zM11 5L6 7v4q0 5 5 8z"/></symbol>
+  <symbol id="tower" viewBox="0 0 24 24"><path d="M4 3h4v4h2V3h4v4h2V3h4v7l-2 2 1 7h2v3h-8v-5h-2v5H3v-3h2V10H4z"/></symbol>
+  <symbol id="joker" viewBox="0 0 24 24"><path d="M12 1l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z"/></symbol>
+</svg>
+<main class="sheet">
+<a id="play-it" href="/play?map=tutorial" target="_top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span><b data-t>Tutorial spielen</b><small data-t>In drei Minuten alles einmal selbst gemacht</small></span></a>
+
+<section id="ziel">
+  <div><h2 data-t>Erobere die Welt</h2>
+  <p data-t>Besiege alle Gegner. Wer kein Gebiet mehr hat, scheidet aus. Wer einen ganzen Kontinent besitzt, bekommt jeden Zug den Bonus. Wie er wächst, wählt ihr im Raum.</p></div>
+  <div class="world">
+    <img data-t-attr="alt" src="./assets/regeln/welt.webp?v=1" width="1240" height="464" alt="Die Weltkarte zu Spielbeginn: 42 Gebiete in vier Spielerfarben, auf jedem eine Burg und die Zahl der Truppen">
+    <ul data-t-attr="aria-label" aria-label="Kontinentboni zu Spielbeginn">
+      <li style="--x:1%;--y:47%"><bdi data-t>Nordamerika</bdi> <b>+5</b></li>
+      <li style="--x:4%;--y:80%"><bdi data-t>Südamerika</bdi> <b>+2</b></li>
+      <li style="--x:30%;--y:39%"><bdi data-t>Europa</bdi> <b>+5</b></li>
+      <li style="--x:34%;--y:80%"><bdi data-t>Afrika</bdi> <b>+3</b></li>
+      <li style="left:auto;right:2%;--y:40%"><bdi data-t>Asien</bdi> <b>+7</b></li>
+      <li style="--x:61%;--y:84%"><bdi data-t>Australien</bdi> <b>+2</b></li>
+    </ul>
+  </div>
+</section>
+
+<section id="zug">
+  <h2 data-t>Dein Zug</h2>
+  <ol class="steps">
+    <li><h3><i>1</i><bdi data-t>Verstärken</bdi></h3><p data-t>So viele neue Truppen setzt du auf deine Gebiete.</p>
+      <div class="sum">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tower"/></svg><bdi data-t>Gebiete ÷ 3</bdi> <b data-t>min. 3</b></span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#shield"/></svg><bdi data-t>Kontinente</bdi> <b data-t>+ Bonus</b></span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#joker"/></svg><bdi data-t>Kartensatz</bdi> <b data-t>+ Wert</b></span>
+      </div></li>
+    <li><h3><i>2</i><bdi data-t>Angreifen</bdi></h3><p data-t>Nachbarn mit rotem Ring, so oft du willst. Eine Truppe bleibt zurück.</p>
+      <img data-t-attr="alt" src="./assets/regeln/angriff.webp?v=1" width="800" height="400" alt="Sibirien ist mit einem gelben Ring gewählt, die angreifbaren Nachbarn tragen rote Ringe"></li>
+    <li><h3><i>3</i><bdi data-t>Verlegen</bdi></h3><p data-t>In eigene Nachbargebiete. Wer ankommt, zieht erst im nächsten Zug weiter.</p>
+      <img data-t-attr="alt" src="./assets/regeln/verlegen.webp?v=1" width="740" height="480" alt="Kamtschatka ist gelb gewählt, das eigene Nachbargebiet trägt einen grünen Ring"></li>
+  </ol>
+  <ul class="facts">
+    <li data-t><b>Teams:</b> Verbündete greifen einander nicht an. Lebt nur noch ein Team, gewinnen alle darin, auch Ausgeschiedene. Land, Karten und Boni gehören jedem selbst.</li>
+    <li data-t><b>Zugzeit:</b> Ist sie um, werden übrige Truppen gesetzt, und der Nächste ist dran.</li>
+  </ul>
+</section>
+
+<section id="steuerung">
+  <h2 data-t>Steuerung</h2>
+  <div class="hands">
+    <div class="keyboard"><h3 data-t>Angreifen: halten</h3><ul>
+      <li><span><kbd>⇧</kbd></span><span data-t>bis zum Sieg</span></li>
+      <li><span><kbd data-t>Strg</kbd></span><span data-t>niederringen</span></li>
+      <li><span><kbd data-t>Strg</kbd> <kbd>⇧</kbd></span><span data-t>Sieg, alle ziehen weiter</span></li>
+    </ul></div>
+    <div class="keyboard"><h3 data-t>Setzen, verlegen: halten</h3><ul>
+      <li><span><kbd>⇧</kbd></span><span data-t>alle</span></li>
+      <li><span><kbd data-t>Strg</kbd></span><span data-t>5 Truppen</span></li>
+      <li><span><kbd>2</kbd> <kbd>3</kbd> … <kbd>9</kbd></span><span data-t>½, ⅓ … ⅑ vom Anfang: 99 Truppen, 3 halten, dreimal klicken: 33, 33, 33. Nur angetippt bleibt die Zahl an, bis zum nächsten Antippen</span></li>
+    </ul></div>
+    <div class="keyboard"><h3 data-t>Tasten</h3><ul>
+      <li><span><kbd data-t>Leertaste</kbd></span><span data-t>weiter, gehalten: immer weiter</span></li>
+      <li><span><kbd data-t>Esc</kbd></span><span data-t>abwählen</span></li>
+      <li><span><kbd>B</kbd></span><span data-t>Boni: wo jeder Kontinent endet und was er bringt</span></li>
+      <li><span><kbd>H</kbd></span><span data-t>Tipp</span></li>
+      <li><span><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></span><span data-t>Karte bewegen</span></li>
+    </ul></div>
+    <div><h3 data-t>Klicken</h3><ul>
+      <li><span data-t>Gebiet</span><span data-t>1 Truppe oder 1 Wurf</span></li>
+      <li><span data-t>Unten rechts</span><span data-t>wählen, wie viele</span></li>
+      <li><span data-t>Erobertes Gebiet</span><span data-t>mehr rücken nach</span></li>
+      <li><span data-t>Im Kampf</span><span data-t>beschleunigen</span></li>
+    </ul></div>
+    <div><h3 data-t>Karte</h3><ul>
+      <li><span data-t>Ziehen, ein Finger</span><span data-t>bewegen</span></li>
+      <li><span data-t>Rechts ziehen, zwei Finger</span><span data-t>drehen</span></li>
+      <li><span data-t>Mausrad, zwei Finger</span><span data-t>zoomen</span></li>
+    </ul></div>
+  </div>
+</section>
+
+<div class="spread">
+<section id="kampf">
+  <h2 data-t>Kampf</h2>
+  <div class="duels"><p class="duel"><svg data-t-attr="aria-label" class="die" viewBox="0 0 32 32" role="img" aria-label="Angreifer 6"><circle cx="8" cy="8" r="2.8"/><circle cx="8" cy="16" r="2.8"/><circle cx="8" cy="24" r="2.8"/><circle cx="24" cy="8" r="2.8"/><circle cx="24" cy="16" r="2.8"/><circle cx="24" cy="24" r="2.8"/></svg><em>&gt;</em><svg data-t-attr="aria-label" class="die def" viewBox="0 0 32 32" role="img" aria-label="Verteidiger 5"><circle cx="8" cy="8" r="2.8"/><circle cx="24" cy="8" r="2.8"/><circle cx="16" cy="16" r="2.8"/><circle cx="8" cy="24" r="2.8"/><circle cx="24" cy="24" r="2.8"/></svg><span data-t>Verteidiger <b>−1</b><small>Der höhere Würfel gewinnt</small></span></p><p class="duel"><svg data-t-attr="aria-label" class="die" viewBox="0 0 32 32" role="img" aria-label="Angreifer 4"><circle cx="8" cy="8" r="2.8"/><circle cx="24" cy="8" r="2.8"/><circle cx="8" cy="24" r="2.8"/><circle cx="24" cy="24" r="2.8"/></svg><em>=</em><svg data-t-attr="aria-label" class="die def" viewBox="0 0 32 32" role="img" aria-label="Verteidiger 4"><circle cx="8" cy="8" r="2.8"/><circle cx="24" cy="8" r="2.8"/><circle cx="8" cy="24" r="2.8"/><circle cx="24" cy="24" r="2.8"/></svg><span data-t>Angreifer <b>−1</b><small>Gleichstand hält die Stellung</small></span></p></div>
+  <img data-t-attr="alt" src="./assets/regeln/kampf.webp?v=1" width="800" height="400" alt="Rote Soldaten greifen blaue an, zwischen ihnen Explosionen und Rauch">
+  <ul class="facts">
+    <li data-t>Angreifer bis <b>3</b> Würfel, Verteidiger bis <b>2</b>. Höchster gegen höchsten.</li>
+    <li data-t><b>Erobert?</b> Eine Truppe rückt nach. Jeder Klick schickt eine weitere, Umschalt alle.</li>
+    <li data-t><b>Niederringen:</b> kämpfen, bis dort höchstens zwei stehen, und das Land nicht nehmen.</li>
+    <li data-t><b>Klicken beschleunigt:</b> Jeder Klick überspringt die laufende Animation.</li>
+  </ul>
+</section>
+
+<section id="karten">
+  <h2 data-t>Handkarten</h2>
+  <div class="sets">
+    <figure><div><svg class="sign" viewBox="-6 -10 36 44" aria-hidden="true"><use href="#tower" width="24" height="24"/></svg><svg class="sign" viewBox="-6 -10 36 44" aria-hidden="true"><use href="#tower" width="24" height="24"/></svg><svg class="sign" viewBox="-6 -10 36 44" aria-hidden="true"><use href="#tower" width="24" height="24"/></svg></div><figcaption data-t>Drei gleiche</figcaption></figure>
+    <figure><div><svg class="sign" viewBox="-6 -10 36 44" aria-hidden="true"><use href="#sword" width="24" height="24"/></svg><svg class="sign" viewBox="-6 -10 36 44" aria-hidden="true"><use href="#shield" width="24" height="24"/></svg><svg class="sign" viewBox="-6 -10 36 44" aria-hidden="true"><use href="#tower" width="24" height="24"/></svg></div><figcaption data-t>Drei verschiedene</figcaption></figure>
+    <figure><div><svg class="sign" viewBox="-6 -10 36 44" aria-hidden="true"><use href="#joker" width="24" height="24"/></svg></div><figcaption data-t>Joker passt immer</figcaption></figure>
+  </div>
+  <ol data-t-attr="aria-label" class="worth" aria-label="Truppen je Kartensatz"><li style="--h:40%">2</li><li style="--h:40%">2</li><li style="--h:60%">3</li><li style="--h:60%">3</li><li style="--h:80%">4</li><li style="--h:80%">4</li><li style="--h:100%">5</li></ol>
+  <p data-t>Truppen für den ersten, zweiten, dritten Satz im Spiel. Die Reihe wählt ihr im Raum.</p>
+  <ul class="facts">
+    <li data-t>Im Zug erobert: am Ende <b>1 Karte</b>.</li>
+    <li data-t>Ab <b>5 Karten</b> musst du tauschen.</li>
+    <li data-t>Dein Gebiet auf der Karte: dort <b>+2</b>.</li>
+    <li data-t>Gegner besiegt: Seine Karten gehören dir. Ergeben sie einen Satz, darfst du ihn sofort tauschen.</li>
+  </ul>
+</section>
+</div>
+
+<section id="zusammen">
+  <h2 data-t>Live oder Feldpost</h2>
+  <div class="spread">
+    <section><h3><svg class="pace" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg><bdi data-t>Live</bdi></h3><p data-t>Alle sitzen gleichzeitig am Tisch, eine Partie dauert einen Abend.</p><ul class="facts">
+      <li data-t>Wer länger als <b>eine Minute</b> weg ist, wird vom Computer vertreten.</li>
+      <li data-t>Auf Wunsch mit Zeitlimit für jeden Zug. <b>Pause</b> geht, wenn alle zustimmen.</li>
+    </ul></section>
+    <section><h3><svg class="pace" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="6" width="17" height="12.500" rx="1.500"/><path d="M4 7l8 6.500L20 7"/></svg><bdi data-t>Feldpost</bdi></h3><p data-t>Jeder zieht, wann er Zeit hat. Eine Partie dauert Tage oder Wochen.</p><ul class="facts">
+      <li data-t><b>Auf Spieler warten:</b> Die Partie beginnt von selbst, sobald alle Plätze besetzt sind.</li>
+      <li data-t>Bist du dran, liegt ein <b>roter Brief</b> bei „Fortsetzen“.</li>
+    </ul></section>
+  </div>
+</section>
+
+
+</main>
+<script>
+// on the title page the tutorial opens there in a window; in a running game there is no way into it
+(function () { var link = document.getElementById('play-it'), over = null; try { over = parent !== window ? parent : null; } catch (e) { /* not ours */ } if (!over) return; if (!over.bollwerkLesson) { link.remove(); return; } link.onclick = function (e) { e.preventDefault(); over.bollwerkLesson(); }; })();
+</script>
+</body>
+</html>

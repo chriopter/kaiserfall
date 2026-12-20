@@ -1,0 +1,10 @@
+.secrets/
+.env
+__pycache__/
+core/target/
+core/out/
+# the site's database and exports (server/server.py): local only
+data/
+# the rendered music (tools/music.sh makes it and puts it here); the ambience's beds are small and stay
+web/static/sfx/music/*/*.webm
+!web/static/sfx/music/beds/*.webm

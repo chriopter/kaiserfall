@@ -1,0 +1,197 @@
+/* profil.css -- a player on the campaign table. The look (fonts, tokens) is /theme.css; the table is the title page's.
+   Sections: ground, head, score, games, own account, nobody, System › Konten */
+/* === ground === */
+body.bw-page {
+  background: linear-gradient(90deg, #090e14e8, #090e1430 78%),
+    linear-gradient(#090e1440, #090e1426 170px, #090e14 calc(max(100vw, 1100px) * .44)),
+    #090e14 url(/lobby/table.webp?v=1) center top / max(100%, 1100px) auto no-repeat;
+}
+#page {
+  --ivory: #f7e9ca; --brass: #ebc382; --ash: #bab7af; --rule: #caa76d50;
+  max-width: 1080px; padding: clamp(20px, 4vw, 56px) clamp(18px, 5vw, 48px) 72px;
+  color: #e6dece; overflow-wrap: anywhere;
+}
+#page :is(h1,h2,h3) { color: var(--ivory); text-transform: none; font-weight: 400; letter-spacing: .02em; line-height: 1.15; }
+#page a:not(.bw-btn,.pf-go) { color: inherit; text-decoration: none; }
+#page :is(a,button):focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+#page .msg { flex-basis: 100%; grid-column: 1 / -1; margin: 0; }
+.msg:empty { display: none; }
+.msg.bad { color: #f1a398; }
+.pf-mine #site-account { display: none; }
+#site-menu .acct-exit { font: 600 15px/1 var(--sans); color: #ebd5af; padding: 0; }
+
+/* === head === */
+.pf-head { display: flex; align-items: center; gap: clamp(18px, 3.4vw, 40px); }
+.pf-head > div { min-width: 0; }
+.pf-crest { flex: none; width: clamp(88px, 12vw, 148px); overflow: visible; filter: drop-shadow(0 10px 14px #000b); }
+.pf-crest .letter { font: 400 66px var(--display); fill: #fbeecf; stroke: #160c06; stroke-width: 5px; paint-order: stroke; }
+#page h1 { font-size: clamp(34px, 6.4vw, 82px); margin: 0; text-shadow: 0 3px 14px #000a; text-wrap: balance; }
+.pf-since { margin: 10px 0 0; color: #cfc8b8; font-size: 16px; }
+.pf-since b { color: var(--brass); font-weight: 600; }
+.pf-since b::after { content: '·'; margin: 0 8px; color: var(--ash); }
+
+/* === score === */
+.pf-score {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin: clamp(28px, 4.4vw, 54px) 0 0; padding: 22px 0 20px;
+  border-block: 1px solid; border-image: linear-gradient(90deg, #dbb77b, #b8976140 70%, transparent) 1;
+  background: linear-gradient(90deg, transparent, #090e14b8 30% 88%, transparent);
+}
+.pf-score > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 6px; }
+.pf-score > div + div { padding-left: clamp(14px, 3vw, 36px); border-left: 1px solid #caa76d30; }
+.pf-score dd { margin: 0; font: 400 clamp(38px, 6vw, 74px)/1 var(--display); color: var(--ivory); text-shadow: 0 3px 12px #000a; white-space: nowrap; }
+.pf-score > div:first-child dd { color: #ffd28b; }
+.pf-score dt { display: flex; align-items: center; gap: 8px; color: #cfc8b8; font-size: 16px; }
+.pf-score small { margin-left: 12px; font: 400 14px var(--sans); color: var(--ash); text-shadow: none; }
+
+/* === games === */
+#page h2 { font-size: clamp(22px, 2.2vw, 28px); margin: 0 0 8px; }
+.pf-last { margin-top: clamp(34px, 4.6vw, 56px); }
+.pf-games, .pf-own ul { list-style: none; margin: 0; padding: 0; }
+.pf-games li {
+  position: relative; display: grid; grid-template-columns: 148px minmax(0, 1fr) auto 92px; align-items: center; gap: 4px 22px;
+  padding: 9px 12px 9px 0; border-bottom: 1px solid #caa76d2b;
+}
+.pf-games canvas { width: 148px; height: 66px; opacity: 0; transition: opacity .3s; box-shadow: 0 0 0 1px #caa76d55, 0 4px 10px #0007; }
+.pf-games canvas.in { opacity: 1; }
+.pf-games .lost canvas.in { opacity: .62; }
+.pf-games li > div { display: grid; gap: 3px; grid-column: 2; }
+.pf-games li > div > a { font: 400 20px/1.25 var(--display); color: var(--ivory); }
+.pf-games li > div > a::after { content: ''; position: absolute; inset: 0; }
+.pf-games li:hover { background: linear-gradient(90deg, #ebc38217, transparent); }
+.pf-games li:hover > div > a { color: #ffd28b; }
+#page .pf-games a:focus-visible { outline: none; }
+.pf-games li > div > a:focus-visible::after { outline: 2px solid var(--brass); }
+#page .pf-rivals .profile { position: relative; z-index: 1; }
+#page .pf-rivals .profile:is(:hover,:focus-visible) { color: var(--brass); text-decoration: underline; text-underline-offset: 3px; }
+.pf-rivals { display: flex; flex-wrap: wrap; gap: 2px 16px; color: var(--ash); font-size: 15px; }
+.pf-rivals .bw-swatch { width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; vertical-align: 0; }
+.pf-rivals .bw-swatch + .bw-swatch { margin-left: -2px; }
+.pf-how { display: flex; align-items: center; gap: 8px; font: 400 18px var(--display); color: var(--ash); }
+.won .pf-how { color: #ffd28b; }
+.open .pf-how { color: #a7d6b3; }
+.pf-games time { text-align: right; color: var(--ash); font-size: 15px; white-space: nowrap; }
+
+/* === own account === */
+.pf-own { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px clamp(28px, 6vw, 72px); margin-top: clamp(40px, 5.4vw, 64px) !important; scroll-margin-top: 20px; }
+.pf-own li { display: grid; grid-template-columns: 24px minmax(0, 1fr) 40px; align-items: center; gap: 14px; min-height: 60px; padding: 7px 0; border-bottom: 1px solid #caa76d2b; }
+.pf-line { width: 22px; height: 22px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.pf-own li > .pf-line { color: var(--brass); }
+.pf-own li > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; font-size: 16px; }
+.pf-own li b { font-weight: 600; font-size: 14px; color: #f1a398; }
+.pf-own li small { flex-basis: 100%; color: var(--ash); font-size: 14px; }
+.pf-own li.here small { color: #a7d6b3; }
+#page :is(.pf-sign,.pf-do) { border: 0; background: none; box-shadow: none; color: var(--brass); cursor: pointer; }
+#page .pf-sign { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; color: var(--ash); }
+#page .pf-sign .pf-line { width: 18px; height: 18px; }
+#page .pf-sign:hover { color: #f1a398; }
+#page .pf-do { display: flex; align-items: center; gap: 14px; min-height: 48px; padding: 0; margin-top: 6px; font: 400 17px var(--display); }
+#page .pf-do:hover { color: #fff0cb; }
+.pf-hint { margin: 12px 0 0; color: #e3cda6; font-size: 15px; }
+#page .pf-bye { justify-self: start; grid-column: 1 / -1; margin: 0; color: #d58f84; }
+#page .pf-bye:hover { color: #ffb5a9; }
+.pf-ask h2 { font: 400 23px/1.25 var(--display) !important; letter-spacing: .01em !important; text-transform: none !important; margin-bottom: 12px !important; }
+.pf-ask input { width: 100%; padding: 12px !important; font-size: 16px !important; }
+.pf-ask .msg { margin: 10px 0 0 !important; }
+.pf-ask .acct-row { margin-bottom: 0; }
+.pf-ask .danger { background: #7d2a24; border-color: #b9574c; color: #fff1ea; }
+
+/* === nobody === */
+.pf-lost { display: grid; justify-items: start; gap: 26px; padding-top: clamp(16px, 7vh, 80px); }
+#page .pf-lost h1 { max-width: 12ch; }
+#page .pf-lost h1 { font-size: clamp(28px, 4.4vw, 52px); }
+#page .pf-go {
+  display: inline-grid; place-items: center; min-height: 52px; padding: 0 30px; border: 1px solid #ffe2a6; border-radius: 2px; cursor: pointer;
+  background: linear-gradient(175deg, #ffdb9a, #e0aa61); box-shadow: inset 0 1px #fff3cc99, 0 6px 18px #0009; color: #231b10; font: 400 20px var(--display); text-decoration: none;
+}
+#page .pf-go:hover { filter: brightness(1.08); }
+.pf-first { margin: clamp(28px, 4.4vw, 54px) 0 0; }
+
+/* === System › Konten === (the operator's page: figures to read, so no table behind them) */
+body.pf-konten { background: #090e14; }
+#page .muted, .pf-stat small { color: var(--ash); font: 14px/1.5 var(--sans); }
+.pf-stat { min-width: 0; display: grid; gap: 5px; align-content: start; border-top: 1px solid var(--rule); padding-top: 12px; }
+.pf-stat > span { color: var(--brass); font: 600 13px/1.4 var(--sans); }
+.pf-stat strong { color: var(--ivory); font: 400 clamp(27px,3vw,40px)/1.2 var(--display); }
+.pf-tiles { grid-template-columns: repeat(auto-fit,minmax(min(100%,210px),1fr)); gap: 24px; }
+.pf-two { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 32px clamp(24px,5vw,64px); align-items: start; margin-top: 38px; }
+.pf-two section { min-width: 0; margin: 0; }
+.pf-scroll { overflow-x: auto; }
+#page table { font-size: 15px; }
+#page :is(td,th) { padding: 10px 6px; border-bottom: 1px solid #d6bd8b23; }
+#page th { font: 600 13px var(--sans); letter-spacing: .03em; color: var(--ash); border-color: var(--rule); }
+#page :is(td,th):first-child { padding-left: 0; }
+#page .r { text-align: right; }
+.pf-directory + section { margin-top: 38px; }
+.pf-directory .row { margin-bottom: 12px; gap: 12px; }
+.pf-directory input { margin-left: auto; }
+.pf-directory .profile { margin-right: 8px; font: 17px var(--display); }
+#page .head h1 { font-size: clamp(34px, 5vw, 60px); }
+@media (max-width: 940px) {
+  .pf-two { grid-template-columns: minmax(0,1fr); }
+  .pf-directory :is(table,tbody) { display: block; }
+  .pf-directory thead { position: absolute; clip-path: inset(50%); width: 1px; overflow: hidden; }
+  .pf-directory tr { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; padding: 14px 0; border-top: 1px solid var(--rule); }
+  #page .pf-directory td { padding: 0; border: 0; text-align: left; }
+  .pf-directory td:not(:first-child)::before { content: attr(data-label) ' '; color: var(--ash); font: 13px var(--sans); }
+  .pf-directory td:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 570px) { .pf-directory input { width: 100%; } }
+
+/* === small screens === */
+@media (max-width: 720px) {
+  .pf-score { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 0; }
+  .pf-score > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .pf-games li { grid-template-columns: 96px minmax(0, 1fr) auto; gap: 0 14px; padding-right: 0; }
+  .pf-games canvas { width: 96px; height: 60px; object-fit: cover; grid-row: 1 / 3; }
+  .pf-games li > div { grid-row: 1 / 3; }
+  .pf-how { grid-column: 3; justify-self: end; align-self: end; font-size: 16px; gap: 6px; }
+  .pf-games time { grid-column: 3; align-self: start; font-size: 14px; }
+  .pf-own { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 400px) {
+  .pf-head { gap: 14px; } .pf-crest { width: 72px; }
+  .pf-games li { grid-template-columns: 64px minmax(0, 1fr) auto; gap: 0 11px; }
+  .pf-games canvas { width: 64px; }
+  .pf-games li > div > a { font-size: 18px; }
+  .pf-score small { margin-left: 8px; }
+}
+/* the own name, changed where it stands */
+.pf-name { display: flex; align-items: center; gap: 16px; } .pf-name h1 { min-width: 0; overflow-wrap: anywhere; } #page .pf-pen { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; color: #c9b48a; background: none; border: 0; box-shadow: none; } #page .pf-pen:hover { color: #fff0cb; } .pf-pen svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+.pf-rename { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; } .pf-rename input { flex: 1 1 240px; max-width: 420px; padding: 10px 14px; font: 400 26px var(--display); } .pf-rename button { min-height: 46px; } .pf-rename > :last-child { flex-basis: 100%; margin: 0; }
+/* inside the title page */
+html.embedded, .embedded body { background: none !important; } .embedded body { min-height: 0 !important; } .embedded body::before, .embedded body::after { content: none !important; } .embedded body > :is(.hero,canvas,.pf-scene) { display: none; } .embedded main.bw-main { max-width: none; padding: 8px 0 40px; }
+/* on the title page the tab above says the name already: here it is small, for the pen beside it */
+.embedded #page { position: relative; padding: 30px 0 30px; max-width: none; } .embedded #page .pf-name h1, .embedded #page h1 { font-size: clamp(26px,2.6vw,34px); } .embedded .pf-head { gap: 18px; margin-bottom: 4px; } .embedded .pf-head .pf-crest { width: 58px; height: auto; } .embedded .pf-exit { position: absolute; z-index: 2; right: 0; top: 34px; }
+/* the account's window */
+.pf-konto { width: min(760px,calc(100vw - 24px)) !important; max-height: 88dvh; overflow: auto; padding: 30px 34px 34px !important; } .pf-konto .pf-own, .pf-only .pf-own { margin-top: 0 !important; gap: 22px 44px; } #page .pf-shut { position: absolute; right: 12px; top: 10px; width: 42px; height: 42px; padding: 0; font-size: 25px; color: #c9b48a; background: none; border: 0; box-shadow: none; } .pf-only #page { padding: 6px 0 10px; }
+.embedded .pf-score { margin-top: 22px; } .embedded .pf-score dd { font-size: clamp(28px,3vw,40px); } .embedded .pf-last { margin-top: 26px; } .embedded #page h2 { font-size: 20px; color: #e6c690; } .embedded .pf-games li { grid-template-columns: 84px minmax(0,1fr) auto 92px; padding: 5px 8px 5px 0; } .embedded .pf-games canvas { width: 84px; height: 38px; } .embedded .pf-games li > div { grid-auto-flow: column; justify-content: start; align-items: baseline; gap: 18px; } .embedded .pf-games li > div > a { font-size: 18px; }
+@media (max-width: 720px) { .pf-konto .pf-own, .pf-only .pf-own { grid-template-columns: minmax(0,1fr); } .embedded .pf-games li { grid-template-columns: 64px minmax(0,1fr) auto; } .embedded .pf-games canvas { width: 64px; height: 30px; } .embedded .pf-games li > div { grid-auto-flow: row; gap: 1px; } .embedded .pf-games time { display: none; } }
+/* oneself on the title page: one quiet head (arms, name, three signs, the numbers at the right), one list */
+.embedded #page { padding: 6px 0 24px; } .embedded .pf-head { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 22px; margin: 0; padding-bottom: 26px; border-bottom: 1px solid #b6986338; } .embedded .pf-head .pf-crest { width: 62px; }
+.embedded #page .pf-name { gap: 4px; } .embedded #page .pf-name h1 { margin: 0 12px 0 0; font-size: clamp(30px,3.2vw,42px); line-height: 1.1; } .embedded #page .pf-pen, .embedded #page .pf-exit { position: static; display: grid; place-items: center; width: 38px; height: 38px; min-width: 0; min-height: 0; padding: 0; font-size: 0; gap: 0; color: #a99a7c; background: none; border: 0; border-radius: 50%; box-shadow: none; } .embedded #page :is(.pf-pen,.pf-exit):hover { color: #fff0cb; background: #ffffff12; } .embedded :is(.pf-pen,.pf-exit) svg { width: 20px; height: 20px; margin: 0; }
+.embedded .pf-since { margin: 6px 0 0; font-size: 15px; }
+.embedded .pf-score { display: flex; gap: 34px; margin: 0; padding: 0; background: none; border: 0; box-shadow: none; } .embedded .pf-score::before, .embedded .pf-score::after { content: none; } .embedded .pf-score > div, .embedded .pf-score > div + div { padding: 0; border: 0; gap: 4px; align-items: flex-end; } .embedded .pf-score dd { font-size: 30px; } .embedded .pf-score dt { font-size: 14px; color: #9fb0bb; } .embedded .pf-score :is(dt .bw-ico,small) { display: none; }
+.embedded .pf-last { margin-top: 30px; } .embedded #page .pf-last h2 { margin: 0 0 8px; }
+.embedded .pf-games li { grid-template-columns: 104px minmax(0,1fr) auto 92px; min-height: 62px; } .embedded .pf-games canvas { width: 104px; height: 47px; } .embedded .pf-games li.due .pf-how { color: #ffd98f; } .embedded .pf-games li.open .pf-how { font-size: 17px; }
+.pf-games li.open + li:is(.won,.lost) { margin-top: 18px; border-top: 1px solid #b6986366; } .pf-games li:is(.won,.lost) { opacity: .58; transition: opacity .15s; } .pf-games li:is(.won,.lost):is(:hover,:focus-within) { opacity: 1; }
+@media (max-width: 720px) { .embedded .pf-head { grid-template-columns: auto minmax(0,1fr); gap: 16px 16px; } .embedded .pf-score { grid-column: 1/-1; justify-content: space-between; gap: 14px; } .embedded .pf-score > div, .embedded .pf-score > div + div { align-items: flex-start; } .embedded #page .pf-name { flex-wrap: wrap; } .embedded .pf-games li { grid-template-columns: 72px minmax(0,1fr) auto; min-height: 58px; } .embedded .pf-games canvas { width: 72px; height: 33px; } }
+.pf-games li > .give-up { position: relative; z-index: 1; justify-self: end; grid-column: 5; } .embedded .pf-games li, .pf-games li { grid-template-columns: 104px minmax(0,1fr) auto 92px 36px; } .pf-games li:has(.give-up.sure) { grid-template-columns: 104px minmax(0,1fr) auto 92px auto; }
+@media (max-width: 720px) { .embedded .pf-games li, .pf-games li, .pf-games li:has(.give-up.sure) { grid-template-columns: 72px minmax(0,1fr) auto auto; } .pf-games li > .give-up { grid-column: 4; grid-row: 1; } .embedded .pf-games li .pf-how { grid-column: 3; } }
+.embedded #page .pf-name .pf-exit { margin: 0; top: auto; align-self: center; }
+/* === the player's board === in a frame of its own: the arms large, beside them the name, under it the four numbers as plates */
+.embedded #page { padding-top: 12px; } .embedded .pf-head { position: relative; display: grid; grid-template-columns: auto minmax(0,1fr); gap: 20px 34px; align-items: center; padding: 30px 38px 32px; background: var(--bw-slate); border: 1px solid #140c05; border-radius: 3px; border-image: var(--bw-frame); box-shadow: 0 14px 36px #0008; }
+.embedded .pf-head .pf-crest { grid-row: 1/3; align-self: center; width: clamp(112px,11vw,158px); height: auto; } .embedded #page .pf-name h1 { margin-right: 16px; font-size: clamp(36px,4vw,56px); } .embedded .pf-since { margin-top: 4px; font-size: 16px; }
+.embedded .pf-score { grid-column: 2; display: grid; grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: minmax(0,200px); justify-content: start; gap: 12px; } .embedded .pf-score > div, .embedded .pf-score > div + div { display: flex; flex-direction: column-reverse; align-items: flex-start; gap: 5px; box-sizing: border-box; min-width: 0; padding: 13px 18px 12px; background: #070f1799; border: 1px solid #b0956050; border-radius: 3px; }
+.embedded .pf-score dd { font: 600 34px/1 var(--sans); font-variant-numeric: tabular-nums; color: #fbeccb; } .embedded .pf-score > div:first-child dd { color: #ffd28b; } .embedded .pf-score dt { font-size: 15px; color: #b9c3ca; } .embedded .pf-score small { font-size: 13px; }
+/* === fixed columns === picture, map, people, computers, how it stands, when, giving up */
+@media (min-width:721px) {
+  .embedded .pf-games li, .pf-games li, .pf-games li:has(.give-up.sure) { grid-template-columns: 104px minmax(130px,210px) minmax(0,1fr) 150px 178px 104px 40px; gap: 0 20px; } .pf-games li > div, .embedded .pf-games li > div { display: contents; }
+  .pf-games li > div > a, .embedded .pf-games li > div > a { grid-column: 2; } .pf-games .pf-rivals, .embedded .pf-games .pf-rivals { display: contents; } .pf-rivals .people { grid-column: 3; display: flex; flex-wrap: wrap; gap: 2px 16px; min-width: 0; color: #d9d4c6; font-size: 16px; } .pf-rivals .cpus { grid-column: 4; color: var(--ash); font-size: 15px; white-space: nowrap; }
+  .pf-games .pf-how, .embedded .pf-games .pf-how { grid-column: 5; justify-self: start; white-space: nowrap; } .pf-games time, .embedded .pf-games time { grid-column: 6; text-align: left; } .pf-games li > .give-up { grid-column: 7; } .pf-games li > .give-up.sure { position: absolute; right: 0; }
+  .pf-games li > * { grid-row: 1; } .pf-games li :is(.people,.cpus,div > a) { grid-row: 1; }
+}
+@media (min-width:721px) and (max-width:1000px) { .embedded .pf-games li, .pf-games li, .pf-games li:has(.give-up.sure) { grid-template-columns: 84px minmax(110px,150px) minmax(0,1fr) 110px 140px 84px 36px; gap: 0 12px; } .embedded .pf-games canvas { width: 84px; height: 38px; } }
+@media (max-width:720px) { .embedded .pf-head { gap: 16px; padding: 22px 20px; } .embedded .pf-head .pf-crest { grid-row: 1; width: 72px; } .embedded #page .pf-name h1 { font-size: 30px; } .embedded .pf-score { grid-column: 1/-1; grid-auto-flow: row; grid-template-columns: 1fr 1fr; gap: 8px; } .embedded .pf-score > div, .embedded .pf-score > div + div { padding: 10px 12px; } .embedded .pf-score dd { font-size: 27px; } }
+@media (min-width:721px) { .embedded .pf-games li, .pf-games li, .pf-games li:has(.give-up.sure) { grid-template-columns: 104px minmax(130px,210px) minmax(0,1fr) 130px 168px 96px 112px; } .pf-games li > .give-up, .pf-games li > .give-up.sure { position: relative; right: auto; grid-column: 7; justify-self: start; } } @media (min-width:721px) and (max-width:1000px) { .embedded .pf-games li, .pf-games li, .pf-games li:has(.give-up.sure) { grid-template-columns: 84px minmax(100px,140px) minmax(0,1fr) 92px 130px 76px 98px; } }
+
+.embedded .pf-head { border: 1px solid #c99d5899; box-shadow: inset 0 0 0 5px #03070d59,inset 0 0 0 6px #e9c5834d,0 14px 36px #0008; }

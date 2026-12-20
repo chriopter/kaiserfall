@@ -1,0 +1,39 @@
+/* The lobby owns navigation. Other views have a quiet way back to the table. */
+#site-menu:not([hidden]) {
+  position: relative; display: flex; padding: 8px max(16px,4vw);
+  justify-content: space-between; background: transparent; border: 0; box-shadow: none;
+}
+#site-menu .bw-brand { display: flex; align-items: center; gap: 12px; font-size: 16px; font-weight: 400; letter-spacing: .07em; }
+#site-menu .bw-brand::before { width: 26px; height: 32px; margin: 0; }
+.sm-panel { display: flex; align-items: center; gap: 24px; }
+.sm-slot { display: flex; }
+.sm-slot:empty, .sm-live-dot, #site-menu [hidden] { display: none; }
+.sm-links a[data-live="1"] .sm-live-dot { display: inline-block; margin-left: 10px; height: 6px; width: 6px; background: #8edab9; }
+#site-menu :is(.sm-rooms,.acct-button) {
+  background: none; border: 0; box-shadow: none; min-height: 44px; padding: 0; color: #ebd5af; font-size: 15px; line-height: 44px;
+}
+#site-menu .sm-badge { margin-left: 8px; }
+#site-menu .sm-mine {
+  position: absolute; top: 100%; right: 0; z-index: 70; box-sizing: border-box;
+  background: linear-gradient(135deg,#192838,#0b141f); border: 1px solid #ac925c66;
+  border-top: 2px solid #d4af70; border-radius: 0; box-shadow: 0 16px 38px #0008;
+  max-height: 68dvh; overflow-y: auto;
+}
+#site-menu .sm-mine { right: 4vw; width: min(340px,92vw); }
+#site-menu .sm-mine-row { padding: 11px 12px; font-size: 15px; }
+.sm-mine-head { font-family: var(--display); color: var(--bw-gold); padding: 2px 4px 6px; }
+.sm-mine-row { display: grid; gap: 1px; text-decoration: none; color: var(--bw-text); border-left: 3px solid transparent; }
+.sm-mine-row:hover { background: #ffd97814; }
+.sm-mine-row.due { border-left-color: var(--bw-gold); }
+.sm-due { color: var(--bw-accent); font-weight: 700; }
+.sm-mine-note { padding: 6px 8px; font-size: 12px; color: var(--bw-quiet); }
+.sm-mine-notify, .sm-mine-new { display: block; width: 100%; margin-top: 6px; text-align: left; white-space: normal; }
+@media (max-width: 600px) {
+  #site-menu .bw-brand { font-size: 13px; gap: 6px; }
+  #site-menu:not([data-page="lobby"]) .sm-rooms { display: none; }
+  #site-menu .acct-button { max-width: 38vw; }
+}
+#site-overlay { position: fixed; left: 0; right: 0; bottom: 0; top: var(--menu-overlay-top, 40px); z-index: 50; display: none; background: var(--bw-sea); }
+#site-overlay.open { display: block; }
+#site-overlay iframe { width: 100%; height: 100%; border: 0; display: block; }
+#site-room-banner { position: fixed; left: 50%; transform: translateX(-50%); top: 0; z-index: 6; max-width: min(720px, calc(100vw - 24px)); text-align: center; }

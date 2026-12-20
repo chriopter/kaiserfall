@@ -1,0 +1,1174 @@
+{
+  "claims": [
+    {
+      "id": "napoleon-01",
+      "claim": "Great Britain and Russia formed an offensive alliance by the Treaty of Saint Petersburg on 11 April 1805, and Austria formally acceded to this Third Coalition on 9 August 1805.",
+      "used_in": "content/history/napoleon/spec.json (war.start_situation, design_notes, sides.gb, sides.at, sides.ru); content/history/napoleon/dossier.md (Vorgeschichte, Bündnisse als Teams); web/static/story/napoleon/film.json (scene 1); web/static/story/napoleon/story.json (briefing); web/static/story/quellen.md (scene 1)",
+      "sources": [
+        {
+          "title": "War of the Third Coalition",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/War-of-the-Third-Coalition",
+          "says": "Documents the formation of the Third Coalition in 1805 through the Anglo-Russian alliance of April 1805 and Austria's accession in August 1805 (later joined by Sweden) to counter French expansion in Italy and Germany."
+        },
+        {
+          "title": "Franz I. und das Kaisertum Österreich",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/kapitel/franz-i-und-das-kaisertum-oesterreich",
+          "says": "Covers Austria's entry into the Third Coalition in August 1805 alongside Great Britain and Russia against Napoleonic hegemony."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by two independent museum and encyclopedic sources."
+    },
+    {
+      "id": "napoleon-02",
+      "claim": "Following the suppressed Irish Rebellion of 1798, the Act of Union united Great Britain and Ireland into the United Kingdom on 1 January 1801.",
+      "used_in": "content/history/napoleon/spec.json (regions.irland); content/history/napoleon/dossier.md (Grenzen und Mächte vom Sommer 1805)",
+      "sources": [
+        {
+          "title": "Union with Ireland (Act of Union 1800)",
+          "publisher": "UK Parliament (parliament.uk)",
+          "kind": "archive",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/legislativecompetence/g-and-i/overview/union-of-ireland/",
+          "says": "Records the legislative Acts of Union abolishing the separate Irish Parliament in Dublin and uniting Great Britain and Ireland with effect from 1 January 1801."
+        },
+        {
+          "title": "Act of Union (United Kingdom, 1801)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Act-of-Union-United-Kingdom-1801",
+          "says": "States that the legislative union creating the United Kingdom of Great Britain and Ireland took effect on 1 January 1801 in the aftermath of the 1798 Irish rebellion."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by independent parliamentary archive and encyclopedic reference."
+    },
+    {
+      "id": "napoleon-03",
+      "claim": "The Treaty of Amiens (March 1802) collapsed in May 1803 when Great Britain refused to evacuate Malta (held by Britain since 1800) amid ongoing French expansion on the continent.",
+      "used_in": "content/history/napoleon/spec.json (regions.malta); content/history/napoleon/dossier.md (Vorgeschichte, Grenzen und Mächte, Streitfragen); web/static/story/napoleon/film.json (scene 1); web/static/story/quellen.md (scene 1)",
+      "sources": [
+        {
+          "title": "The Peace of Amiens (1802)",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-peace-of-amiens-1802/",
+          "says": "Details the March 1802 Peace of Amiens requiring British evacuation of Malta to the Order of St. John and the renewal of war in May 1803 when Britain retained Malta amid French continental expansion."
+        },
+        {
+          "title": "Treaty of Amiens (primary text)",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "primary",
+          "url": "https://www.napoleon-series.org/research/government/c_amiens1.html",
+          "says": "Provides the articles of the March 1802 Treaty of Amiens including Article X on the evacuation and international status of Malta."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent sources corroborate Malta's British occupation and its role in the May 1803 outbreak of war."
+    },
+    {
+      "id": "napoleon-04",
+      "claim": "France annexed Belgium in 1795 and secured formal cession of the entire Left Bank of the Rhine in the Treaty of Lunéville on 9 February 1801.",
+      "used_in": "content/history/napoleon/spec.json (design_notes, regions.belgien); content/history/napoleon/dossier.md (Vorgeschichte, Grenzen und Mächte)",
+      "sources": [
+        {
+          "title": "Treaty of Lunéville (9 February 1801, primary text)",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "primary",
+          "url": "https://www.napoleon-series.org/research/government/diplomatic/c_luneville1801.html",
+          "says": "Provides the treaty text signed on 9 February 1801 between the French Republic and Emperor Francis II confirming French possession of the Belgian provinces and the entire Left Bank of the Rhine."
+        },
+        {
+          "title": "Treaty of Lunéville",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Treaty-of-Luneville",
+          "says": "Documents the 9 February 1801 Franco-Austrian treaty reaffirming Belgian annexation, ceding the Left Bank of the Rhine to France, and recognizing French client republics."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by digitized primary treaty edition and independent encyclopedia."
+    },
+    {
+      "id": "napoleon-05",
+      "claim": "The Reichsdeputationshauptschluss of 25 February 1803 secularized ecclesiastical territories and mediatized most imperial cities—transferring Ulm to Bavaria until 1810—to compensate German princes for losses west of the Rhine.",
+      "used_in": "content/history/napoleon/spec.json (regions.bayern); content/history/napoleon/dossier.md (Vorgeschichte, Grenzen und Mächte)",
+      "sources": [
+        {
+          "title": "Reichsdeputationshauptschluss (1803)",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "scholarly",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Reichsdeputationshauptschluss_(1803)",
+          "says": "Details the Principal Decree of the Imperial Deputation of 25 February 1803 secularizing ecclesiastical principalities and mediatizing imperial cities, including Bavaria's incorporation of Swabian imperial cities such as Ulm (ceded to Württemberg in 1810)."
+        },
+        {
+          "title": "Germany and Italy, 1803 (Imperial Recess territorial restructuring)",
+          "publisher": "German History in Documents and Images, German Historical Institute Washington (germanhistorydocs.org)",
+          "kind": "scholarly",
+          "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/ghdi:map-3757",
+          "says": "Maps and explains the February 1803 territorial reorganization of the Holy Roman Empire enlarging medium states such as Bavaria, Württemberg, and Baden and creating the Electorate of Salzburg."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by two independent German and American scholarly historical repositories."
+    },
+    {
+      "id": "napoleon-06",
+      "claim": "French troops under General Édouard Mortier occupied King George III's Electorate of Hanover in 1803, and Marshal Jean-Baptiste Bernadotte's I Corps garrisoned Hanover in 1804–1805.",
+      "used_in": "content/history/napoleon/spec.json (design_notes, regions.hannover); content/history/napoleon/dossier.md (Vorgeschichte, Grenzen und Mächte, Hinweise zur Karte); web/static/story/napoleon/film.json (scene 1); web/static/story/napoleon/story.json (facts)",
+      "sources": [
+        {
+          "title": "The Impact of Napoleon: Prussian High Politics, Foreign Policy and the Crisis of the Executive, 1797–1806",
+          "publisher": "Cambridge University Press (cambridge.org)",
+          "kind": "scholarly",
+          "url": "https://www.cambridge.org/core/books/impact-of-napoleon/043FC1433AA002C93CF451A2C3893345",
+          "says": "Analyzes Mortier's 1803 French occupation of George III's Electorate of Hanover, its challenge to Prussian neutrality in northern Germany, and the subsequent French garrison."
+        },
+        {
+          "title": "Bernadotte, Jean-Baptiste Jules (1763–1844), Marshal, King of Sweden",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/biographies/bernadotte-jean-baptiste-jules-2/",
+          "says": "Records Bernadotte's appointment in 1804 as governor and commander of the French occupation army in Hanover and his march south with I Corps in autumn 1805."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by two independent academic and historical institutions."
+    },
+    {
+      "id": "napoleon-07",
+      "claim": "Following the renewal of war in 1803, the Batavian Republic fought alongside France against Great Britain and hosted a French occupation corps; Napoleon installed Rutger Jan Schimmelpenninck as Grand Pensionary in spring 1805 before transforming the state into the Kingdom of Holland under Louis Bonaparte in June 1806 and annexing it in July 1810.",
+      "used_in": "content/history/napoleon/spec.json (design_notes, regions.holland); content/history/napoleon/dossier.md (Vorgeschichte, Grenzen und Mächte, Verlauf Phase 3); web/static/story/napoleon/film.json (scenes 1, 5)",
+      "sources": [
+        {
+          "title": "Rutger Jan Schimmelpenninck / Batavian Republic",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Rutger-Jan-Schimmelpenninck",
+          "says": "Covers Batavian alignment with France, Schimmelpenninck's rule as Council/Grand Pensionary from spring 1805 to June 1806, and replacement by Louis Bonaparte's Kingdom of Holland."
+        },
+        {
+          "title": "Banner of Louis Napoleon, King of Holland (1806–1810)",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/objects/banner-of-louis-napoleon-king-of-holland/",
+          "says": "Documents Napoleon's transformation of the Batavian Commonwealth into the Kingdom of Holland under Louis Bonaparte in June 1806 and its direct annexation into the French Empire in July 1810."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent sources confirm Dutch military subordination to France in 1805 and the 1806 and 1810 constitutional changes."
+    },
+    {
+      "id": "napoleon-08",
+      "claim": "Allied with France since 1796, King Charles IV of Spain declared war on Great Britain on 12 December 1804 after four British frigates intercepted a Spanish treasure squadron off Cape Santa Maria on 5 October 1804 and sank the frigate Mercedes.",
+      "used_in": "content/history/napoleon/spec.json (design_notes, sides.es); content/history/napoleon/dossier.md (Vorgeschichte, Bündnisse als Teams); web/static/story/napoleon/film.json (scene 1)",
+      "sources": [
+        {
+          "title": "Four frigates capturing Spanish treasure ships off Cape Santa Maria, Portugal, 5 October 1804 (BHC0560 / Obj. 119932)",
+          "publisher": "Royal Museums Greenwich (rmg.co.uk)",
+          "kind": "museum",
+          "url": "https://collections.rmg.co.uk/collections/objects/119932.html",
+          "says": "Describes the Royal Navy interception of four Spanish treasure frigates off Cape Santa Maria on 5 October 1804, the explosion of Nuestra Señora de las Mercedes, and the resulting Spanish declaration of war."
+        },
+        {
+          "title": "Seizing the Gold of Spain: the Action off Cape Santa Maria",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon-series.org/military/battles/cahills/c_santamaria.html",
+          "says": "Details the 5 October 1804 engagement off Cape Santa Maria, the destruction of the Mercedes, and Charles IV's formal Spanish declaration of war on Great Britain on 12 December 1804."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent maritime museum and historical sources confirm the 5 October 1804 engagement and Spain's December 1804 entry into the war."
+    },
+    {
+      "id": "napoleon-09",
+      "claim": "After Napoleon proclaimed the French Empire in May 1804 (crowning himself Emperor on 2 December 1804), Holy Roman Emperor Francis II proclaimed the hereditary Empire of Austria on 11 August 1804 as Emperor Francis I.",
+      "used_in": "content/history/napoleon/spec.json (sides.fr, sides.at); content/history/napoleon/dossier.md (Vorgeschichte); web/static/story/napoleon/film.json (scene 1); web/static/story/napoleon/story.json (facts)",
+      "sources": [
+        {
+          "title": "Gründung des Kaisertums Österreich 1804",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/ereignisse/gruendung-des-kaisertums-oesterreich-1804",
+          "says": "Explains Francis II's proclamation of the hereditary Austrian Empire on 11 August 1804 (as Francis I of Austria) to maintain dynastic parity with Napoleon's French imperial title."
+        },
+        {
+          "title": "The Oath, Napoleon's Coronation, 2 December 1804",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/the-oath-napoleons-coronation-2-december-1804/",
+          "says": "Documents the May 1804 establishment of the French Empire and Napoleon's coronation ceremony at Notre-Dame de Paris on 2 December 1804."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by independent Austrian and French museum/scholarly institutions."
+    },
+    {
+      "id": "napoleon-10",
+      "claim": "France annexed Piedmont in 1802, transformed the Italian Republic into the Kingdom of Italy in March 1805 (with Napoleon crowned King in Milan on 26 May 1805 and Eugène de Beauharnais appointed Viceroy), and annexed the Ligurian Republic (Genoa) in June 1805.",
+      "used_in": "content/history/napoleon/spec.json (design_notes, regions.piemont, regions.mailand); content/history/napoleon/dossier.md (Vorgeschichte, Grenzen und Mächte)",
+      "sources": [
+        {
+          "title": "Napoleon's Consecration and Coronation in Milan, 26 May 1805",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/paintings/napoleons-consecration-and-coronation-in-milan-26-may-1805/",
+          "says": "Documents the March 1805 proclamation of the Kingdom of Italy, Napoleon's coronation in Milan on 26 May 1805, and Eugène de Beauharnais's appointment as Viceroy."
+        },
+        {
+          "title": "War of the Third Coalition (Italian expansion and annexation of Genoa, June 1805)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/War-of-the-Third-Coalition",
+          "says": "Confirms French annexation of Piedmont (1802), Napoleon's assumption of the crown of Italy in May 1805, and the June 1805 annexation of Genoa (Ligurian Republic) into the French Empire."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by two independent French and British scholarly/encyclopedic references."
+    },
+    {
+      "id": "napoleon-11",
+      "claim": "Genoa ceded Corsica to France in 1768, whereas King Victor Emmanuel I of the House of Savoy ruled the island Kingdom of Sardinia from Cagliari under British naval protection until 1814.",
+      "used_in": "content/history/napoleon/spec.json (regions.suedfrankreich, regions.sardinien); content/history/napoleon/dossier.md (Grenzen und Mächte, Hinweise zur Karte)",
+      "sources": [
+        {
+          "title": "Napoleon and Corsica (1768 Treaty of Versailles)",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleon-and-corsica/",
+          "says": "Documents Genoa's cession of Corsica to France by the Treaty of Versailles of May 1768 and French incorporation of the island."
+        },
+        {
+          "title": "Victor Emmanuel I, King of Sardinia",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Victor-Emmanuel-I",
+          "says": "Describes Victor Emmanuel I's residence and rule at Cagliari on the island of Sardinia under British naval protection during French rule over Piedmont until his return to Turin in May 1814."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent sources verify French sovereignty over Corsica and Savoyard rule on Sardinia in 1805."
+    },
+    {
+      "id": "napoleon-12",
+      "claim": "Under Napoleon's Act of Mediation (1803), the Swiss Confederation of 19 cantons was bound by military capitulation to supply regiments for France while proclaiming armed neutrality and mobilizing a border force under General Niklaus Rudolf von Wattenwyl in 1805.",
+      "used_in": "content/history/napoleon/spec.json (regions.schweiz); content/history/napoleon/dossier.md (Vorgeschichte, Grenzen und Mächte, Verlauf Phase 4, Folgen)",
+      "sources": [
+        {
+          "title": "Niklaus Rudolf von Wattenwyl / Grenzbesetzung 1805 und Mediation",
+          "publisher": "Historisches Lexikon der Schweiz (hls-dhs-dss.ch)",
+          "kind": "scholarly",
+          "url": "https://hls-dhs-dss.ch/de/articles/013317/2013-08-26/",
+          "says": "Details the 1803 Act of Mediation (19 cantons), Franco-Swiss military capitulations, and Wattenwyl's election as Swiss general commanding the 1805 border mobilization to uphold armed neutrality."
+        },
+        {
+          "title": "Napoleonic Wars (Swiss Act of Mediation and 1815 Swiss neutrality)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Napoleonic-Wars",
+          "says": "Covers Napoleon's February 1803 reorganization of Switzerland under the Act of Mediation, Swiss troop levies for France, and international recognition of perpetual Swiss neutrality in 1815."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by the Swiss Historical Dictionary and independent encyclopedic reference."
+    },
+    {
+      "id": "napoleon-13",
+      "claim": "Bavaria signed the secret alliance Treaty of Bogenhausen with France on 24/25 August 1805, which Elector Maximilian IV Joseph ratified in Würzburg on 28 September 1805 after Austrian troops entered Bavaria; Bavaria became a kingdom on 1 January 1806.",
+      "used_in": "content/history/napoleon/spec.json (regions.bayern); content/history/napoleon/dossier.md (Verlauf Phase 1); web/static/story/napoleon/film.json (scene 2)",
+      "sources": [
+        {
+          "title": "Königswürde (1806) und Bündnisvertrag von Bogenhausen (25. August 1805)",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "scholarly",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/K%C3%B6nigsw%C3%BCrde_(1806)",
+          "says": "Documents Montgelas's secret Franco-Bavarian alliance of Bogenhausen dated 25 August 1805 (signed the evening of 24 August, ratified 28 September 1805 in Würzburg) and the proclamation of the Kingdom of Bavaria on 1 January 1806."
+        },
+        {
+          "title": "Maximilian I, King of Bavaria",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Maximilian-I-king-of-Bavaria",
+          "says": "Confirms Maximilian IV Joseph's 1805 alliance shift to Napoleon, territorial gains in the Treaty of Pressburg, and elevation to King of Bavaria on 1 January 1806."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent sources confirm the 24/25 August 1805 Bogenhausen alliance, September ratification, and 1806 royal title."
+    },
+    {
+      "id": "napoleon-14",
+      "claim": "From 1803 to summer 1805 Napoleon assembled over 150,000 troops in the Channel camps around Boulogne (up to roughly 180,000–200,000 across the wider coastal army) to invade Britain, marched the Grande Armée to the Danube at the end of August 1805, and forced General Karl Mack's Austrian army to capitulate at Ulm on 17–20 October 1805.",
+      "used_in": "content/history/napoleon/spec.json (war.start_situation, regions.nordfrankreich, regions.bayern, features.Boulogne, features.Ulm); content/history/napoleon/dossier.md (Verlauf Phase 1); web/static/story/napoleon/film.json (scenes 1, 2); web/static/story/napoleon/story.json (briefing); web/static/story/quellen.md (scenes 1, 2)",
+      "sources": [
+        {
+          "title": "Bullet Point #32 — Did Napoleon really intend to invade Britain?",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-32-did-napoleon-really-intend-to-invade-britain/",
+          "says": "States that beginning in 1803 Napoleon assembled more than 150,000 men of the Armée des côtes de l'Océan across the camps around Boulogne and the Channel/North Sea coast by June 1805 before redeploying them to the Danube."
+        },
+        {
+          "title": "Battle of Ulm",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-Ulm",
+          "says": "Documents the Grande Armée concentration of up to nearly 200,000 troops on the coast, its late-August 1805 march to the Danube, and the encirclement and surrender of Mack's Austrian army at Ulm on 17–20 October 1805."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected D1: clarified that the camp buildup began in 1803 (prior to the December 1804 coronation) with over 150,000 men in the Channel camps around Boulogne (180,000–200,000 including wider coastal formations)."
+    },
+    {
+      "id": "napoleon-15",
+      "claim": "On 21 October 1805 off Cape Trafalgar, a British fleet of 27 ships of the line under Admiral Horatio Nelson (who was fatally wounded) defeated a Franco-Spanish fleet of 33 ships under Pierre-Charles Villeneuve, capturing or destroying 18 allied ships without losing a single British vessel.",
+      "used_in": "content/history/napoleon/spec.json (regions.andalusien, features.Trafalgar 1805); content/history/napoleon/dossier.md (Verlauf Phase 1, Entscheidende Momente); web/static/story/napoleon/film.json (scene 2); web/static/story/napoleon/story.json (facts); web/static/story/quellen.md (scene 2)",
+      "sources": [
+        {
+          "title": "Battle of Trafalgar (21 October 1805)",
+          "publisher": "Royal Museums Greenwich (rmg.co.uk)",
+          "kind": "museum",
+          "url": "https://www.rmg.co.uk/stories/topics/battle-of-trafalgar",
+          "says": "Details the 21 October 1805 battle off Cape Trafalgar between Nelson's 27 British ships of the line and Villeneuve's 33 Franco-Spanish ships, with 18 allied ships captured or destroyed on the day of battle, zero British ships lost, and Nelson's death."
+        },
+        {
+          "title": "Battle of Trafalgar",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-Trafalgar",
+          "says": "Confirms the date (21 October 1805), fleet strengths (27 British vs. 33 Franco-Spanish ships), heavy Franco-Spanish ship losses without a single British ship lost, Nelson's death, and lasting British naval supremacy."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected F5 in dossier.md to state the 18 Franco-Spanish ships of the line lost on the day of battle against zero British ship losses."
+    },
+    {
+      "id": "napoleon-16",
+      "claim": "On 2 December 1805 at Austerlitz in Moravia, Napoleon decisively defeated the combined Russian and Austrian armies under Tsar Alexander I and Emperor Francis I.",
+      "used_in": "content/history/napoleon/spec.json (regions.boehmen, features.Austerlitz 1805); content/history/napoleon/dossier.md (Verlauf Phase 1); web/static/story/napoleon/film.json (scene 2); web/static/story/quellen.md (scene 2)",
+      "sources": [
+        {
+          "title": "A Close-Up on the Epoch-Making Battle of Austerlitz (2 December 1805)",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/close-ups/a-close-up-on-the-epoch-making-battle-of-austerlitz/",
+          "says": "Documents Napoleon's decisive victory of 2 December 1805 over the combined Russian and Austrian armies in Moravia."
+        },
+        {
+          "title": "Battle of Austerlitz",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-Austerlitz",
+          "says": "Details the 2 December 1805 battle in Moravia in which Napoleon defeated the Russo-Austrian force, compelling Austria to conclude peace."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by independent French scholarly foundation and British encyclopedia."
+    },
+    {
+      "id": "napoleon-17",
+      "claim": "Austria had held Venetia, Istria, and Dalmatia since the Treaty of Campo Formio (1797) and was forced by Article IV of the Treaty of Pressburg (26 December 1805) to cede Venetia, Istria, and Dalmatia to the Kingdom of Italy (with Istria and Dalmatia transferred to France's Illyrian Provinces only in October 1809) as well as Tyrol and Vorarlberg to Bavaria.",
+      "used_in": "content/history/napoleon/spec.json (regions.oesterreich, regions.venetien, regions.dalmatien, regions.ungarn); content/history/napoleon/dossier.md (Grenzen und Mächte, Verlauf Phase 1, Hinweise zur Karte); web/static/story/napoleon/film.json (scene 2); web/static/story/quellen.md (scene 2)",
+      "sources": [
+        {
+          "title": "Treaty of Pressburg (26 December 1805, primary text)",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "primary",
+          "url": "https://www.napoleon-series.org/research/government/c_pressburg1.html",
+          "says": "Article IV stipulates that Austria cedes the former Venetian territories including Venetia, Istria, and Dalmatia to be united with the Kingdom of Italy, while Tyrol and Vorarlberg pass to Bavaria and Salzburg passes to Austria."
+        },
+        {
+          "title": "Treaty of Pressburg (1805)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Treaty-of-Pressburg-1805",
+          "says": "Confirms that on 26 December 1805 Austria ceded Venetia, Istria, and Dalmatia to Napoleon's Kingdom of Italy and Tyrol and Vorarlberg to Bavaria."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected B3 in spec.json (regions.dalmatien) and dossier.md: Pressburg transferred Venetia, Istria, and Dalmatia to the Kingdom of Italy in 1805; Istria and Dalmatia became part of the French Illyrian Provinces in October 1809."
+    },
+    {
+      "id": "napoleon-18",
+      "claim": "On 12 July 1806 sixteen German states formed the Confederation of the Rhine under Napoleon's protectorate and seceded from the Holy Roman Empire, prompting Emperor Francis II to abdicate the imperial crown on 6 August 1806.",
+      "used_in": "content/history/napoleon/spec.json (regions.bayern, regions.sachsen); content/history/napoleon/dossier.md (Verlauf Phase 2); web/static/story/napoleon/film.json (scene 3); web/static/story/napoleon/story.json (facts); web/static/story/quellen.md (scene 3)",
+      "sources": [
+        {
+          "title": "Declaration of Emperor Francis II on the Abdication of the German Imperial Throne (6 August 1806)",
+          "publisher": "German History in Documents and Images (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/ghdi:document-5355",
+          "says": "Provides the primary text and historical commentary on the July 1806 Confederation of the Rhine and Francis II's abdication of the Holy Roman imperial crown on 6 August 1806."
+        },
+        {
+          "title": "Confederation of the Rhine",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Confederation-of-the-Rhine",
+          "says": "Confirms the 12 July 1806 formation of the Confederation of the Rhine by sixteen German states and Francis II's dissolution of the Holy Roman Empire on 6 August 1806."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by primary documentary edition and independent encyclopedia."
+    },
+    {
+      "id": "napoleon-19",
+      "claim": "Prussia had remained neutral since the 1795 Peace of Basel and held central Poland with Warsaw as South Prussia since the 1793/1795 Partitions; when Prussia went to war in autumn 1806, Napoleon and Marshal Davout defeated the Prussian-Saxon armies at Jena and Auerstedt on 14 October 1806.",
+      "used_in": "content/history/napoleon/spec.json (design_notes, regions.sachsen, regions.brandenburg, regions.suedpreussen, features.Jena und Auerstedt 1806); content/history/napoleon/dossier.md (Grenzen und Mächte, Verlauf Phase 2, Bündnisse als Teams); web/static/story/napoleon/film.json (scene 3); web/static/story/quellen.md (scene 3)",
+      "sources": [
+        {
+          "title": "Battle of Jena",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-Jena",
+          "says": "Confirms Prussia's neutrality since 1795 and rule over central Poland (South Prussia) as well as the twin French victories by Napoleon at Jena and Davout at Auerstedt on 14 October 1806."
+        },
+        {
+          "title": "Why did the Battle of Jena take place? / Jena-Auerstedt, 14 October 1806",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/why-did-the-battle-of-jena-take-place/",
+          "says": "Traces Prussia's decade of neutrality since the 1795 Peace of Basel, the diplomatic crisis of 1805–1806, and the destruction of the Prussian-Saxon armies at Jena and Auerstedt on 14 October 1806."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by two independent British and French historical institutions."
+    },
+    {
+      "id": "napoleon-20",
+      "claim": "From Berlin on 21 November 1806 Napoleon issued the Berlin Decree launching the Continental System against British trade, and after Eylau and Friedland concluded the Treaties of Tilsit (7 and 9 July 1807), stripping Prussia of half its territory—both all lands west of the Elbe and its Polish provinces, which became the Duchy of Warsaw.",
+      "used_in": "content/history/napoleon/spec.json (regions.brandenburg, regions.ostpreussen, regions.suedpreussen, features.Preußisch Eylau 1807); content/history/napoleon/dossier.md (Verlauf Phase 2, Entscheidende Momente); web/static/story/napoleon/film.json (scene 3); web/static/story/quellen.md (scene 3)",
+      "sources": [
+        {
+          "title": "The Berlin Decree of November 21, 1806",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-berlin-decree-of-november-21-1806/",
+          "says": "Documents Napoleon's 21 November 1806 Berlin Decree instituting the Continental System blockade against British commerce."
+        },
+        {
+          "title": "Treaties of Tilsit (7 and 9 July 1807)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Treaties-of-Tilsit",
+          "says": "Confirms that the Treaties of Tilsit (7 and 9 July 1807) deprived Prussia of roughly half its territory, including all possessions west of the Elbe and the Polish provinces formed into the Duchy of Warsaw."
+        },
+        {
+          "title": "Documents upon the Peace of Tilsit 1807 (primary treaty texts)",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "primary",
+          "url": "https://www.napoleon-series.org/research/government/diplomatic/c_tilsit.html",
+          "says": "Provides the primary texts of the Franco-Russian (7 July 1807) and Franco-Prussian (9 July 1807) Treaties of Tilsit detailing Prussia's territorial cessions in the west and east."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected Q1.3 (updated dead URL c_tilsit1.html to diplomatic/c_tilsit.html) and D2 in film.json (explicitly naming Prussian losses both in the west and around Warsaw)."
+    },
+    {
+      "id": "napoleon-21",
+      "claim": "Although formally non-belligerent in August 1805 while French troops garrisoned Apulian ports until September 1805, mainland Naples was conquered by France in early 1806 for Joseph Bonaparte (succeeded in 1808 by Joachim Murat), triggering a brutal war in Calabria (where British troops won at Maida on 4 July 1806), while Bourbon King Ferdinand IV held Sicily under British protection.",
+      "used_in": "content/history/napoleon/spec.json (regions.neapel, regions.sizilien); content/history/napoleon/dossier.md (Grenzen und Mächte, Verlauf Phase 2, Gewalt gegen die Bevölkerung); web/static/story/napoleon/film.json (scene 3)",
+      "sources": [
+        {
+          "title": "Maida Gold Medal 1806, awarded to General Sir Galbraith Lowry Cole (NAM. 2009-06-15-4)",
+          "publisher": "National Army Museum (nam.ac.uk)",
+          "kind": "museum",
+          "url": "https://collection.nam.ac.uk/detail.php?acc=2009-06-15-4",
+          "says": "Documents Sir John Stuart's British expedition from Sicily to Calabria and victory over General Reynier's French force at the Battle of Maida on 4 July 1806."
+        },
+        {
+          "title": "A Reappraisal of Column Versus Line: The Battle of Maida (4 July 1806)",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon-series.org/military/organization/peninsular/arold/maida/",
+          "says": "Analyzes the 1806 French invasion of Naples, the Calabrian insurrection and counter-insurgency campaign under Reynier and Masséna, and the Battle of Maida."
+        },
+        {
+          "title": "Joseph Bonaparte / Joachim Murat",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Joseph-Bonaparte",
+          "says": "Confirms the 1806 French conquest of mainland Naples, Joseph Bonaparte's reign (1806–1808) followed by Joachim Murat (1808–1815), and Bourbon retention of Sicily under British protection."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected D7 (noting Gouvion Saint-Cyr's French garrison in Apulian ports until September 1805) and Q2.4 (replacing generic nam.ac.uk root URL with verified item URL)."
+    },
+    {
+      "id": "napoleon-22",
+      "claim": "From 1800 until the 1807 Treaty of Tilsit, Russia maintained a military and naval garrison on Corfu in the Septinsular Republic (Ionian Islands), deploying forces from there toward Naples in late 1805.",
+      "used_in": "content/history/napoleon/spec.json (regions.griechenland, borders neapel-griechenland); content/history/napoleon/dossier.md (Grenzen und Mächte, Hinweise zur Karte)",
+      "sources": [
+        {
+          "title": "Russian Land Forces in the Adriatic: 1803–1807",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon-series.org/military-info/cahb/cahb-russian-land.html",
+          "says": "Details the reinforced Russian regular garrison on Corfu in the Septinsular Republic (1803–1807) and its deployment of troops to Naples in late 1805."
+        },
+        {
+          "title": "Septinsular Republic",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Septinsular-Republic",
+          "says": "Confirms the Russo-Ottoman protectorate and Russian military base in the Ionian Islands (Corfu) from 1800 until their transfer to France at Tilsit in 1807."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by two independent scholarly and encyclopedic publications."
+    },
+    {
+      "id": "napoleon-23",
+      "claim": "In August–September 1807 British forces bombarded neutral Copenhagen and seized the Danish fleet, pushing Denmark-Norway into alliance with Napoleon; British naval blockade caused famine in Norway, and by the Treaty of Kiel (14 January 1814) Denmark ceded Norway to the King of Sweden.",
+      "used_in": "content/history/napoleon/spec.json (regions.daenemark, regions.norwegen); content/history/napoleon/dossier.md (Verlauf Phase 2, Gewalt gegen die Bevölkerung, Folgen); web/static/story/napoleon/film.json (scene 3); web/static/story/quellen.md (scene 3)",
+      "sources": [
+        {
+          "title": "Copenhagen Expedition (1807)",
+          "publisher": "National Army Museum (nam.ac.uk)",
+          "kind": "museum",
+          "url": "https://www.nam.ac.uk/explore/copenhagen-expedition",
+          "says": "Documents the joint British military and naval operation of August–September 1807 bombarding neutral Copenhagen and seizing the Danish fleet."
+        },
+        {
+          "title": "Battle of Copenhagen (1807) / Treaty of Kiel (14 January 1814)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Treaty-of-Kiel",
+          "says": "Confirms Denmark-Norway's alliance with France after the 1807 British attack, wartime blockade hardship, and the 14 January 1814 Treaty of Kiel ceding Norway to the King of Sweden."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by independent British museum and encyclopedic sources."
+    },
+    {
+      "id": "napoleon-24",
+      "claim": "Finland belonged to the Kingdom of Sweden in 1805 until Russia conquered it in the Finnish War of 1808–1809 and annexed it as an autonomous Grand Duchy under the Treaty of Fredrikshamn (17 September 1809); in 1810 Marshal Bernadotte was elected Swedish Crown Prince and led Sweden against Napoleon in 1813.",
+      "used_in": "content/history/napoleon/spec.json (regions.schweden, regions.finnland); content/history/napoleon/dossier.md (Grenzen und Mächte, Verlauf Phasen 2 und 5, Hinweise zur Karte); web/static/story/napoleon/film.json (scenes 5, 7, 9); web/static/story/napoleon/story.json (facts); web/static/story/quellen.md (scenes 5, 7, 9)",
+      "sources": [
+        {
+          "title": "Peace Treaty of Fredrikshamn Signed (5/17 September 1809)",
+          "publisher": "Boris Yeltsin Presidential Library (prlib.ru)",
+          "kind": "archive",
+          "url": "https://www.prlib.ru/en/history/619213",
+          "says": "Documents the 1808–1809 Russo-Swedish war and the 17 September 1809 Treaty of Fredrikshamn transferring Finland and Åland from Sweden to the Russian Empire as an autonomous Grand Duchy."
+        },
+        {
+          "title": "Treaty of Hamina (Fredrikshamn, 17 September 1809)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Treaty-of-Hamina",
+          "says": "Confirms Swedish rule over Finland up to 1809 and its formal cession to Russia on 17 September 1809."
+        },
+        {
+          "title": "Charles XIV John (Jean-Baptiste Bernadotte), King of Sweden and Norway",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Charles-XIV-John",
+          "says": "Confirms Marshal Bernadotte's election as Crown Prince of Sweden in August 1810 and his command of Allied forces against Napoleon in 1813."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Independent archival and encyclopedic sources confirm Finland's Swedish status in 1805, its 1809 cession to Russia, and Bernadotte's role from 1810."
+    },
+    {
+      "id": "napoleon-25",
+      "claim": "Neutral in 1805, Portugal was invaded in November 1807 by a Franco-Spanish force under General Jean-Andoche Junot while Prince Regent João and the royal court sailed under British escort on 29 November 1807 to Rio de Janeiro (governing from Brazil for thirteen years, March 1808 to April 1821); in late 1810 the Lines of Torres Vedras halted Marshal Masséna's invasion.",
+      "used_in": "content/history/napoleon/spec.json (regions.portugal); content/history/napoleon/dossier.md (Verlauf Phase 3, Folgen); web/static/story/napoleon/film.json (scene 4); web/static/story/napoleon/story.json (facts); web/static/story/quellen.md (scene 4)",
+      "sources": [
+        {
+          "title": "John VI, King of Portugal",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/John-VI-king-of-Portugal",
+          "says": "Confirms Portugal's initial neutrality, the royal court's departure from Lisbon on 29 November 1807 ahead of Junot's army, arrival in Brazil in early 1808 (Rio de Janeiro in March 1808), and thirteen-year governance from Brazil until returning in April 1821."
+        },
+        {
+          "title": "Peninsular War (French invasion of Portugal and Lines of Torres Vedras, 1810)",
+          "publisher": "National Army Museum (nam.ac.uk)",
+          "kind": "museum",
+          "url": "https://www.nam.ac.uk/explore/peninsular-war",
+          "says": "Covers the November 1807 French invasion of Portugal, British intervention, and Anglo-Portuguese defense behind the Lines of Torres Vedras in late 1810 stopping Masséna's advance on Lisbon."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected Q2.5 and D6: replaced the 1809 book catalog entry (rct.uk) with verified biographical/historical sources and harmonized the 13-year residence in Brazil (1808–1821)."
+    },
+    {
+      "id": "napoleon-26",
+      "claim": "On 2 May 1808 Madrid rose against French troops (Dos de Mayo), days before Napoleon forced the Spanish Bourbons at Bayonne (5–10 May 1808) to abdicate in favor of Joseph Bonaparte; after the French capitulation at Bailén (July 1808), Arthur Wellesley landed British troops in Portugal in August 1808, the Cortes of Cádiz convened in September 1810 (promulgating the Constitution of 19 March 1812), and Allied armies won at Salamanca (1812) and Vitoria (21 June 1813).",
+      "used_in": "content/history/napoleon/spec.json (sides.es, regions.galicien, regions.kastilien, regions.andalusien, regions.suedfrankreich); content/history/napoleon/dossier.md (Die Seiten, Verlauf Phasen 3 und 5, Bündnisse als Teams); web/static/story/napoleon/film.json (scenes 4, 7); web/static/story/napoleon/story.json (briefing.sides); web/static/story/quellen.md (scenes 4, 7)",
+      "sources": [
+        {
+          "title": "Peninsular War (Dos de Mayo, Bayonne, Bailén, Mondego landing, Cortes of Cádiz, Vitoria)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Peninsular-War",
+          "says": "Confirms the 2 May 1808 Madrid uprising preceding the May 1808 Bayonne abdications, Dupont's surrender at Bailén in July 1808, Wellesley's landing at Mondego Bay in August 1808, the Cortes of Cádiz from September 1810 (Constitution of March 1812), and Wellington's victory at Vitoria on 21 June 1813."
+        },
+        {
+          "title": "Peninsular War (1808–1814)",
+          "publisher": "National Army Museum (nam.ac.uk)",
+          "kind": "museum",
+          "url": "https://www.nam.ac.uk/explore/peninsular-war",
+          "says": "Chronicles the May 1808 Spanish uprising and Bayonne takeover, Bailén (July 1808), Wellesley's August 1808 landing in Portugal, Sir John Moore's Coruña evacuation (January 1809), Salamanca (1812), and Vitoria (June 1813)."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected F1 (Dos de Mayo on 2 May 1808 preceded the Bayonne abdications of 5–10 May 1808), F4 (Cortes of Cádiz met from September 1810, after the 1808 Juntas), and B4 (Wellesley landed in Portugal in August 1808)."
+    },
+    {
+      "id": "napoleon-27",
+      "claim": "In 1809 Archduke Charles repulsed Napoleon at Aspern-Essling (21–22 May) before Napoleon won at Wagram (5–6 July) and imposed further cessions (Illyrian Provinces, West Galicia, Salzburg) in the Treaty of Schönbrunn (14 October 1809), while the Tyrolean uprising under Andreas Hofer was crushed; in May–July 1809 Napoleon annexed the Papal States and had Pope Pius VII arrested.",
+      "used_in": "content/history/napoleon/spec.json (regions.kirchenstaat, regions.oesterreich, regions.dalmatien, regions.galizien, features.Wagram 1809); content/history/napoleon/dossier.md (Verlauf Phase 3); web/static/story/napoleon/film.json (scene 5); web/static/story/quellen.md (scene 5)",
+      "sources": [
+        {
+          "title": "Der Sieger von Aspern (Aspern-Essling und Wagram 1809)",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/kapitel/der-sieger-von-aspern",
+          "says": "Documents Archduke Charles's defensive victory at Aspern-Essling (21–22 May 1809), Napoleon's victory at Wagram (5–6 July 1809), and the resulting Peace of Schönbrunn."
+        },
+        {
+          "title": "Treaty of Vienna / Schönbrunn (14 October 1809, primary text)",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "primary",
+          "url": "https://www.napoleon-series.org/research/government/c_vienna1.html",
+          "says": "Provides the articles of the Treaty of Schönbrunn of 14 October 1809 detailing Austria's cessions of Carniola, Trieste, Croatia south of the Sava, Salzburg, and West Galicia."
+        },
+        {
+          "title": "Widerstand im 'heiligen Land': Tiroler Aufstand 1809 unter Andreas Hofer",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/kapitel/widerstand-im-heiligen-land-tiroler-taliban",
+          "says": "Covers the 1809 Tyrolean uprising under Andreas Hofer against Bavarian-French rule and its defeat following the Peace of Schönbrunn."
+        },
+        {
+          "title": "Napoleonic Wars (1809 annexation of the Papal States and arrest of Pius VII)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Napoleonic-Wars",
+          "says": "Confirms Napoleon's May 1809 annexation of the Papal States, Pius VII's excommunication bull and arrest in July 1809, and the War of the Fifth Coalition."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Fixed Q2.2/Q2.3 by separating the Schönbrunn treaty text from the Tyrolean and Papal States sources."
+    },
+    {
+      "id": "napoleon-28",
+      "claim": "In the Ottoman Balkans, Serbs led by Karađorđe rose in the First Serbian Uprising from 1804, and the Russo-Turkish War of 1806–1812 ended with the Treaty of Bucharest (28 May 1812), by which the Ottoman Empire ceded Bessarabia between the Dniester and Prut to Russia while Russia evacuated Wallachia and Moldavia.",
+      "used_in": "content/history/napoleon/spec.json (regions.walachei, regions.serbien, regions.rumelien); content/history/napoleon/dossier.md (Grenzen und Mächte, Verlauf Phasen 2 und 4); web/static/story/napoleon/film.json (scenes 5, 9); web/static/story/quellen.md (scenes 5, 9)",
+      "sources": [
+        {
+          "title": "Treaty of Bucharest (28 May 1812) / Karađorđe",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Treaty-of-Bucharest-1812",
+          "says": "Confirms the 1806–1812 Russo-Turkish War, Russian evacuation of Wallachia and western Moldavia, Ottoman cession of Bessarabia to Russia on 28 May 1812, and autonomy clauses regarding insurgent Serbia."
+        },
+        {
+          "title": "Bibliography and Chronology of the Russo-Turkish War (1806–1812)",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon-series.org/research/reference/military/bibliography/c_russoturkish.html",
+          "says": "Documents the 1806–1812 Russo-Turkish campaigns in Moldavia, Wallachia, and Serbia (under Karađorđe since 1804) culminating in the May 1812 Treaty of Bucharest."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two independent sources confirm the 1804 Serbian uprising, the 1806–1812 war, and Bessarabia's transfer in May 1812."
+    },
+    {
+      "id": "napoleon-29",
+      "claim": "In June 1812 Napoleon led a first invasion wave of roughly 450,000 troops across the Niemen (out of over 600,000 mobilized for the multinational Grande Armée overall), suffered massive summer attrition from heat, hunger, and disease, fought the Battle of Borodino on 7 September 1812 (over 70,000 combined casualties), occupied burning Moscow, and lost almost the entire main army during the retreat across the Berezina and through Vilna.",
+      "used_in": "content/history/napoleon/spec.json (regions.litauen, regions.moskau, features.Borodino 1812); content/history/napoleon/dossier.md (Verlauf Phase 4, Streitfragen 4); web/static/story/napoleon/film.json (scene 6); web/static/story/napoleon/story.json (closing, facts); web/static/story/quellen.md (scene 6)",
+      "sources": [
+        {
+          "title": "Napoleon's Russian Campaign: From the Niemen to Moscow",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-from-the-niemen-to-moscow/",
+          "says": "Distinguishes the roughly 450,000 men of the initial June 1812 invasion force crossing into Russia from the >600,000 total mobilized troops, and documents severe summer attrition from heat, supply failure, and disease prior to winter as well as the burning of Moscow."
+        },
+        {
+          "title": "The Emperor's Samovars: Napoleon's Invasion of Russia and the Battle of Borodino (7 September 1812)",
+          "publisher": "National Army Museum (nam.ac.uk)",
+          "kind": "museum",
+          "url": "https://www.nam.ac.uk/explore/emperors-samovars",
+          "says": "Confirms combined casualties exceeding 70,000 at Borodino on 7 September 1812 and the near-total destruction of the retreating Grande Armée."
+        },
+        {
+          "title": "Battle of Borodino (7 September 1812)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Battle-of-Borodino",
+          "says": "Records over 70,000 combined French and Russian casualties at Borodino on 7 September 1812 followed by Napoleon's entry into Moscow."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected F2 and D4: distinguished the ~450,000 first wave crossing the Niemen in June 1812 from the >600,000 total campaign mobilization, and broadened summer 1812 losses beyond typhus alone to hunger, heat, and epidemic diseases."
+    },
+    {
+      "id": "napoleon-30",
+      "claim": "Coalition armies of Russia, Prussia, Austria, and Sweden defeated Napoleon at Leipzig (16–19 October 1813); Paris fell at the end of March 1814 and Napoleon abdicated in April 1814 for exile on Elba, returned in March 1815, was defeated at Waterloo on 18 June 1815 by Allied forces under Wellington and Prussian forces under Blücher, and was exiled to Saint Helena.",
+      "used_in": "content/history/napoleon/spec.json (regions.belgien, regions.sachsen, features.Leipzig 1813, features.Waterloo 1815); content/history/napoleon/dossier.md (Verlauf Phase 5); web/static/story/napoleon/film.json (scenes 7, 8); web/static/story/napoleon/story.json (closing); web/static/story/quellen.md (scenes 7, 8)",
+      "sources": [
+        {
+          "title": "Völkerschlacht bei Leipzig 1813",
+          "publisher": "Deutsches Historisches Museum / LeMO (dhm.de)",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/rueckblick/voelkerschlacht-bei-leipzig",
+          "says": "Corroborates the decisive Allied victory of Russia, Prussia, Austria, and Sweden at Leipzig (16–19 October 1813) ending Napoleonic rule in Germany."
+        },
+        {
+          "title": "1813 and the Lead-Up to the Battle of Leipzig",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/1813-and-the-lead-up-to-the-battle-of-leipzig/",
+          "says": "Confirms the Sixth Coalition buildup, Leipzig in October 1813, the fall of Paris at the end of March 1814, and Napoleon's first abdication for Elba in April 1814."
+        },
+        {
+          "title": "Battle of Waterloo (18 June 1815)",
+          "publisher": "National Army Museum (nam.ac.uk)",
+          "kind": "museum",
+          "url": "https://www.nam.ac.uk/explore/battle-waterloo",
+          "says": "Covers the Hundred Days, the 18 June 1815 defeat at Waterloo by Wellington and Blücher, and Napoleon's deportation to Saint Helena."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed across independent German, French, and British historical institutions."
+    },
+    {
+      "id": "napoleon-31",
+      "claim": "The Final Act of the Congress of Vienna (9 June 1815) established the German Confederation, united Belgium and the former Dutch Republic into the Kingdom of the Netherlands, restored Lombardy-Venetia, Tyrol, and Dalmatia to Austria, placed most of the Duchy of Warsaw under the Russian Tsar, and incorporated the Eight-Power Declaration of 8 February 1815 condemning the slave trade without setting an enforcement deadline (Annex XV).",
+      "used_in": "content/history/napoleon/spec.json (regions.suedpreussen); content/history/napoleon/dossier.md (Gewalt gegen die Bevölkerung, Wie er endete und Folgen); web/static/story/napoleon/film.json (scenes 8, 9); web/static/story/napoleon/story.json (closing); web/static/story/quellen.md (scenes 8, 9)",
+      "sources": [
+        {
+          "title": "Acte du Congrès de Vienne (9 juin 1815) et Annexe XV (Déclaration des puissances sur l'abolition de la traite des nègres, 8 février 1815)",
+          "publisher": "Wikisource treaty edition (fr.wikisource.org)",
+          "kind": "primary",
+          "url": "https://fr.wikisource.org/wiki/Trait%C3%A9_de_Vienne_(1815)",
+          "says": "Provides the full text of the 9 June 1815 Final Act of Vienna, territorial articles on Poland, Germany, Italy, and the Netherlands, and Annex XV condemning the slave trade in principle while leaving abolition timelines to individual powers."
+        },
+        {
+          "title": "Wiener Kongress 1814/15",
+          "publisher": "Deutsches Historisches Museum / LeMO (dhm.de)",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/wiener-kongress.html",
+          "says": "Details the 1814–1815 Vienna settlement creating the German Confederation and the Kingdom of the Netherlands, restoring Austrian rule in northern Italy and Dalmatia, and placing Congress Poland under Russia."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by the primary treaty text and independent museum documentation."
+    },
+    {
+      "id": "napoleon-32",
+      "claim": "After the French Republic had abolished colonial slavery on 4 February 1794, Napoleon maintained slavery where unrepealed by the Law of 20 May 1802 and violently re-established it on Guadeloupe under General Richepance (where insurgents under Louis Delgrès blew themselves up at Matouba) while failing to reconquer Saint-Domingue, which declared independence as Haiti on 1 January 1804; Great Britain's Slave Trade Act (25 March 1807, effective 1 May 1807) banned the British transatlantic slave trade while colonial slavery persisted until 1833 (and in French colonies until 1848, despite Napoleon's Hundred Days decree of 29 March 1815 against slave trading).",
+      "used_in": "content/history/napoleon/dossier.md (Gewalt gegen die Bevölkerung, Sklaverei und Rechtsungleichheit); web/static/story/napoleon/film.json (scenes 1, 9); web/static/story/napoleon/story.json (facts); web/static/story/quellen.md (scenes 1, 9)",
+      "sources": [
+        {
+          "title": "Bullet Point #9 — Why Did Napoleon Bring Back Slavery?",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bullet-point-9-why-did-napoleon-bring-back-slavery/",
+          "says": "Covers the 1794 abolition, the Law of 20 May 1802, violent re-imposition of slavery in Guadeloupe (Richepance/Delgrès), failure in Saint-Domingue leading to Haitian independence on 1 January 1804, and Napoleon's 29 March 1815 decree banning the French slave trade."
+        },
+        {
+          "title": "Parliament and the British Slave Trade (Slave Trade Act 1807)",
+          "publisher": "UK Parliament (parliament.uk)",
+          "kind": "archive",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentandempire/tradeandindustry/overview/abolition/",
+          "says": "Documents Royal Assent on 25 March 1807 and entry into force on 1 May 1807 of the Act abolishing the slave trade in the British Empire, while slavery itself remained legal until the Slavery Abolition Act 1833."
+        },
+        {
+          "title": "Jean-Jacques Dessalines (Proclamation of Haitian Independence, 1 January 1804)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Jean-Jacques-Dessalines",
+          "says": "Confirms the defeat of the French expeditionary army in Saint-Domingue in late 1803 and Dessalines's declaration of Haitian independence on 1 January 1804."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected B1 (British Slave Trade Act took effect on 1 May 1807, not 1 January 1808), F3 (Saint-Domingue declared independence as Haiti in 1804 after defeating the French expedition), and M7 (added Napoleon's 29 March 1815 slave-trade decree and continued illicit trade)."
+    },
+    {
+      "id": "napoleon-33",
+      "claim": "The Peninsular War caused at least 500,000 total deaths across Iberia, including an estimated 54,000 Spanish military and civilian deaths during the second siege of Zaragoza (December 1808 – February 1809, largely from typhus, alongside roughly 10,000 French dead), mutual counter-insurgency and guerrilla killings, and the sacking of the allied Spanish cities of Badajoz (April 1812, where incomplete parish records document over 100 killed civilians) and San Sebastián (1813) by Anglo-Portuguese troops.",
+      "used_in": "content/history/napoleon/spec.json (regions.katalonien); content/history/napoleon/dossier.md (Gewalt gegen die Bevölkerung, Sklaverei und Rechtsungleichheit); web/static/story/napoleon/film.json (scenes 4, 7); web/static/story/napoleon/story.json (facts); web/static/story/quellen.md (scenes 4, 7)",
+      "sources": [
+        {
+          "title": "Bleeding Ulcer: The Commencement and Long-Term Consequences of Guerrilla Warfare in Iberia",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/bleeding-ulcer-the-commencement-and-long-term-consequences-of-guerilla-warfare-in-iberia/",
+          "says": "Analyzes guerrilla warfare, reprisals, and catastrophic siege and civilian mortality across the Iberian Peninsula."
+        },
+        {
+          "title": "Civilian Casualties during the Sack of Badajoz 1812",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon-series.org/military-info/battles/1812/Peninsula/Badajoz/CivilianCasualtiesBadajoz/SackofBadajoz.html",
+          "says": "Lt. Col. Fernando Ortiz analyzes Badajoz diocesan parish records from 6–8 April 1812, documenting 102 dead and 23 seriously injured civilians (plus 83 other wounded) and estimating 200–280 total civilian casualties once missing parish registers are accounted for."
+        },
+        {
+          "title": "Pragmatism & discretion: Discipline in the British Army, 1808–1818 (PhD Thesis)",
+          "publisher": "University of Southampton Institutional Repository (eprints.soton.ac.uk)",
+          "kind": "scholarly",
+          "url": "https://eprints.soton.ac.uk/id/eprint/467445",
+          "says": "Zack White examines British military law and breakdowns of discipline during Peninsular War sieges, including the sacks of Badajoz (1812) and San Sebastián (1813)."
+        },
+        {
+          "title": "Peninsular War (Second Siege of Zaragoza)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Peninsular-War",
+          "says": "Documents the second siege of Zaragoza (December 1808 – February 1809) with roughly 54,000 Spanish military and civilian deaths heavily driven by epidemic disease."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected Q1.2 (replaced dead eprints.soton.ac.uk/461245 PDF URL with Zack White's verified eprint 467445 and Fernando Ortiz's verified Napoleon Series study) and D3 (specified that ~54,000 refers to estimated Spanish dead in the second siege of Zaragoza)."
+    },
+    {
+      "id": "napoleon-34",
+      "claim": "At the 2001–2002 mass grave of 1812 Grande Armée soldiers in Vilnius, a 2006 PCR study (Raoult et al.) detected epidemic typhus (Rickettsia prowazekii) and trench fever (Bartonella quintana), whereas an October 2025 ancient-DNA metagenomic study (Institut Pasteur / Barbieri et al.) identified paratyphoid fever and louse-borne relapsing fever in 13 analyzed soldiers; in 1813–1814 retreating armies spread severe typhus epidemics into German cities including Würzburg and Mainz.",
+      "used_in": "content/history/napoleon/spec.json (regions.litauen); content/history/napoleon/dossier.md (Verlauf Phase 4, Gewalt gegen die Bevölkerung); web/static/story/napoleon/film.json (scenes 6, 7); web/static/story/napoleon/story.json (facts); web/static/story/quellen.md (scenes 6, 7)",
+      "sources": [
+        {
+          "title": "Evidence for Louse-Transmitted Diseases in Soldiers of Napoleon's Grand Army in Vilnius (J. Infect. Dis. 2006; PMID 16323139)",
+          "publisher": "National Library of Medicine / PubMed (pubmed.ncbi.nlm.nih.gov)",
+          "kind": "scholarly",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16323139/",
+          "says": "Raoult et al. (2006) report PCR detection of Bartonella quintana (trench fever) and Rickettsia prowazekii (epidemic typhus) in body lice and dental pulp from the 1812 Vilnius mass grave."
+        },
+        {
+          "title": "Study suggests two unsuspected pathogens struck Napoleon's army during retreat from Russia in 1812 (Barbieri et al., Current Biology, October 2025)",
+          "publisher": "Institut Pasteur (pasteur.fr)",
+          "kind": "scholarly",
+          "url": "https://www.pasteur.fr/en/press-area/press-documents/study-suggests-two-unsuspected-pathogens-struck-napoleons-army-during-retreat-russia-1812",
+          "says": "Ancient-DNA sequencing of teeth from 13 soldiers in the Vilnius grave identified Salmonella enterica Paratyphi C (paratyphoid fever) and Borrelia recurrentis (louse-borne relapsing fever) without detecting Rickettsia prowazekii in those 13 samples."
+        },
+        {
+          "title": "Napoleon's Russian Campaign: The Retreat (and 1813–1814 epidemic spread)",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-the-retreat/",
+          "says": "Documents mass mortality from cold, hunger, and epidemic disease in Vilnius in December 1812 and the subsequent spread of typhus with retreating troops into Germany (including Mainz in 1813–1814)."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected F6 and Q2.6: clearly separated the 2006 PCR findings (typhus and trench fever) from the 2025 Pasteur metagenomic findings (paratyphoid and relapsing fever)."
+    },
+    {
+      "id": "napoleon-35",
+      "claim": "While the Code civil of 21 March 1804 established legal equality for male citizens and Napoleonic rule extended Jewish civil emancipation into parts of Germany and Italy (followed by Prussia's edict of 11 March 1812), the Code civil curtailed 1792 divorce rights and subordinated married women to their husbands, Napoleon's 'Infamous Decree' of 17 March 1808 restricted Jewish trade, credit, and settlement for ten years, and after 1815 several German states (under weakened Article 16 of the Federal Act) and the restored Papal States revoked Jewish emancipation.",
+      "used_in": "content/history/napoleon/dossier.md (Gewalt gegen die Bevölkerung, Sklaverei und Rechtsungleichheit, Streitfragen 3); web/static/story/napoleon/film.json (scenes 5, 9); web/static/story/napoleon/story.json (facts); web/static/story/quellen.md (scenes 5, 9)",
+      "sources": [
+        {
+          "title": "Code civil des Français (1804, primary edition)",
+          "publisher": "Wikisource legal edition (fr.wikisource.org)",
+          "kind": "primary",
+          "url": "https://fr.wikisource.org/wiki/Code_civil_des_Fran%C3%A7ais_1804",
+          "says": "Contains the 1804 articles establishing equality of male citizens while restricting revolutionary divorce provisions and subordinating married women to marital authority (puissance maritale, Articles 213–217)."
+        },
+        {
+          "title": "A Close-Up on the Great Sanhedrin: Jews During the Empire (17 March 1808 Decree)",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/a-close-up-on-the-great-sanhedrin-jews-during-the-empire/",
+          "says": "Documents the 1806–1807 Grand Sanhedrin and Napoleon's 17 March 1808 decree curtailing Jewish commercial, lending, and settlement rights for ten years."
+        },
+        {
+          "title": "German Federal Act (8 June 1815, Article 16)",
+          "publisher": "German History in Documents and Images (germanhistorydocs.org)",
+          "kind": "primary",
+          "url": "https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/ghdi:document-233",
+          "says": "Provides the 1815 German Federal Act including the altered wording of Article 16 ('by the states' rather than 'in the states') used by German cities and states to roll back French-era Jewish civic rights."
+        },
+        {
+          "title": "Edikt betreffend die bürgerlichen Verhältnisse der Juden in dem Preußischen Staate (11. März 1812)",
+          "publisher": "verfassungen.de legal archive (verfassungen.de)",
+          "kind": "primary",
+          "url": "https://www.verfassungen.de/preussen/juden12.htm",
+          "says": "Provides the full text of Prussia's 11 March 1812 emancipation edict granting Jews state citizenship while reserving state offices."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by primary legal texts and independent French, German, and American historical institutions."
+    },
+    {
+      "id": "napoleon-36",
+      "claim": "Jacques Houdaille's 1972 demographic sampling of French military registers for the Consulate and First Empire (1800–1815) identified about 439,000 documented deaths in combat and hospitals and estimated roughly 900,000 to 1,000,000 total French military dead including missing over 1800–1815, while historians debate total European losses across the wars, with estimates ranging around 2.5 to 3.5 million military deaths and upward of one million civilian deaths.",
+      "used_in": "content/history/napoleon/dossier.md (Was unter Historikern umstritten ist 5); web/static/story/napoleon/film.json (scene 9); web/static/story/napoleon/story.json (facts); web/static/story/quellen.md (scene 9)",
+      "sources": [
+        {
+          "title": "Pertes de l'armée de terre sous le premier Empire, d'après les registres matricules (Population, 27-1, 1972, pp. 27–50)",
+          "publisher": "Persée scholarly archive / INED (persee.fr)",
+          "kind": "scholarly",
+          "url": "https://www.persee.fr/doc/pop_0032-4663_1972_num_27_1_15097",
+          "says": "Houdaille's original 1:500 sampling of matriculation registers for 1800–1815 (within France's 1815 borders) finds ~439,000 recorded combat and hospital deaths and estimates roughly 900,000–1,000,000 total French military deaths once unreturned missing men are included."
+        },
+        {
+          "title": "The Human Cost of the Napoleonic Wars",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/the-human-cost-of-the-napoleonic-wars/",
+          "says": "Summarizes Houdaille's 1800–1815 register findings (900,000–1,000,000 French dead under Consulate and Empire) alongside disputed European military fatality estimates of roughly 2.5–3.5 million and uncertain civilian losses of one million or more."
+        },
+        {
+          "title": "Napoleonic Wars",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Napoleonic-Wars",
+          "says": "Discusses the heavy and imperfectly recorded human toll of the wars across Europe, with disease causing far more military deaths than battle."
+        }
+      ],
+      "status": "disputed",
+      "note": "Corrected F8 and D5: fixed Houdaille's timeframe to 1800–1815 (Consulate and First Empire, not 1792–1815) and marked status as disputed because total European military and civilian death tolls remain debated estimates in scholarship (told explicitly as estimates in film.json, story.json, and dossier.md)."
+    },
+    {
+      "id": "napoleon-37",
+      "claim": "Following his second abdication after Waterloo in June 1815, Napoleon boarded HMS Bellerophon off Rochefort on 15 July 1815 (where Charles Lock Eastlake sketched him in Plymouth Sound) and was deported by Great Britain to exile on Saint Helena, where he died in May 1821.",
+      "used_in": "web/static/story/napoleon/film.json (scene 8); web/static/story/quellen.md (scene 8); content/history/napoleon/pictures.md (scene 8)",
+      "sources": [
+        {
+          "title": "Napoleon on Board the Bellerophon in Plymouth Sound (BHC2901)",
+          "publisher": "Royal Museums Greenwich (rmg.co.uk)",
+          "kind": "museum",
+          "url": "https://www.rmg.co.uk/stories/blog/bellerophon-napoleon-plymouth-sound",
+          "says": "Documents Napoleon's surrender aboard HMS Bellerophon off Rochefort on 15 July 1815, Eastlake's eyewitness sketches in Plymouth Sound, and his transfer for deportation to Saint Helena."
+        },
+        {
+          "title": "Napoleon and St Helena: Volume 1 (1800 – 15 October 1815)",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/napoleon-and-st-helena-volume-1-1800-15-october-1815/",
+          "says": "Chronicles Napoleon's journey to Rochefort, British custody aboard Bellerophon, deportation to Saint Helena arriving in October 1815, and death in exile in 1821."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Fixed Q2.2 by separating Fondation Napoléon from Britannica; confirmed by two independent institutions."
+    },
+    {
+      "id": "napoleon-38",
+      "claim": "In November 1869 French engineer Charles Joseph Minard published his statistical flow map (Carte figurative) visualizing how Napoleon's main 1812 wing shrank from 422,000 crossing the Niemen to 100,000 at Moscow during the summer advance and 10,000 returning.",
+      "used_in": "content/history/napoleon/pictures.md (scene 6); content/history/napoleon/dossier.md (Verlauf Phase 4)",
+      "sources": [
+        {
+          "title": "Carte figurative des pertes successives en hommes de l'Armée Française dans la campagne de Russie 1812–1813 (20 November 1869)",
+          "publisher": "Wikimedia Commons archival lithograph reproduction (commons.wikimedia.org)",
+          "kind": "primary",
+          "url": "https://commons.wikimedia.org/wiki/File:Minard.png",
+          "says": "Reproduces Minard's signed and dated Paris lithograph of 20 November 1869 plotting troop strength bands (422,000 at the Niemen, 100,000 at Moscow, 10,000 returning) and winter temperatures."
+        },
+        {
+          "title": "Napoleon's Russian Campaign: The Retreat",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-the-retreat/",
+          "says": "Corroborates the massive summer and autumn attrition of the central invasion wing prior to and during the Berezina crossing and December exit from Russia."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by the digitized 1869 primary lithograph and independent scholarly campaign chronology."
+    },
+    {
+      "id": "napoleon-39",
+      "claim": "In March 1809 Tsar Alexander I convened the Diet of Porvoo (Borgå) establishing Russian-occupied Finland as an autonomous Grand Duchy before Sweden formally ceded Finland in the Treaty of Fredrikshamn (Hamina) on 17 September 1809, as depicted in Emanuel Thelning's 1812 painting.",
+      "used_in": "content/history/napoleon/pictures.md (scene 5); web/static/story/napoleon/film.json (scene 5); web/static/story/quellen.md (scene 5)",
+      "sources": [
+        {
+          "title": "Treaty of Hamina (17 September 1809)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/topic/Treaty-of-Hamina",
+          "says": "Confirms the Russian conquest of Finland from Sweden in 1808–1809 and its incorporation into the Russian Empire as the autonomous Grand Duchy of Finland."
+        },
+        {
+          "title": "Porvoon valtiopäivät 1809 by Emanuel Thelning (1812, Porvoo Cathedral Chapter)",
+          "publisher": "Wikimedia Commons museum documentation (commons.wikimedia.org)",
+          "kind": "museum",
+          "url": "https://commons.wikimedia.org/wiki/File:Porvoon_valtiop%C3%A4iv%C3%A4t_1809_by_Emanuel_Thelning.jpg",
+          "says": "Documents Emanuel Thelning's 1812 painting of Alexander I opening the Diet of Porvoo in March 1809, preserved by the Porvoo Cathedral Chapter."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by independent encyclopedic and museum documentation."
+    },
+    {
+      "id": "napoleon-40",
+      "claim": "Upon learning of Napoleon's escape from Elba and landing in France in March 1815, the eight signatory powers at the Congress of Vienna issued a declaration on 13 March 1815 outlawing him as an enemy and disturber of the tranquility of the world.",
+      "used_in": "web/static/story/napoleon/film.json (scene 8); web/static/story/quellen.md (scene 8)",
+      "sources": [
+        {
+          "title": "Declaration of the Powers Against Napoleon (Vienna, 13 March 1815)",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "primary",
+          "url": "https://www.napoleon-series.org/research/government/c_1815declaration1.html",
+          "says": "Provides the primary text of the 13 March 1815 declaration of the eight powers at Vienna placing Napoleon outside civil and social relations for breaking the 1814 convention."
+        },
+        {
+          "title": "Die Schlacht bei Waterloo (18. Juni 1815) und die Hundert Tage",
+          "publisher": "Deutsches Historisches Museum / LeMO (dhm.de)",
+          "kind": "museum",
+          "url": "https://www.dhm.de/lemo/kapitel/vormaerz-und-revolution/wiener-kongress/schlacht-bei-waterloo.html",
+          "says": "Documents Napoleon's March 1815 return from Elba, his immediate outlawing by the powers assembled at Vienna, and his June 1815 campaign in Belgium."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Confirmed by primary diplomatic declaration and independent German historical museum account."
+    },
+    {
+      "id": "napoleon-41",
+      "claim": "After Waterloo, the Second Treaty of Paris of 20 November 1815 rolled France back from the 1792 frontiers granted in May 1814 to its frontiers of 1790 (with minor specified adjustments, stripping border fortresses such as Saarlouis and Landau), while Prussia gained large territories on the Rhine, in Westphalia, and in northern Saxony.",
+      "used_in": "content/history/napoleon/dossier.md (Wie er endete und Folgen); web/static/story/napoleon/film.json (scene 9); web/static/story/napoleon/story.json (closing); web/static/story/quellen.md (scene 9)",
+      "sources": [
+        {
+          "title": "Treaty of Paris (20 November 1815, primary text)",
+          "publisher": "Wikisource treaty edition (en.wikisource.org)",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Treaty_of_Paris_(1815)",
+          "says": "Article I stipulates that the frontiers of France shall be the same as they were in the year 1790 save specified modifications, detaching border fortresses including Philippeville, Mariembourg, Saarlouis, and Landau."
+        },
+        {
+          "title": "Die Neuordnung Europas von 1814/15",
+          "publisher": "Die Welt der Habsburger (habsburger.net)",
+          "kind": "museum",
+          "url": "https://www.habsburger.net/de/kapitel/die-neuordnung-europas-von-181415",
+          "says": "Summarizes the 1815 post-Napoleonic settlement reducing France to pre-war borders, enlarging Prussia on the Rhine and in Saxony, and restoring Austrian rule in northern Italy."
+        },
+        {
+          "title": "Congress of Vienna",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Congress-of-Vienna",
+          "says": "Confirms the 1815 territorial settlement and the Second Peace of Paris of 20 November 1815 reducing France to its 1790 borders."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected Q1.1 (replaced dead URL c_paris1815_1.html with the verified Wikisource edition of the 20 November 1815 Treaty of Paris) and Q2.2 (separated habsburger.net from dhm.de)."
+    },
+    {
+      "id": "napoleon-42",
+      "claim": "Created as a secular Electorate for Archduke Ferdinand III in 1803 outside the Austrian Empire, Salzburg was first annexed by Austria in the Treaty of Pressburg (26 December 1805), transferred to Bavaria in 1809/1810, and returned to Austria (east of the Salzach and Saalach, without the Rupertiwinkel) by the Treaty of Munich on 14 April 1816.",
+      "used_in": "content/history/napoleon/dossier.md (Grenzen und Mächte vom Sommer 1805, Wie er endete und Folgen)",
+      "sources": [
+        {
+          "title": "Treaty of Pressburg (26 December 1805, primary text)",
+          "publisher": "The Napoleon Series (napoleon-series.org)",
+          "kind": "primary",
+          "url": "https://www.napoleon-series.org/research/government/c_pressburg1.html",
+          "says": "Documents the transfer of the Electorate of Salzburg and Berchtesgaden to the Austrian Empire in December 1805 while compensating Elector Ferdinand with Würzburg."
+        },
+        {
+          "title": "Salzachkreis (1810–1816) und Vertrag von München (14. April 1816)",
+          "publisher": "Historisches Lexikon Bayerns (historisches-lexikon-bayerns.de)",
+          "kind": "scholarly",
+          "url": "https://www.historisches-lexikon-bayerns.de/Lexikon/Salzachkreis_(1810-1816)",
+          "says": "Details Bavarian rule over Salzburg from 1810 and the Treaty of Munich of 14 April 1816 transferring the main part of Salzburg (excluding the Rupertiwinkel west of the Salzach and Saalach) back to Austria."
+        }
+      ],
+      "status": "corrected",
+      "note": "Added for B2 and F7: corrects Salzburg's status in August 1805 and specifies the 14 April 1816 Treaty of Munich."
+    },
+    {
+      "id": "napoleon-43",
+      "claim": "During the wars of 1806–1813 the Ottoman Empire experienced the overthrow of reformist Sultan Selim III in May 1807, fought the Anglo-Ottoman War of 1807–1809 (repulsing Admiral Duckworth's Dardanelles squadron and the British Alexandria expedition in 1807), and violently reconquered insurgent Serbia in 1813.",
+      "used_in": "content/history/napoleon/spec.json (regions.serbien, regions.rumelien); content/history/napoleon/dossier.md (Verlauf Phase 2, Gewalt gegen die Bevölkerung)",
+      "sources": [
+        {
+          "title": "Selim III, Ottoman Sultan",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Selim-III",
+          "says": "Covers Selim III's Nizam-ı Cedid military reforms, French diplomacy under Sebastiani, the 1806–1807 war with Russia and Britain, and Selim's overthrow by a Janissary revolt in May 1807."
+        },
+        {
+          "title": "Sir John Thomas Duckworth's Action in the Dardanelles, 19 February 1807",
+          "publisher": "Royal Museums Greenwich (rmg.co.uk)",
+          "kind": "museum",
+          "url": "https://www.rmg.co.uk/collections/objects/search/Sir-John-Thomas-Duckworths-action-in-the-Dardanelles-19-February-1807",
+          "says": "Documents the February–March 1807 British naval forcing of the Dardanelles during the Anglo-Ottoman War of 1807–1809."
+        },
+        {
+          "title": "Karađorđe (Ottoman suppression of the First Serbian Uprising in 1813)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/biography/Karadjordje",
+          "says": "Confirms that after Russia withdrew troops in 1812 to face Napoleon, Ottoman armies crushed the First Serbian Uprising in 1813."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added for M1 (Ottoman perspective 1806–1813)."
+    },
+    {
+      "id": "napoleon-44",
+      "claim": "Economic warfare between Napoleon's Continental System and Britain's retaliatory Orders in Council, combined with Royal Navy impressment of sailors from neutral vessels, helped trigger the Anglo-American War of 1812–1815 while Britain seized overseas French and Dutch colonies including the Cape Colony (1806), Mauritius (1810), and Java (1811).",
+      "used_in": "content/history/napoleon/dossier.md (Warum dieser Krieg und dieser Ausschnitt, Verlauf Phase 4, Folgen)",
+      "sources": [
+        {
+          "title": "War of 1812–1815 / Napoleonic Wars and the United States",
+          "publisher": "Office of the Historian, U.S. Department of State (history.state.gov)",
+          "kind": "archive",
+          "url": "https://history.state.gov/milestones/1801-1829/war-of-1812",
+          "says": "Explains how British Orders in Council enforcing the blockade against Napoleonic Europe and Royal Navy impressment of seamen led the United States to declare war on Great Britain in June 1812."
+        },
+        {
+          "title": "War of 1812 / Napoleonic Wars (colonial campaigns)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/War-of-1812",
+          "says": "Documents the maritime origins and 1812–1815 course of the Anglo-American war alongside British global naval and colonial operations during the Napoleonic Wars."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added for M2 (global maritime and colonial dimension)."
+    },
+    {
+      "id": "napoleon-45",
+      "claim": "In the Duchy of Warsaw (1807–1815), Napoleon's 1807 constitution abolished peasant serfdom in law (while leaving land ownership with the nobility) and introduced the Code civil, while tens of thousands of Polish troops fought for Napoleon in Spain, Russia, and Germany before the 1815 Congress of Vienna partitioned Polish lands again without restoring an independent state.",
+      "used_in": "content/history/napoleon/spec.json (regions.suedpreussen); content/history/napoleon/dossier.md (Verlauf Phase 2, Gewalt gegen die Bevölkerung, Folgen)",
+      "sources": [
+        {
+          "title": "Duchy of Warsaw",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Duchy-of-Warsaw",
+          "says": "Details the 1807 constitution abolishing serfdom and introducing the Napoleonic Code, heavy Polish military mobilization and losses in 1808–1814, and the 1815 partition creating Russian-ruled Congress Poland."
+        },
+        {
+          "title": "Poland Through the Ages (Napoleonic Era and Duchy of Warsaw)",
+          "publisher": "Fondation Napoléon (napoleon.org)",
+          "kind": "scholarly",
+          "url": "https://www.napoleon.org/en/history-of-the-two-empires/articles/poland-through-the-ages/",
+          "says": "Covers Polish hopes for national restoration under Napoleon, Polish troop contributions in Spain and the 1812 campaign, and the 1815 Vienna settlement."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added for M3 (Polish social and military perspective)."
+    },
+    {
+      "id": "napoleon-46",
+      "claim": "Resisting Denmark's cession of Norway to Sweden in the Treaty of Kiel (14 January 1814), a Norwegian constituent assembly at Eidsvoll adopted a liberal constitution on 17 May 1814 and proclaimed independence; after a brief war with Sweden in summer 1814, the Convention of Moss (August 1814) preserved Norway's constitution and internal self-government within a personal union under the Swedish crown.",
+      "used_in": "content/history/napoleon/spec.json (regions.norwegen); content/history/napoleon/dossier.md (Wie er endete und Folgen)",
+      "sources": [
+        {
+          "title": "Norway: The Treaty of Kiel and the Constitution of 1814",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/place/Norway/The-Treaty-of-Kiel",
+          "says": "Describes Norwegian resistance to the January 1814 Treaty of Kiel, the Eidsvoll Constitution of 17 May 1814, the brief war with Bernadotte's Swedish forces, and the August 1814 Convention of Moss preserving the constitution in personal union."
+        },
+        {
+          "title": "The Constitution of Norway (adopted at Eidsvoll on 17 May 1814)",
+          "publisher": "Stortinget — Norwegian Parliament (stortinget.no)",
+          "kind": "archive",
+          "url": "https://www.stortinget.no/en/In-English/The-Storting/News-archive/2019-2020/amendments-to-the-constitution/",
+          "says": "Confirms the adoption of Norway's Constitution by the Constituent Assembly at Eidsvoll on 17 May 1814 and its continued validity following the 1814 union settlement with Sweden."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Added for M4 (Norwegian 1814 resistance and Eidsvoll Constitution)."
+    }
+  ]
+}

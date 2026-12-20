@@ -1,0 +1,2068 @@
+{
+  "id": "mongolen",
+  "version": 1,
+  "title": "Die Eroberungen der Mongolen",
+  "war": {
+    "name": "Mongolische Eroberungen in Eurasien",
+    "from": "1206",
+    "to": "1260",
+    "start_situation": "Frühjahr 1219, vor Dschingis Khans Aufbruch gegen das Choresmische Reich"
+  },
+  "window": {
+    "west": 20.5,
+    "east": 130.5,
+    "south": 20.0,
+    "north": 62.5
+  },
+  "options": {
+    "landCells": 2050,
+    "reachKm": 520,
+    "mountainCost": 2,
+    "island": 1.5
+  },
+  "design_notes": [
+    "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und See); was dort nicht steht, ist im Spiel nicht benachbart.",
+    "Die Karte zeigt die Ausgangslage vom Frühjahr 1219: Nach der Annexion Qara Chitais (1218) und dem Mord an der mongolischen Handelskarawane in Otrar (1218) grenzt das Mongolenreich unmittelbar an das Choresmische Reich auf dem Höhepunkt seiner Macht, während Muqali seit 1217 als Vizekönig (Guowang) den Krieg gegen die nach Bianliang ausgewichene Jin-Dynastie führt.",
+    "Die Fürstentümer der Rus und die Stammesverbände der Kiptschaken und Kumanen besaßen jeweils keine einheitliche Zentralregierung; sie sind für das Spiel als je eine Seite zusammengefasst, die Kiptschaken als kleinere Partei (minor: true).",
+    "Eigenständige Reiche und Herrschaften des Frühjahrs 1219 – darunter das Westliche Xia der Tanguten, Puxian Wannus Östliches Xia (Dongxia), Goryeo, Tibet, das Königreich Dali, Wolgabulgarien, das Aserbaidschan der Eldigüziden, Georgien, das Sultanat Rum, das Abbasiden-Kalifat in Bagdad und das ayyubidische Syrien – gehören zur Seite 'neutral' (Unabhängige).",
+    "Die Truppenstärken (1 bis 7) gleichen die strategische Ausgangslage für das Spiel aus und stellen keine unmittelbaren Heereszahlen dar (siehe dossier.md).",
+    "Ausschnitt und Zusatzpunkte ('points'), 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Die Flächen sind Spielflächen und keine vermessenen Grenzen; an den Rändern enden sie nach einer festen Entfernung (reachKm), das Land dahinter ist Umgebung.",
+    "Die Truppenzahlen und zwei Gruppenboni sind nach Probepartien der Computer angepasst und keine Heeresstärken; kein Gebiet hat den Besitzer gewechselt.",
+    "Steppe, Waldland und Hochland hatten keine festen Grenzen: Ihre Ränder auf dem Brett sind Spielgrenzen.",
+    "Die Karte hat keine Bündnisse: Das Zweckbündnis der Mongolen mit den Südlichen Song gegen Jin (1233–1234) zerbrach schon 1234/35, und die Gegner der Mongolen handelten bis auf das kurze Zusammengehen von Rus und Kiptschaken 1223 nicht gemeinsam. Jede Macht spielt für sich; das Mongolenreich ist die stärkste."
+  ],
+  "editions": {
+    "_": "Änderungen an der fertigen Karte für neue Partien (web/static/maps/edition.js); die übrige Datei beschreibt Fassung 1, mit der ältere Partien weiterlaufen. tools/build_map.py liest diesen Abschnitt nicht.",
+    "4": {"groups_split": [{"group": "steppe", "into": [{"name": "Kiptschakische Steppe und Wolga", "bonus": 2, "regions": ["ostkiptschak", "untere_wolga", "wolgabulgarien"]}, {"name": "Kumanien und Alanien", "bonus": 2, "regions": ["donsteppe", "pontische_steppe"]}], "note": "Kumanien: lateinischer Name der westlichen Kiptschak-Lande in der pontischen Steppe; Alanien am Nordkaukasus"}]}
+  },
+  "sides": [
+    {
+      "id": "mongolen",
+      "name": "Mongolisches Reich",
+      "colour": "#2b6cb0",
+      "leader": "Dschingis Khan (Temüdschin); später Ögedei, Güyük und Möngke Khan",
+      "human": true
+    },
+    {
+      "id": "choresm",
+      "name": "Choresmisches Reich",
+      "colour": "#1f8a70",
+      "leader": "Choresm-Schah Ala ad-Din Muhammad II., ab 1220/21 Dschalal ad-Din Mengübirti",
+      "human": false
+    },
+    {
+      "id": "jin",
+      "name": "Jin-Dynastie",
+      "colour": "#d4a017",
+      "leader": "Kaiser Xuanzong, ab 1224 Kaiser Aizong, in Bianliang (Kaifeng)",
+      "human": false
+    },
+    {
+      "id": "song",
+      "name": "Südliche Song-Dynastie",
+      "colour": "#c0392b",
+      "leader": "Kaiser Ningzong, ab 1224 Kaiser Lizong, in Lin'an (Hangzhou)",
+      "human": false
+    },
+    {
+      "id": "rus",
+      "name": "Fürstentümer der Rus",
+      "colour": "#7b3f9e",
+      "leader": "Großfürst Juri II. von Wladimir-Susdal; Mstislaw Mstislawitsch von Galitsch, Mstislaw III. von Kiew",
+      "human": false
+    },
+    {
+      "id": "kiptschaken",
+      "name": "Kiptschaken und Kumanen",
+      "colour": "#c96a2b",
+      "leader": "Stammesverbände der Polowzer ohne Zentralgewalt; im Westen Khan Köten (Kotjan)",
+      "human": false,
+      "minor": true
+    },
+    {
+      "id": "neutral",
+      "name": "Unabhängige",
+      "colour": "#8a8478",
+      "leader": "",
+      "human": false,
+      "neutral": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "mongolei",
+      "name": "Mongolei und Sibirien",
+      "bonus": 5
+    },
+    {
+      "id": "nordchina",
+      "name": "Nordchina und Mandschurei",
+      "bonus": 6
+    },
+    {
+      "id": "suedchina",
+      "name": "Südchina und Hochasien",
+      "bonus": 5
+    },
+    {
+      "id": "zentralasien",
+      "name": "Zentralasien",
+      "bonus": 5
+    },
+    {
+      "id": "iran",
+      "name": "Iran und Chorasan",
+      "bonus": 5
+    },
+    {
+      "id": "vorderasien",
+      "name": "Vorderasien und Kaukasus",
+      "bonus": 3
+    },
+    {
+      "id": "steppe",
+      "name": "Kiptschakische Steppe und Wolga",
+      "bonus": 4
+    },
+    {
+      "id": "rus",
+      "name": "Fürstentümer der Rus",
+      "bonus": 3
+    }
+  ],
+  "regions": [
+    {
+      "id": "onon_keruelen",
+      "name": "Onon und Kerülen",
+      "lon": 111.5,
+      "lat": 48.2,
+      "group": "mongolei",
+      "holder": "mongolen",
+      "strength": 5,
+      "note": "Stammland der Mongolen; an den Quellen des Onon rief der Kurultai von 1206 Temüdschin als Dschingis Khan aus.",
+      "points": [
+        [
+          116.8,
+          47.4
+        ]
+      ]
+    },
+    {
+      "id": "orchon",
+      "name": "Orchontal und Karakorum",
+      "lon": 102.8,
+      "lat": 47.2,
+      "group": "mongolei",
+      "holder": "mongolen",
+      "strength": 4,
+      "note": "Altes Herrschaftszentrum der Steppe am Orchon; um 1220 Nachschublager, ab 1235 unter Ögedei ummauerte Reichshauptstadt Karakorum."
+    },
+    {
+      "id": "waldvoelker",
+      "name": "Land der Waldvölker",
+      "lon": 97.0,
+      "lat": 52.2,
+      "group": "mongolei",
+      "holder": "mongolen",
+      "strength": 1,
+      "note": "Taiga- und Gebirgstäler der Oiraten und Jenissei-Kirgisen westlich des Baikalsees; 1207 durch Dschingis Khans ältesten Sohn Dschötschi unterworfen.",
+      "points": [
+        [
+          91.5,
+          53.6
+        ],
+        [
+          103.5,
+          53.6
+        ]
+      ],
+      "weight": 0.85
+    },
+    {
+      "id": "altai",
+      "name": "Altai und Naimanenland",
+      "lon": 95.2,
+      "lat": 46.8,
+      "group": "mongolei",
+      "holder": "mongolen",
+      "strength": 5,
+      "note": "Früheres Gebiet der 1204 besiegten Naimanen; Ausgangsraum des mongolischen Aufmarsches nach Westen."
+    },
+    {
+      "id": "irtysch",
+      "name": "Irtysch und Westsibirien",
+      "lon": 80.5,
+      "lat": 49.2,
+      "group": "mongolei",
+      "holder": "mongolen",
+      "strength": 4,
+      "note": "Kernraum des Ulus Dschötschi; am Irtysch sammelte Dschingis Khan im Sommer 1219 das Hauptheer für den Feldzug gegen Choresm.",
+      "points": [
+        [
+          76.0,
+          51.0
+        ],
+        [
+          85.0,
+          52.0
+        ]
+      ]
+    },
+    {
+      "id": "yinshan",
+      "name": "Yinshan und Öngütland",
+      "lon": 111.2,
+      "lat": 41.8,
+      "group": "mongolei",
+      "holder": "mongolen",
+      "strength": 2,
+      "note": "Steppensaum nördlich von Shanxi, Heimat der früh mit Dschingis Khan verbündeten christlich-türkischen Öngüt; 1211 Durchbruch bei Yehuling gegen Jin."
+    },
+    {
+      "id": "mandschurei",
+      "name": "Östliche Mandschurei (Dongxia)",
+      "lon": 127.2,
+      "lat": 44.3,
+      "group": "nordchina",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Stammland der Jurchen; der abgefallene Jin-Feldherr Puxian Wannu gründete hier 1215 sein eigenes Reich Östliches Xia, das Güyük 1233 zerschlug.",
+      "points": [
+        [
+          124.6,
+          46.4
+        ]
+      ]
+    },
+    {
+      "id": "liaodong",
+      "name": "Liaodong",
+      "lon": 122.8,
+      "lat": 42.0,
+      "group": "nordchina",
+      "holder": "mongolen",
+      "strength": 2,
+      "note": "Ebene am Liao-Fluss; der Kitan-Adlige Yelü Liuge erhob sich 1212 gegen Jin, huldigte Dschingis Khan und regierte hier als mongolischer Vasall.",
+      "points": [
+        [
+          121.6,
+          44.4
+        ]
+      ]
+    },
+    {
+      "id": "goryeo",
+      "name": "Goryeo",
+      "lon": 127.4,
+      "lat": 37.2,
+      "group": "nordchina",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Koreanisches Königreich unter der Choe-Militärherrschaft; wehrte sich ab 1231 von der Insel Ganghwa aus jahrzehntelang gegen mongolische Invasionen bis zur Unterwerfung 1259.",
+      "points": [
+        [
+          127.0,
+          40.0
+        ],
+        [
+          128.6,
+          35.8
+        ]
+      ]
+    },
+    {
+      "id": "zhongdu",
+      "name": "Zhongdu (Yanjing)",
+      "lon": 115.8,
+      "lat": 40.1,
+      "group": "nordchina",
+      "holder": "mongolen",
+      "strength": 5,
+      "note": "Bis 1214 Hauptresidenz der Jin-Dynastie, 1215 ausgehungert, erobert und geplündert; 1219 Sitz des mongolischen Vizekönigs Muqali."
+    },
+    {
+      "id": "hedong",
+      "name": "Shanxi (Hedong)",
+      "lon": 112.3,
+      "lat": 37.5,
+      "group": "nordchina",
+      "holder": "mongolen",
+      "strength": 2,
+      "note": "Bergland östlich des Gelben Flusses mit Taiyuan und Pingyang, die Muqali 1218 einnahm, während lokale Jin-Herren weiter Widerstand leisteten."
+    },
+    {
+      "id": "shandong",
+      "name": "Shandong",
+      "lon": 118.0,
+      "lat": 36.3,
+      "group": "nordchina",
+      "holder": "jin",
+      "strength": 4,
+      "note": "Nominell unter Jin-Präfekturen, seit 1214/15 vom Bauernaufstand der «Rotröcke» und ab 1218 von Song-Vorstößen erschüttert; 1220–1221 von Muqali unterworfen."
+    },
+    {
+      "id": "bianliang",
+      "name": "Henan und Bianliang",
+      "lon": 114.0,
+      "lat": 34.4,
+      "group": "nordchina",
+      "holder": "jin",
+      "strength": 7,
+      "note": "Seit 1214 neue Hauptstadt der Jin in Bianliang (Kaifeng); fiel 1233 nach langer Belagerung, das letzte Aufgebot der Dynastie endete 1234 im nahen Caizhou.",
+      "points": [
+        [
+          115.2,
+          33.6
+        ],
+        [
+          112.6,
+          34.0
+        ]
+      ],
+      "weight": 1.3
+    },
+    {
+      "id": "guanzhong",
+      "name": "Guanzhong (Shaanxi)",
+      "lon": 109.5,
+      "lat": 34.5,
+      "group": "nordchina",
+      "holder": "jin",
+      "strength": 6,
+      "note": "Weital um Jingzhao (Chang'an), nach Osten durch die Festung Tongguan geschützt; hielt den Mongolen bis zur Umgehung von 1231–1232 stand.",
+      "points": [
+        [
+          109.4,
+          36.4
+        ]
+      ]
+    },
+    {
+      "id": "qinfeng",
+      "name": "Qin-Feng (West-Shaanxi)",
+      "lon": 105.2,
+      "lat": 35.4,
+      "group": "nordchina",
+      "holder": "jin",
+      "strength": 5,
+      "note": "Westliche Grenzprovinz der Jin um Fengxiang und Qinzhou zwischen Tanguten und Song; widerstand Muqalis Belagerung 1222–1223 und fiel erst 1231."
+    },
+    {
+      "id": "xixia",
+      "name": "Westliches Xia (Tanguten)",
+      "lon": 103.8,
+      "lat": 38.6,
+      "group": "suedchina",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Tangutenreich um Xingqing und den Hexi-Korridor; 1210 tributpflichtig, verweigerte 1219 Hilfstruppen gegen Choresm und wurde 1226–1227 völlig zerstört.",
+      "points": [
+        [
+          100.5,
+          39.2
+        ],
+        [
+          107.3,
+          38.8
+        ]
+      ]
+    },
+    {
+      "id": "tibet",
+      "name": "Tibet",
+      "lon": 93.8,
+      "lat": 31.4,
+      "group": "suedchina",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "In Kloster- und Adelsherrschaften geteiltes Hochland; 1240 erster mongolischer Vorstoß, 1247 Einigung Sakya Panditas mit Prinz Köden in Liangzhou.",
+      "weight": 0.85
+    },
+    {
+      "id": "dali",
+      "name": "Königreich Dali",
+      "lon": 101.2,
+      "lat": 25.8,
+      "group": "suedchina",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Unabhängiges buddhistisches Königreich des Hauses Duan in Yunnan; 1253–1254 durch Kublai und Uriyangkhadai erobert, um die Song von Südwesten zu umfassen."
+    },
+    {
+      "id": "sichuan",
+      "name": "Sichuan",
+      "lon": 105.2,
+      "lat": 30.5,
+      "group": "suedchina",
+      "holder": "song",
+      "strength": 5,
+      "note": "Durch Bergfestungen gesicherte Westprovinz der Südlichen Song; vor der Festung Diaoyucheng starb im August 1259 Großkhan Möngke."
+    },
+    {
+      "id": "jinghu",
+      "name": "Jinghu und Xiangyang",
+      "lon": 112.2,
+      "lat": 30.8,
+      "group": "suedchina",
+      "holder": "song",
+      "strength": 6,
+      "note": "Mittlerer Jangtse und Han-Fluss mit der Doppelfestung Xiangyang–Fancheng, dem Schlüssel zur Verteidigung der Südlichen Song.",
+      "weight": 1.15
+    },
+    {
+      "id": "huainan",
+      "name": "Huainan",
+      "lon": 117.0,
+      "lat": 32.3,
+      "group": "suedchina",
+      "holder": "song",
+      "strength": 4,
+      "note": "Befestigtes Grenzland der Song zwischen Huai und Jangtse; Schauplatz des Jin-Song-Krieges 1217–1224 und ab 1235 Abwehrfront gegen die Mongolen.",
+      "weight": 1.25
+    },
+    {
+      "id": "jiangnan",
+      "name": "Jiangnan und Lin'an",
+      "lon": 119.3,
+      "lat": 28.9,
+      "group": "suedchina",
+      "holder": "song",
+      "strength": 7,
+      "note": "Wirtschaftliches Herz der Südlichen Song mit der Millionenmetropole und Kaiserresidenz Lin'an (Hangzhou); behauptete sich über 1260 hinaus bis 1276."
+    },
+    {
+      "id": "lingnan",
+      "name": "Hunan und Lingnan",
+      "lon": 111.8,
+      "lat": 26.6,
+      "group": "suedchina",
+      "holder": "song",
+      "strength": 3,
+      "note": "Südliches Hinterland der Song zwischen Jangtsebecken und Küste; 1258–1259 Operationsziel des Vorstoßes unter Uriyangkhadai von Yunnan nach Norden."
+    },
+    {
+      "id": "uigurenland",
+      "name": "Beschbalik und Qotscho",
+      "lon": 89.2,
+      "lat": 43.4,
+      "group": "zentralasien",
+      "holder": "mongolen",
+      "strength": 2,
+      "note": "Uigurisches Königreich; der Idiqut Bartschuq sagte sich 1209 von Qara Chitai los, schloss sich freiwillig Dschingis Khan an und stellte 1219 Truppen sowie Kanzleischreiber.",
+      "weight": 0.85
+    },
+    {
+      "id": "kaschgar",
+      "name": "Kaschgar und Tarimbecken",
+      "lon": 78.2,
+      "lat": 38.8,
+      "group": "zentralasien",
+      "holder": "mongolen",
+      "strength": 2,
+      "note": "Oasenstädte der südlichen Seidenstraße; standen unter dem Naimanen-Usurpator Kütschlüg, bis Dschebe Qara Chitai 1218 für die Mongolen einnahm.",
+      "points": [
+        [
+          75.0,
+          37.6
+        ]
+      ]
+    },
+    {
+      "id": "siebenstromland",
+      "name": "Siebenstromland (Balasagun)",
+      "lon": 76.8,
+      "lat": 43.5,
+      "group": "zentralasien",
+      "holder": "mongolen",
+      "strength": 5,
+      "note": "Kerngebiet Qara Chitais um Balasagun mit den seit 1211 verbündeten Karluken von Almaliq; seit 1218 unmittelbare Aufmarschgrenze gegen Choresm.",
+      "points": [
+        [
+          73.0,
+          45.2
+        ]
+      ]
+    },
+    {
+      "id": "fergana",
+      "name": "Fergana",
+      "lon": 71.8,
+      "lat": 40.9,
+      "group": "zentralasien",
+      "holder": "choresm",
+      "strength": 1,
+      "note": "Fruchtbares Hochtal am oberen Syrdarja unter choresmischer Herrschaft; östliches Vorfeld Transoxaniens gegenüber Kaschgar und dem Siebenstromland."
+    },
+    {
+      "id": "transoxanien",
+      "name": "Transoxanien",
+      "lon": 66.4,
+      "lat": 40.2,
+      "group": "zentralasien",
+      "holder": "choresm",
+      "strength": 6,
+      "note": "Stromland mit Buchara, Samarkand und der Grenzfestung Otrar, wo Statthalter Inaltschuq 1218 Dschingis Khans Karawane töten ließ; 1220 erobert."
+    },
+    {
+      "id": "choresm",
+      "name": "Choresm",
+      "lon": 59.6,
+      "lat": 41.7,
+      "group": "zentralasien",
+      "holder": "choresm",
+      "strength": 5,
+      "note": "Stammland der Choresm-Schahs im Amudarja-Delta mit der Hauptstadt Gurgandsch (Urgentsch); 1221 nach schwerem Häuserkampf verwüstet.",
+      "points": [
+        [
+          56.3,
+          43.9
+        ]
+      ]
+    },
+    {
+      "id": "chorasan",
+      "name": "Chorasan",
+      "lon": 59.4,
+      "lat": 36.3,
+      "group": "iran",
+      "holder": "choresm",
+      "strength": 4,
+      "note": "Kultur- und Handelszentren Merw und Nischapur im Reich des Choresm-Schahs; 1221 auf Toluis Feldzug unter schwersten Massakern zerstört."
+    },
+    {
+      "id": "ghazna",
+      "name": "Balch, Herat und Ghazna",
+      "lon": 66.6,
+      "lat": 34.8,
+      "group": "iran",
+      "holder": "choresm",
+      "strength": 4,
+      "note": "Bis 1215 den Ghuriden entrissenes Gebirgsland; Dschalal ad-Din siegte hier 1221 bei Parwan, unterlag Dschingis Khan aber kurz darauf am Indus.",
+      "points": [
+        [
+          71.5,
+          37.2
+        ]
+      ]
+    },
+    {
+      "id": "tabaristan",
+      "name": "Mazandaran und Elburs",
+      "lon": 53.0,
+      "lat": 36.25,
+      "group": "iran",
+      "holder": "choresm",
+      "strength": 2,
+      "note": "Seit 1210 choresmisches Küstenland am Kaspischen Meer, auf dessen Inseln Muhammad II. im Winter 1220/21 starb; im nahen Elburs hielt sich das ismailitische Alamut unabhängig bis 1256.",
+      "weight": 1.2
+    },
+    {
+      "id": "dschibal",
+      "name": "Persischer Irak (Dschibal)",
+      "lon": 49.8,
+      "lat": 33.4,
+      "group": "iran",
+      "holder": "choresm",
+      "strength": 3,
+      "note": "Westiranisches Hochland mit Rayy, Hamadan und Isfahan, 1217 von Muhammad II. erobert; 1220 von Dschebe und Subutai auf der Jagd nach dem Schah durchzogen."
+    },
+    {
+      "id": "fars",
+      "name": "Fars und Kerman",
+      "lon": 53.2,
+      "lat": 29.9,
+      "group": "iran",
+      "holder": "choresm",
+      "strength": 2,
+      "note": "Kerman stand unter einem Sohn des Choresm-Schahs, der Salghuriden-Atabeg Sa'd I. von Fars war ihm seit 1217/18 tributpflichtig; sein Sohn Abu Bakr bewahrte Schiras später durch Tribut an Großkhan Ögedei.",
+      "points": [
+        [
+          57.3,
+          30.0
+        ],
+        [
+          49.9,
+          31.2
+        ]
+      ]
+    },
+    {
+      "id": "aserbaidschan",
+      "name": "Aserbaidschan und Arran",
+      "lon": 47.3,
+      "lat": 38.1,
+      "group": "iran",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Herrschaft des Eldigüziden-Atabegs Özbeg in Täbris, der 1217/18 lose choresmische Oberhoheit anerkannt hatte, aber eigenständig agierte; Täbris wurde später Residenz des Ilchanats."
+    },
+    {
+      "id": "georgien",
+      "name": "Georgien",
+      "lon": 44.2,
+      "lat": 41.8,
+      "group": "vorderasien",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Christliches Königreich unter Giorgi IV. Lascha (mit Großarmenien); 1220–1221 von Dschebe und Subutai geschlagen, ab 1236 durch Tschormaqan zur Heeresfolge gezwungen."
+    },
+    {
+      "id": "rum",
+      "name": "Sultanat Rum (Anatolien)",
+      "lon": 35.8,
+      "lat": 39.2,
+      "group": "vorderasien",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Seldschukisches Sultanat um Konya, Kayseri und Sivas; unterlag Ende Juni / Anfang Juli 1243 (26. Juni bzw. 3. Juli) bei Köse Dağ östlich von Sivas dem Feldherrn Baidschu und wurde tributpflichtig."
+    },
+    {
+      "id": "bagdad",
+      "name": "Mesopotamien (Bagdad)",
+      "lon": 44.0,
+      "lat": 33.4,
+      "group": "vorderasien",
+      "holder": "neutral",
+      "strength": 5,
+      "note": "Zentral- und Südirak unter Abbasiden-Kalif an-Nasir, einem Rivalen Choresms (im Norden regional regierte Herrschaften der Dschazira); im Februar 1258 erstürmte Hülegü Bagdad und ließ Kalif al-Musta'sim töten."
+    },
+    {
+      "id": "syrien",
+      "name": "Syrien und Levante",
+      "lon": 37.0,
+      "lat": 34.8,
+      "group": "vorderasien",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Teilfürstentümer der Ayyubiden; Anfang 1260 erstürmte Hülegü Aleppo und ließ Damaskus durch Kitbuqa besetzen, den die ägyptischen Mamluken am 3. September 1260 bei Ain Dschalut besiegten."
+    },
+    {
+      "id": "ostkiptschak",
+      "name": "Östliche Kiptschak-Steppe",
+      "lon": 64.5,
+      "lat": 48.8,
+      "group": "steppe",
+      "holder": "kiptschaken",
+      "strength": 4,
+      "note": "Weideland der östlichen Kiptschaken und Qangli nördlich des Aralsees; Durchzugsraum mongolischer Abteilungen seit 1217 und ab 1236 Teil des Ulus Dschötschi.",
+      "points": [
+        [
+          58.5,
+          49.6
+        ],
+        [
+          70.2,
+          48.6
+        ]
+      ]
+    },
+    {
+      "id": "untere_wolga",
+      "name": "Untere Wolga und Jaik",
+      "lon": 48.8,
+      "lat": 48.8,
+      "group": "steppe",
+      "holder": "kiptschaken",
+      "strength": 5,
+      "note": "Steppen an unterer Wolga und Jaik (Ural); 1236–1237 von Batu unterworfen und um Sarai zum politischen Zentrum der Goldenen Horde ausgebaut.",
+      "points": [
+        [
+          52.8,
+          47.6
+        ]
+      ]
+    },
+    {
+      "id": "wolgabulgarien",
+      "name": "Wolgabulgarien",
+      "lon": 50.5,
+      "lat": 54.8,
+      "group": "steppe",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Muslimisches Handelsreich um Bolgar und Bilär an Wolga und Kama; fügte Dschebe und Subutai Ende 1223 eine Niederlage zu und wurde 1236 von Batu und Subutai zerstört."
+    },
+    {
+      "id": "donsteppe",
+      "name": "Donsteppe und Alanien",
+      "lon": 42.2,
+      "lat": 46.8,
+      "group": "steppe",
+      "holder": "kiptschaken",
+      "strength": 4,
+      "note": "Weiden der Polowzer am unteren Don und Siedlungsgebiet der nordkaukasischen Alanen; 1222 von Dschebe und Subutai durchbrochen und 1237–1239 unterworfen."
+    },
+    {
+      "id": "pontische_steppe",
+      "name": "Pontische Steppe und Krim",
+      "lon": 34.8,
+      "lat": 47.5,
+      "points": [
+        [
+          34.3,
+          45.3
+        ],
+        [
+          30.8,
+          47.2
+        ]
+      ],
+      "group": "steppe",
+      "holder": "kiptschaken",
+      "strength": 6,
+      "note": "Westliche Kumanensteppe Khan Kötens mit dem Krimhafen Sudak; östlich davon besiegten Dschebe und Subutai am 31. Mai 1223 an der Kalka das kumanisch-russische Bündnisheer."
+    },
+    {
+      "id": "rjasan",
+      "name": "Rjasan und Murom",
+      "lon": 41.4,
+      "lat": 53.4,
+      "group": "rus",
+      "holder": "rus",
+      "strength": 2,
+      "note": "Südöstliches Grenzland der Rus an der Oka; Rjasan wurde im Dezember 1237 als erstes russisches Fürstentum von Batus Heer belagert und zerstört."
+    },
+    {
+      "id": "wladimir",
+      "name": "Wladimir-Susdal",
+      "lon": 38.6,
+      "lat": 56.2,
+      "group": "rus",
+      "holder": "rus",
+      "strength": 4,
+      "note": "Nordöstliches Großfürstentum Juris II. mit Wladimir, Susdal und Moskau; im Februar 1238 erstürmt, Juri II. fiel am 4. März 1238 an der Sit.",
+      "points": [
+        [
+          42.0,
+          57.2
+        ]
+      ]
+    },
+    {
+      "id": "nowgorod",
+      "name": "Nowgorod",
+      "lon": 32.2,
+      "lat": 58.0,
+      "group": "rus",
+      "holder": "rus",
+      "strength": 2,
+      "note": "Handelsrepublik im Norden; das Tauwetter im Frühjahr 1238 ließ Batus Heer vor Nowgorod umkehren, Fürst Alexander Newski erkannte später die Tributhoheit der Goldenen Horde an."
+    },
+    {
+      "id": "kiew",
+      "name": "Kiew und Tschernigow",
+      "lon": 31.6,
+      "lat": 51.4,
+      "group": "rus",
+      "holder": "rus",
+      "strength": 3,
+      "note": "Alte Metropole am Dnjepr mit dem Fürstentum Tschernigow; Tschernigow fiel 1239, Kiew wurde am 6. Dezember 1240 von Batus Truppen erstürmt und verwüstet.",
+      "points": [
+        [
+          31.0,
+          49.6
+        ]
+      ]
+    },
+    {
+      "id": "galitsch",
+      "name": "Galitsch-Wolhynien",
+      "lon": 25.2,
+      "lat": 49.6,
+      "group": "rus",
+      "holder": "rus",
+      "strength": 3,
+      "note": "Südwestliche Rus: Wolhynien unter Daniel Romanowitsch, während Mstislaw Mstislawitsch ab 1219 um Galitsch kämpfte und Prinz Kolomans Ungarn 1221 endgültig vertrieb; Ende 1240 auf Batus Westzug verheert.",
+      "points": [
+        [
+          27.3,
+          48.4
+        ]
+      ]
+    }
+  ],
+  "borders": [
+    {
+      "a": "onon_keruelen",
+      "b": "orchon"
+    },
+    {
+      "a": "onon_keruelen",
+      "b": "yinshan"
+    },
+    {
+      "a": "onon_keruelen",
+      "b": "liaodong"
+    },
+    {
+      "a": "onon_keruelen",
+      "b": "mandschurei",
+      "note": "über den Großen Hinggan"
+    },
+    {
+      "a": "orchon",
+      "b": "waldvoelker"
+    },
+    {
+      "a": "orchon",
+      "b": "altai"
+    },
+    {
+      "a": "orchon",
+      "b": "yinshan"
+    },
+    {
+      "a": "orchon",
+      "b": "xixia",
+      "note": "Karawanen- und Heerweg durch die Gobi"
+    },
+    {
+      "a": "waldvoelker",
+      "b": "altai"
+    },
+    {
+      "a": "waldvoelker",
+      "b": "irtysch"
+    },
+    {
+      "a": "altai",
+      "b": "irtysch"
+    },
+    {
+      "a": "altai",
+      "b": "uigurenland",
+      "note": "Dschungarische Pforte und Ostaltai"
+    },
+    {
+      "a": "altai",
+      "b": "xixia",
+      "note": "über den Edsin Gol"
+    },
+    {
+      "a": "irtysch",
+      "b": "uigurenland"
+    },
+    {
+      "a": "irtysch",
+      "b": "siebenstromland"
+    },
+    {
+      "a": "irtysch",
+      "b": "ostkiptschak"
+    },
+    {
+      "a": "yinshan",
+      "b": "zhongdu",
+      "note": "Pässe bei Yehuling und Juyongguan"
+    },
+    {
+      "a": "yinshan",
+      "b": "hedong"
+    },
+    {
+      "a": "yinshan",
+      "b": "xixia"
+    },
+    {
+      "a": "mandschurei",
+      "b": "liaodong"
+    },
+    {
+      "a": "mandschurei",
+      "b": "goryeo",
+      "note": "am Tumen-Fluss"
+    },
+    {
+      "a": "liaodong",
+      "b": "goryeo",
+      "note": "Übergang über den Yalu"
+    },
+    {
+      "a": "liaodong",
+      "b": "zhongdu",
+      "note": "Küstenkorridor von Liaoxi"
+    },
+    {
+      "a": "zhongdu",
+      "b": "hedong",
+      "note": "Taihang-Pässe"
+    },
+    {
+      "a": "zhongdu",
+      "b": "shandong"
+    },
+    {
+      "a": "hedong",
+      "b": "shandong",
+      "note": "südliche Hebei-Ebene"
+    },
+    {
+      "a": "hedong",
+      "b": "bianliang",
+      "note": "Übergang über den Gelben Fluss"
+    },
+    {
+      "a": "hedong",
+      "b": "guanzhong",
+      "note": "Flussknie am Gelben Fluss"
+    },
+    {
+      "a": "hedong",
+      "b": "xixia",
+      "note": "Ordos-Bogen"
+    },
+    {
+      "a": "shandong",
+      "b": "bianliang"
+    },
+    {
+      "a": "shandong",
+      "b": "huainan"
+    },
+    {
+      "a": "bianliang",
+      "b": "guanzhong",
+      "note": "Festungspass Tongguan"
+    },
+    {
+      "a": "bianliang",
+      "b": "huainan"
+    },
+    {
+      "a": "bianliang",
+      "b": "jinghu",
+      "note": "Becken von Nanyang"
+    },
+    {
+      "a": "guanzhong",
+      "b": "qinfeng"
+    },
+    {
+      "a": "guanzhong",
+      "b": "xixia"
+    },
+    {
+      "a": "guanzhong",
+      "b": "sichuan",
+      "note": "Qinling- und Hanzhong-Pässe"
+    },
+    {
+      "a": "guanzhong",
+      "b": "jinghu",
+      "note": "oberes Han-Tal"
+    },
+    {
+      "a": "qinfeng",
+      "b": "xixia"
+    },
+    {
+      "a": "qinfeng",
+      "b": "sichuan"
+    },
+    {
+      "a": "qinfeng",
+      "b": "tibet",
+      "note": "über Amdo"
+    },
+    {
+      "a": "xixia",
+      "b": "tibet",
+      "note": "über Kokonor und Amdo"
+    },
+    {
+      "a": "xixia",
+      "b": "uigurenland",
+      "note": "Hexi-Korridor über Dunhuang"
+    },
+    {
+      "a": "tibet",
+      "b": "sichuan"
+    },
+    {
+      "a": "tibet",
+      "b": "dali",
+      "note": "Marschweg Kublais 1253"
+    },
+    {
+      "a": "dali",
+      "b": "sichuan"
+    },
+    {
+      "a": "dali",
+      "b": "lingnan"
+    },
+    {
+      "a": "sichuan",
+      "b": "jinghu",
+      "note": "Drei Schluchten des Jangtse"
+    },
+    {
+      "a": "sichuan",
+      "b": "lingnan"
+    },
+    {
+      "a": "jinghu",
+      "b": "huainan"
+    },
+    {
+      "a": "jinghu",
+      "b": "jiangnan"
+    },
+    {
+      "a": "jinghu",
+      "b": "lingnan"
+    },
+    {
+      "a": "huainan",
+      "b": "jiangnan",
+      "note": "unterer Jangtse"
+    },
+    {
+      "a": "jiangnan",
+      "b": "lingnan"
+    },
+    {
+      "a": "uigurenland",
+      "b": "siebenstromland",
+      "note": "Ilital bei Almaliq"
+    },
+    {
+      "a": "uigurenland",
+      "b": "kaschgar",
+      "note": "nördliche Seidenstraße am Tarimbecken"
+    },
+    {
+      "a": "kaschgar",
+      "b": "siebenstromland",
+      "note": "Tienschan-Pässe"
+    },
+    {
+      "a": "kaschgar",
+      "b": "fergana",
+      "note": "Terek-Dawan-Pass"
+    },
+    {
+      "a": "siebenstromland",
+      "b": "fergana"
+    },
+    {
+      "a": "siebenstromland",
+      "b": "transoxanien",
+      "note": "Talas und Otrar am Syrdarja"
+    },
+    {
+      "a": "siebenstromland",
+      "b": "ostkiptschak"
+    },
+    {
+      "a": "fergana",
+      "b": "transoxanien"
+    },
+    {
+      "a": "transoxanien",
+      "b": "choresm"
+    },
+    {
+      "a": "transoxanien",
+      "b": "ostkiptschak",
+      "note": "unterer Syrdarja bei Dschand und Signaq"
+    },
+    {
+      "a": "transoxanien",
+      "b": "chorasan",
+      "note": "Übergang über den Amudarja"
+    },
+    {
+      "a": "transoxanien",
+      "b": "ghazna",
+      "note": "Amudarja-Übergang bei Termiz"
+    },
+    {
+      "a": "choresm",
+      "b": "ostkiptschak"
+    },
+    {
+      "a": "choresm",
+      "b": "untere_wolga",
+      "note": "Steppe über das Ustjurt-Plateau"
+    },
+    {
+      "a": "choresm",
+      "b": "chorasan",
+      "note": "durch die Karakum"
+    },
+    {
+      "a": "chorasan",
+      "b": "ghazna"
+    },
+    {
+      "a": "chorasan",
+      "b": "fars"
+    },
+    {
+      "a": "chorasan",
+      "b": "dschibal",
+      "note": "Große Chorasan-Straße nach Rayy"
+    },
+    {
+      "a": "chorasan",
+      "b": "tabaristan"
+    },
+    {
+      "a": "ghazna",
+      "b": "fars",
+      "note": "über Sistan und Kerman"
+    },
+    {
+      "a": "tabaristan",
+      "b": "dschibal",
+      "note": "Elburs-Pässe"
+    },
+    {
+      "a": "tabaristan",
+      "b": "aserbaidschan",
+      "note": "über Gilan"
+    },
+    {
+      "a": "dschibal",
+      "b": "fars"
+    },
+    {
+      "a": "dschibal",
+      "b": "aserbaidschan"
+    },
+    {
+      "a": "dschibal",
+      "b": "bagdad",
+      "note": "Zagros-Pässe von Hamadan nach Hulwan"
+    },
+    {
+      "a": "fars",
+      "b": "bagdad",
+      "note": "über Chusistan"
+    },
+    {
+      "a": "aserbaidschan",
+      "b": "bagdad"
+    },
+    {
+      "a": "aserbaidschan",
+      "b": "rum",
+      "note": "Hochlandweg Täbris – Erzurum – Sivas"
+    },
+    {
+      "a": "aserbaidschan",
+      "b": "georgien"
+    },
+    {
+      "a": "georgien",
+      "b": "rum"
+    },
+    {
+      "a": "georgien",
+      "b": "donsteppe",
+      "note": "Kaukasus-Engpässe von Derbent und Darial"
+    },
+    {
+      "a": "rum",
+      "b": "bagdad",
+      "note": "über Obermesopotamien"
+    },
+    {
+      "a": "rum",
+      "b": "syrien",
+      "note": "Kilikische Pforte und Nordsyrien"
+    },
+    {
+      "a": "bagdad",
+      "b": "syrien",
+      "note": "Euphratweg und Dschazira"
+    },
+    {
+      "a": "ostkiptschak",
+      "b": "untere_wolga"
+    },
+    {
+      "a": "ostkiptschak",
+      "b": "wolgabulgarien",
+      "note": "südlich des Ural"
+    },
+    {
+      "a": "untere_wolga",
+      "b": "wolgabulgarien"
+    },
+    {
+      "a": "untere_wolga",
+      "b": "donsteppe"
+    },
+    {
+      "a": "untere_wolga",
+      "b": "rjasan"
+    },
+    {
+      "a": "wolgabulgarien",
+      "b": "rjasan"
+    },
+    {
+      "a": "wolgabulgarien",
+      "b": "wladimir",
+      "note": "entlang der oberen Wolga"
+    },
+    {
+      "a": "donsteppe",
+      "b": "pontische_steppe"
+    },
+    {
+      "a": "donsteppe",
+      "b": "rjasan",
+      "note": "am oberen Don"
+    },
+    {
+      "a": "pontische_steppe",
+      "b": "rjasan"
+    },
+    {
+      "a": "pontische_steppe",
+      "b": "kiew"
+    },
+    {
+      "a": "pontische_steppe",
+      "b": "galitsch"
+    },
+    {
+      "a": "rjasan",
+      "b": "wladimir"
+    },
+    {
+      "a": "rjasan",
+      "b": "kiew"
+    },
+    {
+      "a": "wladimir",
+      "b": "nowgorod",
+      "note": "über Torschok"
+    },
+    {
+      "a": "wladimir",
+      "b": "kiew"
+    },
+    {
+      "a": "nowgorod",
+      "b": "kiew"
+    },
+    {
+      "a": "kiew",
+      "b": "galitsch"
+    },
+    {
+      "a": "liaodong",
+      "b": "shandong",
+      "sea": true,
+      "note": "Bohai-Straße"
+    },
+    {
+      "a": "shandong",
+      "b": "goryeo",
+      "sea": true,
+      "note": "Gelbes Meer"
+    },
+    {
+      "a": "jiangnan",
+      "b": "goryeo",
+      "sea": true,
+      "note": "Ostchinesisches Meer"
+    },
+    {
+      "a": "choresm",
+      "b": "aserbaidschan",
+      "sea": true,
+      "note": "Kaspisches Meer (Mangyschlak – Schirwan)"
+    },
+    {
+      "a": "tabaristan",
+      "b": "untere_wolga",
+      "sea": true,
+      "note": "Kaspisches Meer, Abaskun – Wolgadelta"
+    },
+    {
+      "a": "pontische_steppe",
+      "b": "rum",
+      "sea": true,
+      "note": "Schwarzes Meer, Sudak – Sinope"
+    }
+  ],
+  "features": [
+    {
+      "type": "city",
+      "name": "Karakorum",
+      "lon": 102.84,
+      "lat": 47.2
+    },
+    {
+      "type": "city",
+      "name": "Zhongdu (Yanjing)",
+      "lon": 116.36,
+      "lat": 39.9
+    },
+    {
+      "type": "city",
+      "name": "Bianliang (Kaifeng)",
+      "lon": 114.35,
+      "lat": 34.79
+    },
+    {
+      "type": "city",
+      "name": "Jingzhao (Chang'an)",
+      "lon": 108.94,
+      "lat": 34.26
+    },
+    {
+      "type": "city",
+      "name": "Xingqing",
+      "lon": 106.27,
+      "lat": 38.47
+    },
+    {
+      "type": "city",
+      "name": "Lin'an (Hangzhou)",
+      "lon": 120.16,
+      "lat": 30.25
+    },
+    {
+      "type": "city",
+      "name": "Gaegyeong",
+      "lon": 126.56,
+      "lat": 37.97
+    },
+    {
+      "type": "city",
+      "name": "Dali",
+      "lon": 100.16,
+      "lat": 25.7
+    },
+    {
+      "type": "city",
+      "name": "Beschbalik",
+      "lon": 89.18,
+      "lat": 44.0
+    },
+    {
+      "type": "city",
+      "name": "Balasagun",
+      "lon": 75.3,
+      "lat": 42.75
+    },
+    {
+      "type": "city",
+      "name": "Kaschgar",
+      "lon": 75.99,
+      "lat": 39.47
+    },
+    {
+      "type": "city",
+      "name": "Samarkand",
+      "lon": 66.97,
+      "lat": 39.65
+    },
+    {
+      "type": "city",
+      "name": "Buchara",
+      "lon": 64.42,
+      "lat": 39.77
+    },
+    {
+      "type": "city",
+      "name": "Gurgandsch (Urgentsch)",
+      "lon": 59.15,
+      "lat": 42.33
+    },
+    {
+      "type": "city",
+      "name": "Merw",
+      "lon": 62.19,
+      "lat": 37.66
+    },
+    {
+      "type": "city",
+      "name": "Nischapur",
+      "lon": 58.79,
+      "lat": 36.21
+    },
+    {
+      "type": "city",
+      "name": "Herat",
+      "lon": 62.2,
+      "lat": 34.35
+    },
+    {
+      "type": "city",
+      "name": "Ghazna",
+      "lon": 68.42,
+      "lat": 33.55
+    },
+    {
+      "type": "city",
+      "name": "Isfahan",
+      "lon": 51.67,
+      "lat": 32.65
+    },
+    {
+      "type": "city",
+      "name": "Täbris",
+      "lon": 46.29,
+      "lat": 38.08
+    },
+    {
+      "type": "city",
+      "name": "Bagdad",
+      "lon": 44.4,
+      "lat": 33.33
+    },
+    {
+      "type": "city",
+      "name": "Damaskus",
+      "lon": 36.3,
+      "lat": 33.51
+    },
+    {
+      "type": "city",
+      "name": "Konya",
+      "lon": 32.48,
+      "lat": 37.87
+    },
+    {
+      "type": "city",
+      "name": "Tiflis",
+      "lon": 44.8,
+      "lat": 41.7
+    },
+    {
+      "type": "city",
+      "name": "Bolgar",
+      "lon": 49.06,
+      "lat": 54.98
+    },
+    {
+      "type": "city",
+      "name": "Wladimir",
+      "lon": 40.41,
+      "lat": 56.13
+    },
+    {
+      "type": "city",
+      "name": "Nowgorod",
+      "lon": 31.27,
+      "lat": 58.52
+    },
+    {
+      "type": "city",
+      "name": "Kiew",
+      "lon": 30.52,
+      "lat": 50.45
+    },
+    {
+      "type": "city",
+      "name": "Galitsch",
+      "lon": 24.73,
+      "lat": 49.12
+    },
+    {
+      "type": "fort",
+      "name": "Otrar",
+      "lon": 68.3,
+      "lat": 42.85
+    },
+    {
+      "type": "fort",
+      "name": "Alamut",
+      "lon": 50.58,
+      "lat": 36.44
+    },
+    {
+      "type": "fort",
+      "name": "Xiangyang",
+      "lon": 112.14,
+      "lat": 32.01
+    },
+    {
+      "type": "fort",
+      "name": "Diaoyucheng",
+      "lon": 106.32,
+      "lat": 30.01
+    },
+    {
+      "type": "battle",
+      "name": "Yehuling 1211",
+      "lon": 114.6,
+      "lat": 40.85
+    },
+    {
+      "type": "battle",
+      "name": "Indus 1221",
+      "lon": 71.8,
+      "lat": 33.8
+    },
+    {
+      "type": "battle",
+      "name": "Kalka 1223",
+      "lon": 37.45,
+      "lat": 47.25
+    },
+    {
+      "type": "battle",
+      "name": "Caizhou 1234",
+      "lon": 114.35,
+      "lat": 33.0
+    },
+    {
+      "type": "battle",
+      "name": "Sit 1238",
+      "lon": 37.85,
+      "lat": 58.15
+    },
+    {
+      "type": "battle",
+      "name": "Köse Dağ 1243",
+      "lon": 37.95,
+      "lat": 39.9
+    },
+    {
+      "type": "battle",
+      "name": "Ain Dschalut 1260",
+      "lon": 35.36,
+      "lat": 32.55
+    },
+    {
+      "type": "river",
+      "name": "Gelber Fluss (Huang He)",
+      "points": [
+        [
+          101.5,
+          36.0
+        ],
+        [
+          103.8,
+          36.1
+        ],
+        [
+          106.0,
+          38.4
+        ],
+        [
+          108.5,
+          40.7
+        ],
+        [
+          111.2,
+          40.2
+        ],
+        [
+          110.4,
+          36.5
+        ],
+        [
+          110.3,
+          34.6
+        ],
+        [
+          113.6,
+          34.9
+        ],
+        [
+          116.5,
+          34.5
+        ],
+        [
+          119.2,
+          34.2
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Jangtsekiang (Chang Jiang)",
+      "points": [
+        [
+          104.5,
+          28.8
+        ],
+        [
+          106.5,
+          29.6
+        ],
+        [
+          109.5,
+          30.8
+        ],
+        [
+          111.5,
+          30.7
+        ],
+        [
+          114.3,
+          30.6
+        ],
+        [
+          117.0,
+          30.5
+        ],
+        [
+          118.8,
+          32.1
+        ],
+        [
+          120.8,
+          31.9
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Amudarja (Oxus)",
+      "points": [
+        [
+          69.5,
+          37.1
+        ],
+        [
+          67.0,
+          37.3
+        ],
+        [
+          63.6,
+          39.1
+        ],
+        [
+          61.2,
+          41.0
+        ],
+        [
+          59.8,
+          42.4
+        ],
+        [
+          59.2,
+          43.4
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Syrdarja (Jaxartes)",
+      "points": [
+        [
+          72.2,
+          40.9
+        ],
+        [
+          69.6,
+          40.3
+        ],
+        [
+          68.3,
+          42.8
+        ],
+        [
+          65.5,
+          44.8
+        ],
+        [
+          62.0,
+          45.8
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Irtysch",
+      "points": [
+        [
+          85.0,
+          47.5
+        ],
+        [
+          80.4,
+          50.4
+        ],
+        [
+          76.9,
+          52.3
+        ],
+        [
+          73.4,
+          55.0
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Wolga (Itil)",
+      "points": [
+        [
+          38.8,
+          57.5
+        ],
+        [
+          44.0,
+          56.3
+        ],
+        [
+          49.1,
+          55.8
+        ],
+        [
+          48.5,
+          53.2
+        ],
+        [
+          46.0,
+          51.5
+        ],
+        [
+          44.6,
+          48.7
+        ],
+        [
+          48.0,
+          46.4
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Dnjepr",
+      "points": [
+        [
+          32.0,
+          54.8
+        ],
+        [
+          30.5,
+          52.5
+        ],
+        [
+          30.5,
+          50.45
+        ],
+        [
+          32.6,
+          49.0
+        ],
+        [
+          35.1,
+          48.4
+        ],
+        [
+          33.4,
+          46.8
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Don",
+      "points": [
+        [
+          39.1,
+          51.7
+        ],
+        [
+          39.8,
+          50.1
+        ],
+        [
+          43.5,
+          48.8
+        ],
+        [
+          41.5,
+          47.6
+        ],
+        [
+          39.7,
+          47.2
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Tigris",
+      "points": [
+        [
+          40.6,
+          37.8
+        ],
+        [
+          43.1,
+          36.35
+        ],
+        [
+          43.9,
+          34.2
+        ],
+        [
+          44.4,
+          33.33
+        ],
+        [
+          46.5,
+          31.8
+        ],
+        [
+          47.8,
+          30.5
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Euphrat",
+      "points": [
+        [
+          38.8,
+          37.5
+        ],
+        [
+          38.1,
+          36.3
+        ],
+        [
+          40.2,
+          35.3
+        ],
+        [
+          42.4,
+          34.1
+        ],
+        [
+          44.3,
+          32.5
+        ],
+        [
+          46.2,
+          31.2
+        ],
+        [
+          47.8,
+          30.5
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Altai",
+      "points": [
+        [
+          86.5,
+          49.2
+        ],
+        [
+          90.5,
+          48.0
+        ],
+        [
+          94.0,
+          46.2
+        ],
+        [
+          97.5,
+          45.2
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Tienschan",
+      "points": [
+        [
+          74.5,
+          42.2
+        ],
+        [
+          78.5,
+          42.3
+        ],
+        [
+          83.0,
+          42.6
+        ],
+        [
+          87.0,
+          43.1
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Kunlun",
+      "points": [
+        [
+          78.0,
+          36.4
+        ],
+        [
+          83.5,
+          36.2
+        ],
+        [
+          89.0,
+          36.4
+        ],
+        [
+          94.5,
+          35.8
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Himalaya",
+      "points": [
+        [
+          76.5,
+          34.2
+        ],
+        [
+          80.5,
+          31.0
+        ],
+        [
+          85.5,
+          28.4
+        ],
+        [
+          90.5,
+          27.8
+        ],
+        [
+          95.5,
+          28.4
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Qinling",
+      "points": [
+        [
+          105.8,
+          33.7
+        ],
+        [
+          108.5,
+          33.8
+        ],
+        [
+          111.0,
+          33.7
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Hindukusch",
+      "points": [
+        [
+          67.5,
+          35.6
+        ],
+        [
+          70.2,
+          36.0
+        ],
+        [
+          73.0,
+          36.8
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Elburs",
+      "points": [
+        [
+          49.5,
+          36.2
+        ],
+        [
+          51.5,
+          35.75
+        ],
+        [
+          53.8,
+          35.8
+        ],
+        [
+          55.8,
+          36.4
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Zagros",
+      "points": [
+        [
+          45.2,
+          36.5
+        ],
+        [
+          46.5,
+          34.8
+        ],
+        [
+          48.0,
+          33.0
+        ],
+        [
+          50.2,
+          31.2
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Kaukasus",
+      "points": [
+        [
+          40.0,
+          43.8
+        ],
+        [
+          43.2,
+          42.8
+        ],
+        [
+          46.2,
+          41.8
+        ],
+        [
+          48.2,
+          41.2
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Ural",
+      "points": [
+        [
+          58.5,
+          58.0
+        ],
+        [
+          58.2,
+          55.5
+        ],
+        [
+          58.0,
+          53.0
+        ],
+        [
+          58.2,
+          51.0
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "unterwelt",
+ "title": "Das Reich unter dem Berg",
+ "war": "Fiktives Szenario: der Kampf um zehn Brücken",
+ "dates": "",
+ "briefing": {
+  "headline": "Das Reich unter dem Berg",
+  "date": "Fiktives Szenario",
+  "place": "Sechs Hallen im See aus Glut",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Die Kammern der sechs Hallen sind verlost. Von Halle zu Halle führen nur schmale Brücken. Wer eine Halle ganz hält, bekommt jede Runde Verstärkung."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Die sechs Hallen sind nur durch zehn Brücken verbunden. Jede äußere Halle hat drei, der Amboss hat fünf.",
+  "Auf den Amboss führen fünf Brücken. Er bringt die meiste Verstärkung und braucht die meisten Wachen.",
+  "Innerhalb einer Halle kommt man fast überall hin. Zwischen den Hallen zählt jeder Schritt."
+ ]
+}

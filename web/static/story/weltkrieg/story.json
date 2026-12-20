@@ -1,0 +1,95 @@
+{
+ "id": "weltkrieg",
+ "title": "Der Erste Weltkrieg",
+ "war": "Der Erste Weltkrieg",
+ "dates": "1914 – 1918",
+ "briefing": {
+  "headline": "Der Erste Weltkrieg",
+  "date": "1914 bis 1918",
+  "place": "Europa, Nordafrika und der Nahe Osten",
+  "facts": [
+   "28. Juni 1914: In Sarajevo wird der österreichisch-ungarische Thronfolger erschossen.",
+   "Fünf Wochen später stehen die Großmächte Europas im Krieg.",
+   "Ihre Kolonien werden hineingezogen, meist ohne gefragt zu werden."
+  ],
+  "situation": [
+   "Sommer 1914: Deutschland und Österreich-Ungarn stehen zwischen Frankreich und Russland. Das Britische Weltreich hält Ägypten und die See, das Osmanische Reich die Meerengen. Italien, der Balkan und die kleineren Staaten sind noch neutral oder stehen für sich."
+  ],
+  "sides": [
+   {
+    "id": "fr",
+    "name": "Französische Republik",
+    "leader": "Präsident Raymond Poincaré; General Joseph Joffre",
+    "line": "Festungen im Osten, Kolonien in Nordafrika",
+    "human": false,
+    "minor": false,
+    "color": "#86bfe0",
+    "short": "Frankreich"
+   },
+   {
+    "id": "gb",
+    "name": "Britisches Weltreich",
+    "leader": "König Georg V.; Premierminister Herbert Asquith",
+    "line": "stärkste Flotte, Stützpunkte im Orient",
+    "human": false,
+    "minor": false,
+    "color": "#3c5aa8",
+    "short": "Britisches Weltreich"
+   },
+   {
+    "id": "os",
+    "name": "Osmanisches Reich",
+    "leader": "Sultan Mehmed V.; Kriegsminister Enver Pascha",
+    "line": "hält die Meerengen und den Weg nach Asien",
+    "human": false,
+    "minor": false,
+    "color": "#d9752b",
+    "short": "Osmanisches Reich"
+   },
+   {
+    "id": "de",
+    "name": "Deutsches Reich",
+    "leader": "Kaiser Wilhelm II.; Reichskanzler Theobald von Bethmann Hollweg",
+    "line": "starkes Heer zwischen zwei Fronten",
+    "human": true,
+    "minor": false,
+    "color": "#a8402f",
+    "short": "Deutschland"
+   },
+   {
+    "id": "at",
+    "name": "Österreich-Ungarn",
+    "leader": "Kaiser Franz Joseph I.; Generalstabschef Franz Conrad von Hötzendorf",
+    "line": "Vielvölkerreich an der Donau",
+    "human": false,
+    "minor": false,
+    "color": "#e2c044",
+    "short": "Österreich-Ungarn"
+   },
+   {
+    "id": "ru",
+    "name": "Russisches Reich",
+    "leader": "Zar Nikolaus II.",
+    "line": "größtes Landreich, weite Wege",
+    "human": false,
+    "minor": false,
+    "color": "#2f8a6d",
+    "short": "Russland"
+   }
+  ]
+ },
+ "closing": [
+  "Am 11. November 1918 schwiegen an der Westfront die Waffen. Rund neun Millionen Soldaten waren tot, dazu mehrere Millionen Zivilisten. Das russische, das deutsche, das österreichisch-ungarische und das Osmanische Reich zerfielen. Der Vertrag von Versailles nahm Deutschland Gebiete und alle Kolonien. Frei wurden die Kolonien nicht: Sie kamen als Mandate unter die Sieger. Zwanzig Jahre nach dem Vertrag begann der nächste Weltkrieg."
+ ],
+ "facts": [
+  "Drei Herrscher, eine Familie: König Georg V. war ein Vetter von Kaiser Wilhelm II. und auch von Zar Nikolaus II.",
+  "An Weihnachten 1914 trafen sich an Teilen der Westfront deutsche und britische Soldaten zwischen den Gräben, tauschten Geschenke und begruben ihre Toten. Anderswo wurde weitergekämpft.",
+  "Der deutsche Kreuzer Emden jagte 1914 allein Handelsschiffe im Indischen Ozean. Am 9. November besiegte ihn der australische Kreuzer Sydney bei den Kokosinseln.",
+  "Mehr als eine Million Soldaten und Arbeiter der indischen Armee dienten außerhalb Indiens, die meisten in Mesopotamien.",
+  "Rund 140 000 Chinesen arbeiteten für die Alliierten an der Westfront.",
+  "Ägypten gehörte dem Namen nach bis Dezember 1914 zum Osmanischen Reich, obwohl britische Truppen das Land seit 1882 besetzt hielten.",
+  "Anfang 1917 bot Deutschland Mexiko ein Bündnis an und stellte ihm Texas, New Mexico und Arizona in Aussicht. Britische Entzifferer lasen das Telegramm mit.",
+  "Die letzten deutschen Truppen in Afrika ergaben sich erst am 25. November 1918, zwei Wochen nach dem Waffenstillstand.",
+  "In Ostafrika pressten beide Seiten Afrikaner als Träger in ihren Dienst. Schätzungen nennen mindestens 100 000 tote Träger."
+ ]
+}

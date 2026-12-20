@@ -1,0 +1,32 @@
+/* replay.css -- Replay: the board left, the players, the dice and the log right, the transport under the board.
+   Look: /theme.css (the log and the board sit in wells). */
+.player { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: var(--bw-gap); align-items: start; }
+.board { position: relative; padding: 0; overflow: hidden; }
+.board canvas { display: block; width: 100%; }
+.board .tip { position: absolute; pointer-events: none; white-space: nowrap; }
+.board .note { position: absolute; left: 10px; top: 10px; }
+.transport { margin-top: var(--bw-gap); }
+.transport .row + .row { margin-top: 8px; }
+.transport .bw-btn.icon { min-width: 38px; text-align: center; padding-left: 8px; padding-right: 8px; }
+.transport .where { margin-left: auto; font-variant-numeric: tabular-nums; }
+.timeline { position: relative; margin-top: 8px; padding-top: 7px; }
+.timeline input[type=range] { width: 100%; display: block; accent-color: #ffd978; padding: 0; }
+.timeline .marks { position: absolute; left: 8px; right: 8px; top: 0; height: 7px; }
+.timeline .marks i { position: absolute; top: 0; width: 2px; height: 7px; margin-left: -1px; background: var(--bw-warn); }
+.side { display: flex; flex-direction: column; gap: var(--bw-gap); min-width: 0; }
+.seats div { display: grid; grid-template-columns: 1fr auto auto auto; gap: 4px 10px; align-items: center; padding: 3px 6px; }
+.seats div.cur { background: rgba(255, 217, 120, .1); }
+.seats div.out { text-decoration: line-through; opacity: .7; }
+.seats span.n { font-variant-numeric: tabular-nums; font-size: 12px; white-space: nowrap; }
+.dice .dierow { display: flex; align-items: center; gap: 5px; margin-top: 6px; }
+.dice .die { width: 24px; height: 24px; display: grid; place-items: center; font: 700 13px var(--serif); background: #e8dcb8; color: #1e1408; border: 1px solid #000; text-shadow: none; }
+.dice .die.def { background: #3f3b34; color: var(--bw-text); }
+.dice .loss { margin-left: auto; font-variant-numeric: tabular-nums; }
+.log { height: 300px; overflow-y: auto; line-height: 1.4; }
+.log div { padding: 2px 6px; cursor: pointer; color: var(--bw-quiet); }
+.log div:hover { background: rgba(255, 217, 120, .08); }
+.log div.now { color: var(--bw-text); background: rgba(255, 217, 120, .14); }
+.log div.turn { color: var(--bw-gold); font-weight: 700; margin-top: 4px; }
+.log div.sys { font-style: italic; }
+.log div.chat::before { content: "„"; }
+@media (max-width: 900px) { .player { grid-template-columns: 1fr; } .log { height: 200px; } }

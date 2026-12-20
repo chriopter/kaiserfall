@@ -1,0 +1,1394 @@
+{
+  "scenario": "kosovo",
+  "checked": "2026-12-16",
+  "method": "Check B and settlement against Check A via web search on ICTY and KSC judgments, ICJ advisory opinion, UN Security Council resolutions, OSCE field reports, Human Rights Watch, Amnesty International, UNHCR, UNEP, ICRC, NATO, Small Arms Survey, BICC, RAND, IFSH OSCE Yearbook, UK Parliament Select Committee reports, Congressional Research Service, Humanitarian Law Center Kosovo Memory Book, and Encyclopaedia Britannica (no shell or direct browser page-fetch tool available). Exact URLs appear only where confirmed verbatim in search results; otherwise 'url' is null and 'publisher' records the institution and confirmed domain. Every claim has at least two independent sources, with shared underlying tallies noted in 'note'.",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "In March 1989 Serbia under Slobodan Milosevic stripped Kosovo of the broad autonomy it had held under the 1974 Yugoslav Constitution, followed in 1990 by dissolution of provincial organs and mass dismissals of Kosovo Albanians from public institutions.",
+      "used_in": "film.json scene 1 sentence 1; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Kosovo conflict",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Kosovo-conflict",
+          "says": "Serbia rescinded Kosovo's 1974 constitutional autonomy in 1989 and excluded ethnic Albanians from public administration and state institutions."
+        },
+        {
+          "title": "Jens Reuter, 'Kosovo 1998', OSCE Yearbook 1998 (1999); and Prosecutor v. Milan Milutinovic et al. (IT-05-87), Trial Judgment (2009)",
+          "publisher": "IFSH University of Hamburg (ifsh.de) and ICTY (icty.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents the March 1989 curtailment of Kosovo's 1974 autonomy, the 1990 dissolution of the Kosovo Assembly, and mass dismissals of Kosovo Albanians from public service."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c02",
+      "claim": "During the 1990s Ibrahim Rugova and the Democratic League of Kosovo (LDK, founded 23 December 1989) led a nonviolent boycott of Serbian state institutions and maintained parallel Albanian-language schools and health services.",
+      "used_in": "film.json scene 1 sentence 2; story.json facts[0]; spec.json region pristina; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Kosovo conflict (Ibrahim Rugova and LDK)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Kosovo-conflict",
+          "says": "Rugova co-founded the LDK and led nonviolent resistance through electoral boycotts and parallel schooling, healthcare, and shadow institutions."
+        },
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001, Background)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Reviews state repression in Kosovo throughout the 1990s and the nonviolent parallel political and social structures organized by Ibrahim Rugova's LDK."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c03",
+      "claim": "The 1995 Dayton Agreement ending the Bosnian War excluded the Kosovo question, undermining Kosovo Albanian confidence in purely nonviolent resistance.",
+      "used_in": "film.json scene 1 sentences 3-4; dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Kosovo conflict (Dayton Accords and rise of the KLA)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Kosovo-conflict",
+          "says": "Notes that leaving Kosovo off the agenda at Dayton in 1995 weakened Rugova's nonviolent strategy and increased support for armed resistance."
+        },
+        {
+          "title": "Jens Reuter, 'Kosovo 1998', OSCE Yearbook 1998 (1999)",
+          "publisher": "IFSH University of Hamburg (ifsh.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Explains how the omission of Kosovo from the 1995 Dayton settlement disillusioned Kosovo Albanians regarding gradualist nonviolent diplomacy."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c04",
+      "claim": "During Albania's 1997 pyramid-scheme collapse and civil unrest, roughly 550,000 to 650,000 small arms and light weapons were looted from military depots, of which roughly 150,000 left the country and tens of thousands reached the KLA in Kosovo.",
+      "used_in": "film.json scene 1 sentence 5; story.json facts[1]; spec.json region kukes; dossier.md Vorgeschichte, Die Seiten",
+      "sources": [
+        {
+          "title": "Albania small arms studies (2003/2004, looted armories and trafficking)",
+          "publisher": "Small Arms Survey (smallarmssurvey.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Estimates 550,000 to 650,000 small arms and light weapons were looted from Albanian military depots in 1997 and roughly 150,000 were trafficked abroad, notably into Kosovo."
+        },
+        {
+          "title": "Bonn International Center for Conversion (BICC) and U.S. Department of State reports on Albanian weapons proliferation and destruction (2001-2003)",
+          "publisher": "BICC / ReliefWeb (reliefweb.int) and U.S. Department of State (state.gov)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents over half a million weapons looted in Albania in 1997 and estimates tens of thousands (around 100,000 in BICC estimates) reached Kosovo and the KLA rather than hundreds of thousands."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected from earlier phrasing ('Hunderttausende') in film.json, story.json, dossier.md, and quellen.md."
+    },
+    {
+      "id": "c05",
+      "claim": "On 28 February and 1 March 1998 Serbian special police assaulted the Drenica villages of Likosane and Cirez with armored vehicles and helicopters after KLA ambushes killed four policemen, killing 25 to 26 Kosovo Albanians including summarily executed civilians.",
+      "used_in": "film.json scene 2 sentence 1; story.json briefing.facts[0]; spec.json region drenica; dossier.md Verlauf Phase 1",
+      "sources": [
+        {
+          "title": "Humanitarian Law Violations in Kosovo (October 1998) and Under Orders: War Crimes in Kosovo (October 2001)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Documents the 28 February - 1 March 1998 special police operation in Likosane and Cirez, indiscriminate fire, and summary executions of Ahmeti and Sejdiu family members, with 25-26 Albanians killed."
+        },
+        {
+          "title": "Amnesty International reports on Drenica (1998) and ICTY Prosecutor v. Nikola Sainovic et al. (IT-05-87), Trial Judgment (2009)",
+          "publisher": "Amnesty International (amnesty.org) and ICTY (icty.org)",
+          "kind": "primary",
+          "url": null,
+          "says": "Corroborates the late February and early March 1998 police operations in Likosane and Cirez and summary executions as the opening escalation of armed conflict."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c06",
+      "claim": "From 5 to 7 March 1998 Serbian special police besieged and shelled the Jashari compound in Donji Prekaz (Drenica), killing 58 people including KLA co-founder Adem Jashari, 18 women, and 10 children aged sixteen or under, mostly from his extended family, catalyzing a broad rural uprising.",
+      "used_in": "film.json scene 2 sentences 2-3; story.json briefing.facts[0], briefing.situation; pictures.md scene 2 sentences 2-3; spec.json region drenica, features battle Prekaz 1998; dossier.md Verlauf Phase 1, Entscheidende Momente",
+      "sources": [
+        {
+          "title": "Humanitarian Law Violations in Kosovo (October 1998) and Under Orders: War Crimes in Kosovo (October 2001)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Details the 5-7 March 1998 police assault on Prekaz in which 58 people in total—including Adem Jashari, 18 women, and 10 children 16 or under—were killed."
+        },
+        {
+          "title": "Prosecutor v. Fatmir Limaj et al. (IT-03-66), Trial Judgment (30 November 2005)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/limaj-et-al",
+          "says": "Establishes that the early March 1998 attack on the Jashari compound at Prekaz sparked mass recruitment and rapid expansion of the KLA across rural Kosovo."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected from 'Adem Jashari und rund 58 Angehörige' to 58 dead total including Adem Jashari."
+    },
+    {
+      "id": "c07",
+      "claim": "By late spring 1998 the KLA operated as a decentralized guerrilla network holding rural strongholds in Drenica, in western Dukagjin around Jablanica and Glodjane (site of the 24 March 1998 clash), and from late spring around Malisevo and Lapusnik, while gradually forming a General Staff.",
+      "used_in": "film.json scene 2 sentence 4; direction.json scene 2 areas, battles; story.json briefing.situation, briefing.sides[2]; spec.json side uck, regions drenica, malisevo, dukagjin, features battle Glodjane 1998; dossier.md Die Seiten, Verlauf Phase 1, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Prosecutor v. Ramush Haradinaj et al. (IT-04-84), Trial Judgment (2008) and Prosecutor v. Fatmir Limaj et al. (IT-03-66), Trial Judgment (2005)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/haradinaj-et-al",
+          "says": "Finds Jablanica and Glodjane were primary early-1998 KLA bases in western Kosovo, documents the May-July 1998 Lapusnik camp, and describes the KLA's decentralized organization in 1998."
+        },
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001, Structure of the KLA and 1998 operations)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Maps the KLA's 1998 footholds in Drenica, Malisevo, and western Kosovo near Decani/Glodjane, as well as the later General Staff roles of Hashim Thaci and Agim Ceku in 1999."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified in spec.json design_notes and dossier.md that police withdrew from Malisevo in late spring 1998 and Lapusnik camp operated May-July 1998, so assigning malisevo to KLA at end of March 1998 is a game simplification."
+    },
+    {
+      "id": "c08",
+      "claim": "On 31 March 1998 the UN Security Council adopted Resolution 1160 under Chapter VII, imposing an arms embargo on the Federal Republic of Yugoslavia including Kosovo.",
+      "used_in": "film.json scene 2 sentence 4; quellen.md scene 2; dossier.md Verlauf Phase 1",
+      "sources": [
+        {
+          "title": "UN Security Council Resolution 1160 (S/RES/1160, 31 March 1998)",
+          "publisher": "Yale Law School Avalon Project (avalon.law.yale.edu) / UN Digital Library (digitallibrary.un.org)",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/20th_century/un1160.asp",
+          "says": "Adopted 31 March 1998 under Chapter VII of the UN Charter; imposes a mandatory arms embargo on the FRY including Kosovo (also archived at https://digitallibrary.un.org/record/252117)."
+        },
+        {
+          "title": "UN Security Council Resolutions on Kosovo (S/RES/1160 summary)",
+          "publisher": "Security Council Report (securitycouncilreport.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms adoption of UNSCR 1160 on 31 March 1998 establishing a Chapter VII weapons embargo on the FRY."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c09",
+      "claim": "From July to September 1998 a Yugoslav Army and Serbian police counter-offensive retook Orahovac, Malisevo, and Glodjane and displaced roughly 250,000 to 300,000 Kosovo Albanians.",
+      "used_in": "film.json scene 3 sentences 1-3; direction.json scene 3 areas, battles, routes; spec.json region malisevo; dossier.md Verlauf Phase 2",
+      "sources": [
+        {
+          "title": "UK House of Commons Foreign Affairs Committee, Fourth Report: Kosovo (Session 1999-2000, HC 28)",
+          "publisher": "UK Parliament (parliament.uk)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents the mid-July to September 1998 Serbian counter-offensive retaking Orahovac and Malisevo and displacing roughly 250,000 Kosovo Albanians."
+        },
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001, 1998 Summer Offensive)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Details the July-September 1998 VJ and MUP counter-offensive after the KLA attack on Orahovac, the fall of Malisevo at the end of July, village destruction, and 250,000-300,000 displaced by September 1998."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c10",
+      "claim": "On 23 September 1998 the UN Security Council adopted Resolution 1199 demanding an immediate ceasefire in Kosovo and steps to avert an impending humanitarian catastrophe.",
+      "used_in": "film.json scene 3 sentence 4; quellen.md scene 3; dossier.md Verlauf Phase 2",
+      "sources": [
+        {
+          "title": "UN Security Council Resolution 1199 (S/RES/1199, 23 September 1998)",
+          "publisher": "Yale Law School Avalon Project (avalon.law.yale.edu) / UN Digital Library (digitallibrary.un.org)",
+          "kind": "primary",
+          "url": "https://avalon.law.yale.edu/20th_century/un1199.asp",
+          "says": "Adopted 23 September 1998; demands a ceasefire, cessation of action by security forces affecting the civilian population, and safe return of refugees and displaced persons (also archived at https://digitallibrary.un.org/record/260416)."
+        },
+        {
+          "title": "UN Security Council Resolutions on Kosovo (S/RES/1199 summary)",
+          "publisher": "Security Council Report (securitycouncilreport.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms date and Chapter VII demands of UNSCR 1199 addressing excessive force and mass displacement in Kosovo."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c11",
+      "claim": "Following a NATO activation order on 13 October 1998, U.S. envoy Richard Holbrooke (1941-2010) reached an accord with Slobodan Milosevic deploying the unarmed OSCE Kosovo Verification Mission (KVM) under William Walker (formalized 16 October), though the truce broke down again in December 1998.",
+      "used_in": "film.json scene 3 sentences 4-5; pictures.md scene 3 sentence 4; dossier.md Verlauf Phase 2",
+      "sources": [
+        {
+          "title": "Kosovo/Kosova: As Seen, As Told, Part I (October 1998 - June 1999, published December 1999)",
+          "publisher": "OSCE Office for Democratic Institutions and Human Rights (osce.org)",
+          "kind": "primary",
+          "url": "https://www.osce.org/odihr/17772",
+          "says": "Describes the October 1998 establishment of the unarmed OSCE KVM, its deployment across Kosovo, and the renewed fighting from December 1998 onward."
+        },
+        {
+          "title": "Julie Kim, 'Kosovo and U.S. Policy' (CRS Issue Brief IB98041, 1999) and UK Foreign Affairs Committee Fourth Report: Kosovo (2000)",
+          "publisher": "U.S. Congressional Research Service (everycrsreport.com) and UK Parliament (parliament.uk)",
+          "kind": "archive",
+          "url": null,
+          "says": "Confirms NATO's 13 October 1998 activation order, the Holbrooke-Milosevic deal, Ambassador William Walker's leadership of the KVM, and the December breakdown of the ceasefire."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c12",
+      "claim": "On 15 January 1999, 45 Kosovo Albanians were killed at Racak near Stimlje; Belgrade claimed they were KLA fighters killed in combat, whereas OSCE monitors, Human Rights Watch, and the EU forensic team under Helena Ranta found no indications that the victims—including women and a 12-year-old boy—were anything other than unarmed civilians (with HRW documenting close-range executions; Racak was later excluded from trial evidence under ICTY Rule 73bis in Milutinovic/Sainovic).",
+      "used_in": "film.json scene 4 sentences 1-2; spec.json region gnjilane, features battle Racak 1999; dossier.md Verlauf Phase 3, Entscheidende Momente",
+      "sources": [
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001, Racak investigation)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Documents the killing of 45 Kosovo Albanians at Racak on 15 January 1999 and concludes unarmed civilians were summarily executed at close range by government forces."
+        },
+        {
+          "title": "Kosovo/Kosova: As Seen, As Told, Part I (December 1999) and EU Forensic Team Press Statement by Dr. Helena Ranta (17 March 1999)",
+          "publisher": "OSCE/ODIHR (osce.org) and The Guardian (theguardian.com)",
+          "kind": "primary",
+          "url": "https://www.osce.org/odihr/17772",
+          "says": "Records KVM field inspection and Dr. Ranta's 17 March 1999 forensic conclusion that there were 'no indications of the people being other than unarmed civilians', including women and a 12-year-old boy; ICTY Rule 73bis order (11 July 2006) removed Racak from trial evidence in Milutinovic et al."
+        }
+      ],
+      "status": "corrected",
+      "note": "Removed earlier erroneous suggestion that ICTY adjudicated Racak (excluded under Rule 73bis on 11 July 2006) and clarified Helena Ranta's exact 17 March 1999 finding."
+    },
+    {
+      "id": "c13",
+      "claim": "At the Contact Group negotiations in Rambouillet (February 1999) and Paris (March 1999), the Kosovo Albanian delegation (including Ibrahim Rugova and Hashim Thaci) signed the three-year interim autonomy accord on 18 March 1999; the Yugoslav/Serbian delegation had accepted substantial autonomy in principle at Rambouillet but rejected a NATO-led force in Kosovo and NATO's FRY-wide transit/immunity provisions ('Appendix B') and submitted a heavily altered counter-draft in Paris, followed by the withdrawal of OSCE verifiers on 20 March.",
+      "used_in": "film.json scene 4 sentences 3-5; pictures.md scene 4 sentence 3; dossier.md Verlauf Phase 3, Entscheidende Momente, Was unter Historikern und Völkerrechtlern umstritten ist 5",
+      "sources": [
+        {
+          "title": "UK House of Commons Foreign Affairs Committee, Fourth Report: Kosovo (Session 1999-2000, HC 28)",
+          "publisher": "UK Parliament (parliament.uk)",
+          "kind": "archive",
+          "url": null,
+          "says": "Chronicles the February 1999 Rambouillet and March 1999 Paris talks, the Kosovo Albanian signature on 18 March, Belgrade's acceptance in principle of substantial autonomy alongside rejection of NATO troops and Appendix B, and the 20 March OSCE withdrawal."
+        },
+        {
+          "title": "Steven Woehrel and Julie Kim, 'Kosovo and U.S. Policy' (CRS Report RL30114 / IB98041, 1999) and OSCE As Seen, As Told, Part I (1999)",
+          "publisher": "U.S. Congressional Research Service (everycrsreport.com) and OSCE/ODIHR (osce.org)",
+          "kind": "primary",
+          "url": "https://www.osce.org/odihr/17772",
+          "says": "Details the Paris counter-proposals, Appendix B to Chapter 7 granting NATO personnel unimpeded access and immunity throughout the FRY, and the evacuation of OSCE verifiers on 20 March."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected from blanket 'Belgrade rejected autonomy' in film.json and dossier.md."
+    },
+    {
+      "id": "c14",
+      "claim": "From 24 March to 10 June 1999 NATO carried out Operation Allied Force, a 78-day air campaign comprising over 38,000 sorties (including 10,484 strike sorties) against the Federal Republic of Yugoslavia without authorization from the UN Security Council.",
+      "used_in": "film.json scene 5 sentences 1-2; story.json briefing.facts[1], facts[4]; dossier.md Warum dieser Krieg, Verlauf Phase 4, Was unter Historikern und Völkerrechtlern umstritten ist 1",
+      "sources": [
+        {
+          "title": "Kosovo Air Campaign (March-June 1999) / Operation Allied Force",
+          "publisher": "North Atlantic Treaty Organization (nato.int)",
+          "kind": "archive",
+          "url": "https://www.nato.int/cps/en/natohq/topics_71815.htm",
+          "says": "States that Operation Allied Force ran for 78 days from 24 March to 10 June 1999 with over 38,000 sorties flown, including 10,484 strike sorties."
+        },
+        {
+          "title": "Benjamin S. Lambeth, NATO's Air War for Kosovo: A Strategic and Operational Assessment (MR-1365, 2001)",
+          "publisher": "RAND Corporation (rand.org)",
+          "kind": "scholarly",
+          "url": "https://www.rand.org/pubs/monograph_reports/MR1365.html",
+          "says": "Confirms 78 days of bombing (24 March - 10 June 1999), 38,004 total sorties and 10,484 strike sorties, conducted without a UN Security Council mandate."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c15",
+      "claim": "NATO's political leadership under Secretary General Javier Solana and military command under SACEUR General Wesley Clark and AFSOUTH Commander Admiral James Ellis in Naples directed Operation Allied Force primarily from Italian air bases (including Aviano, Amendola, Gioia del Colle, and Brindisi) and naval task groups in the Adriatic Sea.",
+      "used_in": "film.json scene 5 sentences 1-2; story.json briefing.sides[0]; pictures.md scene 4 sentence 4, scene 8 sentence 5; spec.json side nato, regions kampanien, foggia, bari, brindisi, features forts Amendola, Gioia del Colle; dossier.md Die Seiten, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "NATO JFC Naples, 'Operation Allied Force' and NASA / National Defense University Command Profiles of Adm. James O. Ellis Jr.",
+          "publisher": "NATO JFC Naples (jfcnaples.nato.int) and NASA / NDU (nasa.gov / ndu.edu)",
+          "kind": "archive",
+          "url": "https://jfcnaples.nato.int/aboutus/history/operation-allied-force",
+          "says": "Details command responsibilities of NATO Secretary General Javier Solana, SACEUR Gen. Wesley Clark, and CINCSOUTH Adm. James Ellis at AFSOUTH Naples."
+        },
+        {
+          "title": "Benjamin S. Lambeth, NATO's Air War for Kosovo (MR-1365, 2001) and UK Defence Committee Fourteenth Report: Lessons of Kosovo (HC 347-I, 2000)",
+          "publisher": "RAND Corporation (rand.org) and UK Parliament (parliament.uk)",
+          "kind": "scholarly",
+          "url": "https://www.rand.org/pubs/monograph_reports/MR1365.html",
+          "says": "Documents air and logistics operations from Aviano in northern Italy and Amendola, Gioia del Colle, Bari, and Brindisi in southern Italy alongside carrier and missile ships in the Adriatic."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c16",
+      "claim": "In the Federal Republic of Yugoslavia (president Slobodan Milosevic; Serbian president Milan Milutinovic), the armed forces in 1998-1999 were led by VJ Chiefs of General Staff Momcilo Perisic and (from November 1998) Dragoljub Ojdanic, relying in Kosovo on the VJ Third Army headquartered in Nis, its Pristina Corps, and Serbian Interior Ministry (MUP) police and special forces.",
+      "used_in": "film.json scene 3 sentence 2; story.json briefing.sides[1]; spec.json side jugoslawien, regions pristina, nis; dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Prosecutor v. Nikola Sainovic et al. (IT-05-87), Trial Judgment (26 February 2009) and Appeals Judgment (23 January 2014)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/sainovic-et-al",
+          "says": "Sets out the FRY and Serbian chain of command in 1998-1999: FRY President Milosevic, Serbian President Milutinovic, VJ General Staff Chief Perisic replaced in November 1998 by Ojdanic, the VJ Third Army (Nis) and Pristina Corps, and Serbian MUP units."
+        },
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001, Forces of the Conflict)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Maps the command structures of the Yugoslav Army (Third Army in Nis and 52nd/Pristina Corps), the November 1998 replacement of Perisic by Ojdanic, and Serbian MUP regular and special police forces."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c17",
+      "claim": "Between March and June 1999 FRY and Serbian forces executed a coordinated campaign of murder, terror, and forced expulsion that drove roughly 848,000 to 863,000 Kosovo Albanians across international borders (with the ICTY establishing a judicial minimum of at least 700,000 forcibly displaced by state forces) and displaced around 590,000 internally, frequently confiscating identity papers at border checkpoints.",
+      "used_in": "film.json scene 6 sentences 1-3; story.json briefing.facts[1], facts[5]; dossier.md Verlauf Phase 4, Gewalt gegen die Bevölkerung, Was unter Historikern und Völkerrechtlern umstritten ist 3",
+      "sources": [
+        {
+          "title": "Prosecutor v. Nikola Sainovic et al. (IT-05-87) and Prosecutor v. Vlastimir Djordjevic (IT-05-87/1), Judgments",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/sainovic-et-al",
+          "says": "Concludes beyond reasonable doubt that senior FRY and Serbian leaders acted in a Joint Criminal Enterprise that forcibly displaced at least 700,000 Kosovo Albanians between March and June 1999, rejecting claims that NATO air strikes were the primary cause of flight."
+        },
+        {
+          "title": "Kosovo/Kosova: As Seen, As Told, Part I (December 1999)",
+          "publisher": "OSCE Office for Democratic Institutions and Human Rights (osce.org)",
+          "kind": "primary",
+          "url": "https://www.osce.org/odihr/17772",
+          "says": "Documents coordinated VJ shelling and MUP/paramilitary expulsions, systematic confiscation of identity documents and license plates, roughly 863,000 cross-border refugees, and roughly 590,000 internally displaced people."
+        },
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Documents state-organized expulsion of ~848,000-860,000 Kosovo Albanians across borders, widespread arson and sexual violence, and identity-stripping at checkpoints."
+        }
+      ],
+      "status": "confirmed",
+      "note": "UNHCR, OSCE, and HRW cross-border refugee totals (848,100 to 862,979) derive from UNHCR emergency tracking; the ICTY judgment sets 'at least 700,000' as the criminal-proof minimum directly attributable to state forcible displacement."
+    },
+    {
+      "id": "c18",
+      "claim": "During the 1999 emergency Albania sheltered roughly 444,600 refugees from Kosovo (mainly arriving via Kukes), the Former Yugoslav Republic of Macedonia received cumulative arrivals of roughly 344,500 refugees (peaking at 244,500 to 248,000 simultaneously in-country at Blace, Stenkovec, Cegrane, and other sites while over 90,000 were evacuated under the Humanitarian Evacuation Programme), and Montenegro sheltered roughly 69,900 displaced people (notably in Rozaje and Ulcinj).",
+      "used_in": "film.json scene 6 sentence 3; spec.json regions kukes, shkoder, tetovo, skopje, nordmontenegro, montenegro_kueste; dossier.md Die Seiten, Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "The Kosovo refugee crisis: an independent evaluation of UNHCR's emergency preparedness and response (February 2000)",
+          "publisher": "UNHCR (unhcr.org)",
+          "kind": "archive",
+          "url": "https://www.unhcr.org/excom/standcom/3ae68d19c/kosovo-refugee-crisis-independent-evaluation-unhcrs-emergency-preparedness.html",
+          "says": "Reports ~862,979 total refugees including 444,600 in Albania, 344,500 cumulative arrivals in FYR Macedonia (with ~244,500-248,000 simultaneously present and >90,000 evacuated under HEP), and 69,900 in Montenegro."
+        },
+        {
+          "title": "U.S. Committee for Refugees (USCR) Country Report: Macedonia (1999) and UN OCHA ReliefWeb Situation Reports (1999)",
+          "publisher": "UN OCHA ReliefWeb (reliefweb.int) and ICRC (icrc.org)",
+          "kind": "archive",
+          "url": null,
+          "says": "Corroborates the distinction between cumulative arrivals in Macedonia (~344,500), peak simultaneous in-country caseload (~247,800), HEP third-country airlifts (>90,000), and Stenkovec's location 10-12 km NW of Skopje rather than at Blace."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected earlier mixing of cumulative Albanian arrivals (444,600) with peak simultaneous Macedonian presence (~245,000); both UNHCR and ReliefWeb/USCR draw on UNHCR daily emergency tallies."
+    },
+    {
+      "id": "c19",
+      "claim": "Major massacres of Kosovo Albanian civilians by Yugoslav and Serbian forces in March-May 1999 included Velika Krusa (25-26 March), Suva Reka (26 March, ~48 members of the Berisha family, mostly women, children, and elderly), Izbica (28 March), and Meja near Djakovica (27 April 1999, 287 exhumed victims in ICTY Batajnica records and over 300-377 in HRW and local registers); killings of ~19-23 inmates by NATO strikes and ~70 to over 90 inmates executed by Serbian forces at Dubrava prison in May 1999 were documented by Human Rights Watch but dropped from ICTY trials under Rule 73bis.",
+      "used_in": "film.json scene 6 sentence 4; direction.json scene 6 places; spec.json regions pec, prizren, features battle Meja 1999; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Prosecutor v. Nikola Sainovic et al. (IT-05-87, Judgments 2009/2014, Rule 73bis Decision 11 July 2006) and Prosecutor v. Vlastimir Djordjevic (IT-05-87/1, Judgments 2011/2014)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/vlastimir-djordjevic",
+          "says": "Establishes state killings at Velika Krusa, Suva Reka (Berisha family), Izbica, and Meja/Korenica (287 remains exhumed at Batajnica; 2014 Sainovic Appeals Chamber found 13 proven hors de combat beyond reasonable doubt), while Rule 73bis excluded Dubrava Prison from trial evidence."
+        },
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001) and Heinrich Böll Foundation analysis of ICTY Kosovo trials",
+          "publisher": "Human Rights Watch (hrw.org) and Heinrich-Böll-Stiftung (boell.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Documents Velika Krusa, Suva Reka, Izbica, Meja (~300+ missing), and the May 1999 Dubrava prison killings (~19-23 from NATO strikes on 19-21 May, ~70-90+ summarily executed by Serbian forces on 22-24 May)."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected earlier text claiming Dubrava Prison was adjudicated by the ICTY, generalized all 1999 massacres as killing 'men and boys', and cited 'over 300' as the ICTY verdict figure for Meja."
+    },
+    {
+      "id": "c20",
+      "claim": "In 1999 Serbian Interior Ministry officials organized the secret transport of hundreds of Kosovo Albanian victims' bodies in trucks to clandestine mass graves in Serbia proper, where 744 bodies were exhumed at Batajnica near Belgrade, 61 at Petrovo Selo, and 84 at Lake Perucac.",
+      "used_in": "film.json scene 6 sentence 5; story.json facts[6]; spec.json regions belgrad, uzice, ostserbien; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Prosecutor v. Vlastimir Djordjevic (IT-05-87/1), Trial Judgment (2011) and Appeals Judgment (2014)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/vlastimir-djordjevic",
+          "says": "Establishes MUP Public Security chief Vlastimir Djordjevic's leading role in the covert transfer and burial of 744 exhumed Kosovo Albanians at Batajnica, 61 at Petrovo Selo, and 84 at Lake Perucac."
+        },
+        {
+          "title": "Humanitarian Law Center mass-grave dossiers and Human Rights Watch, Under Orders (October 2001)",
+          "publisher": "Humanitarian Law Center (hlc-rdc.org) and Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Documents the refrigerated-truck body-concealment operations and the 2001 exhumations at Batajnica, Petrovo Selo, and Lake Perucac."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c21",
+      "claim": "During the 1998-1999 war Yugoslav and Serbian forces damaged or destroyed more than 200 mosques (roughly 225 out of approximately 600 mosques in Kosovo) along with Islamic libraries, archives, and traditional tower houses.",
+      "used_in": "film.json scene 6 sentence 2; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Andras Riedlmayer and Andrew Herscher, Destruction of Cultural Heritage in Kosovo, 1998-1999 (Kosovo Cultural Heritage Project, 2001)",
+          "publisher": "ArchNet / MIT Libraries (archnet.org) and American Institute for Conservation (culturalheritage.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Post-war architectural field survey documenting damage or destruction of ~225 out of ~600 mosques, Islamic manuscript collections, and traditional Albanian kullas during 1998-1999."
+        },
+        {
+          "title": "ICTY Prosecution cultural heritage evidence (Milosevic / Sainovic proceedings) and OSCE As Seen, As Told, Part I (1999)",
+          "publisher": "Sense Transitional Justice Center (sensecentar.org) and OSCE/ODIHR (osce.org)",
+          "kind": "primary",
+          "url": "https://www.osce.org/odihr/17772",
+          "says": "Reports ICTY testimony based on Riedlmayer's survey establishing systematic mosque destruction as persecution, corroborated by OSCE field reporting."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The exact count (~225 of ~600 mosques) comes from the Riedlmayer/Herscher field survey submitted to the ICTY, corroborated qualitatively by OSCE and HRW reporting."
+    },
+    {
+      "id": "c22",
+      "claim": "In 1998-1999 KLA fighters abducted, detained, tortured, and killed Serb, Roma, and Kosovo Albanian civilians accused of collaboration; the ICTY convicted two KLA members—Lapusnik guard Haradin Bala (13 years; Limaj and Musliu acquitted) and Lahi Brahimaj (6 years for Jablanica in 2008, affirmed 2010, acquitted on retried counts only in 2012 amid severe witness intimidation noted in Haradinaj)—and from 2022 to 2026 the Kosovo Specialist Chambers convicted further KLA leaders.",
+      "used_in": "film.json scene 2 sentence 5, scene 9 sentence 4; dossier.md Gewalt gegen die Bevölkerung, Was unter Historikern und Völkerrechtlern umstritten ist 6",
+      "sources": [
+        {
+          "title": "Prosecutor v. Fatmir Limaj et al. (IT-03-66, Judgments 2005/2007) and Prosecutor v. Ramush Haradinaj et al. (IT-04-84, Judgments 2008/2010/2012)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/haradinaj-et-al",
+          "says": "Establishes torture and murder at Lapusnik (Haradin Bala sentenced to 13 years; Limaj and Musliu acquitted; also https://www.icty.org/en/cases/limaj-et-al) and torture at Jablanica (Lahi Brahimaj sentenced to 6 years in 2008, affirmed in 2010; 2012 retrial acquitted Haradinaj, Balaj, and Brahimaj on retried counts amid pervasive witness intimidation)."
+        },
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001) and Kosovo Specialist Chambers judgments (Mustafa 2022/2024, Shala 2024/2025, Thaci et al. 16 September 2026)",
+          "publisher": "Human Rights Watch (hrw.org) and Kosovo Specialist Chambers (scp-ks.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "HRW documents KLA abductions, detentions, and killings of Serb, Roma, and Albanian civilians in 1998-1999; the KSC convicted Mustafa, Shala, and at first instance Thaci, Krasniqi, Veseli, and Selimi of war crimes."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected earlier text stating the ICTY convicted only one KLA guard (two were convicted: Bala and Brahimaj) and updated KSC outcomes to 2026."
+    },
+    {
+      "id": "c23",
+      "claim": "After Yugoslav forces withdrew in June 1999, widespread revenge killings (including the murder of 14 Serb harvesters at Staro Gracko on 23 July 1999), abductions, arson, and attacks on dozens of Serbian Orthodox churches and monasteries drove more than 164,000 Serbs, Roma, and other minorities out of Kosovo or into enclaves.",
+      "used_in": "film.json scene 9 sentences 2-3; story.json briefing.facts[2], closing; dossier.md Gewalt gegen die Bevölkerung, Folgen",
+      "sources": [
+        {
+          "title": "Abuses Against Serbs and Roma in the New Kosovo (August 1999)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/1999/kosov2/",
+          "says": "Documents post-June 1999 killings (including 14 Serb farmers murdered at Staro Gracko on 23 July 1999), abductions, and arson targeting Serbs and Roma, citing UNHCR figures that over 164,000 Serbs and Roma had fled Kosovo within weeks."
+        },
+        {
+          "title": "Kosovo/Kosova: As Seen, As Told, Part II (June to October 1999, published December 1999) and Riedlmayer/Herscher heritage survey (2001)",
+          "publisher": "OSCE Mission in Kosovo (osce.org) and ArchNet (archnet.org)",
+          "kind": "primary",
+          "url": "https://www.osce.org/files/f/documents/b/6/32731.pdf",
+          "says": "OSCE Vol. II documents systematic post-war intimidation, evictions, and killings of Serbs, Roma, and other minorities; Riedlmayer and Herscher document post-June 1999 attacks and burnings affecting dozens of Serbian Orthodox churches and monasteries."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Both HRW and OSCE cite UNHCR flight estimates for minority displacement."
+    },
+    {
+      "id": "c24",
+      "claim": "Human Rights Watch verified between 488 and 528 civilian deaths across 90 incidents caused by NATO air strikes in 1999 (488-527 in the report summary, 489-528 in the body text; 278-317 or ~56-60 percent inside Kosovo), substantially below Yugoslav government claims of 1,200 to over 5,000.",
+      "used_in": "film.json scene 5 sentence 5; story.json facts[7]; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Civilian Deaths in the NATO Air Campaign (February 2000)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2000/nato/",
+          "says": "Field investigation verifying 488 to 527 civilian deaths (summary) / 489 to 528 (body text) across 90 NATO air-strike incidents (278 to 317 in Kosovo), contrasting these findings with Belgrade's claims of 1,200 to over 5,000."
+        },
+        {
+          "title": "NATO/Federal Republic of Yugoslavia: 'Collateral Damage' or Unlawful Killings? (June 2000) and ICTY OTP Review Committee Report (13 June 2000)",
+          "publisher": "Amnesty International (amnesty.org) and ICTY (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/x/file/Press/nato061300.pdf",
+          "says": "Amnesty cites HRW's 489-528 range and conducts independent legal reviews of key incidents; the ICTY OTP report cites roughly 500 confirmed civilian deaths alongside official FRY estimates."
+        }
+      ],
+      "status": "corrected",
+      "note": "Updated range from '488-527' to '488-528' to cover both the Summary (488-527) and body text (489-528) in HRW's February 2000 report; Amnesty and the ICTY OTP report largely rely on HRW's incident count for the aggregate total."
+    },
+    {
+      "id": "c25",
+      "claim": "Lethal NATO air-strike incidents affecting civilians in April-May 1999 included a passenger train in the Grdelica Gorge (12 April), displaced Albanian convoys near Djakovica (14 April) and Korisa (13 May), the RTS broadcaster in Belgrade (23 April, 16 killed), a bridge in Murino in Montenegro (30 April, 6 killed including 3 children), cluster munitions near a market and hospital in Nis and the mistaken strike on the Chinese Embassy in Belgrade (both 7 May, 3 Chinese journalists killed), and the Varvarin bridge (30 May, 10 killed).",
+      "used_in": "spec.json regions prizren, belgrad, krusevac, nis, vranje, nordmontenegro; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Civilian Deaths in the NATO Air Campaign (February 2000)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2000/nato/",
+          "says": "Investigates each incident: Grdelica train (12 April), Djakovica convoy (14 April), RTS Belgrade (23 April, 16 dead), Murino bridge (30 April, 6 dead), Nis cluster bombs (7 May), Chinese Embassy (7 May, 3 dead), Korisa (13 May), and Varvarin bridge (30 May, 10 dead)."
+        },
+        {
+          "title": "Amnesty International 'Collateral Damage' or Unlawful Killings? (2000), ECCHR Varvarin documentation, and Human Rights Action Montenegro on Murino",
+          "publisher": "Amnesty International (amnesty.org), ECCHR (ecchr.eu), and Human Rights Action (hraction.org)",
+          "kind": "archive",
+          "url": null,
+          "says": "Amnesty examines Grdelica, RTS (16 dead), Nis, the Chinese Embassy, Korisa, and Varvarin under humanitarian law; ECCHR documents Varvarin (10 dead); Human Rights Action documents the six civilian victims (including three children) killed at Murino on 30 April 1999."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c26",
+      "claim": "In April 1999 NATO air strikes destroyed all three Danube bridges in Novi Sad and repeatedly hit the Novi Sad oil refinery as well as industrial plants in Pancevo and the Zastava complex in Kragujevac; UNEP subsequently identified Pancevo, Novi Sad, Kragujevac, and Bor as four local environmental hot spots.",
+      "used_in": "film.json scene 5 sentence 5; spec.json regions vojvodina, belgrad, sumadija, ostserbien; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "The Kosovo Conflict: Consequences for the Environment and Human Settlements (October 1999)",
+          "publisher": "UNEP and UNCHS Balkans Task Force (un.org / reliefweb.int)",
+          "kind": "primary",
+          "url": null,
+          "says": "Identifies Pancevo, Novi Sad (refinery strikes), Kragujevac (Zastava plant strikes), and Bor as local pollution hot spots while concluding there was no nationwide environmental catastrophe."
+        },
+        {
+          "title": "Civilian Deaths in the NATO Air Campaign (February 2000) and UK Foreign Affairs Committee Fourth Report: Kosovo (2000)",
+          "publisher": "Human Rights Watch (hrw.org) and UK Parliament (parliament.uk)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2000/nato/",
+          "says": "Documents the April 1999 destruction of all three Danube bridges at Novi Sad (1, 3, and 26 April) and strikes on the Novi Sad refinery and Kragujevac Zastava complex."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c27",
+      "claim": "The Humanitarian Law Center's name-by-name Kosovo Memory Book (covering 1 January 1998 to 31 December 2000) documented 13,535 dead and missing in its 2014/2015 publication tally (13,517 in the joint HRDAG evaluation and ~13,625 in later database updates): 10,812 Albanians, 2,197 Serbs, and 526 Roma, Bosniaks, Montenegrins, and others, comprising 10,317 civilians (8,676 Albanians, 1,196 Serbs, 445 Roma and others) and 3,218 members of armed formations.",
+      "used_in": "film.json scene 9 sentence 4; story.json closing, facts[9]; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Kosovo Memory Book 1998-2000 (2014/2015 presentation)",
+          "publisher": "Humanitarian Law Center Belgrade and Humanitarian Law Center Kosovo (hlc-rdc.org / kosovomemorybook.org)",
+          "kind": "scholarly",
+          "url": "https://www.hlc-rdc.org/?p=26875",
+          "says": "Provides name-by-name documentation of 13,535 killed or disappeared persons (1998-2000; ~13,625 in later database updates) with the breakdown of 10,812 Albanians, 2,197 Serbs, 526 others, and 10,317 civilians versus 3,218 combatants."
+        },
+        {
+          "title": "Human Rights Data Analysis Group (HRDAG) / RECOM statistical audit of the Kosovo Memory Book (2015)",
+          "publisher": "HRDAG (hrdag.org) and RECOM (recom.link)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Independently audits the Kosovo Memory Book multi-source methodology and evaluates 13,517 verified fatalities/disappearances across 31,600 documents."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified that 13,535 is the 2014/2015 published tally alongside 13,517 (HRDAG audit) and ~13,625 (later database updates); both sources evaluate the same underlying HLC database."
+    },
+    {
+      "id": "c28",
+      "claim": "In Montenegro, which belonged constitutionally to the Federal Republic of Yugoslavia and hosted federal Yugoslav Second Army and Navy bases (including Golubovci military airfield near Podgorica, bombed by NATO in 1999), President Milo Djukanovic took office on 15 January 1998, kept Montenegrin republican police out of the war, and opened borders to Kosovo refugees.",
+      "used_in": "film.json scene 5 sentence 4; story.json facts[2]; spec.json design_notes, regions nordmontenegro, podgorica, montenegro_kueste; dossier.md Die Seiten, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "OSCE Yearbook 1999 / Vesko Garcevic, 'Montenegro and the OSCE', OSCE Yearbook 2007; and CRS Report IB98041 'Kosovo and U.S. Policy' (1999)",
+          "publisher": "IFSH University of Hamburg (ifsh.de) and U.S. Congressional Research Service (everycrsreport.com)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Examines Montenegro's constitutional membership in the FRY, President Djukanovic's break with Milosevic from January 1998, refusal to commit Montenegrin police, standoff with the Yugoslav Second Army, and shelter of Kosovo refugees."
+        },
+        {
+          "title": "RFE/RL Kosovo conflict reporting (1999) and UN OCHA ReliefWeb Montenegro emergency updates (1999)",
+          "publisher": "Radio Free Europe/Radio Liberty (rferl.org) and ReliefWeb (reliefweb.int)",
+          "kind": "press",
+          "url": null,
+          "says": "Documents federal Second Army and naval installations in Montenegro, NATO strikes against Golubovci airbase near Podgorica in spring 1999, and ~69,900 Kosovo refugees in Montenegro."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c29",
+      "claim": "Albania (President Rexhep Meidani; Prime Minister Fatos Nano, succeeded in October 1998 by Pandeli Majko) hosted NATO's humanitarian Operation Allied Harbour (from 16 April 1999) and U.S. Army Task Force Hawk at Tirana-Rinas in April 1999 and endured Yugoslav cross-border shelling (breaking diplomatic ties on 13 April 1999), while KLA forces backed by NATO air power fought Yugoslav troops at Kosare (from 9 April 1999) and, after Agim Ceku became Chief of Staff in mid-May, launched Operation Arrow on Mount Pastrik (from 26 May 1999).",
+      "used_in": "film.json scene 7 sentences 1-3; story.json briefing.sides[3]; pictures.md scene 7 sentence 1; spec.json side albanien, regions dukagjin, kukes, tirana, features battles Kosare 1999, Pastrik 1999; dossier.md Die Seiten, Verlauf Phase 4, Bündnisse als Teams",
+      "sources": [
+        {
+          "title": "Kosovo Air Campaign (March-June 1999) and UK House of Commons Defence Committee Fourteenth Report: Lessons of Kosovo (HC 347-I, 2000)",
+          "publisher": "North Atlantic Treaty Organization (nato.int) and UK Parliament (parliament.uk)",
+          "kind": "archive",
+          "url": "https://www.nato.int/cps/en/natohq/topics_71815.htm",
+          "says": "Documents Operation Allied Harbour (from 16 April 1999) in Albania, the April 1999 deployment of U.S. Task Force Hawk to Rinas near Tirana, and air support along the Albanian-Kosovo border."
+        },
+        {
+          "title": "Benjamin S. Lambeth, NATO's Air War for Kosovo (MR-1365, 2001) and Under Orders: War Crimes in Kosovo (2001)",
+          "publisher": "RAND Corporation (rand.org) and Human Rights Watch (hrw.org)",
+          "kind": "scholarly",
+          "url": "https://www.rand.org/pubs/monograph_reports/MR1365.html",
+          "says": "Confirms Albanian officeholders, cross-border shelling incidents (The Guardian April 1999), and the spring 1999 border battles at Kosare (from 9 April) and Operation Arrow on Mount Pastrik (from 26 May under Agim Ceku)."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified in dossier.md that border clashes involved Yugoslav cross-border shelling and periodic Albanian return fire rather than bilateral 'artillery duels'."
+    },
+    {
+      "id": "c30",
+      "claim": "The Former Yugoslav Republic of Macedonia (President Kiro Gligorov) stayed out of combat, hosted the UN preventive force UNPREDEP until its mandate expired on 28 February 1999 following a Chinese veto, and subsequently served as base for NATO's Extraction Force, KFOR staging troops, and the June 1999 Kumanovo negotiations.",
+      "used_in": "spec.json design_notes, regions skopje, vardar; dossier.md Die Seiten, Verlauf Phase 5",
+      "sources": [
+        {
+          "title": "United Nations Security Council / UNPREDEP closure records (February 1999) and RAND studies on Balkan stabilization",
+          "publisher": "United Nations (un.org) and RAND Corporation (rand.org)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents President Kiro Gligorov's non-belligerent course and UNPREDEP's border mandate ending 28 February 1999 after China's 25 February veto."
+        },
+        {
+          "title": "Kosovo Air Campaign (1999) and UK House of Commons Defence Committee Fourteenth Report: Lessons of Kosovo (HC 347-I, 2000)",
+          "publisher": "NATO (nato.int) and UK Parliament (parliament.uk)",
+          "kind": "archive",
+          "url": "https://www.nato.int/cps/en/natohq/topics_71815.htm",
+          "says": "Documents NATO's Extraction Force, KFOR troop buildup along the Vardar corridor to Skopje, and the signing of the Military Technical Agreement near Kumanovo on 9 June 1999."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c31",
+      "claim": "Greece, a NATO member since 1952 under Prime Minister Costas Simitis, abstained from offensive air strikes amid strong public opposition while keeping the port of Thessaloniki open as the central logistics hub for KFOR.",
+      "used_in": "film.json scene 5 sentence 3; story.json facts[3]; spec.json design_notes, regions epirus, thessaloniki; dossier.md Die Seiten, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Karen Donfried et al., 'Kosovo: International Reactions to NATO Air Strikes' (CRS Report RL30114, 1999)",
+          "publisher": "U.S. Congressional Research Service (everycrsreport.com)",
+          "kind": "archive",
+          "url": null,
+          "says": "Explains Prime Minister Simitis' decision not to commit Greek aircraft to bombing runs due to overwhelming public opposition while providing port and transit access through Thessaloniki."
+        },
+        {
+          "title": "Benjamin S. Lambeth, NATO's Air War for Kosovo (MR-1365, 2001) and RFE/RL Kosovo reports (1999)",
+          "publisher": "RAND Corporation (rand.org) and Radio Free Europe/Radio Liberty (rferl.org)",
+          "kind": "scholarly",
+          "url": "https://www.rand.org/pubs/monograph_reports/MR1365.html",
+          "says": "Analyzes Greece's NATO membership since 1952, non-participation in strike operations, domestic protests, and logistical transit role at Thessaloniki."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c32",
+      "claim": "Hungary, Poland, and the Czech Republic acceded to NATO on 12 March 1999, increasing alliance membership from sixteen to nineteen states.",
+      "used_in": "dossier.md Die Seiten, Hinweise zur Karte",
+      "sources": [
+        {
+          "title": "Accession of the Czech Republic, Hungary, and Poland to NATO (12 March 1999, Independence, Missouri)",
+          "publisher": "U.S. Department of State (state.gov)",
+          "kind": "primary",
+          "url": null,
+          "says": "Confirms formal deposit of instruments of accession by Hungary, Poland, and the Czech Republic to NATO on 12 March 1999."
+        },
+        {
+          "title": "NATO Member Countries (enlargement timeline)",
+          "publisher": "North Atlantic Treaty Organization (nato.int)",
+          "kind": "archive",
+          "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+          "says": "Confirms NATO grew from 16 to 19 member states with the 12 March 1999 accession just prior to Operation Allied Force."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c33",
+      "claim": "Neutral Bulgaria under Prime Minister Ivan Kostov (parliamentary vote 4 May 1999) and Croatia granted NATO airspace access during the spring 1999 air campaign, and Bulgaria alongside Romania and Hungary denied overflight to Russian military transport aircraft during the June 1999 Pristina airport standoff.",
+      "used_in": "film.json scene 5 sentence 3, scene 8 sentence 4; spec.json regions dalmatien, sofia; dossier.md Die Seiten, Verlauf Phase 5",
+      "sources": [
+        {
+          "title": "CRS Report RL30114 'Kosovo: International Reactions to NATO Air Strikes' (1999) and CRS reports on the Pristina standoff (1999)",
+          "publisher": "U.S. Congressional Research Service (everycrsreport.com)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents airspace cooperation granted to NATO by neighboring non-members including Bulgaria and Croatia in spring 1999 and the June 1999 overflight denials to Russia."
+        },
+        {
+          "title": "RFE/RL Balkans reports on Bulgaria's 4 May 1999 parliamentary vote and June 1999 Russian overflight denial",
+          "publisher": "Radio Free Europe/Radio Liberty (rferl.org)",
+          "kind": "press",
+          "url": null,
+          "says": "Details Prime Minister Ivan Kostov's parliamentary approval (154 to 83) opening Bulgarian airspace to NATO and Sofia's refusal of overflight to Russian military reinforcements bound for Pristina."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Croatia's airspace permission is documented via CRS Report RL30114."
+    },
+    {
+      "id": "c34",
+      "claim": "Bosnia and Herzegovina hosted the NATO-led Stabilization Force (SFOR, headquartered in Sarajevo with a major base near Tuzla/Ugljevik) under the Dayton Agreement, and on 11-12 June 1999 roughly 200 Russian SFOR troops drove from Bosnia through Serbia to occupy Pristina's Slatina airport ahead of KFOR, a standoff resolved by integrating Russian units into KFOR without a separate Russian sector.",
+      "used_in": "film.json scene 8 sentences 3-4; story.json facts[8]; spec.json regions ostbosnien, sarajevo, features fort Slatina; dossier.md Die Seiten, Verlauf Phase 5",
+      "sources": [
+        {
+          "title": "RFE/RL and CRS reports on the June 1999 Russian SFOR march from Ugljevik to Pristina Slatina airport",
+          "publisher": "Radio Free Europe/Radio Liberty (rferl.org) and U.S. Congressional Research Service (everycrsreport.com)",
+          "kind": "press",
+          "url": null,
+          "says": "Reports the surprise 11-12 June 1999 redeployment of ~200 Russian SFOR soldiers from Bosnia across Serbia to Slatina airport and the subsequent agreement integrating Russian peacekeepers without an autonomous sector."
+        },
+        {
+          "title": "Benjamin S. Lambeth, NATO's Air War for Kosovo (MR-1365, 2001) and Washington Post reporting (June 1999)",
+          "publisher": "RAND Corporation (rand.org) and The Washington Post (washingtonpost.com)",
+          "kind": "scholarly",
+          "url": "https://www.rand.org/pubs/monograph_reports/MR1365.html",
+          "says": "Documents the arrival of the Russian SFOR column at Pristina airport ahead of KFOR vanguard units on 12 June 1999 and the diplomatic resolution."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c35",
+      "claim": "Following early June 1999 mediation in Belgrade by EU envoy Martti Ahtisaari and Russian envoy Viktor Chernomyrdin (accepted by Belgrade on 3 June), NATO and Yugoslav military representatives signed the Military Technical Agreement near Kumanovo on 9 June 1999 providing for a complete 11-day Yugoslav withdrawal, a 5-kilometer Ground Safety Zone, and a 25-kilometer Air Safety Zone.",
+      "used_in": "film.json scene 8 sentences 1-2, 5; story.json closing; spec.json region skopje; dossier.md Verlauf Phase 5, Entscheidende Momente, Wie er endete",
+      "sources": [
+        {
+          "title": "Military Technical Agreement between the International Security Force ('KFOR') and the Governments of the Federal Republic of Yugoslavia and the Republic of Serbia (Kumanovo Agreement, 9 June 1999)",
+          "publisher": "NATO (nato.int)",
+          "kind": "primary",
+          "url": "https://www.nato.int/kosovo/phases/mta.htm",
+          "says": "Signed 9 June 1999 following Belgrade's acceptance of the Ahtisaari-Chernomyrdin terms; sets an 11-day phased withdrawal of FRY forces and defines the 5-km Ground Safety Zone and 25-km Air Safety Zone."
+        },
+        {
+          "title": "UN Security Council documentation on the Kumanovo Agreement and S/RES/1244 (June 1999)",
+          "publisher": "United Nations (un.org / digitallibrary.un.org)",
+          "kind": "primary",
+          "url": "https://digitallibrary.un.org/record/274488",
+          "says": "Confirms the 9 June 1999 signature near Kumanovo, the 11-day withdrawal timetable, the 5-km Ground Safety Zone barring FRY military forces, and the 25-km Air Safety Zone."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c36",
+      "claim": "On 10 June 1999 NATO suspended its air campaign and the UN Security Council adopted Resolution 1244 establishing UNMIK and KFOR while referencing FRY sovereignty pending a political settlement; KFOR entered Kosovo primarily from Macedonia on 12 June, Yugoslav forces completed withdrawal by 20 June, the KLA signed its Undertaking of Demilitarisation and Transformation on 21 June, and roughly 750,000 Albanian refugees returned by early August and around 800,000 by late summer.",
+      "used_in": "film.json scene 8 sentences 2, 4-5, scene 9 sentence 1; story.json closing; dossier.md Verlauf Phase 5, Wie er endete, Folgen",
+      "sources": [
+        {
+          "title": "UN Security Council Resolution 1244 (S/RES/1244, 10 June 1999) and UN archive on the KLA Undertaking of Demilitarisation (21 June 1999)",
+          "publisher": "United Nations / UNMIK (unmik.unmissions.org / un.org)",
+          "kind": "primary",
+          "url": "https://unmik.unmissions.org/united-nations-resolution-1244",
+          "says": "UNSCR 1244 (10 June 1999) authorizes UNMIK and KFOR while referring in its preamble to FRY sovereignty; UN/Refworld archives record the KLA Undertaking of Demilitarisation signed by Hashim Thaci, Agim Ceku, and Lt. Gen. Michael Jackson on 21 June 1999."
+        },
+        {
+          "title": "Kosovo Air Campaign (1999) and UNHCR Kosovo Crisis Updates (July-August 1999)",
+          "publisher": "NATO (nato.int) and UNHCR / ReliefWeb (reliefweb.int)",
+          "kind": "archive",
+          "url": "https://www.nato.int/cps/en/natohq/topics_71815.htm",
+          "says": "Confirms suspension of air strikes on 10 June, KFOR entry primarily from Macedonia on 12 June, completion of Yugoslav withdrawal on 20 June, KLA demilitarization undertaking on 21 June, and return of ~750,000 refugees by early August and ~800,000 by late summer."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected KLA demilitarization undertaking date from 20 June to 21 June 1999, refined 12 June KFOR entry to 'primarily from Macedonia', and adjusted return timing from 'within a few weeks' (>800,000) to 'by late summer' (~800,000)."
+    },
+    {
+      "id": "c37",
+      "claim": "In May 1999 (confirmed 24 May, made public 27 May) the ICTY indicted sitting FRY President Slobodan Milosevic (the first sitting head of state to be charged with war crimes by an international tribunal) and four co-accused for crimes in Kosovo; Milosevic fell after mass protests in October 2000, was transferred to The Hague in June 2001, and died in custody on 11 March 2006 before judgment.",
+      "used_in": "film.json scene 7 sentence 4, scene 9 sentence 4; pictures.md scene 7 sentence 4; dossier.md Verlauf Phase 4, Folgen",
+      "sources": [
+        {
+          "title": "Prosecutor v. Slobodan Milosevic (IT-02-54), Case Information Sheet and Indictment (May 1999)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/slobodan-milosevic",
+          "says": "Records the 24 May 1999 confirmation of the indictment of sitting President Milosevic (first sitting head of state charged with war crimes by an international tribunal) alongside four co-accused, his transfer to The Hague in June 2001, and his death on 11 March 2006 prior to verdict."
+        },
+        {
+          "title": "Oxford Public International Law commentary on Prosecutor v. Slobodan Milosevic",
+          "publisher": "Oxford University Press (ouplaw.com)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Confirms the May 1999 indictment, Milosevic's ouster in October 2000, extradition in June 2001, and death before judgment in March 2006."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c38",
+      "claim": "In final ICTY judgments on the 1999 Kosovo crimes, FRY Deputy Prime Minister Nikola Sainovic (18 years), VJ Third Army commander Nebojsa Pavkovic (22 years), VJ Pristina Corps commander Vladimir Lazarevic (14 years), Chief of General Staff Dragoljub Ojdanic (15 years), MUP Kosovo staff chief Sreten Lukic (20 years), and MUP Public Security chief Vlastimir Djordjevic (18 years) were convicted, whereas Serbian President Milan Milutinovic was acquitted in 2009.",
+      "used_in": "film.json scene 9 sentence 4; dossier.md Folgen",
+      "sources": [
+        {
+          "title": "Prosecutor v. Nikola Sainovic et al. (IT-05-87, 2009/2014) and Prosecutor v. Vlastimir Djordjevic (IT-05-87/1, 2011/2014)",
+          "publisher": "ICTY (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/sainovic-et-al",
+          "says": "Confirms Milutinovic's acquittal in 2009 and the final convictions of Sainovic, Pavkovic, Lukic, Ojdanic, Lazarevic, and Djordjevic (https://www.icty.org/en/cases/vlastimir-djordjevic)."
+        },
+        {
+          "title": "Northeastern University Global Justice case review of Milutinovic/Sainovic et al. (IT-05-87) and Sense Transitional Justice Center reports",
+          "publisher": "Northeastern University (northeastern.edu) and Sense Center (sensecentar.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Summarizes the final sentences of Sainovic, Ojdanic, Pavkovic, Lazarevic, Lukic, and Djordjevic and the acquittal of Milutinovic."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c39",
+      "claim": "After June 1999 Kosovska Mitrovica near the Trepca mining complex became divided at the Ibar River bridge between a predominantly Serb north and a predominantly Albanian south.",
+      "used_in": "film.json scene 9 sentence 3; direction.json scene 9 fronts; pictures.md scene 9 sentence 3; spec.json region mitrovica; dossier.md Folgen",
+      "sources": [
+        {
+          "title": "OSCE Mission in Kosovo, 'Kosovo/Kosova: As Seen, As Told, Part II' (December 1999) and subsequent OSCE Mitrovica assessments",
+          "publisher": "OSCE (osce.org)",
+          "kind": "primary",
+          "url": "https://www.osce.org/files/f/documents/b/6/32731.pdf",
+          "says": "Documents the post-June 1999 division of Mitrovica along the Ibar bridge between northern Serb and southern Albanian communities beside the Trepca mining complex."
+        },
+        {
+          "title": "Peace Research Institute Frankfurt (PRIF) conflict analyses on Kosovo and northern Mitrovica",
+          "publisher": "Peace Research Institute Frankfurt (prif.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Describes the Ibar bridge in Mitrovica and the adjacent Trepca complex as central flashpoints of post-1999 partition and tension."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c40",
+      "claim": "On 17 February 2008 Kosovo unilaterally declared independence and on 22 July 2010 the International Court of Justice advised by 10 votes to 4 that the declaration as such did not violate general international law or Resolution 1244 (without ruling on statehood or recognition); over 100 UN member states including the United States and most EU members recognized Kosovo, though the active tally is disputed between Kosovo (~119-121) and Serbia (~84 citing derecognitions), while Serbia, Russia, China, and five EU members (Spain, Slovakia, Cyprus, Romania, Greece) do not recognize it.",
+      "used_in": "film.json scene 9 sentence 6; story.json closing; pictures.md scene 9 sentence 6; dossier.md Folgen",
+      "sources": [
+        {
+          "title": "Accordance with International Law of the Unilateral Declaration of Independence in Respect of Kosovo, Advisory Opinion of 22 July 2010",
+          "publisher": "International Court of Justice (icj-cij.org)",
+          "kind": "primary",
+          "url": "https://www.icj-cij.org/case/141",
+          "says": "Finds by 10 votes to 4 that Kosovo's declaration of independence of 17 February 2008 did not violate general international law or UNSCR 1244, while noting it was not asked to rule on statehood or legal consequences of recognition."
+        },
+        {
+          "title": "UN press release on ICJ Kosovo Advisory Opinion (22 July 2010), Encyclopaedia Britannica 'Kosovo conflict', and Vreme / regional diplomatic tracking (2025)",
+          "publisher": "United Nations (un.org), Encyclopaedia Britannica (britannica.com), and Vreme (vreme.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Kosovo-conflict",
+          "says": "Documents the 17 February 2008 declaration, the 2010 ICJ opinion, rejection by Serbia, Russia, China, and five EU members, and the ongoing dispute over active UN member recognitions (~110-121 vs Serbia's ~84)."
+        }
+      ],
+      "status": "corrected",
+      "note": "Clarified that the ICJ ruled only on the declaration's conformity with international law, not statehood, and noted the diplomatic dispute over active recognition counts (119-121 claimed by Pristina vs ~84 claimed by Belgrade)."
+    },
+    {
+      "id": "c41",
+      "claim": "In its 2000 report the Independent International Commission on Kosovo chaired by Richard Goldstone concluded that NATO's 1999 military intervention without a UN Security Council mandate was 'illegal but legitimate', sparking lasting legal debate over humanitarian intervention.",
+      "used_in": "story.json facts[4]; dossier.md Was unter Historikern und Völkerrechtlern umstritten ist 1",
+      "sources": [
+        {
+          "title": "Independent International Commission on Kosovo, 'The Kosovo Report: Conflict, International Response, Lessons Learned' (Oxford University Press, 2000)",
+          "publisher": "ReliefWeb (reliefweb.int) and UNESCO archive (unesco.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Formulates the conclusion that NATO's unmandated intervention in Kosovo was 'illegal but legitimate' to halt a humanitarian catastrophe."
+        },
+        {
+          "title": "UK House of Commons Foreign Affairs Committee, Fourth Report: Kosovo (Session 1999-2000, HC 28)",
+          "publisher": "UK Parliament (parliament.uk)",
+          "kind": "archive",
+          "url": null,
+          "says": "Examines the Goldstone Commission's 'illegal, yet legitimate' verdict and the legal controversy over humanitarian intervention without Security Council authorization."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c42",
+      "claim": "Analysts including retired German Brig. Gen. Heinz Loquai and the Independent International Commission on Kosovo questioned April 1999 German government claims of a pre-war Belgrade operational document literally code-named 'Operation Horseshoe' (Potkova), while noting how mass expulsions escalated sharply after NATO air strikes began.",
+      "used_in": "dossier.md Was unter Historikern und Völkerrechtlern umstritten ist 2, 3",
+      "sources": [
+        {
+          "title": "Heinz Loquai, 'Kosovo - A Missed Opportunity for a Peaceful Solution to the Conflict?', OSCE Yearbook 1999 (2000)",
+          "publisher": "IFSH University of Hamburg (ifsh.de)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Critiques the German government's April 1999 presentation of 'Operation Horseshoe' as an intelligence synthesis rather than a verified pre-war Belgrade blueprint."
+        },
+        {
+          "title": "The Kosovo Report (2000) and PRIF / UK Foreign Affairs Committee Fourth Report: Kosovo (2000)",
+          "publisher": "ReliefWeb (reliefweb.int), PRIF (prif.org), and UK Parliament (parliament.uk)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Notes skepticism toward a verified pre-war document titled 'Operation Horseshoe' while documenting the dramatic escalation of state-driven expulsions once air strikes started."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c43",
+      "claim": "On 13 June 2000 a review committee established by the ICTY Prosecutor advised against opening a formal criminal investigation into NATO's 1999 air campaign, a decision criticized by legal scholars and human rights organizations.",
+      "used_in": "quellen.md scene 5; dossier.md Gewalt gegen die Bevölkerung, Was unter Historikern und Völkerrechtlern umstritten ist 6",
+      "sources": [
+        {
+          "title": "Final Report to the Prosecutor by the Committee Established to Review the NATO Bombing Campaign Against the Federal Republic of Yugoslavia (13 June 2000)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/x/file/Press/nato061300.pdf",
+          "says": "Reviews allegations regarding NATO target selection, cluster munitions, and civilian casualties and recommends that the Prosecutor open no formal criminal investigation."
+        },
+        {
+          "title": "European Journal of International Law (EJIL) critiques of the ICTY OTP NATO bombing report (2001) and Amnesty International (June 2000)",
+          "publisher": "European Journal of International Law (ejil.org) and Amnesty International (amnesty.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Critiques the evidentiary standards, legal reasoning, and institutional constraints of the ICTY committee's recommendation not to investigate NATO strikes."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c44",
+      "claim": "Between 1991 and 1992 the Socialist Federal Republic of Yugoslavia broke apart as Croatia, Macedonia, and Bosnia and Herzegovina separated, leaving only Serbia and Montenegro in the Federal Republic of Yugoslavia founded in April 1992.",
+      "used_in": "film.json scene 1 sentence 3; direction.json start, scene 1 areas",
+      "sources": [
+        {
+          "title": "Prosecutor v. Slobodan Milosevic (IT-02-54), Case Information and Kosovo Indictment (1999/2001)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/slobodan-milosevic",
+          "says": "Sets out the 1991-1992 dissolution of the SFRY, the independence of Croatia, Macedonia, and Bosnia-Herzegovina, and the April 1992 formation of the Federal Republic of Yugoslavia comprising Serbia and Montenegro."
+        },
+        {
+          "title": "Kosovo conflict",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": "https://www.britannica.com/event/Kosovo-conflict",
+          "says": "Contextualizes Kosovo within Serbia and the rump Federal Republic of Yugoslavia (Serbia and Montenegro) following the 1991-1992 breakup of Yugoslavia."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c45",
+      "claim": "During the summer 1998 offensive, Yugoslav Army and Serbian police forces overran the KLA stronghold of Glodjane in western Dukagjin in August-September 1998 alongside Orahovac and Malisevo, before KLA units re-entered rural positions after the October 1998 partial pullback.",
+      "used_in": "film.json scene 3 sentences 2, 5; direction.json scene 3 areas",
+      "sources": [
+        {
+          "title": "Prosecutor v. Ramush Haradinaj et al. (IT-04-84), Case Records and Trial Judgment (2008)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/haradinaj-et-al",
+          "says": "Documents the August and early September 1998 VJ and MUP offensive capturing Glodjane and surrounding western Dukagjin villages."
+        },
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001) and OSCE As Seen, As Told, Part I (December 1999)",
+          "publisher": "Human Rights Watch (hrw.org) and OSCE/ODIHR (osce.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Details the July-September 1998 government capture of Orahovac, Malisevo, and Glodjane and the return of KLA units into vacated rural areas after the October 1998 Holbrooke-Milosevic pullback."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c46",
+      "claim": "Backed by artillery fire from Albanian territory, KLA forces captured the Kosare border outpost on 9 April 1999, fighting Yugoslav border troops there until June; in mid-May 1999 Agim Ceku replaced Sulejman Selimi as KLA Chief of Staff and on 26 May 1999 launched Operation Arrow on Mount Pastrik toward Prizren with intensive NATO air strikes.",
+      "used_in": "film.json scene 7 sentences 2-3; direction.json scene 7 battles, fronts; pictures.md scene 7",
+      "sources": [
+        {
+          "title": "Benjamin S. Lambeth, NATO's Air War for Kosovo: A Strategic and Operational Assessment (MR-1365, 2001)",
+          "publisher": "RAND Corporation (rand.org)",
+          "kind": "scholarly",
+          "url": "https://www.rand.org/pubs/monograph_reports/MR1365.html",
+          "says": "Analyzes the KLA border offensives from 9 April 1999 at Kosare and Operation Arrow from 26 May 1999 on Mount Pastrik alongside NATO close-air-support and heavy bomber strikes."
+        },
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001) and The Guardian reporting on Agim Ceku's appointment (May 1999)",
+          "publisher": "Human Rights Watch (hrw.org) and The Guardian (theguardian.com)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Documents Agim Ceku's appointment as KLA Chief of Staff in mid-May 1999 (succeeding Sulejman Selimi) and the April-June 1999 border battles at Kosare and Mount Pastrik."
+        }
+      ],
+      "status": "corrected",
+      "note": "Corrected sequence in film.json scene 7 sentence 2: Kosare began on 9 April 1999, while Ceku became Chief of Staff in mid-May 1999 before Operation Arrow on Mount Pastrik."
+    },
+    {
+      "id": "c47",
+      "claim": "Following a 21 May 2006 independence referendum (55.5% in favor), Montenegro formally declared independence on 3 June 2006, peacefully dissolving its state union with Serbia.",
+      "used_in": "film.json scene 9 sentence 5; direction.json scene 9 areas",
+      "sources": [
+        {
+          "title": "Montenegro (2006 independence referendum and declaration)",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": null,
+          "says": "Following the 21 May 2006 referendum (55.5% in favor), Montenegro's parliament declared independence on 3 June 2006, peacefully ending the state union with Serbia."
+        },
+        {
+          "title": "Council of Europe Parliamentary Assembly and Accession records on the Republic of Montenegro (June 2006 - May 2007)",
+          "publisher": "Council of Europe (coe.int)",
+          "kind": "archive",
+          "url": null,
+          "says": "Confirms Montenegro's 3 June 2006 declaration of independence and peaceful separation from the State Union of Serbia and Montenegro."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c48",
+      "claim": "Bulgaria acceded to NATO on 29 March 2004, followed by Albania and Croatia on 1 April 2009.",
+      "used_in": "film.json scene 9 sentence 5; direction.json scene 9 areas; quellen.md scene 9",
+      "sources": [
+        {
+          "title": "Member countries (NATO enlargement timeline)",
+          "publisher": "North Atlantic Treaty Organization (nato.int)",
+          "kind": "archive",
+          "url": "https://www.nato.int/cps/en/natohq/topics_52044.htm",
+          "says": "Lists official accession dates of Bulgaria (29 March 2004) and of Albania and Croatia (1 April 2009)."
+        },
+        {
+          "title": "U.S. Department of State treaty depository records on NATO accession protocols (2004 and 2009)",
+          "publisher": "U.S. Department of State (state.gov)",
+          "kind": "primary",
+          "url": null,
+          "says": "Records deposit of instruments of accession to the North Atlantic Treaty by Bulgaria on 29 March 2004 and by Albania and Croatia on 1 April 2009."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c49",
+      "claim": "In March 1997, during Albania's civil unrest and collapse of public order, U.S. Marine Corps helicopters of the 26th MEU evacuated ~900 diplomats and civilians from Tirana in Operation Silver Wake.",
+      "used_in": "pictures.md scene 1 sentence 5",
+      "sources": [
+        {
+          "title": "U.S. Navy and Marine Corps historical records on Operation Silver Wake (13-26 March 1997, USS Nassau ARG / 26th MEU)",
+          "publisher": "United States Navy / U.S. Marine Corps (navy.mil / marines.mil)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents the March 1997 non-combatant evacuation operation in Tirana conducted by the 26th Marine Expeditionary Unit and USS Nassau Amphibious Readiness Group."
+        },
+        {
+          "title": "DVIDS / National Archives records on Operation Silver Wake (March 1997)",
+          "publisher": "U.S. Department of Defense / NARA (dvidshub.net / archives.gov)",
+          "kind": "archive",
+          "url": null,
+          "says": "Confirms the March 1997 evacuation of ~900 U.S. and third-country nationals from Tirana by CH-53E and CH-46E helicopters during the pyramid-scheme unrest."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c50",
+      "claim": "The Hadum Mosque in Djakovica (Gjakova), built in 1594-1595, had its historic complex and Islamic library burned in March 1999 among over 200 damaged or destroyed mosques in Kosovo, and was restored after the war.",
+      "used_in": "pictures.md scene 6 sentence 2",
+      "sources": [
+        {
+          "title": "Andras Riedlmayer and Andrew Herscher, Destruction of Cultural Heritage in Kosovo, 1998-1999 (2001)",
+          "publisher": "ArchNet / MIT Libraries (archnet.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Documents the March 1999 burning and severe damage to the late-16th-century Hadum Mosque complex and its library in Djakovica/Gjakova."
+        },
+        {
+          "title": "Under Orders: War Crimes in Kosovo (October 2001, Djakovica)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Corroborates the burning of the historic bazaar and Hadum Mosque area in Djakovica by Serbian forces in late March 1999."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c51",
+      "claim": "The 14th-century Serbian Orthodox Monastery of Visoki Decani in western Kosovo was placed under continuous KFOR military protection from June 1999 amid post-war attacks on Serbian Orthodox churches and monasteries.",
+      "used_in": "pictures.md scene 9 sentence 2",
+      "sources": [
+        {
+          "title": "Kosovo/Kosova: As Seen, As Told, Part II (December 1999)",
+          "publisher": "OSCE Mission in Kosovo (osce.org)",
+          "kind": "primary",
+          "url": "https://www.osce.org/files/f/documents/b/6/32731.pdf",
+          "says": "Documents post-June 1999 attacks on Serbian Orthodox religious sites and KFOR protective deployments around surviving monasteries including Visoki Decani."
+        },
+        {
+          "title": "Andras Riedlmayer and Andrew Herscher, Destruction of Cultural Heritage in Kosovo, 1998-1999 (2001)",
+          "publisher": "ArchNet / MIT Libraries (archnet.org)",
+          "kind": "scholarly",
+          "url": null,
+          "says": "Records post-war destruction of dozens of Serbian Orthodox churches and the protection of major medieval monastic complexes such as Visoki Decani by KFOR troops."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c52",
+      "claim": "During Operation Allied Force in spring 1999, U.S. Navy surface combatants in the Adriatic including USS Gonzalez fired Tomahawk cruise missiles, USAF attack aircraft operated from Italian bases including Aviano, and NATO air strikes damaged major bridges around Belgrade including the Ostruznica Sava highway bridge.",
+      "used_in": "pictures.md scene 5 sentences 1, 2, 5",
+      "sources": [
+        {
+          "title": "Benjamin S. Lambeth, NATO's Air War for Kosovo (MR-1365, 2001)",
+          "publisher": "RAND Corporation (rand.org)",
+          "kind": "scholarly",
+          "url": "https://www.rand.org/pubs/monograph_reports/MR1365.html",
+          "says": "Details Adriatic Tomahawk cruise-missile launches, USAF fighter and A-10 operations out of Aviano and southern Italian bases, and strikes against Danube and Sava bridges around Belgrade."
+        },
+        {
+          "title": "Kosovo Air Campaign (March-June 1999) and U.S. Department of Defense / Navy imagery records (1999)",
+          "publisher": "North Atlantic Treaty Organization (nato.int) and U.S. Department of Defense (war.gov / navy.mil)",
+          "kind": "archive",
+          "url": "https://www.nato.int/cps/en/natohq/topics_71815.htm",
+          "says": "Summarizes allied air and naval strike operations during the 78-day campaign, including USS Gonzalez Tomahawk launches (31 March 1999) and damage assessments on Belgrade-area bridges."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c53",
+      "claim": "The Dayton Peace Accords (General Framework Agreement for Peace in Bosnia and Herzegovina), initialed near Dayton, Ohio, in November 1995, were formally signed in Paris on 14 December 1995 by Slobodan Milosevic, Alija Izetbegovic, and Franjo Tudjman in the presence of U.S. President Bill Clinton.",
+      "used_in": "pictures.md scene 1 sentence 3",
+      "sources": [
+        {
+          "title": "Dayton Accords",
+          "publisher": "Encyclopaedia Britannica (britannica.com)",
+          "kind": "encyclopedia",
+          "url": null,
+          "says": "Records that the Dayton Accords ending the Bosnian War were formally signed in Paris on 14 December 1995 by Milosevic, Izetbegovic, and Tudjman, witnessed by U.S. President Bill Clinton and other international leaders."
+        },
+        {
+          "title": "William J. Clinton Presidential Library / Central Intelligence Agency records on the Paris signing of the Dayton Peace Agreement (14 December 1995)",
+          "publisher": "National Archives and Records Administration / CIA (archives.gov / cia.gov)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents President Bill Clinton's talks with Serbian President Slobodan Milosevic in Paris on 14 December 1995 during the formal signing of the Dayton Agreement."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c54",
+      "claim": "During Operation Allied Force over Kosovo in 1999, the United States Air Force operated unarmed General Atomics RQ-1 Predator unmanned aerial vehicles (beginning wartime combat flights on 17 April 1999) for real-time aerial reconnaissance and target cueing.",
+      "used_in": "pictures.md scene 3 sentence 5",
+      "sources": [
+        {
+          "title": "National Museum of the U.S. Air Force / Air Force Historical Support Division records on the RQ-1 Predator in Operation Allied Force (1999)",
+          "publisher": "United States Air Force (af.mil)",
+          "kind": "museum",
+          "url": null,
+          "says": "Documents USAF operational deployment of unarmed RQ-1A Predator reconnaissance UAVs over Serbia and Kosovo starting 17 April 1999 during Operation Allied Force."
+        },
+        {
+          "title": "Benjamin S. Lambeth, NATO's Air War for Kosovo (MR-1365, 2001)",
+          "publisher": "RAND Corporation (rand.org)",
+          "kind": "scholarly",
+          "url": "https://www.rand.org/pubs/monograph_reports/MR1365.html",
+          "says": "Analyzes the operational surveillance and target-cueing role and combat losses of USAF RQ-1 Predator reconnaissance drones over Kosovo in 1999."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c55",
+      "claim": "In mid-June 1999 U.S. Marines of the 26th Marine Expeditionary Unit (including the 2nd Light Armored Reconnaissance Battalion) entered southeastern Kosovo as part of KFOR, operating checkpoints and weapons-control roadblocks around Gnjilane and nearby Koretin.",
+      "used_in": "pictures.md scene 8 sentence 4",
+      "sources": [
+        {
+          "title": "U.S. Department of Defense / U.S. Navy records on 26th Marine Expeditionary Unit KFOR checkpoints near Koretin and Gnjilane (15-18 June 1999)",
+          "publisher": "U.S. Department of Defense / U.S. Navy (war.gov / navy.mil)",
+          "kind": "archive",
+          "url": null,
+          "says": "Documents 26th MEU and 2nd Light Armored Reconnaissance Battalion KFOR security checkpoints and weapons inspections near Koretin and Gnjilane in June 1999."
+        },
+        {
+          "title": "Kosovo Air Campaign / KFOR Operation Joint Guardian historical documentation (1999)",
+          "publisher": "North Atlantic Treaty Organization (nato.int)",
+          "kind": "archive",
+          "url": "https://www.nato.int/cps/en/natohq/topics_71815.htm",
+          "says": "Records deployment of U.S. KFOR units, including Marine enabling forces, into the Multi-National Brigade East sector centered on Gnjilane in June 1999."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c56",
+      "claim": "The Peace Palace (Vredespaleis) in The Hague, opened on 28 August 1913 from a competition-winning design by French architect Louis Marie Cordonnier (1854-1940) modified by J.A.G. van der Steur, serves since 1946 as the seat of the International Court of Justice.",
+      "used_in": "pictures.md scene 9 sentence 6",
+      "sources": [
+        {
+          "title": "History of the seat of the Court (Peace Palace, The Hague)",
+          "publisher": "International Court of Justice (icj-cij.org)",
+          "kind": "primary",
+          "url": null,
+          "says": "Confirms that the Peace Palace in The Hague, inaugurated in 1913 on the basis of French architect Louis Marie Cordonnier's winning design, has housed the ICJ since 1946."
+        },
+        {
+          "title": "Carnegie Foundation / Peace Palace architectural history (Louis M. Cordonnier, 1854-1940)",
+          "publisher": "Carnegie Foundation / Peace Palace (peacepalace.org)",
+          "kind": "museum",
+          "url": null,
+          "says": "Documents the construction (1907-1913), opening on 28 August 1913, and architectural design by Louis Marie Cordonnier (1854-1940) with J.A.G. van der Steur."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c57",
+      "claim": "In its 23 January 2014 Appeals Judgment in Nikola Sainovic et al., the ICTY Appeals Chamber upheld JCE III liability of Nikola Sainovic, Sreten Lukic, and Nebojsa Pavkovic for persecution through sexual assaults against Kosovo Albanian women (including in Beleg, Cirez, and Pristina).",
+      "used_in": "story.json facts[10]; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Prosecutor v. Nikola Sainovic et al. (IT-05-87-A), Appeals Judgment (23 January 2014)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/sainovic-et-al",
+          "says": "Reverses Trial Chamber acquittal on JCE III sexual-assault counts and holds Sainovic, Lukic (Beleg, Cirez, Pristina), and Pavkovic (Pristina) liable for persecution through sexual assaults."
+        },
+        {
+          "title": "IRMCT case records and Amnesty International / Sense Center analyses of the 2014 Sainovic Appeals Judgment",
+          "publisher": "IRMCT (irmct.org) and Amnesty International (amnesty.org)",
+          "kind": "archive",
+          "url": null,
+          "says": "Corroborates the 2014 ICTY Appeals Chamber findings establishing command-level liability for sexual violence as persecution in Kosovo."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c58",
+      "claim": "During the 1998 fighting, KLA forces abducted roughly 85 ethnic Serb civilians during the July 1998 attack on Orahovac (35 of whom were released via the ICRC while dozens remained missing) and roughly 34 to 40 bodies of Serbs, Roma, and alleged Albanian collaborators were uncovered in September 1998 at the Radonjic canal near Glodjane.",
+      "used_in": "film.json scene 3 sentence 1; dossier.md Gewalt gegen die Bevölkerung",
+      "sources": [
+        {
+          "title": "Humanitarian Law Violations in Kosovo (October 1998) and Under Orders: War Crimes in Kosovo (October 2001)",
+          "publisher": "Human Rights Watch (hrw.org)",
+          "kind": "archive",
+          "url": "https://www.hrw.org/reports/2001/kosovo/",
+          "says": "Documents the July 1998 KLA attack on Orahovac (~85 Serb civilians taken, 35 handed over via ICRC, dozens missing) and the September 1998 discovery of 34-40 bodies at the Radonjic canal near Glodjane."
+        },
+        {
+          "title": "Prosecutor v. Ramush Haradinaj et al. (IT-04-84), Trial Judgment (2008) and Retrial Judgment (2012)",
+          "publisher": "International Criminal Tribunal for the former Yugoslavia (icty.org)",
+          "kind": "primary",
+          "url": "https://www.icty.org/en/cases/haradinaj-et-al",
+          "says": "Examines abductions and killings in the Dukagjin zone including the Radonjic canal area in 1998, noting serious crimes occurred while acquitting Haradinaj and Balaj due to insufficient proof of direct command responsibility."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c59",
+      "claim": "More than 25 years after the 1998-1999 armed conflict in Kosovo, over 1,600 people from all communities remain missing according to the International Committee of the Red Cross.",
+      "used_in": "story.json closing, facts[9]; dossier.md Gewalt gegen die Bevölkerung; quellen.md scene 9",
+      "sources": [
+        {
+          "title": "Kosovo missing persons statements (International Day of the Disappeared, 2024)",
+          "publisher": "International Committee of the Red Cross (icrc.org)",
+          "kind": "primary",
+          "url": null,
+          "says": "Reports that over 1,600 missing persons from all communities remain unaccounted for more than 25 years after the 1998-1999 Kosovo conflict."
+        },
+        {
+          "title": "Humanitarian Law Center and ICRC joint missing-persons monitoring",
+          "publisher": "Humanitarian Law Center (hlc-rdc.org) and HLC Kosovo (hlc-kosovo.org)",
+          "kind": "scholarly",
+          "url": "https://www.hlc-rdc.org/?p=26875",
+          "says": "Corroborates the ongoing figure of over 1,600 unresolved missing persons across Albanian, Serb, Roma, and other communities."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c60",
+      "claim": "Between 2022 and September 2026 the Kosovo Specialist Chambers in The Hague convicted former KLA commanders Salih Mustafa (final appeal sentence 15 years in 2024) and Pjeter Shala (appeal sentence 13 years in 2025) of war crimes, and on 16 September 2026 convicted Hashim Thaci (25 years), Jakup Krasniqi (25 years), Kadri Veseli (18 years), and Rexhep Selimi (13 years) at first instance of war crimes while acquitting them of crimes against humanity (subject to appeal).",
+      "used_in": "story.json facts[11]; dossier.md Gewalt gegen die Bevölkerung, Was unter Historikern und Völkerrechtlern umstritten ist 6; quellen.md scene 9",
+      "sources": [
+        {
+          "title": "Kosovo Specialist Chambers Case Records: Mustafa (KSC-BC-2020-05, 2024), Shala (KSC-BC-2020-04, 2025), and Thaci et al. (KSC-BC-2020-06, Trial Judgment 16 September 2026)",
+          "publisher": "Kosovo Specialist Chambers (scp-ks.org)",
+          "kind": "primary",
+          "url": null,
+          "says": "Records final appellate sentences of 15 years for Salih Mustafa (September 2024) and 13 years for Pjeter Shala (July 2025), and the 16 September 2026 first-instance war crimes convictions of Thaci, Krasniqi, Veseli, and Selimi."
+        },
+        {
+          "title": "Humanitarian Law Center Kosovo and JusticeInfo trial monitoring reports on the KSC judgments (2024-2026)",
+          "publisher": "Humanitarian Law Center Kosovo (hlc-kosovo.org) and JusticeInfo (justiceinfo.net)",
+          "kind": "press",
+          "url": null,
+          "says": "Independently reports and summarizes the Mustafa and Shala appellate outcomes and the 16 September 2026 first-instance verdict in Thaci et al."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Thaci et al. (16 September 2026) is a first-instance trial judgment and subject to appeal."
+    }
+  ]
+}

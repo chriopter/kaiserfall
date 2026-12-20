@@ -1,0 +1,77 @@
+{
+ "id": "imjin",
+ "title": "Der Imjin-Krieg",
+ "war": "Der Ostasiatische Krieg von 1592 bis 1598",
+ "dates": "1592 – 1598",
+ "briefing": {
+  "headline": "Der Imjin-Krieg",
+  "date": "1592 bis 1598",
+  "place": "Korea, Japan, Nord- und Ostchina sowie die Mandschurei",
+  "facts": [
+   "1592 landet Toyotomi Hideyoshis geeintes Heer bei Busan, um über Korea das Ming-Reich anzugreifen.",
+   "Zu Land stützt Ming-China das bedrängte Joseon; zur See schneidet Admiral Yi Sun-sin den Nachschub ab.",
+   "Während der Krieg drei Reiche erschöpft, eint Nurhaci im Norden die Jurchen."
+  ],
+  "situation": [
+   "Frühjahr 1592: Toyotomi Hideyoshi hat bei Burg Hizen-Nagoya ein großes Invasionsheer versammelt. Joseon hält alle acht Provinzen Koreas und rüstet in Yeosu seine Flotte. Das Ming-Reich sichert Liaodong und Peking, während Nurhaci von Fe Ala aus die Jianzhou-Jurchen anführt."
+  ],
+  "sides": [
+   {
+    "id": "korea",
+    "name": "Joseon (Korea)",
+    "leader": "König Seonjo; Kanzler Ryu Seong-ryong, Admiral Yi Sun-sin",
+    "line": "starke Flotte im Süden, bedrohtes Festland",
+    "human": true,
+    "minor": false,
+    "color": "#2b5fa8",
+    "short": "Joseon"
+   },
+   {
+    "id": "japan",
+    "name": "Japan (Toyotomi)",
+    "leader": "Taikō Toyotomi Hideyoshi; Oberbefehlshaber Ukita Hideie",
+    "line": "kampferprobte Heere, abhängig vom Seeweg",
+    "human": false,
+    "minor": false,
+    "color": "#b83b2a",
+    "short": "Japan"
+   },
+   {
+    "id": "ostjapan",
+    "name": "Ostjapan (Tokugawa und Daimyō)",
+    "leader": "Tokugawa Ieyasu im Kantō; Uesugi Kagekatsu, Gamō Ujisato und Date Masamune",
+    "line": "Hideyoshis Vasallen mit geschontem Ostheer",
+    "human": false,
+    "minor": true,
+    "color": "#e07a3f",
+    "short": "Ostjapan"
+   },
+   {
+    "id": "ming",
+    "name": "Ming-Reich (China)",
+    "leader": "Kaiser Wanli; Kommissar Song Yingchang, General Li Rusong",
+    "line": "Großreich mit Artillerie und langen Wegen",
+    "human": false,
+    "minor": false,
+    "color": "#d49b1a",
+    "short": "Ming-Reich"
+   }
+  ]
+ },
+ "closing": [
+  "Nach Toyotomi Hideyoshis Tod im September 1598 befahl der Rat der Fünf Ältesten die Räumung Koreas. Am 16. Dezember 1598 stellte die vereinigte Ming-Joseon-Flotte das letzte japanische Entsatzgeschwader in der Meerenge von Noryang; Admiral Yi Sun-sin fiel im Gefecht, und die Überlebenden zogen ab. Joseon behauptete seine Eigenständigkeit, war aber schwer verwüstet. In Japan errichtete Tokugawa Ieyasu nach dem Sieg von Sekigahara 1600 das Shōgunat in Edo und nahm ab 1607 wieder Beziehungen zu Joseon auf. In der Mandschurei nutzten Nurhaci und seine Erben die Schwächung der Ming, einten die Jurchen als Mandschu und nahmen 1644 Peking ein."
+ ],
+ "facts": [
+  "In Korea heißt der Krieg nach dem Kalenderjahr 1592 Imjin Waeran, in Japan nach den Regierungsdevisen Bunroku-Keichō no Eki und in China Korea-Feldzug der Ära Wanli.",
+  "Nach dem Fall Hanseongs plante Hideyoshi im Juni 1592 schriftlich, den japanischen Kaiser nach Peking umzusiedeln und selbst von der Hafenstadt Ningbo aus zu regieren.",
+  "Zeitgenössische koreanische Berichte beschreiben auf den Schildkrötenschiffen ein Holzdach mit Eisenspitzen gegen Enterer. Ob es mit Eisenplatten gepanzert war, ist unter Historikern umstritten.",
+  "Admiral Yi Sun-sin führte von 1592 bis kurz vor seinem Tod fast täglich Kriegstagebuch. Seine sieben handgeschriebenen Hefte gehören heute zum Weltdokumentenerbe.",
+  "Ende 1593 kam der spanische Jesuit Gregorio de Céspedes als Seelsorger christlicher japanischer Soldaten ins Lager Ungcheon. Seine Briefe sind die ältesten europäischen Augenzeugenberichte aus Korea.",
+  "Mehrere tausend japanische Soldaten liefen im Krieg zu Joseon über. Sie stellten für die koreanische Armee Luntenschlossgewehre und Schießpulver her und kämpften gegen ihre früheren Herren.",
+  "Für die im Hügel Mimizuka in Kyōto bestatteten Nasen koreanischer und chinesischer Opfer stellten Hideyoshis Inspektoren förmliche Quittungen aus, von denen einige erhalten sind.",
+  "Nurhaci bot 1592 an, mit seiner Reiterei gegen die Japaner nach Korea zu ziehen. Sowohl Peking als auch der Hof König Seonjos lehnten aus Misstrauen ab.",
+  "Die Insel Jeju blieb den ganzen Krieg über unbesetzt und lieferte aus ihren Staats- und Privatgestüten Kriegspferde an das koreanische Heer.",
+  "Der Gelbe Fluss mündete zur Zeit des Imjin-Krieges nicht wie heute nördlich von Shandong, sondern floss weiter südlich über Huai’an ins Gelbe Meer.",
+  "Ab 1607 kehrten mit den Gesandtschaften zwischen Joseon und dem neuen Tokugawa-Shōgunat mehrere tausend Verschleppte nach Korea zurück, doch für die meisten blieb Japan dauerhaft das Exil."
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "title": "Krieg der Trabanten",
+ "subtitle": "Fiktives Szenario: vier Welten kämpfen um das, was dazwischen liegt",
+ "scenes": [
+  {
+   "title": "Fünf Welten",
+   "place": "Das ganze System",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Dieses Sonnensystem steht auf keiner Sternkarte.",
+    "Fünf Welten ziehen hier ihre Bahn, dazu vier Monde und ein Bogen aus Fels.",
+    "Vier der Welten sind bewohnt. Platz gäbe es genug für alle.",
+    "Es reicht trotzdem nicht."
+   ]
+  },
+  {
+   "title": "Die Werft",
+   "place": "Der Gürtel",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Gürtel liegt die Werft. Wer sie hat, baut die Schiffe.",
+    "Die Grünwelt schickt ihre Fregatten vom Wächtermond hinüber.",
+    "Eine Stunde später gehört ihr die Werft und alles, was dort noch fliegt."
+   ]
+  },
+  {
+   "title": "Der Riese",
+   "place": "Der Riese",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "In der Mitte liegt der Riese. Sein Sturm tobt länger, als irgendwer zählen kann.",
+    "Die Rostwelt landet im Abendband und hisst ihre Fahne.",
+    "Zur selben Zeit landet die Glutwelt im Morgenband.",
+    "Keiner von beiden hat mit dem anderen gerechnet."
+   ]
+  },
+  {
+   "title": "Der stille Mond",
+   "place": "Frostwelt",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Die Frostwelt hat nur zwei Zugänge. Einer davon ist der Stille Mond.",
+    "Lange hört man von dort nichts. Das ist dort üblich.",
+    "Dann antwortet auf der Frequenz eine fremde Stimme. Die Glutwelt ist gelandet."
+   ]
+  },
+  {
+   "title": "Altes Eisen",
+   "place": "Der Gürtel",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Wo die Flotten sich treffen, treibt bald mehr Schrott als Fels.",
+    "Im Wrackfeld verliert die Glutwelt ihre besten Fregatten.",
+    "Die Rostwelt sammelt sie ein. Mit altem Eisen kennt sie sich aus."
+   ]
+  },
+  {
+   "title": "Wem gehören die Sterne?",
+   "place": "Das ganze System",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Jede Welt hält jetzt Land auf einer anderen.",
+    "Die Routen sind kurz. Die Bündnisse sind kürzer.",
+    "Wer die richtigen zwei Wege sperrt, hat eine ganze Welt für sich.",
+    "Welche das sind, entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "gruen": "GRÜNWELT",
+  "rost": "ROSTWELT",
+  "glut": "GLUTWELT",
+  "frost": "FROSTWELT",
+  "riese": "Der Riese",
+  "werft": "Werft",
+  "abend": "Abendband",
+  "morgen": "Morgenband",
+  "mond": "Stiller Mond",
+  "wrack": "Wrackfeld",
+  "bergwerk": "Bergwerk"
+ },
+ "pictures": {
+  "weltraum-welten": "Der Riese und sein Ring",
+  "weltraum-werft": "Landung an der Werft",
+  "weltraum-landung": "Die Rostwelt im Abendband"
+ }
+}

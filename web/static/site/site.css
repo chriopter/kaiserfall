@@ -1,0 +1,153 @@
+/* site.css -- the site pages' LAYOUT. The look (ground, stone panels, tiles, buttons, tabs, inputs, tables, badges, fonts,
+   colours) is /theme.css, the game's own skin: site.js el() puts the theme's classes on every element. What is here is
+   only what the theme does not have: grids, rows, widths, and a few compound parts, all in the theme's tokens.
+
+   Sections (search for `=== <name>`): layout, parts, form, chart, dialog, phone
+*/
+/* === layout === */
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.bw-main.wide { max-width: 1500px; }
+.section-tabs { display: flex; justify-content: center; gap: 24px; padding: 14px 0 0; border-bottom: 1px solid var(--bw-line); }
+.section-tabs a { text-decoration: none; font-weight: 600; color: var(--dim); padding: 6px 0 10px; }
+.section-tabs a[aria-current], .section-tabs a:hover { color: var(--bw-accent); box-shadow: inset 0 -2px var(--bw-accent); }
+details.fold { border-bottom: 1px solid var(--bw-line); padding: 12px 0; }
+.fold > summary { cursor: pointer; color: var(--bw-accent); font-weight: 600; padding: 6px 0; }
+.fold[open] > summary { margin-bottom: 10px; }
+.fold > section > h2:first-child { display: none; }
+.head { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 16px; margin-bottom: 14px; }
+.head > div:first-child { margin-right: auto; }
+.grid { display: grid; gap: var(--bw-gap); grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.stack > * + * { margin-top: 12px; }
+section + section { margin-top: 20px; }
+p { margin: 0 0 10px; }
+.small { font-size: 12px; }
+.mono { font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+.num, td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* === parts === */
+.bw-panel.table-wrap { padding: 4px 6px; overflow-x: auto; }
+.bw-well.empty { padding: 22px 16px; text-align: center; }
+tbody tr.go { cursor: pointer; }
+.bw-num { font-size: 21px; overflow-wrap: anywhere; }
+.bar { display: inline-block; vertical-align: middle; width: 70px; height: 7px; background: rgba(0, 0, 0, .55); border: 1px solid #000; margin-right: 8px; }
+.bar i { display: block; height: 100%; background: var(--bw-gold); }
+.meter { height: 7px; background: rgba(0, 0, 0, .55); border: 1px solid #000; margin-top: 6px; }
+.meter i { display: block; height: 100%; background: var(--bw-ok); }
+.meter.warn i { background: var(--bw-warn); }
+.seg { display: inline-flex; flex-wrap: wrap; gap: 4px; }
+.who { white-space: nowrap; margin-right: 10px; }
+.who.won { font-weight: 700; color: var(--bw-accent); }
+.who.out { text-decoration: line-through; opacity: .7; }
+.bw-swatch { margin-right: 6px; }
+.due { color: var(--bw-accent); font-weight: 700; }
+.msg.bad::before { content: "✕ "; color: var(--bw-bad); }
+.msg.good::before { content: "✓ "; color: var(--bw-ok); }
+.bw-badge.plain { background: #e8dcb8; }
+a.profile { color: inherit; }
+
+/* === form === */
+label { display: block; font-size: 12px; color: var(--bw-quiet); margin-bottom: 4px; }
+.field { margin-bottom: 10px; }
+textarea.bw-input { width: 100%; min-height: 110px; resize: vertical; }
+label.check { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 6px; }
+
+/* === chart === */
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart .grid-line { stroke: rgba(255, 255, 255, .14); stroke-width: 1; }
+.chart .axis { fill: var(--bw-quiet); font: 11px var(--sans); }
+.chart .ref { stroke: rgba(255, 217, 120, .6); stroke-dasharray: 3 4; }
+.chart .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12px; margin: 0 0 6px; }
+.chart .legend i { display: inline-block; width: 14px; height: 2px; vertical-align: middle; margin-right: 6px; }
+.chart .tip { position: absolute; pointer-events: none; z-index: 2; white-space: nowrap; }
+.chart .cross { stroke: var(--bw-quiet); stroke-width: 1; }
+
+/* === dialog === */
+dialog.newroom { width: min(840px, calc(100vw - 20px)); max-height: calc(100dvh - 20px); overflow-y: auto; padding: clamp(14px, 3vw, 26px); background: radial-gradient(ellipse at top, #253d4d, #0b1826 82%); border: 1px solid #bd975d; border-radius: 0; box-shadow: inset 0 0 0 4px #0a1623, inset 0 0 0 5px #a988504f, 0 16px 70px #0009; }
+dialog.newroom::backdrop, dialog.zoom::backdrop { background: #030a13c9; backdrop-filter: blur(6px); }
+dialog.newroom h2 { font-size: 23px; margin-bottom: 16px; text-align: center; letter-spacing: .13em; }
+dialog.newroom .msg:empty { display: none; }
+dialog.newroom .msg { color: var(--bw-bad); padding: 8px 0; }
+dialog.newroom .nr-actions { justify-content: flex-end; padding-top: 16px; }
+dialog.newroom .nr-actions button { padding: 13px 20px; border-radius: 0; }
+dialog.newroom .nr-actions button:not(.primary) { background: transparent; border-color: transparent; box-shadow: none; }
+dialog.newroom .nr-caption { margin: 6px 0 16px; }
+dialog.newroom .field label { color: var(--dim); font-size: 14px; }
+dialog.newroom .field .bw-input { font-size: 16px; padding: 0 4px; background: #081522aa; border: none; border-bottom: 1px solid #bd995b88; border-radius: 0; height: 40px; box-shadow: none; text-align: center; }
+dialog.newroom .selector { display: grid; grid-template-columns: 36px minmax(0,1fr) 36px; }
+dialog.newroom .selector select { appearance: none; cursor: pointer; }
+dialog.newroom .selector option { background: #101f30; }
+dialog.newroom .step { border: none; border-bottom: 1px solid #bd995b88; color: var(--gold); background: #081522aa; font: 26px/1 var(--display); padding: 0; box-shadow: none; border-radius: 0; }
+dialog.newroom .step:enabled:hover { background: #455160; }
+dialog.newroom .selector:has(:disabled) { opacity: .6; }
+dialog.newroom .field { min-width: 0; }
+dialog.newroom .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+dialog.newroom select, dialog.newroom input:not([type=checkbox]):not([type=radio]) { width: 100%; }
+dialog.newroom .row.link input { flex: 1; min-width: 0; }
+dialog.newroom .picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 8px; }
+dialog.newroom label.pick { display: flex; gap: 8px; align-items: flex-start; margin: 0; cursor: pointer; font-size: 13px; color: var(--bw-text); }
+dialog.newroom label.pick:has(input:checked) { border-color: var(--gold); background: linear-gradient(#e9b65b12,#c68d3c36); box-shadow: inset 0 -2px var(--gold); }
+dialog.newroom label.pick:has(input:focus-visible) { outline: 2px solid white; outline-offset: 2px; }
+dialog.newroom label.pick { position: relative; justify-content: center; text-align: center; padding: 10px; align-items: center; border: 1px solid transparent; border-bottom-color: #b2997066; background: #08152280; border-radius: 0; box-shadow: none; }
+dialog.newroom .pick:hover { background: #ffffff10; }
+dialog.newroom .atlas { grid-template-columns: repeat(4, minmax(0,1fr)); }
+dialog.newroom .atlas .pick { position: relative; display: grid; text-align: center; padding: 7px; }
+dialog.newroom .pick input { position: absolute; opacity: 0; }
+dialog.newroom input { accent-color: var(--gold); }
+dialog.newroom .atlas canvas { width: 100%; height: clamp(48px, 10vw, 95px) !important; object-fit: contain; }
+dialog.newroom .picks + .cols { margin-top: 16px; }
+dialog.newroom label.pick input { width: auto; margin-top: 3px; }
+dialog.newroom label.pick b { display: block; color: var(--bw-gold); font: 400 clamp(13px, 2vw, 17px) var(--display); }
+dialog.newroom label.pick small { display: block; color: var(--bw-quiet); font-size: 12px; line-height: 1.35; }
+
+/* === phone === */
+@media (max-width: 720px) { .head { margin-bottom: 10px; } dialog.newroom .cols { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 540px) {
+  dialog.newroom .selector { grid-template-columns: 28px minmax(0,1fr) 28px; }
+  dialog.newroom .selector select { font-size: 13px; padding: 0; }
+  dialog.newroom .picks { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  dialog.newroom .pick { min-width: 0; }
+  dialog.newroom .nr-actions button { flex: 1; padding-inline: 8px; }
+  dialog.newroom .atlas .pick { gap: 3px; }
+}
+.empty-pic { display: block; width: min(220px, 60%); margin: 0 auto 8px; }
+.kind { white-space: nowrap; }
+.flip { transform: scaleX(-1); }
+
+/* === the compact room tile (roomtile.js) === */
+.room-tiles { display: grid; gap: var(--bw-gap); grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.room-tile { padding: 0; display: flex; flex-direction: column; }
+.room-tile.due { --c: var(--bw-gold); }
+.rt-pic { aspect-ratio: 2 / 1; overflow: hidden; background: var(--bw-sea); }
+.rt-pic canvas, .rt-pic img { display: block; width: 100%; height: 100% !important; object-fit: cover; }
+.rt-body { padding: 7px 10px 9px; display: grid; gap: 3px; font-size: 12px; }
+.rt-top { display: flex; align-items: center; gap: 6px; }
+.rt-top b { margin-right: auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--serif); color: var(--bw-gold); }
+.rt-counts .bw-ico { width: 14px; height: 14px; vertical-align: -3px; margin-left: 8px; }
+.rt-counts .bw-ico:first-child { margin-left: 0; }
+.rt-line.due { color: var(--bw-accent); font-weight: 700; }
+.room-tile .bw-btn { justify-self: start; margin-top: 3px; padding: 5px 10px; }
+.bw-main:not(#site-overlay) { padding-top: clamp(18px, 2.4vw, 32px); }
+.bw-main > .head { margin-bottom: 22px; }
+.bw-main > .head .bw-input, .bw-main > .head .bw-btn { min-height: 38px; }
+.bw-main > .head h1 { font-size: clamp(22px, 3vw, 30px); line-height: 1.2; margin-bottom: 4px; }
+.bw-page .section-tabs { gap: 28px; padding-top: 6px; background: #0a162187; }
+.section-tabs a { padding-block: 9px 13px; }
+.bw-main .bw-table th { font: 600 12px var(--sans); letter-spacing: .05em; padding-block: 12px; }
+.bw-main .bw-table td { padding-block: 11px; }
+.bw-main .bw-table tr:last-child td { border-bottom-color: transparent; }
+.bw-main .room-tiles:not(.featured) { grid-template-columns: repeat(auto-fill, minmax(min(100%,246px),1fr)); gap: 16px; }
+.room-tiles:not(.featured) .room-tile { overflow: hidden; border-width: 1px; }
+.room-tiles:not(.featured) .rt-body { padding: 12px 14px; gap: 6px; font-size: 14px; }
+.room-tiles:not(.featured) .rt-top b { font-size: 16px; }
+@media (prefers-reduced-motion: no-preference) {
+  .bw-page :is(.room-tile, .bw-btn, label.pick) { transition: background-color .16s, border-color .16s, filter .16s; }
+  .bw-page dialog[open] { animation: enter-dialog .19s ease-out; }
+  @keyframes enter-dialog { from { opacity: 0; transform: translateY(8px); } }
+}
+/* a game of one's own can be given up: a small flag, then the question in its place */
+button.give-up { display: grid; place-items: center; width: 36px; min-width: 36px; height: 36px; min-height: 36px; padding: 0; color: #8fa0ab; background: none; border: 0; border-radius: 4px; box-shadow: none; } button.give-up svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; } button.give-up:hover { color: #ffd2c4; background: #ffffff12; } button.give-up.sure { width: auto; padding: 0 12px; font: 600 14px var(--sans); color: #fff0ea; background: #8c2a1f; }
+/* giving up: the flag and its word, in a line of text */
+button.give-up, .pf-games li > .give-up { position: relative; inset: auto; z-index: 1; display: inline-flex; align-items: center; justify-content: flex-start; gap: 7px; width: auto; min-width: 0; height: 34px; min-height: 34px; padding: 0 4px 0 0; font: 400 15px var(--sans); white-space: nowrap; color: #9aa7b0; background: none; } button.give-up.sure { padding: 0 12px; color: #fff0e8; background: #8c2a1f; }

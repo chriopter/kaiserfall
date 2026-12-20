@@ -1,0 +1,37 @@
+{
+ "id": "odyssee",
+ "title": "Die Odyssee",
+ "war": "Die Heimfahrt des Odysseus von Troja nach Ithaka (Sage)",
+ "dates": "Griechische Sage (Epos um 700 v. Chr.)",
+ "briefing": {
+  "headline": "Die Odyssee",
+  "date": "Griechisches Epos, entstanden um 700 v. Chr.",
+  "place": "Östliches und zentrales Mittelmeer: von Troja über Ägäis, Syrten, Sizilien und Italien nach Ithaka",
+  "facts": [
+   "Eine Sage, kein historischer Bericht: erzählt im homerischen Epos aus der Zeit um 700 v. Chr.",
+   "Nach Kap Malea geht die reale Ägäisroute in Märchenorte über, die erst antike Autoren verorteten.",
+   "Eine Reise, kein Krieg: Alle 33 Stationen werden zu Spielbeginn unter den Spielern ausgelost."
+  ],
+  "situation": [
+   "Von Troja nach Ithaka führen sieben Etappen mit 33 Stationen aus Homers Epos und antiker Überlieferung. Feste Reiche oder Heere gibt es nicht: Die Gebiete werden zu Beginn zufällig an zwei bis sechs Spieler verteilt. Wer alle Stationen einer Etappe hält, erhält Verstärkung."
+  ],
+  "sides": []
+ },
+ "closing": [
+  "In der Dichtung landet Odysseus im zwanzigsten Jahr nach dem Aufbruch nach Troja auf Ithaka, tötet mit Telemachos die 108 Freier im Saal, lässt zwölf versklavte Frauen erhängen und schließt auf Athenes Geheiß Frieden mit den Familien der Getöteten. Einen historischen Reiseweg gibt es dahinter nicht: Schon Eratosthenes hielt die Irrfahrt für freie Dichtung, während Thukydides, Kallimachos, Polybios und Strabon die Sagenorte an Küsten von Tunesien bis Unteritalien verlegten."
+ ],
+ "facts": [
+  "Der Geograph Eratosthenes spottete im 3. Jahrhundert v. Chr., man werde Odysseus' Route erst finden, wenn man den Schuster finde, der den Windsack nähte — nannte Meninx aber selbst Lotophagitis.",
+  "Derselbe Eratosthenes berechnete den mythischen Fall Trojas auf das Jahr 1184 oder 1183 v. Chr. Ein historisch gesichertes Datum ist das nicht.",
+  "In der Polis-Höhle auf Ithaka, vor allem einem Heiligtum der Nymphen, fanden Ausgräber geometrische Bronzedreifüße und eine späte Maskenscherbe mit «Gelübde an Odysseus».",
+  "Am Kap Circeii in Latium zeigte man Reisenden nach Strabon einen Tempel der Kirke und sogar eine Schale, die Odysseus gehört haben sollte.",
+  "Auf der Insel Meninx, dem heutigen Djerba, stand in römischer Zeit nach Strabon ein Altar des Odysseus, weil man dort das Land der Lotophagen sah.",
+  "Schon Thukydides nannte im 5. Jahrhundert v. Chr. die Straße von Messina jene Charybdis, durch die Odysseus in der Sage gefahren sei.",
+  "Das Zauberkraut Moly mit schwarzer Wurzel und milchweißer Blüte verglich man nach Theophrast mit einer realen Zwiebelpflanze Arkadiens.",
+  "Im Hafen Temesa in Kalabrien musste man nach Pausanias dem Geist eines gesteinigten Odysseus-Gefährten jährlich ein Mädchen überlassen.",
+  "Das berühmte attische Vasenbild von Odysseus am Mast vor den vogelgestaltigen Sirenen entstand um 480 v. Chr.; ältere Bilder kennt man schon um 575 v. Chr.",
+  "Die Freier auf Ithaka zählt das Epos genau auf: 52 aus Dulichion, 24 aus Same, 20 aus Zakynthos und 12 aus Ithaka, zusammen 108 Männer.",
+  "Sklaverei ist im Haushalt von Ithaka allgegenwärtig: Der Hirte Eumaios wurde als Kind geraubt, und die versklavte Amme Eurykleia wurde für zwanzig Rinder gekauft.",
+  "Der Schriftsteller Samuel Butler behauptete 1897, die Odyssee stamme von einer jungen Dichterin in Trapani, die Scheria und Ithaka nach Westsizilien verlegte."
+ ]
+}

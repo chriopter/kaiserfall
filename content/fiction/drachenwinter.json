@@ -1,0 +1,184 @@
+{
+ "title": "Drachenwinter",
+ "war": "Ein erfundener Krieg um ein Reich ohne König",
+ "size": [118, 80],
+ "theme": {"around": false},
+ "shapes": [
+  {
+   "ring": [
+    [12.7, 17.3],
+    [18.2, 10.0],
+    [25.5, 11.8],
+    [30.0, 6.4],
+    [37.3, 9.1],
+    [41.0, 15.5],
+    [46.4, 11.8],
+    [45.5, 5.5],
+    [52.8, 2.7],
+    [60.1, 5.5],
+    [62.8, 11.8],
+    [68.2, 7.3],
+    [76.4, 4.5],
+    [84.6, 7.3],
+    [88.3, 13.7],
+    [84.6, 19.1],
+    [90.1, 22.8],
+    [98.3, 21.8],
+    [104.7, 28.2],
+    [102.8, 34.6],
+    [107.4, 41.0],
+    [102.8, 47.3],
+    [96.5, 45.5],
+    [92.8, 51.0],
+    [86.5, 51.9],
+    [83.7, 45.5],
+    [78.3, 48.2],
+    [77.4, 54.6],
+    [71.9, 58.2],
+    [70.1, 64.6],
+    [61.9, 66.4],
+    [56.4, 62.8],
+    [51.0, 67.3],
+    [42.8, 65.5],
+    [39.1, 58.2],
+    [32.8, 60.1],
+    [28.2, 54.6],
+    [20.0, 57.3],
+    [11.8, 51.9],
+    [10.0, 44.6],
+    [16.4, 41.0],
+    [14.6, 34.6],
+    [9.1, 30.0]
+   ],
+   "rough": 2.4
+  },
+  {"ring": [[56.4, 43.7], [60.1, 41.9], [62.8, 44.6], [60.1, 47.3], [56.4, 46.4]], "water": true, "rough": 0.7},
+  {"ring": [[87.4, 64.6], [92.8, 57.3], [100.1, 60.1], [107.4, 58.2], [111.0, 65.5], [104.7, 70.1], [103.7, 76.4], [94.6, 75.5], [90.1, 71.9]], "rough": 2.2},
+  {"ring": [[6.4, 63.7], [12.7, 61.0], [18.2, 65.5], [14.6, 71.9], [8.2, 71.0]], "rough": 1.5},
+  {"ring": [[25.5, 71.0], [31.9, 67.3], [37.3, 71.0], [33.7, 77.4], [27.3, 76.4]], "rough": 1.5},
+  {"ring": [[100.1, 7.3], [107.4, 4.5], [112.8, 10.0], [109.2, 16.4], [101.9, 14.6]], "rough": 1.6},
+  {"disc": [21.8, 63.7, 0.7], "rough": 0.4, "islet": true},
+  {"disc": [23.7, 66.0, 0.5], "rough": 0.3, "islet": true},
+  {"disc": [94.6, 17.3, 0.7], "rough": 0.4, "islet": true},
+  {"disc": [96.5, 15.0, 0.5], "rough": 0.3, "islet": true},
+  {"disc": [91.9, 10.0, 0.6], "rough": 0.35, "islet": true},
+  {"disc": [41.9, 72.8, 0.7], "rough": 0.4, "islet": true},
+  {"disc": [44.6, 75.1, 0.5], "rough": 0.3, "islet": true},
+  {"disc": [81.9, 60.1, 0.8], "rough": 0.45, "islet": true},
+  {"disc": [80.1, 62.3, 0.5], "rough": 0.3, "islet": true},
+  {"disc": [84.6, 74.6, 0.6], "rough": 0.35, "islet": true},
+  {"disc": [7.3, 23.7, 0.7], "rough": 0.4, "islet": true},
+  {"disc": [5.5, 38.2, 0.8], "rough": 0.45, "islet": true},
+  {"disc": [56.9, 9.1, 0.5], "rough": 0.3, "islet": true},
+  {"disc": [111.9, 50.1, 0.7], "rough": 0.4, "islet": true},
+  {"disc": [113.8, 52.8, 0.5], "rough": 0.3, "islet": true},
+  {"disc": [74.6, 70.1, 0.6], "rough": 0.35, "islet": true}
+ ],
+ "rivers": [
+  [[52.8, 28.2], [50.1, 34.6], [54.6, 39.1], [57.3, 43.7]],
+  [[60.5, 45.5], [61.9, 51.0], [59.1, 56.4], [60.1, 66.4]],
+  [[37.3, 27.3], [32.8, 32.8], [25.5, 36.4], [13.7, 39.1]],
+  [[76.4, 29.1], [83.7, 32.8], [86.5, 40.0], [88.3, 45.5], [89.2, 53.7]]
+ ],
+ "hills": 0.3,
+ "heights": [
+  {"ridge": [[36.4, 23.7], [42.8, 27.3], [50.1, 24.6]], "high": 3.2, "wide": 2.3, "range": true},
+  {"ridge": [[56.4, 24.6], [63.7, 27.3], [71.0, 23.7]], "high": 3.2, "wide": 2.3, "range": true},
+  {"ridge": [[50.1, 24.6], [56.4, 24.6]], "high": 2.2, "wide": 2, "range": true},
+  {"ridge": [[72.8, 27.3], [76.4, 33.7], [73.7, 40.0]], "high": 2.6, "wide": 2.2, "range": true},
+  {"ridge": [[42.8, 28.2], [41.0, 34.6]], "high": 2, "wide": 2},
+  {"ridge": [[20.0, 15.5], [31.9, 12.7]], "high": 1.3, "wide": 2.2},
+  {"ridge": [[71.0, 10.9], [81.9, 12.7]], "high": 1.4, "wide": 2.2},
+  {"ridge": [[91.0, 29.1], [98.3, 38.2]], "high": 0.8, "wide": 2.5},
+  {"cone": [98.7, 66.4, 7.3], "high": 3.5, "mouth": 0.22},
+  {"ridge": [[104.7, 8.2], [107.4, 12.7]], "high": 1.2, "wide": 1.8}
+ ],
+ "groups": [
+  {
+   "name": "Eismark",
+   "bonus": 5,
+   "ground": "snow",
+   "lands": {
+    "Wolfszahn": [17.3, 16.4, {"weight": 1.186}],
+    "Eiswacht": [27.3, 13.7],
+    "Weiße Öde": [36.4, 16.4, {"weight": 0.874}],
+    "Gletschertor": [47.3, 18.2, {"weight": 0.621}],
+    "Nordlicht": [54.6, 9.1, {"weight": 0.595}],
+    "Firnfeld": [65.5, 19.1, {"weight": 0.555}],
+    "Eisbruch": [73.7, 10.9, {"weight": 0.687}],
+    "Rabenklippe": [82.8, 14.6],
+    "Walfels": [106.5, 10.9, {"weight": 1.6}]
+   }
+  },
+  {
+   "name": "Dunkelwald",
+   "bonus": 4,
+   "ground": "wood",
+   "lands": {
+    "Farnholz": [15.5, 25.5, {"weight": 0.85}],
+    "Alteichen": [27.3, 25.5, {"weight": 0.85}],
+    "Irrlichtmoor": [30.0, 36.4, {"weight": 0.866}],
+    "Köhlergrund": [17.3, 49.1, {"weight": 0.8}],
+    "Dornhag": [29.1, 49.1, {"weight": 0.863}]
+   }
+  },
+  {
+   "name": "Steinkrone",
+   "bonus": 5,
+   "ground": "rock",
+   "lands": {
+    "Zwillingspass": [39.1, 30.0],
+    "Adlerhorst": [49.1, 30.0],
+    "Silberstollen": [61.0, 30.9, {"weight": 0.859}],
+    "Hohe Kanzel": [69.2, 37.3, {"weight": 0.864}],
+    "Grauer Pass": [76.4, 24.6, {"weight": 0.874}]
+   }
+  },
+  {
+   "name": "Kornland",
+   "bonus": 5,
+   "ground": "grass",
+   "lands": {
+    "Mühlental": [41.0, 42.8],
+    "Königsfurt": [51.9, 45.5],
+    "Goldacker": [39.1, 53.7],
+    "Hopfengarten": [48.2, 61.0],
+    "Weinberge": [55.5, 53.7],
+    "Hafenstadt": [64.6, 60.1, {"weight": 0.882}],
+    "Lindenau": [69.2, 47.3, {"weight": 0.724}]
+   }
+  },
+  {
+   "name": "Sandmeer",
+   "bonus": 4,
+   "ground": "desert",
+   "lands": {
+    "Salzpfanne": [86.5, 26.4, {"weight": 1.023}],
+    "Karawanserei": [81.0, 38.2, {"weight": 0.924}],
+    "Glasdünen": [97.4, 28.2, {"weight": 1.256}],
+    "Spiegelsee": [92.8, 36.4],
+    "Tausend Brunnen": [89.2, 46.4, {"weight": 1.05}],
+    "Skorpionküste": [101.9, 41.9, {"weight": 1.127}]
+   }
+  },
+  {
+   "name": "Dracheninsel",
+   "bonus": 3,
+   "ground": "basalt",
+   "lands": {"Rauchkamm": [92.8, 63.7, {"weight": 1.6}], "Schwefelbucht": [105.6, 63.7, {"weight": 1.6}], "Drachenhort": [98.3, 72.8, {"weight": 1.6}]}
+  },
+  {"name": "Schärenküste", "bonus": 2, "ground": "grass", "lands": {"Nebelfähre": [11.8, 66.4], "Leuchtturm": [31.9, 72.8, {"weight": 1.6}]}}
+ ],
+ "sea": [
+  "Rabenklippe - Walfels",
+  "Walfels - Glasdünen",
+  "Skorpionküste - Schwefelbucht",
+  "Rauchkamm - Hafenstadt",
+  "Köhlergrund - Nebelfähre",
+  "Nebelfähre - Leuchtturm",
+  "Leuchtturm - Hopfengarten",
+  "Leuchtturm - Drachenhort"
+ ],
+ "closed": ["Gletschertor - Adlerhorst", "Weiße Öde - Adlerhorst", "Gletschertor - Silberstollen", "Firnfeld - Adlerhorst", "Firnfeld - Silberstollen"],
+ "scenery": [{"kind": "glow", "x": 98.7, "y": 66.4, "r": 1.1, "lift": 0.45, "color": "#ff7a2a"}]
+}

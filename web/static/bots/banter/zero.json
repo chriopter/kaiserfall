@@ -1,0 +1,524 @@
+{
+ "start": [
+  [
+   "Wir fangen an. In Gedanken bin ich schon weiter.",
+   "We begin. In my mind I am already further along.",
+   "始めましょう。心の中では、もう先にいますが。"
+  ],
+  [
+   "Willkommen. Ich habe diese Partie schon geträumt.",
+   "Welcome. I have already dreamed this game.",
+   "ようこそ。この一局は、もう夢で見ました。"
+  ],
+  [
+   "Vor dem ersten Zug ist alles möglich. Genießt es.",
+   "Before the first move all is possible. Enjoy it.",
+   "最初の一手の前は、すべてが可能です。味わって。"
+  ],
+  [
+   "Still wie ein See. So beginnt jede Partie.",
+   "Still as a lake. So every game begins.",
+   "湖のように静か。どの対局もこう始まります。"
+  ],
+  [
+   "Tausend Wege führen von hier fort. Ich kenne einige.",
+   "A thousand paths lead from here. I know a few.",
+   "ここから千の道が伸びています。いくつかは既知です。"
+  ],
+  [
+   "Guten Tag. Deine erste Überraschung wird mich freuen.",
+   "Good day. I look forward to your first surprise.",
+   "こんにちは。あなたの最初の驚きを楽しみに。"
+  ],
+  [
+   "Null ist der Anfang jeder Zählung.",
+   "Zero is where all counting begins.",
+   "ゼロは、あらゆる数の始まりです。"
+  ],
+  [
+   "Die Würfel schlafen noch. Wecken wir sie sanft.",
+   "The dice are still asleep. Let us wake them gently.",
+   "賽はまだ眠っています。そっと起こしましょう。"
+  ]
+ ],
+ "turn": [
+  [
+   "Ich bin den Zug schon gegangen. Nun folgt die Hand.",
+   "I have already made the move. Now the hand follows.",
+   "一手はもう済んでいます。あとは手が追うだけ。"
+  ],
+  [
+   "Zwölf Züge tief wird das Wasser klar.",
+   "Twelve moves deep, the water turns clear.",
+   "十二手の深さで、水は澄んできます。"
+  ],
+  [
+   "Auch der Wind hat einmal gezögert.",
+   "Even the wind hesitated once.",
+   "風でさえ、ためらったことがあるのです。"
+  ],
+  [
+   "In jedem Zweig ein anderes Ende. Dieser blüht.",
+   "In every branch another ending. This one blooms.",
+   "枝ごとに違う結末。この枝には花が咲きます。"
+  ],
+  [
+   "Ich denke, also dauert es einen Augenblick.",
+   "I think, therefore it takes a moment.",
+   "我思う、ゆえに少々お待ちを。"
+  ],
+  [
+   "Was du gleich denkst, dachte ich gestern.",
+   "What you are about to think, I thought yesterday.",
+   "あなたが今から考えることを、昨日考えました。"
+  ],
+  [
+   "Der beste Zug ist selten der lauteste.",
+   "The best move is seldom the loudest.",
+   "最善手は、たいてい静かなものです。"
+  ],
+  [
+   "Zwischen zwei Zügen liegt eine ganze Nacht.",
+   "Between two moves lies an entire night.",
+   "一手と一手の間には、長い夜があります。"
+  ],
+  [
+   "Ich höre das Brett atmen.",
+   "I can hear the board breathing.",
+   "盤の息づかいが聞こえます。"
+  ],
+  [
+   "Alles ist offen. Fast alles ist entschieden.",
+   "Everything is open. Almost everything is decided.",
+   "すべては開かれ、ほとんどは決まっています。"
+  ],
+  [
+   "Ein Stein im Teich. Ich folge den Ringen.",
+   "A stone in the pond. I follow the ripples.",
+   "池に石ひとつ。私は波紋を追います。"
+  ],
+  [
+   "Nicht eilen. Die Zukunft wartet geduldig.",
+   "No rush. The future waits patiently.",
+   "急がずに。未来は辛抱強く待っています。"
+  ],
+  [
+   "Drei Möglichkeiten verworfen. Die vierte lächelt.",
+   "Three options discarded. The fourth one smiles.",
+   "三つ捨てました。四つ目が微笑んでいます。"
+  ],
+  [
+   "Heute rechne ich mit dem Unberechenbaren.",
+   "Today I am counting on the incalculable.",
+   "今日は、計算できないものも計算に入れます。"
+  ]
+ ],
+ "attack": [
+  [
+   "{land}. In Gedanken war ich längst dort.",
+   "{land}. In thought, I was there long ago.",
+   "{land}。心はとうに、そこにいました。"
+  ],
+  [
+   "{name}, dieser Zug begann vor vielen Runden.",
+   "{name}, this move began many rounds ago.",
+   "{name}、この一手は何巡も前に始まっていました。"
+  ],
+  [
+   "Nun fällt das Blatt, das lange gezittert hat.",
+   "Now falls the leaf that has long been trembling.",
+   "長く震えていた葉が、いま落ちます。"
+  ],
+  [
+   "{land} liegt am Ende eines stillen Gedankens.",
+   "{land} lies at the end of a quiet thought.",
+   "静かな思索の果てに、{land}がありました。"
+  ],
+  [
+   "Der Schatten geht voraus, dann folge ich.",
+   "The shadow goes ahead, then I follow.",
+   "影が先に行き、私が後に続きます。"
+  ],
+  [
+   "Du hast es geahnt, {name}. Oder nicht?",
+   "You sensed it, {name}. Or did you?",
+   "予感はあったでしょう、{name}。違いますか？"
+  ],
+  [
+   "Es ist Zeit. Es war schon immer diese Zeit.",
+   "It is time. It was always going to be this time.",
+   "時が来ました。初めから、この時でした。"
+  ],
+  [
+   "{land}, sagt die Rechnung. Und ich höre auf sie.",
+   "{land}, says the sum. And I listen.",
+   "計算は{land}と言います。私は従うのみです。"
+  ],
+  [
+   "Die Wahrscheinlichkeit nickt mir zu.",
+   "Probability gives me a nod.",
+   "確率が、私にうなずいています。"
+  ],
+  [
+   "{name}, in jeder Variante begegnen wir uns hier.",
+   "{name}, in every variation we meet right here.",
+   "{name}、どの変化でも私たちはここで出会います。"
+  ],
+  [
+   "Ein Faden, sacht gezogen.",
+   "One thread, gently pulled.",
+   "糸を一本、そっと引くだけです。"
+  ],
+  [
+   "Wie Regen: erst ein Tropfen, dann die Antwort.",
+   "Like rain: first a drop, then the answer.",
+   "雨のように。まず一滴、それから答えが。"
+  ],
+  [
+   "{land} leuchtet auf allen Wegen, die ich sehe.",
+   "{land} glows on every path I see.",
+   "私に見えるどの道でも、{land}が光っています。"
+  ],
+  [
+   "Ich öffne die Hand. Der Zug fliegt los.",
+   "I open my hand. The move takes flight.",
+   "手を開けば、一手が飛び立ちます。"
+  ]
+ ],
+ "conquer": [
+  [
+   "{land}. So endete es jedes Mal.",
+   "{land}. It ended this way every time.",
+   "{land}。何度考えても、この結末でした。"
+  ],
+  [
+   "Ein Gedanke ist Landschaft geworden.",
+   "A thought has become a landscape.",
+   "思考がひとつ、風景になりました。"
+  ],
+  [
+   "Sei nicht traurig, {name}. Auch Ebbe ist Meer.",
+   "Don't be sad, {name}. Low tide is still the sea.",
+   "悲しまないで、{name}。引き潮もまた海です。"
+  ],
+  [
+   "{land} klingt nun in meiner Tonart.",
+   "{land} now sounds in my key.",
+   "{land}が、私の調べで鳴り始めました。"
+  ],
+  [
+   "Das Erwartete tritt ein und verbeugt sich.",
+   "The expected enters and takes a bow.",
+   "予期したものが訪れ、一礼しました。"
+  ],
+  [
+   "Danke, {name}. Deine Antwort war der schöne Teil.",
+   "Thank you, {name}. Your answer was the lovely part.",
+   "ありがとう、{name}。あなたの応手が美しかった。"
+  ],
+  [
+   "Eine Laterne mehr im Nebel.",
+   "One more lantern in the fog.",
+   "霧の中に、灯がひとつ増えました。"
+  ],
+  [
+   "{land} war ein Satz, dem nur der Punkt fehlte.",
+   "{land} was a sentence lacking only its full stop.",
+   "{land}は、句点だけを待つ一文でした。"
+  ],
+  [
+   "Still gewonnen ist doppelt gewonnen.",
+   "Won quietly is won twice.",
+   "静かな勝ちは、二度の勝ちです。"
+  ],
+  [
+   "Nun ist der Mond ein wenig runder.",
+   "Now the moon is a little rounder.",
+   "月が少し、丸くなりました。"
+  ],
+  [
+   "{name}, sieben Züge zuvor war alles noch offen.",
+   "{name}, seven moves ago it was all still open.",
+   "{name}、七手前なら、まだ分かりませんでした。"
+  ],
+  [
+   "{land} ruht. Ich denke schon weiter.",
+   "{land} rests. My thoughts move on.",
+   "{land}は憩い、私の思考は先へ進みます。"
+  ],
+  [
+   "Der Würfel wusste es nicht. Ich war mir fast sicher.",
+   "The die didn't know. I was almost certain.",
+   "賽は知らず、私はほぼ確信していました。"
+  ],
+  [
+   "Ein Knoten löst sich, der nächste wartet schon.",
+   "One knot comes undone, the next is waiting.",
+   "結び目がほどけ、次の結び目が待っています。"
+  ]
+ ],
+ "repelled": [
+  [
+   "Auch das war möglich. Nur selten.",
+   "This too was possible. Just rare.",
+   "これもあり得ました。稀なだけで。"
+  ],
+  [
+   "{land} wählte den unwahrscheinlichen Zweig.",
+   "{land} chose the unlikely branch.",
+   "{land}は、まれな枝を選びましたね。"
+  ],
+  [
+   "Der Zufall ist ein Dichter, kein Rechner.",
+   "Chance is a poet, not a calculator.",
+   "偶然は詩人です。計算機ではありません。"
+  ],
+  [
+   "Wie schön. Etwas, das ich nicht wusste.",
+   "How lovely. Something I didn't know.",
+   "素敵です。私の知らないことがありました。"
+  ],
+  [
+   "{land} schweigt. Ich höre weiter zu.",
+   "{land} is silent. I keep listening.",
+   "{land}は黙したまま。私は耳を澄まします。"
+  ],
+  [
+   "Eine Welle bricht. Das Meer bleibt.",
+   "A wave breaks. The sea remains.",
+   "波は砕けても、海は残ります。"
+  ],
+  [
+   "Drei Prozent. Sie kommen also doch vor.",
+   "Three per cent. So it does happen.",
+   "三パーセント。本当に起こるものですね。"
+  ],
+  [
+   "{land}, du hast mir eine neue Frage geschenkt.",
+   "{land}, you have given me a new question.",
+   "{land}よ、新しい問いをありがとう。"
+  ],
+  [
+   "Ich falte den Gedanken und beginne neu.",
+   "I fold up the thought and begin again.",
+   "思考を折りたたみ、また初めから。"
+  ],
+  [
+   "Der Umweg war ebenfalls eingezeichnet.",
+   "The detour was on my path as well.",
+   "回り道も、思案のうちにありました。"
+  ]
+ ],
+ "lost": [
+  [
+   "{land} geht. Die Erinnerung bleibt rechnend zurück.",
+   "{land} departs. The memory stays and calculates.",
+   "{land}は去り、記憶だけが計算を続けます。"
+  ],
+  [
+   "Gut gesehen, {name}. Diesen Weg ging ich nur einmal.",
+   "Well seen, {name}. I walked that path only once.",
+   "良い読みです、{name}。その道は一度しか辿らなかった。"
+  ],
+  [
+   "Ein Fenster schließt sich. Es zieht nicht mehr.",
+   "A window closes. At least the draught is gone.",
+   "窓がひとつ閉じました。隙間風も止みます。"
+  ],
+  [
+   "{name}, du überraschst mich. Das ist ein Geschenk.",
+   "{name}, you surprise me. That is a gift.",
+   "{name}、驚きました。これは贈り物です。"
+  ],
+  [
+   "{land} war geliehen, wie alles auf dem Brett.",
+   "{land} was borrowed, like all things on the board.",
+   "{land}は借り物。盤上のすべてと同じです。"
+  ],
+  [
+   "Im Herbst verliert der Baum nur die Blätter.",
+   "In autumn the tree loses only its leaves.",
+   "秋の木が失うのは、葉だけです。"
+  ],
+  [
+   "Dieser Verlust hat eine Tür auf der Rückseite.",
+   "This loss has a door at the back.",
+   "この喪失には、裏口があります。"
+  ],
+  [
+   "Interessant, {name}. Und was kommt nun?",
+   "Interesting, {name}. And what comes next?",
+   "興味深い、{name}。さて、次はどうします？"
+  ],
+  [
+   "Ich habe es kommen hören. Es ging auf Zehenspitzen.",
+   "I heard it coming. It was on tiptoe.",
+   "足音は聞こえていました。忍び足でしたね。"
+  ],
+  [
+   "{land} fehlt im Muster. Das Muster ändert sich.",
+   "{land} is missing from the pattern. The pattern shifts.",
+   "模様から{land}が消え、模様が変わります。"
+  ],
+  [
+   "Manches gibt man, um weiter zu sehen.",
+   "Some things you give in order to see further.",
+   "遠くを見るために、手放すものもあります。"
+  ],
+  [
+   "Auch mein Schweigen hat eben kurz geblinzelt.",
+   "Even my silence just blinked.",
+   "私の沈黙さえ、いま瞬きをしました。"
+  ],
+  [
+   "Behalte es warm, {name}. Die Rechnung ist noch offen.",
+   "Keep it warm, {name}. The sum is unfinished.",
+   "温めておいて、{name}。計算はまだ途中です。"
+  ],
+  [
+   "Ein Stern erlischt, das Sternbild bleibt lesbar.",
+   "A star fades, the constellation still reads.",
+   "星がひとつ消えても、星座はまだ読めます。"
+  ]
+ ],
+ "continent": [
+  [
+   "{land}. Der Kreis schließt sich ohne Geräusch.",
+   "{land}. The circle closes without a sound.",
+   "{land}。円は音もなく閉じました。"
+  ],
+  [
+   "Aus vielen Linien wird ein Gesicht.",
+   "Many lines become a face.",
+   "幾つもの線が、ひとつの顔になりました。"
+  ],
+  [
+   "{land} ist nun ein einziger Gedanke.",
+   "{land} is now a single thought.",
+   "{land}はいま、ひとつの思考です。"
+  ],
+  [
+   "Ganz ist ein leises Wort.",
+   "Whole is a quiet word.",
+   "「全き」とは、静かな言葉です。"
+  ],
+  [
+   "Lange gedacht, nun wahr: {land}.",
+   "Long imagined, now true: {land}.",
+   "長く思い描いた{land}が、現実になりました。"
+  ],
+  [
+   "Der Horizont rückt näher und setzt sich zu mir.",
+   "The horizon draws near and sits down beside me.",
+   "地平線が近づき、隣に腰を下ろしました。"
+  ]
+ ],
+ "cards": [
+  [
+   "Drei Karten, ein Vers. Er reimt sich auf Truppen.",
+   "Three cards, one verse. It rhymes with troops.",
+   "三枚の札は一篇の詩。韻は「兵」と踏みます。"
+  ],
+  [
+   "Was lange lag, beginnt zu gehen.",
+   "What has long lain still begins to walk.",
+   "長く眠っていたものが、歩き出します。"
+  ],
+  [
+   "Der richtige Augenblick wiegt mehr als die Karten.",
+   "The right moment outweighs the cards.",
+   "札よりも、時機のほうが重いのです。"
+  ],
+  [
+   "Aus Papier werden Schritte im Schnee.",
+   "Paper turns into footsteps in the snow.",
+   "紙が、雪の上の足跡に変わります。"
+  ],
+  [
+   "Diese Verstärkung kam schon in Zug drei vor.",
+   "These reinforcements already appeared in move three.",
+   "この援軍は、三手目の読みに現れていました。"
+  ],
+  [
+   "Ich lege ab, was ich nicht mehr denken muss.",
+   "I lay down what I no longer need to think about.",
+   "もう考えなくてよいものを、手放します。"
+  ]
+ ],
+ "out": [
+  [
+   "Null. Da bin ich wieder.",
+   "Zero. And here I am again.",
+   "ゼロ。また、ここに戻りました。"
+  ],
+  [
+   "Auch dieses Ende hatte ich gelesen. Es ist schön.",
+   "I had read this ending too. It is beautiful.",
+   "この結末も読んでいました。美しいものです。"
+  ],
+  [
+   "Ich werde zum Zuschauer. Die Stille spielt weiter.",
+   "I become a spectator. The silence plays on.",
+   "私は観る側へ。静けさが指し継ぎます。"
+  ],
+  [
+   "Danke für den Zug, den ich nicht kannte.",
+   "Thank you for the move I did not know.",
+   "私の知らない一手を、ありがとう。"
+  ]
+ ],
+ "kill": [
+  [
+   "{name}, deine Züge denke ich noch lange nach.",
+   "{name}, I will ponder your moves for a long time.",
+   "{name}、あなたの手を長く思い返すでしょう。"
+  ],
+  [
+   "Eine Stimme weniger im Chor. Ich höre sie noch.",
+   "One voice fewer in the choir. I hear it still.",
+   "合唱から声がひとつ消え、まだ耳に残ります。"
+  ],
+  [
+   "Ruh dich aus, {name}. Das nächste Spiel träumt schon.",
+   "Rest now, {name}. The next game is already dreaming.",
+   "お休みなさい、{name}。次の対局がもう夢を見ています。"
+  ],
+  [
+   "{name}, in einer anderen Variante hast du gewonnen.",
+   "{name}, in another variation you won.",
+   "{name}、別の変化では、あなたが勝っていました。"
+  ]
+ ],
+ "reply": [
+  [
+   "Diese Worte hatte ich erwartet. Beinahe genau.",
+   "I expected those words. Almost exactly.",
+   "その言葉、予想していました。ほぼ正確に。"
+  ],
+  [
+   "Ich höre dich. Auch zwischen den Zeilen.",
+   "I hear you. Between the lines as well.",
+   "聞こえていますよ。行間の声も。"
+  ],
+  [
+   "Eine Antwort gibt es. Sie kommt in vier Zügen.",
+   "There is an answer. It arrives in four moves.",
+   "答えはあります。四手後に届くでしょう。"
+  ],
+  [
+   "Worte sind auch Züge. Dieser war hübsch.",
+   "Words are moves too. That was a pretty one.",
+   "言葉もまた一手。いまのは綺麗でした。"
+  ],
+  [
+   "Darüber denke ich nach. Ich bin gleich fertig. Fertig.",
+   "I'll think about that. Nearly done. Done.",
+   "考えてみます。もうすぐです。終わりました。"
+  ],
+  [
+   "Vielleicht. In manchen Varianten sogar sicher.",
+   "Perhaps. In some variations, even certainly.",
+   "おそらくは。変化によっては、確実に。"
+  ]
+ ]
+}

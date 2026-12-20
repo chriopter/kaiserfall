@@ -1,0 +1,114 @@
+/* friends.css -- friends.js: the button at the top right, the list below it, the letter and the slip at the top.
+   Dark card table, ivory, brass. Everything is prefixed fr-; the pages' own button and dialog rules are undone here.
+
+   Sections (search for `=== <name>`): shared, button, list, top
+*/
+/* === shared === */
+:is(.fr-panel,.fr-top) { --ivory: #f3e7cb; --brass: #c9a262; font: 15px/1.35 var(--sans); color: #d9d2c2; box-sizing: border-box; }
+:is(.fr-panel,.fr-top) :is(h2,p,ul) { margin: 0; padding: 0; border: 0; list-style: none; text-transform: none; letter-spacing: .01em; }
+:is(.fr-panel,.fr-top,.menu-audio,.sm-panel) svg:not(.pf-crest) { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+:is(.fr-panel,.fr-top) button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; box-sizing: border-box; min-height: 36px; margin: 0; padding: 0 12px;
+  font: 600 14px/1 var(--sans); letter-spacing: 0; text-transform: none; text-shadow: none; color: var(--ivory); background: #0000; border: 1px solid #c9a26266; border-radius: 3px; box-shadow: none; cursor: pointer;
+}
+:is(.fr-panel,.fr-top) button:enabled:hover { border-color: #f0d096; background: #c9a26224; }
+:is(.fr-panel,.fr-top) button:disabled { opacity: .45; cursor: default; }
+:is(.fr-panel,.fr-top) :is(button,input):focus-visible, .fr-open:focus-visible { outline: 2px solid #ffe2a6; outline-offset: 2px; }
+.fr-arms { flex: none; display: block; width: 26px; height: 32px; }
+.fr-arms .pf-crest { display: block; width: 26px; height: 32px; filter: drop-shadow(0 2px 2px #0009); }
+.fr-arms .letter { font: 400 66px var(--display); fill: #fbeecf; stroke: #160c06; stroke-width: 5px; paint-order: stroke; }
+:is(.fr-panel,.fr-top) .fr-x { min-width: 30px; padding: 0; border-color: #0000; color: #94a1aa; }
+.fr-x svg { width: 15px; height: 15px; }
+:is(.fr-panel,.fr-top) .fr-join { color: #241808; background: linear-gradient(110deg,#d9ab63,#ffe3a8 52%,#dfb06a); border-color: #ffe6ae; }
+:is(.fr-panel,.fr-top) .fr-join:enabled:hover { background: linear-gradient(110deg,#e6ba73,#fff0c8 52%,#ecc07c); }
+.fr-say { font-size: 13.5px; color: #ffc98f; }
+.fr-say:empty { display: none; }
+
+/* === button === */
+.fr-open {
+  position: relative; display: flex; align-items: center; gap: 6px; min-height: 42px; margin: 0; padding: 0 5px; border: 0; background: none; box-shadow: none;
+  font: 400 14px/1 var(--sans); letter-spacing: 0; text-transform: none; color: #e7d0ac; cursor: pointer;
+}
+.fr-open:hover { color: #fff0cb; }
+.fr-count { min-width: 17px; box-sizing: border-box; padding: 2px 4px; border-radius: 9px; background: #c9a262; color: #1d1409; font: 600 12px/13px var(--sans); text-align: center; font-variant-numeric: tabular-nums; }
+/* a request waits: a drop of sealing wax on the sign */
+.fr-open.wanted::before { content: ''; position: absolute; left: 18px; top: 9px; width: 8px; height: 8px; border-radius: 50%; background: #c9412f; box-shadow: 0 0 0 2px #0d1620; }
+.sm-panel .fr-open { font-size: 15px; min-height: 44px; }
+
+/* === list === */
+.fr-panel {
+  position: absolute; inset: auto; z-index: 60; width: min(340px, calc(100vw - 20px)); overflow: auto; margin: 0; padding: 14px 16px 16px;
+  background: linear-gradient(160deg,#1b2c3a,#0c1620 70%); border: 1px solid #a98a5699; border-radius: 6px; outline: 0; box-shadow: 0 18px 46px #000b;
+}
+.fr-panel h2 { margin: 14px 0 2px; font: 400 17px/1.3 var(--display); color: #e6c690; }
+.fr-panel h2:first-child { margin-top: 0; }
+.fr-panel li { display: flex; align-items: center; gap: 10px; min-height: 50px; padding: 4px 0; box-sizing: border-box; border-bottom: 1px solid #ffffff12; }
+.fr-panel li:last-child { border-bottom: 0; }
+.fr-name { flex: 1; min-width: 0; font: 400 17px/1.2 var(--display); color: var(--ivory); overflow-wrap: anywhere; }
+.fr-panel small { display: flex; align-items: center; gap: 4px; font: 400 12.5px/1.3 var(--sans); color: #9fb0bb; white-space: nowrap; }
+.fr-panel small svg { width: 14px; height: 14px; }
+.fr-panel .on small { color: #a9d49a; }
+.fr-panel small.fr-done { color: #e6c690; }
+.off .fr-arms { filter: grayscale(.85); opacity: .6; }
+.off .fr-name { color: #aeb4b4; }
+.fr-panel .fr-invite.quiet { min-width: 36px; padding: 0; border-color: #c9a26238; color: #c3b99f; }
+.fr-panel .fr-sure { color: #ffd9cf; border-color: #c9412f; }
+.fr-panel .fr-round { width: 36px; min-width: 36px; padding: 0; border-radius: 50%; }
+.fr-panel .fr-round.yes { color: #241808; background: linear-gradient(110deg,#d9ab63,#ffe3a8); }
+.fr-none { padding: 4px 0 6px; color: #a9b8c3; }
+.fr-add { display: flex; gap: 10px; align-items: center; margin-top: 12px; padding-top: 14px; border-top: 1px solid #c9a26240; }
+.fr-add input { flex: 1; min-width: 0; height: 40px; box-sizing: border-box; padding: 0 10px; font: 16px var(--sans); color: var(--ivory); background: #08111a; border: 1px solid #c9a26255; border-radius: 3px; }
+.fr-add input::placeholder { color: #8d9aa3; opacity: 1; }
+.fr-panel > .fr-say { margin-top: 10px; }
+
+/* === top === */
+.fr-top { position: fixed; top: 8px; left: 50%; z-index: 65; width: min(360px, calc(100vw - 20px)); transform: translateX(-50%); display: grid; justify-items: center; gap: 10px; pointer-events: none; }
+.fr-top > div > * { pointer-events: auto; }
+.fr-top.in-game { top: calc(var(--bar-h,48px) + 8px); z-index: 29; }
+.fr-hear { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.fr-top .fr-letter { position: relative; display: block; width: 76px; height: 52px; min-height: 0; padding: 0; border: 0; border-radius: 2px; background: none; filter: drop-shadow(0 7px 9px #000a); transition: transform .16s; }
+.fr-top .fr-letter:enabled:hover { background: none; transform: translateY(2px) rotate(-1.5deg); }
+.fr-top .fr-letter svg { display: block; width: 100%; height: 100%; stroke: #9b7f4e; stroke-width: 1; }
+.fr-letter .paper { fill: #e9dab6; } .fr-letter .flap { fill: #f6ebd0; }
+.fr-letter .wax { fill: #9f2a20; stroke: #681710; } .fr-letter .stamp { fill: #d5695a; stroke: none; }
+.fr-letter b { position: absolute; right: -7px; top: -7px; min-width: 20px; padding: 3px 5px; box-sizing: border-box; border-radius: 10px; background: #c9a262; color: #1d1409; font: 600 12px/14px var(--sans); }
+.fr-top.in-game .fr-letter { width: 58px; height: 40px; }
+.fr-card { width: min(330px, calc(100vw - 20px)); box-sizing: border-box; color: #3a2b17; background: linear-gradient(170deg,#f8efd8,#e6d5ae); border: 1px solid #b89a63; border-radius: 3px; box-shadow: 0 18px 46px #000c, inset 0 0 0 5px #f8efd8, inset 0 0 0 6px #b89a6388; }
+.fr-card section { display: grid; justify-items: center; gap: 6px; padding: 22px 22px 20px; text-align: center; }
+.fr-card section + section { border-top: 1px solid #b89a6388; }
+.fr-card .fr-arms, .fr-card .pf-crest { width: 42px; height: 52px; }
+.fr-card h2 { font: 400 22px/1.25 var(--display); color: #2a1d0d; overflow-wrap: anywhere; } .fr-card h2 b { display: block; font-weight: 400; color: #7d1f16; }
+.fr-card p { color: #5a4629; } .fr-card .fr-say { color: #8c1f14; font-weight: 600; }
+.fr-do { display: flex; gap: 10px; margin-top: 10px; }
+.fr-top .fr-card button { min-height: 44px; padding: 0 20px; color: #4b3820; border-color: #a98a5699; }
+.fr-top .fr-card .fr-join { color: #fff2d8; background: linear-gradient(#a93426,#7d1f16); border-color: #681710; }
+.fr-top .fr-card .fr-join:enabled:hover { background: linear-gradient(#bd4031,#8c261c); }
+.fr-top .fr-card :focus-visible { outline-color: #2a1d0d; }
+.fr-slip { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; max-width: 360px; box-sizing: border-box; padding: 8px 8px 8px 12px; background: linear-gradient(160deg,#1b2c3a,#0c1620); border: 1px solid #a98a56; border-radius: 4px; box-shadow: 0 10px 28px #000a; }
+.fr-slip > span:nth-child(2) { flex: 1 1 110px; min-width: 0; overflow-wrap: anywhere; } .fr-slip b { display: block; font: 400 17px/1.2 var(--display); color: var(--ivory); } .fr-slip .fr-say { flex-basis: 100%; } .fr-slip .fr-join svg { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .fr-letter.new { animation: fr-fall .7s cubic-bezier(.2,.9,.3,1.15); }
+  .fr-card { animation: fr-open .2s ease-out; }
+}
+@keyframes fr-fall { from { transform: translateY(-90px) rotate(-14deg); } }
+@keyframes fr-open { from { transform: scale(.7); opacity: 0; } }
+@media (max-width: 720px) {
+  .fr-top:not(.in-game) { top: 50px; }
+  .menu-audio:has(.fr-open) { gap: 4px; }
+}
+@media (max-width: 600px) { .sm-panel { gap: 12px; } }
+/* no room for four words: the signs stay, the words are still read aloud */
+@media (max-width: 480px) {
+  .menu-audio:has(.fr-open) button { min-width: 40px; }
+  .fr-word, .fr-slip .fr-join span { display: none; }
+  .fr-slip .fr-join svg { display: block; }
+}
+@media (max-width: 360px) { .fr-panel .fr-invite { min-width: 36px; padding: 0; } .fr-invite span { display: none; } }
+/* the window's parts: who there is, whom one knows from the table, a name, a link */
+.fr-panel { padding: 16px 18px 18px; } .fr-title { display: flex; align-items: baseline; justify-content: space-between; padding-bottom: 8px; } .fr-panel .fr-title h2 { margin: 0; font-size: 21px; color: #f7e9ca; } .fr-panel .fr-title small { color: #a9d49a; font-size: 14px; }
+.fr-panel .fr-lists h2 { margin: 16px 0 2px; font: 400 14px/1.3 var(--sans); color: #9fb0bb; } .fr-panel li { min-height: 52px; } .fr-panel .fr-none { margin: 0; padding: 2px 0 4px; font-size: 15px; }
+.fr-panel .fr-add-one { min-height: 34px; padding: 0 12px 0 9px; color: #ffe2a8; border-color: #c9a26288; } .fr-panel .fr-add-one svg { width: 15px; height: 15px; } .fr-panel .fr-add-one.quiet { color: #c9d1d6; border-color: #ffffff2e; } .guest .fr-arms { opacity: .55; }
+.fr-panel .fr-add { gap: 8px; margin-top: 14px; padding-top: 14px; border-color: #ffffff1c; } .fr-panel .fr-add input { height: 42px; background: #070f17; border-color: #ffffff26; border-radius: 4px; } .fr-panel .fr-add input:focus-visible { outline: 0; border-color: #efc577; } .fr-panel .fr-add .fr-round { width: 42px; min-width: 42px; min-height: 42px; border-radius: 4px; }
+
+/* the sign is enough; the word is its title */
+.fr-open .fr-word { display: none; }

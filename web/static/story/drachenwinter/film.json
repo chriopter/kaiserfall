@@ -1,0 +1,87 @@
+{
+ "title": "Drachenwinter",
+ "subtitle": "Fiktives Szenario: ein leerer Thron und der erste Schnee",
+ "scenes": [
+  {
+   "title": "Der leere Thron",
+   "place": "Das ganze Reich",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Dieses Reich hat es nie gegeben.",
+    "Sein König ist tot. Er hinterlässt einen Thron und zu viele Erben.",
+    "Eis, Wald, Korn und Sand: Jedes Land hat schon einen neuen König ausgerufen.",
+    "Dann fällt der erste Schnee."
+   ]
+  },
+  {
+   "title": "Zwei Pässe",
+   "place": "Steinkrone",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Mitten durch das Reich zieht sich die Steinkrone. Hindurch führen nur zwei Pässe.",
+    "Das Heer der Eismark kommt durch den Zwillingspass, ehe die Wachen gefrühstückt haben.",
+    "Nun liegt das halbe Reich offen vor ihm."
+   ]
+  },
+  {
+   "title": "Das Brot für alle",
+   "place": "Kornland",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Kornland wächst das Brot für alle. Darum kommen jetzt auch alle.",
+    "Die Eismark nimmt das Mühlental, der Dunkelwald nimmt den Goldacker.",
+    "Erst bei Königsfurt hält das Kornland stand."
+   ]
+  },
+  {
+   "title": "Der Berg im Meer",
+   "place": "Dracheninsel",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Südosten raucht ein Berg im Meer. Dort soll ein Drache auf seinem Gold schlafen.",
+    "Zwei Schiffe aus der Hafenstadt wollen es genau wissen.",
+    "Den Drachen finden sie nicht, das Gold auch nicht. Dafür erreicht man von hier drei fremde Küsten."
+   ]
+  },
+  {
+   "title": "Besuch aus dem Süden",
+   "place": "Grauer Pass",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Das Sandmeer hat auf den Winter gewartet. Endlich ist es dort angenehm.",
+    "Sein Heer zieht durch den Grauen Pass nach Norden.",
+    "Die Eismark steht im Süden. Zu Hause wacht nur noch die zweite Reihe."
+   ]
+  },
+  {
+   "title": "Wann wird es Frühling?",
+   "place": "Das ganze Reich",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Jeder hält jetzt ein Stück, das ihm nicht gehört.",
+    "Der Thron steht immer noch leer. Er soll übrigens unbequem sein.",
+    "Frühling wird es erst, wenn nur noch einer übrig ist.",
+    "Wer das ist, entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "eis": "DIE EISMARK",
+  "wald": "DER DUNKELWALD",
+  "korn": "DAS KORNLAND",
+  "sand": "DAS SANDMEER",
+  "pass": "Zwillingspass",
+  "grau": "Grauer Pass",
+  "muehle": "Mühlental",
+  "furt": "Königsfurt",
+  "gold": "Goldacker",
+  "hafen": "Hafenstadt",
+  "drache": "Dracheninsel",
+  "klippe": "Rabenklippe"
+ },
+ "pictures": {
+  "drachenwinter-reich": "Das Reich im ersten Schnee",
+  "drachenwinter-pass": "Die Eismark am Zwillingspass",
+  "drachenwinter-vulkan": "Vor der Dracheninsel"
+ }
+}

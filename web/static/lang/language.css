@@ -1,0 +1,21 @@
+/* the flag and the three languages (language.js): the same quiet look on the title page, the profile and in the game */
+.bw-lang { position: relative; display: inline-flex; }
+.bw-lang > button:not(.primary) { display: flex; align-items: center; justify-content: center; min-width: 36px; min-height: 42px; margin: 0; padding: 0 5px; border: 0; background: none; box-shadow: none; color: #e7d0ac; cursor: pointer; }
+.bw-lang > button:hover { color: #fff0cb; }
+.bw-lang button:focus-visible { outline: 2px solid #ffe2a6; outline-offset: 2px; }
+.bw-lang svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.bw-lang .bw-lang-menu { position: absolute; z-index: 40; top: 100%; right: 0; display: grid; min-width: 136px; padding: 5px; background: #101c27; border: 1px solid #b38a53; border-radius: 6px; box-shadow: 0 8px 24px #000a; }
+/* the profile's corner on a narrow phone: signs alone */
+@media (max-width: 400px) { #site-menu .pf-lang ~ .acct-exit { font-size: 0; min-width: 40px; justify-content: center; } }
+.bw-lang .bw-lang-menu[hidden] { display: none; }
+.bw-lang .bw-lang-menu button[role] { display: block; width: 100%; min-height: 40px; margin: 0; padding: 0 12px; text-align: left; font-size: 15px; font-weight: 400; line-height: 1.2; letter-spacing: 0; white-space: nowrap; color: #e6dcc6; background: none; border: 0; border-radius: 3px; box-shadow: none; cursor: pointer; }
+.bw-lang .bw-lang-menu button[role]:hover { background: #ffffff12; }
+.bw-lang .bw-lang-menu button[aria-checked=true] { color: #ffd98f; }
+/* the game's settings: their sections are layers of equal height (hud.css), the one with the open menu comes to the top */
+#options > section:has(.bw-lang-menu:not([hidden])) { z-index: 8; }
+.screen-lang { position: absolute !important; z-index: 5; top: 12px; right: 4vw; }
+@media (max-width: 720px) { .screen-lang { top: 8px; right: 12px; } }
+
+/* the flags: their own colours only, never the line of the other signs */
+.bw-lang svg.flag { flex: none; width: 24px !important; height: 16px !important; border-radius: 2px; fill: none !important; stroke: none !important; stroke-linecap: butt !important; box-shadow: 0 0 0 1px #ffffff2e; overflow: hidden; } .bw-lang .bw-lang-menu button[role] { display: flex !important; align-items: center; justify-content: flex-start !important; gap: 12px; text-align: left; }
+.bw-lang > button:not(.primary) { min-width: 44px !important; min-height: 42px !important; background: none !important; border: 0 !important; box-shadow: none !important; } .bw-lang > button > svg.flag { width: 27px !important; height: 18px !important; }

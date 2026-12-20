@@ -1,0 +1,24 @@
+{
+ "id": "weltraum",
+ "title": "Krieg der Trabanten",
+ "war": "Fiktives Szenario: vier Welten kämpfen um das, was dazwischen liegt",
+ "dates": "",
+ "briefing": {
+  "headline": "Krieg der Trabanten",
+  "date": "Fiktives Szenario",
+  "place": "Fünf Welten und ein Gürtel aus Fels",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Die Länder der Welten und Monde sind verlost. Von Welt zu Welt führen nur feste Routen. Wer eine Welt ganz hält, bekommt jede Runde Verstärkung."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Zwischen den Welten gibt es nur feste Routen. Die gestrichelten Linien zeigen sie alle.",
+  "Die Frostwelt hat nur zwei Zugänge, das Blaueis und den Stillen Mond.",
+  "Der Gürtel grenzt an alle fünf Welten. Er ist leicht zu betreten und schwer zu halten."
+ ]
+}

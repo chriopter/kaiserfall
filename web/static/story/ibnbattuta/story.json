@@ -1,0 +1,37 @@
+{
+ "id": "ibnbattuta",
+ "title": "Die Reisen des Ibn Battuta",
+ "war": "Von Tanger bis China und Mali (Rihla)",
+ "dates": "1325 – 1354",
+ "briefing": {
+  "headline": "Die Reisen des Ibn Battuta",
+  "date": "1325 bis 1354",
+  "place": "Nord-, Ost- und Westafrika, Naher Osten, Steppe, Indien, Südostasien und China",
+  "facts": [
+   "1325 bricht der Rechtsgelehrte Ibn Battuta mit 21 Jahren aus Tanger zur Pilgerfahrt nach Mekka auf.",
+   "Neunundzwanzig Jahre reist er bis Ostafrika, Indien, Sumatra, Mali und laut Bericht bis China.",
+   "1355/56 lässt Marokkos Sultan die Rihla aufzeichnen; welche Teile er selbst sah, ist strittig."
+  ],
+  "situation": [
+   "Kein Kriegsszenario: Jedes der 42 Gebiete ist eine Station der Reisen Ibn Battutas zwischen 1325 und 1354, die acht Gruppen folgen den Etappen seines Weges. Zu Beginn werden die Stationen zufällig auf zwei bis sechs Spieler verteilt; Karawanen-, Pilger- und Monsunrouten verbinden das Brett."
+  ],
+  "sides": []
+ },
+ "closing": [
+  "Anfang 1354 kehrte Ibn Battuta aus dem westafrikanischen Reich Mali endgültig nach Fès zurück. Auf Befehl des Merinidensultans Abu Inan diktierte er seine Erinnerungen bis Dezember 1355 dem andalusischen Gelehrten Muhammad ibn Dschuzaiy, der die Redaktion im Februar 1356 abschloss. Danach wirkte Ibn Battuta als Richter in Marokko, wo er 1368/1369 – nach anderer Überlieferung 1377 – starb."
+ ],
+ "facts": [
+  "Ibn Battuta führte kein fortlaufendes Tagebuch; einzelne Notizen raubten ihm Piraten. Die Rihla diktierte er ab 1354 aus dem Gedächtnis.",
+  "Die älteste erhaltene Teilhandschrift der Rihla liegt in Paris. Sie ist auf Februar 1356 datiert und gilt als Niederschrift des Redaktors Ibn Dschuzaiy.",
+  "Für Städte in Palästina sowie für Damaskus, Medina und Mekka übernahm die Rihla lange Passagen aus den älteren Reisebüchern des al-Abdari und des Ibn Dschubair.",
+  "Den behaupteten Abstecher an die mittlere Wolga nach Bulghar widerlegte die Forschung: Hin- und Rückweg hätten über 2600 Kilometer in wenigen Tagen erfordert.",
+  "Vom arktischen Land der Finsternis und seinem stummen Pelzhandel berichtet Ibn Battuta ausdrücklich nur vom Hörensagen; betreten hat er es nie.",
+  "Auf den Malediven diente Ibn Battuta rund ein Jahr als Oberrichter unter einer Herrscherin, der Sultanin Khadidscha.",
+  "Seine Ankunft am Indus am 12. September 1333 gilt in der Forschung als einer der festesten zeitlichen Ankerpunkte der gesamten Rihla.",
+  "Sein Bericht über das Begräbnis eines gefallenen Großkhans in Peking kann nicht stimmen: Kaiser Toghon Temür regierte durchgehend von 1333 bis 1368 und starb 1370.",
+  "Während der Pest in Damaskus im Juli 1348 zogen Muslime, Juden und Christen gemeinsam barfuß mit ihren heiligen Schriften vor die Stadt, um Rettung zu erflehen.",
+  "In der Wüstensiedlung Taghaza bestanden selbst die Häuser und die Moschee aus Blöcken von Steinsalz, gedeckt mit Kamelhäuten.",
+  "Die lange übliche Gleichsetzung der Hauptstadt des Reiches Mali mit dem heutigen Ort Niani in Guinea wird von der neueren Forschung abgelehnt.",
+  "Auf fast allen Etappen besaß oder kaufte Ibn Battuta versklavte Bedienstete; seine letzte Karawane aus Takedda trieb sechshundert versklavte Frauen durch die Sahara."
+ ]
+}

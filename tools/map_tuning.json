@@ -1,0 +1,4 @@
+{
+  "_": "The generator's own tuning per map (tools/build_map.py reads it; the historian's specs stay untouched). Options: landCells (the target of playable cells), cols (a fixed grid), reach (cells; 0 = no limit) or reachKm, crop (false: keep the spec's window), island, snap, mountainCost, riverCost, borders ('derived': touching cells count as borders), skipLakes / keepLakes; regions: {<id>: {weight, points: [[lon, lat]]}}.",
+  "mittelmeer": {"landCells": 1900, "reachKm": 300}
+}

@@ -1,0 +1,97 @@
+{
+ "id": "dreissig",
+ "title": "Der Dreißigjährige Krieg",
+ "war": "Krieg um Reich, Konfession und Vorherrschaft in Europa",
+ "dates": "1618 – 1648",
+ "briefing": {
+  "headline": "Der Dreißigjährige Krieg",
+  "date": "1618 bis 1648 (Karte: Lage im Juli 1630)",
+  "place": "Mitteleuropa von Frankreich und den Niederlanden bis Polen und Siebenbürgen, von der Ostsee bis Oberitalien",
+  "facts": [
+   "Auslöser: Nach dem Prager Fenstersturz 1618 weitet sich Böhmens Aufstand zum europäischen Krieg aus.",
+   "Juli 1630: Gustav II. Adolf landet in Pommern; in Regensburg fordern die Kurfürsten Wallensteins Entlassung.",
+   "Söldnerheere, Hunger und Seuchen kosten im Reich rund ein Fünftel der Bevölkerung das Leben."
+  ],
+  "situation": [
+   "Mitte Juli 1630: Der Kaiser hat Dänemark besiegt, gerät in Regensburg aber wegen Wallenstein unter Druck der Kurfürsten. Gustav II. Adolf von Schweden ist auf Usedom gelandet und rückt in Vorpommern vor. In Oberitalien und Flandern kämpfen Frankreich, Spanien und die Niederlande; Sachsen und Brandenburg warten ab."
+  ],
+  "sides": [
+   {
+    "id": "kaiser",
+    "name": "Kaiser und Haus Österreich",
+    "leader": "Kaiser Ferdinand II., ab 1637 Ferdinand III.; Feldherr Albrecht von Wallenstein",
+    "line": "weite Erblande, von vielen Gegnern bedrängt",
+    "human": true,
+    "minor": false,
+    "color": "#d4a82a",
+    "short": "Kaiser"
+   },
+   {
+    "id": "schweden",
+    "name": "Königreich Schweden",
+    "leader": "König Gustav II. Adolf; ab 1632 Kanzler Axel Oxenstierna für Königin Christina",
+    "line": "Ostseemacht mit schlagkräftigem Heer in Pommern",
+    "human": false,
+    "minor": false,
+    "color": "#245aa6",
+    "short": "Schweden"
+   },
+   {
+    "id": "frankreich",
+    "name": "Königreich Frankreich",
+    "leader": "König Ludwig XIII.; Kardinal Richelieu, ab 1642 Kardinal Mazarin",
+    "line": "zahlt Hilfsgelder, ab 1635 offen im Krieg",
+    "human": false,
+    "minor": false,
+    "color": "#73489c",
+    "short": "Frankreich"
+   },
+   {
+    "id": "spanien",
+    "name": "Spanische Monarchie",
+    "leader": "König Philipp IV.; Graf-Herzog von Olivares, Feldherren Ambrogio Spinola und Kardinalinfant Ferdinand",
+    "line": "kämpft von Mailand über den Rhein bis Flandern",
+    "human": false,
+    "minor": false,
+    "color": "#b02a24",
+    "short": "Spanien"
+   },
+   {
+    "id": "bayern",
+    "name": "Kurfürstentum Bayern und Liga",
+    "leader": "Kurfürst Maximilian I. von Bayern; Feldherr Johann Tserclaes Graf von Tilly",
+    "line": "führt die Katholische Liga im Reich",
+    "human": false,
+    "minor": false,
+    "color": "#2b824c",
+    "short": "Bayern"
+   },
+   {
+    "id": "niederlande",
+    "name": "Vereinigte Niederlande",
+    "leader": "Generalstaaten; Statthalter Friedrich Heinrich von Oranien",
+    "line": "reiche Handelsrepublik mit starker Flotte",
+    "human": false,
+    "minor": false,
+    "color": "#de7322",
+    "short": "Niederlande"
+   }
+  ]
+ },
+ "closing": [
+  "Im Januar 1648 erkannte Spanien in Münster die Unabhängigkeit der Vereinigten Niederlande an. Am 24. Oktober 1648 schlossen Kaiser, Frankreich, Schweden und die Reichsstände in Münster und Osnabrück den Westfälischen Frieden: Reformierte wurden Lutheranern und Katholiken gleichgestellt, für Konfession und Kirchengut galt das Normaljahr 1624, und die Reichsstände behielten ihre Landeshoheit im Reich. Schweden erhielt Vorpommern sowie Bremen und Verden als Reichslehen, Frankreich Breisach, die Drei Bistümer und habsburgische Rechte im Elsass, Bayern behielt die Oberpfalz, und für die restituierte Unterpfalz entstand eine achte Kurwürde. Die Eidgenossenschaft schied förmlich aus dem Reich aus. Zwischen Frankreich und Spanien ging der Krieg noch bis 1659 weiter."
+ ],
+ "facts": [
+  "Beim Prager Fenstersturz am 23. Mai 1618 überlebten alle drei Hinabgestürzten den tiefen Fall in den Burggraben.",
+  "Bei der Erstürmung Magdeburgs im Mai 1631 starben rund 20 000 der etwa 30 000 Einwohnerinnen und Einwohner. Der Ratsherr Otto von Guericke überlebte und beschrieb den Untergang der Stadt.",
+  "Zwischen 1626 und 1631 erreichten Hexenprozesse in Franken und am Rhein ihren Höhepunkt. 1631 wies der Jesuit Friedrich Spee anonym nach, dass die Folter falsche Geständnisse erzwang.",
+  "Das katholische Königreich Frankreich finanzierte ab 1631 das evangelische Schweden, um eine Übermacht des Hauses Habsburg in Europa zu verhindern.",
+  "Weil die meisten protestantischen und die katholischen Staaten verschiedene Kalender nutzten, lagen ihre Datumsangaben im 17. Jahrhundert zehn Tage auseinander.",
+  "Die Niederländische Westindien-Kompanie trug den Krieg gegen Spanien und Portugal über den Atlantik nach Brasilien und verschleppte Zehntausende versklavte Afrikaner auf Zuckerplantagen.",
+  "Weit mehr Menschen als in allen Schlachten starben an Fleckfieber, Pest, Ruhr und Hunger. Neuere Forschungen schätzen die Sterblichkeit im Reich auf rund ein Fünftel der Bevölkerung.",
+  "Der schwäbische Schuster Hans Heberle floh vor durchziehenden Heeren dreißigmal hinter die Stadtmauern von Ulm und führte darüber eine eigene Chronik.",
+  "Noch im Juli 1648 eroberten schwedische Truppen die Prager Kleinseite und führten aus der Burg Kunstschätze fort, darunter den spätantiken Codex Argenteus.",
+  "Der Westfälische Friedenskongress verhandelte ab 1643/44 jahrelang in zwei Städten zugleich: in Münster und in Osnabrück.",
+  "Die Dreizehn Orte der Eidgenossenschaft hielten sich durch bewaffnete Neutralität aus dem Krieg heraus und erreichten 1648 ihre förmliche Lösung vom Reich."
+ ]
+}
