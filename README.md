@@ -1,10 +1,10 @@
-<a href="https://kaiserfall.com"><img src="docs/game.webp" alt="A game of Kaiserfall: Napoleon's Europe, six powers, the film beside the map" width="100%"></a>
-
 # Kaiserfall
 
 **Conquer the world: a strategy board game for the browser, free, no install.**
 
 ### [▶ Play now at kaiserfall.com](https://kaiserfall.com)
+
+<a href="https://kaiserfall.com"><img src="docs/game.webp" alt="A game of Kaiserfall: Napoleon's Europe, six powers, the film beside the map" width="100%"></a>
 
 - ⚔️ **Classic conquest:** armies, dice, continents, cards
 - 📜 **20 historical scenarios:** wars and journeys, Mesopotamia to Vietnam, narrated films

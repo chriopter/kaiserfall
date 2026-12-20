@@ -197,7 +197,7 @@ Promise.all([refreshMine(),window.bollwerkAccount?.ready]).then(() => {
 });
 if (new URLSearchParams(location.search).get('new')) openNewRoom();
 if (window.top === window && !navigator.connection?.saveData) {
-  import('/lobby/table.js?v=13').then(async m => { scene = await m.mount(table, logo); if (!scene) throw 0; castle(); }).catch(() => table.remove());
+  import('/lobby/table.js?v=14').then(async m => { scene = await m.mount(table); if (!scene) throw 0; castle(); }).catch(() => table.remove());
 }
 
 // --- the open tables

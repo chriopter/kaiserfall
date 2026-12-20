@@ -5,26 +5,6 @@ import { Pace, storedLevel, storeLevel, fpsMeter } from '/gfx/pace.js?v=1';
 /** out of sight, or the tutorial plays in a window over the page: picture and music rest */
 const asleep = () => document.hidden || document.documentElement.classList.contains('tutored');
 
-/** the name cut in stone: the outline of the drawn logo (its first path), raised with a bevel and lit by the table's own lights.
- *  -> a mesh whose (0,0) is the top left of the drawing's viewBox, x to the right, y up; one unit is one of the drawing's */
-function carve(text) {
-  const box = text.match(/viewBox="([^"]+)"/)[1].split(/\s+/).map(Number), d = text.match(/<path[^>]*\sd="([^"]+)"/)[1];
-  const rings = d.split(/(?=M)/).map(part => { let x = 0, y = 0; const pts = []; for (const [, c, a] of part.matchAll(/([Mlz])([^Mlz]*)/g)) { const n = (a.match(/-?\d*\.?\d+/g) || []).map(Number); if (c === 'M') { x = n.shift(); y = n.shift(); pts.push(new T.Vector2(x - box[0], box[1] - y)); } for (let i = 0; c === 'l' && i < n.length; i += 2) { x += n[i]; y += n[i+1]; pts.push(new T.Vector2(x - box[0], box[1] - y)); } } return pts; }).filter(p => p.length > 2);
-  const area = p => T.ShapeUtils.area(p), big = Math.sign(area(rings.reduce((a, b) => Math.abs(area(a)) > Math.abs(area(b)) ? a : b)));
-  const inside = (q, p) => { let k = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if ((p[i].y > q.y) !== (p[j].y > q.y) && q.x < (p[j].x - p[i].x) * (q.y - p[i].y) / (p[j].y - p[i].y) + p[i].x) k = !k; return k; };
-  const shapes = rings.filter(p => Math.sign(area(p)) === big).map(p => new T.Shape(p));
-  for (const h of rings.filter(p => Math.sign(area(p)) !== big)) shapes.filter(s => inside(h[0], s.getPoints())).sort((a, b) => Math.abs(area(a.getPoints())) - Math.abs(area(b.getPoints())))[0]?.holes.push(new T.Path(h));
-  const geometry = new T.ExtrudeGeometry(shapes, { depth: 40, bevelEnabled: true, bevelThickness: 34, bevelSize: 20, bevelSegments: 2, curveSegments: 1 });
-  const mesh = new T.Mesh(geometry, new T.MeshStandardMaterial({ color: 0xf3e3c2, roughness: .46, metalness: .1, emissive: 0x1c140b, transparent: true, fog: false }));
-  mesh.renderOrder = 9; mesh.userData.width = box[2];
-  // the shadow it throws on what lies behind, soft, as the drawing had (its drop-shadow)
-  const c = document.createElement('canvas'); c.width = 256; c.height = 64; const g = c.getContext('2d'), f = g.createRadialGradient(128,32,0,128,32,128);
-  f.addColorStop(0,'rgba(9,14,20,.88)'); f.addColorStop(.6,'rgba(9,14,20,.6)'); f.addColorStop(1,'rgba(9,14,20,0)'); g.setTransform(1,0,0,.25,0,24); g.fillStyle = f; g.fillRect(0,-96,256,256);
-  const shade = new T.Mesh(new T.PlaneGeometry(box[2]*1.2,box[3]*2.2),new T.MeshBasicMaterial({ map: new T.CanvasTexture(c), transparent: true, depthWrite: false, fog: false, toneMapped: false }));
-  shade.position.set(box[2]/2,-box[3]/2-box[3]*.08,-60); shade.renderOrder = 8; mesh.add(shade);
-  return mesh;
-}
-
 function pieces(scene, paper) {
   const ivory = 0xead8af, brass = 0xc49953, slate = 0x233440, wine = 0xa92b26;
   const grain = paper.clone();
@@ -222,8 +202,7 @@ function vessel() {
   return { ship, steer, strike, reach };
 }
 
-/** name: the drawn logo (an img of an SVG): from now on it is cut in the scene, where the drawing stands, and the drawing makes room */
-export async function mount(canvas, name = null) {
+export async function mount(canvas) {
   const context = canvas.getContext('webgl2', { alpha: true, antialias: true, powerPreference: 'high-performance' });
   if (!context) return;
   const paper = await new T.TextureLoader().loadAsync('/lobby/chart.webp?v=1');
@@ -266,28 +245,6 @@ export async function mount(canvas, name = null) {
   if (!navigator.connection?.saveData) setTimeout(() => (window.requestIdleCallback || setTimeout)(soon),3500);
   canvas.addEventListener('pointerdown',soon,{ passive: true });
   const { ship, steer, strike, reach } = vessel(); scene.add(ship);
-  // the logo has a stage of its own over the table, lit as the castle is: the sun from the upper right, the sky above, the rim
-  let logo = null; const stage = new T.Scene(), key = new T.DirectionalLight(0xffdb9c,3.1), side = new T.Vector3(), up = new T.Vector3();
-  stage.add(new T.HemisphereLight(0xbad7ff,0xd1895a,.55), key, key.target);
-  if (name) fetch(name.currentSrc || name.src).then(r => r.text()).then(text => { logo = carve(text); stage.add(logo); name.classList.add('carved'); invalidate(); }).catch(() => {});
-  const fore = new T.Vector3(), ray0 = new T.Vector3(), NEAR = 4;
-  /** the logo where the drawing stands, NEAR in front of the eye, facing it; as clear as the drawing's heading is (it fades with the views) */
-  function engrave() {
-    if (!logo) return false;
-    const r = name.getBoundingClientRect(), c = canvas.getBoundingClientRect(), o = +getComputedStyle(name.parentElement).opacity;
-    logo.visible = r.width > 0 && o > .01; logo.material.opacity = o; logo.children[0].material.opacity = o;
-    if (!logo.visible) return false;
-    const hole = `${Math.round(r.width*.62)}px ${Math.round(r.height*.95)}px at ${Math.round(r.left+r.width/2-c.left)}px ${Math.round(r.top+r.height/2-c.top)}px`;      // the dark veil over the table (lobby.css) leaves the name alone
-    if (hole !== engrave.hole) canvas.parentElement.style.setProperty('--name',engrave.hole = hole);
-    camera.updateMatrixWorld(); camera.getWorldDirection(fore);
-    const at = (px,py,out) => { ray0.set((px-c.left)/c.width*2-1,1-(py-c.top)/c.height*2,.5).unproject(camera).sub(camera.position).normalize(); return out.copy(camera.position).addScaledVector(ray0,NEAR/ray0.dot(fore)); };
-    const left = at(r.left,r.top,new T.Vector3()), right = at(r.right,r.top,new T.Vector3());
-    logo.position.copy(left); logo.quaternion.copy(camera.quaternion); logo.scale.setScalar(left.distanceTo(right)/logo.userData.width);
-    side.setFromMatrixColumn(camera.matrixWorld,0); up.setFromMatrixColumn(camera.matrixWorld,1);
-    key.target.position.copy(left).lerp(right,.5); key.position.copy(key.target.position).addScaledVector(side,.9).addScaledVector(up,1).addScaledVector(fore,-1.2);
-    return o > .01 && o < .99;                       // still fading: another picture
-  }
-  new MutationObserver(() => invalidate()).observe(document.documentElement,{ attributes: true, attributeFilter: ['class'] });
   const glow = new T.PointLight(0xffbb61,0,4);
   const halo = new T.Mesh(new T.RingGeometry(1,1.035,64),new T.MeshBasicMaterial({
     color: 0xffd48a, transparent: true, depthWrite: false, toneMapped: false
@@ -430,11 +387,8 @@ export async function mount(canvas, name = null) {
     if (falls) movingUntil = Math.max(movingUntil,now+200);
     // the shadows follow in every second picture: they are drawn from the whole scene once more
     if ((falls ? shade = !shade : fell) && sun.castShadow) renderer.shadowMap.needsUpdate = true;
-    const fading = engrave();
-    renderer.render(scene,camera);
-    if (logo?.visible) { renderer.autoClear = false; renderer.clearDepth(); renderer.render(stage,camera); renderer.autoClear = true; }
-    after?.();
-    if (animate || fading || (ping && halo.visible)) invalidate();
+    renderer.render(scene,camera); after?.();
+    if (animate || (ping && halo.visible)) invalidate();
   }
   function resize() {
     const w = canvas.clientWidth, h = canvas.clientHeight;

@@ -343,5 +343,3 @@ body.bw-page { background: #090e14; }
 :is(#_,.hero) > .mine.golden span { flex: none; max-width: 12em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .hero > .mine.golden + #site-menu:not([hidden]) { margin-top: clamp(8px,1.2vh,14px); }
 :is(#_,.hero) > .mine.golden { width: fit-content; min-width: 0; max-width: calc(100vw - 2 * var(--gutter,4vw)); }
-.hero .logo.carved { visibility: hidden; }      /* the name stands cut in the scene (table.js carve); the veil leaves it alone */
-.hero:has(.logo.carved)::after { -webkit-mask: radial-gradient(var(--name,0 0 at 0 0),#0000 62%,#000); mask: radial-gradient(var(--name,0 0 at 0 0),#0000 62%,#000); }
