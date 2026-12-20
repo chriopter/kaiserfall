@@ -1,9 +1,8 @@
 name: bollwerk
 # the stack: web (the site), arena (the mass games), showcase (five rooms of computer players, always running) and
-# cloudflared (the tunnel),
-# built like socom-rig's. Start:
+# cloudflared (the tunnel). Start:
 #   docker compose --env-file .secrets/compose.env up -d
-# The host is shared with the SOCOM room: every container keeps a small CPU share (cpus <= 1.5, cpu_shares <= 128).
+# The host is shared: every container keeps a small CPU share (cpus <= 1.5, cpu_shares <= 128).
 x-logging: &logging
   driver: json-file
   options:
@@ -21,7 +20,7 @@ services:
     cpus: ${WEB_CPUS:-1.0}
     cpu_shares: 8192          # the site comes before everything else on this host: tests, arena, cup
     mem_limit: ${WEB_MEM:-384m}
-    # Two HTTP listeners (128 slots together) plus background work.
+    # Two HTTP listeners (72 slots each) plus background work.
     pids_limit: 256
     # internet-facing through the tunnel: never root
     user: "1000:1000"
@@ -112,7 +111,7 @@ services:
   # Until 2026-10-02 it ran as a container started by hand (`bollwerk-arena`, no network); never both: two arenas would
   # write the same files.
   arena:
-    image: python:3.12-slim@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f
+    image: python:3.12-slim   # latest: pulled nightly
     platform: linux/amd64
     init: true
     cpus: 0.02            # the owner's limit: the arena and the cup (0.03) together take 5 % of one core
@@ -155,8 +154,7 @@ services:
   # .secrets/arena-key). Stop: `docker compose --env-file .secrets/compose.env stop showcase` (its rooms are ended);
   # start: `... up -d showcase`. A new core build: it ends its rooms and exits, the restart policy starts it with the new core.
   showcase:
-    image: node:22-alpine@sha256:0a7108bf6c7bf5de370ffb1a3ed6be93d405b43ff159f681a8d18c0e2bc2e402
-    pull_policy: never
+    image: node:22-alpine   # latest: pulled nightly
     platform: linux/amd64
     init: true
     cpus: 0.5
@@ -188,7 +186,7 @@ services:
     logging: *logging
     command: ["node", "tools/showcase.mjs"]
   cloudflared:
-    image: cloudflare/cloudflared:2026.9.3@sha256:072c067d25ccbe61d46e18f0d0723255f2bb5304f7317caa95b27031520ff92c
+    image: cloudflare/cloudflared:latest   # latest: pulled nightly
     network_mode: host
     cpus: ${CF_CPUS:-0.5}
     cpu_shares: 8192          # the site comes before everything else on this host: tests, arena, cup
