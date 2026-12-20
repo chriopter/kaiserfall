@@ -11,8 +11,7 @@
   `/home/bollwerk/tmp`. Laufzeitdaten, Logs, Datenbanken, Sicherungen, Secrets,
   Downloads und Binärpakete gehören nicht in Git. Persistentes niemals in `tmp`.
 - `origin` ist `git@github-kaiserfall:chriopter/kaiserfall.git` (SHA-256, Verlauf ab Dezember 2026). Das alte
-  `chriopter/bollwerk` ist geleert und verweist nur noch hierher; sein Verlauf liegt unter `/home/bollwerk/backups/`. Die Kopien unter
-  `/root/references/{bravo,knappe}` dienen nur zum Lesen und Fetch.
+  `chriopter/bollwerk` ist geleert und verweist nur noch hierher; sein Verlauf liegt als Bundle bei den Sicherungen.
 - Live-Checkout: `web/static` wird direkt ausgeliefert. Änderungen der Spielansicht
   außerhalb vorbereiten und über `tools/deploy_view.sh` prüfen und veröffentlichen.
   Getestete Frontend-Änderungen direkt live stellen und prüfen, dass ein normaler

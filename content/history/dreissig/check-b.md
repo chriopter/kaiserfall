@@ -3,14 +3,14 @@
 Stand: 2026-12-16.
 
 Geprüfte Dateien im Repository:
-- [spec.json](file:///home/bollwerk/tmp/x-dreissig/content/history/dreissig/spec.json)
-- [dossier.md](file:///home/bollwerk/tmp/x-dreissig/content/history/dreissig/dossier.md)
-- [sources.json](file:///home/bollwerk/tmp/x-dreissig/content/history/dreissig/sources.json)
-- [film.json](file:///home/bollwerk/tmp/x-dreissig/web/static/story/dreissig/film.json)
-- [story.json](file:///home/bollwerk/tmp/x-dreissig/web/static/story/dreissig/story.json)
-- [quellen.md](file:///home/bollwerk/tmp/x-dreissig/web/static/story/quellen.md)
-- [story-dreissig.json](file:///home/bollwerk/tmp/x-dreissig/web/static/lang/story-dreissig.json)
-- Nach Abschluss der eigenen Vorprüfung verglichen mit: [check-a.md](file:///home/bollwerk/tmp/x-dreissig/content/history/dreissig/check-a.md) (`check.md` und `journey.json` existieren im Repository nicht).
+- [spec.json](/content/history/dreissig/spec.json)
+- [dossier.md](/content/history/dreissig/dossier.md)
+- [sources.json](/content/history/dreissig/sources.json)
+- [film.json](/web/static/story/dreissig/film.json)
+- [story.json](/web/static/story/dreissig/story.json)
+- [quellen.md](/web/static/story/quellen.md)
+- [story-dreissig.json](/web/static/lang/story-dreissig.json)
+- Nach Abschluss der eigenen Vorprüfung verglichen mit: [check-a.md](/content/history/dreissig/check-a.md) (`check.md` und `journey.json` existieren im Repository nicht).
 
 **Methodik:** Zuerst wurden unabhängig – ohne vorherige Lektüre von `check-a.md` – die zwanzig tragenden Tatsachenkomplexe des Szenarios über `search_web` anhand wissenschaftlicher Quelleneditionen, Museen, Archive, Fachlexika (*Deutsche Biographie*, *Historisches Lexikon Bayerns*, *Historisches Lexikon der Schweiz*, *Acta Pacis Westphalicae*, *German History in Documents and Images*) und Enzyklopädien geprüft. Anschließend wurde `check-a.md` gelesen und jede Abweichung zwischen Vorlage, Check A und Check B direkt an den Quellen entschieden. Es wurden ausschließlich real in der Websuche verifizierte Ziel-URLs bzw. Weiterleitungsbelege aufgenommen; kein einziger Link, kein Zitat und keine Zahl wurde aus dem Gedächtnis ergänzt oder geraten.
 

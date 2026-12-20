@@ -685,7 +685,7 @@ def run(tmp, seen):
     ok(cli('admin', pid, 'off').returncode == 0 and b.get('/api/gallery')[0] == 403, 'CLI admin off')
     ok(b.get('/system/')[0] == 404 and b.get('/api/account/system')[0] == 403, 'demotion takes effect immediately')
     named = Browser()
-    opts = named.post('/api/account/login/options', {'name': 'Christopher'})[1]
+    opts = named.post('/api/account/login/options', {'name': 'Ada'})[1]
     ok(named.post('/api/account/login/verify', {'credential': karl.get(opts)})[0] == 400, 'wrong user for named login')
 
     # --- deleting the own account

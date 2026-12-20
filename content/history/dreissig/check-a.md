@@ -1,11 +1,11 @@
 # Unabhängige Prüfung A (Check A): Szenario `dreissig` (Der Dreißigjährige Krieg, 1618–1648)
 
 Geprüfte Dateien:
-- [film.json](file:///home/bollwerk/tmp/x-dreissig/web/static/story/dreissig/film.json)
-- [story.json](file:///home/bollwerk/tmp/x-dreissig/web/static/story/dreissig/story.json)
-- [spec.json](file:///home/bollwerk/tmp/x-dreissig/content/history/dreissig/spec.json)
-- [dossier.md](file:///home/bollwerk/tmp/x-dreissig/content/history/dreissig/dossier.md)
-- Gegengeprüfte Quellenliste: [sources.json](file:///home/bollwerk/tmp/x-dreissig/content/history/dreissig/sources.json) (`journey.*` existiert in `content/history/dreissig/` nicht).
+- [film.json](/web/static/story/dreissig/film.json)
+- [story.json](/web/static/story/dreissig/story.json)
+- [spec.json](/content/history/dreissig/spec.json)
+- [dossier.md](/content/history/dreissig/dossier.md)
+- Gegengeprüfte Quellenliste: [sources.json](/content/history/dreissig/sources.json) (`journey.*` existiert in `content/history/dreissig/` nicht).
 
 **Methodischer Hinweis zur Prüfumgebung:** In dieser Umgebung stehen ausschließlich Dateiwerkzeuge und `search_web` zur Verfügung (keine Shell, kein direkter Browser-Abruf). `search_web` liefert Auswertungen und `vertexaisearch.cloud.google.com`-Weiterleitungslinks auf die jeweils indizierten Domains. Alle unten aufgeführten Links stammen wörtlich aus den in dieser Sitzung ausgeführten `search_web`-Abfragen; wo in `sources.json` `"url": null` steht oder Weiterleitungen nicht direkt als HTML-Volltext geöffnet werden konnten, ist dies ausdrücklich vermerkt.
 
