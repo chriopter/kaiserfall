@@ -15,12 +15,9 @@
 
 <a href="https://kaiserfall.com"><img src="docs/game.webp" alt="A game of Kaiserfall: Napoleon's Europe, six powers, the film beside the map" width="100%"></a>
 
-## Made with AI, held to the sources
+## History, sourced
 
-- 📚 Every claim sourced, two sources where they exist
-- 🔍 Checked twice by agents that did not write it
-- ⚖️ Disputed stays disputed, legend is legend, fiction is fiction
-- ✉️ Found a mistake? [Open an issue](https://github.com/chriopter/kaiserfall/issues) with a source
+Scenarios written with AI, every fact sourced and double-checked. Found a mistake? [Open an issue](https://github.com/chriopter/kaiserfall/issues).
 
 ## Under the hood
 
