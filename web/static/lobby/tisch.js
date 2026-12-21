@@ -25,7 +25,14 @@ const COLORS = ['#e04848', '#3d8bf0', '#3fbf6f', '#e6b322', '#b266e0', '#e07a2e'
 let client = null, room = null, seat = null, said = '', gone = false;
 document.title = title + ' · ' + $t`Kaiserfall`;
 
-const sidesOf = async map => ((await import('/maps/' + map + '.js')).MAP.sides || []);
+/** the powers of a war; fit: the computer player who is about as strong as the power is at the beginning (its armies and lands against the greatest one's) */
+const sidesOf = async map => {
+  const { sides = [], start = [] } = (await import('/maps/' + map + '.js')).MAP, might = sides.map((_, i) => start.reduce((n, [, side, armies]) => (side === i ? n + armies + 1 : n), 0)), top = Math.max(1, ...might.filter((_, i) => !sides[i].neutral));
+  return sides.map((s, i) => { const level = Math.max(1, Math.round(BOTS.length * might[i] / top)); return { ...s, fit: (BOTS.find(b => b.level === level) || BOTS.at(-1)).id }; });
+};
+/** the computer players of a war, each at the power that fits him: what is neither a person's nor free */
+const fitted = (all, chairs) => all.filter((s, i) => !s.neutral && chairs?.[i] === undefined).map(s => s.fit);
+let dealt = null;      // who played before the war was chosen: with dealt lands they are back
 const people = () => room.seats.filter(s => s.kind === 'human');
 const conf = () => room.config;
 const leads = () => seat === 0;                 // the creator sets the game up
@@ -92,12 +99,14 @@ async function setup(change) {
   else if (next.mode !== room.mode || conf().sides) next.max = 6;      // else as many places as were chosen
   // teams are whole from the start: computers take the places nobody has
   if (next.sides && next.mode !== 'scenario' && ('sides' in change || 'mode' in change)) next.bots = [...next.bots, ...BOTS.map(b => b.id).filter(id => !next.bots.includes(id))].slice(0, Math.max(0, next.max - people().length));
+  if (next.mode !== room.mode) { if (next.mode === 'scenario') dealt = conf().bots; else if (dealt && !change.bots) { next.bots = dealt; dealt = null; } }
   // another map or beginning: as many places stay free as were
   if (next.chairs && (next.map !== room.map || next.mode !== room.mode)) {
     const free = freeSeats(room), here = people().map(s => s.seat);
     if (next.mode === 'scenario') { const s = await sidesOf(next.map), play = s.map((_, i) => i).filter(i => !s[i].neutral).sort((a, b) => !s[a].human - !s[b].human); next.chairs = Object.fromEntries([...here, ...Array(free).fill(-1)].slice(0, play.length).map((v, i) => [play[i], v])); }
     else { next.chairs = {}; next.bots = next.bots.slice(0, Math.max(0, next.max - here.length - free)); }
   }
+  if (next.mode === 'scenario' && !change.bots && (next.map !== room.map || next.mode !== room.mode)) next.bots = fitted(await sidesOf(next.map), next.chairs || chairs());
   if (next.kind !== 'turn') next.auto = false;
   Object.assign(room, { kind: next.kind, map: next.map === WILD ? room.map : next.map, mode: next.mode, config: { ...conf(), ...next } });
   said = ''; draw();
@@ -125,9 +134,8 @@ function lineup() {
   let first = sides.findIndex(s => s.human); if (first < 0) first = sides.findIndex(s => !s.neutral);
   const order = [first, ...sides.map((_, i) => i).filter(i => i !== first && !sides[i].neutral)], chairs = conf().chairs;
   const who = new Map(chairs ? Object.entries(chairs).map(([i, n]) => [+i, guests.find(s => s.seat === n)]).filter(x => x[1]) : guests.map((s, i) => [order[i], s]));
-  const reserve = [...bots, ...BOTS.filter(b => !bots.includes(b))];
   let k = 0;
-  return teamed(sides.map((s, i) => ({ ally: s.ally, at: i, side: s.name, color: s.color, ...(who.has(i) ? { person: who.get(i) } : s.neutral ? { neutral: true } : chairs?.[i] !== undefined ? { free: 's' + i } : { bot: reserve[k % reserve.length], n: k++ }) })));
+  return teamed(sides.map((s, i) => ({ ally: s.ally, at: i, side: s.name, color: s.color, ...(who.has(i) ? { person: who.get(i) } : s.neutral ? { neutral: true } : chairs?.[i] !== undefined ? { free: 's' + i } : { bot: bots[k] || bot(s.fit), n: k++ }) })));
 }
 /** the same computer player may sit at a table more than once: then they are counted, Nova 1, Nova 2 */
 function number(list) { const bots = list.filter(x => x.bot); for (const x of bots) { const twins = bots.filter(y => y.bot === x.bot); x.nth = twins.indexOf(x) + 1; x.called = x.bot.name + (twins.length > 1 ? ' ' + x.nth : ''); } return list; }
@@ -164,7 +172,7 @@ function change(x) {
 /** as it begins now: in a war and with teams a computer player takes every place still free, else it stays empty */
 function settled() {
   const all = lineup(), spare = BOTS.filter(b => !all.some(x => x.bot === b)), fill = room.mode === 'scenario' || conf().sides; let k = 0;
-  return number(all.filter(x => !x.free || fill).map(x => (x.free ? { ...x, free: undefined, bot: spare[k++] || BOTS[k % BOTS.length] } : x)));
+  return number(all.filter(x => !x.free || fill).map(x => (x.free ? { ...x, free: undefined, bot: x.at === undefined ? spare[k++] || BOTS[k % BOTS.length] : bot(sides[x.at].fit) } : x)));
 }
 /** the seats of the game; waits: the free ones still wait for their people (server.py begin_by_itself) */
 async function seats(waits) {
@@ -279,7 +287,7 @@ function beginning(m) {
   const c = conf(), war = room.mode === 'scenario', n = c.sides || 0, can = leads(), plan = !n ? 'none' : n === 3 ? '3' : c.max === 4 ? '4' : '2';
   const choice = (key, on, inner, go, off) => { const b = el('button', null, null, inner); b.type = 'button'; b.dataset.key = key; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(on)); b.disabled = !can || !!off; b.onclick = () => { if (!on) go(); }; return b; };
   const group = (cls, label, list) => { const g = el('div', cls, null, list); g.setAttribute('role', 'radiogroup'); g.setAttribute('aria-label', label); return g; };
-  const ways = !m.sides ? [] : [['scenario', $t`Historisch`, $t`Ungleiche Kräfte`], ['random', $t`Ausgelost`, $t`Klassisch & zufällig`]].map(([v, name, means]) => {
+  const ways = !m.sides ? [] : [['random', $t`Klassisch`, $t`Zufällige Verteilung`], ['scenario', $t`Historisch`, $t`Ungleiche Kräfte – Schwer`]].map(([v, name, means]) => {
     const art = el('i', 'lands'), show = url => { art.style.backgroundImage = `url(${url})`; }, had = lands.get(room.map + '|' + v); art.setAttribute('aria-hidden', 'true');
     if (had) show(had); else atStart(room.map, v).then(show, () => {});
     return choice('setup' + v, room.mode === v, [art, el('b', null, name), el('small', null, means)], () => setup({ mode: v })); });
@@ -377,7 +385,8 @@ function place(x, i) {
 const chairs = () => conf().chairs || (room.mode === 'scenario' ? Object.fromEntries(lineup().filter(x => x.person).map(x => [x.at, x.person.seat])) : {});
 /** to lead another power oneself */
 async function take(at) {
-  try { if (leads() && !conf().chairs) await setup({ chairs: chairs() }); const d = await api('/api/rooms/' + here.id + '/setup', { chair: at }); room = d.room; if (conf().auto && leads()) await setup({}); draw(); } catch { news(); }
+  const as = String(conf().bots) === String(fitted(sides, chairs()));      // nobody has chosen the computers by hand: they change places with him
+  try { if (leads() && !conf().chairs) await setup({ chairs: chairs() }); const d = await api('/api/rooms/' + here.id + '/setup', { chair: at }); room = d.room; if (leads() && (as || conf().auto)) await setup(as ? { bots: fitted(sides, conf().chairs) } : {}); draw(); } catch { news(); }
 }
 /** dealt lands: one place more, for a person to come */
 function more() {
@@ -511,7 +520,7 @@ function everyMap(all, now, name, take) {
 /** under the screen one row: three maps, the one that is played lit, and beside them the list of all and the dice */
 function strip() {
   const now = kindred(room.map), all = LIST.filter(x => SCENE[x.id]), at = all.findIndex(x => x.id === now), name = x => SCENE[x.id].title || $t(x.title), can = leads();
-  const take = x => { if (x.id === WILD) { unfolded = ''; return another(); } if (x.id === room.map) return fold(''); unfolded = ''; setup({ map: x.id, mode: x.sides ? 'scenario' : 'random' }); };
+  const take = x => { if (x.id === WILD) { unfolded = ''; return another(); } if (x.id === room.map) return fold(''); unfolded = ''; setup({ map: x.id, mode: x.sides ? room.mode : 'random' }); };
   const card = (x, place) => {
     const t = played && times(x.id), img = el('img'), o = el('button', null, null, [img, el('b', null, name(x)), el('span', 'line', SCENE[x.id].line || ''), el('small', null, [SCENE[x.id].years || years($t(x.dates)), t === null ? '' : t ? $t`${t}× gespielt` : $t`Neu`].filter(Boolean).join(' · '))]);
     img.alt = ''; aim(img, x.id, place); o.title = SCENE[x.id].line || ''; o.type = 'button'; o.onclick = () => take(x); return o;

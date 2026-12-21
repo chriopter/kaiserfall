@@ -558,3 +558,6 @@ body.table { overflow-x: clip; } body.table #table { display: flex; flex-directi
 #table .place .side { display: block; }
 @media (min-width: 1251px) { #table .who.teams.war .sit { grid-template-columns: 14px 32px minmax(0,.95fr) minmax(0,1.2fr) 66px 12px !important; gap: 0 8px !important; } #table .who.teams.war .kind .level { display: flex; } #table .who.teams.war .place .kind { min-width: 0; } }
 @media (max-width: 999px) { #table .who.teams .place .name { flex: 0 1 auto; min-width: 0; } #table .who.teams .place .side { flex: 1 1 40px; margin-left: 0; } #table .who.teams .place .kind { min-width: 0; } #table .who.teams .free .side { flex-basis: 0; } }
+.start-ways .lands { left: 52%; -webkit-mask-image: linear-gradient(90deg,#0000,#000 75%); mask-image: linear-gradient(90deg,#0000,#000 75%); }
+@media (max-width: 560px) { #table .start-ways button { align-content: start; padding-top: 13px; } .start-ways small { max-width: 100px; white-space: normal; line-height: 1.25; } #table .beginning .sides button { font-size: 14px; padding: 0 2px; } }
+#table .beginning button:is(:hover:enabled,:focus-visible) { background: #14212c; } #table .beginning button[aria-checked=true]:is(:hover:enabled,:focus-visible) { background: #1b2026; }
