@@ -17,8 +17,9 @@ The site keeps its addresses; `tools/content.py` makes them links into these fol
 
 Rules:
 
-- A net is never replaced and never changed: a game is played again from its commands, and a computer player's turn is a command
-  that his net works out anew (`{k: 'bot'}`), so every begun game needs the very net it began with. A better net is a new file in a new slot
+- A net is never replaced and never changed. A computer player's turn is recorded as one command (`bot`), not as its single moves: whoever plays
+  it again needs the very net it was played with. That is every page that joins a room the server does not lead, and every recorded game
+  (`tools/games.py check`). A room the server leads goes on from its saved state; its record still needs the old net. A better net is a new file in a new slot
   (`tools/candidate.sh`, `tools/fit.sh`): `bot.js` names it, the one before moves to `archive/`, and `SLOTS` (web/static/site/bots.js) gets it at its end.
   `core/wasm/status.py` stamps the bundle, `tests/game_check.mjs` and `tests/brain_check.mjs` read every net.
 - His words: German in `bot.js`, their English and Japanese beside them in `words` (`tests/lang_check.mjs`). How hard he is: `tools/fit.sh`.

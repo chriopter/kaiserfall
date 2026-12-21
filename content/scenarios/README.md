@@ -20,7 +20,13 @@ content/scenarios/napoleon/
   ground.webp, ground-nah.webp, ground-fern.webp   das Land darunter (tools/build_ground.py)
 ```
 
-Was es nicht hat, fehlt einfach (`welt` und `zufall` haben weder Vorlage noch Dossier).
+Was es nicht hat, fehlt einfach: `welt` hat weder Vorlage noch Dossier (gebaut aus `web/static/worldmap.js`), `zufall` keine Vorlage und kein
+`ground` (gezeichnet von `server/wild.py`, `tools/build_world.py`).
+
+`spec.json` im Einzelnen: Die Liste `borders` ist vollständig, Land wie Wasser. `sea: true` ist eine Verbindung über Wasser, `blocked: true` eine
+Grenze, die es trotz Berührung nicht geben soll. Seiten mit `minor: true` sind kleinere Parteien. `ally: 1 | 2 | 3` nennt das Bündnis einer Seite
+(Begründung und Belege im Dossier unter «Bündnisse als Teams»). Koordinaten sind ein Punkt im Inneren der Region, kein Umriss. `outlines` (nur
+`weltkrieg`): die Staatsgrenzen der Zeit, eine Region wächst nur innerhalb ihres Staates.
 
 Regeln:
 

@@ -77,5 +77,5 @@ if [ "${#STAGED_MAPS[@]}" -gt 0 ]; then
     node tests/map_rules.mjs "${STAGED_MAPS[@]}" || true
 fi
 # a new map or another net: the cup plays with it from now on
-if printf '%s\n' "${FILES[@]}" | grep -qE '^(maps/[a-z0-9-]+\.js|nets/|site/bots\.js)'; then "$ROOT/tools/cup.sh" || echo "deploy: the cup did not begin again" >&2; fi
+if printf '%s\n' "${FILES[@]}" | grep -qE '^(maps/[a-z0-9-]+\.js|nets/|bots/[a-z0-9]+/bot\.js|site/bots\.js)'; then "$ROOT/tools/cup.sh" || echo "deploy: the cup did not begin again" >&2; fi
 echo "deploy: ${#FILES[@]} file(s) live"

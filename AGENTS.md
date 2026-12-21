@@ -31,8 +31,8 @@
   `tests/referee_games.mjs` und `tests/referee_rooms.py` (Datenbankkopie) laufen lassen.
   Neue Räume führt der Server (`config.led`): `tests/led_test.py`, `tests/led_games.mjs`. Seed, Zufall, Stapel und fremde Karten dürfen in
   keiner Antwort stehen. Jede Partie bleibt gespeichert (`games`, `deeds`); `tools/games.py <db> check` spielt sie nach, `export` schreibt sie aus.
-  Netze nie ersetzen, nur neue Plätze in `SLOTS` anhängen: Der Zug eines Gegners steht im Log nur als Befehl `bot`, den sein Netz beim
-  Nachspielen neu ausrechnet. Im Ordner eines Gegners liegt nur sein aktuelles Netz, ältere kommen nach `content/bots/archive/` (`tools/candidate.sh`).
+  Netze nie ersetzen, nur neue Plätze in `SLOTS` anhängen: Der Zug eines Gegners ist nur als Befehl `bot` gespeichert, den sein Netz beim
+  Nachspielen (Beitritt zu nicht geführten Räumen, `tools/games.py check`) neu ausrechnet. Im Ordner eines Gegners liegt nur sein aktuelles Netz, ältere kommen nach `content/bots/archive/` (`tools/candidate.sh`).
 - Zufallswelten: Startwert und Fassung bauen jede Welt wieder genau gleich (`server/wild.py`, Name `zufall-<Fassung><Startwert>`).
   Den Generator nur als neue Fassung ändern (`wild<N>.py`, ggf. `tongues<N>.py`, `words/places<N>.txt`), alte nie;
   `tests/worlds_frozen.py` hält ihre Fingerabdrücke. Die Datenbank bleibt die Wahrheit für Partien; Fassung 1 gibt es nur dort.
