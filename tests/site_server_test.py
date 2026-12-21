@@ -136,6 +136,7 @@ def static(tmp):
     ok(b'site-menu start' in body and b'site-recorder start' in body, 'the site\'s two marked blocks are in the game page')
     st, _, r, body = call('GET', '/')
     ok(st == 200 and b'/lobby/lobby.js' in body and b'/site/menu.js' in body and "default-src 'self'" in r.getheader('Content-Security-Policy') and r.getheader('Cache-Control') == 'no-store', 'the main page is the lobby: strict policy, never cached')
+    ok("script-src 'self' 'wasm-unsafe-eval';" in r.getheader('Content-Security-Policy'), 'the main page may compile WebAssembly (else its films have no map), and no script but ours')
     ok(call('GET', '/?room=ABC234&p=xyz')[0] == 200 and call('GET', '/lobby/')[0] == 404, 'no old link forms: the main page is the main page, /lobby/ is gone')
     st, _, r, body = call('GET', '/favicon.ico')
     ok(st == 200 and r.getheader('Content-Type') == 'image/png' and body[:4] == b'\x89PNG', '/favicon.ico is the page icon')

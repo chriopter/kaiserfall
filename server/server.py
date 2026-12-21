@@ -4199,7 +4199,8 @@ TYPES = {
 }
 # the site's own pages take a strict policy (no inline script); the game page and others' pages keep theirs
 SITE_DIRS = ('live', 'replay', 'rank', 'squad', 'training', 'system', 'warroom')
-CSP = "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; form-action 'self'"
+# 'wasm-unsafe-eval' lets WebAssembly be compiled (the films' land, web/static/gfx/land.wasm) and nothing else: no eval of scripts
+CSP = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; frame-ancestors 'self'; form-action 'self'"
 # accounts start: the profile page (web/static/profil/, the accounts plug-in's) is a site page too
 SITE_DIRS += ('profil',)
 # accounts end
