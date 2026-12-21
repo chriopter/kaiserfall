@@ -509,6 +509,14 @@ async function page({ audio = 'ok', stored = null } = {}) {
   check(p.els.snd.dataset.state === 'suspended', 'suspended by the system: the button says so');
   p.fire('pointerdown'); await p.settle();
   check(p.ctxs[0].state === 'running' && p.els.snd.dataset.state === 'on', 'the next gesture wakes it');
+  { // two signs: the music, and all other sounds
+    const press = async id => { p.els[id].on.click(); await p.settle(); p.tick(); return [p.els['snd-tune'].dataset.state, p.els.snd.dataset.state, p.api.status().musicOn, p.api.status().ambOn].join(); };
+    p.els['snd-music-on'].checked = true; p.els['snd-music-on'].on.change(); p.tick();
+    check(await press('snd-tune') === 'muted,on,false,true', 'the note: only the music goes'); check(await press('snd-tune') === 'on,on,true,true', '…and comes back');
+    check(await press('snd') === 'on,muted,true,false' && !p.api.status().muted, 'the loudspeaker: only the sounds go, the music plays on'); check(await press('snd') === 'on,on,true,true', '…and come back');
+    p.api.mute(true); await p.settle(); check(await press('snd-tune') === 'on,muted,true,false', 'out of the silence of both comes only what was pressed'); await press('snd');
+    await press('snd'); await press('snd-tune'); p.fire('keydown', { code: 'KeyM', target: { tagName: 'BODY' } }); await p.settle(); p.tick(); check(p.els.snd.dataset.state === 'on' && p.els['snd-tune'].dataset.state === 'on', 'both off, then M: both on');
+  }
   p.els.sndpanel.hidden = false; p.tick();
   check(p.els['snd-music-now'].textContent.length > 2 && p.els['snd-amb-now'].textContent.length > 2 && p.els['snd-state'].textContent.length > 5 && /Stimmen/.test(p.els['snd-load'].textContent), 'the panel says what plays');
   check(p.api.status().errors === 0, 'no errors on the page: ' + p.api.status().why);

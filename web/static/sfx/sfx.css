@@ -1,6 +1,6 @@
 /* The sound control: only what it needs to work (where the panel sits, the rows). The look is the HUD's:
    the button is a plain <button>, the panel takes the stone panel's colours when the page defines them. */
-#bar > #snd { order: 4; }
+#bar > :is(#snd,#snd-tune) { order: 4; }
 #snd { display: inline-flex; align-items: center; gap: 5px; padding: 5px 9px; }
 #snd svg { flex: none; }
 #snd[data-state="blocked"] svg, #snd[data-state="suspended"] svg { animation: snd-wait 1.6s ease-in-out 6; }

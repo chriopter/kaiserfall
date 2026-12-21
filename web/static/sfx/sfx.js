@@ -36,7 +36,7 @@ const KEY = 'bollwerk.sfx';
 const reduced = (() => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } })();
 // the levels of the second pass (2026-10-02): the ambience is the floor, effects sit over it, the interface is quiet;
 // the music is on, quietly (the owner, D-13). Settings stored before that (v 3) keep everything but the music switch.
-const DEFAULTS = { v: 4, mute: false, master: reduced ? 0.5 : 0.65, sfx: 0.7, ui: 0.45, amb: 0.5, music: 0.3, musicOn: true, ambOn: true };
+const DEFAULTS = { v: 4, mute: false, master: reduced ? 0.5 : 0.65, sfx: 0.7, ui: 0.45, amb: 0.5, music: 0.3, musicOn: true, ambOn: true, soundOn: true };
 const BUSES = ['master', 'sfx', 'ui', 'amb', 'music'];
 const set = { ...DEFAULTS };
 try {
@@ -197,7 +197,7 @@ function volumes(tc = 0.05) {
   if (!eng) return;
   const off = set.mute || document.hidden;
   eng.volume('master', off ? 0 : set.master, off ? 0.04 : tc);
-  for (const b of ['sfx', 'ui', 'amb', 'music']) eng.volume(b, set[b], tc);
+  eng.volume('music', set.music, tc); for (const b of ['sfx', 'ui', 'amb']) eng.volume(b, set.soundOn ? set[b] : 0, set.soundOn ? tc : 0.04);
   eng.duck('music', narrating ? 0.25 : 1, narrating ? 0.15 : 0.6);
   eng.duck('amb', narrating ? 0.35 : 1, narrating ? 0.15 : 0.6);
   eng.duck('sfx', narrating ? 0.6 : 1, 0.2);
@@ -205,10 +205,10 @@ function volumes(tc = 0.05) {
 /** music and ambience run when switched on and audible; else they are taken down (no cost) */
 function layers() {
   if (!eng) return;
-  const can = audible();
-  if (can && eng.resting && (set.musicOn && set.music > 0.005 || set.ambOn && set.amb > 0.005)) eng.wake();
+  const can = audible(), around = set.soundOn && set.ambOn && set.amb > 0.005;
+  if (can && eng.resting && (set.musicOn && set.music > 0.005 || around)) eng.wake();
   if (music) { if (can && set.musicOn && set.music > 0.005) music.start(); else if (music.on && (!set.musicOn || set.music <= 0.005)) music.stop(); }
-  if (amb) { if (can && set.ambOn && set.amb > 0.005) { amb.start(); amb.set(mix, ctx.currentTime, 0.1); } else if (amb.on && (!set.ambOn || set.amb <= 0.005)) amb.stop(); }
+  if (amb) { if (can && around) { amb.start(); amb.set(mix, ctx.currentTime, 0.1); } else if (amb.on && !around) amb.stop(); }
 }
 /** suspend when nobody can hear it, resume when someone can */
 function power() {
@@ -222,7 +222,11 @@ function power() {
   else layers();
   render();
 }
-function mute(on = !set.mute) { set.mute = !!on; save(); if (!ctx && !set.mute) boot(); power(); render(); }
+/** M and the switch in the settings: all of it; when it comes back, something is to be heard */
+function mute(on = !set.mute && (set.musicOn || set.soundOn)) { set.mute = !!on; if (!on && !set.musicOn && !set.soundOn) set.musicOn = set.soundOn = true; settle(); }
+/** the two signs in the bar: the music (musicOn) or everything else that sounds (soundOn). Out of the silence of both comes only the one that was pressed */
+function turn(part) { const on = !set.mute && set[part]; if (set.mute) set.mute = set.musicOn = set.soundOn = false; set[part] = !on; settle(); }
+function settle() { save(); if (!ctx && !set.mute) work(boot); power(); render(); }
 
 // the first gesture starts the audio; later ones wake a context the system put to sleep
 function gesture() {
@@ -302,14 +306,15 @@ const ICON = {
   blocked: '<path d="M2 6h3l4-3v10l-4-3H2z"/><circle cx="13" cy="8" r="1.4"/>',
   off: '<path d="M2 6h3l4-3v10l-4-3H2z" opacity=".45"/><path d="M11 8h4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>',
 };
+const NOTE = '<path d="M6 11.700V3.600l7-1.500v8.100" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linejoin="round"/><ellipse cx="4.300" cy="11.900" rx="2.100" ry="1.700"/><ellipse cx="11.300" cy="10.400" rx="2.100" ry="1.700"/>', STRUCK = '<path d="M2 2l12 12" fill="none" stroke="currentColor" stroke-width="1.400" stroke-linecap="round"/>';
 const STATE_TEXT = {
-  on: [$t`Ton`, $t`Ton ist an (M schaltet stumm)`], muted: [$t`Ton aus`, $t`Ton ist stumm (M schaltet ein)`],
+  on: [$t`Geräusche`, $t`Geräusche aus`], muted: [$t`Geräusche`, $t`Geräusche an`],
   blocked: [$t`Ton: klicken`, $t`Der Ton startet mit dem ersten Klick oder Tastendruck`], suspended: [$t`Ton pausiert`, $t`Der Browser hat den Ton angehalten: ein Klick weckt ihn`],
   off: [$t`Kein Ton`, $t`Kein Ton verfügbar`], ducked: [$t`Erzähler`, $t`Der Erzähler spricht: Musik und Umgebung sind leiser`],
 };
 function uiState() {
   if (dead) return 'off';
-  if (set.mute) return 'muted';
+  if (set.mute || !set.soundOn) return 'muted';
   if (!ctx) return 'blocked';
   if (ctx.state !== 'running' && !eng?.resting) return document.hidden ? 'on' : 'suspended';
   return narrating ? 'ducked' : 'on';
@@ -318,7 +323,7 @@ let lastUi = '';
 function render() {
   const s = uiState(), btn = $('snd'), panel = $('sndpanel');
   info.state = dead ? 'unavailable' : !ctx ? 'blocked' : eng?.resting ? 'resting' : ctx.state; info.muted = set.mute; info.why = dead ? deadWhy : info.why;
-  info.music = set.musicOn; info.ambience = set.ambOn; info.ducked = narrating;
+  info.music = set.musicOn; info.sound = set.soundOn; info.ambience = set.ambOn; info.ducked = narrating;
   BUSES.forEach(b => { info.volumes[b] = set[b]; });
   if (!btn) return;
   if (s !== lastUi) {
@@ -328,6 +333,11 @@ function render() {
     btn.title = title + (dead && deadWhy ? ' (' + deadWhy + ')' : '');
     btn.dataset.state = s;
     btn.setAttribute('aria-pressed', String(s === 'on' || s === 'ducked'));
+  }
+  const tune = $('snd-tune'), plays = !dead && !set.mute && set.musicOn;
+  if (tune && tune.dataset.state !== (plays ? 'on' : 'muted')) {
+    tune.dataset.state = plays ? 'on' : 'muted'; tune.title = plays ? $t`Musik aus` : $t`Musik an`; tune.setAttribute('aria-label', $t`Musik`); tune.setAttribute('aria-pressed', String(plays));
+    tune.innerHTML = `<svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">${NOTE}${plays ? '' : STRUCK}</svg>`;
   }
   if (!panel || panel.hidden) return;
   const txt = (id, v) => { const el = $(id); if (el && el.textContent !== v) el.textContent = v; };
@@ -368,6 +378,7 @@ function wire() {
   css.rel = 'stylesheet'; css.href = new URL('./sfx.css?v=28', import.meta.url).href;
   document.head.appendChild(css);
   btn.hidden = false;
+  const tune = $('snd-tune'); if (tune) { tune.hidden = false; tune.addEventListener('click', () => turn('musicOn')); }
   let touch = false, closeTimer = 0;
   const open = (on) => {
     if (!panel || panel.dataset?.inline) return;
@@ -385,7 +396,7 @@ function wire() {
   const closeSoon = () => { clearTimeout(closeTimer); closeTimer = setTimeout(() => { if (!panel.matches(':hover') && !btn.matches(':hover') && !panel.contains(document.activeElement)) open(false); }, 500); };
   btn.addEventListener('pointerdown', (e) => { touch = e.pointerType === 'touch' || e.pointerType === 'pen'; });
   // a mouse: the panel opens under the pointer and a click mutes; a finger: the first tap opens, the next one mutes
-  btn.addEventListener('click', () => { if (panel && panel.hidden && touch) return open(true); if (panel && panel.hidden) open(true); mute(); });
+  btn.addEventListener('click', () => { if (panel && panel.hidden && touch) return open(true); if (panel && panel.hidden) open(true); turn('soundOn'); });
   btn.addEventListener('mouseenter', () => { if (!touch) open(true); });
   btn.addEventListener('mouseleave', closeSoon);
   btn.addEventListener('focus', () => { if (!touch) open(true); });

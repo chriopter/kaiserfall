@@ -1551,7 +1551,7 @@ for (const group of [[['hint-now', $t`Tipp`], ['regeln', $t`Anleitung`]], [['ful
     const w = document.createElement('span'); w.className = 'word'; w.textContent = word; b.append(w); b.setAttribute('role', 'menuitem'); b.removeAttribute('title'); box.append(b);
   }
 }
-$('bar').append(gameMenu); $('menu-open').before($('viewmode'), $('snd')); $('bonuses').append(Object.assign(document.createElement('span'), { className: 'word', textContent: $t`Boni` })); $('bonuses').title += ' (B)'; $('res').after($('bonuses'));
+$('bar').append(gameMenu); $('menu-open').before($('viewmode'), $('snd-tune'), $('snd')); $('bonuses').append(Object.assign(document.createElement('span'), { className: 'word', textContent: $t`Boni` })); $('bonuses').title += ' (B)'; $('res').after($('bonuses'));
 // a game with a room of its own can be given up: the same small flag as on the title page, in the menu's last group; it asks once more
 let flag = null;
 async function giveUp() {

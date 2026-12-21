@@ -17,7 +17,7 @@ class Voice {
   constructor() { this.made = new Map(); this.index = null; this.level = 0; }
   async _index() { return this.index ||= fetch(new URL('./voice/index.json', import.meta.url)).then(r => (r.ok ? r.json() : {})).catch(() => ({})); }
   /** the sound's own settings (sfx/sfx.js): off there is off here */
-  get volume() { const s = globalThis.bollwerkSfx?.status?.(); if (s) return s.muted ? 0 : s.volumes?.master ?? 0.65; try { const l = JSON.parse(localStorage.getItem('bollwerk.sfx') || '{}'); return l.mute ? 0 : l.master ?? 0.65; } catch { return 0.65; } }
+  get volume() { const s = globalThis.bollwerkSfx?.status?.(); if (s) return s.muted || s.sound === false ? 0 : s.volumes?.master ?? 0.65; try { const l = JSON.parse(localStorage.getItem('bollwerk.sfx') || '{}'); return l.mute || l.soundOn === false ? 0 : l.master ?? 0.65; } catch { return 0.65; } }
   async _load(t, id) { const key = t + '/' + id; if (!this.made.has(key)) this.made.set(key, this._index().then(async ix => { const v = ix[t]?.[id]; if (!v) return null; const r = await fetch(new URL(`./voice/${key}.mp3?v=${v}`, import.meta.url)); return r.ok ? this.ctx.decodeAudioData(await r.arrayBuffer()) : null; }).catch(() => null)); return this.made.get(key); }
   /** -> seconds it lasts; 0: nothing to be heard. place(): [side -1 .. 1, how near 0 .. 1], asked again while it plays */
   async play(t, id, place) {

@@ -599,7 +599,7 @@ button.primary { box-shadow: inset 0 1px #fff4d4, 0 2px 6px #0005; }
 #options .snd-row label { width: 78px; flex: none; }
 #options .snd-row input[type=range] { flex: 1; min-width: 0; margin: 0; accent-color: #e3c067; }
 #options .snd-row:has(.switch:not(:checked)) input[type=range] { opacity: .35; }
-#options #snd { display: none; }
+#options :is(#snd,#snd-tune) { display: none; }
 .switch { appearance: none; flex: none; position: relative; width: 38px; height: 21px; margin: 0; border-radius: 11px; cursor: pointer;
   background: #0a141e; border: 1px solid #7c8b96; transition: background .15s, border-color .15s; }
 .switch::before { content: ""; position: absolute; left: 2px; top: 2px; width: 15px; height: 15px; border-radius: 50%; background: #9fb0bc; transition: transform .15s, background .15s; }
@@ -932,10 +932,10 @@ button.primary { box-shadow: inset 0 1px #fff4d4, 0 2px 6px #0005; }
 }
 #bar #menu-open { height: 32px; padding: 0 10px; gap: 9px; font-size: 17px; background: none; border: 0; border-radius: 4px; box-shadow: none; } #bar #menu-open:is(:hover,[aria-expanded=true]) { filter: none; color: #fff0cf; background: color-mix(in srgb,var(--m-mid) 20%,transparent); } #menu-open svg { width: 18px; height: 18px; stroke-width: 1.8; } #game-menu { top: calc(100% + 10px); }
 /* === signs === the view and the sound beside the menu, the eye (the bonuses) on the small map */
-#bar :is(#viewmode,#snd) { order: 8; flex: none; display: grid; place-items: center; width: 36px; height: 32px; min-height: 0; margin: 0; padding: 0; font-size: 0; color: var(--sign); background: none; border: 0; border-radius: 4px; box-shadow: none; } #bar #viewmode { margin-left: auto; } #bar #menu-open { margin-left: 0; } #bar :is(#viewmode,#snd):hover { color: #fff0cf; background: color-mix(in srgb,var(--m-mid) 20%,transparent); }
-#bar #viewmode svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; } #bar #snd svg { width: 19px; height: 19px; fill: currentColor; } #bar #snd span { display: none; } #bar #snd[data-state=muted] { opacity: .6; }
+#bar :is(#viewmode,#snd,#snd-tune) { order: 8; flex: none; display: grid; place-items: center; width: 36px; height: 32px; min-height: 0; margin: 0; padding: 0; font-size: 0; color: var(--sign); background: none; border: 0; border-radius: 4px; box-shadow: none; } #bar #viewmode { margin-left: auto; } #bar #menu-open { margin-left: 0; } #bar :is(#viewmode,#snd,#snd-tune):hover { color: #fff0cf; background: color-mix(in srgb,var(--m-mid) 20%,transparent); }
+#bar #viewmode svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; } #bar :is(#snd,#snd-tune) svg { width: 19px; height: 19px; fill: currentColor; } #bar #snd span { display: none; } #bar :is(#snd,#snd-tune)[data-state=muted] { opacity: .6; }
 #mini > #bonuses { position: absolute; z-index: 2; right: 16px; bottom: 16px; display: grid; place-items: center; width: 32px; height: 28px; min-height: 0; padding: 0; color: var(--sign); background: color-mix(in srgb,var(--s-low) 78%,transparent); border: 1px solid color-mix(in srgb,var(--m-mid) 60%,transparent); border-radius: 4px; box-shadow: 0 2px 6px #0008; } #mini > #bonuses svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; } #mini > #bonuses:is(:hover,[aria-expanded=true]) { color: #2a1806; background: linear-gradient(var(--m-hi),var(--m-mid)); border-color: var(--m-hi); }
-@media (max-width:960px), (max-height:550px) { #bar :is(#viewmode,#snd) { width: 30px; } #mini > #bonuses { right: 5px; bottom: 5px; } }
+@media (max-width:960px), (max-height:550px) { #bar :is(#viewmode,#snd,#snd-tune) { width: 30px; } #mini > #bonuses { right: 5px; bottom: 5px; } }
 /* === three zones === left: whose, and what to do; middle: lands, troops, who is coming, the cards; right: view, sound, menu. Each has its
    own room, so that nothing can lie over another on any width */
 .bar-left, .bar-mid, .bar-right { display: contents; } #turn-phase { order: 1; }
@@ -947,7 +947,7 @@ button.primary { box-shadow: inset 0 1px #fff4d4, 0 2px 6px #0005; }
   #bar #identity { flex: 0 1 auto; width: auto; max-width: 46%; } #bar #turn-phase { flex: 1 1 0; width: auto; min-width: 0; max-width: none; margin: 0; padding-left: 18px; }
   #bar #res { position: static; left: auto; width: auto; margin: 0; display: grid; grid-template-columns: 84px 62px 62px; gap: 0 16px; } #bar .res { justify-content: flex-start; gap: 8px; } #bar .res svg { width: 19px; height: 19px; opacity: 1; }
   #bar #cards { position: relative; left: auto; width: 124px; margin: 0; } #cards::before { margin-right: 6px; }
-  #bar :is(#viewmode,#menu-open,#snd) { margin: 0; }
+  #bar :is(#viewmode,#menu-open,#snd,#snd-tune) { margin: 0; }
 }
 @media (min-width:961px) and (max-width:1180px) and (min-height:551px) { #bar:has(#identity) { gap: 14px; padding-inline: 12px; } .bar-left { gap: 12px; } #bar #turn-phase { padding-left: 12px; } #bar #identity { font-size: 16px; } #turn-phase strong { font-size: 16px; } #turn-phase > span { font-size: 14px; } #bar #res { grid-template-columns: 74px 54px 54px; gap: 0 10px; } .bar-mid { gap: 12px; } #bar #cards { width: 112px; } #menu-open span { display: none; } }
 #game-menu > div { display: grid; } #game-menu > div:not(:has(button:not([hidden]))) { display: none; } #game-menu > div + div { margin-top: 7px; padding-top: 7px; border-top: 1px solid; border-image: linear-gradient(90deg,transparent,color-mix(in srgb,var(--m-mid) 60%,transparent) 12%,transparent) 1; }
@@ -1102,7 +1102,7 @@ body:has(#menu-open[aria-expanded=true]) .cinema.small { visibility: hidden; }
 #talk, #hud #phase strong { display: none; }
 @media (max-width: 720px) and (min-height: 551px) {
   #bar { grid-template-columns: auto minmax(0,1fr) auto !important; padding: 5px 8px !important; gap: 0 8px !important; } #bar > .bar-mid { grid-area: 1 / 2 !important; gap: 6px; justify-content: flex-start; } #bar > .bar-right { grid-area: 1 / 3 !important; }
-  .bar-left { gap: 8px !important; } #turn-phase, #identity span, #bar #snd { display: none !important; } #bar #res { flex: 1 1 auto; justify-content: space-between; gap: 8px; max-width: 250px; } #bar .res { gap: 5px !important; } #bar .res svg { width: 16px !important; height: 16px !important; } #bar .res b, #bar .res:nth-child(3) b { font-size: 17px !important; }
+  .bar-left { gap: 8px !important; } #turn-phase, #identity span, #bar :is(#snd,#snd-tune) { display: none !important; } #bar #res { flex: 1 1 auto; justify-content: space-between; gap: 8px; max-width: 250px; } #bar .res { gap: 5px !important; } #bar .res svg { width: 16px !important; height: 16px !important; } #bar .res b, #bar .res:nth-child(3) b { font-size: 17px !important; }
   #bar #bonuses { margin: 0 !important; padding: 0 5px; }
   #hud:has(#orders), #hud:has(#force):has(#overview[aria-expanded=true]) { grid-template-columns: minmax(0,1fr) auto auto; gap: 1px 0; padding: 0; background: none; }
   #hud:has(#orders) #orders { grid-area: 1/1; padding: 0 12px; min-height: 46px; box-sizing: border-box; } #hud #orders #phase { display: flex; align-items: baseline; gap: 9px; min-height: 0; padding: 0; background: none; border: 0; overflow: hidden; } #hud #orders #phase::before { content: none; }
@@ -1180,7 +1180,7 @@ body:has(#over:not([hidden],.small)) .cinema.cinema.small:not(.docked) { visibil
   body:has(#bonus-map:not([hidden])) .cinema.cinema.small { visibility: hidden; pointer-events: none; }
   body:has(#bonus-map:not([hidden], .brief)) #hand { visibility: hidden; pointer-events: none; }
   #bar { padding: max(2px, env(safe-area-inset-top, 0px)) max(6px, env(safe-area-inset-right, 0px)) 2px max(6px, env(safe-area-inset-left, 0px)) !important; }
-  #bar :is(#bonuses, #viewmode, #snd, #menu-open) { min-width: 44px; min-height: 44px; height: 44px; justify-content: center; }
+  #bar :is(#bonuses, #viewmode, #snd, #snd-tune, #menu-open) { min-width: 44px; min-height: 44px; height: 44px; justify-content: center; }
   #bar .res:nth-child(4) { min-height: 44px; }
   #game-menu button, #hud:has(#orders) #overview, #over .x, .sheet [data-shut] { min-width: 44px; min-height: 44px; }
   #hand { left: max(6px, env(safe-area-inset-left, 0px)); right: max(6px, env(safe-area-inset-right, 0px)); }
@@ -1194,7 +1194,7 @@ body:has(#over:not([hidden],.small)) .cinema.cinema.small:not(.docked) { visibil
   body:has(#hud) .cinema.cinema.small:not(.docked) { left: max(12px, env(safe-area-inset-left, 0px)); bottom: calc(var(--hud-h, var(--foot, 0px)) + 64px); }
 }
 @media (max-width: 960px) {
-  #bar :is(#bonuses, #viewmode, #snd, #menu-open) { width: 44px; padding: 0; }
+  #bar :is(#bonuses, #viewmode, #snd, #snd-tune, #menu-open) { width: 44px; padding: 0; }
 }
 @media (max-width: 720px) and (min-height: 551px) {
   #bar { gap: 0 4px !important; }
