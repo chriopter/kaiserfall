@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Builds a fictional map from a drawing made by hand: content/fiction/<id>.json ─▶ everything a real one has.
+"""Builds a fictional map from a drawing made by hand: content/scenarios/<id>/drawing.json ─▶ everything a real one has.
 
-  content/fiction/<id>.json ─┬─▶ build_map.py     web/static/maps/<id>.js, list.js, status.json, core/data/<id>.txt
-     shapes, lands, walls    └─▶ build_ground.py  web/static/maps/ground/<id>*.webp: its coast, heights and light
+  content/scenarios/<id>/drawing.json ─┬─▶ build_map.py     map.js beside it, web/static/maps/list.js, status.json, core/data/<id>.txt
+     shapes, lands, walls              └─▶ build_ground.py  ground.webp, ground-nah.webp, ground-fern.webp beside it: its coast, heights and light
 
 The drawing's units are the board's own (gfx/terrain.js: a hexagon is 1.73 wide and 1.5 high), x to the right, y down.
   size      [w, h]; a territory of 45 cells is about 11 units across
@@ -32,7 +32,7 @@ import build_ground as ground
 import build_map as maps
 
 HERE = pathlib.Path(__file__).resolve().parent
-FICTION = HERE.parent / "content" / "fiction"
+SCENARIOS = HERE.parent / "content" / "scenarios"      # a fictional one: its drawing.json
 DEG = .05                             # degrees a unit: the rest of the game knows a place by its latitude and longitude
 SQ3 = math.sqrt(3)
 
@@ -77,7 +77,7 @@ def course(points, seed):
 class Drawing:
     """the file, and its shapes in degrees as build_map.py and build_ground.py read them"""
     def __init__(self, path):
-        self.raw = json.loads(path.read_text(encoding="utf-8")); self.id = path.stem; self.path = path
+        self.raw = json.loads(path.read_text(encoding="utf-8")); self.id = path.parent.name; self.path = path
         self.w, self.h = self.raw["size"]; self.cols = round(self.w / SQ3 - .5); self.cache = {}
         self.rings = [ring_of(s, zlib.crc32(f"{self.id}{i}".encode())) for i, s in enumerate(self.raw["shapes"])]
         self.layers = [(self.degrees(ring), not s.get("water")) for s, ring in zip(self.raw["shapes"], self.rings)]
@@ -249,7 +249,7 @@ def build(path, look=True):
         return {"adj": [p for p in data["adj"] if tuple(p) not in shut], "blocked": sorted(data["blocked"] + [list(p) for p in shut]),
                 "theme": {**raw["theme"], "ground": kinds}, "features": {**data["features"], "scenery": standing(raw)}}
 
-    result = maps.build(spec_of(d), quiet=True, drawn={"land": d, "source": f"content/fiction/{d.id}.json (tools/build_fiction.py)", "more": more})
+    result = maps.build(spec_of(d), quiet=True, drawn={"land": d, "source": f"content/scenarios/{d.id}/drawing.json (tools/build_fiction.py)", "more": more})
     wrong = result["errors"] + judge(d, result["data"])
     for w in wrong: print("WRONG:", w)
     if look: pictures(d, result["data"])
@@ -258,5 +258,6 @@ def build(path, look=True):
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if a != "--rules"]                     # --rules: without the pictures, to try lands and borders
-    good = [build(FICTION / f"{i}.json", "--rules" not in sys.argv) for i in args or sorted(p.stem for p in FICTION.glob("*.json"))]
+    good = [build(SCENARIOS / i / "drawing.json", "--rules" not in sys.argv) for i in args or sorted(p.parent.name for p in SCENARIOS.glob("*/drawing.json"))]
+    maps.links()                                                           # a new map's files: their addresses (tools/content.py)
     sys.exit(0 if all(good) else 1)

@@ -1,6 +1,6 @@
 # Unabhängige historische Prüfung (Check A): `polo` — Die Reise des Marco Polo (1271–1295)
 
-Geprüft am 2026-12-16 anhand unabhängiger Webrecherchen vorab sowie anschließender Gegenprüfung der in `content/history/polo/sources.json` und `content/history/polo/dossier.md` genannten Belege auf Basis von `web/static/story/polo/film.json`, `web/static/story/polo/story.json`, `content/history/polo/spec.json`, `content/history/polo/dossier.md` und `content/history/polo/journey.json`.
+Geprüft am 2026-12-16 anhand unabhängiger Webrecherchen vorab sowie anschließender Gegenprüfung der in `content/scenarios/polo/sources.json` und `content/scenarios/polo/dossier.md` genannten Belege auf Basis von `content/scenarios/polo/film/film.json`, `content/scenarios/polo/film/story.json`, `content/scenarios/polo/spec.json`, `content/scenarios/polo/dossier.md` und `content/scenarios/polo/journey.json`.
 
 > **Methodischer Hinweis zur Tool-Umgebung:** In dieser Umgebung stand ausschließlich `search_web` zur Verfügung (kein Shell-Abruf und kein Direkt-Fetch roher HTML-Volltexte). Alle genannten URLs wurden über gezielte `site:`- und Pfadsuchen in `search_web` verifiziert; wo der vollständige Wortlaut einer Druckseite (z. B. ob Giuseppe Gullinos *DBI*-Artikel den genauen Betrag von 4 000 Hyperpyra isoliert nennt) in Suchauszügen nicht vollständig einsehbar war, ist dies ausdrücklich vermerkt.
 
@@ -10,9 +10,9 @@ Geprüft am 2026-12-16 anhand unabhängiger Webrecherchen vorab sowie anschließ
 
 ### F1: Ilchan Gaichatu (Gaykhatu) unzutreffend als „Regent“ bezeichnet
 - **Fundstellen:**
-  - `web/static/story/polo/film.json`, Szene 8, Satz 4 (Z. 97): „Neun Monate bleiben sie danach am Hof des Ilchanats im Raum Täbris und erhalten vom Regenten Gaichatu vier goldene Vollmachtstafeln für die Heimreise.“
-  - `content/history/polo/journey.json`, Station `n=40` (Z. 490): „… geleiteten die Polos Prinzessin Kökötschin auf Weisung des Regenten Gaichatu weiter zu Arghuns Sohn Ghazan.“
-  - `content/history/polo/dossier.md`, Abschnitt *Verlauf in Phasen*, Phase 5 (Z. 27): „… geleiteten die Polos Kökötschin auf Anordnung des Regenten Gaichatu über das innerpersische Hochland zu Arghuns Sohn Ghazan …“
+  - `content/scenarios/polo/film/film.json`, Szene 8, Satz 4 (Z. 97): „Neun Monate bleiben sie danach am Hof des Ilchanats im Raum Täbris und erhalten vom Regenten Gaichatu vier goldene Vollmachtstafeln für die Heimreise.“
+  - `content/scenarios/polo/journey.json`, Station `n=40` (Z. 490): „… geleiteten die Polos Prinzessin Kökötschin auf Weisung des Regenten Gaichatu weiter zu Arghuns Sohn Ghazan.“
+  - `content/scenarios/polo/dossier.md`, Abschnitt *Verlauf in Phasen*, Phase 5 (Z. 27): „… geleiteten die Polos Kökötschin auf Anordnung des Regenten Gaichatu über das innerpersische Hochland zu Arghuns Sohn Ghazan …“
 - **Befund:** Nach dem Tod Ilchan Arghuns (März 1291) war dessen Bruder Gaichatu (Gaykhatu) nicht bloß Regent für Ghazan, sondern von 1291 bis 1295 der fünfte regierende **Ilchan** des persischen Ilchanats. Auch die Yule-Cordier-Ausgabe (*Prologue*, Kap. XVIII) formuliert: „The sovereignty when they arrived was held by KIACATU“ (nicht „regent“).
 - **Belege:**
   - https://www.iranicaonline.org/articles/polo-marco
@@ -24,8 +24,8 @@ Geprüft am 2026-12-16 anhand unabhängiger Webrecherchen vorab sowie anschließ
   - `dossier.md` (Phase 5): „… geleiteten die Polos Kökötschin auf Anordnung des Ilchans Gaichatu über das innerpersische Hochland zu Arghuns Sohn Ghazan …“
 
 ### F2: Abweichender Gebiets-Schlüssel `mylapore` statt `maabar` in `film.json`
-- **Fundstelle:** `web/static/story/polo/film.json`, `names` (Z. 154): `"mylapore": "Mylapore"`.
-- **Befund:** In `content/history/polo/spec.json` (Z. 64: `"id": "maabar", "name": "Mylapore"`) und `content/history/polo/journey.json` (`n=35`, Z. 423: `"region": "maabar"`) lautet der Gebietsbezeichner `maabar` (für die Koromandelküste, wo Mylapore liegt), nicht `mylapore`.
+- **Fundstelle:** `content/scenarios/polo/film/film.json`, `names` (Z. 154): `"mylapore": "Mylapore"`.
+- **Befund:** In `content/scenarios/polo/spec.json` (Z. 64: `"id": "maabar", "name": "Mylapore"`) und `content/scenarios/polo/journey.json` (`n=35`, Z. 423: `"region": "maabar"`) lautet der Gebietsbezeichner `maabar` (für die Koromandelküste, wo Mylapore liegt), nicht `mylapore`.
 - **Belege:**
   - https://www.gutenberg.org/files/12410/12410-h/12410-h.htm (Buch III, Kap. XVI–XVIII: Provinz *Maabar* und Schrein in Mylapore)
   - https://www.britannica.com/biography/Marco-Polo
@@ -34,8 +34,8 @@ Geprüft am 2026-12-16 anhand unabhängiger Webrecherchen vorab sowie anschließ
 
 ### F3: Seeetappen Maabar → Kollam und Cambay → Ketsch-Makran fälschlich als `land`, Gebirgsetappe Tschengdu → Siangjang fälschlich als `river` markiert
 - **Fundstellen:**
-  - `content/history/polo/journey.json`, `n=35` (`maabar`, Z. 431): `"next": "land"`; `n=37` (`cambay`, Z. 455): `"next": "land"`; `n=26` (`tschengdu`, Z. 323): `"next": "river"`.
-  - `content/history/polo/spec.json`, `borders` (Z. 106 `maabar–kollam`, Z. 108 `cambay–makran` jeweils ohne `"sea": true`).
+  - `content/scenarios/polo/journey.json`, `n=35` (`maabar`, Z. 431): `"next": "land"`; `n=37` (`cambay`, Z. 455): `"next": "land"`; `n=26` (`tschengdu`, Z. 323): `"next": "river"`.
+  - `content/scenarios/polo/spec.json`, `borders` (Z. 106 `maabar–kollam`, Z. 108 `cambay–makran` jeweils ohne `"sea": true`).
 - **Befund:** Der Geleitzug von vierzehn Dschunken für Kökötschin fuhr 1291–1293 durchgehend über See von Quantschou bis Hormus; `film.json` (Szene 7, Satz 4) schreibt selbst korrekt: „Um die Südspitze Indiens läuft der Geleitzug Kollam an der Malabarküste an“. Die Mannschaft setzte also weder über die Westghats (Maabar → Kollam) noch durch Sindh/Belutschistan (Cambay → Ketsch-Makran) auf dem Landweg über. Umgekehrt trennen das Daba- und Qinling-Gebirge das Sichuan-Becken (Tschengdu am Min/Jangtse-Oberlauf) vom Han-Fluss bei Siangjang; eine durchgehende Flussfahrt existiert direkt nicht (nur Landpässe oder ein weiter Flussumweg über den Jangtse bis Wuhan und flussaufwärts den Han).
 - **Belege:**
   - https://www.gutenberg.org/files/12410/12410-h/12410-h.htm (Buch III, Kap. XXII–XXX: Seeroute entlang der indischen Küsten)
@@ -46,7 +46,7 @@ Geprüft am 2026-12-16 anhand unabhängiger Webrecherchen vorab sowie anschließ
   - `spec.json` Z. 108: `{"a": "cambay", "b": "makran", "sea": true, "note": "Küstenfahrt über das Arabische Meer nach Ketsch-Makran 1293"}`
 
 ### F4: Moderner Verlauf des Gelben Flusses (nach 1855) statt des historischen Laufs (1194–1855) in `spec.json`
-- **Fundstelle:** `content/history/polo/spec.json`, `features` (Z. 170): `{"type": "river", "name": "Gelber Fluss (Huang He)", "points": [[100.5, 35.8], [106.2, 38.5], [109.5, 40.5], [111.2, 37.5], [111.0, 34.8], [115.0, 35.2], [118.5, 37.5]]}`.
+- **Fundstelle:** `content/scenarios/polo/spec.json`, `features` (Z. 170): `{"type": "river", "name": "Gelber Fluss (Huang He)", "points": [[100.5, 35.8], [106.2, 38.5], [109.5, 40.5], [111.2, 37.5], [111.0, 34.8], [115.0, 35.2], [118.5, 37.5]]}`.
 - **Befund:** Die Punkte `[115.0, 35.2], [118.5, 37.5]` zeichnen die erst nach dem Dammbruch von 1855 entstandene Nordmündung durch Shandong ins Bohai-Meer. Von 1194 bis 1855 – also während der gesamten Yuan-Zeit 1271–1295 – floss der Gelbe Fluss südlich von Shandong über das Bett des Huai-Flusses in das Gelbe Meer (etwa bei 34° N).
 - **Belege:**
   - https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv5bKor9EmBBHHF3UY4iFToSHP1RlANc0Fo31--ds3CxgKU0GpPxdxCT_FR9ktpRLjKTTQG6PXKv37a9jI0f8w7v-7-JnUMG2hE8yG_-40gaqFGFX8wg7QnPv_b_GaW3Yxi00FtwoEpVEuIGlz (*Encyclopædia Britannica* zum Gelben Fluss: Verlagerung 1194 südlich von Shandong in den Huai bis in die 1850er Jahre)
@@ -56,10 +56,10 @@ Geprüft am 2026-12-16 anhand unabhängiger Webrecherchen vorab sowie anschließ
 
 ### F5: Verengung und Gewissheitsgrad von „Locac“ als Hafen „Ligor“ auf der Malaiischen Halbinsel
 - **Fundstellen:**
-  - `web/static/story/polo/film.json`, Szene 7, Satz 1 (Z. 82): „… sie führt an Champa vorbei um Ligor in die Straße von Malakka.“
-  - `content/history/polo/spec.json`, `regions` (Z. 61): `ligor` („Am Hafen Ligor im Küstenreich Locac auf der Malaiischen Halbinsel umrundete die Flotte 1291 den Golf von Siam …“).
-  - `content/history/polo/journey.json`, `n=32` (Z. 388–394): `"place": "Locac (Ligor)"`, `"certain": "likely"`, Koordinaten `99.96, 8.43`.
-  - `content/history/polo/dossier.md`, Phase 5 (Z. 27): „… über Champa (Mittelvietnam) und die Malaiische Halbinsel (*Locac*) in die Straße von Malakka …“
+  - `content/scenarios/polo/film/film.json`, Szene 7, Satz 1 (Z. 82): „… sie führt an Champa vorbei um Ligor in die Straße von Malakka.“
+  - `content/scenarios/polo/spec.json`, `regions` (Z. 61): `ligor` („Am Hafen Ligor im Küstenreich Locac auf der Malaiischen Halbinsel umrundete die Flotte 1291 den Golf von Siam …“).
+  - `content/scenarios/polo/journey.json`, `n=32` (Z. 388–394): `"place": "Locac (Ligor)"`, `"certain": "likely"`, Koordinaten `99.96, 8.43`.
+  - `content/scenarios/polo/dossier.md`, Phase 5 (Z. 27): „… über Champa (Mittelvietnam) und die Malaiische Halbinsel (*Locac*) in die Straße von Malakka …“
 - **Befund:** Die jüngere sinologische Forschung (v. a. Paul Pelliot, aufbauend auf kantonesisch *Lo-huk* / 羅斛) identifiziert Polos *Locac* mehrheitlich mit **Lavo / Lopburi** in Zentralthailand (beziehungsweise einem Teil des Khmer-Raums), während „Ligor“ (Nakhon Si Thammarat) eine ältere Hypothese bleibt. Zudem liegt Ligor an der Ostküste der Malaiischen Halbinsel im Golf von Thailand – eine Flotte segelt daher nicht „um Ligor“ in die Straße von Malakka, sondern um die Südspitze der Halbinsel bei *Pentan* (Bintan).
 - **Belege:**
   - https://www.gutenberg.org/files/12410/12410-h/12410-h.htm (Buch III, Kap. VII–VIII: *Locac* und *Pentan* mit Yule-Cordier-Kommentar)
@@ -73,7 +73,7 @@ Geprüft am 2026-12-16 anhand unabhängiger Webrecherchen vorab sowie anschließ
 
 ## 2. Erfundene, tote oder ungenaue Quellen
 
-Die 33 überprüften URLs und Repository-Belege in `content/history/polo/sources.json` und `content/history/polo/dossier.md` verweisen sämtlich auf real existierende Ausgaben, Archive, Museen oder Enzyklopädien (Project Gutenberg #10636/#12410, Treccani *DBI*, *Encyclopædia Iranica*, ANU Open Research `1885/41883`, JSTOR `2718743`, Brill `21884`, Columbia *Asia for Educators*, UNESCO World Heritage `#1389` *Site of Xanadu* und `#1561` *Quanzhou*, Metropolitan Museum of Art `39624`, `450358`, `64101`, `40514`, `51709`, `39328`, BnF Gallica `btv1b52518523g`, `btv1b52000858n`, `btv1b55002481n`, `btv1b8427170s`, *Britannica*, *World History Encyclopedia*). **Erfindungen von URLs wurden nicht festgestellt**, jedoch fünf konkrete Beleg- und Verlinkungsmängel:
+Die 33 überprüften URLs und Repository-Belege in `content/scenarios/polo/sources.json` und `content/scenarios/polo/dossier.md` verweisen sämtlich auf real existierende Ausgaben, Archive, Museen oder Enzyklopädien (Project Gutenberg #10636/#12410, Treccani *DBI*, *Encyclopædia Iranica*, ANU Open Research `1885/41883`, JSTOR `2718743`, Brill `21884`, Columbia *Asia for Educators*, UNESCO World Heritage `#1389` *Site of Xanadu* und `#1561` *Quanzhou*, Metropolitan Museum of Art `39624`, `450358`, `64101`, `40514`, `51709`, `39328`, BnF Gallica `btv1b52518523g`, `btv1b52000858n`, `btv1b55002481n`, `btv1b8427170s`, *Britannica*, *World History Encyclopedia*). **Erfindungen von URLs wurden nicht festgestellt**, jedoch fünf konkrete Beleg- und Verlinkungsmängel:
 
 1. **Unzureichend belegte 4 000-Hyperpyra-Summe in `c26` (`sources.json`, Z. 628–649):**
    - `film.json` (Szene 9, Satz 0), `story.json` (`facts`), `dossier.md` (Z. 38) und `journey.json` (`n=43`) nennen exakt **4 000 Hyperpyra**, die Beamte Johannes' II. Komnenos den Polos Ende 1294 in Trapezunt abnahmen.
@@ -102,7 +102,7 @@ Die 33 überprüften URLs und Repository-Belege in `content/history/polo/sources
      - https://www.iranicaonline.org/articles/jame%ca%bf-al-tawari%e1%b8%b5/
 
 5. **Tote interne Datei-Referenz `quellen.md` und widersprüchlicher `status` in `sources.json`:**
-   - Fast alle Einträge in `sources.json` verweisen unter `used_in` auf `quellen.md`, obwohl diese Datei im Checkout `content/history/polo/` nicht existiert.
+   - Fast alle Einträge in `sources.json` verweisen unter `used_in` auf `quellen.md`, obwohl diese Datei im Checkout `content/scenarios/polo/` nicht existiert.
    - Zudem trägt `c24` (Qalhat) den Status `"confirmed"`, obwohl `journey.json` (`n=39`) und `film.json` (Szene 8, Satz 1) die Landung in Qalhat ausdrücklich als `"disputed"` / „strittig“ markieren; ebenso trägt `c25` trotz der ausdrücklich als unbelegt markierten Opferzahl (600 auf 18) den Status `"confirmed"`.
    - **Belege:**
      - https://www.gutenberg.org/files/12410/12410-h/12410-h.htm

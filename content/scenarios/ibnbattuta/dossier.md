@@ -1,6 +1,6 @@
 # Dossier: Die Reisen des Ibn Battuta (1325–1354)
 
-Karte `ibnbattuta` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende; Einzelbelege je Behauptung stehen maschinenlesbar in `content/history/ibnbattuta/sources.json`.
+Karte `ibnbattuta` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende; Einzelbelege je Behauptung stehen maschinenlesbar in `content/scenarios/ibnbattuta/sources.json`.
 
 ## Warum diese Reise (kein Kriegsszenario)
 

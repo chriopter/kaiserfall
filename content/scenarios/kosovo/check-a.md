@@ -1,8 +1,8 @@
 # Prüfung A (unabhängig): Der Kosovokrieg (`kosovo`)
 
-Stand: 2026-12-16 · Geprüft: `web/static/story/kosovo/film.json`, `web/static/story/kosovo/story.json`,
-`content/history/kosovo/spec.json`, `content/history/kosovo/dossier.md`; zum Abgleich der angegebenen Belege
-`content/history/kosovo/sources.json`. Eine Datei `journey.*` gibt es in dieser Kopie nicht
+Stand: 2026-12-16 · Geprüft: `content/scenarios/kosovo/film/film.json`, `content/scenarios/kosovo/film/story.json`,
+`content/scenarios/kosovo/spec.json`, `content/scenarios/kosovo/dossier.md`; zum Abgleich der angegebenen Belege
+`content/scenarios/kosovo/sources.json`. Eine Datei `journey.*` gibt es in dieser Kopie nicht
 (`journey.json`, `journey.md` und `journey.yaml` fehlen), sie konnte also nicht geprüft werden.
 Außer dieser Datei wurde nichts geändert.
 

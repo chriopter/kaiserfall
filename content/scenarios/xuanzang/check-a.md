@@ -1,13 +1,13 @@
 # Check A: Unabhängige Fakten- und Quellenprüfung (`xuanzang`)
 
-Geprüft wurden `web/static/story/xuanzang/film.json`, `web/static/story/xuanzang/story.json`, `web/static/story/xuanzang/direction.json`, `content/history/xuanzang/spec.json`, `content/history/xuanzang/journey.json`, `content/history/xuanzang/dossier.md`, `content/history/xuanzang/sources.json` sowie die zugehörigen Belege in `web/static/story/quellen.md`. Alle angegebenen URLs und die historischen Sachverhalte wurden unabhängig im Web nachgeschlagen (Stand 2026-12-16).
+Geprüft wurden `content/scenarios/xuanzang/film/film.json`, `content/scenarios/xuanzang/film/story.json`, `content/scenarios/xuanzang/film/direction.json`, `content/scenarios/xuanzang/spec.json`, `content/scenarios/xuanzang/journey.json`, `content/scenarios/xuanzang/dossier.md`, `content/scenarios/xuanzang/sources.json` sowie die zugehörigen Belege in `web/static/story/quellen.md`. Alle angegebenen URLs und die historischen Sachverhalte wurden unabhängig im Web nachgeschlagen (Stand 2026-12-16).
 
 ---
 
 ## 1. Fehler (Errors) — mit deutschen Ersatztexten ähnlicher Länge
 
 ### 1.1 Falscher Name des Abtes von Liangzhou: „Huijing“ statt **Huiwei**
-- **Fundort:** `content/history/xuanzang/journey.json`, Station `n=3` (`liangzhou`, `happened`).
+- **Fundort:** `content/scenarios/xuanzang/journey.json`, Station `n=3` (`liangzhou`, `happened`).
 - **Behauptung im Text:** *„Als der Präfekt seine Rückkehr nach Chang'an anordnete, verhalf ihm der Abt Huijing mit zwei Schülern zur nächtlichen Weiterreise.“*
 - **Befund:** In Huilis Biografie (*Da Tang Daci'en Si Sanzang Fashi Zhuan*, Buch I) heißt der leitende Mönch von Liangzhou, der Xuanzangs Flucht heimlich durch seine beiden Schüler Huilin und Daozheng organisierte, **Huiwei** (惠威 / 慧威; bei Beal: *Hwui-wei*), nicht „Huijing“.
 - **Belege:**
@@ -17,7 +17,7 @@ Geprüft wurden `web/static/story/xuanzang/film.json`, `web/static/story/xuanzan
   `„Als der Präfekt seine Rückkehr nach Chang'an anordnete, verhalf ihm der Meister Huiwei mit zwei Schülern zur nächtlichen Weiterreise.“`
 
 ### 1.2 Aufenthaltsdauer in Nalanda: „rund fünf Jahre“ statt **rund zwei Jahre**
-- **Fundort:** `web/static/story/xuanzang/story.json` (`facts`, Eintrag 4); `content/history/xuanzang/spec.json` (`regions.nalanda.note`); `content/history/xuanzang/dossier.md` (Phase 5); `content/history/xuanzang/sources.json` (`c17`).
+- **Fundort:** `content/scenarios/xuanzang/film/story.json` (`facts`, Eintrag 4); `content/scenarios/xuanzang/spec.json` (`regions.nalanda.note`); `content/scenarios/xuanzang/dossier.md` (Phase 5); `content/scenarios/xuanzang/sources.json` (`c17`).
 - **Behauptung im Text:** *„An der Klosteruniversität Nalanda in Ostindien verbrachte Xuanzang in zwei Aufenthalten zusammen rund fünf Jahre.“* (`dossier.md` nennt im selben Satz `(637–638 und Ende 641–642)` und schreibt dennoch `insgesamt rund fünf Jahre`).
 - **Befund:** Rechnerisch wie quellenkritisch unhaltbar. Nach Huilis Biografie (*Ci'en Zhuan*, Bücher III–IV) und der chronologischen Analyse in Thomas Watters / Vincent Smith blieb Xuanzang beim ersten Aufenthalt in Nalanda **fünfzehn Monate** (637–638; so auch in `journey.json` `n=24`) und beim zweiten Aufenthalt von Ende 641 bis Spätherbst 642 knapp ein Jahr (`journey.json` `n=41`) — zusammen also rund **zwei bis zweieinhalb Jahre**. Angaben von „fünf Jahren“ in Teilen der Sekundärliteratur vermengen dies mit seiner gesamten Zeit in Ost- bzw. Zentralindien oder folgen einer überholten Chronologie.
 - **Belege:**
@@ -29,7 +29,7 @@ Geprüft wurden `web/static/story/xuanzang/film.json`, `web/static/story/xuanzan
   - `dossier.md` (Phase 5): `„...und verbrachte in zwei Aufenthalten (637–638 und Ende 641–642) insgesamt gut zwei Jahre an der Klosteruniversität Nalanda unter Abt Silabhadra [1][20][21][25].“`
 
 ### 1.3 „Bis an die Südspitze Indiens“ für Kanchipuram
-- **Fundort:** `web/static/story/xuanzang/story.json` (`briefing.facts`, Eintrag 2); `web/static/story/xuanzang/film.json` (Szene 6, Titel).
+- **Fundort:** `content/scenarios/xuanzang/film/story.json` (`briefing.facts`, Eintrag 2); `content/scenarios/xuanzang/film/film.json` (Szene 6, Titel).
 - **Behauptung im Text:** *„bis an die Südspitze Indiens“* (`story.json`) bzw. *„An die Südspitze und durch den Dekkan“* (`film.json`).
 - **Befund:** Kanchipuram (`12,83° N, 79,70° O`, im nördlichen Tamil Nadu bei Chennai) liegt in **Südindien**, aber mehr als 500 Kilometer nördlich der tatsächlichen Südspitze Indiens (Kap Komorin / Kanyakumari bei `8,08° N`). Zwar beschreibt das *Da Tang Xiyu Ji* weiter südlich gelegene Gegenden (Malakuta), doch nach Huilis Biografie brach Xuanzang bereits von Kanchipuram nach Nordwesten auf, und auch Karte und Reiseroute enden im Süden in Kanchipuram.
 - **Belege:**
@@ -40,7 +40,7 @@ Geprüft wurden `web/static/story/xuanzang/film.json`, `web/static/story/xuanzan
   - `film.json` (Szene 6, Titel): `„Nach Südindien und durch den Dekkan“`
 
 ### 1.4 Beginn der offiziellen Tang–Harsha-Gesandtschaften erst „ab 643“
-- **Fundort:** `web/static/story/xuanzang/story.json` (`facts`, Eintrag 8); `content/history/xuanzang/dossier.md` (Abschnitt „Wie die Reise endete und welche Folgen sie hatte“); `content/history/xuanzang/sources.json` (`c28`).
+- **Fundort:** `content/scenarios/xuanzang/film/story.json` (`facts`, Eintrag 8); `content/scenarios/xuanzang/dossier.md` (Abschnitt „Wie die Reise endete und welche Folgen sie hatte“); `content/scenarios/xuanzang/sources.json` (`c28`).
 - **Behauptung im Text:** *„Xuanzangs Begegnung mit Kaiser Harsha löste ab 643 offizielle Gesandtschaften zwischen dem Tang-Hof und Nordindien aus.“*
 - **Befund:** Nach den Tang-Annalen (*Xin Tangshu*) und Tansen Sen (2001) sandte Kaiser Harshavardhana bereits **641** eine erste offizielle Gesandtschaft an Kaiser Taizong — also zwei Jahre *vor* seinem Zusammentreffen mit Xuanzang Anfang 643 —, die Taizong noch **641** mit der Mission unter **Liang Huaijing** erwiderte, bevor 643 die Gesandtschaft unter Li Yibiao und Wang Xuance folgte. Xuanzangs Ruf in Indien mag den Kontakt angeregt haben, doch löste nicht erst das Treffen von 643 den Gesandtschaftsverkehr ab 643 aus.
 - **Belege:**
@@ -51,7 +51,7 @@ Geprüft wurden `web/static/story/xuanzang/film.json`, `web/static/story/xuanzan
   - `dossier.md`: `„Zugleich begann parallel zu seinem Indienaufenthalt ab 641 der diplomatische Gesandtschaftsverkehr zwischen Kaiser Harsha und dem Tang-Hof (641 unter Liang Huaijing, ab 643 unter Li Yibiao und Wang Xuance) [26].“`
 
 ### 1.5 Rückgabe der Khotan-Lasttiere schon in Loulan vor der letzten Wüstenstrecke
-- **Fundort:** `content/history/xuanzang/journey.json`, Station `n=55` (`loulan`, `happened`).
+- **Fundort:** `content/scenarios/xuanzang/journey.json`, Station `n=55` (`loulan`, `happened`).
 - **Behauptung im Text:** *„Dort [in Nafupo/Loulan] gab er die aus Khotan geliehenen Lasttiere ohne Bezahlung zurück und durchquerte die letzte Wüstenstrecke zum Jadetor.“*
 - **Befund:** In Huilis Biografie (*Ci'en Zhuan*, Buch V) zog Xuanzang über Nafupo (altes Loulan) weiter, **erreichte chinesisches Grenzgebiet** (`達於自境`), erhielt dort Reit- und Packtiere der Tang-Behörden (`得鞍乘已`) und schickte *erst dann* die Begleiter und Lasttiere aus Khotan zurück (die einen kaiserlichen Lohn ablehnten). Ohne Lasttiere hätte die Bücherkarawane die letzte Wüstenstrecke nach Dunhuang kaum bewältigen können.
 - **Belege:**
@@ -61,7 +61,7 @@ Geprüft wurden `web/static/story/xuanzang/film.json`, `web/static/story/xuanzan
   `„Von dort durchquerte er die letzte Wüstenstrecke bis an die Tang-Grenze, erhielt dort neue Reittiere und sandte die Khotan-Tiere zurück; die Begleiter lehnten jeden Lohn ab.“`
 
 ### 1.6 Verwechslung von Gefährten- und Tierverlusten am Ling Shan sowie Fehlzuschreibung an Beal
-- **Fundort:** `content/history/xuanzang/spec.json` (`regions.aksu.note`), `content/history/xuanzang/journey.json` (`n=10`), `content/history/xuanzang/dossier.md` (Phase 2 und Gewalt-Abschnitt), `content/history/xuanzang/sources.json` (`c07`).
+- **Fundort:** `content/scenarios/xuanzang/spec.json` (`regions.aksu.note`), `content/scenarios/xuanzang/journey.json` (`n=10`), `content/scenarios/xuanzang/dossier.md` (Phase 2 und Gewalt-Abschnitt), `content/scenarios/xuanzang/sources.json` (`c07`).
 - **Behauptung im Text:** *„bei dem rund drei bis vier Zehntel seiner Begleiter und Lasttiere erfroren“* (`spec.json`) bzw. Verweis in `sources.json` `c07`, Samuel Beals Übersetzung nenne „three or four out of every ten companions and beasts“.
 - **Befund:** Im chinesischen Original (*Ci'en Zhuan*, Buch II: `徒侣之中萎冻死者，十有三四，牛马逾甚`) kamen **drei bis vier Zehntel der menschlichen Gefährten** um, während die Verluste unter den Rindern und Pferden **noch höher** lagen. Zudem druckt Samuel Beals englische Übersetzung von 1911 hier abweichend *„twelve or fourteen of the company“* (ein Übersetzungsfehler Beals gegenüber dem chinesischen `十有三四`), sodass `sources.json` `c07` Beal fälschlich zitiert.
 - **Belege:**

@@ -1,0 +1,1 @@
+../../../content/scenarios/piraten/map.js

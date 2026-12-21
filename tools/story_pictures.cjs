@@ -1,13 +1,13 @@
 // story_pictures.cjs -- paintings for the films of the fictional maps, out of the game's own board: no camera was there, and
 // nobody else's picture is used. tools/story_pictures.sh runs it in its container, then paints over the photographs.
-//   content/fiction/pictures.json {<id>: {sides: {key: colour}, shots: {<name>: shot}}}, places in the units of content/fiction/<id>.json
+//   content/scenarios/<id>/shots.json {sides: {key: colour}, shots: {<name>: shot}}, places in the units of its drawing.json
 //   shot: {at: [x, y], dist, tilt (from the vertical), turn, fov, hour, size (of the figures), hold: {side: [lands] | 'all'},
 //          (a side whose name begins with _ is no side but the colour of the land: no forts, no men)  smoke: [[x, y, size], …]
 //          marches: [[side, 'army' | 'sea' | 'flight', [[x, y], …], span]], fights: [{at, from, a, d, force, garrison, sea}], run: seconds before the picture}
 const fs = require('fs'), { chromium } = require('/tmp/node_modules/playwright-core');
 const TYPE = { js: 'text/javascript', json: 'application/json', png: 'image/png', webp: 'image/webp' }, SIZE = { width: 1400, height: 900 }, FINE = 2;      // the photograph is so many times as large as the painting (tools/story_paint.py makes it small again): the men keep their faces
 (async () => {
-  const all = JSON.parse(fs.readFileSync('/fiction/pictures.json', 'utf8')), wanted = process.argv.slice(2);
+  const all = Object.fromEntries(fs.readdirSync('/content/scenarios').filter(id => fs.existsSync(`/content/scenarios/${id}/shots.json`)).map(id => [id, JSON.parse(fs.readFileSync(`/content/scenarios/${id}/shots.json`, 'utf8'))])), wanted = process.argv.slice(2);
   const browser = await chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox', '--enable-unsafe-swiftshader', '--disable-dev-shm-usage'] });
   for (const [id, { sides, shots }] of Object.entries(all)) {
     const names = Object.keys(shots).filter(n => !wanted.length || wanted.includes(id) || wanted.includes(`${id}/${n}`)); if (!names.length) continue;

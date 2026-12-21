@@ -2,7 +2,7 @@
 """The scenario "Zufallswelt" as one of the maps: a world of server/wild.py chosen by hand stands for all of them where no table has
 drawn its own yet: on the poster and in its film, in the list of maps, in the tests.
 
-  python3 tools/build_world.py <seed>     web/static/maps/zufall.js, its line in list.js and status.json, core/data/zufall.txt
+  python3 tools/build_world.py <seed>     content/scenarios/zufall/map.js, its line in web/static/maps/list.js and status.json, core/data/zufall.txt
 
 Only when another world is wanted there: what is written stays as it is (games may play on it). Afterwards tools/map_pictures.sh zufall."""
 import pathlib, sys

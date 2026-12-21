@@ -8,7 +8,7 @@ Eine einzige große Burg ist das ganze Schlachtfeld: drei Mauerringe, ein Wasser
 
 ## Filmtext
 
-Wie in `web/static/story/burg/film.json` (Regie daneben in `direction.json`, Bilder aus `pictures.json` hier im Ordner).
+Wie in `content/scenarios/burg/film/film.json` (Regie daneben in `direction.json`, Bilder aus `shots.json` hier im Ordner).
 
 1. **Die Burg am See**
    Fiktives Szenario: Die Burg Grauwacht hat es nie gegeben. Sie liegt an einem See, hinter einem Graben und drei Mauern. Zweihundert Jahre lang hat sie niemand erobert. Heute früh stehen gleich zwei Heere vor den Toren.

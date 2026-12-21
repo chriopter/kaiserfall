@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # The cup (core/src/bin/cup.rs) anew: every map the site offers (web/static/maps/list.js) and the players as they are now
-# (web/static/site/bots.js). tools/deploy_view.sh calls it when one of them went live, so a new scenario is played at once.
+# (content/bots/<id>/bot.js, in the order of web/static/site/bots.js). tools/deploy_view.sh calls it when one of them went live, so a new scenario is played at once.
 #   tools/cup.sh            data/arena/maps/ written, the container bollwerk-cup begun again; its counts go on
 #                           (other nets: the counts begin anew, the old ones are kept as data/arena/cup-<day>.json)
 # They learn from the same games: data/arena/learn/<player>.net and .judge, and <player>.candidate.net when one has become
@@ -24,12 +24,13 @@ for i in re.findall(r'"id": "([a-z0-9-]+)"', read('maps/list.js')):
     open(f'{maps}/{i}.garrison', 'w').write(' '.join(str(n) for n, x in enumerate(s.map(i).get('sides') or []) if x.get('neutral')))
 for f in set(os.listdir(maps)) - kept: os.remove(maps + '/' + f)
 net = '../web/static/nets/%s.net'
-players = re.findall(r"\{ id: '(\w+)', net: '([\w-]+)', plain: (\d+)", read('site/bots.js')); out = []
+# the six in the order site/bots.js gives them, each as his folder says (content/bots/<id>/bot.js); his net at its address (tools/content.py)
+players = [re.search(r"id: '(\w+)', net: '([\w-]+)', plain: (\d+)", read(f'bots/{w}/bot.js')).groups() for w in re.findall(r"from '\.\./bots/(\w+)/bot\.js'", read('site/bots.js'))]; out = []
 for i, n, plain in players:
     text = read(f'nets/{n}.net')
     if not text.startswith('bollwerk-net 2 '): sys.exit(f'{n} is no net of format 2')
     out.append(f'{i}={net % n}={plain}')
-if len(players) != 6: sys.exit('bots.js: six players expected')
+if len(players) != 6: sys.exit('content/bots: six players expected')
 mark = hashlib.sha256(''.join(i + read(f'nets/{n}.net') for i, n, _ in players).encode()).hexdigest()[:12]
 cup, told = arena + '/cup.json', arena + '/cup.nets'
 if os.path.exists(cup) and (open(told).read() if os.path.exists(told) else '') != mark: os.replace(cup, f'{arena}/cup-{time.strftime("%Y%m%d-%H%M")}.json')

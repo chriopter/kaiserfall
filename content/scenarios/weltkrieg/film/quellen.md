@@ -3,7 +3,7 @@
 Je Szene die Belege für Daten, Zahlen, Namen und Orte. Alle Seiten abgerufen und mit dem Text verglichen am 15. Dezember 2026,
 soweit nicht anders vermerkt. Nur in Auszügen eingesehen: ORACC, Cambridge (*Iraq* 67), Sidestone, Leibniz Universität Hannover, Manela und The National
 Archives; Encyclopædia Iranica zuletzt am 2. Oktober 2026 (Dossier). Strittige Zahlen nennt der Film als Schätzung oder als Spanne. Das ausführliche Dossier mit den
-Streitfragen der Forschung: `content/history/weltkrieg/dossier.md`.
+Streitfragen der Forschung: `content/scenarios/weltkrieg/dossier.md`.
 
 Auf der Karte gezeichnet sind Orte und Richtungen. Die Linien der Heereszüge, die Frontverläufe und die Flächen der Reiche sind
 vereinfacht; wo eine Quelle keinen genauen Weg kennt (etwa Hannibals Alpenpass), ist die Linie ein Schema. Figuren, Festungen und Schlachten
@@ -22,4 +22,4 @@ sind die des Spiels: Sie zeigen, wo und gegen wen gekämpft wurde, nicht Truppen
 
 Karte: Die Grenzen Deutschlands, Österreich-Ungarns und Russisch-Polens von 1914 sind von Hand gezeichnet. Die übrigen Reiche und
 Kolonien stehen näherungsweise auf den Flächen heutiger Staaten; kleinere Gebiete und spätere Kriegseintritte fehlen. Was außerhalb Europas
-und des Nahen Ostens spielt, zeigt der Film auf der Weltkarte, `welt`. Belege zu `story.json`: `content/history/weltkrieg/dossier.md`.
+und des Nahen Ostens spielt, zeigt der Film auf der Weltkarte, `welt`. Belege zu `story.json`: `content/scenarios/weltkrieg/dossier.md`.

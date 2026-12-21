@@ -1,6 +1,6 @@
 # Dossier: Der Deutsche Bauernkrieg (1524–1526)
 
-Karte `bauernkrieg` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende. Einzelnachweis jeder Aussage: `content/history/bauernkrieg/sources.json`.
+Karte `bauernkrieg` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende. Einzelnachweis jeder Aussage: `content/scenarios/bauernkrieg/sources.json`.
 
 ## Warum dieser Krieg
 

@@ -2,6 +2,7 @@
 """Stamps the browser's core bundle: one build id for all of its files, in web/static/core/status.json.
 
   web/static/{game-core.js, engine.js, core-worker.js, core.wasm, nets/*.net}  --sha256-->  build (12 hex digits)
+  (nets/*.net: links into content/bots/<id>/ and content/bots/archive/, tools/content.py)
   core/src/play.rs (RULES)                                                      -->  rules
 
 game.js (the loader) reads the file fresh on every page load and hands the build down in every address of the

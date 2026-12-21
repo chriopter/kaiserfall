@@ -26,15 +26,17 @@ const realTimeout = globalThis.setTimeout, sleep = (ms) => new Promise(r => real
 const until = async (cond, ms = 3000) => { const t0 = Date.now(); while (!cond() && Date.now() - t0 < ms) await sleep(5); return cond(); };
 
 // === data ===
-const FILMS = MAPS, ids = FILMS.map(m => m.id).sort().join(), FICTION = MAPS.filter(m => !existsSync(new URL(`../content/history/${m.id}/`, import.meta.url))).map(m => m.id);       // a fictional war's film says so (a journey has no sides either, but it was one)
+const SCENARIOS = new URL('../content/scenarios/', import.meta.url), scenario = (p) => new URL(p, SCENARIOS);       // a scenario's folder: content/scenarios/README.md
+const FILMS = MAPS, ids = FILMS.map(m => m.id).sort().join(), FICTION = MAPS.filter(m => !existsSync(scenario(m.id + '/spec.json'))).map(m => m.id);       // a fictional war's film says so (a journey has no sides either, but it was one)
 check(Object.keys(STORIES).sort().join() === ids, 'one map, one story: index.js lists exactly the maps');
-check(readdirSync(DIR, { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(file(d.name + '/film.json'))).map(d => d.name).sort().join() === ids, 'one map, one story: the folders are exactly those maps');
+check(readdirSync(SCENARIOS, { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(scenario(d.name + '/film/film.json'))).map(d => d.name).sort().join() === ids, 'one map, one story: the folders are exactly those maps');
+check(FILMS.every(({ id }) => existsSync(file(id + '/film.json'))), 'every film is at its address (story/<id>/: tools/content.py)');
 const lobby = readFileSync(new URL('../web/static/lobby/stories.js', import.meta.url), 'utf8');
 for (const m of MAPS) check(new RegExp(`\\n  ${m.id}: \\{ picture: `).test(lobby), m.id + ': has its panel on the main page');
 const pictures = json('pictures.json'), shown = new Set();
 for (const [name, p] of Object.entries(pictures)) {
   check(existsSync(file(p.file)) && p.w > 600 && p.h > 400, name + ': the file exists, its size is written down');
-  if (p.licence === 'own') { check(FICTION.includes(p.file.split('/')[0]) && p.by === 'Kaiserfall' && p.title && p.date && p.basis && existsSync(new URL('../content/fiction/pictures.json', import.meta.url)), name + ': our own picture, for an invented war only'); continue; }
+  if (p.licence === 'own') { check(FICTION.includes(p.file.split('/')[0]) && p.by === 'Kaiserfall' && p.title && p.date && p.basis && existsSync(scenario(p.file.split('/')[0] + '/shots.json')), name + ': our own picture, for an invented war only'); continue; }
   check(p.title && p.by && p.date && p.where && p.basis && /^\d{4}-\d\d-\d\d$/.test(p.checked) && /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/.test(p.page), name + ': title, creator, date, source, reason and day of the check');
   check(/^(PD|CC0|CC BY(-SA)? \d\.\d)$/.test(p.licence), name + ': an allowed licence (' + p.licence + ')');
   const died = [...p.by.matchAll(/–(\d{4})\)/g)].map(m => +m[1]);

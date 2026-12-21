@@ -1,11 +1,11 @@
 # Check A (Unabhängige Prüfung): Peloponnesischer Krieg (`peloponnes`)
 
 Geprüfte Dateien:
-- `web/static/story/peloponnes/film.json`
-- `web/static/story/peloponnes/story.json`
-- `content/history/peloponnes/spec.json`
-- `content/history/peloponnes/dossier.md`
-- Abgleich mit den angegebenen Belegen in `content/history/peloponnes/dossier.md` (Quellenverzeichnis) und `content/history/peloponnes/sources.json`
+- `content/scenarios/peloponnes/film/film.json`
+- `content/scenarios/peloponnes/film/story.json`
+- `content/scenarios/peloponnes/spec.json`
+- `content/scenarios/peloponnes/dossier.md`
+- Abgleich mit den angegebenen Belegen in `content/scenarios/peloponnes/dossier.md` (Quellenverzeichnis) und `content/scenarios/peloponnes/sources.json`
 
 Hinweis zur Methodik: Alle Sachaussagen und Kartenangaben wurden zunächst unabhängig über Primärquellen, Inschriftenportale, Fachlexika und wissenschaftliche Literatur per Websuche (`search_web`) geprüft; anschließend wurden die in `dossier.md` und `sources.json` genannten URLs und Quellenangaben einzeln gegengeprüft. Alle im Folgenden angegebenen Beleg-URLs wurden über die Suche direkt bestätigt (kein Direktabruf-Tool bzw. keine Shell verfügbar).
 

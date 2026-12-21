@@ -1,0 +1,41 @@
+{
+ "piraten-insel": {
+  "file": "piraten/img/insel.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Feuerinsel",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ },
+ "piraten-landung": {
+  "file": "piraten/img/landung.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Landung in Rumhafen",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ },
+ "piraten-fregatten": {
+  "file": "piraten/img/fregatten.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Vor der Küste der Wracks",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ }
+}

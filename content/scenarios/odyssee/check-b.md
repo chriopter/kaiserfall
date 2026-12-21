@@ -1,6 +1,6 @@
 # Check B: Die Odyssee (`odyssee`), Abgleich und Bereinigung
 
-Stand 2026-12-16. Zuerst wurden unabhängig und ohne Einsicht in `check-a.md` die zwanzig wichtigsten Behauptungen des Szenarios in den Primär- und Fachquellen über Websuche geprüft; anschließend wurde `content/history/odyssee/check-a.md` gelesen und jede Abweichung am Beleg entschieden. Auf dieser Grundlage wurden `content/history/odyssee/sources.json`, `content/history/odyssee/spec.json`, `content/history/odyssee/dossier.md`, `content/history/odyssee/journey.json`, `web/static/story/odyssee/film.json`, `web/static/story/odyssee/story.json`, `web/static/story/quellen.md` und `web/static/lang/story-odyssee.json` bereinigt.
+Stand 2026-12-16. Zuerst wurden unabhängig und ohne Einsicht in `check-a.md` die zwanzig wichtigsten Behauptungen des Szenarios in den Primär- und Fachquellen über Websuche geprüft; anschließend wurde `content/scenarios/odyssee/check-a.md` gelesen und jede Abweichung am Beleg entschieden. Auf dieser Grundlage wurden `content/scenarios/odyssee/sources.json`, `content/scenarios/odyssee/spec.json`, `content/scenarios/odyssee/dossier.md`, `content/scenarios/odyssee/journey.json`, `content/scenarios/odyssee/film/film.json`, `content/scenarios/odyssee/film/story.json`, `web/static/story/quellen.md` und `web/static/lang/story-odyssee.json` bereinigt.
 
 ## Methode und URL-Hinweise
 
@@ -123,12 +123,12 @@ Check A deckte darüber hinaus weitere gravierende Sach- und Quellenfehler auf (
 
 ## 3. Betroffene Dateien (geändert in dieser Runde)
 
-- `content/history/odyssee/check-b.md` (neu erstellt)
-- `content/history/odyssee/sources.json` (Claims, Status, Unabhängigkeitsnotizen und verifizierte URLs aktualisiert)
-- `content/history/odyssee/spec.json` (Korrekturen in `design_notes`, `regions` inkl. `sunion`, `lemnos`, `kinyps`, `euesperides`, `kyrene`, `aetna`, `circeii`, `avernus`, `temesa`, `skyllaion`, `ortygia`, `gaudos`, `dodona`, `knossos`)
-- `content/history/odyssee/dossier.md` (Sachkorrekturen F1–F12, Z1–Z13, P1–P6 und korrigierte Quellenliste)
-- `content/history/odyssee/journey.json` (Korrekturen bei `lemnos`, `sunion`, `aetna`, `circeii`, `avernus`, `skyllaion`, `ortygia`, `gaudos`, `ithaka` und Jahresangaben)
-- `web/static/story/odyssee/film.json` (Korrekturen in Szenen 1–8 und `names`, Satzlängen `<= 180` Zeichen und `direction.json`-Kompatibilität gewahrt)
-- `web/static/story/odyssee/story.json` (Korrekturen in `closing` und `facts`)
+- `content/scenarios/odyssee/check-b.md` (neu erstellt)
+- `content/scenarios/odyssee/sources.json` (Claims, Status, Unabhängigkeitsnotizen und verifizierte URLs aktualisiert)
+- `content/scenarios/odyssee/spec.json` (Korrekturen in `design_notes`, `regions` inkl. `sunion`, `lemnos`, `kinyps`, `euesperides`, `kyrene`, `aetna`, `circeii`, `avernus`, `temesa`, `skyllaion`, `ortygia`, `gaudos`, `dodona`, `knossos`)
+- `content/scenarios/odyssee/dossier.md` (Sachkorrekturen F1–F12, Z1–Z13, P1–P6 und korrigierte Quellenliste)
+- `content/scenarios/odyssee/journey.json` (Korrekturen bei `lemnos`, `sunion`, `aetna`, `circeii`, `avernus`, `skyllaion`, `ortygia`, `gaudos`, `ithaka` und Jahresangaben)
+- `content/scenarios/odyssee/film/film.json` (Korrekturen in Szenen 1–8 und `names`, Satzlängen `<= 180` Zeichen und `direction.json`-Kompatibilität gewahrt)
+- `content/scenarios/odyssee/film/story.json` (Korrekturen in `closing` und `facts`)
 - `web/static/story/quellen.md` (Abschnitt `## Die Odyssee (odyssee)` aktualisiert)
 - `web/static/lang/story-odyssee.json` (geänderte deutsche Schlüssel samt englischen und japanischen Übersetzungen abgeglichen)

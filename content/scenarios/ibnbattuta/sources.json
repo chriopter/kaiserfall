@@ -3,7 +3,7 @@
     {
       "id": "c01_birth_and_departure_tangier_1325",
       "claim": "Ibn Battuta was born in Tangier on 25 February 1304 (17 Rajab 703 AH) into a family of Maliki Islamic legal scholars, received a legal education there, and departed from Tangier on 14 June 1325 (2 Rajab 725 AH) at age twenty-one (twenty-two lunar years) to perform the Hajj to Mecca.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: tanger); content/history/ibnbattuta/journey.json (start, party, stations n=1); content/history/ibnbattuta/dossier.md (Entstehung und Quellenwert; Etappe 1); web/static/story/ibnbattuta/film.json (scene 1, sentence 0); web/static/story/ibnbattuta/story.json (briefing.facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: tanger); content/scenarios/ibnbattuta/journey.json (start, party, stations n=1); content/scenarios/ibnbattuta/dossier.md (Entstehung und Quellenwert; Etappe 1); content/scenarios/ibnbattuta/film/film.json (scene 1, sentence 0); content/scenarios/ibnbattuta/film/story.json (briefing.facts)",
       "sources": [
         {
           "title": "Medieval Sourcebook: Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb)",
@@ -33,7 +33,7 @@
     {
       "id": "c02_rihla_dictation_ibn_juzayy_and_ms_2291",
       "claim": "At the command of the Marinid Sultan Abu Inan Faris in Fez, Ibn Battuta dictated his travel account from memory to the Andalusian court scholar Muhammad ibn Juzayy—completing dictation on 3 Dhu al-Hijja 756 AH (9 December 1355) and redaction in Safar 757 AH (February 1356, the date of the oldest surviving partial manuscript BnF Arabe 2291)—before serving as a qadi in Morocco until his death in 770 AH (1368/1369) or 779 AH (1377).",
-      "used_in": "content/history/ibnbattuta/journey.json (party, stations n=63, n=72); content/history/ibnbattuta/dossier.md (Entstehung und Quellenwert); web/static/story/ibnbattuta/film.json (scene 9, sentence 4); web/static/story/ibnbattuta/story.json (closing, facts)",
+      "used_in": "content/scenarios/ibnbattuta/journey.json (party, stations n=63, n=72); content/scenarios/ibnbattuta/dossier.md (Entstehung und Quellenwert); content/scenarios/ibnbattuta/film/film.json (scene 9, sentence 4); content/scenarios/ibnbattuta/film/story.json (closing, facts)",
       "sources": [
         {
           "title": "Manuscrit Arabe 2291: Tuḥfat an-nuẓẓār fī ġarāʾib al-amṣār wa-ʿaǧāʾib al-asfār",
@@ -63,7 +63,7 @@
     {
       "id": "c03_north_africa_tunis_and_barqa_1325_1326",
       "claim": "Travelling east from Tangier across North Africa via Tlemcen and Bijaya, Ibn Battuta stayed about two months in Hafsid Tunis, was chosen qadi of a pilgrim caravan, and continued overland through Tripoli and Cyrenaica (Barqa) to Alexandria in spring 1326.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: tunis, barqa; borders); content/history/ibnbattuta/journey.json (stations n=2, n=3); content/history/ibnbattuta/dossier.md (Etappe 1); web/static/story/ibnbattuta/film.json (scene 1, sentences 1–2)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: tunis, barqa; borders); content/scenarios/ibnbattuta/journey.json (stations n=2, n=3); content/scenarios/ibnbattuta/dossier.md (Etappe 1); content/scenarios/ibnbattuta/film/film.json (scene 1, sentences 1–2)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -93,7 +93,7 @@
     {
       "id": "c04_cairo_and_aidhab_revolt_1326",
       "claim": "In 1326 Ibn Battuta visited Mamluk Cairo and travelled up the Nile intending to cross the Red Sea from the port of Aidhab to Jeddah, but local warfare and a Beja revolt against Mamluk authorities destroyed the ships and forced him to turn back to Cairo.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: kairo); content/history/ibnbattuta/journey.json (stations n=4); content/history/ibnbattuta/dossier.md (Etappe 1); web/static/story/ibnbattuta/film.json (scene 1, sentence 3)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: kairo); content/scenarios/ibnbattuta/journey.json (stations n=4); content/scenarios/ibnbattuta/dossier.md (Etappe 1); content/scenarios/ibnbattuta/film/film.json (scene 1, sentence 3)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -123,7 +123,7 @@
     {
       "id": "c05_palestine_damascus_and_textual_borrowings",
       "claim": "Ibn Battuta travelled from Cairo through Gaza, Hebron, and Jerusalem to Damascus in summer 1326 and then to Medina and Mecca for his first Hajj in autumn 1326, while large descriptive sections on Palestine, Damascus, Medina, and Mecca in the Rihla borrow heavily from the earlier travelogues of al-Abdari and Ibn Jubayr.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: damaskus, mekka); content/history/ibnbattuta/journey.json (stations n=5, n=6); content/history/ibnbattuta/dossier.md (Etappe 2; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 2, sentences 0–1); web/static/story/ibnbattuta/story.json (facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: damaskus, mekka); content/scenarios/ibnbattuta/journey.json (stations n=5, n=6); content/scenarios/ibnbattuta/dossier.md (Etappe 2; Was unter Historikern umstritten ist); content/scenarios/ibnbattuta/film/film.json (scene 2, sentences 0–1); content/scenarios/ibnbattuta/film/story.json (facts)",
       "sources": [
         {
           "title": "The Description of the Travels of Ibn Baṭṭūṭa in Palestine: Is it Original? (by Amikam Elad, JRAS 1987)",
@@ -160,7 +160,7 @@
     {
       "id": "c06_iraq_baghdad_tabriz_ilkhanate_1327",
       "claim": "In late 1326 and 1327 Ibn Battuta crossed central Arabia with the Iraqi pilgrim caravan to Najaf, Basra, Isfahan, Shiraz, and Baghdad—noting Baghdad's partial ruin after the 1258 Mongol conquest—and travelled with the mobile royal camp of Ilkhan Abu Sa'id before visiting Tabriz.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: bagdad, taebris); content/history/ibnbattuta/journey.json (stations n=7, n=8, n=9); content/history/ibnbattuta/dossier.md (Etappe 2); web/static/story/ibnbattuta/film.json (scene 2, sentences 2–4)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: bagdad, taebris); content/scenarios/ibnbattuta/journey.json (stations n=7, n=8, n=9); content/scenarios/ibnbattuta/dossier.md (Etappe 2); content/scenarios/ibnbattuta/film/film.json (scene 2, sentences 2–4)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -190,7 +190,7 @@
     {
       "id": "c07_east_africa_chronology_dispute_1328_vs_1331",
       "claim": "Ibn Battuta sailed down the Red Sea to Yemen (Zabid, Ta'izz, Aden) and the East African coast, but whether this voyage occurred around 1328–1330 or 1330–1332 (with Kilwa dated 1331 by Hrbek and archaeologist Neville Chittick) is disputed because the Rihla's stated stay in Mecca leaves too little time to reach the Indus by September 1333, and his claimed highland detour to Sanaa is doubted.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: aden; borders); content/history/ibnbattuta/journey.json (stations n=10, n=11); content/history/ibnbattuta/dossier.md (Etappe 3; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 2, sentence 4; scene 3, sentence 0)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: aden; borders); content/scenarios/ibnbattuta/journey.json (stations n=10, n=11); content/scenarios/ibnbattuta/dossier.md (Etappe 3; Was unter Historikern umstritten ist); content/scenarios/ibnbattuta/film/film.json (scene 2, sentence 4; scene 3, sentence 0)",
       "sources": [
         {
           "title": "The Chronology of Ibn Baṭṭūṭa's Travels (by Ivan Hrbek, Archiv Orientální 30, 1962)",
@@ -220,7 +220,7 @@
     {
       "id": "c08_mogadishu_and_kilwa_slavery_raids",
       "claim": "Sailing along the East African coast, Ibn Battuta visited Zeila and Mogadishu—where Sultan Abu Bakr housed him as a jurist in the students' residence (dar al-talaba) and sent meals from the palace—and continued via Mombasa to Kilwa Kisiwani, his southernmost station, where he praised Sultan al-Hasan ibn Sulayman's generosity and recorded that Kilwa regularly raided the non-Muslim Zanj mainland for plunder and enslaved captives.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: mogadischu, kilwa; borders); content/history/ibnbattuta/journey.json (stations n=12, n=13); content/history/ibnbattuta/dossier.md (Etappe 3; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 3, sentences 1–2)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: mogadischu, kilwa; borders); content/scenarios/ibnbattuta/journey.json (stations n=12, n=13); content/scenarios/ibnbattuta/dossier.md (Etappe 3; Sklaverei, Herrschaftsgewalt und Seuchen); content/scenarios/ibnbattuta/film/film.json (scene 3, sentences 1–2)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -257,7 +257,7 @@
     {
       "id": "c09_zafar_hormuz_bahrain_al_ahsa",
       "claim": "Sailing with the monsoon from Kilwa across the Arabian Sea, Ibn Battuta landed at Zafar in Dhofar, continued along Oman to the island emporium of New Hormuz, and crossed the Persian Gulf via Bahrain's pearl fisheries and the oasis of Al-Ahsa across Yamama back to Mecca.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: zafar, hormus, al_ahsa); content/history/ibnbattuta/journey.json (stations n=14, n=15, n=16, n=17, n=53, n=54); content/history/ibnbattuta/dossier.md (Etappe 3); web/static/story/ibnbattuta/film.json (scene 3, sentences 3–4)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: zafar, hormus, al_ahsa); content/scenarios/ibnbattuta/journey.json (stations n=14, n=15, n=16, n=17, n=53, n=54); content/scenarios/ibnbattuta/dossier.md (Etappe 3); content/scenarios/ibnbattuta/film/film.json (scene 3, sentences 3–4)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -287,7 +287,7 @@
     {
       "id": "c10_anatolia_akhi_and_enslaved_servants",
       "claim": "Crossing from the Syrian port of Latakia to Alanya on a Genoese ship, Ibn Battuta travelled extensively across the Turkish beyliks of Anatolia—including Konya and Sinop—where urban Akhi brotherhoods hosted him and where he purchased enslaved Greek girls and servants.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: konya); content/history/ibnbattuta/journey.json (party, stations n=19, n=20); content/history/ibnbattuta/dossier.md (Etappe 4; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 4, sentences 0–1)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: konya); content/scenarios/ibnbattuta/journey.json (party, stations n=19, n=20); content/scenarios/ibnbattuta/dossier.md (Etappe 4; Sklaverei, Herrschaftsgewalt und Seuchen); content/scenarios/ibnbattuta/film/film.json (scene 4, sentences 0–1)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -317,7 +317,7 @@
     {
       "id": "c11_crimea_kaffa_and_golden_horde_sarai",
       "claim": "Sailing across the Black Sea from Sinop to the Genoese Crimean port of Kaffa, Ibn Battuta travelled by wagon across the Kipchak steppe to the mobile court of Özbeg Khan at Bish Dagh in the North Caucasus and to Astrakhan—remarking on the high public status of Mongol royal women—and later in winter 1332/1333 visited the Golden Horde capital Sarai (called al-Sara or Sarai Berke in the Rihla, debated between Old Sarai and New Sarai) on the frozen lower Volga.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: kaffa, sarai); content/history/ibnbattuta/journey.json (stations n=21, n=22, n=24, n=28); content/history/ibnbattuta/dossier.md (Etappe 4; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 4, sentences 1, 2, 4)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: kaffa, sarai); content/scenarios/ibnbattuta/journey.json (stations n=21, n=22, n=24, n=28); content/scenarios/ibnbattuta/dossier.md (Etappe 4; Was unter Historikern umstritten ist); content/scenarios/ibnbattuta/film/film.json (scene 4, sentences 1, 2, 4)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -354,7 +354,7 @@
     {
       "id": "c12_bulghar_and_land_of_darkness_disputed",
       "claim": "Ibn Battuta's claimed Ramadan side-trip up the Volga to Bulghar is widely judged by modern historians to be a chronological impossibility and fabrication, while the Arctic 'Land of Darkness' (Ard al-Zulma) was by his own statement only described from hearsay and never visited.",
-      "used_in": "content/history/ibnbattuta/spec.json (design_notes; regions: bulghar); content/history/ibnbattuta/journey.json (stations n=23); content/history/ibnbattuta/dossier.md (Etappe 4; Was unter Historikern umstritten ist; Spielbarkeit); web/static/story/ibnbattuta/film.json (scene 4, sentence 3); web/static/story/ibnbattuta/story.json (facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (design_notes; regions: bulghar); content/scenarios/ibnbattuta/journey.json (stations n=23); content/scenarios/ibnbattuta/dossier.md (Etappe 4; Was unter Historikern umstritten ist; Spielbarkeit); content/scenarios/ibnbattuta/film/film.json (scene 4, sentence 3); content/scenarios/ibnbattuta/film/story.json (facts)",
       "sources": [
         {
           "title": "Ibn Baṭūṭa's Journey to Bulghār: Is it a Fabrication? (by Stephen Janicsek, JRAS 61/4, 1929)",
@@ -384,7 +384,7 @@
     {
       "id": "c13_constantinople_bayalun_1332",
       "claim": "Ibn Battuta reports accompanying Özbeg Khan's Byzantine wife Princess Bayalun across the Pontic steppe with an armed escort and about four hundred carts to Constantinople in 1332, meeting Emperor Andronikos III Palaiologos, and viewing the exterior of Hagia Sophia, though Bayalun's exact identity, a claimed meeting with the already deceased monk-emperor Andronikos II, and the compressed timeline make elements of the episode disputed.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: konstantinopel); content/history/ibnbattuta/journey.json (stations n=24, n=25, n=26, n=27); content/history/ibnbattuta/dossier.md (Etappe 4; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 4, sentence 4)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: konstantinopel); content/scenarios/ibnbattuta/journey.json (stations n=24, n=25, n=26, n=27); content/scenarios/ibnbattuta/dossier.md (Etappe 4; Was unter Historikern umstritten ist); content/scenarios/ibnbattuta/film/film.json (scene 4, sentence 4)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -421,7 +421,7 @@
     {
       "id": "c14_central_asia_urgench_samarkand_khorasan_kabul_1333",
       "claim": "From Sarai Ibn Battuta travelled ten days to Saraichik and thirty days across the Ust-Urt desert to Old Urgench, visited Bukhara (where he copied scholars' epitaphs later lost to Indian pirates) and Tarmashirin's Chagatai court near Samarkand, toured Khorasan (including Nishapur and Herat, in a debated city order), crossed the Hindu Kush near Kabul, and reached the Indus River on 12 September 1333 (1 Muharram 734 AH).",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: urgentsch, samarkand, nischapur, kabul); content/history/ibnbattuta/journey.json (stations n=29, n=30, n=31, n=32); content/history/ibnbattuta/dossier.md (Entstehung und Quellenwert; Etappe 5); web/static/story/ibnbattuta/film.json (scene 5, sentences 0–2); web/static/story/ibnbattuta/story.json (facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: urgentsch, samarkand, nischapur, kabul); content/scenarios/ibnbattuta/journey.json (stations n=29, n=30, n=31, n=32); content/scenarios/ibnbattuta/dossier.md (Entstehung und Quellenwert; Etappe 5); content/scenarios/ibnbattuta/film/film.json (scene 5, sentences 0–2); content/scenarios/ibnbattuta/film/story.json (facts)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -451,7 +451,7 @@
     {
       "id": "c15_delhi_qadi_muhammad_bin_tughluq_1334_1341",
       "claim": "Via Multan Ibn Battuta entered the service of Sultan Muhammad bin Tughluq in Delhi as a Maliki qadi from 1334 until 1341 or 1342, documenting both lavish royal patronage and widespread torture, public executions, and slave-gifting before being appointed envoy to Yuan China with an embassy carrying two hundred enslaved people among its gifts—a departure dated in the Rihla to 17 Safar 743 AH (22 July 1342) but backdated by Ross Dunn to summer 1341.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: delhi, cambay; borders); content/history/ibnbattuta/journey.json (party, stations n=33, n=34); content/history/ibnbattuta/dossier.md (Etappe 5; Sklaverei, Herrschaftsgewalt und Seuchen; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 5, sentences 3–4; scene 6, date)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: delhi, cambay; borders); content/scenarios/ibnbattuta/journey.json (party, stations n=33, n=34); content/scenarios/ibnbattuta/dossier.md (Etappe 5; Sklaverei, Herrschaftsgewalt und Seuchen; Was unter Historikern umstritten ist); content/scenarios/ibnbattuta/film/film.json (scene 5, sentences 3–4; scene 6, date)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -481,7 +481,7 @@
     {
       "id": "c16_ambush_cambay_and_calicut_shipwreck",
       "claim": "En route from Delhi to the coast Ibn Battuta's embassy was ambushed by Hindu rebels, regrouped to reach Cambay via Daulatabad, and sailed down the western Indian coast to Calicut, where a harbor storm wrecked the main embassy junk—drowning the companions and enslaved people aboard with the Sultan's gifts—while a smaller vessel (kakam) carrying Ibn Battuta's personal possessions and enslaved attendants put out to sea without him and was later seized in Sumatra.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: cambay, calicut); content/history/ibnbattuta/journey.json (stations n=34, n=35); content/history/ibnbattuta/dossier.md (Etappe 5; Etappe 6; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 6, sentences 0–1)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: cambay, calicut); content/scenarios/ibnbattuta/journey.json (stations n=34, n=35); content/scenarios/ibnbattuta/dossier.md (Etappe 5; Etappe 6; Sklaverei, Herrschaftsgewalt und Seuchen); content/scenarios/ibnbattuta/film/film.json (scene 6, sentences 0–1)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -511,7 +511,7 @@
     {
       "id": "c17_maldives_chief_qadi_male",
       "claim": "Fearing to return empty-handed to Delhi, Ibn Battuta sailed to the Maldive Islands, where on the main island of Malé under Sultana Khadija he served as chief qadi, married four women of the ruling elite, tried to enforce strict dress and prayer rules, and left after political conflict with the vizier.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: male); content/history/ibnbattuta/journey.json (stations n=36); content/history/ibnbattuta/dossier.md (Etappe 6); web/static/story/ibnbattuta/film.json (scene 6, sentence 2); web/static/story/ibnbattuta/story.json (facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: male); content/scenarios/ibnbattuta/journey.json (stations n=36); content/scenarios/ibnbattuta/dossier.md (Etappe 6); content/scenarios/ibnbattuta/film/film.json (scene 6, sentence 2); content/scenarios/ibnbattuta/film/story.json (facts)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -541,7 +541,7 @@
     {
       "id": "c18_sri_lanka_sri_pada_and_madurai_atrocities_1344",
       "claim": "In 1344 Ibn Battuta visited Ceylon (Sri Lanka) under the protection of the Jaffna ruler Arya Chakravarti to climb the multi-faith pilgrimage mountain Sri Pada (Adam's Peak), and thereafter stayed in the Madurai Sultanate of South India, where he recorded with revulsion how Sultan Ghiyath al-Din Muhammad Damghani impaled and murdered captured Hindu men, women, and children.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: sri_pada); content/history/ibnbattuta/journey.json (stations n=37, n=38); content/history/ibnbattuta/dossier.md (Etappe 6; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 6, sentence 3)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: sri_pada); content/scenarios/ibnbattuta/journey.json (stations n=37, n=38); content/scenarios/ibnbattuta/dossier.md (Etappe 6; Sklaverei, Herrschaftsgewalt und Seuchen); content/scenarios/ibnbattuta/film/film.json (scene 6, sentence 3)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -571,7 +571,7 @@
     {
       "id": "c19_bengal_chittagong_sylhet_sonargaon_1345",
       "claim": "Sailing forty-three days across the Bay of Bengal in 1345 (or 1346), Ibn Battuta landed at Chittagong, travelled inland to Sylhet/Kamrup to meet a celebrated Sufi shaykh—whom the Rihla erroneously names Shaykh Jalal al-Din al-Tabrizi (d. c. 1244/1245), conflating him with Shah Jalal of Sylhet (d. c. 1346)—descended the Meghna River for fifteen days to Sonargaon, noted Bengal's low prices for food and enslaved people, and boarded a junk bound for Sumatra.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: sonargaon); content/history/ibnbattuta/journey.json (stations n=39, n=40); content/history/ibnbattuta/dossier.md (Etappe 6; Sklaverei, Herrschaftsgewalt und Seuchen; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 6, sentence 4)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: sonargaon); content/scenarios/ibnbattuta/journey.json (stations n=39, n=40); content/scenarios/ibnbattuta/dossier.md (Etappe 6; Sklaverei, Herrschaftsgewalt und Seuchen; Was unter Historikern umstritten ist); content/scenarios/ibnbattuta/film/film.json (scene 6, sentence 4)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -601,7 +601,7 @@
     {
       "id": "c20_samudra_pasai_and_disputed_qaqula_tawalisi",
       "claim": "Ibn Battuta visited the Muslim Sultanate of Samudra-Pasai in northern Sumatra under Sultan al-Malik al-Zahir in 1345/1346 and again on his return in 1346/1347, whereas the subsequent Southeast Asian stops he names—the walled port of Qaqula in Mul Jawa and the maritime kingdom of Tawalisi—have disputed or unidentifiable locations.",
-      "used_in": "content/history/ibnbattuta/spec.json (design_notes; regions: samudra, qaqula); content/history/ibnbattuta/journey.json (stations n=41, n=42, n=49, n=50); content/history/ibnbattuta/dossier.md (Etappe 7; Was unter Historikern umstritten ist; Spielbarkeit); web/static/story/ibnbattuta/film.json (scene 7, sentences 0–1)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (design_notes; regions: samudra, qaqula); content/scenarios/ibnbattuta/journey.json (stations n=41, n=42, n=49, n=50); content/scenarios/ibnbattuta/dossier.md (Etappe 7; Was unter Historikern umstritten ist; Spielbarkeit); content/scenarios/ibnbattuta/film/film.json (scene 7, sentences 0–1)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -631,7 +631,7 @@
     {
       "id": "c21_quanzhou_zaytun_maritime_port_1346",
       "claim": "In Yuan-dynasty China Ibn Battuta reports landing at Quanzhou (known in Arabic as Zaytun) in Fujian in 1346, describing its immense harbor, giant junks, paper currency, porcelain and silk trade, and self-governing Muslim merchant community—a coastal landing considered plausible by moderate historians (Gibb, Hrbek, Dunn) though doubted by radical skeptics (Elger).",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: quanzhou); content/history/ibnbattuta/journey.json (stations n=43, n=48); content/history/ibnbattuta/dossier.md (Etappe 7; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 7, sentences 2, 4); web/static/story/ibnbattuta/story.json (briefing.facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: quanzhou); content/scenarios/ibnbattuta/journey.json (stations n=43, n=48); content/scenarios/ibnbattuta/dossier.md (Etappe 7; Was unter Historikern umstritten ist); content/scenarios/ibnbattuta/film/film.json (scene 7, sentences 2, 4); content/scenarios/ibnbattuta/film/story.json (briefing.facts)",
       "sources": [
         {
           "title": "Quanzhou: Emporium of the World in Song-Yuan China",
@@ -668,7 +668,7 @@
     {
       "id": "c22_china_inland_guangzhou_hangzhou_khanbaliq_disputed",
       "claim": "Ibn Battuta's claimed inland Chinese travels to Guangzhou (Sin Kalan), Qanjanfu, Hangzhou (al-Khansa), and especially via the Grand Canal to the Yuan capital Khanbaliq (Beijing)—where he describes an elaborate steppe-style funeral for a Yuan emperor supposedly killed in civil war—contain major historical and geographical errors and are widely rejected as non-eyewitness accounts.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: guangzhou, hangzhou, khanbaliq); content/history/ibnbattuta/journey.json (stations n=44, n=45, n=46, n=47); content/history/ibnbattuta/dossier.md (Etappe 7; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 7, sentences 3–4); web/static/story/ibnbattuta/story.json (facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: guangzhou, hangzhou, khanbaliq); content/scenarios/ibnbattuta/journey.json (stations n=44, n=45, n=46, n=47); content/scenarios/ibnbattuta/dossier.md (Etappe 7; Was unter Historikern umstritten ist); content/scenarios/ibnbattuta/film/film.json (scene 7, sentences 3–4); content/scenarios/ibnbattuta/film/story.json (facts)",
       "sources": [
         {
           "title": "Ibn Battuta (by Ivan Hrbek)",
@@ -705,7 +705,7 @@
     {
       "id": "c23_return_voyage_and_black_death_1347_1349",
       "claim": "Returning from Quanzhou via Sumatra, Calicut, a twenty-eight-day sea crossing to Zafar, Hormuz, and Baghdad, Ibn Battuta encountered the Black Death in Syria, Palestine, and Egypt in summer–autumn 1348—reporting interfaith prayer processions of Muslims, Christians, and Jews in Damascus where 2,000 to 2,400 died daily, while also learning there that his father had died fifteen years earlier and a son years earlier—before making a final Hajj in November 1348.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: kairo, damaskus; borders); content/history/ibnbattuta/journey.json (stations n=52 to n=59); content/history/ibnbattuta/dossier.md (Etappe 7/8; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 8, sentences 0–3); web/static/story/ibnbattuta/story.json (facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: kairo, damaskus; borders); content/scenarios/ibnbattuta/journey.json (stations n=52 to n=59); content/scenarios/ibnbattuta/dossier.md (Etappe 7/8; Sklaverei, Herrschaftsgewalt und Seuchen); content/scenarios/ibnbattuta/film/film.json (scene 8, sentences 0–3); content/scenarios/ibnbattuta/film/story.json (facts)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -735,7 +735,7 @@
     {
       "id": "c24_sardinia_morocco_return_and_granada_1349_1350",
       "claim": "In 1349 Ibn Battuta sailed by sea from Alexandria via Djerba to Tunis and then on a Catalan ship via Cagliari on Sardinia to Tenes, reached Fez and Tangier in November 1349 (finding his mother had died of the plague a few months earlier), crossed the Strait of Gibraltar in spring 1350 intending to join its defense after the plague death of King Alfonso XI of Castile had already ended the siege, visited Nasrid Granada—where he met Ibn Juzayy—and toured plague-devastated Marrakesh.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: tanger, granada); content/history/ibnbattuta/journey.json (stations n=60, n=61, n=62, n=63, n=64); content/history/ibnbattuta/dossier.md (Etappe 8; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 8, sentences 2–4)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: tanger, granada); content/scenarios/ibnbattuta/journey.json (stations n=60, n=61, n=62, n=63, n=64); content/scenarios/ibnbattuta/dossier.md (Etappe 8; Sklaverei, Herrschaftsgewalt und Seuchen); content/scenarios/ibnbattuta/film/film.json (scene 8, sentences 2–4)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -765,7 +765,7 @@
     {
       "id": "c25_sahara_sijilmasa_taghaza_enslaved_salt_miners_1351_1352",
       "claim": "In autumn 1351 Ibn Battuta crossed the Atlas from Fez to Sijilmasa, bought camels, and in February 1352 marched twenty-five days into the Sahara to Taghaza, where houses and the mosque were built of rock-salt blocks roofed with camel skins and enslaved workers of the Massufa dug slab salt traded for Malian gold.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: sidschilmasa, taghaza); content/history/ibnbattuta/journey.json (stations n=65, n=66); content/history/ibnbattuta/dossier.md (Etappe 8; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 9, sentence 0); web/static/story/ibnbattuta/story.json (facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: sidschilmasa, taghaza); content/scenarios/ibnbattuta/journey.json (stations n=65, n=66); content/scenarios/ibnbattuta/dossier.md (Etappe 8; Sklaverei, Herrschaftsgewalt und Seuchen); content/scenarios/ibnbattuta/film/film.json (scene 9, sentence 0); content/scenarios/ibnbattuta/film/story.json (facts)",
       "sources": [
         {
           "title": "Ibn Battuta: Travels in Asia and Africa 1325–1354 (trans. H. A. R. Gibb, 1929)",
@@ -795,7 +795,7 @@
     {
       "id": "c26_mali_court_mansa_sulayman_and_niani_dispute_1352_1353",
       "claim": "Proceeding via Walata, Ibn Battuta spent eight months (July 1352 to February 1353) at the royal capital of Mansa Sulayman of Mali—praising public security and Quranic devotion while criticizing indigenous Mande court ceremonial and unclothed female attendants—but the traditional identification of this capital with Niani in Guinea is rejected by recent archaeological and historical scholarship.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: niani); content/history/ibnbattuta/journey.json (stations n=67); content/history/ibnbattuta/dossier.md (Etappe 8; Was unter Historikern umstritten ist); web/static/story/ibnbattuta/film.json (scene 9, sentence 1); web/static/story/ibnbattuta/story.json (facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: niani); content/scenarios/ibnbattuta/journey.json (stations n=67); content/scenarios/ibnbattuta/dossier.md (Etappe 8; Was unter Historikern umstritten ist); content/scenarios/ibnbattuta/film/film.json (scene 9, sentence 1); content/scenarios/ibnbattuta/film/story.json (facts)",
       "sources": [
         {
           "title": "Niani Redux. A Final Rejection of the Identification of the Site of Niani (Republic of Guinea) with the Capital of the Kingdom of Mali (by François-Xavier Fauvelle)",
@@ -825,7 +825,7 @@
     {
       "id": "c27_timbuktu_gao_takedda_copper_and_600_enslaved_women_1353_1354",
       "claim": "In 1353 Ibn Battuta travelled from Mali's capital to Timbuktu, descended the Niger in a dugout canoe to Gao, crossed east to Takedda—where enslaved men and women mined and smelted copper—and, on receiving Sultan Abu Inan's recall order in September 1353, returned across the Sahara via Buda in Tuwat and Sijilmasa in a caravan transporting about six hundred enslaved women, reaching Fez in early 1354.",
-      "used_in": "content/history/ibnbattuta/spec.json (regions: timbuktu, takedda, buda, sidschilmasa); content/history/ibnbattuta/journey.json (end, party, stations n=68, n=69, n=70, n=71, n=72); content/history/ibnbattuta/dossier.md (Etappe 8; Sklaverei, Herrschaftsgewalt und Seuchen); web/static/story/ibnbattuta/film.json (scene 9, sentences 2–3); web/static/story/ibnbattuta/story.json (closing, facts)",
+      "used_in": "content/scenarios/ibnbattuta/spec.json (regions: timbuktu, takedda, buda, sidschilmasa); content/scenarios/ibnbattuta/journey.json (end, party, stations n=68, n=69, n=70, n=71, n=72); content/scenarios/ibnbattuta/dossier.md (Etappe 8; Sklaverei, Herrschaftsgewalt und Seuchen); content/scenarios/ibnbattuta/film/film.json (scene 9, sentences 2–3); content/scenarios/ibnbattuta/film/story.json (closing, facts)",
       "sources": [
         {
           "title": "Timbuktu",
@@ -862,7 +862,7 @@
     {
       "id": "c28_mamluk_sultan_al_nasir_muhammad_cairo_and_lamp",
       "claim": "During Ibn Battuta's arrival in Cairo in spring 1326, Egypt and Syria were ruled by the Bahri Mamluk Sultan al-Nasir Muhammad ibn Qalawun (third reign 1310–1341), whose titles appear on surviving ca. 1340 enameled and gilded glass mosque lamps from the Mamluk realm.",
-      "used_in": "web/static/story/ibnbattuta/film.json (scene 1, sentence 2); content/history/ibnbattuta/pictures.md (Szene 1, Satz 2)",
+      "used_in": "content/scenarios/ibnbattuta/film/film.json (scene 1, sentence 2); content/scenarios/ibnbattuta/pictures.md (Szene 1, Satz 2)",
       "sources": [
         {
           "title": "Mosque Lamp Bearing the Name of the Mamluk Sultan al-Malik al-Nasir (Object 17.190.987)",
@@ -892,7 +892,7 @@
     {
       "id": "c29_isfahan_imami_madrasa_mihrab_1354",
       "claim": "Glazed polychrome tile-mosaic architecture flourished in 14th-century Iran during Ibn Battuta's lifetime, exemplified by the prayer niche (mihrab) from the Madrasa Imami (Madrasa-ye Emamiya / Baba Qasem) in Isfahan dated 755 AH / 1354–1355 CE.",
-      "used_in": "content/history/ibnbattuta/pictures.md (Szene 2, Satz 2)",
+      "used_in": "content/scenarios/ibnbattuta/pictures.md (Szene 2, Satz 2)",
       "sources": [
         {
           "title": "Mihrab (Prayer Niche) from Madrasa Imami, Isfahan (Object 39.20)",
@@ -915,7 +915,7 @@
     {
       "id": "c30_rasulid_astrolabe_1291_and_indian_ocean_sailing_craft",
       "claim": "The Rasulid dynasty of Yemen actively patronized astronomy and Red Sea–Indian Ocean commerce—preserved in the signed 1291 brass astrolabe crafted by Rasulid prince Umar ibn Yusuf (1242–1296)—while medieval Arab maritime travel relied on stitched sailing vessels depicted in al-Wasiti's 1237 Maqamat manuscript (BnF Arabe 5847).",
-      "used_in": "web/static/story/ibnbattuta/film.json (scene 3, sentence 0); content/history/ibnbattuta/pictures.md (Szene 3, Satz 0; Szene 3, Satz 1)",
+      "used_in": "content/scenarios/ibnbattuta/film/film.json (scene 3, sentence 0); content/scenarios/ibnbattuta/pictures.md (Szene 3, Satz 0; Szene 3, Satz 1)",
       "sources": [
         {
           "title": "Astrolabe of 'Umar ibn Yusuf ibn 'Umar ibn 'Ali ibn Rasul al-Muzaffari (Object 91.1.535a–h)",
@@ -945,7 +945,7 @@
     {
       "id": "c31_yuan_paper_currency_and_jingdezhen_export_porcelain",
       "claim": "Yuan-dynasty China issued mandatory state paper currency and exported mid-14th-century underglaze cobalt blue-and-white Jingdezhen porcelain through ports such as Quanzhou (Zaytun), matching the commercial system described in the Rihla.",
-      "used_in": "web/static/story/ibnbattuta/film.json (scene 7, sentence 2); content/history/ibnbattuta/pictures.md (Szene 7, Satz 2; Szene 7, Satz 3)",
+      "used_in": "content/scenarios/ibnbattuta/film/film.json (scene 7, sentence 2); content/scenarios/ibnbattuta/pictures.md (Szene 7, Satz 2; Szene 7, Satz 3)",
       "sources": [
         {
           "title": "Foliated plate with rocks, plants, and melons (Object 1991.253.35)",
@@ -982,7 +982,7 @@
     {
       "id": "c32_tournai_black_death_miniature_1349_gilles_li_muisis",
       "claim": "Pierart dou Tielt's mid-14th-century miniature in the chronicle of Gilles li Muisis (Brussels, Royal Library of Belgium MS 13076-77, fol. 24v) is a contemporary visual depiction of coffin burials during the 1349 Black Death in Tournai, illustrating the same Afro-Eurasian plague pandemic Ibn Battuta witnessed in Syria and Egypt in 1348.",
-      "used_in": "content/history/ibnbattuta/pictures.md (Szene 8, Satz 1)",
+      "used_in": "content/scenarios/ibnbattuta/pictures.md (Szene 8, Satz 1)",
       "sources": [
         {
           "title": "Bruxelles, KBR, Ms. 13076-77 (Gilles li Muisis, Annales / Chronicon)",
@@ -1005,7 +1005,7 @@
     {
       "id": "c33_catalan_atlas_abraham_cresques_1375",
       "claim": "The Catalan Atlas of 1375 (BnF Espagnol 30), attributed to the Mallorcan Jewish cartographer Abraham Cresques (1325–1387), depicts the Black Sea and Golden Horde, Central Asian trade routes and the Sultan of Delhi, and trans-Saharan camel routes via Taghaza, Timbuktu, and Gao to the gold-holding ruler of Mali.",
-      "used_in": "content/history/ibnbattuta/pictures.md (Szene 4, Satz 2; Szene 5, Satz 3; Szene 9, Satz 1)",
+      "used_in": "content/scenarios/ibnbattuta/pictures.md (Szene 4, Satz 2; Szene 5, Satz 3; Szene 9, Satz 1)",
       "sources": [
         {
           "title": "Atlas de cartes marines, dit Atlas catalan (Manuscrit Espagnol 30)",
@@ -1028,7 +1028,7 @@
     {
       "id": "c34_ibn_juzayy_life_dates_1321_1357",
       "claim": "Abu Abdallah Muhammad ibn Muhammad ibn Ahmad Ibn Juzayy al-Kalbi (1321–1357) was born in Nasrid Granada, met Ibn Battuta there in 1350, and edited Ibn Battuta's dictated Rihla in Fez until Safar 757 AH (February 1356) shortly before dying in Fez around 1356–1357.",
-      "used_in": "web/static/story/ibnbattuta/film.json (scene 8, sentence 4; scene 9, sentence 4); web/static/story/ibnbattuta/story.json (closing, facts); content/history/ibnbattuta/pictures.md (Szene 9, Satz 4)",
+      "used_in": "content/scenarios/ibnbattuta/film/film.json (scene 8, sentence 4; scene 9, sentence 4); content/scenarios/ibnbattuta/film/story.json (closing, facts); content/scenarios/ibnbattuta/pictures.md (Szene 9, Satz 4)",
       "sources": [
         {
           "title": "On to al-Andalus and Morocco: 1349 - 1350",

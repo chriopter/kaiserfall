@@ -8,7 +8,7 @@ Fünf Welten mit ihren Monden schweben im schwarzen Raum, dazwischen liegt ein B
 
 ## Filmtext
 
-Wie in `web/static/story/weltraum/film.json` (Regie daneben in `direction.json`, Bilder aus `pictures.json` hier im Ordner).
+Wie in `content/scenarios/weltraum/film/film.json` (Regie daneben in `direction.json`, Bilder aus `shots.json` hier im Ordner).
 
 1. **Fünf Welten**
    Fiktives Szenario: Dieses Sonnensystem steht auf keiner Sternkarte. Fünf Welten ziehen hier ihre Bahn, dazu vier Monde und ein Bogen aus Fels. Vier der Welten sind bewohnt. Platz gäbe es genug für alle. Es reicht trotzdem nicht.

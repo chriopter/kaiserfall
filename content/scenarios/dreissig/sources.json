@@ -933,7 +933,7 @@
     {
       "id": "c41",
       "claim": "On 27 August 1626 Catholic League forces under Count Tilly decisively defeated King Christian IV of Denmark at Lutter am Barenberge, opening northern Germany, Holstein, and Jutland to League and Imperial occupation.",
-      "used_in": "web/static/story/dreissig/film.json scene 2; direction.json scene 2",
+      "used_in": "content/scenarios/dreissig/film/film.json scene 2; direction.json scene 2",
       "sources": [
         {
           "title": "Tilly, Johann Tserclaes Graf von (ADB/NDB)",
@@ -956,7 +956,7 @@
     {
       "id": "c42",
       "claim": "In summer 1634 Spanish troops under the Cardinal-Infante Ferdinand of Austria marched from Milan over the Alps to join Imperial and Bavarian armies before the victory at Nördlingen; after France declared war on Spain in May 1635, Spanish-Imperial forces from Flanders seized the Somme fortress of Corbie north of Paris in August 1636 before a French mobilization retook it in November 1636.",
-      "used_in": "web/static/story/dreissig/film.json scenes 5, 6; spec.json region ile_de_france",
+      "used_in": "content/scenarios/dreissig/film/film.json scenes 5, 6; spec.json region ile_de_france",
       "sources": [
         {
           "title": "Armand-Jean du Plessis, Cardinal et Duc de Richelieu",
@@ -979,7 +979,7 @@
     {
       "id": "c43",
       "claim": "After Duke Bernhard of Saxe-Weimar captured the Habsburg Rhine fortress of Breisach with French subsidies in December 1638 and died on 18 July 1639, France absorbed his army and took control of Breisach and his occupied strongholds in Alsace.",
-      "used_in": "web/static/story/dreissig/film.json scene 6",
+      "used_in": "content/scenarios/dreissig/film/film.json scene 6",
       "sources": [
         {
           "title": "Bernhard, Herzog zu Sachsen-Weimar (ADB/NDB)",
@@ -1002,7 +1002,7 @@
     {
       "id": "c44",
       "claim": "The Swabian cobbler-farmer Hans Heberle (1597–1677) recorded in his eyewitness chronicle (Zeytregister) fleeing roughly thirty times with rural neighbours behind the walls of the Imperial City of Ulm to escape troop requisitions, plunder, famine, and epidemic disease.",
-      "used_in": "web/static/story/dreissig/film.json scene 7; story.json facts; quellen.md",
+      "used_in": "content/scenarios/dreissig/film/film.json scene 7; story.json facts; quellen.md",
       "sources": [
         {
           "title": "A Swabian Cobbler-Farmer Survives the Thirty Years' War – Hans Heberle (1672)",
@@ -1025,7 +1025,7 @@
     {
       "id": "c45",
       "claim": "From 1640 onward major revolts in Catalonia (June 1640) and Portugal (December 1640) tied down Spanish military and fiscal resources while Spain fought France and the Dutch Republic.",
-      "used_in": "web/static/story/dreissig/film.json scene 8; dossier.md Phase 4",
+      "used_in": "content/scenarios/dreissig/film/film.json scene 8; dossier.md Phase 4",
       "sources": [
         {
           "title": "Thirty Years' War",
@@ -1048,7 +1048,7 @@
     {
       "id": "c46",
       "claim": "In the Armistice of Kötzschenbroda (27 August O.S. / 6 September 1645 N.S.) Elector Johann Georg I of Saxony concluded a neutrality truce with Swedish Field Marshal Lennart Torstensson, removing Saxony from active combat until the Peace of Westphalia.",
-      "used_in": "web/static/story/dreissig/film.json scene 8",
+      "used_in": "content/scenarios/dreissig/film/film.json scene 8",
       "sources": [
         {
           "title": "Johann Georg I., Kurfürst von Sachsen (ADB/NDB)",
@@ -1071,7 +1071,7 @@
     {
       "id": "c47",
       "claim": "Contemporary visual and literary works—including Matthäus Merian's Theatrum Europaeum engravings (from 1635), Pieter de Jode's portrait engraving of Tilly after Anthony van Dyck, Pieter Snayers's and Diego Velázquez's paintings, Frans Post's views of sugar mills in Dutch Brazil, Jacques Callot's 1633 etching cycle Les Grandes Misères de la guerre, Grimmelshausen's 1669 Simplicissimus, and Gerard ter Borch's and Bartholomeus van der Helst's 1648 paintings of the Peace of Münster—document both court representation and wartime suffering.",
-      "used_in": "content/history/dreissig/pictures.md; web/static/story/quellen.md",
+      "used_in": "content/scenarios/dreissig/pictures.md; web/static/story/quellen.md",
       "sources": [
         {
           "title": "De ratificatie van het Vredesverdrag van Münster, 15 mei 1648 (Gerard ter Borch)",
@@ -1094,7 +1094,7 @@
     {
       "id": "c48",
       "claim": "Because Catholic states and a few Reformed provinces such as Holland and Zeeland (from 1582/1583) used Pope Gregory XIII's Gregorian calendar while most Protestant imperial estates, kingdoms (Sweden, Denmark-Norway, England), and the Dutch inland provinces retained the Julian calendar until 1700 or later, seventeenth-century dates often differed by ten days.",
-      "used_in": "dossier.md Streitfragen; web/static/story/dreissig/story.json facts; web/static/story/quellen.md",
+      "used_in": "dossier.md Streitfragen; content/scenarios/dreissig/film/story.json facts; web/static/story/quellen.md",
       "sources": [
         {
           "title": "Gregorian calendar",

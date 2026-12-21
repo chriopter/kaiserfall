@@ -3,13 +3,13 @@
 Je Szene die Belege für Daten, Zahlen, Namen und Orte. Alle Seiten abgerufen und mit dem Text verglichen am 15. Dezember 2026,
 soweit nicht anders vermerkt. Nur in Auszügen eingesehen: ORACC, Cambridge (*Iraq* 67), Sidestone, Leibniz Universität Hannover, Manela und The National
 Archives; Encyclopædia Iranica zuletzt am 2. Oktober 2026 (Dossier). Strittige Zahlen nennt der Film als Schätzung oder als Spanne. Das ausführliche Dossier mit den
-Streitfragen der Forschung: `content/history/kosovo/dossier.md`.
+Streitfragen der Forschung: `content/scenarios/kosovo/dossier.md`.
 
 Auf der Karte gezeichnet sind Orte und Richtungen. Die Linien der Heereszüge, die Frontverläufe und die Flächen der Reiche sind
 vereinfacht; wo eine Quelle keinen genauen Weg kennt (etwa Hannibals Alpenpass), ist die Linie ein Schema. Figuren, Festungen und Schlachten
 sind die des Spiels: Sie zeigen, wo und gegen wen gekämpft wurde, nicht Truppenstärken oder Ausrüstung.
 
-Abgerufen und mit dem Text verglichen am 16. Dezember 2026. Belege zu `story.json` und Forschungsdebatten: `content/history/kosovo/dossier.md`.
+Abgerufen und mit dem Text verglichen am 16. Dezember 2026. Belege zu `story.json` und Forschungsdebatten: `content/scenarios/kosovo/dossier.md`.
 
 1. **Autonomie und Widerstand.** Aufhebung der Autonomie 1989, Massenentlassungen, gewaltfreie Schulen und Praxen unter Ibrahim Rugova, Zerfall Jugoslawiens und Dayton 1995, Krise in Albanien 1997: Human Rights Watch (HRW), [Under Orders: War Crimes in Kosovo](https://www.hrw.org/reports/2001/kosovo/) (2001); Encyclopædia Britannica, [Kosovo conflict](https://www.britannica.com/event/Kosovo-conflict); Internationaler Strafgerichtshof für das ehemalige Jugoslawien (ICTY), [Slobodan Milošević, IT-02-54](https://www.icty.org/en/cases/slobodan-milosevic). Zehntausende geplünderte Waffen aus Albanien ins Kosovo: Small Arms Survey (`smallarmssurvey.org`) und BICC / ReliefWeb (`reliefweb.int`).
 2. **Drenica und der Aufstand.** Polizeiangriffe in der Drenica Ende Februar 1998 (rund 25–26 Tote in Likošane und Ćirez), Prekaz (5.–7. März 1998, 58 Tote einschließlich Adem Jashari, darunter Frauen und Kinder) und gehaltene Gebiete der UÇK im Frühjahr 1998: HRW, [Under Orders](https://www.hrw.org/reports/2001/kosovo/). Entführungen, Folter und Tötungen an Serben, Roma und Albanern durch Einheiten der UÇK: ICTY, [Fatmir Limaj et al., IT-03-66](https://www.icty.org/en/cases/limaj-et-al), und [Ramush Haradinaj et al., IT-04-84](https://www.icty.org/en/cases/haradinaj-et-al).

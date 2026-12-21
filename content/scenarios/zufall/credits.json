@@ -1,0 +1,28 @@
+{
+ "zufall-aufbruch": {
+  "file": "zufall/img/aufbruch.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Aufbruch ins Unbekannte",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ },
+ "zufall-schlacht": {
+  "file": "zufall/img/schlacht.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die erste Schlacht",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ }
+}

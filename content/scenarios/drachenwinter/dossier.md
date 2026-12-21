@@ -8,7 +8,7 @@ Ein Reich mit Eis im Norden, Wald im Westen, Wüste im Osten und Korn im Süden 
 
 ## Filmtext
 
-Wie in `web/static/story/drachenwinter/film.json` (Regie daneben in `direction.json`, Bilder aus `pictures.json` hier im Ordner).
+Wie in `content/scenarios/drachenwinter/film/film.json` (Regie daneben in `direction.json`, Bilder aus `shots.json` hier im Ordner).
 
 1. **Der leere Thron**
    Fiktives Szenario: Dieses Reich hat es nie gegeben. Sein König ist tot. Er hinterlässt einen Thron und zu viele Erben. Eis, Wald, Korn und Sand: Jedes Land hat schon einen neuen König ausgerufen. Dann fällt der erste Schnee.

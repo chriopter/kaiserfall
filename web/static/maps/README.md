@@ -11,6 +11,9 @@ its config), so `COLS`, `ROWS` and the map stay module-level constants in `game.
 
 ## Files
 
+A scenario's own files live in its folder, `content/scenarios/<id>/` (content/scenarios/README.md); the addresses below are links into it
+(`tools/content.py`): `maps/<id>.js` is its `map.js`, `maps/bild/<id>*.webp` its `board*.webp`, `maps/ground/<id>*.webp` its `ground*.webp`.
+
 | File | What | Made by |
 |---|---|---|
 | `maps/<id>.js` | `export const MAP = {…}`: one map's picture data, start position and the core's text | `python3 tools/build_map.py [<id> …]` |
@@ -21,7 +24,7 @@ its config), so `COLS`, `ROWS` and the map stay module-level constants in `game.
 | `maps/ground/<id>.webp`, `<id>-nah.webp`, `<id>-fern.webp` | the real land under the map: coast and heights, the fine relief the board is painted with, the world around it to the haze (the world map has no `-fern`). Picture only; a map without them is drawn from its cells. Natural Earth 50m and NOAA ETOPO1 (Amante & Eakins 2009), both public domain | `python3 tools/build_ground.py`, whenever a map's cells or window change |
 | `core/data/<id>.txt` | the rules core's text of the map (the same string as `MAP.rules`) | the same run |
 
-Inputs: `content/history/<id>/spec.json` (the historian's), `tools/map_tuning.json` (the generator's own tuning per
+Inputs: `content/scenarios/<id>/spec.json` (the historian's), `tools/map_tuning.json` (the generator's own tuning per
 map), Natural Earth 50m land, lakes and rivers in `tools/ne_50m_*.geojson` (public domain). `welt.js` is
 `worldmap.js` (the old generator's output) in the new shape: the same cells and borders. Re-run the generator
 whenever a spec changes; it prints an ASCII picture and the checks, and exits 1 when a check fails.
@@ -85,11 +88,11 @@ without a room.
 
 ## Fictional maps: `tools/build_fiction.py`
 
-`content/fiction/<id>.json` is a drawing in the board's units: shapes, lands, walls, heights (the tool's head explains each
+`content/scenarios/<id>/drawing.json` is a drawing in the board's units: shapes, lands, walls, heights (the tool's head explains each
 word). One run makes the map's file, its line in `list.js`, the core's text and the pictures of its land; `--rules` leaves the
-pictures out. `content/fiction/<id>.md` holds its name, poster line and the film's words. Afterwards: `tools/map_pictures.sh <id>`.
+pictures out. `content/scenarios/<id>/dossier.md` holds its name, poster line and the film's words. Afterwards: `tools/map_pictures.sh <id>`.
 The pictures of the film and the poster come out of the game's own graphics: `tools/story_pictures.sh [<id>/<name> …]` sets up the
-scenes of `content/fiction/pictures.json` on the film's board and paints them over (`tools/story_paint.py`).
+scenes of `content/scenarios/<id>/shots.json` on the film's board and paints them over (`tools/story_paint.py`).
 A map may say more than the real ones do, and the view reads it (`theme` missing: everything as ever):
 
 ```js

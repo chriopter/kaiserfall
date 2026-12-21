@@ -1,10 +1,10 @@
 # Prüfung B und Quellenabgleich (Settlement): Der Vietnamkrieg (`vietnam`)
 
-Stand: 2026-12-16. Geprüft und abgeglichen wurden `content/history/vietnam/sources.json`, `content/history/vietnam/spec.json`, `content/history/vietnam/dossier.md`, `web/static/story/vietnam/film.json`, `web/static/story/vietnam/story.json`, `web/static/story/quellen.md` und `web/static/lang/story-vietnam.json` sowie anschließend `content/history/vietnam/check-a.md` (`check.md` und eine Datei `journey.json` existieren in dieser Repository-Kopie nicht).
+Stand: 2026-12-16. Geprüft und abgeglichen wurden `content/scenarios/vietnam/sources.json`, `content/scenarios/vietnam/spec.json`, `content/scenarios/vietnam/dossier.md`, `content/scenarios/vietnam/film/film.json`, `content/scenarios/vietnam/film/story.json`, `web/static/story/quellen.md` und `web/static/lang/story-vietnam.json` sowie anschließend `content/scenarios/vietnam/check-a.md` (`check.md` und eine Datei `journey.json` existieren in dieser Repository-Kopie nicht).
 
 Vorgehen:
 1. Zuerst wurden **ohne Einsicht in `check-a.md`** die zwanzig tragenden historischen Aussagen des Szenarios eigenständig an Primärquellen, Akteneditionen, Museums- und Archivbeständen sowie wissenschaftlicher Fachliteratur im Web überprüft (Teil I).
-2. Danach wurde `content/history/vietnam/check-a.md` gelesen und **jeder einzelne Differenzpunkt direkt an den Quellen entschieden** – einschließlich jener Stellen, die in `check-a.md` mit `[Pfad ungeprüft]` vermerkt oder zu eng bzw. ohne Volltextabgleich beurteilt waren (Teil II). Keine ungeprüfte URL wurde übernommen; jede unten genannte URL wurde über die Quellensuche verifiziert.
+2. Danach wurde `content/scenarios/vietnam/check-a.md` gelesen und **jeder einzelne Differenzpunkt direkt an den Quellen entschieden** – einschließlich jener Stellen, die in `check-a.md` mit `[Pfad ungeprüft]` vermerkt oder zu eng bzw. ohne Volltextabgleich beurteilt waren (Teil II). Keine ungeprüfte URL wurde übernommen; jede unten genannte URL wurde über die Quellensuche verifiziert.
 
 ---
 

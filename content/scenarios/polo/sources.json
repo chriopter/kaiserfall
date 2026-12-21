@@ -3,7 +3,7 @@
     {
       "id": "c01",
       "claim": "Marco Polo departed from Venice in 1271 at about age seventeen with his father Niccolò Polo and his uncle Maffeo (Matteo) Polo, and the three returned to Venice in 1295 after twenty-four years.",
-      "used_in": "content/history/polo/spec.json (war, regions.venedig); content/history/polo/journey.json (start, end, party, stations n=1, n=46); content/history/polo/dossier.md (Vorgeschichte, Verlauf in Phasen); web/static/story/polo/film.json (scenes 1, 9); web/static/story/polo/story.json (briefing, closing); web/static/story/quellen.md (polo, scenes 1, 9)",
+      "used_in": "content/scenarios/polo/spec.json (war, regions.venedig); content/scenarios/polo/journey.json (start, end, party, stations n=1, n=46); content/scenarios/polo/dossier.md (Vorgeschichte, Verlauf in Phasen); content/scenarios/polo/film/film.json (scenes 1, 9); content/scenarios/polo/film/story.json (briefing, closing); web/static/story/quellen.md (polo, scenes 1, 9)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Prologue, Chs. X and XIX)",
@@ -33,7 +33,7 @@
     {
       "id": "c02",
       "claim": "According to Marco Polo's Prologue, Niccolò and Maffeo Polo had previously travelled from their commercial bases in Constantinople and Crimea via Bukhara to Kublai Khan's court between 1260 and 1269 and returned requesting oil from the Holy Sepulchre and learned Christian teachers during the 1268–1271 papal vacancy.",
-      "used_in": "content/history/polo/dossier.md (Vorgeschichte); content/history/polo/journey.json (stations n=2); web/static/story/polo/film.json (scene 1); web/static/story/quellen.md (polo, scene 1)",
+      "used_in": "content/scenarios/polo/dossier.md (Vorgeschichte); content/scenarios/polo/journey.json (stations n=2); content/scenarios/polo/film/film.json (scene 1); web/static/story/quellen.md (polo, scene 1)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Prologue, Chs. I–IX)",
@@ -63,7 +63,7 @@
     {
       "id": "c03",
       "claim": "In 1271 the Polos landed at Acre, obtained oil from the Holy Sepulchre in Jerusalem, and after reaching Ayas were recalled to Acre when papal legate Tedaldo Visconti was elected Pope Gregory X on 1 September 1271, receiving papal letters and two Dominican friars, Nicolò da Vicenza and Guglielmo da Tripoli.",
-      "used_in": "content/history/polo/spec.json (regions.akko); content/history/polo/journey.json (party, stations n=2); content/history/polo/dossier.md (Verlauf in Phasen); web/static/story/polo/film.json (scene 1); web/static/story/quellen.md (polo, scene 1)",
+      "used_in": "content/scenarios/polo/spec.json (regions.akko); content/scenarios/polo/journey.json (party, stations n=2); content/scenarios/polo/dossier.md (Verlauf in Phasen); content/scenarios/polo/film/film.json (scene 1); web/static/story/quellen.md (polo, scene 1)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Prologue, Chs. X–XII)",
@@ -93,7 +93,7 @@
     {
       "id": "c04",
       "claim": "At Ayas (Lajazzo), the chief Mediterranean port of Cilician Armenia, Mamluk Sultan Baybars' military campaigns in the region caused the two Dominican friars—according to Polo's Prologue—to hand over their credentials and turn back, leaving the three Polos to proceed overland alone.",
-      "used_in": "content/history/polo/spec.json (regions.lajazzo); content/history/polo/journey.json (party, stations n=3); content/history/polo/dossier.md (Verlauf in Phasen); web/static/story/polo/film.json (scene 1); web/static/story/quellen.md (polo, scene 1)",
+      "used_in": "content/scenarios/polo/spec.json (regions.lajazzo); content/scenarios/polo/journey.json (party, stations n=3); content/scenarios/polo/dossier.md (Verlauf in Phasen); content/scenarios/polo/film/film.json (scene 1); web/static/story/quellen.md (polo, scene 1)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Prologue, Ch. XIII; Book I, Ch. I)",
@@ -123,7 +123,7 @@
     {
       "id": "c05",
       "claim": "Marco Polo's Book I describes Baghdad, its silk and gold-brocade trade along the Tigris toward the Persian Gulf, and Hülegü's 1258 conquest of the Abbasid caliphate, though historians dispute whether the Polos visited Baghdad in 1272 or travelled directly through eastern Anatolia and Armenia to Tabriz.",
-      "used_in": "content/history/polo/spec.json (regions.bagdad); content/history/polo/journey.json (stations n=4); content/history/polo/dossier.md (Verlauf in Phasen, Gewalt, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 2); web/static/story/quellen.md (polo, scene 2)",
+      "used_in": "content/scenarios/polo/spec.json (regions.bagdad); content/scenarios/polo/journey.json (stations n=4); content/scenarios/polo/dossier.md (Verlauf in Phasen, Gewalt, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 2); web/static/story/quellen.md (polo, scene 2)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Book I, Ch. VI)",
@@ -146,7 +146,7 @@
     {
       "id": "c06",
       "claim": "Tabriz was the principal commercial metropolis of Ilkhanid Persia, and the Polos passed through it on their outbound trek in 1272 and reported a nine-month stay at the Ilkhanid court in Persia on their return in 1294.",
-      "used_in": "content/history/polo/spec.json (regions.taebris); content/history/polo/journey.json (stations n=5, n=42); content/history/polo/dossier.md (Verlauf in Phasen); web/static/story/polo/film.json (scenes 2, 8); web/static/story/quellen.md (polo, scenes 2, 8)",
+      "used_in": "content/scenarios/polo/spec.json (regions.taebris); content/scenarios/polo/journey.json (stations n=5, n=42); content/scenarios/polo/dossier.md (Verlauf in Phasen); content/scenarios/polo/film/film.json (scenes 2, 8); web/static/story/quellen.md (polo, scenes 2, 8)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Prologue, Ch. XIX; Book I, Ch. XII)",
@@ -176,7 +176,7 @@
     {
       "id": "c07",
       "claim": "On the overland caravan road from Tabriz toward Kerman and Hormuz, Marco Polo describes Yazd (Yezd) as a prosperous Iranian oasis city noted for its silk cloth called yasdi.",
-      "used_in": "content/history/polo/spec.json (regions.jesd); content/history/polo/journey.json (stations n=6, n=41); content/history/polo/dossier.md (Verlauf in Phasen); web/static/story/polo/film.json (scenes 2, 8); web/static/story/quellen.md (polo, scenes 2, 8)",
+      "used_in": "content/scenarios/polo/spec.json (regions.jesd); content/scenarios/polo/journey.json (stations n=6, n=41); content/scenarios/polo/dossier.md (Verlauf in Phasen); content/scenarios/polo/film/film.json (scenes 2, 8); web/static/story/quellen.md (polo, scenes 2, 8)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Book I, Ch. XV)",
@@ -199,7 +199,7 @@
     {
       "id": "c08",
       "claim": "In the late thirteenth century Old Hormuz stood on the Iranian mainland near Minab (relocating to Jarun Island only around 1300), and in 1272–1273 the Polos abandoned plans to sail from Hormuz after judging its ironless, coconut-coir-stitched ships too dangerous.",
-      "used_in": "content/history/polo/spec.json (design_notes, regions.hormus); content/history/polo/journey.json (stations n=7, n=40); content/history/polo/dossier.md (Verlauf in Phasen, Spielbarkeit); web/static/story/polo/film.json (scene 2); web/static/story/polo/story.json (facts); web/static/story/quellen.md (polo, scene 2)",
+      "used_in": "content/scenarios/polo/spec.json (design_notes, regions.hormus); content/scenarios/polo/journey.json (stations n=7, n=40); content/scenarios/polo/dossier.md (Verlauf in Phasen, Spielbarkeit); content/scenarios/polo/film/film.json (scene 2); content/scenarios/polo/film/story.json (facts); web/static/story/quellen.md (polo, scene 2)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Book I, Ch. XIX)",
@@ -229,7 +229,7 @@
     {
       "id": "c09",
       "claim": "Turning north from Hormuz via Kerman and Kuhbanan across the Lut Desert, the Polos entered Khorasan through the district of Tun and Qaen (Tonocain) before riding east to Balkh, which still showed heavy destruction from Genghis Khan's 1221 conquest.",
-      "used_in": "content/history/polo/spec.json (regions.tun, regions.balch); content/history/polo/journey.json (stations n=8, n=9); content/history/polo/dossier.md (Verlauf in Phasen, Gewalt); web/static/story/polo/film.json (scenes 2, 3); web/static/story/quellen.md (polo, scenes 2, 3)",
+      "used_in": "content/scenarios/polo/spec.json (regions.tun, regions.balch); content/scenarios/polo/journey.json (stations n=8, n=9); content/scenarios/polo/dossier.md (Verlauf in Phasen, Gewalt); content/scenarios/polo/film/film.json (scenes 2, 3); web/static/story/quellen.md (polo, scenes 2, 3)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Book I, Chs. XX–XXVII)",
@@ -252,7 +252,7 @@
     {
       "id": "c10",
       "claim": "In Badakhshan Marco Polo accurately noted royal monopolies on spinel ('Balas ruby') and lapis lazuli mines and reported recovering there for nearly a year from illness before crossing the high Pamir plateau (twelve days across Pamier followed in Book I by mountain wilderness in Bolor) to Kashgar.",
-      "used_in": "content/history/polo/spec.json (regions.badachschan, regions.kaschgar); content/history/polo/journey.json (stations n=10, n=12); content/history/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 3); web/static/story/quellen.md (polo, scene 3)",
+      "used_in": "content/scenarios/polo/spec.json (regions.badachschan, regions.kaschgar); content/scenarios/polo/journey.json (stations n=10, n=12); content/scenarios/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 3); web/static/story/quellen.md (polo, scene 3)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Book I, Chs. XXIX, XXXII–XXXIII)",
@@ -282,7 +282,7 @@
     {
       "id": "c11",
       "claim": "Immediately after Badakhshan, Book I describes Kashmir (Keshimur), its mountain passes sealing it off toward India, and its Buddhist ascetics, most likely from reports gathered in the Hindu Kush rather than a personal detour.",
-      "used_in": "content/history/polo/spec.json (regions.kaschmir); content/history/polo/journey.json (stations n=11); content/history/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist, Spielbarkeit); web/static/story/polo/film.json (scene 3); web/static/story/quellen.md (polo, scene 3)",
+      "used_in": "content/scenarios/polo/spec.json (regions.kaschmir); content/scenarios/polo/journey.json (stations n=11); content/scenarios/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist, Spielbarkeit); content/scenarios/polo/film/film.json (scene 3); web/static/story/quellen.md (polo, scene 3)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Book I, Ch. XXXI)",
@@ -305,7 +305,7 @@
     {
       "id": "c12",
       "claim": "From Kashgar the Polos followed the southern rim of the Tarim Basin via Khotan and Lop, crossed the Lop Desert in roughly thirty days to Shazhou (Dunhuang) in Tangut, and reported staying about a year on business in Ganzhou (Campichu, modern Zhangye).",
-      "used_in": "content/history/polo/spec.json (regions.chotan, regions.lop, regions.schatschou, regions.gantschou); content/history/polo/journey.json (stations n=13, n=14, n=15, n=16); content/history/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scenes 3, 4); web/static/story/quellen.md (polo, scenes 3, 4)",
+      "used_in": "content/scenarios/polo/spec.json (regions.chotan, regions.lop, regions.schatschou, regions.gantschou); content/scenarios/polo/journey.json (stations n=13, n=14, n=15, n=16); content/scenarios/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scenes 3, 4); web/static/story/quellen.md (polo, scenes 3, 4)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Book I, Chs. XXXVII–XLIV)",
@@ -335,7 +335,7 @@
     {
       "id": "c13",
       "claim": "From Ganzhou Marco Polo describes the forty-day Gobi route north via Etzina to the old Mongol imperial capital Karakorum and the steppe wars of Kublai Khan, though most historians conclude he did not visit Karakorum in person.",
-      "used_in": "content/history/polo/spec.json (regions.karakorum); content/history/polo/journey.json (stations n=17); content/history/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 4); web/static/story/quellen.md (polo, scene 4)",
+      "used_in": "content/scenarios/polo/spec.json (regions.karakorum); content/scenarios/polo/journey.json (stations n=17); content/scenarios/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 4); web/static/story/quellen.md (polo, scene 4)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Book I, Chs. XLV–XLVI)",
@@ -358,7 +358,7 @@
     {
       "id": "c14",
       "claim": "Passing eastward through Tenduc—the Inner Mongolian realm of the Nestorian Christian Öngüt princes, ruled in the mid-1270s by Kunbuqa and Aibuqa and later by Aibuqa's son King George (Körgüz, d. 1298/99), whom Marco Polo describes—the Polos arrived in summer 1275 at Kublai Khan's summer capital Shangdu (Xanadu).",
-      "used_in": "content/history/polo/spec.json (regions.tenduc, regions.schangdu); content/history/polo/journey.json (stations n=18, n=19); content/history/polo/dossier.md (Verlauf in Phasen); web/static/story/polo/film.json (scene 4); web/static/story/quellen.md (polo, scene 4)",
+      "used_in": "content/scenarios/polo/spec.json (regions.tenduc, regions.schangdu); content/scenarios/polo/journey.json (stations n=18, n=19); content/scenarios/polo/dossier.md (Verlauf in Phasen); content/scenarios/polo/film/film.json (scene 4); web/static/story/quellen.md (polo, scene 4)",
       "sources": [
         {
           "title": "The Monks of Kublai Khan, Emperor of China (History of Mar Yahballaha III and Rabban Sauma, tr. E. A. Wallis Budge, Ch. IV)",
@@ -388,7 +388,7 @@
     {
       "id": "c15",
       "claim": "At Kublai Khan's winter capital Khanbaliq (Dadu, modern Beijing), Marco Polo stayed in Yuan imperial service for roughly seventeen years and gave Europe its first detailed account of Yuan mulberry-bark paper currency (chao), coal fuel, and horse-post relay stations (jam).",
-      "used_in": "content/history/polo/spec.json (regions.khanbaliq); content/history/polo/journey.json (stations n=20); content/history/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scenes 4, 5); web/static/story/polo/story.json (briefing, facts); web/static/story/quellen.md (polo, scenes 4, 5)",
+      "used_in": "content/scenarios/polo/spec.json (regions.khanbaliq); content/scenarios/polo/journey.json (stations n=20); content/scenarios/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scenes 4, 5); content/scenarios/polo/film/story.json (briefing, facts); web/static/story/quellen.md (polo, scenes 4, 5)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 2 (Yule-Cordier 3rd ed., Book II, Chs. XI, XXIV, XXVI, XXX)",
@@ -418,7 +418,7 @@
     {
       "id": "c16",
       "claim": "Kublai Khan sent Marco Polo on an extended mission to southwest China via Chang'an (Xi'an, seat of Prince Mangalai until 1280), Chengdu (Sindafu), and Yunnan (Dali and Kunming), where Polo accurately recorded cowrie-shell currency and brine-well salt revenues.",
-      "used_in": "content/history/polo/spec.json (regions.tschang_an, regions.tschengdu, regions.dali); content/history/polo/journey.json (stations n=21, n=22, n=23, n=25, n=26); content/history/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 5); web/static/story/polo/story.json (facts); web/static/story/quellen.md (polo, scene 5)",
+      "used_in": "content/scenarios/polo/spec.json (regions.tschang_an, regions.tschengdu, regions.dali); content/scenarios/polo/journey.json (stations n=21, n=22, n=23, n=25, n=26); content/scenarios/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 5); content/scenarios/polo/film/story.json (facts); web/static/story/quellen.md (polo, scene 5)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 2 (Yule-Cordier 3rd ed., Book II, Chs. XLI, XLIV, XLVIII–L)",
@@ -448,7 +448,7 @@
     {
       "id": "c17",
       "claim": "Book II describes the Mongol victory over Burmese war elephants and the gold- and silver-covered pagodas of Pagan (Mien), though historians debate whether Marco reached Pagan personally or gathered accounts along the Yunnan–Burma frontier.",
-      "used_in": "content/history/polo/spec.json (regions.pagan); content/history/polo/journey.json (stations n=24); content/history/polo/dossier.md (Verlauf in Phasen, Gewalt, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 5); web/static/story/quellen.md (polo, scene 5)",
+      "used_in": "content/scenarios/polo/spec.json (regions.pagan); content/scenarios/polo/journey.json (stations n=24); content/scenarios/polo/dossier.md (Verlauf in Phasen, Gewalt, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 5); web/static/story/quellen.md (polo, scene 5)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 2 (Yule-Cordier 3rd ed., Book II, Chs. LI–LIV)",
@@ -471,7 +471,7 @@
     {
       "id": "c18",
       "claim": "Marco Polo's claim that he, his father, and his uncle helped build the counterweight trebuchets that forced Xiangyang (Saianfu) to surrender is false: Xiangyang fell in March 1273 before the Polos reached China, and the engines were built by the Muslim engineers Ismail and Ala al-Din.",
-      "used_in": "content/history/polo/spec.json (regions.siangjang); content/history/polo/journey.json (stations n=27); content/history/polo/dossier.md (Gewalt, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 6); web/static/story/polo/story.json (facts); web/static/story/quellen.md (polo, scene 6)",
+      "used_in": "content/scenarios/polo/spec.json (regions.siangjang); content/scenarios/polo/journey.json (stations n=27); content/scenarios/polo/dossier.md (Gewalt, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 6); content/scenarios/polo/film/story.json (facts); web/static/story/quellen.md (polo, scene 6)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 2 (Yule-Cordier 3rd ed., Book II, Ch. LXX)",
@@ -494,7 +494,7 @@
     {
       "id": "c19",
       "claim": "Marco Polo's book states that he governed Yangzhou on the Grand Canal for three years by Kublai Khan's order, whereas Chinese records do not list him as governor and scholars interpret his role there as a minor official or salt-monopoly commissioner (or a manuscript confusion between 'held rule' and 'sojourned').",
-      "used_in": "content/history/polo/spec.json (regions.yangtschou); content/history/polo/journey.json (stations n=28); content/history/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 6); web/static/story/quellen.md (polo, scene 6)",
+      "used_in": "content/scenarios/polo/spec.json (regions.yangtschou); content/scenarios/polo/journey.json (stations n=28); content/scenarios/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 6); web/static/story/quellen.md (polo, scene 6)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 2 (Yule-Cordier 3rd ed., Book II, Ch. LXVIII)",
@@ -524,7 +524,7 @@
     {
       "id": "c20",
       "claim": "Marco Polo visited Hangzhou (Quinsay), the former Southern Song capital surrendered to the Mongols in 1276 and closely policed by Yuan garrisons, and accurately reported its canal network, craft guilds, and annual Yuan salt and commercial tax revenues.",
-      "used_in": "content/history/polo/spec.json (regions.hangtschou); content/history/polo/journey.json (stations n=29); content/history/polo/dossier.md (Verlauf in Phasen, Gewalt, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 6); web/static/story/quellen.md (polo, scene 6); content/history/polo/pictures.md (entry 15)",
+      "used_in": "content/scenarios/polo/spec.json (regions.hangtschou); content/scenarios/polo/journey.json (stations n=29); content/scenarios/polo/dossier.md (Verlauf in Phasen, Gewalt, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 6); web/static/story/quellen.md (polo, scene 6); content/scenarios/polo/pictures.md (entry 15)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 2 (Yule-Cordier 3rd ed., Book II, Chs. LXXVI–LXXVII)",
@@ -547,7 +547,7 @@
     {
       "id": "c21",
       "claim": "In early 1291 a diplomatic sea mission departed from Quanzhou (Zayton) for Persia with the Mongol princess Kököchin and Ilkhan Arghun's three envoys Oulatay, Apusca, and Coja—corroborated independently by a 1290 Yuan directive in the Yongle Dadian (naming the three envoys) and Rashid al-Din (recording Kököchin's arrival)—on what Polo's Prologue describes as fourteen four-masted junks carrying the Polos.",
-      "used_in": "content/history/polo/spec.json (regions.quantschou); content/history/polo/journey.json (party, stations n=30); content/history/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scenes 6, 7); web/static/story/polo/story.json (briefing, closing, facts); web/static/story/quellen.md (polo, scenes 6, 7); content/history/polo/pictures.md (entry 18)",
+      "used_in": "content/scenarios/polo/spec.json (regions.quantschou); content/scenarios/polo/journey.json (party, stations n=30); content/scenarios/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scenes 6, 7); content/scenarios/polo/film/story.json (briefing, closing, facts); web/static/story/quellen.md (polo, scenes 6, 7); content/scenarios/polo/pictures.md (entry 18)",
       "sources": [
         {
           "title": "A Chinese Source Bearing on Marco Polo's Departure from China and a Persian Source on his Arrival in Persia",
@@ -577,7 +577,7 @@
     {
       "id": "c22",
       "claim": "Sailing south from Quanzhou, the bridal fleet called at Champa (central Vietnam), passed the Malay Peninsula and Bintan into the Strait of Malacca—describing the kingdom of Locac, which modern scholars usually identify with Lavo/Lopburi in Siam while older commentators proposed Ligor on the Malay Peninsula—and reported spending five months fortified ashore at Samudra in northern Sumatra waiting for favourable monsoon winds.",
-      "used_in": "content/history/polo/spec.json (regions.champa, regions.ligor, regions.samudra); content/history/polo/journey.json (stations n=31, n=32, n=33); content/history/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 7); web/static/story/polo/story.json (facts); web/static/story/quellen.md (polo, scene 7)",
+      "used_in": "content/scenarios/polo/spec.json (regions.champa, regions.ligor, regions.samudra); content/scenarios/polo/journey.json (stations n=31, n=32, n=33); content/scenarios/polo/dossier.md (Verlauf in Phasen, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 7); content/scenarios/polo/film/story.json (facts); web/static/story/quellen.md (polo, scene 7)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 2 (Yule-Cordier 3rd ed., Book III, Chs. V, VII–X)",
@@ -607,7 +607,7 @@
     {
       "id": "c23",
       "claim": "Crossing the Bay of Bengal, the expedition called at Sri Lanka (Seilan), the Coromandel Coast (Maabar, where Polo described pearl diving and the St. Thomas pilgrimage shrine at Mylapore), and Kollam (Coilum) on the Malabar pepper coast.",
-      "used_in": "content/history/polo/spec.json (regions.seilan, regions.maabar, regions.kollam); content/history/polo/journey.json (stations n=34, n=35, n=36); content/history/polo/dossier.md (Verlauf in Phasen); web/static/story/polo/film.json (scene 7); web/static/story/quellen.md (polo, scene 7)",
+      "used_in": "content/scenarios/polo/spec.json (regions.seilan, regions.maabar, regions.kollam); content/scenarios/polo/journey.json (stations n=34, n=35, n=36); content/scenarios/polo/dossier.md (Verlauf in Phasen); content/scenarios/polo/film/film.json (scene 7); web/static/story/quellen.md (polo, scene 7)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 2 (Yule-Cordier 3rd ed., Book III, Chs. XIV–XVIII, XXII)",
@@ -637,7 +637,7 @@
     {
       "id": "c24",
       "claim": "Along the northwestern Indian Ocean approach to the Persian Gulf, Book III describes piracy off western India, Cambay (Khambhat) in Gujarat, Kech-Makran (Kesmacoran), and the fortified Omani port of Qalhat (Calatu) controlling the Gulf entrance for Hormuz, though whether the Polos' ships anchored at Qalhat is disputed.",
-      "used_in": "content/history/polo/spec.json (regions.cambay, regions.makran, regions.qalhat); content/history/polo/journey.json (stations n=37, n=38, n=39); content/history/polo/dossier.md (Verlauf in Phasen, Gewalt, Was in der Forschung umstritten ist, Spielbarkeit); web/static/story/polo/film.json (scene 8); web/static/story/quellen.md (polo, scene 8)",
+      "used_in": "content/scenarios/polo/spec.json (regions.cambay, regions.makran, regions.qalhat); content/scenarios/polo/journey.json (stations n=37, n=38, n=39); content/scenarios/polo/dossier.md (Verlauf in Phasen, Gewalt, Was in der Forschung umstritten ist, Spielbarkeit); content/scenarios/polo/film/film.json (scene 8); web/static/story/quellen.md (polo, scene 8)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 2 (Yule-Cordier 3rd ed., Book III, Chs. XXV, XXVIII, XXX, XXXIX–XL)",
@@ -667,7 +667,7 @@
     {
       "id": "c25",
       "claim": "When the fleet reached Old Hormuz around 1293, Ilkhan Arghun had already died (March 1291), so under his brother, the reigning Ilkhan Gaykhatu (r. 1291–1295), Princess Kököchin was sent to Arghun's son Ghazan; Marco Polo's Prologue claims that of roughly 600 passengers beside sailors only eighteen survived and only Coja among the three envoys, whereas the casualty figure cannot be verified and Rashid al-Din connects Kököchin's delivery with Abishqa.",
-      "used_in": "content/history/polo/spec.json (regions.hormus); content/history/polo/journey.json (stations n=40); content/history/polo/dossier.md (Verlauf in Phasen, Gewalt, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 8); web/static/story/quellen.md (polo, scene 8)",
+      "used_in": "content/scenarios/polo/spec.json (regions.hormus); content/scenarios/polo/journey.json (stations n=40); content/scenarios/polo/dossier.md (Verlauf in Phasen, Gewalt, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 8); web/static/story/quellen.md (polo, scene 8)",
       "sources": [
         {
           "title": "GAYḴĀTŪ KHAN",
@@ -697,7 +697,7 @@
     {
       "id": "c26",
       "claim": "Carrying four golden tablets of authority (paiza) from Ilkhan Gaykhatu, the Polos travelled overland from Tabriz to Trebizond—where officials of Emperor John II Megas Komnenos confiscated merchandise worth roughly 4,000 hyperpyra, as attested in uncle Matteo (Maffeo) Polo's Venetian testament of 6 February 1310—and sailed via Constantinople and Negroponte back to Venice in 1295.",
-      "used_in": "content/history/polo/spec.json (regions.trapezunt, regions.konstantinopel, regions.negroponte); content/history/polo/journey.json (stations n=42, n=43, n=44, n=45, n=46); content/history/polo/dossier.md (Verlauf in Phasen, Gewalt); web/static/story/polo/film.json (scenes 8, 9); web/static/story/polo/story.json (facts); web/static/story/quellen.md (polo, scenes 8, 9)",
+      "used_in": "content/scenarios/polo/spec.json (regions.trapezunt, regions.konstantinopel, regions.negroponte); content/scenarios/polo/journey.json (stations n=42, n=43, n=44, n=45, n=46); content/scenarios/polo/dossier.md (Verlauf in Phasen, Gewalt); content/scenarios/polo/film/film.json (scenes 8, 9); content/scenarios/polo/film/story.json (facts); web/static/story/quellen.md (polo, scenes 8, 9)",
       "sources": [
         {
           "title": "Marco Polo: The Description of the World, Volume 1 (ed. and tr. A. C. Moule and Paul Pelliot)",
@@ -727,7 +727,7 @@
     {
       "id": "c27",
       "claim": "Captured during the Venetian-Genoese war and imprisoned in Genoa around 1298, Marco Polo collaborated with fellow prisoner Rustichello da Pisa to compose his account in Franco-Italian under the title Le Devisement du Monde (later known as Il Milione).",
-      "used_in": "content/history/polo/journey.json (stations n=46); content/history/polo/dossier.md (Entstehung des Berichts, Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 9); web/static/story/polo/story.json (briefing, closing); web/static/story/quellen.md (polo, scene 9)",
+      "used_in": "content/scenarios/polo/journey.json (stations n=46); content/scenarios/polo/dossier.md (Entstehung des Berichts, Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 9); content/scenarios/polo/film/story.json (briefing, closing); web/static/story/quellen.md (polo, scene 9)",
       "sources": [
         {
           "title": "The Travels of Marco Polo — Volume 1 (Yule-Cordier 3rd ed., Prologue, Ch. I & Introductory Notices)",
@@ -750,7 +750,7 @@
     {
       "id": "c28",
       "claim": "In his Latin testament dictated in Venice on 9 January 1324 (1323 more veneto) hours before his death between 8 and 9 January 1324, Marco Polo freed his enslaved Tatar servant Peter (Petrus Tartarus)—brought within the late-medieval Black Sea and Inner Asian slave trade—and bequeathed him 100 Venetian lire, while post-mortem inventories listed Asian textiles, musk, and a golden tablet of command.",
-      "used_in": "content/history/polo/dossier.md (Entstehung des Berichts, Gewalt, Zwangsarbeit und Sklaverei); web/static/story/polo/film.json (scene 9); web/static/story/polo/story.json (closing, facts); web/static/story/quellen.md (polo, scene 9)",
+      "used_in": "content/scenarios/polo/dossier.md (Entstehung des Berichts, Gewalt, Zwangsarbeit und Sklaverei); content/scenarios/polo/film/film.json (scene 9); content/scenarios/polo/film/story.json (closing, facts); web/static/story/quellen.md (polo, scene 9)",
       "sources": [
         {
           "title": "Marco Polo's Will (9 January 1324, Biblioteca Nazionale Marciana, Cod. Lat. V, 58 [=2437], n. 33, tr. and ed. Hannah Barker)",
@@ -780,7 +780,7 @@
     {
       "id": "c29",
       "claim": "Although Frances Wood argued in 1995 from omissions (tea, foot-binding, calligraphy, the Great Wall) and silence in Chinese dynastic biographies that Marco Polo never reached China, historians Igor de Rachewiltz, Morris Rossabi, and Hans Ulrich Vogel refuted her thesis by explaining his Mongol-Persian court milieu, noting that the stone Ming Great Wall postdated the thirteenth century, and proving firsthand knowledge of Yuan currencies, salt monopolies, and revenues.",
-      "used_in": "content/history/polo/dossier.md (Was in der Forschung umstritten ist); web/static/story/polo/film.json (scene 9); web/static/story/polo/story.json (closing, facts); web/static/story/quellen.md (polo, scene 9); content/history/polo/pictures.md (entry 25)",
+      "used_in": "content/scenarios/polo/dossier.md (Was in der Forschung umstritten ist); content/scenarios/polo/film/film.json (scene 9); content/scenarios/polo/film/story.json (closing, facts); web/static/story/quellen.md (polo, scene 9); content/scenarios/polo/pictures.md (entry 25)",
       "sources": [
         {
           "title": "F. Wood's Did Marco Polo Go to China? A Critical Appraisal",
@@ -810,7 +810,7 @@
     {
       "id": "c30",
       "claim": "Surviving late-thirteenth-century Yuan envoy safe-conduct tablets (paiza) inscribed in Phags-pa script ('By the strength of Eternal Heaven, an edict of the Emperor; he who has not respect shall be guilty') and surviving 1287 Zhiyuan Tongxing Baochao mulberry-bark banknotes with bronze printing plates corroborate Marco Polo's material descriptions of Mongol authority tablets and Yuan paper money.",
-      "used_in": "web/static/story/polo/film.json (scenes 4, 5, 8); web/static/story/polo/story.json (facts); content/history/polo/pictures.md (entries 11, 12); web/static/story/quellen.md (polo, scenes 4, 5, 8)",
+      "used_in": "content/scenarios/polo/film/film.json (scenes 4, 5, 8); content/scenarios/polo/film/story.json (facts); content/scenarios/polo/pictures.md (entries 11, 12); web/static/story/quellen.md (polo, scenes 4, 5, 8)",
       "sources": [
         {
           "title": "Safe Conduct Pass (Paiza) with Inscription in Phakpa Script (Object 1993.256)",
@@ -840,7 +840,7 @@
     {
       "id": "c31",
       "claim": "No autograph manuscript from Genoa (1298) survives; the text is preserved in roughly 140 to 150 medieval manuscripts across diverging redactions, with the early-fourteenth-century Franco-Italian codex BnF MS Français 1116 standing closest to the original while fifteenth-century luxury manuscripts such as BnF MS Français 2810 (c. 1410–1412) and Bodleian MS. Bodl. 264 (c. 1400) illustrate Asia in European Gothic style.",
-      "used_in": "web/static/story/polo/story.json (facts, closing); content/history/polo/pictures.md (entries 1, 3, 10, 13, 20, 24); content/history/polo/dossier.md (Quellen); web/static/story/quellen.md (polo, scene 9)",
+      "used_in": "content/scenarios/polo/film/story.json (facts, closing); content/scenarios/polo/pictures.md (entries 1, 3, 10, 13, 20, 24); content/scenarios/polo/dossier.md (Quellen); web/static/story/quellen.md (polo, scene 9)",
       "sources": [
         {
           "title": "Marco Polo, Devisement du monde (Manuscrit Français 1116)",
@@ -870,7 +870,7 @@
     {
       "id": "c32",
       "claim": "Abraham Cresques's Catalan Atlas of 1375 (BnF Espagnol 30) drew directly on Marco Polo's Devisement du Monde to depict Inner Asian caravan routes, cities of Cathay, and multi-masted Indian Ocean junks for European cartography.",
-      "used_in": "content/history/polo/pictures.md (entries 8, 17, 21)",
+      "used_in": "content/scenarios/polo/pictures.md (entries 8, 17, 21)",
       "sources": [
         {
           "title": "Abraham Cresques, Atlas catalan (Manuscrit Espagnol 30)",
@@ -893,7 +893,7 @@
     {
       "id": "c33",
       "claim": "Contemporary thirteenth-century visual works independently document realities described along Polo's route, including Yahya ibn Mahmud al-Wasiti's 1237 Baghdad painting of a plank-stitched Gulf/Indian Ocean ship without iron nails (BnF MS Arabe 5847, fol. 119v) and Liu Guandao's 1280 court scroll portraying Kublai Khan on a hunt.",
-      "used_in": "content/history/polo/pictures.md (entries 6, 9)",
+      "used_in": "content/scenarios/polo/pictures.md (entries 6, 9)",
       "sources": [
         {
           "title": "Al-Hariri, Maqamat, illustrated by Yahya ibn Mahmud al-Wasiti (Manuscrit Arabe 5847, dated 634 AH / 1237 CE)",
@@ -923,7 +923,7 @@
     {
       "id": "c34",
       "claim": "Around 1320 the Genoese-Venetian cartographer Pietro Vesconte drew a detailed urban and harbour plan of Crusader Acre (Civitas Acon sive Ptolomayda, reflecting its pre-1291 fortifications) for Marino Sanudo Torsello's treatise Liber secretorum fidelium crucis.",
-      "used_in": "content/history/polo/pictures.md (entry 2)",
+      "used_in": "content/scenarios/polo/pictures.md (entry 2)",
       "sources": [
         {
           "title": "VESCONTE, Pietro (Dizionario Biografico degli Italiani, Vol. 99, 2020)",
@@ -946,7 +946,7 @@
     {
       "id": "c35",
       "claim": "Thirteenth-century Iranian ceramic workshops in Kashan produced dated luster-painted stonepaste star tiles (such as Met Object 40.181.1, dated A.H. 608 / 1211–1212 CE) representative of Persian urban decorative culture before and during the Ilkhanid period.",
-      "used_in": "content/history/polo/pictures.md (entry 4)",
+      "used_in": "content/scenarios/polo/pictures.md (entry 4)",
       "sources": [
         {
           "title": "Luster Star-Shaped Tile (Object 40.181.1, dated 608 AH / 1211–12 CE)",
@@ -969,7 +969,7 @@
     {
       "id": "c36",
       "claim": "Rashid al-Din's universal history Jami' al-tawarikh (composed c. 1300–1310 in Ilkhanid Tabriz) was illustrated in early-fifteenth-century Timurid Herat manuscripts such as BnF Supplément persan 1113 (c. 1430–1434), including miniatures of Hülegü's 1258 siege of Baghdad and Ilkhan Ghazan's court.",
-      "used_in": "content/history/polo/pictures.md (entries 5, 22)",
+      "used_in": "content/scenarios/polo/pictures.md (entries 5, 22)",
       "sources": [
         {
           "title": "Rašīd al-Dīn Faẓl-ullāh Hamadānī, Ğāmiʿ al-tavārīḫ (Manuscrit Supplément persan 1113)",
@@ -992,7 +992,7 @@
     {
       "id": "c37",
       "claim": "Surviving Yuan-era and Yuan-tradition works in the Metropolitan Museum of Art include a fourteenth-century gold-woven silk lampas ('Cloth of Gold' / nasij, Object 2001.595), a fourteenth-century jiehua architectural handscroll after Wang Zhenpeng (Dragon Boat Regatta on Jinming Lake, Object 66.174a), and a Ming- or Qing-dynasty handscroll copy attributed to Yuan scholar-official Zhao Mengfu (1254–1322, Eight Horses, Object 47.18.97).",
-      "used_in": "content/history/polo/pictures.md (entries 7, 14, 16)",
+      "used_in": "content/scenarios/polo/pictures.md (entries 7, 14, 16)",
       "sources": [
         {
           "title": "\"Cloth of Gold\" with Medallions (Object 2001.595) & Dragon Boat Regatta on Jinming Lake (Object 66.174a)",
@@ -1022,7 +1022,7 @@
     {
       "id": "c38",
       "claim": "In Tamil Nadu on the Coromandel coast—the region Marco Polo visited in 1292 and described as Maabar—Chola-period workshops (c. 850–1280) cast lost-wax copper-alloy Hindu temple sculptures such as Shiva as Lord of Dance (Nataraja, Met Object 1987.80.1, late eleventh century).",
-      "used_in": "content/history/polo/pictures.md (entry 19)",
+      "used_in": "content/scenarios/polo/pictures.md (entry 19)",
       "sources": [
         {
           "title": "Shiva as Lord of Dance (Nataraja) (Object 1987.80.1)",
@@ -1045,7 +1045,7 @@
     {
       "id": "c39",
       "claim": "The monastic church of Hagia Sophia at Trebizond (Trabzon) was built between 1238 and 1263 under Emperor Manuel I Megas Komnenos and stood at the Black Sea capital when the Polos passed through Trebizond in late 1294.",
-      "used_in": "content/history/polo/pictures.md (entry 23)",
+      "used_in": "content/scenarios/polo/pictures.md (entry 23)",
       "sources": [
         {
           "title": "Empire of Trebizond",
@@ -1068,7 +1068,7 @@
     {
       "id": "c40",
       "claim": "Between the dike breaches of 1194 and the 1850s—spanning the entire Yuan period (1271–1295)—the lower Yellow River (Huang He, Marco Polo's Caramoran) flowed south of the Shandong Peninsula through the Huai River basin near Huai'an into the Yellow Sea rather than north into the Bohai Sea.",
-      "used_in": "content/history/polo/spec.json (features: Gelber Fluss (Huang He))",
+      "used_in": "content/scenarios/polo/spec.json (features: Gelber Fluss (Huang He))",
       "sources": [
         {
           "title": "Yellow River",

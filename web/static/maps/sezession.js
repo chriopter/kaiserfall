@@ -1,0 +1,1 @@
+../../../content/scenarios/sezession/map.js

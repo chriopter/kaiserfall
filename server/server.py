@@ -95,6 +95,9 @@ import worlds
 # === config ===
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATIC = os.environ.get('BOLLWERK_STATIC', os.path.join(HERE, '..', 'web', 'static'))
+# the scenarios and the computer players (content/scenarios, content/bots): web/static leads into them by relative links
+# (tools/content.py), so content/ lies beside web/ (in the container: /site and /content); only these links may leave STATIC
+CONTENT = os.environ.get('BOLLWERK_CONTENT', os.path.join(STATIC, '..', '..', 'content'))
 DATA = os.environ.get('BOLLWERK_DATA', os.path.join(HERE, '..', 'data'))
 SCHEMA = os.path.join(HERE, 'schema')
 PORT = int(os.environ.get('BOLLWERK_PORT', '8788'))
@@ -4194,7 +4197,7 @@ def site_stamp():
 def site_hash():
     h, seen = hashlib.sha256(), {}
     root = os.path.realpath(STATIC)
-    for folder, dirs, files in os.walk(root):
+    for folder, dirs, files in os.walk(root, followlinks=True):           # the links into content/ too (tools/content.py)
         dirs[:] = sorted(d for d in dirs if d != 'vendor')
         for fn in sorted(files):
             if fn.endswith(('.js', '.css', '.wasm')) or (fn.endswith('.json') and os.path.basename(folder) == 'lang'):
@@ -4203,7 +4206,7 @@ def site_hash():
                 except OSError:
                     continue
                 h.update(('%s/%s:%d:%d;' % (folder, fn, st.st_mtime_ns, st.st_size)).encode())
-                seen[os.path.join(folder, fn)] = (st.st_mtime_ns, st.st_size)
+                seen[os.path.realpath(os.path.join(folder, fn))] = (st.st_mtime_ns, st.st_size)
     return h.hexdigest()[:10].encode(), seen
 
 
@@ -4302,9 +4305,9 @@ def resolve(url_path):
     segs = [s for s in path.split('/') if s]
     if any(s.startswith('.') for s in segs) or len(path) > 300:
         return None
-    root = os.path.realpath(STATIC)
+    root, content = os.path.realpath(STATIC), os.path.realpath(CONTENT)
     full = os.path.realpath(os.path.join(root, *segs))
-    if full != root and not full.startswith(root + os.sep):
+    if full != root and not full.startswith(root + os.sep) and not full.startswith(content + os.sep):
         return None
     if os.path.isdir(full):
         if not path.endswith('/'):

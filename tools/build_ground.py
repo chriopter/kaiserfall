@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The real land under and around the game's maps: web/static/maps/ground/, three small pictures per map. The rules know
+"""The real land under and around the game's maps: content/scenarios/<id>/ground*.webp (/maps/ground/<id>*.webp), three small pictures per map. The rules know
 nothing of them; the maps' cells stay as they are.
 
   Natural Earth 50m land and lakes (tools/ne_50m_*.geojson, public domain) ─┐
@@ -27,7 +27,7 @@ from PIL import Image, ImageDraw
 from scipy import ndimage as nd
 
 HERE = pathlib.Path(__file__).resolve().parent
-MAPS = HERE.parent / "web" / "static" / "maps"
+SCENARIOS = HERE.parent / "content" / "scenarios"      # <id>/map.js in, <id>/ground.webp, ground-nah.webp, ground-fern.webp out
 R, M, AROUND, SQ3 = 4, 14, 110, math.sqrt(3)
 FAR = 6                              # texels per unit of the world around; 2 looked like blocks from close by
 NEAR = {"welt": 12, "weltkrieg": 16, "mittelmeer": 16, "mesopotamien": 16, "nordamerika": 16, "kosovo": 16, "europa1939": 16, "vietnam": 16, "odyssee": 16, "polo": 16, "zhenghe": 16, "bauernkrieg": 16, "napoleon": 16, "dreissig": 16, "ibnbattuta": 16, "xuanzang": 16, "sezession": 16, "imjin": 16, "peloponnes": 16, "mongolen": 16}
@@ -184,14 +184,14 @@ def blend(light, wide, near):
 
 # === build ===
 def save(name, grey, alpha, q):
-    (MAPS / "ground").mkdir(exist_ok=True); f = MAPS / "ground" / f"{name}.webp"
+    mid, _, part = name.partition("-"); f = SCENARIOS / mid / f"ground{'-' + part if part else ''}.webp"
     g, a = (Image.fromarray(np.round(v).astype(np.uint8)) for v in (grey, alpha))
     Image.merge("LA", [g, a]).convert("RGBA").save(f, "WEBP", quality=q, method=6, exact=True, alpha_quality=100)
-    print("  ", f.name, g.size, f.stat().st_size, "bytes")
+    print("  ", f.relative_to(SCENARIOS), g.size, f.stat().st_size, "bytes")
 
 
 def build(mid, dem):
-    text = (MAPS / f"{mid}.js").read_text(encoding="utf-8")
+    text = (SCENARIOS / mid / "map.js").read_text(encoding="utf-8")
     m = json.loads(text[text.index("export const MAP = ") + 19:].strip().rstrip(";")); print(mid)
     earth = Heights(dem, "erde"); own = earth if FROM.get(mid, mid) in ("welt", "erde") else Heights(dem, FROM.get(mid, mid))
     near = Window(m, M, NEAR[mid]); land = near_land = widen(near, near.land()); high = own.at(near.lon, near.lat); f = near.k // R
@@ -208,3 +208,4 @@ def build(mid, dem):
 
 if __name__ == "__main__":
     for mid in sys.argv[2:] or NEAR: build(mid, pathlib.Path(sys.argv[1]))
+    import build_map; build_map.links()                  # a new map's pictures: their addresses (tools/content.py)

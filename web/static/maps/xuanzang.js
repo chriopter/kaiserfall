@@ -1,0 +1,1 @@
+../../../content/scenarios/xuanzang/map.js

@@ -1,10 +1,10 @@
 # Prüfung A (unabhängig): Der Vietnamkrieg (`vietnam`)
 
-Stand 2026-12-16 (vervollständigte und gegengeprüfte Fassung). Geprüft wurden `web/static/story/vietnam/film.json`, `web/static/story/vietnam/story.json`,
-`content/history/vietnam/spec.json`, `content/history/vietnam/dossier.md` und, soweit sie Belege für diese Dateien
-angibt, `content/history/vietnam/sources.json`. Eine Datei `content/history/vietnam/journey.*` gibt es in dieser
+Stand 2026-12-16 (vervollständigte und gegengeprüfte Fassung). Geprüft wurden `content/scenarios/vietnam/film/film.json`, `content/scenarios/vietnam/film/story.json`,
+`content/scenarios/vietnam/spec.json`, `content/scenarios/vietnam/dossier.md` und, soweit sie Belege für diese Dateien
+angibt, `content/scenarios/vietnam/sources.json`. Eine Datei `content/scenarios/vietnam/journey.*` gibt es in dieser
 Kopie nicht (gesucht: `.md`, `.json`, `.jsonl`, `.yaml`, `.txt`); dazu gibt es also nichts zu prüfen. Außer dieser Datei
-(`content/history/vietnam/check-a.md`) wurde nichts geändert.
+(`content/scenarios/vietnam/check-a.md`) wurde nichts geändert.
 
 ## Vorgehen und Grenzen
 

@@ -1,0 +1,1 @@
+../../../content/scenarios/kosovo/map.js

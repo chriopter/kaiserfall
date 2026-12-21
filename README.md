@@ -34,7 +34,6 @@
 | `core/src/bin/` | referee for the server, the tournament, training and measuring |
 | `core/wasm/` | builds the core for the browser and the referee |
 | `core/land/` | the terrain, computed for the page (WebAssembly) |
-| `web/static/nets/` | the trained nets, every version kept |
 
 **🎮 Game** · `web/static/`
 
@@ -43,8 +42,8 @@
 | `game.js`, `engine.js`, `game-core.js` | the page's door to the core, which runs in a worker |
 | `view.js`, `gfx/` | the 3D board: land, sea, armies, battles |
 | `sfx/` | sound effects, music and ambience |
-| `maps/` | the maps, their editions and pictures |
-| `story/` | per scenario: film, narration, sources (`quellen.md`) |
+| `maps/` | the maps' loader, list and editions; each map's file and pictures are its scenario's (`content/scenarios/`) |
+| `story/` | the films' player; each film is its scenario's |
 | `tutorial/`, `lang/` | the tutorial; English, Deutsch, 日本語 |
 
 **🌐 Web** · `web/static/`
@@ -69,8 +68,8 @@
 
 | Folder | What it does |
 |---|---|
-| `content/history/` | per scenario: dossier, sources, two independent checks |
-| `content/fiction/` | the invented worlds |
+| `content/scenarios/<id>/` | one scenario, all of it: spec or drawing, dossier, sources, two independent checks, film, pictures and credits, narration, translations, the built map |
+| `content/bots/<id>/` | one computer player: who he is in every language, his portrait, his current net and where it comes from, his banter; older nets in `content/bots/archive/` |
 | `tools/` | builds maps, films, music, narration; deploys |
 | `tests/` | rules, server, maps, films, languages, old games |
 
@@ -78,7 +77,7 @@
 
 ## History, sourced
 
-Scenarios written with AI, every fact sourced and double-checked, sources per scenario in `web/static/story/<scenario>/quellen.md`. Found a mistake? [Open an issue](https://github.com/chriopter/kaiserfall/issues).
+Scenarios written with AI, every fact sourced and double-checked, sources per scenario in `content/scenarios/<scenario>/`. Found a mistake? [Open an issue](https://github.com/chriopter/kaiserfall/issues).
 
 ## About / License
 

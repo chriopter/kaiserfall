@@ -1,6 +1,6 @@
 # Historische Bilder: Die Reisen des Ibn Battuta (`ibnbattuta`)
 
-Auswahl von 22 geprüften Bildquellen (mindestens zwei je Szene) für den Film `web/static/story/ibnbattuta/film.json` (Stand: 16. Dezember 2026). Alle aufgeführten Werke sind entweder gemeinfrei (Urheber seit mehr als 70 Jahren verstorben und in den Vereinigten Staaten gemeinfrei) oder vom jeweiligen Museum bzw. Urheber ausdrücklich unter `CC0 1.0` oder `CC BY-SA 4.0` auf der Dateiseite freigegeben. Wo ein Bild deutlich später entstand oder nachmittelalterliche Bauzustände und europäische Idealisierungen zeigt, nennt die Bildunterschrift dies ausdrücklich. Es wurden keine Dateien heruntergeladen.
+Auswahl von 22 geprüften Bildquellen (mindestens zwei je Szene) für den Film `content/scenarios/ibnbattuta/film/film.json` (Stand: 16. Dezember 2026). Alle aufgeführten Werke sind entweder gemeinfrei (Urheber seit mehr als 70 Jahren verstorben und in den Vereinigten Staaten gemeinfrei) oder vom jeweiligen Museum bzw. Urheber ausdrücklich unter `CC0 1.0` oder `CC BY-SA 4.0` auf der Dateiseite freigegeben. Wo ein Bild deutlich später entstand oder nachmittelalterliche Bauzustände und europäische Idealisierungen zeigt, nennt die Bildunterschrift dies ausdrücklich. Es wurden keine Dateien heruntergeladen.
 
 | Szene / Satz | Was es zeigt (deutsche Bildunterschrift) | Urheber (Lebensdaten) | Jahr | Seiten-URL | Direkte Datei-URL | Lizenz (wörtlich laut Seite) | Warum nutzbar |
 | --- | --- | --- | --- | --- | --- | --- | --- |

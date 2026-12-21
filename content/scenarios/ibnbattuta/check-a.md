@@ -1,13 +1,13 @@
 # CHECK A — Unabhängige Prüfung: Die Reisen des Ibn Battuta (`ibnbattuta`)
 
 Geprüft wurden alle Sachaussagen, Daten, Koordinaten, Routen und Quellenangaben in:
-- `web/static/story/ibnbattuta/film.json`
-- `web/static/story/ibnbattuta/story.json`
-- `web/static/story/ibnbattuta/direction.json` (Karten-, Etappen- und Routenprüfung)
-- `content/history/ibnbattuta/spec.json`
-- `content/history/ibnbattuta/dossier.md`
-- `content/history/ibnbattuta/journey.json`
-- `content/history/ibnbattuta/sources.json` (Abgleich der Belegstellen und URLs)
+- `content/scenarios/ibnbattuta/film/film.json`
+- `content/scenarios/ibnbattuta/film/story.json`
+- `content/scenarios/ibnbattuta/film/direction.json` (Karten-, Etappen- und Routenprüfung)
+- `content/scenarios/ibnbattuta/spec.json`
+- `content/scenarios/ibnbattuta/dossier.md`
+- `content/scenarios/ibnbattuta/journey.json`
+- `content/scenarios/ibnbattuta/sources.json` (Abgleich der Belegstellen und URLs)
 
 Die Sachprüfung erfolgte unabhängig über eigene Web- und Primärtextrecherchen (Gibb-Ausgaben, UC Berkeley ORIAS, Encyclopædia Britannica, Encyclopædia Iranica, BnF Gallica, Library of Congress, Met Museum, UNESCO, Fachliteratur), bevor die angegebenen Quellenlinks kontrolliert wurden.
 
@@ -16,7 +16,7 @@ Die Sachprüfung erfolgte unabhängig über eigene Web- und Primärtextrecherche
 ## 1. Fehler (`errors`)
 
 ### E1. Vater und Sohn starben nicht am Schwarzen Tod von 1348 (`dossier.md`)
-- **Fundstelle:** `content/history/ibnbattuta/dossier.md`, Zeile 46 (*Der Schwarze Tod (1348–1350)*):
+- **Fundstelle:** `content/scenarios/ibnbattuta/dossier.md`, Zeile 46 (*Der Schwarze Tod (1348–1350)*):
   > „Der Seuche fielen unter anderem sein Vater, ein Sohn und wenige Monate vor seiner Heimkehr nach Tanger auch seine Mutter zum Opfer; Marrakesch fand er 1350 weitgehend verödet vor [1][27][28].“
 - **Befund:** Sachlich falsch. Nach Ibn Battutas eigenem Bericht in der *Rihla* erfuhr er 1348 in Damaskus von einem Gelehrten aus Tanger, dass sein Vater bereits **fünfzehn Jahre zuvor** (um 1333/1334) gestorben war, und ein weiterer Reisender berichtete ihm, dass ein in Damaskus zurückgelassener Sohn (geb. 1326) im Alter von zehn bzw. zwölf Jahren (um 1336–1338) verstorben sei. Weder sein Vater noch dieser Sohn fielen der Pest von 1348 zum Opfer; allein seine Mutter starb wenige Monate vor seiner Rückkehr nach Tanger (1349) an der Pest. (In `film.json`, Szene 8 Satz 3, und `journey.json`, `n=56`, stehen die Todesfälle korrekt ohne explizite Pestzuschreibung, sind aber durch den Kontext missverständlich platziert.)
 - **Belege:**
@@ -27,8 +27,8 @@ Die Sachprüfung erfolgte unabhängig über eigene Web- und Primärtextrecherche
 
 ### E2. Unterbringung in Mogadischu im „Palast“ statt im Studentenhaus (`journey.json`, `film.json`)
 - **Fundstelle:**
-  - `content/history/ibnbattuta/journey.json`, `n=12` (Zeile 147): „Als Rechtsgelehrter wurde er im Palast des Sultans untergebracht und feierlich bewirtet.“
-  - `web/static/story/ibnbattuta/film.json`, Szene 3 Satz 1 (Zeile 34): „Über Zeila am Horn von Afrika erreicht er die Hafenstadt Mogadischu, die feine Gewebe ausführt und ihn als Rechtsgelehrten im Palast bewirtet.“
+  - `content/scenarios/ibnbattuta/journey.json`, `n=12` (Zeile 147): „Als Rechtsgelehrter wurde er im Palast des Sultans untergebracht und feierlich bewirtet.“
+  - `content/scenarios/ibnbattuta/film/film.json`, Szene 3 Satz 1 (Zeile 34): „Über Zeila am Horn von Afrika erreicht er die Hafenstadt Mogadischu, die feine Gewebe ausführt und ihn als Rechtsgelehrten im Palast bewirtet.“
 - **Befund:** Ungenau bzw. fehlerhaft in `journey.json`. In Mogadischu wurde Ibn Battuta als Rechtsgelehrter zunächst dem Sultan (Scheich Abu Bakr) im Palast vorgestellt; der Herrscher wies ihm als Quartier jedoch ausdrücklich das **Studentenhaus** (*dar al-talaba*, ein Gästehaus für Religionsschüler in Palastnähe) zu und ließ ihm die Speisen aus der Palastküche dorthin senden. Er wohnte also nicht im Palast selbst.
 - **Belege:**
   - https://sourcebooks.fordham.edu/source/1354-ibnbattuta.asp
@@ -42,8 +42,8 @@ Die Sachprüfung erfolgte unabhängig über eigene Web- und Primärtextrecherche
 
 ### E3. Widerspruch zu Gibraltar 1350: tatsächlicher Verteidigungszug vs. Reise nach Ende der Belagerung (`dossier.md`, `spec.json`)
 - **Fundstelle:**
-  - `content/history/ibnbattuta/dossier.md`, Zeile 37: „1350 setzte er zur Verteidigung Gibraltars nach Al-Andalus über und bereiste Ronda, Málaga und das nasridische Granada [1][28].“
-  - `content/history/ibnbattuta/spec.json`, Zeile 318 (`granada`): „Nach einem Zug zur Verteidigung Gibraltars besuchte Ibn Battuta 1350 das nasridische Granada…“
+  - `content/scenarios/ibnbattuta/dossier.md`, Zeile 37: „1350 setzte er zur Verteidigung Gibraltars nach Al-Andalus über und bereiste Ronda, Málaga und das nasridische Granada [1][28].“
+  - `content/scenarios/ibnbattuta/spec.json`, Zeile 318 (`granada`): „Nach einem Zug zur Verteidigung Gibraltars besuchte Ibn Battuta 1350 das nasridische Granada…“
 - **Befund:** Widerspruch innerhalb des Szenarios und Verwechslung von Absicht und Ereignis. `film.json` (Szene 8 Satz 4) und `journey.json` (`n=63`) stellen korrekt dar, dass Ibn Battuta erst **nach dem Pesttod König Alfons’ XI. von Kastilien** (26. März 1350) übersetzte, als die Belagerung bereits aufgehoben und Gibraltar außer Gefahr war. Er hatte sich in Marokko zwar einer Freiwilligentruppe zur Verteidigung Gibraltars anschließen wollen, erkrankte aber zunächst bzw. traf erst nach dem Abzug des kastilischen Heeres ein; zu einer militärischen Verteidigung kam es für ihn nicht.
 - **Belege:**
   - https://orias.berkeley.edu/resources-teachers/travels-ibn-battuta/journey/al-andalus-and-morocco-1349-1350
@@ -55,7 +55,7 @@ Die Sachprüfung erfolgte unabhängig über eigene Web- und Primärtextrecherche
     > „Nachdem der Pesttod König Alfons’ XI. die Belagerung Gibraltars beendet hatte, besuchte Ibn Battuta 1350 das nasridische Granada und begegnete dort dem jungen Gelehrten Ibn Dschuzaiy, der später seine Rihla niederschrieb.“
 
 ### E4. Verbleib der Schiffe und Versklavten beim Sturm vor Calicut (`film.json`)
-- **Fundstelle:** `web/static/story/ibnbattuta/film.json`, Szene 6 Satz 1 (Zeile 70):
+- **Fundstelle:** `content/scenarios/ibnbattuta/film/film.json`, Szene 6 Satz 1 (Zeile 70):
   > „Im Pfefferhafen Calicut zerschellen die Dschunken der Gesandtschaft im Sturm; Gefährten, Geschenke und die versklavten Menschen an Bord ertrinken.“
 - **Befund:** Zu pauschal verkürzt. Nach Ibn Battutas Bericht wurden in Calicut zwei Schiffe beladen: Eine große Dschunke (mit den kaiserlichen Geschenken, den Gesandten und den vom Sultan entsandten Versklavten) zerschellte vor dem Hafen im Sturm; ein kleineres Begleitschiff (*Kakam*), das Ibn Battutas eigene Habe, seine Gefährten und versklavten Dienerinnen trug, ging im Hafen nicht unter, sondern wurde auf das offene Meer abgetrieben (und ging ihm später in Südostasien verloren). Es zerschellten also nicht pauschal „die Dschunken“ samt allen an Bord im Hafen.
 - **Belege:**
@@ -65,7 +65,7 @@ Die Sachprüfung erfolgte unabhängig über eigene Web- und Primärtextrecherche
   > „Im Pfefferhafen Calicut zerschellt die Hauptdschunke im Sturm, Geschenke und Versklavte ertrinken; das Schiff mit seiner Habe wird auf See abgetrieben.“
 
 ### E5. Fehlbehauptung über Inhalt von `dossier.md` (`sources.json`)
-- **Fundstelle:** `content/history/ibnbattuta/sources.json`, Anspruch `c15_delhi_qadi_muhammad_bin_tughluq_1334_1341`, Feld `note` (Zeile 444):
+- **Fundstelle:** `content/scenarios/ibnbattuta/sources.json`, Anspruch `c15_delhi_qadi_muhammad_bin_tughluq_1334_1341`, Feld `note` (Zeile 444):
   > „Note that the Rihla manuscript gives 743 AH (1342) while Dunn/ORIAS adjust departure from Delhi to summer 1341; both are explained in dossier.md.“
 - **Befund:** Falschangabe. `dossier.md` erklärt den Datierungsunterschied zwischen dem überlieferten Hijri-Datum (Safar 743 d. H. / Juli 1342) und der korrigierten Chronologie (Sommer 1341) an keiner Stelle, sondern nennt in Zeile 31 schlicht „1341“ (während die Überschrift von Etappe 5 „1333–1342“ und die von Etappe 6 „1342–1345“ angibt).
 - **Belege:**

@@ -2,12 +2,12 @@
 
 Checked: 2026-12-16  
 Files audited:
-- `web/static/story/mongolen/film.json`
-- `web/static/story/mongolen/story.json`
-- `content/history/mongolen/spec.json`
-- `content/history/mongolen/dossier.md`
-- `content/history/mongolen/sources.json`
-- `content/history/mongolen/journey.*`: **not present** in this repository copy (checked `.md`, `.json`, `.txt`, `.yaml`, `.html`, `.js`, `.mjs`, `.csv`, `.tsv`).
+- `content/scenarios/mongolen/film/film.json`
+- `content/scenarios/mongolen/film/story.json`
+- `content/scenarios/mongolen/spec.json`
+- `content/scenarios/mongolen/dossier.md`
+- `content/scenarios/mongolen/sources.json`
+- `content/scenarios/mongolen/journey.*`: **not present** in this repository copy (checked `.md`, `.json`, `.txt`, `.yaml`, `.html`, `.js`, `.mjs`, `.csv`, `.tsv`).
 
 **Method note:** Shell access and direct HTTP fetching are unavailable in this environment. Independent evidence for every factual claim was searched first via `search_web` against primary editions, scholarly encyclopedias, museum/archive collections, and academic histories (using Wikipedia only to locate better sources), and every URL cited in `dossier.md` and `sources.json` was subsequently checked via targeted `search_web` queries. Only URLs confirmed verbatim in `search_web` outputs are listed below.
 
@@ -16,7 +16,7 @@ Files audited:
 ## 1. Errors (with German replacements of similar length)
 
 ### E1. Size of the Kyzylkum desert column (1219–1220)
-- **Where:** `web/static/story/mongolen/film.json`, Scene 2, Sentence 3 (line 24):  
+- **Where:** `content/scenarios/mongolen/film/film.json`, Scene 2, Sentence 3 (line 24):  
   > *„Mit etwa 75 000 bis 150 000 Mann zieht der Khan durch die Wüste Kysylkum nach Buchara und Samarkand.“*
 - **Problem:** Modern military historians estimate 75,000–150,000 (commonly ~70,000–110,000 core and allied troops) for Chinggis Khan's **entire** 1219 invasion force across all Khwarazmian fronts—including the columns sent against Otrar (Chagatai and Ögedei), along the lower Syr Darya (Jochi), and toward Banakat/Khojend—as `story.json` (line 87) and `dossier.md` (line 83) state. The flanking column that actually crossed the Kyzylkum Desert with Chinggis Khan and Tolui to surprise Bukhara in February 1220 is estimated at roughly 30,000–50,000 men.
 - **German replacement (similar length):**  
@@ -26,7 +26,7 @@ Files audited:
   - *Encyclopædia Britannica*, „Genghis Khan“: https://www.britannica.com/biography/Genghis-Khan
 
 ### E2. Hülegü's personal role at Damascus (1260)
-- **Where:** `web/static/story/mongolen/film.json`, Scene 8, Sentence 3 (line 92):  
+- **Where:** `content/scenarios/mongolen/film/film.json`, Scene 8, Sentence 3 (line 92):  
   > *„Hülegü nimmt Anfang 1260 Aleppo und Damaskus ein, kehrt nach der Todesnachricht aber mit dem Hauptheer um.“*
 - **Problem:** Hülegü personally led the storming of Aleppo in January 1260, but did **not** personally take or enter Damascus. After Aleppo, he dispatched his general **Kitbuqa** southward, who received Damascus's peaceful surrender in March 1260 while Hülegü withdrew eastward toward Azerbaijan with most of the army (prompted both by Great Khan Möngke's death and Syrian summer pasture constraints).
 - **German replacement (similar length):**  
@@ -36,7 +36,7 @@ Files audited:
   - *Encyclopædia Britannica*, „Battle of Ain Jalut“: https://www.britannica.com/event/Battle-of-Ayn-Jalut
 
 ### E3. „Der letzte Jin-Herrscher“ committing suicide at Caizhou (1234)
-- **Where:** `content/history/mongolen/dossier.md`, line 40 (*Verlauf in Phasen*, Phase 2):  
+- **Where:** `content/scenarios/mongolen/dossier.md`, line 40 (*Verlauf in Phasen*, Phase 2):  
   > *„…erstürmten Mongolen und mit ihnen verbündete Truppen der Südlichen Song gemeinsam die letzte Zuflucht Caizhou, wo der letzte Jin-Herrscher Selbstmord beging [14][18][21].“*
 - **Problem:** Jin Emperor **Aizong** (r. 1224–1234) abdicated in Caizhou to his commander/relative **Wanyan Chenglin** (Emperor Mo) immediately before hanging himself; the *last* Jin emperor, Wanyan Chenglin, was killed in the fighting hours later during the final assault.
 - **German replacement (similar length):**  
@@ -46,7 +46,7 @@ Files audited:
   - *Encyclopædia Britannica*, „Jin dynasty“: https://www.britannica.com/topic/Jin-dynasty-China-Mongolia-1115-1234
 
 ### E4. All of Mesopotamia attributed to Abbasid Caliph al-Nasir in 1219
-- **Where:** `content/history/mongolen/spec.json`, line 127 (`regions["bagdad"]`):  
+- **Where:** `content/scenarios/mongolen/spec.json`, line 127 (`regions["bagdad"]`):  
   > `"name": "Mesopotamien (Bagdad)"`, `"note": "Eigenständiges Herrschaftsgebiet des Abbasiden-Kalifen an-Nasir, eines scharfen Rivalen Choresms; im Februar 1258 erstürmte Hülegü Bagdad und ließ Kalif al-Musta'sim töten."`
 - **Problem:** Direct Abbasid rule under Caliph al-Nasir (r. 1180–1225) encompassed central and southern Iraq (Baghdad, Wasit, Basra, Tikrit). Upper Mesopotamia (the Jazira, Mosul, Erbil, Diyar Bakr) was governed by Zengid/Lu'lu'id, Artuqid, and Ayyubid rulers, not directly by Baghdad.
 - **German replacement for `spec.json` line 127 `note` (similar length):**  

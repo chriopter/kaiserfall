@@ -8,7 +8,7 @@ Drei große Inseln und elf kleine liegen in einem warmen Meer, verbunden durch S
 
 ## Filmtext
 
-Wie in `web/static/story/piraten/film.json` (Regie daneben in `direction.json`, Bilder aus `pictures.json` hier im Ordner).
+Wie in `content/scenarios/piraten/film/film.json` (Regie daneben in `direction.json`, Bilder aus `shots.json` hier im Ordner).
 
 1. **Drei große, elf kleine**
    Fiktives Szenario: Die Kaperinseln fehlen auf jeder Seekarte. Drei große Inseln und elf kleine liegen hier in warmem Wasser. Ein Gesetz gibt es auch. Es reicht so weit wie die Kanonen von Fort Wacht.

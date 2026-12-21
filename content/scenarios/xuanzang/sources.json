@@ -3,7 +3,7 @@
     {
       "id": "c01",
       "claim": "Xuanzang departed Chang'an clandestinely without an imperial travel permit under Emperor Taizong's early Tang frontier ban, most securely dated to autumn 629 CE though an alternative textual tradition argues for 627 or 628 CE.",
-      "used_in": "content/history/xuanzang/spec.json (war, regions.changan.note); content/history/xuanzang/journey.json (start, stations n=1); content/history/xuanzang/dossier.md (Vorgeschichte, Was unter Historikern umstritten ist)",
+      "used_in": "content/scenarios/xuanzang/spec.json (war, regions.changan.note); content/scenarios/xuanzang/journey.json (start, stations n=1); content/scenarios/xuanzang/dossier.md (Vorgeschichte, Was unter Historikern umstritten ist)",
       "sources": [
         {
           "title": "Note sur la chronologie du voyage de Xuanzang (Journal Asiatique 298.1, 2010, pp. 157–168)",
@@ -33,7 +33,7 @@
     {
       "id": "c02",
       "claim": "Traveling west from Chang'an in 629 via Qinzhou and Lanzhou along the Hexi post corridor, Xuanzang reached Liangzhou, where according to Huili's biography he lectured on Buddhist scriptures for over a month until Governor Li Daliang ordered him back and Master Huiwei sent two disciples to help him slip further west by night.",
-      "used_in": "content/history/xuanzang/spec.json (regions.qinzhou.note, regions.liangzhou.note); content/history/xuanzang/journey.json (party, stations n=2, n=3); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.qinzhou.note, regions.liangzhou.note); content/scenarios/xuanzang/journey.json (party, stations n=2, n=3); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li, trans. Samuel Beal (Book I)",
@@ -63,7 +63,7 @@
     {
       "id": "c03",
       "claim": "Continuing along the Hexi Corridor through Suzhou (Jiuquan) to Guazhou near Dunhuang and the Yumen frontier fortifications, Xuanzang — according to Huili's biography — escaped arrest when clerk Li Chang destroyed the warrant, slipped past the Yumen beacon towers under arrow fire, and nearly died of thirst crossing the Moheyan Desert to Hami (Yiwu).",
-      "used_in": "content/history/xuanzang/spec.json (regions.suzhou.note, regions.dunhuang.note, regions.hami.note); content/history/xuanzang/journey.json (party, stations n=4, n=5, n=6); content/history/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.suzhou.note, regions.dunhuang.note, regions.hami.note); content/scenarios/xuanzang/journey.json (party, stations n=4, n=5, n=6); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
       "sources": [
         {
           "title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li, trans. Samuel Beal (Book I)",
@@ -93,7 +93,7 @@
     {
       "id": "c04",
       "claim": "At the Buddhist oasis kingdom of Gaochang (Qocho) in the Turfan Basin, Huili's biography records that King Qu Wentai initially tried to detain Xuanzang by threat as a court preceptor, relented after Xuanzang's three-day fast without food or water, swore brotherhood, and equipped him with four novices, twenty-five attendants, thirty horses, gold, and twenty-four royal letters.",
-      "used_in": "content/history/xuanzang/spec.json (regions.gaochang.note); content/history/xuanzang/journey.json (party, stations n=7); content/history/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.gaochang.note); content/scenarios/xuanzang/journey.json (party, stations n=7); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
       "sources": [
         {
           "title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li, trans. Samuel Beal (Book I)",
@@ -123,7 +123,7 @@
     {
       "id": "c05",
       "claim": "Marching west along the northern Tarim rim in spring 630, Xuanzang passed through Yanqi (Agni/Karashahr) — whose king distrusted his Gaochang escort — and stayed roughly two months in Kucha (Qiuci) debating Sarvastivada monks while waiting for the Tian Shan snow passes to open.",
-      "used_in": "content/history/xuanzang/spec.json (regions.yanqi.note, regions.kucha.note); content/history/xuanzang/journey.json (stations n=8, n=9); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.yanqi.note, regions.kucha.note); content/scenarios/xuanzang/journey.json (stations n=8, n=9); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "Si-Yu-Ki: Buddhist Records of the Western World, Vol. 1, trans. Samuel Beal (Book I: Agni and K'iu-chi / Kucha)",
@@ -153,7 +153,7 @@
     {
       "id": "c06",
       "claim": "At Aksu (Baluka / Po-lu-kia), a Sarvastivada Buddhist oasis famed for fine cotton and woolens where the northern Tarim road branched toward Kashgar and the Tian Shan, Xuanzang turned north to ascend the glaciated Ling Shan pass (most often identified with the Bedel Pass, though the Muzart Pass is also proposed).",
-      "used_in": "content/history/xuanzang/spec.json (regions.aksu.note); content/history/xuanzang/journey.json (stations n=10); content/history/xuanzang/dossier.md (Verlauf in Phasen, Was unter Historikern umstritten ist)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.aksu.note); content/scenarios/xuanzang/journey.json (stations n=10); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Was unter Historikern umstritten ist)",
       "sources": [
         {
           "title": "Si-Yu-Ki: Buddhist Records of the Western World, Vol. 1, trans. Samuel Beal (Book I: Po-lu-kia / Baluka)",
@@ -183,7 +183,7 @@
     {
       "id": "c07",
       "claim": "According to Huili's biography, the seven-day crossing of the icy Ling Shan (identified with the Bedel Pass or the Muzart Pass) in 630 killed three or four out of ten of Xuanzang's human companions and an even higher proportion of pack animals before the survivors skirted Lake Issyk-Kul and met Western Turkic ruler Tong Yabghu Qaghan at Suyab, who granted him safe-conduct letters and a Turkic officer-interpreter.",
-      "used_in": "content/history/xuanzang/spec.json (regions.aksu.note, regions.suyab.note); content/history/xuanzang/journey.json (party, stations n=10, n=11); content/history/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren, Was unter Historikern umstritten ist)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.aksu.note, regions.suyab.note); content/scenarios/xuanzang/journey.json (party, stations n=10, n=11); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren, Was unter Historikern umstritten ist)",
       "sources": [
         {
           "title": "A Biography of the Tripitaka Master of the Great Ci'en Monastery, trans. Li Rongxi (from Chinese Ci'en Zhuan, Book II)",
@@ -220,7 +220,7 @@
     {
       "id": "c08",
       "claim": "Traveling southwest via Talas and the Tashkent oasis (Chach), Xuanzang reached Sogdian Samarkand, where Mazdean/Zoroastrian traditions predominated and, according to Huili's biography, locals drove his novices from two neglected Buddhist monasteries with firebrands until the king punished the attackers and let Xuanzang ordain monks.",
-      "used_in": "content/history/xuanzang/spec.json (regions.chach.note, regions.samarkand.note); content/history/xuanzang/journey.json (stations n=12, n=13); content/history/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.chach.note, regions.samarkand.note); content/scenarios/xuanzang/journey.json (stations n=12, n=13); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
       "sources": [
         {
           "title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li, trans. Samuel Beal (Book II)",
@@ -250,7 +250,7 @@
     {
       "id": "c09",
       "claim": "Passing south through the Iron Gate into Tokharistan — where Prince Tardu Shad at Kunduz was poisoned in court intrigue — Xuanzang made a detour west to Balkh (Balch) and studied Sarvastivada treatises with the scholar Prajnakara at the celebrated Nava Vihara (Nawbahar) monastery.",
-      "used_in": "content/history/xuanzang/spec.json (regions.balkh.note); content/history/xuanzang/journey.json (party, stations n=14); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.balkh.note); content/scenarios/xuanzang/journey.json (party, stations n=14); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "Si-Yu-Ki: Buddhist Records of the Western World, Vol. 1, trans. Samuel Beal (Book I: Fo-ho / Balkh)",
@@ -280,7 +280,7 @@
     {
       "id": "c10",
       "claim": "In the high Hindu Kush valley of Bamiyan in 630, Xuanzang recorded active Lokottaravada cave monasteries and two colossal standing Buddha figures carved into the sandstone cliff face.",
-      "used_in": "content/history/xuanzang/spec.json (regions.bamiyan.note); content/history/xuanzang/journey.json (stations n=15); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.bamiyan.note); content/scenarios/xuanzang/journey.json (stations n=15); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "BĀMĪĀN ii. History and Monuments",
@@ -310,7 +310,7 @@
     {
       "id": "c11",
       "claim": "After spending a summer rainy-season retreat at Shaoloka Monastery in Kapisa and descending via Nagarahara into Gandhara (capital Purushapura, modern Peshawar), Swat (Uddiyana), and Taxila (630–631), Xuanzang found hundreds of formerly great Buddhist monasteries and Kanishka's stupa ruined or deserted after 6th-century Hunnic wars associated with Mihirakula.",
-      "used_in": "content/history/xuanzang/spec.json (regions.purushapura.note); content/history/xuanzang/journey.json (stations n=16); content/history/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.purushapura.note); content/scenarios/xuanzang/journey.json (stations n=16); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
       "sources": [
         {
           "title": "Si-Yu-Ki: Buddhist Records of the Western World, Vol. 1, trans. Samuel Beal (Books II–III: Kapisa, Gandhara, Udyana, Taxila)",
@@ -340,7 +340,7 @@
     {
       "id": "c12",
       "claim": "In Kashmir's capital Pravarapura (modern Srinagar), according to Huili's biography and Kalhana's Kashmiri chronicle tradition for Jayendra Vihara, the Karkota ruler assigned twenty scribes to copy Sanskrit manuscripts while Xuanzang studied Buddhist philosophy and logic for two years (631–633) under the aged master Sanghayasas.",
-      "used_in": "content/history/xuanzang/spec.json (regions.pravarapura.note); content/history/xuanzang/journey.json (party, stations n=17); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.pravarapura.note); content/scenarios/xuanzang/journey.json (party, stations n=17); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "On Yuan Chwang's Travels in India, 629–645 A.D., by Thomas Watters (Vol. I: Kashmir)",
@@ -370,7 +370,7 @@
     {
       "id": "c13",
       "claim": "Descending into Punjab in 633–634 past Sakala — near which Huili's biography reports that fifty brigands robbed and stripped his party in a palasha forest — Xuanzang studied four months at Jalandhar under Chandravarman, then traveled via Mathura and Sthanesvara to Matipura on the upper Ganges, where he studied four and a half months in 635 under Mitrasena.",
-      "used_in": "content/history/xuanzang/spec.json (regions.jalandhar.note, regions.matipura.note); content/history/xuanzang/journey.json (stations n=18, n=20, n=37, n=49); content/history/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.jalandhar.note, regions.matipura.note); content/scenarios/xuanzang/journey.json (stations n=18, n=20, n=37, n=49); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
       "sources": [
         {
           "title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li, trans. Samuel Beal (Books II–III)",
@@ -400,7 +400,7 @@
     {
       "id": "c14",
       "claim": "At Mathura on the Yamuna — where twenty Buddhist monasteries coexisted with thriving Hindu temples — and subsequently at Kanyakubja (Kannauj) in 636, Xuanzang observed the prosperous core of North Indian Emperor Harshavardhana's realm (r. c. 606–647) and studied three months at Kannauj's Bhadra Vihara.",
-      "used_in": "content/history/xuanzang/spec.json (regions.mathura.note, regions.kanyakubja.note); content/history/xuanzang/journey.json (stations n=19, n=21, n=38, n=39, n=47, n=48); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.mathura.note, regions.kanyakubja.note); content/scenarios/xuanzang/journey.json (stations n=19, n=21, n=38, n=39, n=47, n=48); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "Harsha",
@@ -430,7 +430,7 @@
     {
       "id": "c15",
       "claim": "Sailing down the Ganges from Ayodhya toward Hayamukha and Prayaga (the sacred confluence of the Ganges and Yamuna), Xuanzang's boat — according to Huili's hagiographical biography — was captured by river pirates devoted to the goddess Durga who prepared to sacrifice him on an earthen altar until a sudden black squall frightened them into releasing him.",
-      "used_in": "content/history/xuanzang/spec.json (regions.prayaga.note); content/history/xuanzang/journey.json (stations n=22); content/history/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.prayaga.note); content/scenarios/xuanzang/journey.json (stations n=22); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
       "sources": [
         {
           "title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li, trans. Samuel Beal (Book III)",
@@ -460,7 +460,7 @@
     {
       "id": "c16",
       "claim": "In the northern Gangetic plain and Himalayan Terai, Xuanzang visited the largely deserted holy cities of Sravasti, Kapilavastu, Lumbini — where he recorded Emperor Ashoka's stone pillar split by lightning — and Kusinagara, before proceeding via Varanasi and Sarnath toward Magadha.",
-      "used_in": "content/history/xuanzang/spec.json (regions.lumbini.note); content/history/xuanzang/journey.json (stations n=23); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.lumbini.note); content/scenarios/xuanzang/journey.json (stations n=23); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "Lumbini, the Birthplace of the Lord Buddha",
@@ -490,7 +490,7 @@
     {
       "id": "c17",
       "claim": "In Magadha, Xuanzang venerated the Mahabodhi Temple and Bodhi tree at Bodh Gaya and spent roughly two to two and a half years across two stays (fifteen months in 637–638 and nearly a year in 641–642) studying Yogacara philosophy, Sanskrit, and logic at Nalanda Mahavihara under its aged abbot Silabhadra.",
-      "used_in": "content/history/xuanzang/spec.json (regions.nalanda.note); content/history/xuanzang/journey.json (stations n=24, n=41); content/history/xuanzang/dossier.md (Verlauf in Phasen); web/static/story/xuanzang/story.json (facts)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.nalanda.note); content/scenarios/xuanzang/journey.json (stations n=24, n=41); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen); content/scenarios/xuanzang/film/story.json (facts)",
       "sources": [
         {
           "title": "Archaeological Site of Nalanda Mahavihara at Nalanda, Bihar",
@@ -527,7 +527,7 @@
     {
       "id": "c18",
       "claim": "Xuanzang reported that King Sasanka of Gauda (ruling from Karnasuvarna in Bengal in the early 7th century) had persecuted Buddhists in Magadha and cut down the Bodhi tree at Bodh Gaya, though modern historians caution that Xuanzang's patron Harsha was Sasanka's mortal political rival.",
-      "used_in": "content/history/xuanzang/journey.json (stations n=24, n=25); content/history/xuanzang/dossier.md (Gewalt, Verfolgung und Gefahren, Was unter Historikern umstritten ist)",
+      "used_in": "content/scenarios/xuanzang/journey.json (stations n=24, n=25); content/scenarios/xuanzang/dossier.md (Gewalt, Verfolgung und Gefahren, Was unter Historikern umstritten ist)",
       "sources": [
         {
           "title": "Shashanka",
@@ -550,7 +550,7 @@
     {
       "id": "c19",
       "claim": "Traveling through Bengal via Pundravardhana, Karnasuvarna, and Samatata, Xuanzang reached the seaport of Tamralipti (modern Tamluk) on the Bay of Bengal, where according to Huili's biography he planned to sail to Sri Lanka until warned by a South Indian monk to travel south overland to avoid open-sea tempests.",
-      "used_in": "content/history/xuanzang/spec.json (regions.tamralipti.note, borders tamralipti-dhanakataka); content/history/xuanzang/journey.json (stations n=25); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.tamralipti.note, borders tamralipti-dhanakataka); content/scenarios/xuanzang/journey.json (stations n=25); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "Tamralipti",
@@ -573,7 +573,7 @@
     {
       "id": "c20",
       "claim": "Proceeding southwest through Odra and Kalinga — which he noted was sparsely populated after earlier wars — Xuanzang visited Dakshina Kosala (capital generally identified with Sripura, modern Sirpur in Chhattisgarh), a Mahayana center linked with traditions of Nagarjuna and ruled by a Kshatriya king who honored Buddhism.",
-      "used_in": "content/history/xuanzang/spec.json (regions.sripura.note); content/history/xuanzang/journey.json (stations n=26); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.sripura.note); content/scenarios/xuanzang/journey.json (stations n=26); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "Si-Yu-Ki: Buddhist Records of the Western World, Vol. 2, trans. Samuel Beal (Book X: Odra, Kalinga, Kosala)",
@@ -603,7 +603,7 @@
     {
       "id": "c21",
       "claim": "At Dhanakataka (Amaravati on the Krishna River in Andhra), Xuanzang found many ancient monasteries deserted alongside about twenty active ones and, according to Huili's biography, spent a rainy-season retreat studying Mahasamghika scriptures with two local monks while teaching them Mahayana treatises.",
-      "used_in": "content/history/xuanzang/spec.json (regions.dhanakataka.note); content/history/xuanzang/journey.json (stations n=27); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.dhanakataka.note); content/scenarios/xuanzang/journey.json (stations n=27); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "Si-Yu-Ki: Buddhist Records of the Western World, Vol. 2, trans. Samuel Beal (Book X: Dhanakataka)",
@@ -633,7 +633,7 @@
     {
       "id": "c22",
       "claim": "Kanchipuram in northern Tamil Nadu, capital of Dravida under the Pallava dynasty, was the southernmost station reached by Xuanzang (c. 640); according to Huili's biography, three hundred refugee monks from Sri Lanka (Simhala) told him there of their king's death, famine, and civil war, prompting him to abandon the sea crossing.",
-      "used_in": "content/history/xuanzang/spec.json (regions.kanchipuram.note); content/history/xuanzang/journey.json (stations n=28); content/history/xuanzang/dossier.md (Verlauf in Phasen, Hinweise zur Karte, Spielbarkeit); web/static/story/xuanzang/film.json (scene 6); web/static/story/xuanzang/story.json (briefing, facts)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.kanchipuram.note); content/scenarios/xuanzang/journey.json (stations n=28); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Hinweise zur Karte, Spielbarkeit); content/scenarios/xuanzang/film/film.json (scene 6); content/scenarios/xuanzang/film/story.json (briefing, facts)",
       "sources": [
         {
           "title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li, trans. Samuel Beal (Book IV)",
@@ -663,7 +663,7 @@
     {
       "id": "c23",
       "claim": "Turning northwest from Kanchipuram across Karnataka, Xuanzang visited Konkanapura — whose exact site is debated among historical geographers between Banavasi (Vaijayanti) near the Western Ghats and interior sites such as Koppal or Anegundi — before entering Maharashtra.",
-      "used_in": "content/history/xuanzang/spec.json (regions.banavasi.note); content/history/xuanzang/journey.json (stations n=29); content/history/xuanzang/dossier.md (Verlauf in Phasen, Was unter Historikern umstritten ist)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.banavasi.note); content/scenarios/xuanzang/journey.json (stations n=29); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Was unter Historikern umstritten ist)",
       "sources": [
         {
           "title": "Si-Yu-Ki: Buddhist Records of the Western World, Vol. 2, trans. Samuel Beal (Book XI: Konkanapura)",
@@ -686,7 +686,7 @@
     {
       "id": "c24",
       "claim": "In Maharashtra, Xuanzang documented the realm of Chalukya king Pulakeshin II — who alone in India repelled Emperor Harsha's armies — and recorded a rock-cut Buddhist cave monastery with sculpted stone reliefs and stone elephants on its eastern mountain range, identified with Ajanta, though whether he visited the gorge in person is disputed.",
-      "used_in": "content/history/xuanzang/spec.json (regions.ajanta.note); content/history/xuanzang/journey.json (stations n=30); content/history/xuanzang/dossier.md (Verlauf in Phasen, Was unter Historikern umstritten ist); web/static/story/xuanzang/film.json (scene 6)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.ajanta.note); content/scenarios/xuanzang/journey.json (stations n=30); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Was unter Historikern umstritten ist); content/scenarios/xuanzang/film/film.json (scene 6)",
       "sources": [
         {
           "title": "Pulakeshin II",
@@ -723,7 +723,7 @@
     {
       "id": "c25",
       "claim": "Crossing the Narmada past the port of Bharukaccha (Bharuch) into Gujarat, Rajasthan, and Malwa, Xuanzang visited Valabhi — capital of Maitraka King Dhruvabhatta (Harsha's son-in-law) and a major center of Sammitiya Buddhist scholarship — then traveled through Gurjara's capital Bhinmal (Pi-lo-mo-lo) to Ujjayini and back via Gurjara toward the Indus.",
-      "used_in": "content/history/xuanzang/spec.json (regions.valabhi.note, regions.bhinmal.note, regions.ujjayini.note); content/history/xuanzang/journey.json (stations n=31, n=32, n=33, n=34); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.valabhi.note, regions.bhinmal.note, regions.ujjayini.note); content/scenarios/xuanzang/journey.json (stations n=31, n=32, n=33, n=34); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "Maitraka dynasty",
@@ -753,7 +753,7 @@
     {
       "id": "c26",
       "claim": "Ascending the Indus Valley through Sindhu (whose chief capital was Alor) to Multan (Mulasthanapura), Xuanzang recorded Sindh's Buddhist king of Sudra lineage and pastoral communities alongside Multan's richly endowed golden Sun Temple, before returning across Punjab and the Gangetic plain via Parvata to Nalanda.",
-      "used_in": "content/history/xuanzang/spec.json (regions.alor.note, regions.multan.note); content/history/xuanzang/journey.json (stations n=35, n=36, n=37, n=38, n=39, n=40); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.alor.note, regions.multan.note); content/scenarios/xuanzang/journey.json (stations n=35, n=36, n=37, n=38, n=39, n=40); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "Multan",
@@ -783,7 +783,7 @@
     {
       "id": "c27",
       "claim": "In late 642, King Bhaskaravarman of Kamarupa (Assam, capital Pragjyotishapura at modern Guwahati) — according to Huili's biography — summoned Xuanzang from Nalanda under military threat to the monastery and subsequently escorted him down the Brahmaputra and up the Ganges (with a chronicle figure of twenty thousand elephants and thirty thousand ships) to Emperor Harsha's camp at Kajangala.",
-      "used_in": "content/history/xuanzang/spec.json (regions.pragjyotishapura.note); content/history/xuanzang/journey.json (party, stations n=42, n=43); content/history/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.pragjyotishapura.note); content/scenarios/xuanzang/journey.json (party, stations n=42, n=43); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren)",
       "sources": [
         {
           "title": "Kamarupa",
@@ -806,7 +806,7 @@
     {
       "id": "c28",
       "claim": "In early 643, Emperor Harsha (accompanied by his widowed sister Rajyashri) convened an eighteen-day theological assembly for Xuanzang at Kanyakubja — where Huili's partisan Buddhist account reports harsh threats against critics and the exile of five hundred Brahmins after a pavilion fire and plot — followed by a seventy-five-day almsgiving assembly at Prayaga; meanwhile official Tang–Kannauj embassies had already begun in 641 (Harsha's embassy, reciprocated by Tang envoy Liang Huaijing) and continued from 643 under Li Yibiao and Wang Xuance.",
-      "used_in": "content/history/xuanzang/spec.json (regions.kanyakubja.note, regions.prayaga.note); content/history/xuanzang/journey.json (party, stations n=44, n=45, n=46, n=47); content/history/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren, Folgen); web/static/story/xuanzang/story.json (facts)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.kanyakubja.note, regions.prayaga.note); content/scenarios/xuanzang/journey.json (party, stations n=44, n=45, n=46, n=47); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen, Gewalt, Verfolgung und Gefahren, Folgen); content/scenarios/xuanzang/film/story.json (facts)",
       "sources": [
         {
           "title": "In Search of Longevity and Good Karma: Chinese Diplomatic Missions to Middle India in the Seventh Century (Journal of World History 12.1, 2001)",
@@ -843,7 +843,7 @@
     {
       "id": "c29",
       "claim": "Marching homeward through the Doab and Jalandhar in 643, Xuanzang crossed the Indus at Udabhandapura (Hund in Gandhara), where according to Huili's biography he rode across on an elephant while a midstream squall capsized the boat carrying fifty bundles of Sanskrit manuscripts (五十夾經本) and Indian flower seeds, delaying him roughly fifty days while scribes copied replacements.",
-      "used_in": "content/history/xuanzang/spec.json (regions.purushapura.note); content/history/xuanzang/journey.json (party, stations n=48, n=49, n=50); content/history/xuanzang/dossier.md (Verlauf in Phasen); web/static/story/xuanzang/film.json (scene 9); web/static/story/xuanzang/story.json (facts)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.purushapura.note); content/scenarios/xuanzang/journey.json (party, stations n=48, n=49, n=50); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen); content/scenarios/xuanzang/film/film.json (scene 9); content/scenarios/xuanzang/film/story.json (facts)",
       "sources": [
         {
           "title": "The Life of Hiuen-Tsiang by the Shaman Hwui Li, trans. Samuel Beal (Book V)",
@@ -873,7 +873,7 @@
     {
       "id": "c30",
       "claim": "Crossing the eastern Hindu Kush via the Khawak Pass, Andarab, Kunduz, and Badakhshan into the Wakhan Valley (capital Hun-t'o-to, identified with Khandud) and over the Pamir plateau and Tashkurgan to Kashgar (643–644), Xuanzang traversed high passes and, according to Huili's biography, lost his pack elephant in a mountain gorge during a robber alarm.",
-      "used_in": "content/history/xuanzang/spec.json (regions.khandud.note, regions.kashgar.note); content/history/xuanzang/journey.json (party, stations n=51, n=52); content/history/xuanzang/dossier.md (Verlauf in Phasen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.khandud.note, regions.kashgar.note); content/scenarios/xuanzang/journey.json (party, stations n=51, n=52); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen)",
       "sources": [
         {
           "title": "Si-Yu-Ki: Buddhist Records of the Western World, Vol. 2, trans. Samuel Beal (Book XII: Andarab, Huo/Kunduz, Badakhshan, Wakhan / Hun-t'o-to, Pamir, Tashkurgan, Kashgar)",
@@ -903,7 +903,7 @@
     {
       "id": "c31",
       "claim": "Taking the Southern Silk Road via Yarkand because Tang forces had annexed Gaochang in 640, Xuanzang spent seven to eight months in Khotan in 644 replacing lost scriptures and awaiting Emperor Taizong's pardon, then crossed the southern Taklamakan rim past Niya and Nafupo (Charklik/Ruoqiang, in the former Loulan territory) to the Tang frontier — where he obtained Chinese mounts and sent back Khotan's pack animals — before entering Dunhuang.",
-      "used_in": "content/history/xuanzang/spec.json (regions.khotan.note, regions.niya.note, regions.loulan); content/history/xuanzang/journey.json (stations n=53, n=54, n=55, n=56); content/history/xuanzang/dossier.md (Verlauf in Phasen); web/static/story/xuanzang/film.json (scene 9)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.khotan.note, regions.niya.note, regions.loulan); content/scenarios/xuanzang/journey.json (stations n=53, n=54, n=55, n=56); content/scenarios/xuanzang/dossier.md (Verlauf in Phasen); content/scenarios/xuanzang/film/film.json (scene 9)",
       "sources": [
         {
           "title": "KHOTAN ii. History in the Pre-Islamic Period",
@@ -940,7 +940,7 @@
     {
       "id": "c32",
       "claim": "Riding eastward via the Hexi post-road, Xuanzang re-entered Chang'an in the first lunar month of 645 CE (February 645) with 657 Sanskrit Buddhist texts packed in 520 cases on twenty horses, received Emperor Taizong's pardon and commission, completed the Da Tang Xiyu Ji in 646 with Bianji, and led an imperial translation bureau (housing texts at the Great Wild Goose Pagoda, built 652) until his death in 664.",
-      "used_in": "content/history/xuanzang/spec.json (regions.changan.note); content/history/xuanzang/journey.json (end, party, stations n=57, n=58, n=59); content/history/xuanzang/dossier.md (Wie die Reise endete, Folgen)",
+      "used_in": "content/scenarios/xuanzang/spec.json (regions.changan.note); content/scenarios/xuanzang/journey.json (end, party, stations n=57, n=58, n=59); content/scenarios/xuanzang/dossier.md (Wie die Reise endete, Folgen)",
       "sources": [
         {
           "title": "Da-Tang xiyu ji 大唐西域記",
@@ -970,7 +970,7 @@
     {
       "id": "c33",
       "claim": "Alongside Xuanzang's direct pilgrim path, 7th-century Eurasia was connected by established lateral caravan arteries and coastal sea lanes — including the northern Jingzhou–Liangzhou post-road, the Beishan, Lop Nor, Hotan River, Torugart, and Fergana Silk Road branches, the Oxus, Gilgit, and Gomal mountain corridors, the Chambal, Bundelkhand, and Deccan highways, and coastal shipping across the Bay of Bengal and the Arabian Sea.",
-      "used_in": "content/history/xuanzang/spec.json (borders); content/history/xuanzang/dossier.md (Hinweise zur Karte, Spielbarkeit)",
+      "used_in": "content/scenarios/xuanzang/spec.json (borders); content/scenarios/xuanzang/dossier.md (Hinweise zur Karte, Spielbarkeit)",
       "sources": [
         {
           "title": "Trade Routes of the Silk Road",
@@ -1000,7 +1000,7 @@
     {
       "id": "c34",
       "claim": "Upon returning to Chang'an in February 645, Xuanzang received Emperor Taizong's pardon for his unauthorized departure and — despite the emperor's geopolitical interest in his firsthand knowledge of the Western Regions — declined an offer of secular court office so he could compile the Da Tang Xiyu Ji and translate Sanskrit Buddhist scriptures.",
-      "used_in": "web/static/story/xuanzang/story.json (closing); web/static/story/xuanzang/film.json (scene 9)",
+      "used_in": "content/scenarios/xuanzang/film/story.json (closing); content/scenarios/xuanzang/film/film.json (scene 9)",
       "sources": [
         {
           "title": "Xuanzang (Hsüan-tsang) (602–664)",
@@ -1025,12 +1025,12 @@
         }
       ],
       "status": "confirmed",
-      "note": "Core pilgrimage episodes in web/static/story/xuanzang/film.json and web/static/story/xuanzang/story.json are established across claims c01–c32."
+      "note": "Core pilgrimage episodes in content/scenarios/xuanzang/film/film.json and content/scenarios/xuanzang/film/story.json are established across claims c01–c32."
     },
     {
       "id": "c35",
       "claim": "Xuanzang's historical pilgrimage inspired centuries of East Asian folklore and the 16th-century Ming novel Journey to the West (Xiyouji, attributed to Wu Cheng'en) featuring the Monkey King Sun Wukong; legendary pilgrim attributes such as a skull necklace and sword already appear in the 14th-century Japanese Kamakura hanging scroll The Monk Xuanzang (Tokyo National Museum, A-10600).",
-      "used_in": "web/static/story/xuanzang/story.json (facts); web/static/story/quellen.md; content/history/xuanzang/pictures.md (0.0)",
+      "used_in": "content/scenarios/xuanzang/film/story.json (facts); web/static/story/quellen.md; content/scenarios/xuanzang/pictures.md (0.0)",
       "sources": [
         {
           "title": "Xiyouji 西遊記",
@@ -1060,7 +1060,7 @@
     {
       "id": "c36",
       "claim": "The Giant Wild Goose Pagoda (Dayan Ta) at Daci'en Monastery in Chang'an (modern Xi'an) was founded in 652 CE as a five-story tower at Xuanzang's request to house Sanskrit scriptures brought from India and owes its current seven-story brick form to major Tang (704 CE under Empress Wu Zetian) and Ming-dynasty reconstructions; early-8th-century Tang sancai-glazed Bactrian camel tomb figures (such as Metropolitan Museum of Art 67.43.1) attest to Silk Road caravan transport.",
-      "used_in": "web/static/story/xuanzang/story.json (facts); content/history/xuanzang/pictures.md (0.1, 8.4)",
+      "used_in": "content/scenarios/xuanzang/film/story.json (facts); content/scenarios/xuanzang/pictures.md (0.1, 8.4)",
       "sources": [
         {
           "title": "Great Wild Goose Pagoda",
@@ -1090,7 +1090,7 @@
     {
       "id": "c37",
       "claim": "Archaeological sites and 6th–8th-century visual monuments documented along Xuanzang's Central Asian itinerary include the rammed-earth Yumen Pass fortress northwest of Dunhuang, the Buddhist cave murals of Kizil in Kucha, the mid-7th-century Sogdian Ambassadors' Painting at Afrasiab (pre-Islamic Samarkand), the Stone Fortress at Tashkurgan below the Pamirs, and the 7th–8th-century Buddhist shrines of Dandan Oilik in Khotan excavated by Marc Aurel Stein.",
-      "used_in": "content/history/xuanzang/pictures.md (0.4, 1.3, 2.1, 8.1, 8.2)",
+      "used_in": "content/scenarios/xuanzang/pictures.md (0.4, 1.3, 2.1, 8.1, 8.2)",
       "sources": [
         {
           "title": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor (Site of Yumen Pass, Kizil Cave-Temples, Subash Buddhist Temple Ruins, Site of Qocho City)",
@@ -1127,7 +1127,7 @@
     {
       "id": "c38",
       "claim": "Surviving monuments and artworks from northwestern and northern India illustrating Xuanzang's route include the 1st–7th-century Gandharan monastery complex of Takht-i-Bahi near Purushapura, a 7th–8th-century Kashmiri carved ivory shrine panel (Metropolitan Museum of Art 1979.287), a late-5th-century Gupta red sandstone Buddha from Mathura (Metropolitan Museum of Art 1979.6), a late-6th to early-7th-century eastern Indian copper-alloy standing Buddha (Metropolitan Museum of Art 69.222), and the inscribed royal clay seal of Emperor Harshavardhana excavated at Nalanda.",
-      "used_in": "content/history/xuanzang/pictures.md (3.0, 3.1, 3.3, 4.3, 4.4, 6.3, 7.1)",
+      "used_in": "content/scenarios/xuanzang/pictures.md (3.0, 3.1, 3.3, 4.3, 4.4, 6.3, 7.1)",
       "sources": [
         {
           "title": "Buddhist Ruins of Takht-i-Bahi and Neighbouring City Remains at Sahr-i-Bahlol",
@@ -1171,7 +1171,7 @@
     {
       "id": "c39",
       "claim": "Peninsular and western Indian artworks and monuments linked to Xuanzang's 639–641 circuit include an early-3rd-century Ikshvaku limestone stupa drum relief from the lower Krishna valley in Andhra (Metropolitan Museum of Art 28.105), the sandstone Kailasanathar Temple at Kanchipuram built around 700 CE under the Pallava king Rajasimha (roughly sixty years after Xuanzang's visit), and a 7th-century copper-alloy Jina bronze from the Akota hoard in Gujarat (Metropolitan Museum of Art 2008.279).",
-      "used_in": "content/history/xuanzang/pictures.md (5.1, 5.2, 6.0)",
+      "used_in": "content/scenarios/xuanzang/pictures.md (5.1, 5.2, 6.0)",
       "sources": [
         {
           "title": "Drum panel with Great Departure and Temptation of the Buddha scenes (Andhra Pradesh, Nagarjunakonda, Accession No. 28.105)",
@@ -1201,7 +1201,7 @@
     {
       "id": "c40",
       "claim": "Xuanzang was born into a scholar-official family near Luoyang (most widely dated to 602 CE, though 600 and 596 CE are also attested in early sources), studied Buddhist texts in Sichuan, Jingzhou, and Chang'an, and set out for India to resolve contradictions in Chinese Yogacara translations, especially around the Yogacarabhumi-sastra.",
-      "used_in": "content/history/xuanzang/dossier.md (Vorgeschichte und Anlass); content/history/xuanzang/journey.json (party)",
+      "used_in": "content/scenarios/xuanzang/dossier.md (Vorgeschichte und Anlass); content/scenarios/xuanzang/journey.json (party)",
       "sources": [
         {
           "title": "Xuanzang (Hsüan-tsang) (602–664)",

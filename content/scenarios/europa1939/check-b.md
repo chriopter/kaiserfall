@@ -1,8 +1,8 @@
 # Unabhängige Prüfung B und Schlichtung: `europa1939` (Der Zweite Weltkrieg in Europa, 1939–1945)
 
-Stand: 2026-12-16 · Geprüfte Dateien: `content/history/europa1939/sources.json`, `content/history/europa1939/spec.json`, `content/history/europa1939/dossier.md`, `web/static/story/europa1939/film.json`, `web/static/story/europa1939/story.json`, `web/static/story/quellen.md`, `web/static/lang/story-europa1939.json` (sowie abgleichend `web/static/story/europa1939/direction.json`; eine Datei `journey.json` existiert im Projekt nicht).
+Stand: 2026-12-16 · Geprüfte Dateien: `content/scenarios/europa1939/sources.json`, `content/scenarios/europa1939/spec.json`, `content/scenarios/europa1939/dossier.md`, `content/scenarios/europa1939/film/film.json`, `content/scenarios/europa1939/film/story.json`, `web/static/story/quellen.md`, `web/static/lang/story-europa1939.json` (sowie abgleichend `content/scenarios/europa1939/film/direction.json`; eine Datei `journey.json` existiert im Projekt nicht).
 
-Vorgehen: Zuerst wurden **ohne Kenntnis von `check-a.md`** die zwanzig tragenden Tatsachenbehauptungen des Szenarios samt interner Konsistenz der Dateien eigenständig an Primärquellen, Gedenkstätten, Museen, wissenschaftlichen Editionen und Fachpublikationen geprüft (Teil I). Anschließend wurde `content/history/europa1939/check-a.md` gelesen (`check.md` liegt nicht vor) und **jede Abweichung einzeln an den Quellen entschieden** (Teil II), ergänzt um eine vollständige URL-Nachprüfung aller 95 Einträge in `sources.json` (Teil III).
+Vorgehen: Zuerst wurden **ohne Kenntnis von `check-a.md`** die zwanzig tragenden Tatsachenbehauptungen des Szenarios samt interner Konsistenz der Dateien eigenständig an Primärquellen, Gedenkstätten, Museen, wissenschaftlichen Editionen und Fachpublikationen geprüft (Teil I). Anschließend wurde `content/scenarios/europa1939/check-a.md` gelesen (`check.md` liegt nicht vor) und **jede Abweichung einzeln an den Quellen entschieden** (Teil II), ergänzt um eine vollständige URL-Nachprüfung aller 95 Einträge in `sources.json` (Teil III).
 
 ---
 
@@ -244,7 +244,7 @@ Vorgehen: Zuerst wurden **ohne Kenntnis von `check-a.md`** die zwanzig tragenden
 
 - **M2 & M3 · `direction.json`: Symbol `"camp"` bei Katyn (Szene 2) sowie Gebietsfärbungen 1944/45 (Szenen 8 und 9)**
   - **Wer hatte recht:** **Prüfung A hat in der Sache recht** (Katyn war Hinrichtungsort statt Lager; Nordrhein-Westfalen kam in die britische Besatzungszone und Österreich wurde wie Deutschland in vier Zonen geteilt; Schlesien/Ostpreußen/Ungarn fielen erst zwischen Februar und Mai 1945 vollständig; Belgien wurde im Herbst 1944 westalliierter Befreiungsraum).
-  - **Lösung:** Gemäß Aufgabenregel (*„Change no files but those named“*) darf `web/static/story/europa1939/direction.json` in diesem Arbeitsschritt **nicht** verändert werden. Die Punkte M2 und M3 sind hier für einen späteren Regie-Durchlauf dokumentiert; in den Textdateien (`film.json`, `story.json`, `dossier.md`, `quellen.md`) ist die Vier-Zonen-Teilung Deutschlands und Österreichs sowie die schematische Natur der Kartenanimationen klar benannt.
+  - **Lösung:** Gemäß Aufgabenregel (*„Change no files but those named“*) darf `content/scenarios/europa1939/film/direction.json` in diesem Arbeitsschritt **nicht** verändert werden. Die Punkte M2 und M3 sind hier für einen späteren Regie-Durchlauf dokumentiert; in den Textdateien (`film.json`, `story.json`, `dossier.md`, `quellen.md`) ist die Vier-Zonen-Teilung Deutschlands und Österreichs sowie die schematische Natur der Kartenanimationen klar benannt.
   - **Geprüfte URLs:** https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/kriegsende-1945.html · https://avalon.law.yale.edu/wwii/yalta.asp
 
 - **M4 · `spec.json`: Nachbarschaften (`ostfrankreich`–`westfrankreich`, Seegrenze `spanien`–`sueditalien`) und Zuordnung der Slowakei**

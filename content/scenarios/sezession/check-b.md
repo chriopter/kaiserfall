@@ -4,7 +4,7 @@ Prüfung und Schlichtung für das historische Szenario `sezession` (Amerikanisch
 
 **Vorgehen:**
 1. Zuerst wurden **ohne vorherige Lektüre von `check-a.md`** die zwanzig wichtigsten Tatsachenbehauptungen des Szenarios (`spec.json`, `dossier.md`, `film.json`, `story.json`, `quellen.md`, `story-sezession.json`) unabhängig anhand wissenschaftlicher Quelleneditionen, staatlicher Archive, Museen, Universitäten und Fachlexika geprüft (`journey.json` existiert in diesem Repository nicht; der Film besteht aus `film.json` und `direction.json`).
-2. Anschließend wurde `content/history/sezession/check-a.md` gelesen (`check.md` liegt nicht vor) und jeder einzelne Differenzpunkt zwischen Originalbestand und Check A direkt an den Primär- und Fachquellen entschieden.
+2. Anschließend wurde `content/scenarios/sezession/check-a.md` gelesen (`check.md` liegt nicht vor) und jeder einzelne Differenzpunkt zwischen Originalbestand und Check A direkt an den Primär- und Fachquellen entschieden.
 3. Zuletzt wurden `sources.json` (kein einziger `null`-Link mehr; `confirmed` ausschließlich bei mindestens zwei voneinander unabhängigen, direkt geprüften Quellen) sowie `spec.json`, `dossier.md`, `film.json`, `story.json`, `quellen.md` und `story-sezession.json` entsprechend berichtigt.
 
 ---
@@ -213,7 +213,7 @@ Prüfung und Schlichtung für das historische Szenario `sezession` (Amerikanisch
 
 ### 4. Kartenstruktur, Regionszuschnitte und Startzeitpunkt Ende April 1861 (zu `check-a.md` Abschnitt 5)
 
-*Technisch-methodische Vorbemerkung:* `web/static/story/sezession/direction.json` (nicht Teil der zu ändernden Dateien) referenziert die 48 Regionen aus `spec.json` fest über ihre 0-basierten Array-Indizes (`0..47`), und `tools/build_map.py` passt die Hexfelder topologisch an die Liste in `borders` an. Das Einfügen oder Löschen einer Region würde alle nachfolgenden Indizes in `direction.json` verschieben; das Streichen real aneinandergrenzender Voronoi-Nachbarschaften würde geschlossene Kanten ohne Grenze erzeugen. Alle fünf kartographischen Einwände von Check A lassen sich jedoch innerhalb der bestehenden 48-Regionen-Topologie vollständig und historisch präzise auflösen:
+*Technisch-methodische Vorbemerkung:* `content/scenarios/sezession/film/direction.json` (nicht Teil der zu ändernden Dateien) referenziert die 48 Regionen aus `spec.json` fest über ihre 0-basierten Array-Indizes (`0..47`), und `tools/build_map.py` passt die Hexfelder topologisch an die Liste in `borders` an. Das Einfügen oder Löschen einer Region würde alle nachfolgenden Indizes in `direction.json` verschieben; das Streichen real aneinandergrenzender Voronoi-Nachbarschaften würde geschlossene Kanten ohne Grenze erzeugen. Alle fünf kartographischen Einwände von Check A lassen sich jedoch innerhalb der bestehenden 48-Regionen-Topologie vollständig und historisch präzise auflösen:
 
 #### Punkt 5.1 & 5.2: Nebraska-Territorium, indigene Nationen am unteren Platte und Grenze `colorado`–`lakota` (`spec.json`, `dossier.md`)
 - **Wer hatte recht:** **Check A hatte historisch recht; die Lösung erfolgt über präzise Benennung und Erläuterung des Sammelraums ohne Bruch der 48-Regionen-Indizes.**

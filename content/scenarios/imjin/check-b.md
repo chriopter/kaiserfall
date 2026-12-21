@@ -1,8 +1,8 @@
 # Check B und abschließende Klärung (`imjin`)
 
-Stand: 2026-12-16 · Geprüfte Dateien: `content/history/imjin/spec.json`, `content/history/imjin/dossier.md`, `content/history/imjin/sources.json`, `web/static/story/imjin/film.json`, `web/static/story/imjin/story.json`, `web/static/story/quellen.md` und `web/static/lang/story-imjin.json` (eine Datei `journey.json` existiert in diesem Repository nicht; das Filmsystem nutzt `film.json`, `direction.json` und `story.json`).
+Stand: 2026-12-16 · Geprüfte Dateien: `content/scenarios/imjin/spec.json`, `content/scenarios/imjin/dossier.md`, `content/scenarios/imjin/sources.json`, `content/scenarios/imjin/film/film.json`, `content/scenarios/imjin/film/story.json`, `web/static/story/quellen.md` und `web/static/lang/story-imjin.json` (eine Datei `journey.json` existiert in diesem Repository nicht; das Filmsystem nutzt `film.json`, `direction.json` und `story.json`).
 
-Vorgehen: Zuerst wurden unabhängig – **vor** der Lektüre von `content/history/imjin/check-a.md` (eine `check.md` existiert nicht) – die zwanzig tragenden Tatsachenbehauptungen des Szenarios anhand wissenschaftlicher Editionen, Museums- und Archivbestände sowie Fachliteratur geprüft (Teil I). Anschließend wurde `check-a.md` Punkt für Punkt gegengeprüft und jede Abweichung zwischen Ursprungstext, Check A und Check B an den Quellen entschieden (Teil II).
+Vorgehen: Zuerst wurden unabhängig – **vor** der Lektüre von `content/scenarios/imjin/check-a.md` (eine `check.md` existiert nicht) – die zwanzig tragenden Tatsachenbehauptungen des Szenarios anhand wissenschaftlicher Editionen, Museums- und Archivbestände sowie Fachliteratur geprüft (Teil I). Anschließend wurde `check-a.md` Punkt für Punkt gegengeprüft und jede Abweichung zwischen Ursprungstext, Check A und Check B an den Quellen entschieden (Teil II).
 
 ---
 

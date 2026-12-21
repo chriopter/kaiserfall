@@ -1,9 +1,9 @@
 # Prüfung A: Der Erste Weltkrieg (`weltkrieg`)
 
-Stand 16. Dezember 2026 · unabhängige Gegenprüfung · geprüft: `web/static/story/weltkrieg/film.json`,
-`web/static/story/weltkrieg/story.json`, `content/history/weltkrieg/spec.json`, `content/history/weltkrieg/dossier.md`
+Stand 16. Dezember 2026 · unabhängige Gegenprüfung · geprüft: `content/scenarios/weltkrieg/film/film.json`,
+`content/scenarios/weltkrieg/film/story.json`, `content/scenarios/weltkrieg/spec.json`, `content/scenarios/weltkrieg/dossier.md`
 sowie die dort und in `web/static/story/quellen.md` (Abschnitt `weltkrieg`) angegebenen Quellen.
-Eine Datei `journey.*` gibt es unter `content/history/weltkrieg/` nicht (geprüft: `.md`, `.json`, `.txt`, `.yaml`).
+Eine Datei `journey.*` gibt es unter `content/scenarios/weltkrieg/` nicht (geprüft: `.md`, `.json`, `.txt`, `.yaml`).
 Geändert wurde nur diese Datei und `sources.json`.
 
 ## Wie geprüft wurde, und was das nicht leistet

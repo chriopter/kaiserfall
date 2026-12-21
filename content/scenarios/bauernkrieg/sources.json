@@ -1283,7 +1283,7 @@
     {
       "id": "c55",
       "claim": "Within roughly two months in spring 1525 the Twelve Articles of Memmingen were printed in about twenty-five editions across the Holy Roman Empire (an estimated total print run of around 25,000 copies).",
-      "used_in": "web/static/story/bauernkrieg/story.json facts[0]; web/static/story/quellen.md",
+      "used_in": "content/scenarios/bauernkrieg/film/story.json facts[0]; web/static/story/quellen.md",
       "sources": [
         {
           "title": "Zwölf Artikel",
@@ -1306,7 +1306,7 @@
     {
       "id": "c56",
       "claim": "Around 10–11 May 1525 Thomas Müntzer marched from Mühlhausen to Frankenhausen with roughly 300 followers under his white rainbow banner, and before the battle on 15 May 1525 a solar halo appeared in the sky which Müntzer interpreted to the peasant camp as a divine sign.",
-      "used_in": "web/static/story/bauernkrieg/film.json scene 4 sentence 2; web/static/story/bauernkrieg/story.json facts[3]; web/static/story/quellen.md",
+      "used_in": "content/scenarios/bauernkrieg/film/film.json scene 4 sentence 2; content/scenarios/bauernkrieg/film/story.json facts[3]; web/static/story/quellen.md",
       "sources": [
         {
           "title": "Mühlhausen und Thomas Müntzer im Bauernkrieg 1525",
@@ -1329,7 +1329,7 @@
     {
       "id": "c57",
       "claim": "In 1525 Albrecht Dürer published in Nuremberg in his geometric manual 'Underweysung der messung' a woodcut design for a monument to the vanquished peasants built from stacked agricultural implements, vessels, and livestock and topped by a seated peasant stabbed in the back with a sword.",
-      "used_in": "web/static/story/bauernkrieg/story.json facts[9]; content/history/bauernkrieg/pictures.md scene 8; web/static/story/quellen.md",
+      "used_in": "content/scenarios/bauernkrieg/film/story.json facts[9]; content/scenarios/bauernkrieg/pictures.md scene 8; web/static/story/quellen.md",
       "sources": [
         {
           "title": "Albrecht Dürer, Underweysung der messung, mit dem zirckel un[d] richtscheyt (Nürnberg 1525, BSB 4 Math.a. 99)",
@@ -1352,7 +1352,7 @@
     {
       "id": "c58",
       "claim": "The Imperial Chamber Court (Reichskammergericht), seated in Esslingen from 1524 to 1527 and relocated permanently to Speyer in 1527 (until 1689), together with the August 1526 Diet of Speyer response, underpinned the post-1525 shift toward settling rural disputes with lords through litigation.",
-      "used_in": "web/static/story/bauernkrieg/film.json scene 8 sentence 3; web/static/story/bauernkrieg/direction.json scene 8; web/static/story/quellen.md",
+      "used_in": "content/scenarios/bauernkrieg/film/film.json scene 8 sentence 3; content/scenarios/bauernkrieg/film/direction.json scene 8; web/static/story/quellen.md",
       "sources": [
         {
           "title": "The Imperial Diet's Response to the Peasants' War, Speyer (August 1526)",
@@ -1375,7 +1375,7 @@
     {
       "id": "c59",
       "claim": "Abbot Jacob Murer (c. 1468–1533) of Weißenau Abbey near Ravensburg recorded the 1525 Upper Swabian uprising in an illustrated manuscript chronicle (Weißenauer Chronik, Schloss Zeil ZA Ms 54), including a contemporary pen drawing of the armies and Ravensburg mediators before Weingarten Abbey in April 1525.",
-      "used_in": "content/history/bauernkrieg/pictures.md scene 3; web/static/story/quellen.md",
+      "used_in": "content/scenarios/bauernkrieg/pictures.md scene 3; web/static/story/quellen.md",
       "sources": [
         {
           "title": "Weissenauer Chronik des Bauernkrieges von 1525 (ZA Ms 54, pp. 34–35: Aufstellung vor Weingarten)",
@@ -1398,7 +1398,7 @@
     {
       "id": "c60",
       "claim": "Lorrainese secretary Nicolas Volcyr de Serrouville published in Paris in 1526 a court chronicle celebrating Duke Anton of Lorraine's May 1525 Alsace campaign against 'heretical Lutherans', illustrated with woodcuts by Gabriel Salmon including the assault at Zabern (Saverne).",
-      "used_in": "content/history/bauernkrieg/pictures.md scene 5",
+      "used_in": "content/scenarios/bauernkrieg/pictures.md scene 5",
       "sources": [
         {
           "title": "Gabriel Salmon woodcut of the 1525 attack at Saverne in Nicolas Volcyr de Serrouville's chronicle (BnF Vélins-1162)",
@@ -1428,7 +1428,7 @@
     {
       "id": "c61",
       "claim": "Open-licence visual sources documenting the protagonists, weapons, towns, and memory of 1524–1526 include contemporary prints by Albrecht Dürer, Pamphilus Gengenbach, Sebald Beham, and Daniel Hopfer, the 1493 Schedel Chronicle woodcuts, portraits by Hans Maler zu Schwaz and Christoph Amberger, Hans Rudolf Manuel Deutsch's 1549 woodcut of Freiburg, Matthäus Merian's 1629–1650 engravings, and an 18th-century engraving of the Reichskammergericht.",
-      "used_in": "content/history/bauernkrieg/pictures.md scenes 1–8",
+      "used_in": "content/scenarios/bauernkrieg/pictures.md scenes 1–8",
       "sources": [
         {
           "title": "Open Access prints by Albrecht Dürer, Sebald Beham, and Daniel Hopfer (MET DP815393, DP822117, DP822162)",

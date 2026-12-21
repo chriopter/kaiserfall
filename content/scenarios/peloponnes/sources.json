@@ -1170,7 +1170,7 @@
     {
       "id": "c49",
       "claim": "In summer 417 BC Sparta reorganized political affairs in Achaea in its own interest, bringing Achaea onto the Lacedaemonian side, while popular democrats in Argos overthrew the brief pro-Spartan oligarchy installed after Mantineia and renewed their alliance with Athens.",
-      "used_in": "web/static/story/peloponnes/direction.json scene 5",
+      "used_in": "content/scenarios/peloponnes/film/direction.json scene 5",
       "sources": [
         {
           "title": "Thucydides, History of the Peloponnesian War 5.81-82 (Crawley)",
@@ -1193,7 +1193,7 @@
     {
       "id": "c50",
       "claim": "Under the King's Peace (Peace of Antalkidas) of 387/386 BC, the Greek powers recognized Persian sovereignty over the cities in Asia while declaring all other Greek cities small and great autonomous, except Lemnos, Imbros, and Skyros, which remained Athenian.",
-      "used_in": "web/static/story/peloponnes/film.json scene 9; web/static/story/peloponnes/direction.json scene 9; web/static/story/peloponnes/story.json closing; web/static/story/quellen.md peloponnes 9",
+      "used_in": "content/scenarios/peloponnes/film/film.json scene 9; content/scenarios/peloponnes/film/direction.json scene 9; content/scenarios/peloponnes/film/story.json closing; web/static/story/quellen.md peloponnes 9",
       "sources": [
         {
           "title": "Xenophon, Hellenica 5.1.31 (Dakyns)",
@@ -1269,7 +1269,7 @@
     {
       "id": "c53",
       "claim": "Around 425-420 BC the Messenians and Naupaktians dedicated the Parian marble statue of Nike by Paionios of Mende at Olympia from enemy spoils, which Messenian tradition recorded by Pausanias (5.26.1) linked to their victory alongside Athens over Sparta on Sphacteria in 425 BC.",
-      "used_in": "content/history/peloponnes/pictures.md scene 3",
+      "used_in": "content/scenarios/peloponnes/pictures.md scene 3",
       "sources": [
         {
           "title": "Dedicatory base of the Nike of Paionios at Olympia (IG V 1, 1568) and statue in the Archaeological Museum of Olympia",
@@ -1292,7 +1292,7 @@
     {
       "id": "c54",
       "claim": "Classical ore-washing installations (ergasteria) in the Soureza valley of the Laurion mining district processed silver-bearing lead ore worked by enslaved labourers until Sparta's fortification of Dekeleia in 413 BC disrupted Attic mining.",
-      "used_in": "web/static/story/peloponnes/direction.json scene 7; content/history/peloponnes/pictures.md scene 7",
+      "used_in": "content/scenarios/peloponnes/film/direction.json scene 7; content/scenarios/peloponnes/pictures.md scene 7",
       "sources": [
         {
           "title": "Thucydides, History of the Peloponnesian War 6.91.7 and 7.27.5 (Crawley)",
@@ -1315,7 +1315,7 @@
     {
       "id": "c55",
       "claim": "The late-fifth-century BC Lenormant marble relief from the Acropolis (Acropolis Museum Inv. 1339) depicts the three banks of rowers of an Athenian trireme, and the inscribed relief stele IG I³ 127 / IG II² 1 (Acropolis Museum Inv. 1333, 405/404 and 403/402 BC) depicts Athena and Hera clasping hands over Athens' decrees granting citizenship to loyal democratic Samos.",
-      "used_in": "web/static/story/peloponnes/story.json facts; web/static/story/quellen.md peloponnes 9; content/history/peloponnes/pictures.md scenes 8 and 9",
+      "used_in": "content/scenarios/peloponnes/film/story.json facts; web/static/story/quellen.md peloponnes 9; content/scenarios/peloponnes/pictures.md scenes 8 and 9",
       "sources": [
         {
           "title": "Honours for the Samians (IG I³ 127 / IG II² 1 / AIO 796)",
@@ -1338,7 +1338,7 @@
     {
       "id": "c56",
       "claim": "The Eetioneia headland guarding the entrance of Piraeus harbour carried Classical fortifications expanded by the oligarchic Four Hundred in 411 BC and demolished along with the Long Walls and Piraeus walls after Athens' surrender in 404 BC (before fourth-century rebuilding).",
-      "used_in": "web/static/story/peloponnes/film.json scene 9; web/static/story/peloponnes/story.json closing; content/history/peloponnes/pictures.md scene 9",
+      "used_in": "content/scenarios/peloponnes/film/film.json scene 9; content/scenarios/peloponnes/film/story.json closing; content/scenarios/peloponnes/pictures.md scene 9",
       "sources": [
         {
           "title": "Thucydides, History of the Peloponnesian War 8.90-92 (Crawley)",
@@ -1361,7 +1361,7 @@
     {
       "id": "c57",
       "claim": "The twenty-year-old Athenian cavalryman Dexileos of Thorikos (born 414/413 BC) fell at Corinth in 394/393 BC fighting against Sparta in the Corinthian War and was commemorated both on his family's marble relief stele in the Kerameikos (IG II² 6217) and on the public cavalry memorial (IG II² 5222).",
-      "used_in": "content/history/peloponnes/pictures.md scene 9",
+      "used_in": "content/scenarios/peloponnes/pictures.md scene 9",
       "sources": [
         {
           "title": "Grave Monument of Dexileos, Son of Lysanias, of Thorikos (IG II² 6217)",
@@ -1384,7 +1384,7 @@
     {
       "id": "c58",
       "claim": "Surviving fifth-century BC material witnesses—including Melian terracotta reliefs from c. 450 BC (Met 25.78.26), Classical Attic marble herms (Met 59.11.24), Illyrian-type bronze helmets (Met Object 256132), Thoudippos' 425/424 BC tribute reassessment stele (IG I³ 71), and civic/satrapal coins of Athens, Corinth, Thebes, Mende, Elis/Olympia, Syracuse, Chios, and Tissaphernes—attest the autonomous coinage, military equipment, and imperial administration of the warring states.",
-      "used_in": "web/static/story/peloponnes/story.json facts; content/history/peloponnes/pictures.md scenes 1-7",
+      "used_in": "content/scenarios/peloponnes/film/story.json facts; content/scenarios/peloponnes/pictures.md scenes 1-7",
       "sources": [
         {
           "title": "Metropolitan Museum of Art Open Access Collection: Melian Terracotta Plaque (25.78.26), Marble Head from a Herm (59.11.24), and Illyrian-Type Bronze Helmet (Object 256132)",

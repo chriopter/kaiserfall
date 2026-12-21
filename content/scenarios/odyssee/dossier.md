@@ -1,6 +1,6 @@
 # Dossier: Die Odyssee – Heimfahrt von Troja nach Ithaka (Sage)
 
-Karte `odyssee` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende; Einzelbelege je Tatsachenbehauptung stehen in `content/history/odyssee/sources.json`.
+Karte `odyssee` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende; Einzelbelege je Tatsachenbehauptung stehen in `content/scenarios/odyssee/sources.json`.
 
 ## Eine Sage, kein historischer Krieg
 

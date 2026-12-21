@@ -1,6 +1,6 @@
 # Dossier: Xuanzangs Pilgerfahrt nach Indien (629–645)
 
-Karte `xuanzang` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende; die Einzelbelege je Tatsache stehen in `content/history/xuanzang/sources.json`.
+Karte `xuanzang` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende; die Einzelbelege je Tatsache stehen in `content/scenarios/xuanzang/sources.json`.
 
 ## Warum diese Reise (kein Krieg)
 

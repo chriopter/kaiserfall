@@ -1,7 +1,7 @@
 # Check A: Die Odyssee (`odyssee`), unabhängige Prüfung
 
-Stand 2026-12-16. Geprüft wurden `web/static/story/odyssee/film.json`, `web/static/story/odyssee/story.json`,
-`content/history/odyssee/spec.json`, `content/history/odyssee/dossier.md` und `content/history/odyssee/journey.json`.
+Stand 2026-12-16. Geprüft wurden `content/scenarios/odyssee/film/film.json`, `content/scenarios/odyssee/film/story.json`,
+`content/scenarios/odyssee/spec.json`, `content/scenarios/odyssee/dossier.md` und `content/scenarios/odyssee/journey.json`.
 Zuerst habe ich jede Behauptung selbst gesucht, erst danach die angegebenen Quellen (`dossier.md` Quellenliste,
 `sources.json`) geöffnet. Geändert habe ich nur diese Datei.
 

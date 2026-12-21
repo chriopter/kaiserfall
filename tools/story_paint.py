@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Paints over the photographs of tools/story_pictures.cjs: brush strokes instead of edges, a little more depth in light and
-colour, darker corners.  <dir with <id>-<name>.png> ─▶ web/static/story/<id>/img/<name>.webp
+colour, darker corners.  <dir with <id>-<name>.png> ─▶ content/scenarios/<id>/film/img/<name>.webp
 
 === brush === light === run ===
 """
@@ -10,7 +10,7 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 
-STORY = pathlib.Path(__file__).resolve().parent.parent / "web" / "static" / "story"
+SCENARIOS = pathlib.Path(__file__).resolve().parent.parent / "content" / "scenarios"
 
 
 # === brush ===
@@ -36,7 +36,7 @@ def paint(im):
 
 # === run ===
 for f in sorted(pathlib.Path(sys.argv[1]).glob("*.png")):
-    mid, name = f.stem.split("-", 1); out = STORY / mid / "img" / f"{name}.webp"; out.parent.mkdir(parents=True, exist_ok=True)
+    mid, name = f.stem.split("-", 1); out = SCENARIOS / mid / "film" / "img" / f"{name}.webp"; out.parent.mkdir(parents=True, exist_ok=True)
     im = paint(Image.open(f))
     if im.width > 1400: im = im.resize((1400, round(im.height * 1400 / im.width)), Image.LANCZOS)
-    im.save(out, "WEBP", quality=86, method=6); print(out.relative_to(STORY), out.stat().st_size, "bytes")
+    im.save(out, "WEBP", quality=86, method=6); print(out.relative_to(SCENARIOS), out.stat().st_size, "bytes")

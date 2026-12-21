@@ -1,0 +1,1 @@
+../../../content/scenarios/mittelmeer/map.js

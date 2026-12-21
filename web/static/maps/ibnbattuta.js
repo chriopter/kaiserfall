@@ -1,0 +1,1 @@
+../../../content/scenarios/ibnbattuta/map.js

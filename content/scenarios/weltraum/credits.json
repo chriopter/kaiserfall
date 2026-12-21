@@ -1,0 +1,41 @@
+{
+ "weltraum-welten": {
+  "file": "weltraum/img/welten.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Der Riese und sein Ring",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ },
+ "weltraum-werft": {
+  "file": "weltraum/img/werft.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Landung an der Werft",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ },
+ "weltraum-landung": {
+  "file": "weltraum/img/landung.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Rostwelt im Abendband",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ }
+}

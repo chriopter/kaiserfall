@@ -1,11 +1,11 @@
 # Unabhängige Prüfung A (Check A): Szenario `dreissig` (Der Dreißigjährige Krieg, 1618–1648)
 
 Geprüfte Dateien:
-- [film.json](/web/static/story/dreissig/film.json)
-- [story.json](/web/static/story/dreissig/story.json)
-- [spec.json](/content/history/dreissig/spec.json)
-- [dossier.md](/content/history/dreissig/dossier.md)
-- Gegengeprüfte Quellenliste: [sources.json](/content/history/dreissig/sources.json) (`journey.*` existiert in `content/history/dreissig/` nicht).
+- [film.json](/content/scenarios/dreissig/film/film.json)
+- [story.json](/content/scenarios/dreissig/film/story.json)
+- [spec.json](/content/scenarios/dreissig/spec.json)
+- [dossier.md](/content/scenarios/dreissig/dossier.md)
+- Gegengeprüfte Quellenliste: [sources.json](/content/scenarios/dreissig/sources.json) (`journey.*` existiert in `content/scenarios/dreissig/` nicht).
 
 **Methodischer Hinweis zur Prüfumgebung:** In dieser Umgebung stehen ausschließlich Dateiwerkzeuge und `search_web` zur Verfügung (keine Shell, kein direkter Browser-Abruf). `search_web` liefert Auswertungen und `vertexaisearch.cloud.google.com`-Weiterleitungslinks auf die jeweils indizierten Domains. Alle unten aufgeführten Links stammen wörtlich aus den in dieser Sitzung ausgeführten `search_web`-Abfragen; wo in `sources.json` `"url": null` steht oder Weiterleitungen nicht direkt als HTML-Volltext geöffnet werden konnten, ist dies ausdrücklich vermerkt.
 

@@ -1,6 +1,6 @@
 # Check A: Unabhängige Quellen- und Faktenprüfung (`zhenghe`)
 
-Geprüfte Dateien: `web/static/story/zhenghe/film.json`, `web/static/story/zhenghe/story.json`, `content/history/zhenghe/spec.json`, `content/history/zhenghe/dossier.md`, `content/history/zhenghe/journey.json` sowie die Belege in `content/history/zhenghe/sources.json`.
+Geprüfte Dateien: `content/scenarios/zhenghe/film/film.json`, `content/scenarios/zhenghe/film/story.json`, `content/scenarios/zhenghe/spec.json`, `content/scenarios/zhenghe/dossier.md`, `content/scenarios/zhenghe/journey.json` sowie die Belege in `content/scenarios/zhenghe/sources.json`.
 
 ---
 

@@ -1,0 +1,1 @@
+../../../content/scenarios/weltkrieg/map.js

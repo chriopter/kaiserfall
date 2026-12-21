@@ -8,7 +8,7 @@ Tief unter einem Berg liegen sechs Höhlenreiche auf Inseln aus Stein, umflossen
 
 ## Filmtext
 
-Wie in `web/static/story/unterwelt/film.json` (Regie daneben in `direction.json`, Bilder aus `pictures.json` hier im Ordner).
+Wie in `content/scenarios/unterwelt/film/film.json` (Regie daneben in `direction.json`, Bilder aus `shots.json` hier im Ordner).
 
 1. **Unter dem Berg**
    Fiktives Szenario: Dieses Reich unter dem Berg steht auf keiner Karte. Sechs Hallen liegen in einem See aus Glut. Zehn schmale Brücken halten sie zusammen. Ein Geländer fanden die Erbauer übertrieben. In der Mitte sitzt ein alter König. Er schläft schlecht.

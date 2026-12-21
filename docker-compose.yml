@@ -38,10 +38,18 @@ services:
     ports:
       - "127.0.0.1:${WEB_PORT:-8080}:8788"
     # the site is served from disk: edit and reload, no restart (the server's own code: recreate the container)
+    # web/static's links into content/ (the scenarios, the computer players) resolve at /content: both mounts belong together
     volumes:
       - type: bind
         source: ./web/static
         target: /site
+        read_only: true
+        bind:
+          create_host_path: false
+      # the scenarios and the computer players: web/static leads into them by links (tools/content.py), read-only here
+      - type: bind
+        source: ./content
+        target: /content
         read_only: true
         bind:
           create_host_path: false
@@ -172,6 +180,7 @@ services:
     working_dir: /app
     volumes:
       - ./web/static:/site:ro
+      - ./content:/content:ro      # the links of web/static lead here (tools/content.py)
       - ./tools:/app/tools:ro
     environment:
       SHOWCASE_SERVER: http://web:8789

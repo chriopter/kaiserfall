@@ -2,12 +2,12 @@
 
 - **Scenario:** Der Siebenjährige Krieg in Nordamerika (`nordamerika`, 1754–1763)
 - **Inspected files (read-only):**
-  - `web/static/story/nordamerika/film.json`
-  - `web/static/story/nordamerika/story.json`
-  - `content/history/nordamerika/spec.json`
-  - `content/history/nordamerika/dossier.md`
-  - `content/history/nordamerika/check-a.md` (`check.md` does not exist)
-- **Updated files:** `content/history/nordamerika/check-b.md` and `content/history/nordamerika/sources.json` only. `film.json`, `story.json`, `spec.json`, and `dossier.md` were **not** modified.
+  - `content/scenarios/nordamerika/film/film.json`
+  - `content/scenarios/nordamerika/film/story.json`
+  - `content/scenarios/nordamerika/spec.json`
+  - `content/scenarios/nordamerika/dossier.md`
+  - `content/scenarios/nordamerika/check-a.md` (`check.md` does not exist)
+- **Updated files:** `content/scenarios/nordamerika/check-b.md` and `content/scenarios/nordamerika/sources.json` only. `film.json`, `story.json`, `spec.json`, and `dossier.md` were **not** modified.
 
 ---
 
@@ -17,80 +17,80 @@ All replacement strings for `film.json` and `story.json` respect the length, pun
 
 ### A. Core Game & Story Files (`film.json`, `story.json`, `spec.json`)
 
-#### 1. `web/static/story/nordamerika/film.json` — Scene 1, sentence 3 (line 12): 1750 British colonial population
-- **File:** `web/static/story/nordamerika/film.json` (scene 1 `"Wessen Land?"`, `"date": "um 1750"`, line 12)
+#### 1. `content/scenarios/nordamerika/film/film.json` — Scene 1, sentence 3 (line 12): 1750 British colonial population
+- **File:** `content/scenarios/nordamerika/film/film.json` (scene 1 `"Wessen Land?"`, `"date": "um 1750"`, line 12)
 - **Old German text:**
   `In den britischen Kolonien leben über 1,5 Millionen Menschen, darunter viele versklavte Afrikaner.`
 - **New German text:**
   `In den britischen Kolonien leben bald 1,5 Millionen Menschen, darunter viele versklavte Afrikaner.`
 - **Reason:** In 1750 proper, the thirteen British mainland colonies had roughly 1.17 million inhabitants (U.S. Census *Historical Statistics*, Series Z 1–19: 1,170,760 including ~236,420 enslaved Africans), reaching ~1.4–1.5 million only by the mid-1750s (and 1.59 million in 1760). `"bald 1,5 Millionen"` (or `"rund 1,5 Millionen"` for war's outbreak) avoids overstating the 1750 figure while preserving the ~20:1 demographic ratio.
 
-#### 2. `web/static/story/nordamerika/film.json` — Scene 2, sentence 4 (line 24): Jumonville Glen French dead
-- **File:** `web/static/story/nordamerika/film.json` (scene 2 `"Schüsse in der Schlucht"`, line 24)
+#### 2. `content/scenarios/nordamerika/film/film.json` — Scene 2, sentence 4 (line 24): Jumonville Glen French dead
+- **File:** `content/scenarios/nordamerika/film/film.json` (scene 2 `"Schüsse in der Schlucht"`, line 24)
 - **Old German text:**
   `Wer zuerst schießt, ist unbekannt. Nach einer Viertelstunde sind dreizehn Franzosen tot.`
 - **New German text:**
   `Wer zuerst schießt, ist unbekannt. Nach einer Viertelstunde sind zehn bis vierzehn Franzosen tot.`
 - **Reason:** Primary and museum accounts diverge between 10 Frenchmen killed (Washington's dispatch of 29 May 1754 to Dinwiddie: 10 killed, 1 wounded, 21 prisoners) and 13–14 killed (later French reports and NPS tallies counting wounded killed after surrender). Per `web/static/story/quellen.md` (disputed figures given as a range), `"zehn bis vierzehn"` is historically exact.
 
-#### 3. `web/static/story/nordamerika/film.json` — Scene 8, sentence 3 (line 94): Cherokee towns destroyed (1760–1761)
-- **File:** `web/static/story/nordamerika/film.json` (scene 8 `"Cherokee und Havanna"`, line 94)
+#### 3. `content/scenarios/nordamerika/film/film.json` — Scene 8, sentence 3 (line 94): Cherokee towns destroyed (1760–1761)
+- **File:** `content/scenarios/nordamerika/film/film.json` (scene 8 `"Cherokee und Havanna"`, line 94)
 - **Old German text:**
   `Britische Truppen zerstören fünfzehn Städte und ihre Felder. Im Frieden von 1761 verlieren die Cherokee Jagdgebiete.`
 - **New German text:**
   `Britische Truppen zerstören über fünfzehn Städte und ihre Felder. Im Frieden von 1761 verlieren die Cherokee Jagdgebiete.`
 - **Reason:** Colonel James Grant's 1761 expedition alone burned 15 Middle and Out Towns and ~1,400–1,500 acres of crops, *after* Colonel Archibald Montgomery's 1760 campaign had already burned several Lower Cherokee towns (including Estatoe, Sugar Town, and Keowee).
 
-#### 4. `web/static/story/nordamerika/story.json` — `briefing.sides[0].leader` (line 22): British leadership 1754–1763
-- **File:** `web/static/story/nordamerika/story.json` (`briefing.sides[0].leader`, line 22)
+#### 4. `content/scenarios/nordamerika/film/story.json` — `briefing.sides[0].leader` (line 22): British leadership 1754–1763
+- **File:** `content/scenarios/nordamerika/film/story.json` (`briefing.sides[0].leader`, line 22)
 - **Old German text:**
   `König Georg II., ab 1757 Minister William Pitt; dreizehn Kolonien`
 - **New German text:**
   `König Georg II., ab 1760 Georg III.; 1757–1761 Minister William Pitt; dreizehn Kolonien`
 - **Reason:** George II died on 25 October 1760 and was succeeded by George III (named in `film.json` scene 9 line 107; compare Spain's `"König Ferdinand VI., ab 1759 Karl III."`); William Pitt resigned in October 1761.
 
-#### 5. `web/static/story/nordamerika/story.json` — `closing[0]` (line 82): Cession of western Louisiana and New Orleans
-- **File:** `web/static/story/nordamerika/story.json` (`closing[0]`, line 82)
+#### 5. `content/scenarios/nordamerika/film/story.json` — `closing[0]` (line 82): Cession of western Louisiana and New Orleans
+- **File:** `content/scenarios/nordamerika/film/story.json` (`closing[0]`, line 82)
 - **Old German text:**
   `Im Februar 1763 schloss man in Paris Frieden. Frankreich trat Kanada und das Land östlich des Mississippi an Großbritannien ab, das Land westlich davon ging an Spanien. Spanien gab Florida und erhielt Havanna zurück. Die indigenen Nationen wurden nicht gefragt. Noch im selben Jahr griffen viele von ihnen unter Führung von Obwandiyag (Pontiac) und anderen die britischen Forts an. Die Kriegsschulden führten zu Steuern, gegen die sich die Kolonien zwölf Jahre später erhoben.`
 - **New German text:**
   `Im Februar 1763 schloss man in Paris Frieden. Frankreich trat Kanada und das Land östlich des Mississippi außer New Orleans an Großbritannien ab; das Land westlich davon samt New Orleans hatte es schon Ende 1762 an Spanien abgetreten. Spanien gab Florida und erhielt Havanna zurück. Die indigenen Nationen wurden nicht gefragt. Noch im selben Jahr griffen viele von ihnen unter Führung von Obwandiyag (Pontiac) und anderen die britischen Forts an. Die Kriegsschulden führten zu Steuern, gegen die sich die Kolonien zwölf Jahre später erhoben.`
 - **Reason:** Western Louisiana and New Orleans were secretly ceded by France to Spain on 3 November 1762 in the Treaty of Fontainebleau—not in the February 1763 Treaty of Paris—and New Orleans (east of the Mississippi) was explicitly excluded from the cession to Great Britain (Treaty of Paris, Article 7).
 
-#### 6. `web/static/story/nordamerika/story.json` — `facts[1]` (line 86): Fort Necessity capitulation and Van Braam's translation
-- **File:** `web/static/story/nordamerika/story.json` (`facts[1]`, line 86)
+#### 6. `content/scenarios/nordamerika/film/story.json` — `facts[1]` (line 86): Fort Necessity capitulation and Van Braam's translation
+- **File:** `content/scenarios/nordamerika/film/story.json` (`facts[1]`, line 86)
 - **Old German text:**
   `Bei der Übergabe von Fort Necessity unterschrieb Washington ein französisches Schriftstück, das von der Ermordung eines Offiziers sprach. Das Wort habe er nicht verstanden, sagte er später.`
 - **New German text:**
   `Bei der Übergabe von Fort Necessity unterschrieb Washington ein französisches Schriftstück, das von der Ermordung eines Offiziers sprach. Die Stelle sei ihm falsch übersetzt worden, sagte er später.`
 - **Reason:** Washington did not read French himself; he relied on an oral English translation by his Dutch-born interpreter Captain Jacob Van Braam and later stated that `l'assassinat` had been mistranslated to him as `"death"` or `"loss"` rather than `"assassination"`.
 
-#### 7. `content/history/nordamerika/spec.json` — `war.name` and `war.start_situation` (line 5): War name and site of the 1754 skirmishes
-- **File:** `content/history/nordamerika/spec.json` (`war`, line 5)
+#### 7. `content/scenarios/nordamerika/spec.json` — `war.name` and `war.start_situation` (line 5): War name and site of the 1754 skirmishes
+- **File:** `content/scenarios/nordamerika/spec.json` (`war`, line 5)
 - **Old German text:**
   `"war": {"name": "Siebenjähriger Krieg in Nordamerika (Franzosen- und Indianerkrieg)", "from": "1754", "to": "1763", "start_situation": "Sommer 1754, nach den Gefechten an der Ohio-Gabelung"}`
 - **New German text:**
   `"war": {"name": "Siebenjähriger Krieg in Nordamerika", "from": "1754", "to": "1763", "start_situation": "Sommer 1754, nach den Gefechten im oberen Ohioland"}`
 - **Reason:** First, `dossier.md` line 5 explicitly rejects `"Franzosen- und Indianerkrieg"` as a one-sided translation from the British colonial viewpoint (`story.json` uses `"Der Siebenjährige Krieg in Nordamerika"`). Second, the armed engagements (`Gefechte`) of May and July 1754 (Jumonville Glen and Fort Necessity) did **not** occur at the Forks of the Ohio (`an der Ohio-Gabelung`, modern Pittsburgh, where Ensign Ward surrendered Trent's post without fighting on 17 April 1754), but ~80 km southeast in the Fayette County uplands (`web/static/story/quellen.md` line 78).
 
-#### 8. `content/history/nordamerika/spec.json` — `sides[0].leader` (line 17): British leadership 1754–1763
-- **File:** `content/history/nordamerika/spec.json` (`sides[0].leader`, line 17)
+#### 8. `content/scenarios/nordamerika/spec.json` — `sides[0].leader` (line 17): British leadership 1754–1763
+- **File:** `content/scenarios/nordamerika/spec.json` (`sides[0].leader`, line 17)
 - **Old German text:**
   `König Georg II., ab 1757 Minister William Pitt; dreizehn Kolonien`
 - **New German text:**
   `König Georg II., ab 1760 Georg III.; 1757–1761 Minister William Pitt; dreizehn Kolonien`
 - **Reason:** Matches `story.json` line 22; includes King George III (reigned from October 1760) and the end of Pitt's ministry (October 1761).
 
-#### 9. `content/history/nordamerika/spec.json` — `regions` entry `neuschottland` (line 40): Acadian Deportation began on the Nova Scotia peninsula
-- **File:** `content/history/nordamerika/spec.json` (`regions` entry `neuschottland`, line 40)
+#### 9. `content/scenarios/nordamerika/spec.json` — `regions` entry `neuschottland` (line 40): Acadian Deportation began on the Nova Scotia peninsula
+- **File:** `content/scenarios/nordamerika/spec.json` (`regions` entry `neuschottland`, line 40)
 - **Old German text:**
   `Britische Halbinsel mit dem Flottenstützpunkt Halifax, gegründet 1749.`
 - **New German text:**
   `Britische Halbinsel mit Halifax (gegründet 1749) und akadischen Siedlungen an der Fundybucht, wo 1755 die Deportationen begannen.`
 - **Reason:** Putting the deportation note solely on French-held `akadien` (mainland New Brunswick, line 39) hides the fact that the largest Acadian communities (Grand-Pré, Pisiquid, Annapolis Royal) lived in British-ruled peninsular Nova Scotia (`neuschottland`), where Governor Charles Lawrence launched the 1755 expulsions.
 
-#### 10. `content/history/nordamerika/spec.json` — `regions` entry `louisiana` (line 66): Mobile went to Great Britain in 1763, not to Spain in 1762
-- **File:** `content/history/nordamerika/spec.json` (`regions` entry `louisiana`, line 66)
+#### 10. `content/scenarios/nordamerika/spec.json` — `regions` entry `louisiana` (line 66): Mobile went to Great Britain in 1763, not to Spain in 1762
+- **File:** `content/scenarios/nordamerika/spec.json` (`regions` entry `louisiana`, line 66)
 - **Old German text:**
   `New Orleans und die Golfküste bis Mobile; vom Krieg kaum berührt, 1762 an Spanien abgetreten.`
 - **New German text:**
@@ -99,7 +99,7 @@ All replacement strings for `film.json` and `story.json` respect the length, pun
 
 ---
 
-### B. Companion Dossier Corrections (`content/history/nordamerika/dossier.md`)
+### B. Companion Dossier Corrections (`content/scenarios/nordamerika/dossier.md`)
 
 1. **`dossier.md`, line 15 (Colonial populations & slavery in Louisiana):**
    - **Old German text:** `Um 1750 lebten in den britischen Festlandskolonien mehr als 1,5 Millionen Menschen, in Kanada rund 60 000 französische Siedler und etwa 10 000 weitere in Louisiana [15].`

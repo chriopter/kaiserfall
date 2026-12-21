@@ -1,0 +1,1 @@
+../../../content/scenarios/welt/map.js

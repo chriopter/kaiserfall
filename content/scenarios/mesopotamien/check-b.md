@@ -1,8 +1,8 @@
 # Check B und Abgleich: «Der Untergang Assyriens» (`mesopotamien`)
 
-Unabhängige Zweitprüfung und Abgleich mit `content/history/mesopotamien/check-a.md` sowie Aufbau von `content/history/mesopotamien/sources.json`, Stand 2026-12-16.
+Unabhängige Zweitprüfung und Abgleich mit `content/scenarios/mesopotamien/check-a.md` sowie Aufbau von `content/scenarios/mesopotamien/sources.json`, Stand 2026-12-16.
 
-Methodischer Hinweis: Wie bei Check A stand in dieser Umgebung keine Shell und kein direkter Browser-Abruf zur Verfügung, sondern nur gezielte Websuche (einschließlich Domain- und Zitatsuchen) sowie die vorhandenen Dateien im Repository (`web/static/story/mesopotamien/film.json`, `web/static/story/mesopotamien/story.json`, `content/history/mesopotamien/spec.json`, `content/history/mesopotamien/dossier.md`, `web/static/story/pictures.json`, `web/static/story/quellen.md`). Die zwanzig wichtigsten Behauptungen wurden zuerst unabhängig ohne Einsicht in `check-a.md` geprüft; danach wurden alle Unterschiede und Befunde gegen die Quellen abgeglichen. Keine der Dateien `film.json`, `story.json` oder `spec.json` wurde verändert.
+Methodischer Hinweis: Wie bei Check A stand in dieser Umgebung keine Shell und kein direkter Browser-Abruf zur Verfügung, sondern nur gezielte Websuche (einschließlich Domain- und Zitatsuchen) sowie die vorhandenen Dateien im Repository (`content/scenarios/mesopotamien/film/film.json`, `content/scenarios/mesopotamien/film/story.json`, `content/scenarios/mesopotamien/spec.json`, `content/scenarios/mesopotamien/dossier.md`, `web/static/story/pictures.json`, `web/static/story/quellen.md`). Die zwanzig wichtigsten Behauptungen wurden zuerst unabhängig ohne Einsicht in `check-a.md` geprüft; danach wurden alle Unterschiede und Befunde gegen die Quellen abgeglichen. Keine der Dateien `film.json`, `story.json` oder `spec.json` wurde verändert.
 
 ---
 
@@ -12,27 +12,27 @@ Alle notwendigen Textänderungen (exakter alter und neuer deutscher Text; Länge
 
 | Datei und Stelle | Alter deutscher Text | Neuer deutscher Text |
 |---|---|---|
-| `web/static/story/mesopotamien/film.json`, `pictures.palaeste` | `Die Paläste am Tigris, wie der Ausgräber Layard sie sich 1853 vorstellte` | `Die Paläste von Nimrud am Tigris, wie James Fergusson sie 1853 für Layard zeichnete` |
-| `web/static/story/mesopotamien/film.json`, `scenes[4].sentences[1]` («Die Meder») | `Sie ziehen an Ninive vorbei den Tigris hinab und erobern Assur, die alte heilige Stadt des Reiches.` | `Sie rücken gegen Ninive vor, nehmen Tarbisu und erobern dann Assur, die alte heilige Stadt des Reiches.` |
-| `web/static/story/mesopotamien/film.json`, `scenes[6].sentences[3]` («Der letzte König») | `Bei Megiddo stellt sich König Joschija von Juda den Ägyptern entgegen und kommt ums Leben.` | `Bei Megiddo zieht König Joschija von Juda dem Pharao entgegen und kommt ums Leben.` |
-| `web/static/story/mesopotamien/story.json`, `briefing.sides[0].line` (`babylonien`) | `König Nabopolassar hat den Süden befreit` | `König Nabopolassar beherrscht nun den Süden` |
-| `web/static/story/mesopotamien/story.json`, `facts[0]` | `Den Verlauf des Krieges kennen wir Jahr für Jahr aus einer babylonischen Tontafel. Sie ist nur 13 mal 7 Zentimeter groß und liegt im Britischen Museum.` | `Die Jahre 616 bis 609 v. Chr. kennen wir Jahr für Jahr aus einer babylonischen Tontafel. Sie ist nur knapp 14 mal 7 Zentimeter groß und liegt im Britischen Museum.` |
-| `web/static/story/mesopotamien/story.json`, `facts[1]` | `Wie der letzte König von Ninive starb, weiß niemand. Die Chronik sagt nur, dass er starb. Die Sage vom König, der sich mit seinem Hof verbrennt, ist griechische Dichtung.` | `Wie der letzte König von Ninive starb, weiß niemand. Die Chronik sagt nur, dass er starb. Die Sage vom König, der sich mit seinem Hof verbrennt, stammt vom Griechen Ktesias und ist Legende.` |
-| `content/history/mesopotamien/spec.json`, `editions.3.borders_added[0].note` | `östlich des Tigris; Sieg Nabopolassars bei Arrapcha 616 v. Chr.` | `östlich des Tigris; Sieg Nabopolassars bei Arrapcha Anfang 615 v. Chr.` |
-| `content/history/mesopotamien/spec.json`, `editions.3.borders_removed[0].note` | `615 v. Chr. scheiterte der Angriff auf Assur; der Tigrisweg trug keinen direkten Vormarsch` | `615 v. Chr. scheiterte der Angriff auf Assur über den Tigrisweg; aus Spielgründen gestrichen` |
-| `content/history/mesopotamien/spec.json`, `regions[nasibina].note` | `Das spätere Nisibis; Straße von Ninive nach Harran, 612 v. Chr. von den Babyloniern geplündert.` | `Das spätere Nisibis; Straße von Ninive nach Harran, 612 v. Chr. von babylonischen Truppen durchzogen.` |
-| `content/history/mesopotamien/spec.json`, `regions[medien].note` | `Hochland um Ekbatana; von hier führte Kyaxares seine Heere nach Westen.` | `Hochland um Ekbatana, das später als medischer Königssitz bezeugt ist.` |
-| `content/history/mesopotamien/spec.json`, `regions[samaria].note` | `Frühere assyrische Provinzen; bei Megiddo fiel 609 v. Chr. König Joschija gegen Necho II.` | `Frühere assyrische Provinzen; bei Megiddo kam 609 v. Chr. König Joschija beim Zug gegen Necho II. ums Leben.` |
-| `content/history/mesopotamien/spec.json`, `regions[anschan].note` | `Kleines persisches Königreich der Vorfahren Kyros' des Großen; im Krieg unbeteiligt.` | `Kleines persisches Königreich der Vorfahren Kyros' des Großen; über eine Beteiligung am Krieg ist nichts bekannt.` |
+| `content/scenarios/mesopotamien/film/film.json`, `pictures.palaeste` | `Die Paläste am Tigris, wie der Ausgräber Layard sie sich 1853 vorstellte` | `Die Paläste von Nimrud am Tigris, wie James Fergusson sie 1853 für Layard zeichnete` |
+| `content/scenarios/mesopotamien/film/film.json`, `scenes[4].sentences[1]` («Die Meder») | `Sie ziehen an Ninive vorbei den Tigris hinab und erobern Assur, die alte heilige Stadt des Reiches.` | `Sie rücken gegen Ninive vor, nehmen Tarbisu und erobern dann Assur, die alte heilige Stadt des Reiches.` |
+| `content/scenarios/mesopotamien/film/film.json`, `scenes[6].sentences[3]` («Der letzte König») | `Bei Megiddo stellt sich König Joschija von Juda den Ägyptern entgegen und kommt ums Leben.` | `Bei Megiddo zieht König Joschija von Juda dem Pharao entgegen und kommt ums Leben.` |
+| `content/scenarios/mesopotamien/film/story.json`, `briefing.sides[0].line` (`babylonien`) | `König Nabopolassar hat den Süden befreit` | `König Nabopolassar beherrscht nun den Süden` |
+| `content/scenarios/mesopotamien/film/story.json`, `facts[0]` | `Den Verlauf des Krieges kennen wir Jahr für Jahr aus einer babylonischen Tontafel. Sie ist nur 13 mal 7 Zentimeter groß und liegt im Britischen Museum.` | `Die Jahre 616 bis 609 v. Chr. kennen wir Jahr für Jahr aus einer babylonischen Tontafel. Sie ist nur knapp 14 mal 7 Zentimeter groß und liegt im Britischen Museum.` |
+| `content/scenarios/mesopotamien/film/story.json`, `facts[1]` | `Wie der letzte König von Ninive starb, weiß niemand. Die Chronik sagt nur, dass er starb. Die Sage vom König, der sich mit seinem Hof verbrennt, ist griechische Dichtung.` | `Wie der letzte König von Ninive starb, weiß niemand. Die Chronik sagt nur, dass er starb. Die Sage vom König, der sich mit seinem Hof verbrennt, stammt vom Griechen Ktesias und ist Legende.` |
+| `content/scenarios/mesopotamien/spec.json`, `editions.3.borders_added[0].note` | `östlich des Tigris; Sieg Nabopolassars bei Arrapcha 616 v. Chr.` | `östlich des Tigris; Sieg Nabopolassars bei Arrapcha Anfang 615 v. Chr.` |
+| `content/scenarios/mesopotamien/spec.json`, `editions.3.borders_removed[0].note` | `615 v. Chr. scheiterte der Angriff auf Assur; der Tigrisweg trug keinen direkten Vormarsch` | `615 v. Chr. scheiterte der Angriff auf Assur über den Tigrisweg; aus Spielgründen gestrichen` |
+| `content/scenarios/mesopotamien/spec.json`, `regions[nasibina].note` | `Das spätere Nisibis; Straße von Ninive nach Harran, 612 v. Chr. von den Babyloniern geplündert.` | `Das spätere Nisibis; Straße von Ninive nach Harran, 612 v. Chr. von babylonischen Truppen durchzogen.` |
+| `content/scenarios/mesopotamien/spec.json`, `regions[medien].note` | `Hochland um Ekbatana; von hier führte Kyaxares seine Heere nach Westen.` | `Hochland um Ekbatana, das später als medischer Königssitz bezeugt ist.` |
+| `content/scenarios/mesopotamien/spec.json`, `regions[samaria].note` | `Frühere assyrische Provinzen; bei Megiddo fiel 609 v. Chr. König Joschija gegen Necho II.` | `Frühere assyrische Provinzen; bei Megiddo kam 609 v. Chr. König Joschija beim Zug gegen Necho II. ums Leben.` |
+| `content/scenarios/mesopotamien/spec.json`, `regions[anschan].note` | `Kleines persisches Königreich der Vorfahren Kyros' des Großen; im Krieg unbeteiligt.` | `Kleines persisches Königreich der Vorfahren Kyros' des Großen; über eine Beteiligung am Krieg ist nichts bekannt.` |
 
-Hinweis zu `content/history/mesopotamien/dossier.md` (zusätzlich, außerhalb der drei gesperrten Spieldateien):
+Hinweis zu `content/scenarios/mesopotamien/dossier.md` (zusätzlich, außerhalb der drei gesperrten Spieldateien):
 - `Vorgeschichte`: `Ägypten wurde in den 660er Jahren unterworfen` -> `Ägypten wurde ab 671 v. Chr. unterworfen (Memphis 671, Theben 664/663 v. Chr.)`
 - `Vorgeschichte`: `machte sich während des assyrischen Bürgerkriegs von 651–648 v. Chr. selbständig` -> `löste sich in den 650er Jahren, vor und während des assyrischen Bruderkriegs (652–648 v. Chr.), von Assyrien`
 - `Verlauf in Phasen`, Phase 2 und `Fassung 3`: `bei Arrapcha` `616` -> `Anfang 615 v. Chr.` (Monat Addaru des 10. Regierungsjahres Nabopolassars)
 - `Folgen`: `Die Meder beherrschten das Hochland vom Zagros bis nach Anatolien, wo ihr Krieg mit Lydien am Halys endete` -> `Nach Herodot reichte die Macht der Meder bis zum Halys in Anatolien; wie fest ihre Herrschaft war, ist umstritten`
 
 Optionaler sprachlicher Feinschliff (kein sachlicher Fehler, aber genauer):
-- `content/history/mesopotamien/spec.json`, `regions[ninive].note`: `Hauptstadt des Reiches mit Kalach; fiel im Sommer 612 v. Chr. nach rund drei Monaten Belagerung.` -> präziser wäre `Hauptstadt des Reiches (nahe der früheren Residenz Kalach); fiel im Sommer 612 v. Chr. nach rund drei Monaten Belagerung.`
+- `content/scenarios/mesopotamien/spec.json`, `regions[ninive].note`: `Hauptstadt des Reiches mit Kalach; fiel im Sommer 612 v. Chr. nach rund drei Monaten Belagerung.` -> präziser wäre `Hauptstadt des Reiches (nahe der früheren Residenz Kalach); fiel im Sommer 612 v. Chr. nach rund drei Monaten Belagerung.`
 
 ---
 

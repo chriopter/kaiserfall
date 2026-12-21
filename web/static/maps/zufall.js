@@ -1,0 +1,1 @@
+../../../content/scenarios/zufall/map.js

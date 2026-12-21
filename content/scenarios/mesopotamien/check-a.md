@@ -1,8 +1,8 @@
 # Check A: «Der Untergang Assyriens» (`mesopotamien`)
 
 Unabhängige Faktenprüfung, Stand 2026-12-16. Geprüft wurden
-`web/static/story/mesopotamien/film.json`, `web/static/story/mesopotamien/story.json`,
-`content/history/mesopotamien/spec.json` und `content/history/mesopotamien/dossier.md`.
+`content/scenarios/mesopotamien/film/film.json`, `content/scenarios/mesopotamien/film/story.json`,
+`content/scenarios/mesopotamien/spec.json` und `content/scenarios/mesopotamien/dossier.md`.
 Eine Datei `journey.*` gibt es in dieser Kopie nicht (gesucht: `.md`, `.json`, `.jsonl`, `.txt`, `.yaml`),
 ebenso wenig `sources.json` oder eine frühere `check-a.md`. Diese Prüfung beginnt also von vorn.
 Außer dieser Datei wurde nichts geändert; `sources.json` wurde nicht angelegt, weil der Auftrag

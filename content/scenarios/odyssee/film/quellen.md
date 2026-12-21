@@ -3,13 +3,13 @@
 Je Szene die Belege für Daten, Zahlen, Namen und Orte. Alle Seiten abgerufen und mit dem Text verglichen am 15. Dezember 2026,
 soweit nicht anders vermerkt. Nur in Auszügen eingesehen: ORACC, Cambridge (*Iraq* 67), Sidestone, Leibniz Universität Hannover, Manela und The National
 Archives; Encyclopædia Iranica zuletzt am 2. Oktober 2026 (Dossier). Strittige Zahlen nennt der Film als Schätzung oder als Spanne. Das ausführliche Dossier mit den
-Streitfragen der Forschung: `content/history/odyssee/dossier.md`.
+Streitfragen der Forschung: `content/scenarios/odyssee/dossier.md`.
 
 Auf der Karte gezeichnet sind Orte und Richtungen. Die Linien der Heereszüge, die Frontverläufe und die Flächen der Reiche sind
 vereinfacht; wo eine Quelle keinen genauen Weg kennt (etwa Hannibals Alpenpass), ist die Linie ein Schema. Figuren, Festungen und Schlachten
 sind die des Spiels: Sie zeigen, wo und gegen wen gekämpft wurde, nicht Truppenstärken oder Ausrüstung.
 
-Homer nach der Ausgabe und Übersetzung von A. T. Murray (Perseus Digital Library, Tufts University), Strabon nach H. L. Jones (LacusCurtius, University of Chicago), Thukydides (Crawley, `1999.01.0200`), Herodot und Euripides nach Perseus; antike Ortslagen nach dem [Pleiades Gazetteer](https://pleiades.stoa.org/) (New York University ISAW). Belege zu `story.json`: `content/history/odyssee/dossier.md`.
+Homer nach der Ausgabe und Übersetzung von A. T. Murray (Perseus Digital Library, Tufts University), Strabon nach H. L. Jones (LacusCurtius, University of Chicago), Thukydides (Crawley, `1999.01.0200`), Herodot und Euripides nach Perseus; antike Ortslagen nach dem [Pleiades Gazetteer](https://pleiades.stoa.org/) (New York University ISAW). Belege zu `story.json`: `content/scenarios/odyssee/dossier.md`.
 
 1. **Sage und Aufbruch.** Epos als Sage (um 700 v. Chr.): Strabon, [Buch 1](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/1B*.html) (1,2,15–17); Übersicht: [Odyssey](https://www.livius.org/articles/myth/odyssey/) (Livius.org), [Odyssey](https://www.britannica.com/topic/Odyssey-epic-by-Homer) (Britannica) und [Odysseus](https://www.worldhistory.org/Odysseus/) (World History Encyclopedia). Aufbruch mit zwölf Schiffen, Überfall auf Ismaros an der thrakischen Küste (Tötung der Männer, Versklavung der Frauen), Gegenangriff der Kikonen (sechs Gefallene je Schiff) und Nordsturm: Homer, [Odyssee](http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+9.39) (9,39–73). Grabungsort Troja: UNESCO, [Archaeological Site of Troy](https://whc.unesco.org/en/list/849/).
 2. **Kap Malea und die Lotophagen.** Sturm am Kap Malea an Kythera vorbei, neun Tage auf offener See und drei Kundschafter bei den Lotophagen: Homer, [Odyssee](http://www.perseus.tufts.edu/hopper/text?doc=Hom.+Od.+9.80) (9,80–104). Gleichsetzung mit Meninx (Djerba): Strabon, [Buch 17](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17C*.html) (17,3,17; vgl. 1,2,17). Abweichende Verortung auf einer Landzunge westlich des Kinyps: Herodot, [Buch 4, Kap. 175–178](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0126:book=4:chapter=177).

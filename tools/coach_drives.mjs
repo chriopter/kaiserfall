@@ -1,6 +1,6 @@
 // coach_drives.mjs -- what draws each of the six to an attack, worked out once for the CPU Coach's profile (web/static/training/training.js)
 //
-//   tools/coach_samples.json (170 attacks weighed in real games, the inputs as brain.js SEES names them) + nets/<net>.net
+//   tools/coach_samples.json (170 attacks weighed in real games, the inputs as brain.js SEES names them) + content/bots/<id>/<net>.net
 //     ─▶ each net's score for each of them ─▶ how far it goes with each drive, the others being equal (least squares), in the
 //        answers' own spread ─▶ training/drives.json {<bot>: {net, drives: [[id, pull]], rule: {miss, quit, shy, wreck, wall, rush}}}
 //   A drive is only weighed where the net hears it (juno-6 hears neither the hunt nor the gates). The six share one scale.
@@ -11,7 +11,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { BOTS } from '../web/static/site/bots.js';
 import { parseNet, score } from '../web/static/training/brain-net.js';
 
-const site = new URL('../web/static/', import.meta.url), FILE = new URL('training/drives.json', site);
+const site = new URL('../web/static/', import.meta.url), FILE = new URL('training/drives.json', site), BOTS_DIR = new URL('../content/bots/', import.meta.url);
 /** [id, the last input it needs, its value]: the attack net's inputs (mind.rs). prey: the one attacked can be driven out, worth his cards
  *  as the hunt counts it; gates: the continent of the land attacked has few gates and few lands before them */
 const DRIVES = [['force', 3, x => x[3]], ['continent', 6, x => Math.max(x[6], x[4] * x[5])], ['danger', 15, x => (x[14] + x[15]) / 2],
@@ -27,7 +27,7 @@ function weigh(rows, y) {
 export function drives() {
   const samples = JSON.parse(readFileSync(new URL('coach_samples.json', import.meta.url), 'utf8')), out = {};
   for (const b of BOTS) {
-    const net = parseNet(readFileSync(new URL('nets/' + b.net + '.net', site), 'utf8')), size = net.attack.size[0], heard = DRIVES.filter(d => d[1] < size);
+    const net = parseNet(readFileSync(new URL(`${b.id}/${b.net}.net`, BOTS_DIR), 'utf8')), size = net.attack.size[0], heard = DRIVES.filter(d => d[1] < size);
     const pulls = weigh(samples.map(x => heard.map(d => d[2](x))), samples.map(x => score(net.attack, x.slice(0, size))));
     const { miss, quit, shy, wreck, wall, rush } = net;
     out[b.id] = { net: b.net, drives: heard.map((d, i) => [d[0], Math.round(pulls[i] * 1000) / 1000]), rule: { miss, quit, shy, wreck, wall, rush } };

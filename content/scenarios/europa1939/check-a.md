@@ -1,6 +1,6 @@
 # Unabhängige Prüfung A: `europa1939` (Der Zweite Weltkrieg in Europa, 1939–1945)
 
-Geprüfte Dateien: `web/static/story/europa1939/film.json`, `web/static/story/europa1939/story.json`, `web/static/story/europa1939/direction.json`, `content/history/europa1939/spec.json`, `content/history/europa1939/dossier.md`, `content/history/europa1939/sources.json` (Hinweis: `content/history/europa1939/journey.*` liegt in diesem Arbeitsstand nicht vor).
+Geprüfte Dateien: `content/scenarios/europa1939/film/film.json`, `content/scenarios/europa1939/film/story.json`, `content/scenarios/europa1939/film/direction.json`, `content/scenarios/europa1939/spec.json`, `content/scenarios/europa1939/dossier.md`, `content/scenarios/europa1939/sources.json` (Hinweis: `content/scenarios/europa1939/journey.*` liegt in diesem Arbeitsstand nicht vor).
 
 Kurzbefund: Die historische Gesamtdarstellung ist inhaltlich überwiegend präzise, nüchtern und frei von Verherrlichung oder NS-Symbolik; die Wahl des Startdatums **1. September 1939** gegenüber Sommer 1940 ist sowohl kartographisch-spielerisch als auch historisch plausibel begründet. Dem stehen jedoch **gravierende Mängel im Quellennachweis** (19 tote, erfundene oder falsch zugeordnete URLs in `sources.json` und `dossier.md`), **einzelne sachliche und chronologische Fehler** in `film.json`, `story.json` und `dossier.md`, **Kartierungs- und Animationsunschärfen** in `spec.json` und `direction.json` sowie **mehrere fehlende Perspektiven** gegenüber.
 
@@ -9,7 +9,7 @@ Kurzbefund: Die historische Gesamtdarstellung ist inhaltlich überwiegend präzi
 ## 1. Fehler (`errors`)
 
 ### E1 · `film.json`, Szene 2, Satz 2: Katyn als „Lager“ bezeichnet
-- **Stelle:** `web/static/story/europa1939/film.json`, Szene 2 (`Überfall auf Polen und Teilung im Osten`), Satz 2.
+- **Stelle:** `content/scenarios/europa1939/film/film.json`, Szene 2 (`Überfall auf Polen und Teilung im Osten`), Satz 2.
 - **Originaltext (156 Zeichen):**
   > Am 17. September rückt die Rote Armee in Ostpolen ein. Im Frühjahr 1940 ermordet der sowjetische Geheimdienst in Katyn und anderen Lagern rund 22 000 Polen.
 - **Befund:** Katyn (ein Waldgebiet westlich von Smolensk) war **kein Lager**, sondern eine Erschießungs- und Begräbnisstätte für polnische Kriegsgefangene aus dem Lager **Koselsk**. Weitere Gefangene aus den Lagern **Starobelsk** und **Ostaschkow** wurden in Charkiw/Pjatychatky bzw. Kalinin (Twer)/Mednoje sowie in Gefängnissen in der Westukraine und Westbelarus ermordet. `dossier.md` (Abschnitt *Verbrechen auf sowjetischer Seite*) formuliert korrekt *„im Wald von Katyn und an weiteren Orten“*; `film.json` und `direction.json` (`"camp"`, `"katyn"`) vermengen Lager und Hinrichtungsort.
@@ -21,7 +21,7 @@ Kurzbefund: Die historische Gesamtdarstellung ist inhaltlich überwiegend präzi
   - https://encyclopedia.ushmm.org/content/en/article/katyn
 
 ### E2 · `film.json`, Szene 5, Datumsangabe sowie Satz 1 und Satz 3: Zeitrahmen, Todesursachen in Leningrad und räumliche Zuordnung Transnistriens
-- **Stelle:** `web/static/story/europa1939/film.json`, Szene 5 (`Vernichtungskrieg im Osten`), Feld `date` sowie Satz 1 und Satz 3.
+- **Stelle:** `content/scenarios/europa1939/film/film.json`, Szene 5 (`Vernichtungskrieg im Osten`), Feld `date` sowie Satz 1 und Satz 3.
 - **Originaltext:**
   - `date`: `"Mai 1941 bis Sommer 1942"`
   - Satz 1 (150 Zeichen): `Im 872 Tage eingeschlossenen Leningrad verhungern über eine Million Menschen. Von 5,7 Millionen gefangenen Rotarmisten sterben mehr als drei Millionen in deutschen Lagern.`
@@ -42,7 +42,7 @@ Kurzbefund: Die historische Gesamtdarstellung ist inhaltlich überwiegend präzi
   - https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/sowjetische-kriegsgefangene.html
 
 ### E3 · `film.json`, Szene 6, Datumsangabe: Zeitraum „Herbst 1939 bis Herbst 1942“ widerspricht Gesamt-Opferzahlen bis 1944/45
-- **Stelle:** `web/static/story/europa1939/film.json`, Szene 6 (`Der Mord an den europäischen Juden`), Feld `date`.
+- **Stelle:** `content/scenarios/europa1939/film/film.json`, Szene 6 (`Der Mord an den europäischen Juden`), Feld `date`.
 - **Originaltext (31 Zeichen):** `"Herbst 1939 bis Herbst 1942"`
 - **Befund:** Die Szene nennt Gesamtzahlen des Vernichtungssystems weit über Herbst 1942 hinaus: Belzec, Sobibor und Treblinka operierten bis Herbst 1943 (rund 1,7 Millionen Ermordete), die Massenvernichtung in Auschwitz-Birkenau lief bis Ende 1944 (mindestens 1,1 Millionen Tote), die Deportationen aus den Niederlanden (rund 107 000) dauerten von Juli 1942 bis September 1944 und jene aus Frankreich bis August 1944.
 - **Deutscher Ersatzvorschlag (23 Zeichen):** `"Herbst 1939 bis 1944"` (oder `"Herbst 1939 bis 1945"`, 23 Zeichen)
@@ -53,7 +53,7 @@ Kurzbefund: Die historische Gesamtdarstellung ist inhaltlich überwiegend präzi
   - https://www.auschwitz.org/en/history/numeral-data-of-victims/
 
 ### E4 · `story.json`, `facts[7]`: Azoren-Abkommen im Oktober 1943 direkt zwischen Portugal und Großbritannien
-- **Stelle:** `web/static/story/europa1939/story.json`, `facts` (Eintrag 8, Zeile 92).
+- **Stelle:** `content/scenarios/europa1939/film/story.json`, `facts` (Eintrag 8, Zeile 92).
 - **Originaltext (189 Zeichen):**
   > Das neutrale Portugal überließ Großbritannien und den USA im Oktober 1943 Luftstützpunkte auf den Azoren, was die Überwachung deutscher U-Boote im Mittelatlantik entscheidend erleichterte.
 - **Befund:** Das am 17. August 1943 vereinbarte und am 8./12. Oktober 1943 unter Berufung auf das englisch-portugiesische Bündnis von 1373 vollzogene Abkommen übertrug Stützpunktrechte auf Terceira (Lajes) zunächst an **Großbritannien**; die USA erhielten Zugang mittelbar im Rahmen der alliierten Kooperation sowie über spätere bilaterale Abmachungen (u. a. Santa Maria 1944). Die pauschale Gleichsetzung für Oktober 1943 ist unscharf.
@@ -64,7 +64,7 @@ Kurzbefund: Die historische Gesamtdarstellung ist inhaltlich überwiegend präzi
   - https://www.nationalww2museum.org/war/topics/atlantic-theater
 
 ### E5 · `film.json`, Szene 4, Satz 3: Einmarschdatum Finnlands und Rumäniens am 22. Juni 1941 verdichtet
-- **Stelle:** `web/static/story/europa1939/film.json`, Szene 4 (`Vom Balkan bis vor Moskau`), Satz 3.
+- **Stelle:** `content/scenarios/europa1939/film/film.json`, Szene 4 (`Vom Balkan bis vor Moskau`), Satz 3.
 - **Originaltext (176 Zeichen):**
   > Am 22. Juni 1941 bricht Hitler den Pakt und fällt mit fast 3,3 Millionen deutschen Soldaten sowie finnischen, rumänischen und weiteren Verbündeten in die Sowjetunion ein.
 - **Befund:** Am 22. Juni 1941 begann der deutsche Überfall; Finnland trat erst nach sowjetischen Luftangriffen am **25. Juni 1941** in den Krieg ein, und Rumänien eröffnete seine Großoffensive über den Pruth Anfang Juli 1941 (Ungarn am 27. Juni 1941). Der Satz liest sich so, als hätten finnische Verbände bereits am 22. Juni mitangegriffen. (In `dossier.md` wird dies im Gesamtzusammenhang durch das Präsens/Summarisieren zwar weniger missverständlich, in `film.json` jedoch an das konkrete Datum *22. Juni 1941* gebunden.)

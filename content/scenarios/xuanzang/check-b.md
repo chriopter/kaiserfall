@@ -1,6 +1,6 @@
 # Check B und Quellenabgleich (Settlement): `xuanzang`
 
-Stand: 2026-12-16 · Vorgehen gemäß Auftrag: Zuerst wurden unabhängig — **ohne vorherige Lektüre von `check-a.md`** — die zwanzig wichtigsten Sachbehauptungen des Szenarios anhand der Primärquellen in wissenschaftlichen Ausgaben (Huili/Yancong, *Da Tang Daci'en Si Sanzang Fashi Zhuan* / *The Life of Hiuen-Tsiang*; Xuanzang/Bianji, *Da Tang Xiyu Ji* / *Si-Yu-Ki*; Mingxiang, *Xingzhuang*) sowie der Fachliteratur, Museums-, Archiv- und Enzyklopädiebelege im Web geprüft. Anschließend wurde `content/history/xuanzang/check-a.md` gelesen (`check.md` existiert nicht) und jede Abweichung zwischen Originaldateien, Check A und Check B direkt an den Quellen entschieden.
+Stand: 2026-12-16 · Vorgehen gemäß Auftrag: Zuerst wurden unabhängig — **ohne vorherige Lektüre von `check-a.md`** — die zwanzig wichtigsten Sachbehauptungen des Szenarios anhand der Primärquellen in wissenschaftlichen Ausgaben (Huili/Yancong, *Da Tang Daci'en Si Sanzang Fashi Zhuan* / *The Life of Hiuen-Tsiang*; Xuanzang/Bianji, *Da Tang Xiyu Ji* / *Si-Yu-Ki*; Mingxiang, *Xingzhuang*) sowie der Fachliteratur, Museums-, Archiv- und Enzyklopädiebelege im Web geprüft. Anschließend wurde `content/scenarios/xuanzang/check-a.md` gelesen (`check.md` existiert nicht) und jede Abweichung zwischen Originaldateien, Check A und Check B direkt an den Quellen entschieden.
 
 ---
 

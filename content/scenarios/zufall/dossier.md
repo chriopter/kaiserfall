@@ -8,7 +8,7 @@ Küsten, Gebirge, Flüsse, Länder, Kontinente und Namen würfelt der Server fü
 
 ## Filmtext
 
-Wie in `web/static/story/zufall/film.json` (Regie daneben in `direction.json`, Bilder aus `pictures.json` hier im Ordner).
+Wie in `content/scenarios/zufall/film/film.json` (Regie daneben in `direction.json`, Bilder aus `shots.json` hier im Ordner).
 
 1. **Unbekanntes Land**
    Fiktives Szenario: Diese Welt hat niemand entdeckt. Sie wurde gewürfelt. Küsten, Berge, Flüsse: alles Zufall. Beschwerden nimmt niemand entgegen. Eine Karte gibt es auch schon. Die Farbe ist noch feucht.

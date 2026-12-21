@@ -1,0 +1,41 @@
+{
+ "unterwelt-glutsee": {
+  "file": "unterwelt/img/glutsee.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Brücke über die Glut",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ },
+ "unterwelt-kristalle": {
+  "file": "unterwelt/img/kristalle.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Kristallwache",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ },
+ "unterwelt-bruecke": {
+  "file": "unterwelt/img/bruecke.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Der Kampf am Tropfstein",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ }
+}

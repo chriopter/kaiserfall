@@ -2,17 +2,17 @@
 
 Checked: 2026-12-16  
 Files audited and settled:
-- `content/history/mongolen/check-a.md` (`check.md` is not present in this repository copy)
-- `content/history/mongolen/sources.json`
-- `content/history/mongolen/spec.json`
-- `content/history/mongolen/dossier.md`
-- `web/static/story/mongolen/film.json`
-- `web/static/story/mongolen/story.json`
+- `content/scenarios/mongolen/check-a.md` (`check.md` is not present in this repository copy)
+- `content/scenarios/mongolen/sources.json`
+- `content/scenarios/mongolen/spec.json`
+- `content/scenarios/mongolen/dossier.md`
+- `content/scenarios/mongolen/film/film.json`
+- `content/scenarios/mongolen/film/story.json`
 - `web/static/story/quellen.md`
 - `web/static/lang/story-mongolen.json`
-- `journey.json`: **not present** anywhere in this repository copy (film staging lives in `web/static/story/mongolen/direction.json`, which is not in the named edit list and is kept untouched; all edited `film.json` sentences preserve exact sentence counts, ≤180-character limits, and every pronunciation token required by `direction.say`).
+- `journey.json`: **not present** anywhere in this repository copy (film staging lives in `content/scenarios/mongolen/film/direction.json`, which is not in the named edit list and is kept untouched; all edited `film.json` sentences preserve exact sentence counts, ≤180-character limits, and every pronunciation token required by `direction.say`).
 
-**Method:** Before reading `content/history/mongolen/check-a.md`, Check B independently verified the twenty historical claims that matter most across the scenario files using live `search_web` lookups against primary sources in scholarly editions, museum and archive records, specialist academic reference works (*Encyclopædia Iranica*, *ChinaKnowledge.de*, *TDV İslâm Ansiklopedisi*, *Internet Encyclopedia of Ukraine*), Cambridge University Press histories, UNESCO, and *Encyclopædia Britannica* (using Wikipedia solely to identify primary and academic literature, never as a source). After the independent audit, `check-a.md` was read and every divergence between the original scenario texts, Check A, and Check B was settled directly at the sources. Every URL cited below and in `sources.json`, `dossier.md`, and `quellen.md` was verified verbatim via `search_web`.
+**Method:** Before reading `content/scenarios/mongolen/check-a.md`, Check B independently verified the twenty historical claims that matter most across the scenario files using live `search_web` lookups against primary sources in scholarly editions, museum and archive records, specialist academic reference works (*Encyclopædia Iranica*, *ChinaKnowledge.de*, *TDV İslâm Ansiklopedisi*, *Internet Encyclopedia of Ukraine*), Cambridge University Press histories, UNESCO, and *Encyclopædia Britannica* (using Wikipedia solely to identify primary and academic literature, never as a source). After the independent audit, `check-a.md` was read and every divergence between the original scenario texts, Check A, and Check B was settled directly at the sources. Every URL cited below and in `sources.json`, `dossier.md`, and `quellen.md` was verified verbatim via `search_web`.
 
 ---
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Builds a playable map from a historical spec: web/static/maps/<id>.js and core/data/<id>.txt.
+"""Builds a playable map from a historical spec: content/scenarios/<id>/map.js (/maps/<id>.js) and core/data/<id>.txt.
 
-  content/history/<id>/spec.json            ne_50m_land / lakes / rivers (Natural Earth, public domain)
+  content/scenarios/<id>/spec.json          ne_50m_land / lakes / rivers (Natural Earth, public domain)
       │  window, regions, groups,               │  scanlines: every hex centre + 6 points around it
       │  borders, sides, features               ▼
       │                                     land cells (land and not lake), grid sized for ~1700 playable ones
@@ -23,7 +23,7 @@
   checks: every region has cells, the graph is connected, sizes, groups in one piece
       │
       ▼
-  maps/<id>.js   {id, title, cols, rows, lon0, latTop, lonStep, latStep, continents, bonus, colors,
+  map.js         {id, title, cols, rows, lon0, latTop, lonStep, latStep, continents, bonus, colors,
                   terr: [{key, name, cont, cells, seed}], adj, sea, blocked, closed, inert, lakes, sides, start, features}
                   + rules (the text below, for the WebAssembly core) and player (the human's side)
   core/data/<id>.txt   C / T / A as worldmap.txt, plus  S <side> <name>  and  H <territory> <side> <armies>
@@ -31,7 +31,7 @@
   maps/status.json     per map what this build made of it (the site's System page): sizes, build time, checks, warnings
 
 Run: python3 tools/build_map.py [welt | <id> | <path to spec.json> …]   (no argument: welt + every spec under
-     content/history/). `--out <dir>` writes both files there instead (a test spec outside the repo).
+     content/scenarios/). `--out <dir>` writes both files there instead (a test spec outside the repo).
      Prints an ASCII picture, the size of every region and the checks; exit code 1 when a check fails.
 
 === spec === grid === rasterising === regions === fitting === borders === checks === features === writing === welt === main ===
@@ -42,9 +42,8 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 MAPS = ROOT / "web" / "static" / "maps"
 CORE = ROOT / "core" / "data"
-HISTORY = ROOT / "content" / "history"
+SCENARIOS = ROOT / "content" / "scenarios"    # a scenario's folder: its spec.json, film/story.json, and the map.js built here (tools/content.py)
 TUNING = HERE / "map_tuning.json"
-STORIES = ROOT / "web" / "static" / "story"
 SQ3 = math.sqrt(3)
 
 TARGET_LAND = 1700            # land cells aimed at; the accepted band is LAND_MIN..LAND_MAX
@@ -159,7 +158,7 @@ class Spec:
                                "ally": first(s, "ally", default=None)})      # 1 to 3: who is allied with whom, the table's first choice of teams
         # a side's name in play is its short name (story/<id>/story.json, briefing.sides[].short: the player list and the top bar
         # have no room for "Nationen des Ohiolandes und der Großen Seen"); the historical name stays as `long`
-        story = STORIES / self.id / "story.json"
+        story = SCENARIOS / self.id / "film" / "story.json"
         told = json.load(open(story, encoding="utf-8"))["briefing"]["sides"] if story.exists() else []
         short = {s["id"]: s["short"] for s in told}
         for s in self.sides: s["long"] = s["name"]; s["name"] = short.get(s["id"], s["name"])
@@ -794,8 +793,8 @@ def write_status(result, out=None):
 
 
 def write(data, source, out=None, rules=True):
-    """maps/<id>.js (with the core's text as `rules`), core/data/<id>.txt, and the map's line in maps/list.js"""
-    js = (pathlib.Path(out) if out else MAPS) / f"{data['id']}.js"
+    """content/scenarios/<id>/map.js (with the core's text as `rules`), core/data/<id>.txt, and the map's line in maps/list.js"""
+    js = pathlib.Path(out) / f"{data['id']}.js" if out else SCENARIOS / data["id"] / "map.js"
     js.parent.mkdir(parents=True, exist_ok=True)
     text = core_text(data)
     if rules:
@@ -808,7 +807,7 @@ def write(data, source, out=None, rules=True):
                   "// cells: flat [col, row, col, row, …]; adj: borders as pairs of territory ids (web/static/maps/README.md).\n"
                   "export const MAP = " + body + ";\n", encoding="utf-8")
     # list.js: every map built so far, in the order they are offered
-    path = js.parent / "list.js"
+    path = (pathlib.Path(out) if out else MAPS) / "list.js"
     have = {}
     if path.exists():
         t = path.read_text(encoding="utf-8")
@@ -940,14 +939,21 @@ def main(argv):
     out = None
     if "--out" in argv:
         i = argv.index("--out"); out = argv[i + 1]; argv = argv[:i] + argv[i + 2:]
-    what = argv or ["welt"] + sorted(p.parent.name for p in HISTORY.glob("*/spec.json"))
+    what = argv or ["welt"] + sorted(p.parent.name for p in SCENARIOS.glob("*/spec.json"))
     failed = False
     for w in what:
         if w == "welt": build_welt(out); continue
-        path = pathlib.Path(w) if w.endswith(".json") else HISTORY / w / "spec.json"
+        path = pathlib.Path(w) if w.endswith(".json") else SCENARIOS / w / "spec.json"
         if not path.exists(): print(f"{w}: no spec at {path}"); failed = True; continue
         failed |= bool(build(path, out)["errors"])
+    if not out: links()
     return 1 if failed else 0
+
+
+def links():
+    """a new scenario's map: its address /maps/<id>.js (tools/content.py)"""
+    import subprocess
+    subprocess.run([sys.executable, str(HERE / "content.py")], check=True)
 
 
 if __name__ == "__main__":

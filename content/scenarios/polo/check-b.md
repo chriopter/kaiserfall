@@ -1,6 +1,6 @@
 # Unabhängige Gegenprüfung und Schlichtung (Check B): `polo` — Die Reise des Marco Polo (1271–1295)
 
-Geprüft und geschlichtet am 2026-12-16. Zuerst wurden unabhängig – vor der Lektüre von `content/history/polo/check-a.md` (`check.md` liegt nicht vor) – die zwanzig wichtigsten historischen Behauptungen des Szenarios anhand von Primärquellen in wissenschaftlichen Ausgaben, Museums- und Archivbeständen sowie Fachliteratur geprüft. Anschließend wurde `check-a.md` Punkt für Punkt gegengeprüft und jede Abweichung an den Quellen sowie an der technischen Spezifikation des Spiels entschieden.
+Geprüft und geschlichtet am 2026-12-16. Zuerst wurden unabhängig – vor der Lektüre von `content/scenarios/polo/check-a.md` (`check.md` liegt nicht vor) – die zwanzig wichtigsten historischen Behauptungen des Szenarios anhand von Primärquellen in wissenschaftlichen Ausgaben, Museums- und Archivbeständen sowie Fachliteratur geprüft. Anschließend wurde `check-a.md` Punkt für Punkt gegengeprüft und jede Abweichung an den Quellen sowie an der technischen Spezifikation des Spiels entschieden.
 
 ---
 
@@ -60,7 +60,7 @@ Geprüft und geschlichtet am 2026-12-16. Zuerst wurden unabhängig – vor der L
 
 - **Punkt F2 (Schlüssel `"mylapore"` statt `"maabar"` in `film.json` `names`):**
   - **Wer hatte recht:** **Der bestehende Datenbestand (`film.json`); Check A lag technisch falsch.**
-  - **Warum:** `film.json` `names` verzeichnet nicht die Gebiets-IDs aus `spec.json`, sondern die Beschriftungsschlüssel der Regiedatei `web/static/story/polo/direction.json`. Dort steht in Szene 7 `[3, "city", "mylapore", [80.27, 13.03]]`, während das Brettgebiet `maabar` separat über seinen numerischen Index `32` in `areas` angesteuert wird (`[3, "seeweg", [31, 32], [80.27, 13.03]]`). `tests/story_check.mjs` (Z. 58, 69) prüft zwingend `film.names["mylapore"]` sowie die vollständige Deckungsgleichheit mit `direction.json`. Eine Umbenennung in `"maabar"` würde den Test brechen.
+  - **Warum:** `film.json` `names` verzeichnet nicht die Gebiets-IDs aus `spec.json`, sondern die Beschriftungsschlüssel der Regiedatei `content/scenarios/polo/film/direction.json`. Dort steht in Szene 7 `[3, "city", "mylapore", [80.27, 13.03]]`, während das Brettgebiet `maabar` separat über seinen numerischen Index `32` in `areas` angesteuert wird (`[3, "seeweg", [31, 32], [80.27, 13.03]]`). `tests/story_check.mjs` (Z. 58, 69) prüft zwingend `film.names["mylapore"]` sowie die vollständige Deckungsgleichheit mit `direction.json`. Eine Umbenennung in `"maabar"` würde den Test brechen.
   - **URLs (Quellen zu Provinz Maabar und Hafen/Schrein Mylapore):** https://www.gutenberg.org/files/12410/12410-h/12410-h.htm (Buch III, Kap. XVI–XVIII) · https://www.britannica.com/biography/Marco-Polo
 
 - **Punkt F3 (Transportarten `next` in `journey.json` vs. `"sea": true` in `spec.json` `borders`):**
@@ -106,7 +106,7 @@ Geprüft und geschlichtet am 2026-12-16. Zuerst wurden unabhängig – vor der L
 
 - **Punkt 2.5 (Vermeintlich fehlende Datei `quellen.md` sowie `status` von `c24` und `c25` in `sources.json`):**
   - **Wer hatte recht:** **Geteiltes Urteil — Check A irrte hinsichtlich der Existenz von `quellen.md`, hatte aber recht bei der Pfadklarstellung und den Statusfeldern von `c24` und `c25`.**
-  - **Warum:** `quellen.md` existiert regulär am zentralen Ort `web/static/story/quellen.md` (Z. 71–84: Abschnitt `polo`), wie `tests/story_check.mjs` (Z. 34, 54) voraussetzt. Um Verwechslungen mit `content/history/polo/` auszuschließen, nennt `used_in` in `sources.json` nun durchgängig die vollen Pfade (`web/static/story/polo/film.json`, `web/static/story/polo/story.json`, `web/static/story/quellen.md`). Ferner wurde `c24` (Qalhat, mit zusätzlichem UNESCO-Beleg `#1537`) wegen des strittigen Anlegens auf `"disputed"` und `c25` nach Korrektur des Ilchan-Titels und Präzisierung der Opferzahl auf `"corrected"` gesetzt.
+  - **Warum:** `quellen.md` existiert regulär am zentralen Ort `web/static/story/quellen.md` (Z. 71–84: Abschnitt `polo`), wie `tests/story_check.mjs` (Z. 34, 54) voraussetzt. Um Verwechslungen mit `content/scenarios/polo/` auszuschließen, nennt `used_in` in `sources.json` nun durchgängig die vollen Pfade (`content/scenarios/polo/film/film.json`, `content/scenarios/polo/film/story.json`, `web/static/story/quellen.md`). Ferner wurde `c24` (Qalhat, mit zusätzlichem UNESCO-Beleg `#1537`) wegen des strittigen Anlegens auf `"disputed"` und `c25` nach Korrektur des Ilchan-Titels und Präzisierung der Opferzahl auf `"corrected"` gesetzt.
   - **URLs:** https://whc.unesco.org/en/list/1537/ · https://www.iranicaonline.org/articles/hormuz-ii · https://www.jstor.org/stable/2718743
 
 ---
@@ -148,7 +148,7 @@ Alle bestätigten Kernpunkte in Abschnitt 4 von `check-a.md` decken sich mit Che
 ### 5. Zu Abschnitt 5 von `check-a.md` („Kartenfehler“)
 
 - **5.1 (`"mylapore"` in `film.json`):** Siehe oben F2 — **Bestand richtig, Check A falsch** (zwingend für `direction.json` und `tests/story_check.mjs`).
-- **5.2 (`areas` und `routes` in `film.json`):** **Bestand richtig, Check A falsch.** In der Spielarchitektur liegen `areas`, `routes`, `camera`, `places` und `names` ausschließlich in `web/static/story/polo/direction.json` (vgl. `tests/story_check.mjs`, Z. 43–66, sowie `web/static/story/mittelmeer/film.json`). Dort sind sämtliche 40 Gebiete und Routenabschnitte Satz für Satz hinterlegt.
+- **5.2 (`areas` und `routes` in `film.json`):** **Bestand richtig, Check A falsch.** In der Spielarchitektur liegen `areas`, `routes`, `camera`, `places` und `names` ausschließlich in `content/scenarios/polo/film/direction.json` (vgl. `tests/story_check.mjs`, Z. 43–66, sowie `content/scenarios/mittelmeer/film/film.json`). Dort sind sämtliche 40 Gebiete und Routenabschnitte Satz für Satz hinterlegt.
 - **5.3 & 5.4 (Gelber Fluss 1194–1855 und oberer Indusknick in `spec.json`):** **Check A richtig.** Beide Flussläufe wurden in `spec.json` (`features`) präzisiert (`Gelber Fluss` über das Huai-Bett ins Gelbe Meer; `Indus` mit dem oberen Bogen über Skardu und Attock).
 - **5.5 (`next` in `journey.json` vs. `sea` in `spec.json`):** Siehe oben F3 — in `journey.json` auf `"sea"` (`n=35`, `n=37`) bzw. `"land"` (`n=26`) korrigiert; `spec.json` behält die kreuzungsfreie Hex-Nachbarschaft mit präzisierten Grenznotizen.
 - **5.6 (`ligor` / *Locac*):** Siehe oben F5 — Forschungsstreit (Lavo/Lopburi vs. Ligor) überall offengelegt und `journey.json` `n=32` auf `"disputed"` gesetzt; Brettkoordinate bleibt für die Malaiische-Halbinsel-Etappe und `direction.json` bestehen.

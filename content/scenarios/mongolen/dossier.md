@@ -1,6 +1,6 @@
 # Dossier: Die Eroberungen der Mongolen (1206–1260)
 
-Karte `mongolen` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende. Einzelbelege nach Behauptungen: `content/history/mongolen/sources.json`.
+Karte `mongolen` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende. Einzelbelege nach Behauptungen: `content/scenarios/mongolen/sources.json`.
 
 ## Warum dieser Krieg
 

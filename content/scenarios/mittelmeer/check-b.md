@@ -1,6 +1,6 @@
 # Prüfung B und Abgleich: Hannibals Krieg (`mittelmeer`)
 
-Zweitprüfung und Quellenabgleich vom 16. Dezember 2026. Geprüft wurden `web/static/story/mittelmeer/film.json`, `web/static/story/mittelmeer/story.json`, `content/history/mittelmeer/spec.json` und `content/history/mittelmeer/dossier.md`, anschließend abgeglichen mit `content/history/mittelmeer/check-a.md` und `content/history/mittelmeer/sources.json` (`check.md` existiert nicht). Geändert wurden ausschließlich diese Datei und `content/history/mittelmeer/sources.json`.
+Zweitprüfung und Quellenabgleich vom 16. Dezember 2026. Geprüft wurden `content/scenarios/mittelmeer/film/film.json`, `content/scenarios/mittelmeer/film/story.json`, `content/scenarios/mittelmeer/spec.json` und `content/scenarios/mittelmeer/dossier.md`, anschließend abgeglichen mit `content/scenarios/mittelmeer/check-a.md` und `content/scenarios/mittelmeer/sources.json` (`check.md` existiert nicht). Geändert wurden ausschließlich diese Datei und `content/scenarios/mittelmeer/sources.json`.
 
 ---
 
@@ -8,7 +8,7 @@ Zweitprüfung und Quellenabgleich vom 16. Dezember 2026. Geprüft wurden `web/st
 
 `film.json`, `story.json`, `spec.json` und `dossier.md` wurden gemäß Aufgabenstellung **nicht** verändert. Alle erforderlichen Änderungen im Wortlaut:
 
-### 1. `web/static/story/mittelmeer/story.json`
+### 1. `content/scenarios/mittelmeer/film/story.json`
 
 - **`briefing.situation` (Fehler F1 — Syrakus und Kelten 218 v. Chr.):**
   - **Alt:** `"Frühjahr 218 v. Chr.: Hannibal steht mit seinem Heer in Neukarthago, Rom hat den Krieg erklärt. Rom beherrscht Italien und die Inseln; Kelten, Makedonien, Syrakus und die Numider warten ab, wem das Glück sich zuneigt."`
@@ -20,7 +20,7 @@ Zweitprüfung und Quellenabgleich vom 16. Dezember 2026. Geprüft wurden `web/st
   - **Alt:** `"202 v. Chr. siegte Scipio bei Zama, vor allem dank der römischen und numidischen Reiterei. Im Jahr darauf nahm Karthago den Frieden an: Es verlor Hispanien und die Inseln, behielt nur zehn Kriegsschiffe, zahlte fünfzig Jahre lang Silber und durfte ohne Roms Zustimmung keinen Krieg mehr führen. Hannibal starb im Exil. 146 v. Chr. zerstörte Rom Karthago."`
   - **Neu:** `"202 v. Chr. siegte Scipio bei Zama, vor allem dank der römischen und numidischen Reiterei. Im Jahr darauf nahm Karthago den Frieden an: Es gab Hispanien endgültig auf, behielt nur zehn Kriegsschiffe, zahlte fünfzig Jahre lang Silber und durfte ohne Roms Zustimmung keinen Krieg mehr führen. Hannibal starb im Exil. 146 v. Chr. zerstörte Rom Karthago und versklavte die Überlebenden."`
 
-### 2. `web/static/story/mittelmeer/film.json`
+### 2. `content/scenarios/mittelmeer/film/film.json`
 
 *(Hinweis: Änderungen an `film.json` erfordern anschließend `python3 tools/build_story.py` und eine Neuaufnahme der geänderten Szenen via `tools/narrate.sh`.)*
 
@@ -34,7 +34,7 @@ Zweitprüfung und Quellenabgleich vom 16. Dezember 2026. Geprüft wurden `web/st
   - **Alt:** `"209 v. Chr. erobert der junge Publius Cornelius Scipio Neukarthago, den wichtigsten Stützpunkt Karthagos in Hispanien."`
   - **Neu:** `"209 v. Chr. erstürmt der junge Publius Cornelius Scipio Neukarthago und lässt zur Abschreckung Bewohner töten; zweitausend Handwerker werden Staatssklaven."` (154 Zeichen, unter dem Limit von 180 Zeichen)
 
-### 3. `content/history/mittelmeer/spec.json`
+### 3. `content/scenarios/mittelmeer/spec.json`
 
 - **Region `westsizilien`, `note` (Z4 — Provinzstatus erst 227 v. Chr.):**
   - **Alt:** `"Römische Provinz seit 241 v. Chr. mit dem Flottenstützpunkt Lilybaeum gegenüber von Karthago."`
@@ -60,7 +60,7 @@ Zweitprüfung und Quellenabgleich vom 16. Dezember 2026. Geprüft wurden `web/st
   - **Alt (`karthago`):** `"Die Hauptstadt mit ihrem Hafen und dem fruchtbaren Hinterland bis Utica."`
   - **Neu (`karthago`):** `"Die Hauptstadt mit ihrem Hafen und dem fruchtbaren Hinterland bis Utica; fünf Tagesmärsche westlich lag Zama (202 v. Chr.)."`
 
-### 4. `content/history/mittelmeer/dossier.md`
+### 4. `content/scenarios/mittelmeer/dossier.md`
 
 - **Abschnitt „Vorgeschichte“, Absatz 2 (Z1):**
   - **Alt:** `"das Heer rief den 26-jährigen Hannibal zum Befehlshaber aus"`
@@ -94,7 +94,7 @@ Zweitprüfung und Quellenabgleich vom 16. Dezember 2026. Geprüft wurden `web/st
 
 ## Vorgehen und Grenzen
 
-1. **Unabhängige Erstprüfung (Check B):** Vor dem Öffnen von `content/history/mittelmeer/check-a.md` und des Hauptteils von `sources.json` wurden die zwanzig historisch und spieltechnisch tragenden Aussagen aus `film.json`, `story.json`, `spec.json` und `dossier.md` selbständig im Web gegen Primärquellen und Fachliteratur geprüft.
+1. **Unabhängige Erstprüfung (Check B):** Vor dem Öffnen von `content/scenarios/mittelmeer/check-a.md` und des Hauptteils von `sources.json` wurden die zwanzig historisch und spieltechnisch tragenden Aussagen aus `film.json`, `story.json`, `spec.json` und `dossier.md` selbständig im Web gegen Primärquellen und Fachliteratur geprüft.
 2. **Quellenabgleich:** Danach wurden `check-a.md` und `sources.json` vollständig gelesen, jeder Befund (`F1–F3`, `Z1–Z9`, `K1–K5`, Abschnitte 2, 4, 6, 7) sowie alle Einträge `c01–c58` (plus ergänzte Aussagen `c59–c63`) an den Quellen überprüft und Widersprüche oder schwache Belege aufgelöst.
 3. **Werkzeuggrenzen und URL-Regel:** Es stand keine Shell und kein Browser zur Verfügung, sondern nur eine Websuche und Dateizugriff. Wo eine Suchanfrage nur eine Weiterleitungs-URL lieferte, ist eine exakte Seiten-URL nur dann übernommen worden, wenn sie bereits wörtlich in den geprüften Projektdateien (`web/static/story/quellen.md`, `web/static/story/pictures.json`, `dossier.md`, `check-a.md`) vorlag und die Suche Domain und Inhalt der betreffenden Stelle bestätigte; andernfalls steht die bestätigte Domain und in `sources.json` `"url": null`. Keine URL, Zahl oder Stelle wurde aus dem Gedächtnis ergänzt.
 4. **Wikipedia-Bereinigung:** Alle in `sources.json` von Prüfung A verbliebenen Wikipedia-Einträge (`c29`, `c36`, `c42`, `c44`, `c47`, `c48`, `c53`, `c57`) wurden durch überprüfte Primär-, Fach-, Enzyklopädie- oder Museumsquellen ersetzt.

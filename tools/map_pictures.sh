@@ -3,8 +3,8 @@
 # board without its interface. Run it again whenever the board or a map has changed.
 #   tools/map_pictures.sh                 every map of maps/list.js
 #   tools/map_pictures.sh welt …          only these
-# spiel.html in a browser of its own, no server and no network (tools/map_pictures.cjs) ─▶ maps/bild/<id>.webp (2600 wide)
-# and <id>-klein.webp (1200) ─▶ their version and where the lands lie in them go into maps/photo.js (BILD, LAND).
+# spiel.html in a browser of its own, no server and no network (tools/map_pictures.cjs) ─▶ content/scenarios/<id>/board.webp (2600 wide)
+# and board-klein.webp (1200), served as maps/bild/<id>.webp and <id>-klein.webp (tools/content.py) ─▶ their version and where the lands lie in them go into maps/photo.js (BILD, LAND).
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"; SITE="$ROOT/web/static"
 IMAGE="${BROWSER_IMAGE:-bollwerk-ui-browser:1}"
@@ -23,9 +23,9 @@ OUT="$(mktemp -d)"; chmod 777 "$OUT"; trap 'rm -rf "$OUT"' EXIT
 # one browser at a time on this host: wait for the others' (the same lock as every browser test)
 LOCK="${BROWSER_LOCK:-/home/bollwerk/tmp/browser.lock}"; [ -d "$(dirname "$LOCK")" ] || LOCK="$OUT/lock"
 flock "$LOCK" timeout 1500 docker run --rm --network none --cpus=2 --cpu-shares=64 --memory=1200m --pids-limit 200 --cap-drop ALL --security-opt no-new-privileges:true \
-  -e HOME=/tmp -v "$SITE":/site:ro -v "$ROOT/tools/map_pictures.cjs":/map_pictures.cjs:ro -v "$OUT":/out --entrypoint node "$IMAGE" /map_pictures.cjs "$@"
-mkdir -p "$SITE/maps/bild"
-for f in "$OUT"/*.webp; do install -m 644 "$f" "$SITE/maps/bild/"; done
+  -e HOME=/tmp -v "$SITE":/site:ro -v "$ROOT/content":/content:ro -v "$ROOT/tools/map_pictures.cjs":/map_pictures.cjs:ro -v "$OUT":/out --entrypoint node "$IMAGE" /map_pictures.cjs "$@"
+for f in "$OUT"/*.webp; do b=$(basename "$f" .webp); id=${b%-klein}; install -m 644 "$f" "$ROOT/content/scenarios/$id/board${b#$id}.webp"; done
+python3 "$ROOT/tools/content.py"
 python3 -I - "$SITE" "$OUT" <<'P'
 import glob, hashlib, json, os, re, sys
 site = sys.argv[1]; h = hashlib.sha256()

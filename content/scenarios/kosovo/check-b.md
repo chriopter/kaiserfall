@@ -1,11 +1,11 @@
 # Prüfung B und Abgleich: Der Kosovokrieg (`kosovo`)
 
-Stand: 2026-12-16 · Geprüft: `content/history/kosovo/spec.json`, `content/history/kosovo/dossier.md`, `content/history/kosovo/sources.json`, `web/static/story/kosovo/film.json`, `web/static/story/kosovo/story.json`, `web/static/story/quellen.md`, `web/static/lang/story-kosovo.json`. Eine Datei `journey.json` existiert in dieser Kopie nicht (`web/static/story/kosovo/direction.json` übernimmt ihre Aufgabe und blieb ungeändert kompatibel).
+Stand: 2026-12-16 · Geprüft: `content/scenarios/kosovo/spec.json`, `content/scenarios/kosovo/dossier.md`, `content/scenarios/kosovo/sources.json`, `content/scenarios/kosovo/film/film.json`, `content/scenarios/kosovo/film/story.json`, `web/static/story/quellen.md`, `web/static/lang/story-kosovo.json`. Eine Datei `journey.json` existiert in dieser Kopie nicht (`content/scenarios/kosovo/film/direction.json` übernimmt ihre Aufgabe und blieb ungeändert kompatibel).
 
 ## Methode
 
 1. Zunächst wurden die zwanzig wichtigsten historischen Aussagen des Szenarios selbstständig über Websuche an Primärquellen (ICTY, IGH, UN, OSZE, NATO, UNEP, IKRK), Vor-Ort-Untersuchungen (Human Rights Watch, Amnesty International, HLC *Kosovo Memory Book*, Riedlmayer/Herscher) und wissenschaftlichen Publikationen (RAND, IFSH, Small Arms Survey, BICC, CRS, UK Parliament) geprüft, ohne `check-a.md` einzusehen.
-2. Danach wurde `content/history/kosovo/check-a.md` gelesen und jeder Unterschied sowie jeder unbestätigte Beleg direkt an den Quellen geklärt.
+2. Danach wurde `content/scenarios/kosovo/check-a.md` gelesen und jeder Unterschied sowie jeder unbestätigte Beleg direkt an den Quellen geklärt.
 3. **Werkzeuggrenze:** Ohne Shell und Browser liefert die Websuche als Trefferlinks kurzlebige Weiterleitungen (`vertexaisearch.cloud.google.com/grounding-api-redirect/…`), die nicht dauerhaft archiviert werden können. Kanonische URLs sind daher nur dort eingetragen, wo die exakte Adresse in Suchauszügen oder gezielten URL-Abfragen wörtlich bestätigt wurde (z. B. `hrw.org`, `icty.org`, `nato.int`, `osce.org`, `unhcr.org`, `icj-cij.org`, `hlc-rdc.org`, `rand.org`, `avalon.law.yale.edu`, `digitallibrary.un.org`, `unmik.unmissions.org`, `britannica.com`); bei allen übrigen Belegen sind exakter Dokumenttitel, Jahr, Herausgeber und bestätigte Domain verzeichnet (`url: null` in `sources.json`), statt Pfadangaben zu raten.
 
 ---

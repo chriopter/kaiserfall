@@ -1,8 +1,8 @@
 # Check A: Der Bauernkrieg (`bauernkrieg`)
 
-Unabhängige Prüfung vom 2026-12-16. Geprüft wurden `web/static/story/bauernkrieg/film.json`,
-`web/static/story/bauernkrieg/story.json`, `content/history/bauernkrieg/spec.json` und
-`content/history/bauernkrieg/dossier.md`. Eine Datei `content/history/bauernkrieg/journey.*` gibt es in
+Unabhängige Prüfung vom 2026-12-16. Geprüft wurden `content/scenarios/bauernkrieg/film/film.json`,
+`content/scenarios/bauernkrieg/film/story.json`, `content/scenarios/bauernkrieg/spec.json` und
+`content/scenarios/bauernkrieg/dossier.md`. Eine Datei `content/scenarios/bauernkrieg/journey.*` gibt es in
 dieser Kopie nicht (gesucht: `.md`, `.json`, `.txt`, `.yaml`). Geändert wurde nur diese Datei.
 
 ## Vorgehen und Grenzen

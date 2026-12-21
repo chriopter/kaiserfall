@@ -1,6 +1,6 @@
 # CHECK B — Unabhängige Gegenprüfung und Schlichtung: Die Reisen des Ibn Battuta (`ibnbattuta`)
 
-Stand: 2026-12-16 · Vorgehen: Zuerst wurden unabhängig und **ohne Kenntnis von `check-a.md`** die zwanzig wichtigsten Sachaussagen und Quellenketten des Szenarios an Primärtextausgaben, Museums-, Archiv-, Enzyklopädie- und Fachpublikationen geprüft. Anschließend wurde `content/history/ibnbattuta/check-a.md` gelesen (`check.md` liegt nicht vor) und jeder Differenzpunkt zwischen Erstfassung, Check A und Check B an den Quellen entschieden.
+Stand: 2026-12-16 · Vorgehen: Zuerst wurden unabhängig und **ohne Kenntnis von `check-a.md`** die zwanzig wichtigsten Sachaussagen und Quellenketten des Szenarios an Primärtextausgaben, Museums-, Archiv-, Enzyklopädie- und Fachpublikationen geprüft. Anschließend wurde `content/scenarios/ibnbattuta/check-a.md` gelesen (`check.md` liegt nicht vor) und jeder Differenzpunkt zwischen Erstfassung, Check A und Check B an den Quellen entschieden.
 
 ---
 

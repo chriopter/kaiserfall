@@ -21,7 +21,7 @@ export const MOVED = [
   [3, 'mesopotamien', 'H 18 2 5', 'H 18 2 8'],
   [3, 'mesopotamien', 'H 19 2 3', 'H 19 2 4'],
   [3, 'mesopotamien', 'H 28 4 3', 'H 28 4 5'],
-  // the one group with the most foes is cut in two along a line of its time: content/history/<id>/spec.json "editions"
+  // the one group with the most foes is cut in two along a line of its time: content/scenarios/<id>/spec.json "editions"
   [4, 'europa1939', 'C 3 6 Mitteleuropa', 'C 3 3 Westliches Mitteleuropa'],
   [4, 'europa1939', '', 'C 9 3 Östliches Mitteleuropa', '#6f86a8'],
   [4, 'europa1939', 'T 15 3 Brandenburg und Pommern', 'T 15 9 Brandenburg und Pommern'],

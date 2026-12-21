@@ -1,6 +1,6 @@
 # Quellen: Der Sturm auf Grauwacht
 
-Fiktives Szenario: Krieg, Orte, Mächte und Verlauf sind frei erfunden. Die Karte ist gezeichnet (`content/fiction/burg.json`), die Bilder sind aus der Grafik des Spiels gerendert (`tools/story_pictures.sh`).
+Fiktives Szenario: Krieg, Orte, Mächte und Verlauf sind frei erfunden. Die Karte ist gezeichnet (`content/scenarios/burg/drawing.json`), die Bilder sind aus der Grafik des Spiels gerendert (`tools/story_pictures.sh`).
 
 1. **Die Burg am See.** Frei erfunden.
 2. **Zelte vor der Mauer.** Frei erfunden.

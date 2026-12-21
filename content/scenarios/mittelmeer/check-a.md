@@ -1,9 +1,9 @@
 # Prüfung A: Hannibals Krieg (`mittelmeer`)
 
-Unabhängige Faktenprüfung vom 16. Dezember 2026. Geprüft wurden `web/static/story/mittelmeer/film.json`,
-`web/static/story/mittelmeer/story.json`, `content/history/mittelmeer/spec.json` und `content/history/mittelmeer/dossier.md`.
+Unabhängige Faktenprüfung vom 16. Dezember 2026. Geprüft wurden `content/scenarios/mittelmeer/film/film.json`,
+`content/scenarios/mittelmeer/film/story.json`, `content/scenarios/mittelmeer/spec.json` und `content/scenarios/mittelmeer/dossier.md`.
 Eine Datei `journey.*` gibt es in diesem Ordner nicht (gesucht: `.json`, `.md`, `.yaml`, `.txt`); laut
-`content/history/README.md` hat jede Karte nur `spec.json` und `dossier.md`. Zum Vergleich gelesen, nicht geprüft:
+`content/scenarios/README.md` hat jede Karte nur `spec.json` und `dossier.md`. Zum Vergleich gelesen, nicht geprüft:
 `web/static/story/quellen.md`. Geändert wurden nur diese Datei und `sources.json`.
 
 ## Vorgehen und Grenzen

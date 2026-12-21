@@ -1,0 +1,41 @@
+{
+ "burg-mauer": {
+  "file": "burg/img/mauer.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Grauwacht am Abend",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ },
+ "burg-sturm": {
+  "file": "burg/img/sturm.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Der Kampf um die Vorburg",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ },
+ "burg-bergfried": {
+  "file": "burg/img/bergfried.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Nacht über dem Bergfried",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-16"
+ }
+}

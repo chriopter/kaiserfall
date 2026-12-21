@@ -1,0 +1,54 @@
+{
+ "grimross": {
+  "file": "nordamerika/img/grimross.webp",
+  "w": 1400,
+  "h": 937,
+  "title": "A View of the Plundering and Burning of the City of Grymross",
+  "by": "Thomas Davies (um 1737–1812)",
+  "date": "1758",
+  "where": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:A_View_of_the_Plundering_and_Burning_of_the_City_of_Grymross,_by_Thomas_Davies,_1758.JPG",
+  "licence": "PD",
+  "basis": "Urheber 1812 gestorben (Commons: PD-Art, PD-old-100, PD-Canada)",
+  "checked": "2026-12-15"
+ },
+ "louisbourg": {
+  "file": "nordamerika/img/louisbourg.webp",
+  "w": 1400,
+  "h": 916,
+  "title": "A View of Louisburg in North America",
+  "by": "Pierre-Charles Canot (1710–1777) nach Captain Ince",
+  "date": "1768",
+  "where": "Library of Congress / Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:A_view_of_Louisburg_in_North_America,_taken_near_the_light_house_when_that_city_was_besieged_in_1758_Vue_de_Louisburg,_dans_l%27Amerique_Septentrionale,_prise_du_fanal_durant_le_dernier_siege_LCCN2004671439.jpg",
+  "licence": "PD",
+  "basis": "Urheber 1777 gestorben; vor 1931 veröffentlicht, in den USA frei (Commons: PD-old-100-expired)",
+  "checked": "2026-12-15"
+ },
+ "havanna": {
+  "file": "nordamerika/img/havanna.webp",
+  "w": 1400,
+  "h": 998,
+  "title": "Perspective View of entring the Breach of the Moro Castle",
+  "by": "Pierre-Charles Canot (1710–1777) nach Dominic Serres (1719–1793)",
+  "date": "zwischen 1763 und 1770",
+  "where": "Library of Congress / Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Perspective_view_of_entring_the_breach_of_the_Moro_Castle,_by_storm_the_30th_of_July_1762,_..._-_Serres_pinx_;_Canot_sculp._LCCN2009633452.jpg",
+  "licence": "PD",
+  "basis": "Urheber 1777 und 1793 gestorben; vor 1931 veröffentlicht, in den USA frei (Commons: PD-old-100-expired)",
+  "checked": "2026-12-15"
+ },
+ "rat": {
+  "file": "nordamerika/img/rat-bouquet.webp",
+  "w": 1074,
+  "h": 1400,
+  "title": "The Indians Giving a Talk to Colonel Bouquet",
+  "by": "Benjamin West (1738–1820)",
+  "date": "1765–1766",
+  "where": "Yale Center for British Art / Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Benjamin_West_-_The_Indians_Giving_a_Talk_to_Colonel_Bouquet_in_a_conference_at_a_Council_Fire_Near_his_Camp_on_the_-_B1975.4.798_-_Yale_Center_for_British_Art.jpg",
+  "licence": "CC0",
+  "basis": "Yale Center for British Art gibt die Aufnahme unter CC0 1.0 frei",
+  "checked": "2026-12-15"
+ }
+}

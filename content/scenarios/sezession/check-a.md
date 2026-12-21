@@ -1,6 +1,6 @@
 # Check A: Unabhängige Fakten- und Quellenprüfung (`sezession`)
 
-Prüfung aller Tatsachenbehauptungen, Kartenangaben und Quellenbelege in `web/static/story/sezession/film.json`, `web/static/story/sezession/story.json`, `content/history/sezession/spec.json`, `content/history/sezession/dossier.md` und `content/history/sezession/sources.json` (Hinweis: `journey.*` existiert in diesem Stand nicht). Jede Aussage wurde vor Sichtung der angegebenen Belege unabhängig recherchiert; anschließend wurden die angegebenen Quellen und URLs auf Existenz und tatsächlichen Inhalt geprüft.
+Prüfung aller Tatsachenbehauptungen, Kartenangaben und Quellenbelege in `content/scenarios/sezession/film/film.json`, `content/scenarios/sezession/film/story.json`, `content/scenarios/sezession/spec.json`, `content/scenarios/sezession/dossier.md` und `content/scenarios/sezession/sources.json` (Hinweis: `journey.*` existiert in diesem Stand nicht). Jede Aussage wurde vor Sichtung der angegebenen Belege unabhängig recherchiert; anschließend wurden die angegebenen Quellen und URLs auf Existenz und tatsächlichen Inhalt geprüft.
 
 ---
 

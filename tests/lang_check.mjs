@@ -97,12 +97,17 @@ for (const id of Object.keys(STORIES)) {
   tell(Object.values(photos).filter(p => p.file.startsWith(id + '/')), '');
 }
 
+// the computer players: who each is, in his own folder with his words (content/bots/<id>/bot.js, served as bots/<id>/bot.js)
+const { BOTS } = await import(STATIC + 'site/bots.js'), players = [];
+for (const { id } of BOTS) { const { BOT } = await import(STATIC + 'bots/' + id + '/bot.js'); for (const k of [BOT.trait, BOT.title, BOT.about]) ask(k, 'bot-' + id); players.push([id, BOT.words]); }
+
 // === the dictionaries ===
 const have = new Map(), wrong = [];
 for (const f of readdirSync(STATIC + 'lang').filter(f => f.endsWith('.json'))) {
   let raw; try { raw = JSON.parse(read(STATIC + 'lang/' + f)); } catch (e) { wrong.push(`broken ${f}: ${e.message}`); continue; }
   for (const [k, v] of Object.entries(raw)) { if (have.has(k)) wrong.push(`twice: ${k} (${have.get(k).f}, ${f})`); have.set(k, { f, v }); }
 }
+for (const [id, words] of players) for (const [k, v] of Object.entries(words)) { const f = `bots/${id}/bot.js`; if (have.has(k)) wrong.push(`twice: ${k} (${have.get(k).f}, ${f})`); have.set(k, { f, v }); }
 const slots = t => [...new Set([...t.matchAll(/\{(\d)\}/g)].map(m => m[1]))].sort().join();
 const missing = {};
 for (const [k, where] of need) {

@@ -1,13 +1,13 @@
 # Check B und Quellenabgleich (Settlement): Peloponnesischer Krieg (`peloponnes`)
 
 Stand: 16. Dezember 2026 (`2026-12-16`).
-Hinweis zum Dateibestand: Eine separate Datei `content/history/peloponnes/check.md` oder eine Datei `journey.json` existiert im Repository nicht (die Filmregie liegt unter `web/static/story/peloponnes/direction.json`, die gemäß Vorgabe *„Change no files but those named“* unangetastet bleibt). Geprüft und nach dem Quellenentscheid berichtigt wurden ausschließlich die benannten Dateien:
-- `content/history/peloponnes/check-b.md`
-- `content/history/peloponnes/sources.json`
-- `content/history/peloponnes/spec.json`
-- `content/history/peloponnes/dossier.md`
-- `web/static/story/peloponnes/film.json`
-- `web/static/story/peloponnes/story.json`
+Hinweis zum Dateibestand: Eine separate Datei `content/scenarios/peloponnes/check.md` oder eine Datei `journey.json` existiert im Repository nicht (die Filmregie liegt unter `content/scenarios/peloponnes/film/direction.json`, die gemäß Vorgabe *„Change no files but those named“* unangetastet bleibt). Geprüft und nach dem Quellenentscheid berichtigt wurden ausschließlich die benannten Dateien:
+- `content/scenarios/peloponnes/check-b.md`
+- `content/scenarios/peloponnes/sources.json`
+- `content/scenarios/peloponnes/spec.json`
+- `content/scenarios/peloponnes/dossier.md`
+- `content/scenarios/peloponnes/film/film.json`
+- `content/scenarios/peloponnes/film/story.json`
 - `web/static/story/quellen.md`
 - `web/static/lang/story-peloponnes.json`
 
@@ -192,7 +192,7 @@ Vor dem Öffnen von `check-a.md` wurden die zwanzig tragenden Sachaussagen des S
 
 #### Punkt 2.4: Angeblich nicht vorhandene Dateien `direction.json`, `pictures.md` und `quellen.md`
 - **Wer hatte recht?** **Die Originalfassung von `sources.json` hatte recht; Check A irrte.**
-- **Warum?** Alle drei Dateien sind im Repository vorhanden (`web/static/story/peloponnes/direction.json`, `content/history/peloponnes/pictures.md`, `web/static/story/quellen.md`). Check A hatte nur seine vier Prüfdateien eingesehen und daraus fälschlich auf das Fehlen dieser Dateien geschlossen.
+- **Warum?** Alle drei Dateien sind im Repository vorhanden (`content/scenarios/peloponnes/film/direction.json`, `content/scenarios/peloponnes/pictures.md`, `web/static/story/quellen.md`). Check A hatte nur seine vier Prüfdateien eingesehen und daraus fälschlich auf das Fehlen dieser Dateien geschlossen.
 - **URLs (in diesen Dateien belegte Objekte):**
   - https://www.atticinscriptions.com/inscription/AIO/796
   - https://www.atticinscriptions.com/inscription/IGII2/6217

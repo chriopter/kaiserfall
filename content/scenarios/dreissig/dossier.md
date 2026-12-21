@@ -1,6 +1,6 @@
 # Dossier: Der Dreißigjährige Krieg (1618–1648)
 
-Karte `dreissig` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende. Maschinenlesbare Einzelbelege: `content/history/dreissig/sources.json`.
+Karte `dreissig` · Stand 2026-12-16 · Zahlen in eckigen Klammern verweisen auf die Quellenliste am Ende. Maschinenlesbare Einzelbelege: `content/scenarios/dreissig/sources.json`.
 
 ## Warum dieser Krieg und das Stichjahr 1630
 
@@ -127,7 +127,7 @@ Das ergibt drei gegen drei.
 
 ## Quellen
 
-Alle überprüft am 2026-12-16. Da in dieser Arbeitsumgebung kein Shell- oder direkter Browser-Abruf zur Verfügung stand, nennt die Übersicht unten Institution, Titel und bestätigte Domain; verifizierte kanonische Ziel-URLs und Einzelbelege je Tatsachenbehauptung stehen in `content/history/dreissig/sources.json` und `web/static/story/quellen.md` (ungeprüfte URL-Pfade wurden nirgends erfunden). Aus demselben Grund wurden keine computergestützten Team-Siegquoten (`tools/team_odds.mjs`) simuliert.
+Alle überprüft am 2026-12-16. Da in dieser Arbeitsumgebung kein Shell- oder direkter Browser-Abruf zur Verfügung stand, nennt die Übersicht unten Institution, Titel und bestätigte Domain; verifizierte kanonische Ziel-URLs und Einzelbelege je Tatsachenbehauptung stehen in `content/scenarios/dreissig/sources.json` und `web/static/story/quellen.md` (ungeprüfte URL-Pfade wurden nirgends erfunden). Aus demselben Grund wurden keine computergestützten Team-Siegquoten (`tools/team_odds.mjs`) simuliert.
 
 1. Deutsches Historisches Museum (DHM) / LeMO, «Reformation und Dreißigjähriger Krieg (1500–1650)», Bestandstexte zu Wallenstein, Pilsener Reversen (1634) und Westfälischem Frieden (1648), `dhm.de`.
 2. Die Welt der Habsburger (Schloß Schönbrunn Kultur- und Betriebsges.m.b.H.), Beiträge zu «Dreißigjähriger Krieg», «Prager Fenstersturz», «Schlacht am Weißen Berg», «Bethlen Gábor», «Oberösterreichischer Bauernkrieg 1626» und «Prager Frieden 1635», `habsburger.net`.

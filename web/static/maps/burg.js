@@ -1,0 +1,1 @@
+../../../content/scenarios/burg/map.js
