@@ -11,10 +11,10 @@ export function menuAudio(hero) {
   // one mix for the title page and the game (sfx/sfx.js keeps and reads the same): all of it, the music in it, silence
   const key = 'bollwerk.sfx', old = 'bollwerk.menuAudio';
   function read(k) { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch { return {}; } }
-  const set = { v: 4, mute: false, master: .65, ui: .45, music: .3, musicOn: true, ...read(key) }, before = read(old);
+  const set = { v: 4, mute: false, master: .65, ui: .45, music: .3, musicOn: true, soundOn: true, ...read(key) }, before = read(old);
   if (before.music === false && before.ui === false) set.mute = true;
   const keep = () => { try { localStorage.setItem(key, JSON.stringify(set)); localStorage.removeItem(old); } catch { /* this visit only */ } };
-  const loud = () => !set.mute && set.master > .005, plays = () => loud() && set.musicOn && set.music > .005;
+  const loud = () => !set.mute && set.master > .005 && (set.musicOn || set.soundOn), plays = () => loud() && set.musicOn && set.music > .005;
   let context, engine, music, timer;
   function power() {
     if (!context) return;
@@ -51,7 +51,7 @@ export function menuAudio(hero) {
   }
   const controls = document.createElement('div');
   controls.className = 'menu-audio';
-  function volumes() { if (context) for (const bus of ['master','music','ui']) engine.volume(bus,set[bus]); }
+  function volumes() { if (context) for (const bus of ['master','music','ui']) engine.volume(bus,bus === 'ui' && !set.soundOn ? 0 : set[bus]); }
   // one sign: a press silences all of it, the next brings it back; how loud is set in the game
   const box = document.createElement('div'), mute = document.createElement('button');
   box.className = 'sound'; mute.type = 'button'; mute.title = $t`Ton aus und an`; mute.setAttribute('aria-label',$t`Ton`);
@@ -61,7 +61,7 @@ export function menuAudio(hero) {
     box.classList.toggle('silent',!loud());
   }
   function changed() { show(); keep(); unlock(); volumes(); power(); }
-  mute.onclick = () => { if (set.master <= .005) { set.master = .65; set.mute = false; } else set.mute = !set.mute; changed(); };
+  mute.onclick = () => { if (loud()) set.mute = true; else { set.mute = false; if (set.master <= .005) set.master = .65; if (!set.musicOn && !set.soundOn) set.musicOn = set.soundOn = true; } changed(); };
   box.append(mute); controls.append(box); show();
   hero.append(controls);
   document.addEventListener('pointerdown', e => {

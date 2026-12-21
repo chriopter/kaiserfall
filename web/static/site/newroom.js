@@ -29,7 +29,7 @@ export async function openNewRoom({ map, public: open, kind, film, bots, go } = 
   if (map && map !== want.map) Object.assign(want, { map, mode: sides(map) ? 'scenario' : 'random' });
   if (!sides(want.map)) want.mode = 'random';
   if (!want.bots?.length) want.bots = ['pip', 'juno', 'rook'];
-  if (want.mode === 'scenario' && want.sides === 2 && !LIST.find(m => m.id === want.map)?.allies) want.sides = 0;      // every power for itself
+  if (want.mode === 'scenario') want.sides = LIST.find(m => m.id === want.map)?.allies ? 2 : 0;      // with the alliances of its time, else every power for itself
   if (want.mode === 'random' && last.mode !== 'random') want.sides = 0;      // dealt lands begin without teams
   try {
     // a table for others keeps a place free for somebody from the start; the rest are computer players

@@ -84,9 +84,9 @@ const another = () => { drawing = true; return setup({ map: WILD, mode: 'random'
 let drawing = false;
 async function setup(change) {
   const next = { kind: room.kind, map: room.map, mode: room.mode, bots: conf().bots, max: conf().max, public: conf().public, growth: conf().growth ?? FORMER.growth, cards: conf().cards ?? FORMER.cards, clock: conf().clock || 0, sides: conf().sides || 0, team: conf().team || {}, chairs: conf().chairs, auto: !!conf().auto, ...change };
-  // dealt lands begin without teams, a war as it was with its alliances; both can be changed after
-  if (next.mode !== room.mode && !('sides' in change)) Object.assign(next, { sides: next.mode === 'scenario' && allied(next.map) ? 2 : 0, team: {} });
-  if (next.map !== room.map && next.mode === 'scenario' && !('sides' in change)) Object.assign(next, { sides: allied(next.map) ? 2 : 0, team: {} });
+  // a war as it was has the alliances of its time, dealt lands begin without teams
+  const sides = next.mode === 'scenario' ? (allied(next.map) ? 2 : 0) : next.mode !== room.mode && !('sides' in change) ? 0 : next.sides;
+  if (sides !== next.sides || next.mode !== room.mode || (next.mode === 'scenario' && next.map !== room.map)) Object.assign(next, { sides, team: {} });
   if (next.mode === 'scenario') next.max = Math.min(6, (await sidesOf(next.map)).filter(s => !s.neutral).length);
   else if (next.sides) next.max = next.sides === 2 && next.max === 4 ? 4 : 6;
   else if (next.mode !== room.mode || conf().sides) next.max = 6;      // else as many places as were chosen
@@ -232,15 +232,10 @@ function bonuses(growth, cards) {
 }
 /** the seconds a player has: the dial they fill; none: a dial without a hand */
 const dial = sec => drawn(`<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="${sec ? '#ffffff12' : 'none'}" stroke="#c9b48a" stroke-width="2"${sec ? '' : ' stroke-dasharray="3 5"'}/>${!sec ? '' : sec >= 120 ? '<circle cx="24" cy="24" r="15" fill="#efc986"/>' : `<path d="M24 24V9A15 15 0 ${sec > 60 ? 1 : 0} 1 ${sec === 30 ? '39 24' : '24 39'}z" fill="#efc986"/>`}</svg>`);
-/** the sides as pennants, each in its colour */
-const SIDE = ['#d0483f', '#3f83d6', '#46a866', '#e6b322', '#b266e0', '#e07a2e'];
-const flags = groups => drawn(`<svg viewBox="0 0 96 48">${groups.flatMap((c, i) => Array.from({ length: c.n }, (_, k) => `<path d="M${c.x + k * 13} 13h10v15l-5 6l-5-6z" fill="${SIDE[c.c ?? i]}"/>`)).join('')}</svg>`);
-const alone = () => flags([0, 1, 2, 3, 4, 5].map(i => ({ n: 1, x: 10 + i * 13 })));
 /** a setting stands under the players: a sign with what holds, that opens a menu */
 const setting = (control, cls = '') => el('div', 'setting ' + cls, null, [control]);
-const SIGN = { clock: '<circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/>', rules: '<path d="M5 21V4h11l-2.500 4L16 12H5"/>',
+const SIGN = { clock: '<circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/>',
   land: '<circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c3.800 4.600 3.800 12.400 0 17M12 3.500c-3.800 4.600-3.800 12.400 0 17"/>', cards: '<rect x="4" y="6" width="10" height="14" rx="1.500"/><path d="M9 3.500h9.500A1.500 1.500 0 0 1 20 5v12"/>',
-  scenario: '<path d="M4 20h16M5 9h14L12 4zM7 9v8M12 9v8M17 9v8M5 17h14"/>', random: '<rect x="4" y="4" width="16" height="16" rx="3.500"/><circle cx="9" cy="9" r=".8"/><circle cx="15" cy="15" r=".8"/><circle cx="12" cy="12" r=".8"/>',
   live: '<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>', turn: '<rect x="3.500" y="6" width="17" height="12.500" rx="1.500"/><path d="M4 7l8 6.500L20 7"/>' };
 const signed = (key, text) => { const n = el('span', 'signed', null, [el('b', null, text)]); n.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 24 24" aria-hidden="true">${SIGN[key]}</svg>`); return n; };
 /** the tile that opens a menu */
@@ -260,17 +255,37 @@ function clock() {
   const now = room.kind === 'live' ? conf().clock || 0 : 0, all = [[0, $t`Ohne Limit`], ...[30, 60, 120].map(v => [v, $t`Max. ${v} s`])];
   return menu('clock', $t`Zugzeit`, all.find(x => x[0] === now)?.[1] || $t`Max. ${now} s`, $t`Höchstens so lange pro Zug, ab zwei Menschen`, (room.kind === 'live' ? all : all.slice(0, 1)).map(([v, name]) => ['clock' + v, name, dial(v), v === now, () => setup({ clock: v })]));
 }
-/** how the war begins (as it was, or the lands dealt) and who stands together: one setting, in its menu side by side */
-function alliances(m) {
-  const c = conf(), war = room.mode === 'scenario', n = c.sides || 0, plan = !n ? 'none' : war ? 'w' + n : n === 3 ? '3' : c.max === 4 ? '4' : '2';
-  const all = [['none', $t`Ohne`, alone, { sides: 0 }], ...(war ? [...(m.allies ? [['w2', $t`Bündnisse`, () => flags([{ n: 3, x: 4 }, { n: 3, x: 53 }]), { sides: 2 }]] : []), ['w3', $t`3 Teams`, () => flags([{ n: 2, x: 2 }, { n: 2, x: 35 }, { n: 2, x: 68 }]), { sides: 3 }]]
-    : [['4', versus([2, 2]), () => flags([{ n: 2, x: 14 }, { n: 2, x: 59 }]), { sides: 2, max: 4 }], ['2', versus([3, 3]), () => flags([{ n: 3, x: 4 }, { n: 3, x: 53 }]), { sides: 2, max: 6 }], ['3', versus([2, 2, 2]), () => flags([{ n: 2, x: 2 }, { n: 2, x: 35 }, { n: 2, x: 68 }]), { sides: 3, max: 6 }]])];
-  const key = 'rules', start = war ? $t`Historisch` : $t`Ausgelost`, said = plan === 'w2' ? $t`Bündnisse` : all.find(t => t[0] === plan)?.[1] || $t`Ohne`, box = setting(pick(key, $t`Aufstellung`, start + ' · ' + said, $t`Aufstellung` + ': ' + start + ' · ' + $t`Teams` + ': ' + said, leads(), [signed(war ? 'scenario' : 'random', start), signed(key, said)]), 'wide');
-  if (!leads() || unfolded !== key) return box;
-  const ways = [...(m.sides ? [['scenario', $t`Historisch`, $t`Ungleiche Mächte`]] : []), ['random', $t`Ausgelost`, $t`Zufällige Länder`]], list = table($t`Aufstellung`, [
-    [$t`Aufstellung`, '', ways.map(([v, name, means]) => ['setup' + v, name, el('small', null, means), room.mode === v, () => { if (room.mode !== v) setup({ mode: v }); }])],
-    [$t`Teams`, '', all.map(([id, name, art, what]) => ['teams' + id, name, art(), plan === id, () => setup({ ...what, team: {} }), what.max && people().length > what.max])]]);
-  list.classList.add('lineup'); box.append(list); return box;
+/** a map as it lies at the beginning, small: every land in the colour of who holds it. as: 'scenario' (the war's own start) or 'random' (dealt, the same way every time) */
+const lands = new Map();
+async function atStart(map, as) {
+  const key = map + '|' + as; if (lands.has(key)) return lands.get(key);
+  const m = await loadMap(map), S3 = Math.sqrt(3), k = 640 / (S3 * (m.cols + 1)), cv = document.createElement('canvas'), x = cv.getContext('2d'), of = new Map(), held = new Map();
+  cv.width = 640; cv.height = Math.ceil((1.5 * m.rows + 0.5) * k);
+  if (as === 'scenario') for (const [t, side] of m.start) held.set(t, m.sides[side].neutral ? '#7d7768' : m.sides[side].color);
+  else { const deal = m.terr.map((_, i) => i).sort((p, q) => (p * 7919 + 13) % 101 - (q * 7919 + 13) % 101 || p - q); deal.forEach((t, i) => held.set(t, COLORS[i % 5])); }
+  m.terr.forEach((t, i) => { const c = t.cells.flat(); for (let n = 0; n < c.length; n += 2) of.set(c[n] + ',' + c[n + 1], i); });
+  const lines = new Path2D(), corner = (cx, cy, n) => [cx + k * Math.sin(n * Math.PI / 3), cy - k * Math.cos(n * Math.PI / 3)];
+  for (const [at, i] of of) {
+    const [c, r] = at.split(',').map(Number), odd = r & 1, cx = S3 * (c + 0.5 + 0.5 * odd) * k, cy = (1.5 * r + 1) * k, hex = new Path2D();
+    for (let n = 0; n < 6; n++) hex.lineTo(...corner(cx, cy, n)); hex.closePath(); x.fillStyle = x.strokeStyle = held.get(i) || '#7d7768'; x.fill(hex); x.stroke(hex);
+    // the six neighbours, each beyond the edge between two corners: where another land begins there runs a border
+    [[odd, -1], [1, 0], [odd, 1], [odd - 1, 1], [-1, 0], [odd - 1, -1]].forEach(([dc, dr], n) => { if (of.get((c + dc) + ',' + (r + dr)) !== i) { lines.moveTo(...corner(cx, cy, n)); lines.lineTo(...corner(cx, cy, n + 1)); } });
+  }
+  x.lineWidth = 3; x.lineCap = 'round'; x.strokeStyle = '#0a1016'; x.stroke(lines);
+  const url = cv.toDataURL('image/webp', 0.9); lands.set(key, url); return url;
+}
+/** above the players, for it says who they are: how the war begins (as it was, with its alliances, or the lands dealt), for dealt lands who stands together */
+function beginning(m) {
+  const c = conf(), war = room.mode === 'scenario', n = c.sides || 0, can = leads(), plan = !n ? 'none' : n === 3 ? '3' : c.max === 4 ? '4' : '2';
+  const choice = (key, on, inner, go, off) => { const b = el('button', null, null, inner); b.type = 'button'; b.dataset.key = key; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(on)); b.disabled = !can || !!off; b.onclick = () => { if (!on) go(); }; return b; };
+  const group = (cls, label, list) => { const g = el('div', cls, null, list); g.setAttribute('role', 'radiogroup'); g.setAttribute('aria-label', label); return g; };
+  const ways = !m.sides ? [] : [['scenario', $t`Historisch`, $t`Ungleiche Kräfte`], ['random', $t`Ausgelost`, $t`Zufällige Länder`]].map(([v, name, means]) => {
+    const art = el('i', 'lands'), show = url => { art.style.backgroundImage = `url(${url})`; }, had = lands.get(room.map + '|' + v); art.setAttribute('aria-hidden', 'true');
+    if (had) show(had); else atStart(room.map, v).then(show, () => {});
+    return choice('setup' + v, room.mode === v, [art, el('b', null, name), el('small', null, means)], () => setup({ mode: v })); });
+  const teams = war ? [] : [['none', $t`Ohne Teams`, { sides: 0 }], ['4', versus([2, 2]), { sides: 2, max: 4 }], ['2', versus([3, 3]), { sides: 2, max: 6 }], ['3', versus([2, 2, 2]), { sides: 3, max: 6 }]];
+  return el('div', 'beginning', null, [ways.length ? group('start-ways', $t`Aufstellung`, ways) : '',
+    teams.length ? group('sides', $t`Teams`, teams.map(([id, name, what]) => choice('teams' + id, plan === id, [el('b', null, name)], () => setup({ ...what, team: {} }), what.max && people().length > what.max))) : '']);
 }
 let unfolded = '';      // the menu that is open
 /** one of two: a press turns to the other. all: [value, its word, what it means] */
@@ -538,6 +553,7 @@ function draw() {
   const free = war || c.chairs ? 0 : Math.max(0, c.max - table.length);
   frame.entry.replaceChildren(...(seat === null ? [] : [open(), invite()]));
   clear(frame.who).append(
+    beginning(m),
     el('ul', null, null, [...table, ...Array(free).fill(null)].map(place)),
     leads() && !war && !teams && c.max < 6 ? more() : '',
     seat === null ? comeIn() : '');
@@ -551,7 +567,7 @@ function draw() {
   clear(frame.name).append(el('h2', null, scene?.title || $t(m.title)), el('span', null, [when, $t`${m.regions} Länder`].filter(Boolean).join(' · '))); if (isWorld(room.map)) worldName(when); strip();
   clear(frame.game).append(
     el('h2', null, $t`Regeln`),
-    alliances(m), pace(), bonuses(c.growth ?? FORMER.growth, c.cards ?? FORMER.cards), clock());      // at the left the wide ones: who and how, what it brings; at the right the time
+    pace(), bonuses(c.growth ?? FORMER.growth, c.cards ?? FORMER.cards), clock());      // how one plays, what it brings, how long one has
   clear(frame.foot); clear(frame.go);
   if (said) { const p = el('p', 'said', said); p.setAttribute('role', 'alert'); frame.foot.append(p); }
   if (seat === 0) { // the start: on a wide screen at the top right, on a phone under the rules (tisch.css)
