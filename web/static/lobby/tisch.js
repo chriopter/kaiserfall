@@ -279,7 +279,7 @@ function beginning(m) {
   const c = conf(), war = room.mode === 'scenario', n = c.sides || 0, can = leads(), plan = !n ? 'none' : n === 3 ? '3' : c.max === 4 ? '4' : '2';
   const choice = (key, on, inner, go, off) => { const b = el('button', null, null, inner); b.type = 'button'; b.dataset.key = key; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(on)); b.disabled = !can || !!off; b.onclick = () => { if (!on) go(); }; return b; };
   const group = (cls, label, list) => { const g = el('div', cls, null, list); g.setAttribute('role', 'radiogroup'); g.setAttribute('aria-label', label); return g; };
-  const ways = !m.sides ? [] : [['scenario', $t`Historisch`, $t`Ungleiche Kräfte`], ['random', $t`Ausgelost`, $t`Zufällige Länder`]].map(([v, name, means]) => {
+  const ways = !m.sides ? [] : [['scenario', $t`Historisch`, $t`Ungleiche Kräfte`], ['random', $t`Ausgelost`, $t`Klassisch & zufällig`]].map(([v, name, means]) => {
     const art = el('i', 'lands'), show = url => { art.style.backgroundImage = `url(${url})`; }, had = lands.get(room.map + '|' + v); art.setAttribute('aria-hidden', 'true');
     if (had) show(had); else atStart(room.map, v).then(show, () => {});
     return choice('setup' + v, room.mode === v, [art, el('b', null, name), el('small', null, means)], () => setup({ mode: v })); });

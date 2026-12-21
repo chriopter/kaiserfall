@@ -779,7 +779,7 @@
  "Wer hier gewinnt": ["Who wins here", "ここで勝つのは"],
  "Letzte {0} Partien der Computer": ["Last {0} computer games", "コンピューター戦 直近{0}局"],
  "Ungleiche Kräfte": ["Uneven forces", "不均等な戦力"],
- "Zufällige Länder": ["Random lands", "ランダムな領土"],
+ "Klassisch & zufällig": ["Classic & random", "定番・ランダム"],
  "Wie wollt ihr spielen?": ["How do you want to play?", "どの形式で遊びますか？"],
  "Alle sitzen gleichzeitig am Tisch und ziehen nacheinander. Wer länger als eine Minute weg ist, wird vom Computer vertreten.": ["Everyone is at the table at the same time and takes turns. If someone is away for more than a minute, the computer plays for them.", "全員が同時に参加し、順番に手番を行います。1分以上離席すると、コンピューターが代わりにプレイします。"],
  "Jeder zieht, wann er Zeit hat. Eine Partie dauert Tage oder Wochen, und niemand muss online bleiben.": ["Everyone plays their turn when they have time. A game takes days or weeks, and nobody has to stay online.", "各自が都合のよいときに手番を行います。対局は数日から数週間かかり、オンラインでいる必要はありません。"],
