@@ -132,6 +132,16 @@ class Site:
     def nets(self):
         return [os.path.join(self.static, 'nets', name + '.net') for name in self.slots()]
 
+    def current(self, slot):
+        """the slot of the net the same computer player has today (rook-6 -> rook-8: content/bots/<id>/bot.js); a net of nobody, or a player
+        whose new net is not all there yet: the slot itself"""
+        slots = self.slots()
+        try:
+            net = self.read('bots/%s/bot.js' % re.sub(r'-\d+$', '', slots[slot - 1]), lambda t: re.search(r"\bnet: '([\w-]+)'", t).group(1))
+        except (OSError, AttributeError):
+            return slot
+        return slots.index(net) + 1 if net in slots and os.path.isfile(os.path.join(self.static, 'nets', net + '.net')) else slot
+
     def map(self, map_id):
         if map_id.startswith('zufall-'):
             return self.worlds and self.worlds(map_id)
@@ -275,6 +285,11 @@ def wish(it):
         return it['k'], ([whole(v) for v in it['a']] + [0] * 6)[:WISHES[it['k']]]
     except ValueError:
         raise Refused(16, 'bad number')
+
+
+def reseated(game, state, seats):
+    """the same game, its seats played by others from here on: the description, and the state, whose first eight bytes say it too (core/wasm bw_save)"""
+    return dict(game, seats=list(seats)), bytes(k & 255 for k in (list(seats) + [0] * 8)[:8]) + state[8:]
 
 
 def mover(state):

@@ -114,6 +114,7 @@ MAX_ROOMS_DAY = 2000
 LOG_PAGE = 5000
 PRESENT_SECONDS = int(os.environ.get('BOLLWERK_PRESENT_S', '30'))   # a seat silent this long has left
 REST_ASK_SECONDS = 60                                                  # so long a question for a break waits for the others
+RESUME_SECONDS = float(os.environ.get('BOLLWERK_RESUME_S', '1800'))    # a led game nobody has been in for so long and then somebody comes back: taken up again (renew)
 AWAY_SECONDS = int(os.environ.get('BOLLWERK_AWAY_S', '60'))         # in a live game: then the host's computer plays for him until he is back
 SWEEP_SECONDS = float(os.environ.get('BOLLWERK_SWEEP_S', '5'))
 WAIT_MAX = 20                    # the long poll: seconds, and how many may wait (in all, per room, per client)
@@ -963,6 +964,8 @@ def settle(r, now):
     elif state == 'paused' and host is not None:
         state = 'running'
         items.append((None, 'system', {'type': 'resume'}))
+        if led(r):
+            renew(r, now)
     if items:
         r['state'] = state
         _db.execute('UPDATE rooms SET host = ?, state = ? WHERE id = ?', (host, state, r['id']))
@@ -2117,6 +2120,7 @@ def judge_waiting():
 #                                chance blanked, f: what a fight came to}, then the recording's events
 #   the table `hands`            each seat's own cards; entries_json() adds `hand` to the steps for that seat alone
 #   games, deeds                 the secret record: the seed, every wish with its chance, who did it and when (schema/007, tools/games.py)
+#   swaps                        the computer players' newer nets in a game that was taken up again (renew, schema/009)
 #   driver()                     the computer players' turns, one after the other; whoever is away for AWAY_SECONDS from a live game others
 #                                are in has his turn played, and whoever has given up at once; with a clock
 #                                (clock.py) a turn whose time is up is ended by the rules, and who lets that happen twice is played for. With nobody there the game stands at the next person's turn
@@ -2202,6 +2206,33 @@ def led_case(r):
     if not got:
         raise Bad(404, 'no such game')
     return {'game': json.loads(got[0]) if got[0] else _judge.playable(json.loads(r['config']), r), 'state': got[1], 'n': got[2]}
+
+
+def renew(r, now):
+    """somebody comes back to a led game in which nobody has been for RESUME_SECONDS: from now on its computer players play with their
+    current nets, each with his own (referee.py current), as a saved game is loaded elsewhere. Never while anybody is there. A computer
+    player's turn is one step, so it is never in the middle of one; one being thought out just now is thought out again (lead_on). The
+    rules, the bonuses, the map stay, and so does who stands in for the absent (`deputy`: no opponent, the net stands in each of his deeds).
+    Inside a Tx"""
+    gone = _db.execute("SELECT t FROM log WHERE room_id = ? AND kind = 'system' AND data = '{\"type\":\"pause\"}' ORDER BY seq DESC LIMIT 1", (r['id'],)).fetchone()
+    case = led_case(r)
+    if not gone or now - gone[0] / 1000 < RESUME_SECONDS or not case['state'] or referee.mover(case['state']) is None:
+        return
+    was = case['game']['seats']
+    seats = [_judge.site.current(k) if k > 0 else k for k in was]
+    if seats == was:
+        return
+    game, state = referee.reseated(case['game'], case['state'], seats)
+    _db.execute('UPDATE referee SET game = ?, state = ? WHERE room_id = ?', (json.dumps(game, separators=(',', ':')), state, r['id']))
+    _db.execute('INSERT OR REPLACE INTO swaps (room_id, n, t, seats, nets) VALUES (?,?,?,?,?)', (r['id'], case['n'], int(now * 1000), json.dumps(seats, separators=(',', ':')), json.dumps(_judge.nets(game), separators=(',', ':'))))
+    # who sits there, as everybody is told
+    conf, slots = json.loads(r['config']), _judge.site.slots()
+    for i, k in enumerate(seats):
+        if k != was[i]:
+            conf['seats'][i]['net'] = slots[k - 1]
+            _db.execute("UPDATE seats SET version = ? WHERE room_id = ? AND seat = ? AND version <> ''", (slots[k - 1], r['id'], i))
+    r['config'] = json.dumps(conf, separators=(',', ':'), ensure_ascii=False)
+    _db.execute('UPDATE rooms SET config = ? WHERE id = ?', (r['config'], r['id']))
 
 
 def resting(r):

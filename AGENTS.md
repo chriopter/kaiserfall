@@ -33,6 +33,8 @@
   keiner Antwort stehen. Jede Partie bleibt gespeichert (`games`, `deeds`); `tools/games.py <db> check` spielt sie nach, `export` schreibt sie aus.
   Netze nie ersetzen, nur neue Plätze in `SLOTS` anhängen: Der Zug eines Gegners ist nur als Befehl `bot` gespeichert, den sein Netz beim
   Nachspielen (Beitritt zu nicht geführten Räumen, `tools/games.py check`) neu ausrechnet. Im Ordner eines Gegners liegt nur sein aktuelles Netz, ältere kommen nach `content/bots/archive/` (`tools/candidate.sh`).
+  Geführte Partien: Kommt jemand zurück, nachdem 30 Minuten niemand da war (`RESUME_SECONDS`, `renew` in `server/server.py`), spielen die Gegner
+  ab da mit ihrem aktuellen Netz; der Wechsel steht in `swaps`, `tools/games.py` spielt ihn mit nach. Nicht geführte Räume behalten ihre Netze.
 - Zufallswelten: Startwert und Fassung bauen jede Welt wieder genau gleich (`server/wild.py`, Name `zufall-<Fassung><Startwert>`).
   Den Generator nur als neue Fassung ändern (`wild<N>.py`, ggf. `tongues<N>.py`, `words/places<N>.txt`), alte nie;
   `tests/worlds_frozen.py` hält ihre Fingerabdrücke. Die Datenbank bleibt die Wahrheit für Partien; Fassung 1 gibt es nur dort.

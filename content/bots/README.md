@@ -9,7 +9,8 @@ content/bots/rook/
   rook-8.net     his current net, named as its slot (web/static/site/bots.js SLOTS), the only net in his folder
   banter.json    what he says while he plays alone against somebody (web/static/gfx/banter.js)
   README.md      where his net comes from: what it learnt, how it was measured, its SHA-256
-content/bots/archive/   the older nets and the ones of no player (A, B, rat-*, zero-2 …): begun games still play with them
+content/bots/archive/   the older nets and the ones of no player (A, B, rat-*, zero-2 …): rooms the server does not lead still play with them,
+                        recorded games are played again with them, and `nova` stands in for people who are away
 ```
 
 The site keeps its addresses; `tools/content.py` makes them links into these folders (`/bots/<id>/`, `/bots/banter/<id>.json`,
@@ -19,7 +20,9 @@ Rules:
 
 - A net is never replaced and never changed. A computer player's turn is recorded as one command (`bot`), not as its single moves: whoever plays
   it again needs the very net it was played with. That is every page that joins a room the server does not lead, and every recorded game
-  (`tools/games.py check`). A room the server leads goes on from its saved state; its record still needs the old net. A better net is a new file in a new slot
+  (`tools/games.py check`). A room the server leads goes on from its saved state, and with the current nets once somebody comes back
+  after nobody was there for 30 minutes (`server/server.py` renew: each player to his own current net, `bot.js`); the table `swaps` says after which
+  step, so its record needs the old net and the new one. A better net is a new file in a new slot
   (`tools/candidate.sh`, `tools/fit.sh`): `bot.js` names it, the one before moves to `archive/`, and `SLOTS` (web/static/site/bots.js) gets it at its end.
   `core/wasm/status.py` stamps the bundle, `tests/game_check.mjs` and `tests/brain_check.mjs` read every net.
 - His words: German in `bot.js`, their English and Japanese beside them in `words` (`tests/lang_check.mjs`). How hard he is: `tools/fit.sh`.

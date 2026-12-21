@@ -1190,7 +1190,7 @@ def limits(tmp):
     ok('198.51.' not in dump and '2001:db8' not in dump and '127.0.0.1' not in dump and 'test-admin-key' not in dump and 'arena-test-key' not in dump, 'no client address and no key in the database')
     ok(not any(m[1]['you']['code'] in dump for m in made[:20]) and db.execute('SELECT COUNT(*) FROM seats WHERE code_hash IS NOT NULL AND LENGTH(code_hash) = 64').fetchone()[0] >= 20, 'no join code in the database, only hashes')
     cols = [r[1] for tname in ('rooms', 'seats', 'log', 'snapshots', 'meta', 'bot_games', 'arena_games', 'arena_days') for r in db.execute('PRAGMA table_info(%s)' % tname)]
-    ok(not any(c == 'ip' or 'addr' in c for c in cols) and db.execute('PRAGMA journal_mode').fetchone()[0] == 'wal' and db.execute('PRAGMA user_version').fetchone()[0] == 8 and not db.execute("SELECT 1 FROM sqlite_master WHERE name = 'decisions'").fetchone(), 'no address column; WAL; the schema files applied')
+    ok(not any(c == 'ip' or 'addr' in c for c in cols) and db.execute('PRAGMA journal_mode').fetchone()[0] == 'wal' and db.execute('PRAGMA user_version').fetchone()[0] == 9 and not db.execute("SELECT 1 FROM sqlite_master WHERE name = 'decisions'").fetchone(), 'no address column; WAL; the schema files applied')
     ok(db.execute("SELECT COUNT(*) FROM rooms WHERE state = 'waiting'").fetchone()[0] >= 20, 'rooms that never started wait (they go after a day)')
     db.close()
 

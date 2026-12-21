@@ -49,9 +49,9 @@ def call(path, body=None, who='nobody', code=None, timeout=60):
     return st, json.loads(text)
 
 
-def start(tmp, binary=BIN, led='on'):
+def start(tmp, binary=BIN, led='on', **more):
     env = dict(os.environ, BOLLWERK_DATA=tmp, BOLLWERK_PORT=str(PORT), BOLLWERK_BIND='127.0.0.1', BOLLWERK_PLUGINS=tmp + '/none', BOLLWERK_REFEREE=binary, BOLLWERK_LED=led, BOLLWERK_SWEEP_S='0.3', BOLLWERK_PRESENT_S='2',
-               BOLLWERK_AWAY_S='3', BOLLWERK_CLOCK_TEST='1', PYTHONUNBUFFERED='1')
+               BOLLWERK_AWAY_S='3', BOLLWERK_CLOCK_TEST='1', PYTHONUNBUFFERED='1', **more)
     SRV['p'] = subprocess.Popen([sys.executable, '-B', os.path.join(ROOT, 'server', 'server.py')], env=env, stdout=open(tmp + '/server.log', 'a'), stderr=subprocess.STDOUT)
     for _ in range(100):
         try:
@@ -664,6 +664,160 @@ def switched(tmp):
     start(tmp)
 
 
+def resumed(tmp):
+    """a game is taken up again after a break: its computer players have their current nets from there on, and the record knows it"""
+    static, today = tmp + '/static', {}
+    os.makedirs(static + '/bots')                                   # the site, with players whose nets this test changes
+    for name in os.listdir(ref.site.static):
+        if name != 'bots':
+            os.symlink(os.path.join(ref.site.static, name), static + '/' + name)
+
+    def plays(**nets):
+        for who, net in nets.items():
+            os.makedirs(static + '/bots/' + who, exist_ok=True)
+            with open(static + '/bots/%s/bot.new' % who, 'w') as f:
+                f.write("export const BOT = {\n  id: '%s', net: '%s', plain: 50,\n};\n" % (who, net))
+            os.replace(static + '/bots/%s/bot.new' % who, static + '/bots/%s/bot.js' % who)
+            today[who] = net
+
+    def ask(sql, *args):
+        db = sqlite3.connect('file:%s/bollwerk.db?mode=ro' % tmp, uri=True)
+        try:
+            return db.execute(sql, args).fetchall()
+        finally:
+            db.close()
+
+    def begin(wait, sig=None):
+        if sig:
+            stop(sig)
+        start(tmp, BOLLWERK_STATIC=static, BOLLWERK_RESUME_S=str(wait), BOLLWERK_TEST_HOOKS='1', BOLLWERK_FLUSH_HUMAN_S='0.2')
+
+    def leave(g, *seats):
+        for s in seats or g.codes:
+            ok(call('/api/rooms/%s/presence' % g.id, {'code': g.codes[s], 'state': 'left'}, s)[0] == 200, 'he leaves')
+
+    room = lambda g: call('/api/rooms/' + g.id)[1]                                          # noqa: E731
+    nets = lambda g: [x.get('net') for x in room(g)['config']['seats']]                    # noqa: E731
+
+    def swaps(g):
+        time.sleep(0.8)                                             # who comes back is written with the next flush (or his first move)
+        return ask('SELECT n, seats, nets FROM swaps WHERE room_id = ? ORDER BY n', g.id)
+    whos = lambda g, frm=0: {w for w, in ask("SELECT who FROM deeds WHERE room_id = ? AND n > ? AND kind = 'bot'", g.id, frm)}      # noqa: E731
+    same = lambda g: '0 not the same' in subprocess.run([sys.executable, '-B', os.path.join(ROOT, 'tools', 'games.py'), tmp + '/bollwerk.db', 'check', g.id], stdout=subprocess.PIPE).stdout.decode()      # noqa: E731
+
+    def turns(g, k=1):
+        for _ in range(k):
+            g.wait_for_person()
+            if not g.over:
+                g.here()
+                g.turn(g.cur)
+        g.wait_for_person()
+
+    plays(rook='rook-7', nova='nova-4', zero='zero-2')
+    begin(1.5, signal.SIGTERM)
+    g = Room(seats=('human', 'rook-6', 'nova-4', 'builtin'), map_id='imjin')
+    rules = {k: v for k, v in room(g)['config'].items() if k != 'seats'}
+    turns(g, 2)
+    leave(g)
+    g.here()                                                        # the page loaded anew
+    ok(nets(g) == [None, 'rook-6', 'nova-4', None] and not swaps(g), 'gone for a moment: the same nets')
+    turns(g)
+    ok(whos(g) == {'net:rook-6', 'net:nova-4', 'builtin'}, 'they play with the nets of the deal: %s' % whos(g))
+    # half a turn, then a break
+    half = g.lands()[2] > 1 and len(g.hand[0]) < 5
+    if half:
+        g.do(0, ('place', g.lands()[0].index(0), 1))
+    leave(g)
+    before, board = g.n, g.lands()
+    time.sleep(1.7)
+    ok(not swaps(g), 'nothing changes while nobody is there')
+    d = g.join(0)
+    ok([x.get('net') for x in d['room']['config']['seats']] == [None, 'rook-7', 'nova-4', None], 'who comes back is told whom he plays against now')
+    g.see()
+    ok(g.n == before and g.lands() == board, 'the board stands as it stood')
+    ok([(n, json.loads(s)) for n, s, _ in swaps(g)] == [(before, [-1, ref.site.slots().index('rook-7') + 1, ref.site.slots().index('nova-4') + 1, 0])], 'the change is written down')
+    if half:
+        g.rest_of_turn(0)                                           # no set can be traded any more in this turn
+    turns(g)
+    ok(whos(g, before) == {'net:rook-7', 'net:nova-4', 'builtin'}, 'from there on the newer one plays: %s' % whos(g, before))
+    # a newer net while somebody is there: not now. Then a break with a restart in it: two nets at once
+    plays(rook='rook-8', nova='nova-6')
+    turns(g)
+    ok(nets(g)[1] == 'rook-7' and len(swaps(g)) == 1, 'nobody changes under the player\'s eyes')
+    leave(g)
+    begin(1.5, signal.SIGTERM)
+    time.sleep(1.7)
+    ok(call('/api/rooms/%s/presence' % g.id, {'code': g.codes[0], 'state': 'here'}, 0)[1]['room']['config']['seats'][1]['net'] == 'rook-8', 'after a restart in the break too')
+    second = swaps(g)
+    ok(len(second) == 2 and sorted(v[0] for v in json.loads(second[1][2]).values()) == ['nova-6', 'rook-8'] and all(len(v[1]) == 64 for v in json.loads(second[1][2]).values()), 'the second change, its nets by name and SHA-256')
+    # the third before anybody has moved: it takes the second one's place. And a kill
+    leave(g)
+    plays(rook='rook-6')
+    time.sleep(1.7)
+    g.here()
+    ok(len(swaps(g)) == 2 and nets(g)[1] == 'rook-6', 'twice at the same place: the later one counts')
+    turns(g)
+    ok(whos(g, second[1][0]) == {'net:rook-6', 'net:nova-6', 'builtin'}, 'and plays: %s' % whos(g, second[1][0]))
+    begin(1.5, signal.SIGKILL)
+    g.join(0)
+    turns(g)
+    ok(same(g), 'played again with every net in its time')
+    ok({k: v for k, v in room(g)['config'].items() if k != 'seats'} == rules and len({m for m, in ask("SELECT json_extract(game, '$.bonus') || json_extract(game, '$.edition') FROM referee WHERE room_id = ? UNION SELECT json_extract(game, '$.bonus') || json_extract(game, '$.edition') FROM games WHERE room_id = ?", g.id, g.id)}) == 1, 'rules, bonuses and edition as they were')
+    leaks(tmp, g)
+    # two people: one stays, nothing changes; both gone, one comes back, his deputy plays for the other
+    plays(rook='rook-8')
+    h = Room(seats=('human', 'rook-6', 'human'))
+    h.here()
+    h.turn(0) if h.cur == 0 else h.turn(2)
+    leave(h, 2)
+    time.sleep(1.7)
+    h.here(0, 2)
+    ok(not swaps(h), 'somebody was there all the time')
+    leave(h)
+    time.sleep(1.7)
+    h.here(0)
+    at = h.see() and h.n
+    ok(nets(h) == [None, 'rook-8', None] and len(swaps(h)) == 1, 'both were away')
+
+    def alone():
+        h.here(0)
+        h.see()
+        if h.cur == 0 and not h.over:
+            h.turn(0)
+        return h.over or ask("SELECT 1 FROM deeds WHERE room_id = ? AND kind = 'deputy'", h.id) and whos(h, at)
+    until(alone, 'the other one\'s turn is played for him', 40)
+    ok(whos(h, at) <= {'net:rook-8'} and {w for w, in ask("SELECT who FROM deeds WHERE room_id = ? AND kind = 'deputy'", h.id)} <= {'deputy:nova'} and same(h), 'and the record holds that too')
+    # while he thinks (Zero of older days: a council, he takes his time): that turn never happened, the current one plays it
+    begin(0, signal.SIGTERM)
+    plays(zero='zero-5')
+    z = Room(seats=('human', 'zero-2', 'human'))
+    z.wait_for_person()
+    if z.cur == 2:
+        z.turn(2)
+    z.here()
+    z.turn(0)
+    leave(z)
+    z.here(0)
+    at = swaps(z)[0][0]
+    z.wait_for_person()
+    ok(all(w == ('net:zero-2' if n <= at else 'net:zero-5') for n, w in ask("SELECT n, who FROM deeds WHERE room_id = ? AND kind = 'bot'", z.id)) and whos(z, 0) and same(z), 'no turn is half the one\'s, half the other\'s')
+    # a table: the seat's row says it too. A net of nobody stays
+    d = call('/api/rooms', {'lobby': True, 'kind': 'turn', 'map': 'welt', 'mode': 'random', 'bots': [], 'max': 4, 'name': 'x'}, 'creator')[1]
+    rid, code = d['room']['id'], d['you']['code']
+    st, d = call('/api/rooms/%s/start' % rid, {'code': code, 'seats': [{'kind': 'human', 'from': 0}, {'kind': 'net', 'net': 'rook-6', 'bot': 'rook', 'name': 'Rook'}, {'kind': 'net', 'net': 'rat-1', 'name': 'R'}, {'kind': 'net', 'net': 'juno-4', 'name': 'J'}]}, 'creator')
+    ok(st == 200, 'the table begins: %s' % d)
+    until(lambda: ask('SELECT 1 FROM games WHERE room_id = ?', rid), 'it is dealt')
+    for state in ('here', 'left', 'here'):
+        d = call('/api/rooms/%s/presence' % rid, {'code': code, 'state': state}, 'creator')[1]
+    ok([(x['version'], c.get('net'), x['name']) for x, c in zip(d['room']['seats'], d['room']['config']['seats'])][1:] == [('rook-8', 'rook-8', 'Rook'), ('rat-1', 'rat-1', 'R'), ('juno-4', 'juno-4', 'J')], 'the seat, the description, the name: %s' % d['room']['seats'])
+    # a net that is named but not there yet: he stays who he is
+    plays(rook='rook-99')
+    call('/api/rooms/%s/presence' % rid, {'code': code, 'state': 'left'}, 'creator')
+    ok(call('/api/rooms/%s/presence' % rid, {'code': code, 'state': 'here'}, 'creator')[1]['room']['seats'][1]['version'] == 'rook-8', 'no net that is not there')
+    stop()
+    start(tmp)
+
+
 def record(tmp):
     """every game, the broken off ones too, again from its record"""
     stop()
@@ -671,6 +825,8 @@ def record(tmp):
     print('    ' + out.strip().replace('\n', '\n    '))
     ok('0 not the same' in out and ' 0 played' not in out, 'the record leads to the same games')
     lines = subprocess.run([sys.executable, '-B', os.path.join(ROOT, 'tools', 'games.py'), tmp + '/bollwerk.db', 'export'], stdout=subprocess.PIPE).stdout.decode().strip().split('\n')
+    swapped = [d for d in map(json.loads, lines) if 'swaps' in d] + [json.loads(x) for x in subprocess.run([sys.executable, '-B', os.path.join(ROOT, 'tools', 'games.py'), tmp + '/bollwerk.db', 'export', '--all'], stdout=subprocess.PIPE).stdout.decode().strip().split('\n') if '"swaps"' in x]
+    ok(len(swapped) >= 4 and all(set(s) == {'n', 't', 'seats', 'nets'} for d in swapped for s in d['swaps']), 'the changes of nets are written out')
     d = json.loads(lines[0])
     ok(d['state'] == 'finished' and d['deeds'][0]['kind'] == 'begin' and d['deeds'][0]['core'] and 'name' not in json.dumps(d) and d['rules'] == 'bollwerk-rules-2', 'and can be written out, without a name')
     start(tmp)
@@ -680,7 +836,7 @@ def main():
     tmp = tempfile.mkdtemp(prefix='bollwerk-led-')
     start(tmp)
     try:
-        for part in (play, forged, absent, gave_up, in_time, two_pages, spoils, huge, everywhere, killed, away, switched, record):
+        for part in (play, forged, absent, gave_up, in_time, two_pages, spoils, huge, everywhere, killed, away, switched, resumed, record):
             t0 = time.time()
             part(tmp)
             print('  %-8s ok (%d checks so far, %.1f s)' % (part.__name__, checks, time.time() - t0))
