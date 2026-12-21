@@ -347,7 +347,7 @@ const crest = t => { const [light, deep] = ARMS[t] || ['none', 'none'], n = el('
  *  free power to lead it */
 function place(x, i) {
   const s = x?.person, b = x?.bot, me = s && s.seat === seat, war = room.mode === 'scenario', key = 'seat' + i, can = seat === 0 && !s, free = !s && !b, move = x?.free && war && seat > 0 && conf().chairs;
-  // the strength is worn as an order is: six lozenges in an arc under the face; what may be changed has its arrow right behind the name
+  // the strength is worn as an order is: six lozenges in an arc beside the face; what may be changed has its arrow right behind the name
   const words = me ? $t`Du` : s && !s.present ? $t`gerade weg` : '', worn = b && level(b); if (worn) worn.className = 'arc';
   const inner = more => [x ? dot(x.color) : el('i', 'nobody'), el('span', 'head', null, [b ? face(b) : el('span', 'person', null, [s ? icon('person') : '']), worn || '']),
     el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', me ? 'you' : null, words) : null]), more ? el('i', 'fold') : '', el('span', 'side', x?.side ? $t(x.side) : '')];
