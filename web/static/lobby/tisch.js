@@ -333,6 +333,12 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && unfolded) { e.preve
 let played = null;
 const times = id => played?.get(id) || 0;
 myGames().then(list => { played = new Map(); for (const { room: r } of list) if (r.started) { const id = kindred(r.map); played.set(id, (played.get(id) || 0) + 1); } draw(); }).catch(() => {});
+/** a team's coat of arms: a shield in its colour with its number; none: only its outline */
+const ARMS = [['#d8584c', '#7d241f'], ['#4c8ddb', '#1d3f70'], ['#4fae70', '#1c5433']];
+const crest = t => { const [light, deep] = ARMS[t] || ['none', 'none'], n = el('span', 'crest'); n.setAttribute('aria-hidden', 'true');
+  n.innerHTML = t === undefined ? '<svg viewBox="0 0 24 28"><path d="M3 3.500h18v11c0 5.500-4 9-9 11-5-2-9-5.500-9-11z" fill="none" stroke="#6f7f8b" stroke-width="1.400" stroke-dasharray="2.600 2.600"/></svg>'
+    : `<svg viewBox="0 0 24 28"><path d="M3 3.500h18v11c0 5.500-4 9-9 11-5-2-9-5.500-9-11z" fill="${deep}" stroke="#e6bd78" stroke-width="1.500" stroke-linejoin="round"/><path d="M4.600 5.100H12v18.400c-4.300-1.800-7.400-4.700-7.400-9z" fill="${light}"/><path d="M12 5.100h7.400v9.400c0 4.300-3.100 7.200-7.400 9z" fill="${light}" opacity=".62"/><text x="12" y="17.600" text-anchor="middle" fill="#fff8e6" stroke="#0007" stroke-width=".6" paint-order="stroke" font-size="13" font-family="var(--display)">${t + 1}</text></svg>`;
+  return n; };
 /** one of the seats, all alike: a person, a computer player or free, which is to say it waits for a person. The creator presses a computer's or a
  *  free one and chooses who sits there: himself (in a war, where each place is a power), a person to come, or a computer player. A guest presses a
  *  free power to lead it */
@@ -345,9 +351,16 @@ function place(x, i) {
     el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', null, words) : null]), el('span', 'side', x?.side ? $t(x.side) : ''), b ? el('span', 'kind cpu', null, [level(b)]) : el('span', 'kind ' + kind[0], kind[1])];
   const n = el('li', 'place field' + (s && !s.present ? ' away' : '') + (free ? ' free' : '')), side = () => {
     if (war && !conf().sides || !x) return;
-    const t = el('select', 'team t' + (x.team ?? '')), may = leads() || me && !conf().auto, names = [...(war ? x.team === undefined ? [[-1, '–']] : [] : [[-1, $t`Kein Team`]]), ...Array.from({ length: war ? conf().sides : 3 }, (_, i) => [i, $t`Team ${i + 1}`])];
-    t.append(...names.map(([v, name]) => { const o = el('option', null, name); o.value = v; o.selected = v === (x.team ?? -1); return o; }));
-    t.disabled = !may; t.dataset.key = 'team' + x.key; t.setAttribute('aria-label', $t`Team` + ': ' + (s ? $name(s.name) : b ? x.called : $t`Freier Platz`)); t.onchange = () => side_with(x, +t.value); n.append(t);
+    const at = 'team' + x.key, may = leads() || me && !conf().auto, called = t => (t === undefined ? $t`Kein Team` : $t`Team ${t + 1}`), who = s ? $name(s.name) : b ? x.called : $t`Freier Platz`;
+    const t = el('button', 'team' + (x.team === undefined ? ' none' : ''), null, [crest(x.team), el('b', null, called(x.team)), el('i', may ? 'fold' : '')]); t.type = 'button'; t.disabled = !may; t.dataset.key = at;
+    t.setAttribute('aria-haspopup', 'listbox'); t.setAttribute('aria-expanded', String(unfolded === at)); t.setAttribute('aria-label', who + ': ' + called(x.team)); t.onclick = () => fold(unfolded === at ? '' : at); n.append(t);
+    if (!may || unfolded !== at) return;
+    const list = choices($t`Team`, 'teams-of');
+    for (const v of [...(war && x.team !== undefined ? [] : [undefined]), ...Array.from({ length: war ? conf().sides : 3 }, (_, i) => i)]) {
+      const o = el('button', null, null, [crest(v), el('b', null, called(v)), el('i', 'tick')]); o.type = 'button'; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(v === x.team)); o.dataset.key = at + (v ?? 'no');
+      o.onclick = () => { unfolded = ''; if (v === x.team) draw(); else side_with(x, v ?? -1); }; list.append(o);
+    }
+    n.append(list);
   };
   if (s) {
     n.append(el('div', 'sit', null, inner));
