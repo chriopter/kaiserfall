@@ -95,10 +95,7 @@ async function setup(change) {
   const sides = next.mode === 'scenario' ? (allied(next.map) ? 2 : 0) : next.mode !== room.mode && !('sides' in change) ? 0 : next.sides;
   if (sides !== next.sides || next.mode !== room.mode || (next.mode === 'scenario' && next.map !== room.map)) Object.assign(next, { sides, team: {} });
   if (next.mode === 'scenario') next.max = Math.min(6, (await sidesOf(next.map)).filter(s => !s.neutral).length);
-  else if (next.sides) next.max = next.sides === 2 && next.max === 4 ? 4 : 6;
-  else if (next.mode !== room.mode || conf().sides) next.max = 6;      // else as many places as were chosen
-  // teams are whole from the start: computers take the places nobody has
-  if (next.sides && next.mode !== 'scenario' && ('sides' in change || 'mode' in change)) next.bots = [...next.bots, ...BOTS.map(b => b.id).filter(id => !next.bots.includes(id))].slice(0, Math.max(0, next.max - people().length));
+  else if (next.mode !== room.mode) next.max = 6;      // else as many places as were chosen
   if (next.mode !== room.mode) { if (next.mode === 'scenario') dealt = conf().bots; else if (dealt && !change.bots) { next.bots = dealt; dealt = null; } }
   // another map or beginning: as many places stay free as were
   if (next.chairs && (next.map !== room.map || next.mode !== room.mode)) {
@@ -127,8 +124,8 @@ function lineup() {
   if (room.mode !== 'scenario') {                      // everybody keeps his colour from round to round, the computers too
     const worn = new Set(), wear = wish => { const c = wish && !worn.has(wish) ? wish : COLORS.find(x => !worn.has(x)); worn.add(c); return c; };
     const all = guests.map(person => ({ person, color: wear(person.color) })), kept = conf().colors || {};
-    const free = conf().chairs ? Math.max(0, freeSeats(room)) : 0;
-    return teamed([...all, ...bots.map((b, n) => ({ bot: b, n, color: wear(kept[b.id]) })), ...Array.from({ length: free }, (_, i) => ({ free: 'f' + i, color: wear() }))]);
+    const free = conf().chairs ? Math.max(0, freeSeats(room)) : 0, next = [0, 1, 2, 3, 4, 5].filter(n => !guests.some(g => g.seat === n));
+    return teamed([...all, ...bots.map((b, n) => ({ bot: b, n, color: wear(kept[b.id]) })), ...Array.from({ length: free }, (_, i) => ({ free: 'h' + next[i], color: wear() }))]);
   }
   if (sidesFor !== room.map) return [];
   let first = sides.findIndex(s => s.human); if (first < 0) first = sides.findIndex(s => !s.neutral);
@@ -139,46 +136,45 @@ function lineup() {
 }
 /** the same computer player may sit at a table more than once: then they are counted, Nova 1, Nova 2 */
 function number(list) { const bots = list.filter(x => x.bot); for (const x of bots) { const twins = bots.filter(y => y.bot === x.bot); x.nth = twins.indexOf(x) + 1; x.called = x.bot.name + (twins.length > 1 ? ' ' + x.nth : ''); } return list; }
-/** with teams: who is on which side (0, 1, 2) under the name the room keeps it by. What nobody has said: in a war the alliance of
- *  the map (maps/<id>.js sides[].ally, 1 to 3), and a power that had none stands alone; else the side with the fewest. In a dealt game the sides take turns */
+/** with teams: who is on which side (0, 1, 2) under the name the room keeps it by; a free place by the number of the person who will come. What nobody
+ *  has said: in a war the alliance of the map (maps/<id>.js sides[].ally, 1 to 3); everybody else stands alone */
 function teamed(list) {
   number(list);
   const n = conf().sides || 0, said = conf().team || {}, war = room.mode === 'scenario';
-  if (!n) return list;
-  const play = list.filter(x => !x.neutral), size = t => play.filter(x => x.team === t).length, room4 = Math.ceil((war ? play.length : conf().max) / n);
-  for (const x of play) {
+  for (const x of list) if (!x.neutral) {
     x.key = war ? 's' + x.at : x.person ? 'h' + x.person.seat : x.free || x.bot.id + (x.nth > 1 ? '-' + x.nth : '');
-    const t = said[x.key] ?? (war && n === 2 && x.ally ? x.ally - 1 : undefined);
-    if (t < n && (war || size(t) < room4)) x.team = t;
+    const t = said[x.key] ?? (war && n === 2 && x.ally ? x.ally - 1 : undefined); if (t < n) x.team = t;
   }
-  if (!(war && n === 2 && allied(room.map))) for (const x of play) if (x.team === undefined) x.team = [...Array(n).keys()].sort((a, b) => size(a) - size(b) || a - b)[0];
-  if (war) return list;
-  const first = play[0]?.team || 0, by = [...Array(n).keys()].map(i => (first + i) % n).map(t => play.filter(x => x.team === t)), out = [];
-  for (let i = 0; i < room4; i++) for (const t of by) if (t[i]) out.push(t[i]);
-  return out;
+  return list;
 }
-/** a guest goes over to another side himself */
-async function cross(x) {
-  try { const d = await api('/api/rooms/' + here.id + '/setup', { own: ((x.team ?? -1) + 1) % conf().sides }); room = d.room; draw(); } catch { news(); }
+/** how many sides stand against each other: every team, and everybody without one */
+const against = list => new Set(list.filter(x => !x.neutral).map((x, i) => x.team ?? 'alone' + i)).size;
+/** other computer players at the table: each keeps the team of his place. was: the place that changes, k: its number among them */
+function reteam(bots, was, k) {
+  if (room.mode === 'scenario' || !conf().sides) return {};
+  const of = lineup().filter(y => y.bot).sort((y, z) => y.n - z.n).map(y => y.team), team = Object.fromEntries(Object.entries(conf().team || {}).filter(([key]) => /^h\d$/.test(key) && key !== was.key)), seen = {};
+  if (bots.length !== of.length || was.free) of.splice(k, was.free ? 0 : 1, ...(bots.length > of.length - (was.free ? 0 : 1) ? [was.team] : []));
+  bots.forEach((id, i) => { const nth = seen[id] = (seen[id] || 0) + 1; if (of[i] !== undefined) team[id + (nth > 1 ? '-' + nth : '')] = of[i]; });
+  return { team };
 }
-/** somebody goes over to the next side; where the sides are of one size, or his would be left empty, another comes for him */
-function change(x) {
-  const n = conf().sides, all = lineup().filter(y => !y.neutral), to = ((x.team ?? -1) + 1) % n, team = Object.fromEntries(all.map(y => [y.key, y.team]));
-  const there = all.filter(y => y.team === to), left = all.filter(y => y.team === x.team).length;
-  if (x.team !== undefined && there.length && (room.mode !== 'scenario' || left === 1)) team[(there.findLast(y => !y.person) || there.at(-1)).key] = x.team;
-  team[x.key] = to;
-  setup({ team });
+/** somebody gets his team (-1: none); a guest says it himself */
+async function side_with(x, to) {
+  if (!leads()) { try { const d = await api('/api/rooms/' + here.id + '/setup', { own: to }); room = d.room; draw(); } catch { news(); } return; }
+  const all = lineup().filter(y => !y.neutral), team = Object.fromEntries(all.filter(y => y.team !== undefined).map(y => [y.key, y.team])); delete team[x.key]; if (to >= 0) team[x.key] = to;
+  setup({ team, ...(room.mode === 'scenario' ? {} : { sides: Object.keys(team).length ? 3 : 0 }) });
 }
-/** as it begins now: in a war and with teams a computer player takes every place still free, else it stays empty */
+/** as it begins now: in a war a computer player takes every place still free, else it stays empty */
 function settled() {
-  const all = lineup(), spare = BOTS.filter(b => !all.some(x => x.bot === b)), fill = room.mode === 'scenario' || conf().sides; let k = 0;
-  return number(all.filter(x => !x.free || fill).map(x => (x.free ? { ...x, free: undefined, bot: x.at === undefined ? spare[k++] || BOTS[k % BOTS.length] : bot(sides[x.at].fit) } : x)));
+  const all = lineup(), fill = room.mode === 'scenario';
+  return number(all.filter(x => !x.free || fill).map(x => (x.free ? { ...x, free: undefined, bot: bot(sides[x.at].fit) } : x)));
 }
 /** the seats of the game; waits: the free ones still wait for their people (server.py begin_by_itself) */
 async function seats(waits) {
   if (room.mode === 'scenario' && sidesFor !== room.map) { sides = await sidesOf(room.map); sidesFor = room.map; }
   const order = waits ? lineup() : settled();
-  return order.map(x => x.free ? { kind: 'human', from: -1, color: x.color } : x.person ? { kind: 'human', from: x.person.seat, color: x.color } : { ...(x.neutral ? { kind: 'neutral' } : botSeat(x.bot)), name: x.side || x.called, color: x.color }).map((s, i) => { const t = order[i].team ?? (conf().sides && !order[i].neutral && order.some(x => x.team !== undefined) ? conf().sides + i : undefined); return t === undefined ? s : { ...s, team: t }; });      // who stands alone is a side of his own
+  const play = order.filter(x => !x.neutral), whole = play.some(x => x.team !== undefined && play.some(y => y !== x && y.team === x.team)), used = new Set(play.map(x => x.team));      // who stands alone is a side of his own
+  const own = () => { let t = 0; while (used.has(t)) t++; used.add(t); return t; };
+  return order.map(x => x.free ? { kind: 'human', from: -1, color: x.color } : x.person ? { kind: 'human', from: x.person.seat, color: x.color } : { ...(x.neutral ? { kind: 'neutral' } : botSeat(x.bot)), name: x.side || x.called, color: x.color }).map((s, i) => (!whole || order[i].neutral ? s : { ...s, team: order[i].team ?? own() }));
 }
 function ask() {
   const box = el('dialog', 'ask'), guests = people().slice(1);
@@ -191,7 +187,7 @@ function ask() {
   };
   box.append(el('h2', null, guests.length ? $t`Sind alle Menschen da?` : $t`Ohne Mitspieler starten?`),
     el('ul', null, null, settled().filter(x => !x.neutral).map(x => el('li', x.person && !x.person.present ? 'away' : '', null, [dot(x.color), x.person ? $name(x.person.name) : x.called, el('small', null, [x.team === undefined ? '' : $t`Team ${x.team + 1}`, $t(x.side), x.bot ? $t`Computer` : x.person.present ? '' : $t`gerade weg`].filter(Boolean).join(' · '))]))),
-    el('p', null, !lineup().some(x => x.free) ? $t`Nach dem Start kann niemand mehr dazukommen.` : room.mode === 'scenario' || conf().sides ? $t`Freie Plätze übernimmt der Computer. Nach dem Start kann niemand mehr dazukommen.` : $t`Freie Plätze bleiben leer. Nach dem Start kann niemand mehr dazukommen.`),
+    el('p', null, !lineup().some(x => x.free) ? $t`Nach dem Start kann niemand mehr dazukommen.` : room.mode === 'scenario' ? $t`Freie Plätze übernimmt der Computer. Nach dem Start kann niemand mehr dazukommen.` : $t`Freie Plätze bleiben leer. Nach dem Start kann niemand mehr dazukommen.`),
     el('div', 'row', null, [no, yes]));
   box.onclose = () => box.remove();
   document.body.append(box); box.showModal(); yes.focus();
@@ -282,18 +278,17 @@ async function atStart(map, as) {
   x.lineWidth = 3; x.lineCap = 'round'; x.strokeStyle = '#0a1016'; x.stroke(lines);
   const url = cv.toDataURL('image/webp', 0.9); lands.set(key, url); return url;
 }
-/** above the players, for it says who they are: how the war begins (as it was, with its alliances, or the lands dealt), for dealt lands who stands together */
+/** above the players, for it says who they are (no history of its own: nothing to choose): how the war begins (as it was, with its alliances, or the lands dealt) */
 function beginning(m) {
-  const c = conf(), war = room.mode === 'scenario', n = c.sides || 0, can = leads(), plan = !n ? 'none' : n === 3 ? '3' : c.max === 4 ? '4' : '2';
+  if (!m.sides) return '';
+  const can = leads();
   const choice = (key, on, inner, go, off) => { const b = el('button', null, null, inner); b.type = 'button'; b.dataset.key = key; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(on)); b.disabled = !can || !!off; b.onclick = () => { if (!on) go(); }; return b; };
   const group = (cls, label, list) => { const g = el('div', cls, null, list); g.setAttribute('role', 'radiogroup'); g.setAttribute('aria-label', label); return g; };
-  const ways = !m.sides ? [] : [['random', $t`Klassisch`, $t`Zufällige Verteilung`], ['scenario', $t`Historisch`, $t`Ungleiche Kräfte – Schwer`]].map(([v, name, means]) => {
+  const ways = [['random', $t`Klassisch`, $t`Zufällige Verteilung`], ['scenario', $t`Historisch`, $t`Ungleiche Kräfte – Schwer`]].map(([v, name, means]) => {
     const art = el('i', 'lands'), show = url => { art.style.backgroundImage = `url(${url})`; }, had = lands.get(room.map + '|' + v); art.setAttribute('aria-hidden', 'true');
     if (had) show(had); else atStart(room.map, v).then(show, () => {});
     return choice('setup' + v, room.mode === v, [art, el('b', null, name), el('small', null, means)], () => setup({ mode: v })); });
-  const teams = war ? [] : [['none', $t`Ohne Teams`, { sides: 0 }], ['4', versus([2, 2]), { sides: 2, max: 4 }], ['2', versus([3, 3]), { sides: 2, max: 6 }], ['3', versus([2, 2, 2]), { sides: 3, max: 6 }]];
-  return el('div', 'beginning', null, [ways.length ? group('start-ways', $t`Aufstellung`, ways) : '',
-    teams.length ? group('sides', $t`Teams`, teams.map(([id, name, what]) => choice('teams' + id, plan === id, [el('b', null, name)], () => setup({ ...what, team: {} }), what.max && people().length > what.max))) : '']);
+  return el('div', 'beginning', null, [group('start-ways', $t`Aufstellung`, ways)]);
 }
 let unfolded = '';      // the menu that is open
 /** one of two: a press turns to the other. all: [value, its word, what it means] */
@@ -349,10 +344,10 @@ function place(x, i) {
   const inner = [x ? dot(x.color) : el('i', 'nobody'), b ? face(b) : el('span', 'person', null, [s ? icon('person') : '']),
     el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', null, words) : null]), el('span', 'side', x?.side ? $t(x.side) : ''), b ? el('span', 'kind cpu', null, [level(b)]) : el('span', 'kind ' + kind[0], kind[1])];
   const n = el('li', 'place field' + (s && !s.present ? ' away' : '') + (free ? ' free' : '')), side = () => {
-    if (!conf().sides) return;
-    const mine = me && !leads(), may = mine && !conf().auto;      // the creator seats everybody, anybody else himself
-    const t = el('button', 'team t' + (x?.team ?? ''), x?.team === undefined ? (x ? '–' : '') : ['I', 'II', 'III'][x.team]); t.type = 'button'; t.disabled = !(leads() || may) || !x; t.dataset.key = 'team' + x?.key;
-    t.title = x ? (x.team === undefined ? $t`Ohne Bündnis` : $t`Team ${x.team + 1}`) + (leads() || may ? ' · ' + $t`Klick: wechseln` : '') : ''; t.setAttribute('aria-label', x ? (x.team === undefined ? $t`Ohne Bündnis` : $t`Team ${x.team + 1}`) : $t`Freier Platz`); t.onclick = () => (mine ? cross(x) : change(x)); n.append(t);
+    if (war && !conf().sides || !x) return;
+    const t = el('select', 'team t' + (x.team ?? '')), may = leads() || me && !conf().auto, names = [...(war ? x.team === undefined ? [[-1, '–']] : [] : [[-1, $t`Kein Team`]]), ...Array.from({ length: war ? conf().sides : 3 }, (_, i) => [i, $t`Team ${i + 1}`])];
+    t.append(...names.map(([v, name]) => { const o = el('option', null, name); o.value = v; o.selected = v === (x.team ?? -1); return o; }));
+    t.disabled = !may; t.dataset.key = 'team' + x.key; t.setAttribute('aria-label', $t`Team` + ': ' + (s ? $name(s.name) : b ? x.called : $t`Freier Platz`)); t.onchange = () => side_with(x, +t.value); n.append(t);
   };
   if (s) {
     n.append(el('div', 'sit', null, inner));
@@ -367,13 +362,13 @@ function place(x, i) {
     const way = (key, sign, name, means, on, act) => { const o = el('button', 'who-way', null, [icon(sign), el('b', null, name), el('small', null, means)]); o.type = 'button'; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(on)); o.dataset.key = key; o.onclick = () => { unfolded = ''; if (on) return draw(); act(); }; return o; };
     const seated = change => ({ ...chairs(), ...change });
     list.append(
-      way('person', 'person', $t`Spieler`, $t`Bleibt frei, bis jemand beitritt`, free, () => setup({ bots: at.filter((_, j) => !b || j !== k), ...(war ? { chairs: seated({ [x.at]: -1 }) } : { chairs: {} }) })),
-      ...(!war && !conf().sides && conf().max > 2 ? [way('nobody', 'close', $t`Niemand`, $t`Der Platz fällt weg`, false, () => setup({ max: conf().max - 1, chairs: {}, bots: at.filter((_, j) => !b || j !== k) }))] : []),
+      way('person', 'person', $t`Spieler`, $t`Bleibt frei, bis jemand beitritt`, free, () => { const next = at.filter((_, j) => !b || j !== k); setup({ bots: next, ...(war ? { chairs: seated({ [x.at]: -1 }) } : { chairs: {} }), ...(b ? reteam(next, x, k) : {}) }); }),
+      ...(!war && conf().max > 2 ? [way('nobody', 'close', $t`Niemand`, $t`Der Platz fällt weg`, false, () => { const next = at.filter((_, j) => !b || j !== k); setup({ max: conf().max - 1, chairs: {}, bots: next, ...(b ? reteam(next, x, k) : {}) }); })] : []),
       ...(war ? [way('self', 'rank', $t`Ich`, $t`Diese Macht führe ich selbst`, false, () => take(x.at))] : []));
     for (const c of BOTS) {
       const o = el('button', 'bot', null, [face(c), el('b', null, c.name), level(c), el('small', null, c.trait)]); o.type = 'button'; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(c === b)); o.dataset.key = 'bot' + c.id;
       o.title = c.title + ': ' + c.about; o.setAttribute('aria-label', $t`${c.name}, ${c.trait}, Stärke ${c.level} von 6`);
-      o.onclick = () => { unfolded = ''; if (c === b) return draw(); const next = [...at]; next.splice(k, free ? 0 : 1, c.id); const { [x?.at]: gone, ...rest } = chairs(); setup({ bots: next, chairs: war && free ? rest : chairs() }); };
+      o.onclick = () => { unfolded = ''; if (c === b) return draw(); const next = [...at]; next.splice(k, free ? 0 : 1, c.id); const { [x?.at]: gone, ...rest } = chairs(); setup({ bots: next, chairs: war && free ? rest : chairs(), ...reteam(next, x, k) }); };
       list.append(o);
     }
     n.append(list);
@@ -552,11 +547,11 @@ function board() {
 function draw() {
   const focus = document.activeElement?.dataset?.key, c = conf(), guests = people(), m = LIST.find(x => x.id === kindred(room.map)) || LIST[0];
   if (room.mode === 'scenario' && sidesFor !== room.map) { const map = room.map; sidesOf(map).then(x => { sides = x; sidesFor = map; draw(); }).catch(() => {}); }
-  const table = lineup().filter(x => !x.neutral), war = room.mode === 'scenario', teams = !!c.sides;
+  const table = lineup().filter(x => !x.neutral), war = room.mode === 'scenario', teams = !war || !!c.sides;
   const self = table.findIndex(x => x.person && x.person.seat === seat); if (self > 0) table.unshift(...table.splice(self, 1));      // who looks stands first
-  if (teams) table.sort((a, b) => (a.team ?? 9) - (b.team ?? 9));
-  const vacant = table.filter(x => x.free).length, taken = table.length - vacant, enough = war || (teams ? table.length === c.max : taken > 1), waits = c.kind === 'turn' && vacant > 0;
-  const count = teams ? versus([...Array(c.sides).keys()].map(t => table.filter(x => x.team === t).length)) : war ? '' : $t`${taken} von ${c.max}`;
+  if (war && teams) table.sort((a, b) => (a.team ?? 9) - (b.team ?? 9));
+  const vacant = table.filter(x => x.free).length, taken = table.length - vacant, all = against(table) < 2, enough = war ? !all : against(table.filter(x => !x.free)) > 1, waits = c.kind === 'turn' && vacant > 0;
+  const count = war && teams ? versus([...Array(c.sides).keys()].map(t => table.filter(x => x.team === t).length)) : war ? '' : $t`${taken} von ${c.max}`;
   clear(frame.state).append(el('i', 'pulse'), el('b', null, title), seat === 0 ? '' : el('span', null, seat === null ? $t`Du bist eingeladen` : $t`${$name(guests[0].name)} bereitet das Spiel vor`));
   if (count) frame.state.title = count; else frame.state.removeAttribute('title');
   const free = war || c.chairs ? 0 : Math.max(0, c.max - table.length);
@@ -564,7 +559,7 @@ function draw() {
   clear(frame.who).append(
     beginning(m),
     el('ul', null, null, [...table, ...Array(free).fill(null)].map(place)),
-    leads() && !war && !teams && c.max < 6 ? more() : '',
+    leads() && !war && c.max < 6 ? more() : '',
     seat === null ? comeIn() : '');
   frame.speak.hidden = seat === null; company(); tint(table);
   frame.who.classList.toggle('teams', teams); frame.who.classList.toggle('war', war);
@@ -580,14 +575,14 @@ function draw() {
   clear(frame.foot); clear(frame.go);
   if (said) { const p = el('p', 'said', said); p.setAttribute('role', 'alert'); frame.foot.append(p); }
   if (seat === 0) { // the start: on a wide screen at the top right, on a phone under the rules (tisch.css)
-    const start = key => { const go = el('button', 'primary start', $t`Spiel starten`); go.type = 'button'; go.dataset.key = key; go.disabled = !enough; go.onclick = ask; if (!enough) go.title = teams ? $t`Für Teams muss jeder Platz besetzt sein.` : $t`Es fehlt noch ein Gegner.`; return go; };
+    const start = key => { const go = el('button', 'primary start', $t`Spiel starten`); go.type = 'button'; go.dataset.key = key; go.disabled = !enough; go.onclick = ask; if (!enough) go.title = $t`Es fehlt noch ein Gegner.`; return go; };
     // by field post nobody has to sit and wait: the game begins by itself when the last free place is taken
     if (waits) {
-      const wait = key => { const b = el('button', 'primary start', c.auto ? $t`Wartet auf Spieler` : $t`Auf Spieler warten`); b.type = 'button'; b.dataset.key = key; b.disabled = !!c.auto; b.onclick = () => setup({ auto: true }); return b; };
+      const wait = key => { const b = el('button', 'primary start', c.auto ? $t`Wartet auf Spieler` : $t`Auf Spieler warten`); b.type = 'button'; b.dataset.key = key; b.disabled = !!c.auto || all; b.onclick = () => setup({ auto: true }); return b; };
       const now = el('button', 'sooner', $t`Jetzt starten`), stop = el('button', 'sooner', $t`Nicht mehr warten`), home = el('button', 'sooner', $t`Zum Hauptmenü`); now.type = stop.type = home.type = 'button'; now.dataset.key = 'now'; stop.dataset.key = 'stop';
       now.disabled = !enough; now.onclick = ask; stop.onclick = () => setup({ auto: false }); home.onclick = () => { going = true; location.href = '/'; };
       frame.go.append(wait('go')); frame.foot.append(el('p', null, c.auto ? $t`Du kannst die Seite schließen. Sobald ${vacant} {0|Spieler|Spieler} beigetreten {0|ist|sind}, beginnt die Partie von selbst, und du findest sie unter „Fortsetzen“.` : $t`${vacant} {0|Platz wartet|Plätze warten} auf Spieler.`), wait('go2'), el('div', 'ways-out', null, c.auto ? [home, stop] : [now]));
-    } else { frame.foot.append(enough ? '' : el('p', null, teams ? $t`Für Teams muss jeder Platz besetzt sein.` : $t`Es fehlt noch ein Gegner.`)); frame.go.append(start('go')); frame.foot.append(start('go2')); } }
+    } else { frame.foot.append(enough ? '' : el('p', null, $t`Es fehlt noch ein Gegner.`)); frame.go.append(start('go')); frame.foot.append(start('go2')); } }
   else if (seat !== null) { const out = el('button', null, $t`Tisch verlassen`); out.type = 'button'; out.dataset.key = 'out'; out.onclick = async () => { await api('/api/rooms/' + here.id + '/setup', { leave: true }).catch(() => {}); forget(here.id); client.stop(); location.href = '/'; }; frame.foot.append(el('p', null, c.auto ? $t`Die Partie beginnt von selbst, sobald alle Plätze besetzt sind.` : $t`${$name(guests[0].name)} startet das Spiel.`), out); }
   if (focus) document.querySelector(`[data-key="${CSS.escape(focus)}"]`)?.focus({ preventScroll: true });
   board(); situation(); odds(); showFilm(); requestAnimationFrame(overMap);

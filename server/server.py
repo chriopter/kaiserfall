@@ -1355,7 +1355,7 @@ def own_side(r, s, side):
     """somebody at the table goes over to a side of his own choice; computers make room (tisch.js teamed()). In a war of history it is
     the power he leads that changes: the creator has the one the map gives its player, the guests the next ones"""
     conf, me = json.loads(r['config']), 'h%d' % s['seat']
-    if side >= conf.get('sides', 0):
+    if conf['mode'] == 'scenario' and not 0 <= side < conf.get('sides', 0):
         raise Bad(409, 'no such team')
     if conf['mode'] == 'scenario':
         play, at = powers_of(conf), [x['seat'] for x in seats_of(r['id'])].index(s['seat'])
@@ -1363,7 +1363,12 @@ def own_side(r, s, side):
         if chair is None and at >= len(play):
             raise Bad(409, 'no power of his own')
         me = 's%s' % (play[at] if chair is None else chair)
-    save_table(r, dict(conf, team=dict(conf.get('team') or {}, **{me: side})))
+    team = {k: v for k, v in (conf.get('team') or {}).items() if k != me}
+    if side >= 0:
+        team[me] = side
+    if conf['mode'] != 'scenario':                             # dealt lands: everybody chooses, -1: he stands alone
+        conf['sides'] = 3 if team else 0
+    save_table(r, dict(conf, team=team))
 
 
 def change_chair(r, s, to):
@@ -1392,7 +1397,7 @@ def api_setup(rid, body, key):
         if body.get('leave') is True and s['seat'] != 0:
             get_up(r, s['seat'], now)
         elif body.get('own') is not None:
-            own_side(r, s, integer(body, 'own', 0, 2))
+            own_side(r, s, integer(body, 'own', -1, 2))
         elif body.get('chair') is not None:
             change_chair(r, s, str(integer(body, 'chair', 0, 23)))
         elif not leads(r, s):
@@ -1507,10 +1512,15 @@ def api_start(rid, body, key):
 
 
 def side_of(conf, seat):
-    """the number of a seat's side in a game with teams, counted from 0 in the order of their first seats; None: no teams"""
-    if not conf.get('teams'):
-        return None
-    return sorted({t for t, x in zip(conf['teams'], conf['seats']) if x.get('kind') != 'neutral'}).index(conf['teams'][seat])
+    """the number of a seat's team, counted from 0 in the order of their first seats; None: no teams, or he stands alone"""
+    order = teams_in(conf)
+    return order.index(conf['teams'][seat]) if order and conf['teams'][seat] in order else None
+
+
+def teams_in(conf):
+    """the teams of two and more a game was played in, in the order of their first seats"""
+    play = [t for t, x in zip(conf.get('teams') or [], conf.get('seats') or []) if x.get('kind') != 'neutral']
+    return sorted({t for t in play if play.count(t) > 1 or conf.get('mode') == 'scenario'})
 
 
 def api_again(rid, body, key):
@@ -1539,9 +1549,9 @@ def api_again(rid, body, key):
                 table.update(max=sum(x.get('kind') != 'neutral' for x in conf['seats']), chairs={str(owner['seat']): 0} if old['mode'] == 'scenario' else {})
                 seat_chairs(table, [0])
             if conf.get('teams') and table.get('sides'):       # the same sides again; who comes back finds his own (below)
-                order = sorted({t for t, x in zip(conf['teams'], conf['seats']) if x.get('kind') != 'neutral'})
+                order = teams_in(conf)
                 table['team'] = {k: order.index(conf['teams'][i]) for i, x in enumerate(conf['seats']) if x.get('kind') != 'neutral'
-                                 for k in ['s%d' % i if old['mode'] == 'scenario' else 'h0' if i == owner['seat'] else x.get('bot')] if k and order.index(conf['teams'][i]) <= 2}
+                                 for k in ['s%d' % i if old['mode'] == 'scenario' else 'h0' if i == owner['seat'] else x.get('bot')] if k and conf['teams'][i] in order[:3]}
             table['colors'] = {x['bot']: x['color'] for x in conf.get('seats', []) if isinstance(x, dict) and x.get('color') and WORD_RE.match(str(x.get('bot', '')))}
             _db.execute("INSERT INTO rooms (id, kind, map, mode, rules, seed, created, updated, config) VALUES (?,?,?,?,'',?,?,?,?)",
                         (new, table['kind'], table['map'], table['mode'], '' if LED and _judge else str(secrets.randbits(48)), int(now), int(now), json.dumps(table, separators=(',', ':'), ensure_ascii=False)))

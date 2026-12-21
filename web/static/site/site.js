@@ -117,7 +117,7 @@ export const versus = sizes => (sizes.length === 2 ? $t`${sizes[0]} gegen ${size
 export const sidesOf = r => {
   const t = r.config?.teams, n = new Map();
   if (t) { for (const p of r.seats) if (p.kind !== 'neutral') n.set(t[p.seat], (n.get(t[p.seat]) || 0) + 1); return versus([...n.values()]); }
-  return r.config?.lobby && r.config.sides ? (r.mode === 'scenario' ? $t`Bündnisse` : versus(Array(r.config.sides).fill(r.config.max / r.config.sides))) : '';
+  return r.config?.lobby && r.config.sides ? (r.mode === 'scenario' ? $t`Bündnisse` : $t`Teams`) : '';
 };
 /** how many more people a table has room for (server.py free_chairs) */
 export const freeSeats = r => { const c = r.config || {}, n = r.seats.filter(s => s.kind === 'human').length; return !c.chairs ? c.max - n : r.mode === 'scenario' ? Object.values(c.chairs).filter(v => v === -1).length : c.max - n - (c.bots || []).length; };

@@ -958,6 +958,14 @@ def chairs(tmp):
     def cookie(r):
         return {'Cookie': r.getheader('Set-Cookie').split(';')[0], 'X-Bollwerk': '1'}
     ip, ipb, ipc = fresh_ip(), fresh_ip(), fresh_ip()
+    # dealt lands: a guest chooses his own team, or none; the creator's choice for others stays
+    st, d, _, _ = call('POST', '/api/rooms', {'lobby': True, 'map': 'welt', 'name': 'Ada', 'public': True, 'bots': ['zero'], 'chairs': {}, 'sides': 3, 'team': {'zero': 1}}, ip=fresh_ip())
+    room, ip2 = d['room']['id'], fresh_ip()
+    st, d, r, _ = call('POST', '/api/rooms/%s/join' % room, {'join': True, 'name': 'Bo'}, ip=ip2)
+    bo = {'Cookie': r.getheader('Set-Cookie').split(';')[0], 'X-Bollwerk': '1'}
+    own = lambda n: call('POST', '/api/rooms/%s/setup' % room, {'own': n}, headers=bo, ip=ip2)
+    ok(st == 200 and own(1)[1]['room']['config']['team'] == {'zero': 1, 'h1': 1}, 'a guest joins a team')
+    ok(own(-1)[1]['room']['config']['team'] == {'zero': 1} and own(3)[0] == 400 and own(-2)[0] == 400, 'and leaves it again; there are three')
     war = {'lobby': True, 'kind': 'turn', 'map': 'mittelmeer', 'mode': 'scenario', 'max': 6, 'bots': ['zero', 'nova'], 'public': True}
     sides = json.loads(re.search(r'export const MAP = (\{.*\});', open(os.path.join(ROOT, 'web', 'static', 'maps', 'mittelmeer.js')).read(), re.S).group(1))['sides']
     play = sorted((i for i, x in enumerate(sides) if not x.get('neutral')), key=lambda i: not sides[i].get('human'))

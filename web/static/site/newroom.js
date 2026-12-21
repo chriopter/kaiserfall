@@ -30,7 +30,7 @@ export async function openNewRoom({ map, public: open, kind, film, bots, go } = 
   try {
     // a table for others keeps a place free for somebody from the start; the rest are computer players
     if (want.public && !go) want.bots = want.bots.slice(0, want.max - 2);
-    const d = await api('/api/rooms', { lobby: true, name: playerName() || 'Gast', kind: want.kind, map: want.map, mode: want.mode, bots: want.bots, max: want.max, growth: want.growth, cards: want.cards, clock: want.clock || 0, sides: want.max === 4 || want.bots.length >= want.max - 1 ? want.sides || 0 : 0, public: want.public, chairs: {} });
+    const d = await api('/api/rooms', { lobby: true, name: playerName() || 'Gast', kind: want.kind, map: want.map, mode: want.mode, bots: want.bots, max: want.max, growth: want.growth, cards: want.cards, clock: want.clock || 0, sides: 0, public: want.public, chairs: {} });
     remember(d.room.id, d.you.seat, d.room.seats[0].name);
     if (film) try { sessionStorage.setItem('bollwerk.tell', d.room.id); } catch { /* then without */ }      // he has seen the war's film: the game does not begin with it again (lobby/tisch.js)
     window.top.location.href = '/' + d.room.id + (go ? '?go' : '');
