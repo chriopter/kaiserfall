@@ -8,6 +8,13 @@ import { buildTerrain } from './gfx/terrain.js?v=11';
 import { Army } from './gfx/units.js?v=17';
 import { Near } from './gfx/near.js';
 
+// --- the same run every time ---
+// The hand's speed is measured by the page's clock and a fall has chance in it: by the real ones a tree was torn out and thrown at 30 m/s (two
+// milliseconds between two pictures), and once in two hundred runs it still rolled after its 14 seconds ('fly' instead of 'lie'). So a picture takes
+// its 33 ms here as well, and the chance has a seed. SEED=<n>: another run
+let seed = Number(process.env.SEED ?? 1) >>> 0, clock = 0; const real = performance.now.bind(performance); performance.now = () => clock;
+Math.random = () => { seed = seed + 0x6D2B79F5 >>> 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+
 // --- a page as small as it can be ---
 const ears = {}, hear = (t, f) => (ears[t] ||= []).push(f);
 class El { constructor() { this.style = {}; this.children = []; this.dataset = {}; this.hidden = false; this.classList = { toggle() {}, add() {}, remove() {} }; } append(...c) { this.children.push(...c); } replaceChildren(...c) { this.children = c; } remove() {} addEventListener() {} setAttribute() {} blur() {} get firstChild() { return this.child ||= new El(); } }
@@ -21,7 +28,7 @@ const camera = new THREE.PerspectiveCamera(42, 1000 / 600, 1e-5, 2000), target =
 const { Play } = await import('./gfx/play.js'); const play = new Play({ near: () => near, camera, canvas, sun: new THREE.Color(1, 1, 1), on: () => true, shadow() { calls.shadow++; }, stir() {}, drop() {}, pressed() {}, held(on) { calls.held.push(on); }, make() {} });
 /** the eye so many metres from a place, looking north and down */
 const stand = (x, z, d, up = 0.35) => { target.set(x, near.groundY(x, z), z); camera.position.set(x, target.y + d * Math.sin(up) / M, z + d * Math.cos(up) / M); camera.lookAt(target); camera.updateMatrixWorld(true); };
-const view = () => { const d = camera.position.distanceTo(target); near.tick(0.033, camera, target, d, null); army.crowd.tick(0.033, camera, d); return play.tick(0.033, d * M < 110); };
+const view = () => { clock += 33; const d = camera.position.distanceTo(target); near.tick(0.033, camera, target, d, null); army.crowd.tick(0.033, camera, d); return play.tick(0.033, d * M < 110); };
 const run = s => { for (let t = 0; t < s; t += 0.033) view(); }, wait = async ms => new Promise(r => setTimeout(r, ms));
 const at = h => play.screen(h.x ?? h.p.x, (h.y ?? h.p.y) + (h.size ? 0.9 : 0), h.z ?? h.p.z);
 // --- a land with men: the first place where somebody stands before the camera ---
@@ -45,7 +52,7 @@ assert(tree, 'no tree, places tried ' + tried);
 play._click(tree); let c = play.bodies.at(-1); assert.equal(c.state, 'sway'); run(3); assert(!c.lives && play.gone.length === 0, 'the shaken tree does not stand again'); near.sorts[0].fill(camera.position.x * M, camera.position.y * M, camera.position.z * M, 1);
 fire('pointerdown', { clientX: tree.X, clientY: tree.Y }); for (let i = 1; i <= 60; i++) { fire('pointermove', { clientX: tree.X + Math.min(i, 8), clientY: tree.Y - i * 5 }); await wait(2); view(); }
 c = play.bodies.at(-1); assert(c && !c.root && play.holes.length === 1, 'the tree still holds: ' + c?.state); fire('pointerup', { clientX: tree.X + 8, clientY: tree.Y - 300 }); run(14); console.log(tree.kind, tree.high.toFixed(1), 'm, out with its roots, now', c.state, 'lying', (c.p.y - play.ground(c.p.x, c.p.z)).toFixed(2), 'm above the ground'); assert.equal(c.state, 'lie');
-const t0 = performance.now(); for (let i = 0; i < 60; i++) play.tick(0.033, true); console.log('a picture costs', ((performance.now() - t0) / 60).toFixed(2), 'ms, bodies', play.bodies.length);
+const t0 = real(); for (let i = 0; i < 60; i++) play.tick(0.033, true); console.log('a picture costs', ((real() - t0) / 60).toFixed(2), 'ms, bodies', play.bodies.length);
 play.far(); assert(!play.live && !play.bodies.length && !play.holes.length); assert.equal(c.hit.put[c.hit.at + 5], c.high, 'the tree does not stand again');
 
 // === on foot === (gfx/walk.js)

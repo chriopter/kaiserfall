@@ -1,13 +1,13 @@
 // talk_check.mjs -- the soldiers' lines (web/static/gfx/words.js): every tongue has all of them, short ones; every power and every group of lands of
-// every map has a tongue; what is said to be recorded is there.      node tests/talk_check.mjs
+// every map, as a new game plays it (its newest edition: a group may have been cut in two), has a tongue; what is said to be recorded is there.      node tests/talk_check.mjs
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-const ROOT = new URL('../web/static/', import.meta.url), { SAID, LINES, SIDES, LANDS, tongue, line } = await import(new URL('gfx/words.js', ROOT)), { LIST } = await import(new URL('maps/list.js', ROOT));
+const ROOT = new URL('../web/static/', import.meta.url), { SAID, LINES, SIDES, LANDS, tongue, line } = await import(new URL('gfx/words.js', ROOT)), { LIST } = await import(new URL('maps/list.js', ROOT)), { EDITION, inEdition } = await import(new URL('maps/edition.js', ROOT));
 let letters = 0; for (const [t, said] of Object.entries(SAID)) { assert.equal(said.length, LINES.length, t); for (const x of said) { assert(x && x.length <= 48 && x === x.trim(), `${t}: ${x}`); letters += x.length; } assert.equal(new Set(said).size, said.length, t + ' says something twice'); }
 assert(letters <= 5000, letters + ' letters');
 const OWN = new Set(['burg', 'drachenwinter', 'piraten', 'unterwelt', 'weltraum', 'zufall']), used = new Set(['en', 'ja', 'de']);
 for (const { id } of LIST) {
-  const { MAP } = await import(new URL(`maps/${id}.js`, ROOT)), lands = LANDS[id], powers = (MAP.sides || []).filter(s => !s.neutral); if (OWN.has(id)) { assert(!lands && !SIDES[id], id); continue; }
+  const MAP = inEdition((await import(new URL(`maps/${id}.js`, ROOT))).MAP, EDITION), lands = LANDS[id], powers = (MAP.sides || []).filter(s => !s.neutral); if (OWN.has(id)) { assert(!lands && !SIDES[id], id); continue; }
   assert(lands, id + ' has no tongues'); assert(lands.length === 1 || lands.length === MAP.continents.length, `${id}: ${lands.length} tongues, ${MAP.continents.length} groups: ${MAP.continents.map(c => c.name)}`); assert.equal(SIDES[id]?.split(' ').length || 0, powers.length, id + ' powers');
   for (const t of [...lands.join(' ').split(' '), ...(SIDES[id]?.split(' ') || [])]) { assert(SAID[t], `${id}: ${t}`); used.add(t); }
 }
