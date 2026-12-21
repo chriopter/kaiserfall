@@ -1219,3 +1219,9 @@ body:has(#over:not([hidden],.small)) .cinema.cinema.small:not(.docked) { visibil
 #player-card > div { display: grid; gap: 3px; min-width: 0; } #player-card strong { font: 400 21px/1.15 var(--display); color: #ffe2aa; } #player-card em { font: 400 14px/1.3 var(--sans); color: #a9b4bc; } #player-card p { margin: 4px 0 0; font: 400 14.5px/1.4 var(--sans); }
 #player-card .level { display: flex; align-items: center; margin-top: 3px; } #player-card .level i { flex: none; width: 7px; height: 7px; margin: 2.5px; box-sizing: border-box; transform: rotate(45deg); border: 1px solid #d6ab63; opacity: .65; } #player-card .level i.on { background: #efc577; opacity: 1; } #player-card .level small { margin-left: 8px; font: 400 13.5px/1 var(--sans); color: #d9c79f; }
 #player-card .facts { display: flex; gap: 18px; } #player-card .facts span { display: grid; font-size: 12.5px; color: #a9b4bc; } #player-card .facts b { font: 600 18px/1.2 var(--sans); color: #f4ead4; }
+/* === the sound's two signs === at rest the loudspeaker stands for both; under the pointer the note comes out beside it. Is one of them off and the other on, both stay, so that the bar tells the truth; without a pointer both are always there */
+#sound-signs { order: 8; flex: none; display: flex; align-items: center; }
+@media (hover: hover) { #bar #snd-tune { transition: width .18s ease .3s,min-width .18s ease .3s,opacity .15s ease .3s; }
+  #sound-signs:not(:hover,:focus-within):not(:has(#snd-tune[data-state=muted] + #snd:not([data-state=muted]))):not(:has(#snd-tune:not([data-state=muted]) + #snd[data-state=muted])) #snd-tune { width: 0 !important; min-width: 0 !important; opacity: 0; overflow: hidden; }
+  #sound-signs:is(:hover,:focus-within) #snd-tune { transition-delay: 0s; } }
+@media (prefers-reduced-motion: reduce) { #bar #snd-tune { transition: none; } }
