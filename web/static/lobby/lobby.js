@@ -24,7 +24,7 @@ function castle() { const user = window.bollwerkAccount?.me().user; scene?.house
 const commands = el('nav', 'commands', null, [resume, quick, joins]);
 for (const [b, sign] of [[resume,'resume'],[quick,'quick'],[joins,'online']]) b.dataset.sign = sign;      // the sign before the word (lobby.css): the words are written anew now and then
 commands.setAttribute('aria-label', $t`Hauptmenü`);
-const logo = el('img', 'logo'); logo.src = '/assets/kaiserfall-b.svg?v=1'; logo.alt = $t`Kaiserfall`; logo.width = 7611; logo.height = 1544; logo.fetchPriority = 'high';      // the name, drawn as if cut in stone: the K's leg and the F's arm run out into blades
+const logo = el('img', 'logo'); logo.src = '/assets/kaiserfall-b.svg?v=2'; logo.alt = $t`Kaiserfall`; logo.width = 7611; logo.height = 1667; logo.fetchPriority = 'high';      // the name, drawn as if cut in stone: the K's leg and the F's arm run out into blades
 const hero = el('section', 'hero', null, [
   el('h1', null, null, [logo]),
   commands
