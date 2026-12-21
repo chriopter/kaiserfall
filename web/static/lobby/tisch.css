@@ -571,3 +571,4 @@ body.table { overflow-x: clip; } body.table #table { display: flex; flex-directi
 #table .options.teams-of b { justify-self: start; text-align: left; white-space: nowrap; overflow: visible; max-width: none; } #table .options.teams-of button { align-content: center; } #table .options.teams-of .crest { align-self: center; } #table .options.teams-of .tick { justify-self: end; }
 /* who sits there: as wide as its words, clear of the team beside it */
 @media (min-width: 561px) { #table .options.bots { right: auto; width: 392px; max-width: calc(100% - 64px); box-sizing: border-box; } #table .options.bots .bot { grid-template-columns: 34px minmax(0,1fr) 84px 118px; gap: 0 14px; } }
+#table .place.free .team:enabled .fold { visibility: visible; }
