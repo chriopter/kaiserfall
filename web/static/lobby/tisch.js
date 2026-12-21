@@ -347,10 +347,10 @@ const crest = t => { const [light, deep] = ARMS[t] || ['none', 'none'], n = el('
  *  free power to lead it */
 function place(x, i) {
   const s = x?.person, b = x?.bot, me = s && s.seat === seat, war = room.mode === 'scenario', key = 'seat' + i, can = seat === 0 && !s, free = !s && !b, move = x?.free && war && seat > 0 && conf().chairs;
-  // how strong he is and the arrow where it may be changed: a column of their own
+  // the arrow belongs to the name: it changes who sits there; how strong he is has a column of its own
   const words = me ? $t`Du` : s && !s.present ? $t`gerade weg` : '', might = b ? level(b) : ''; if (b) might.className = 'might';
   const inner = more => [x ? dot(x.color) : el('i', 'nobody'), b ? face(b) : el('span', 'person', null, [s ? icon('person') : '']),
-    el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', me ? 'you' : null, words) : null]), el('span', 'side', x?.side ? $t(x.side) : ''), might, more ? el('i', 'fold') : ''];
+    el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', me ? 'you' : null, words) : null]), more ? el('i', 'fold') : '', el('span', 'side', x?.side ? $t(x.side) : ''), might];
   const n = el('li', 'place field' + (s && !s.present ? ' away' : '') + (free ? ' free' : '')), side = () => {
     if (war && !conf().sides || !x) return;
     const at = 'team' + x.key, may = leads() || me && !conf().auto, who = s ? $name(s.name) : b ? x.called : $t`Freier Platz`;
