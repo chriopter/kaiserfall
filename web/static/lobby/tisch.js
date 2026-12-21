@@ -279,14 +279,14 @@ async function atStart(map, as) {
   x.lineWidth = 3; x.lineCap = 'round'; x.strokeStyle = '#0a1016'; x.stroke(lines);
   const url = cv.toDataURL('image/webp', 0.9); lands.set(key, url); return url;
 }
-/** above the players, for it says who they are (no history of its own: nothing to choose): how the war begins (as it was, with its alliances, or the lands dealt) */
+/** above the players, for it says who they are (a journey or an invented world has no powers of its own: there the second one cannot be chosen): how the war begins (as it was, with its alliances, or the lands dealt) */
 function beginning(m) {
-  if (!m.sides) return '';
   const can = leads();
   const choice = (key, on, inner, go, off) => { const b = el('button', null, null, inner); b.type = 'button'; b.dataset.key = key; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(on)); b.disabled = !can || !!off; b.onclick = () => { if (!on) go(); }; return b; };
   const group = (cls, label, list) => { const g = el('div', cls, null, list); g.setAttribute('role', 'radiogroup'); g.setAttribute('aria-label', label); return g; };
-  const ways = [['random', $t`Klassisch`, $t`Zufällige Verteilung`], ['scenario', $t`Historisch`, $t`Ungleiche Kräfte – Schwer`]].map(([v, name, means]) => {
+  const ways = [['random', $t`Klassisch`, $t`Zufällige Verteilung`], ['scenario', $t`Historisch`, m.sides ? $t`Ungleiche Kräfte – Schwer` : $t`Nicht auf dieser Karte`]].map(([v, name, means]) => {
     const art = el('i', 'lands'), show = url => { art.style.backgroundImage = `url(${url})`; }, had = lands.get(room.map + '|' + v); art.setAttribute('aria-hidden', 'true');
+    if (v === 'scenario' && !m.sides) return choice('setup' + v, false, [el('b', null, name), el('small', null, means)], () => {}, true);
     if (had) show(had); else atStart(room.map, v).then(show, () => {});
     return choice('setup' + v, room.mode === v, [art, el('b', null, name), el('small', null, means)], () => setup({ mode: v })); });
   return el('div', 'beginning', null, [group('start-ways', $t`Aufstellung`, ways)]);
