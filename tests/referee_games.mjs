@@ -39,7 +39,7 @@ const sent = s => s.room.id && !s.room.pending && !s.room.sending;
 async function games() {
   const t0 = Date.now();
   let n = 0, sided = 0;
-  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'zufall', 'zufall']) {
+  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'zufall', 'zufall']) {
     const map = await world(name, BASE, fetcher);
     const G = await layer(map);
     for (const [growth, cards] of [...[0, 3, 10, 20].flatMap(g => [1, 2, 3, 4].map(c => [g, c])), [101, 103], [102, 110], [103, 120], [103, 1], [3, 120], [0, 110]]) {

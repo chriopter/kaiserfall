@@ -7,6 +7,7 @@ export const LIST = [
   {"id": "nordamerika", "title": "Der Krieg um den Kontinent", "war": "Siebenjähriger Krieg in Nordamerika", "dates": "1754 – 1763", "regions": 35, "sides": 6, "allies": [3, 3], "v": "e8a1dc72"},
   {"id": "bauernkrieg", "title": "Der Bauernkrieg", "war": "Deutscher Bauernkrieg", "dates": "1524 – 1526", "regions": 40, "sides": 6, "allies": [3, 3], "v": "8dd204fa"},
   {"id": "dreissig", "title": "Der Dreißigjährige Krieg", "war": "Dreißigjähriger Krieg", "dates": "1618 – 1648", "regions": 49, "sides": 6, "allies": [3, 3], "v": "95b78623"},
+  {"id": "emukrieg", "title": "Der Emu-Krieg", "war": "Der große Emu-Krieg", "dates": "November – Dezember 1932", "regions": 35, "sides": 4, "allies": [2, 2], "v": "8257943e"},
   {"id": "europa1939", "title": "Der Zweite Weltkrieg in Europa", "war": "Zweiter Weltkrieg in Europa", "dates": "1939 – 1945", "regions": 50, "sides": 6, "allies": [2, 3], "v": "065caa52"},
   {"id": "ibnbattuta", "title": "Die Reisen des Ibn Battuta", "war": "Von Tanger bis China und Mali (Rihla)", "dates": "1325 – 1354", "regions": 42, "sides": 0, "v": "affed5b9"},
   {"id": "imjin", "title": "Der Imjin-Krieg", "war": "Imjin-Krieg (Ostasiatischer Krieg 1592–1598)", "dates": "1592 – 1598", "regions": 46, "sides": 4, "allies": [2, 2], "v": "60a77ae3"},

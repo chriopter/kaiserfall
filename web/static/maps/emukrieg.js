@@ -1,0 +1,1 @@
+../../../content/scenarios/emukrieg/map.js

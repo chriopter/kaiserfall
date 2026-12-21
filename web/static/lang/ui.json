@@ -1207,5 +1207,8 @@
  "Nimmt lieber Kontinente ein und hält sie.": ["Would rather take continents and hold them.", "大陸を奪って守るほうを選ぶ。"],
  "Zieht nach einer Eroberung immer ganz nach.": ["After a conquest always moves everything in.", "占領すると必ず全軍で乗り込む。"],
  "Bricht lieber den Kontinent auf": ["Would rather break the continent", "大陸を崩すほうを選ぶ"],
- "{0}. Das Netz wollte: {1}": ["{0}. The net wanted: {1}", "{0}。ネットの最善手：{1}"]
+ "{0}. Das Netz wollte: {1}": ["{0}. The net wanted: {1}", "{0}。ネットの最善手：{1}"],
+ "Der Emu-Krieg": ["The Emu War", "エミュー戦争"],
+ "Zwei Maschinengewehre gegen zwanzigtausend Emus.": ["Two machine guns against twenty thousand emus.", "機関銃2挺、対するエミューは2万羽。"],
+ "Vier Emus im Busch, eines blickt in die Kamera": ["Four emus in the bush, one looking into the camera", "原野の4羽のエミュー、1羽がカメラを見つめる"]
 }

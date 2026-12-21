@@ -1,0 +1,76 @@
+{
+ "id": "emukrieg",
+ "title": "Der Emu-Krieg",
+ "war": "Der große Emu-Krieg",
+ "dates": "November – Dezember 1932",
+ "briefing": {
+  "headline": "Der Emu-Krieg",
+  "date": "November bis Dezember 1932",
+  "place": "Weizengürtel und Goldfelder, Westaustralien",
+  "facts": [
+   "Dürre: Zu Tausenden ziehen Emus aus dem Inneren in den Weizen.",
+   "Die Regierung schickt drei Soldaten mit zwei Lewis-Gewehren und 10 000 Schuss.",
+   "Nach fünf Wochen zieht die Armee ab. Die Emus bleiben."
+  ],
+  "situation": [
+   "2. November 1932: Major Meredith steht in Campion, die Siedler halten den Weizengürtel. Aus dem Busch am Lake Moore und aus den Goldfeldern kommen die Emus. Zwei Seiten stehen hier vereinfacht für zwei Zugrichtungen."
+  ],
+  "sides": [
+   {
+    "id": "armee",
+    "name": "7. Schwere Batterie",
+    "leader": "Major G. P. W. Meredith; Verteidigungsminister Sir George Pearce",
+    "line": "Wenig Leute, viel Munition",
+    "human": true,
+    "minor": false,
+    "color": "#3f6f9e",
+    "short": "Batterie"
+   },
+   {
+    "id": "siedler",
+    "name": "Siedler des Weizengürtels",
+    "leader": "Heimgekehrte Soldaten; Premier Sir James Mitchell",
+    "line": "Farmer zwischen Küste und Busch",
+    "human": false,
+    "minor": false,
+    "color": "#d0a02c",
+    "short": "Siedler"
+   },
+   {
+    "id": "nordemus",
+    "name": "Emus vom Lake Moore",
+    "leader": "Ohne Führung",
+    "line": "Große Scharen aus dem Norden",
+    "human": false,
+    "minor": false,
+    "color": "#8a3f2c",
+    "short": "Emus (Nord)"
+   },
+   {
+    "id": "ostemus",
+    "name": "Emus aus den Goldfeldern",
+    "leader": "Ohne Führung",
+    "line": "Schnell, zäh und schon im Weizen",
+    "human": false,
+    "minor": false,
+    "color": "#3f8f76",
+    "short": "Emus (Ost)"
+   }
+  ]
+ },
+ "closing": [
+  "Am 10. Dezember 1932 wurden die Soldaten endgültig zurückgerufen. Major Meredith meldete 986 tote Emus bei 9860 Schuss, nachgezählt hat das niemand. Neue Gesuche um Militär lehnte die Regierung 1934, 1943 und 1948 ab. Prämien und Zäune wirkten stärker, der State Barrier Fence ist heute 1650 Kilometer lang."
+ ],
+ "facts": [
+  "Das Militär bestellte 100 Emuhäute. Mit den Federn sollten die Hüte der Light Horse geschmückt werden, der berittenen Truppe.",
+  "10 000 Schuss kosteten 50 Pfund. Dafür bürgte die Landwirtschaftsbank.",
+  "Am 4. November 1932 sagte Meredith, mit einer Division, die Kugeln so wegstecke wie Emus, nähme er es mit jeder Armee auf.",
+  "Oft heißt es, am Damm habe nach zwölf Treffern das Gewehr geklemmt. Der Zeitungsbericht vom nächsten Tag erwähnt davon nichts.",
+  "Laut Presse fragte ein Abgeordneter, ob es für diesen Krieg einen Orden gebe.",
+  "Senator Dunn nannte Pearce unter Gelächter den Minister für den Emu-Krieg.",
+  "Am 5. Januar 1933 lief der Einsatz als Wochenschau im Kino.",
+  "Mitte der 1930er Jahre wurden in einem halben Jahr Prämien für 57 034 Emus ausgezahlt.",
+  "Zaun Nr. 1 gegen Kaninchen war rund 1830 Kilometer lang. Betreut wurde er von Burracoppin aus.",
+  "Im April 1933 stimmten 66 Prozent der Westaustralier dafür, Australien zu verlassen. London nahm das Gesuch nicht an."
+ ]
+}

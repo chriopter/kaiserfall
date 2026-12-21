@@ -1,0 +1,983 @@
+{
+ "id": "emukrieg",
+ "version": 1,
+ "title": "Der Emu-Krieg",
+ "war": {
+  "name": "Der große Emu-Krieg",
+  "dates": "November – Dezember 1932",
+  "start_situation": "2. November 1932: Major Meredith trifft mit zwei Lewis-Gewehren in Campion ein; die Emus sind nach der Brut aus dem Landesinneren in das Weizenland gezogen."
+ },
+ "window": {
+  "west": 115.35,
+  "east": 121.25,
+  "south": -33.15,
+  "north": -29.15
+ },
+ "design_notes": [
+  "Der Ausschnitt zeigt den Weizengürtel zwischen Perth und den Goldfeldern. Der Einsatz selbst spielte sich um Campion und Walgoolan ab; die Karte weitet ihn auf den ganzen Streifen, durch den die Emus zogen.",
+  "Die Emus waren keine Kriegspartei und hatten keine Führung. Zwei Seiten stehen vereinfacht für zwei Zugrichtungen aus dem Norden und dem Osten.",
+  "Alle Grenzen liegen auf dem Land; Seewege gibt es nicht. Truppenzahlen sind Spielwerte: Tatsächlich standen drei Soldaten mit zwei Lewis-Gewehren rund 20 000 Emus gegenüber."
+ ],
+ "options": {
+  "landCells": 1750
+ },
+ "sides": [
+  {
+   "id": "armee",
+   "ally": 1,
+   "name": "7. Schwere Batterie",
+   "colour": "#3f6f9e",
+   "leader": "Major G. P. W. Meredith; Verteidigungsminister Sir George Pearce",
+   "human": true
+  },
+  {
+   "id": "siedler",
+   "ally": 1,
+   "name": "Siedler des Weizengürtels",
+   "colour": "#d0a02c",
+   "leader": "Heimgekehrte Soldaten auf neuen Farmen; Premier Sir James Mitchell",
+   "human": false
+  },
+  {
+   "id": "nordemus",
+   "ally": 2,
+   "name": "Emus vom Lake Moore",
+   "colour": "#8a3f2c",
+   "leader": "Ohne Führung",
+   "human": false
+  },
+  {
+   "id": "ostemus",
+   "ally": 2,
+   "name": "Emus aus den Goldfeldern",
+   "colour": "#3f8f76",
+   "leader": "Ohne Führung",
+   "human": false
+  }
+ ],
+ "groups": [
+  {
+   "id": "kueste",
+   "name": "Küste und Avontal",
+   "bonus": 3
+  },
+  {
+   "id": "norden",
+   "name": "Nördlicher Weizengürtel",
+   "bonus": 3
+  },
+  {
+   "id": "campion",
+   "name": "Campion und Merredin",
+   "bonus": 5
+  },
+  {
+   "id": "sueden",
+   "name": "Südlicher Weizengürtel",
+   "bonus": 4
+  },
+  {
+   "id": "murchison",
+   "name": "Busch am Lake Moore",
+   "bonus": 3
+  },
+  {
+   "id": "goldfelder",
+   "name": "Yilgarn und Goldfelder",
+   "bonus": 4
+  }
+ ],
+ "regions": [
+  {
+   "id": "perth",
+   "name": "Perth",
+   "lon": 115.98,
+   "lat": -31.95,
+   "weight": 1,
+   "group": "kueste",
+   "holder": "armee",
+   "strength": 3,
+   "note": "Hauptstadt Westaustraliens; hier warb Premier Mitchell für den Einsatz."
+  },
+  {
+   "id": "moora",
+   "name": "Gingin und Moora",
+   "lon": 115.85,
+   "lat": -30.75,
+   "weight": 1,
+   "group": "kueste",
+   "holder": "siedler",
+   "strength": 2,
+   "note": "Bahnlinie nach Norden durch altes Farmland."
+  },
+  {
+   "id": "threesprings",
+   "name": "Three Springs",
+   "lon": 115.8,
+   "lat": -29.6,
+   "weight": 1,
+   "group": "kueste",
+   "holder": "siedler",
+   "strength": 2,
+   "note": "Nordwestlicher Weizengürtel an der Midland-Bahn."
+  },
+  {
+   "id": "northam",
+   "name": "Northam und das Avontal",
+   "lon": 116.7,
+   "lat": -31.65,
+   "weight": 1,
+   "group": "kueste",
+   "holder": "armee",
+   "strength": 3,
+   "note": "Bahnknoten auf dem Weg von Perth in den östlichen Weizengürtel."
+  },
+  {
+   "id": "narrogin",
+   "name": "Narrogin",
+   "lon": 117.05,
+   "lat": -32.8,
+   "weight": 1,
+   "group": "kueste",
+   "holder": "siedler",
+   "strength": 2,
+   "note": "Bahnknoten der südlichen Zweiglinien."
+  },
+  {
+   "id": "perenjori",
+   "name": "Perenjori",
+   "lon": 116.6,
+   "lat": -29.5,
+   "weight": 1,
+   "group": "norden",
+   "holder": "siedler",
+   "strength": 2,
+   "note": "Junges Weizenland am Rand des Mulga-Busches."
+  },
+  {
+   "id": "dalwallinu",
+   "name": "Dalwallinu",
+   "lon": 116.75,
+   "lat": -30.2,
+   "weight": 1,
+   "group": "norden",
+   "holder": "siedler",
+   "strength": 3,
+   "note": "Nördlicher Weizengürtel an der Wongan-Hills-Bahn."
+  },
+  {
+   "id": "wonganhills",
+   "name": "Wongan Hills",
+   "lon": 116.75,
+   "lat": -30.9,
+   "weight": 1,
+   "group": "norden",
+   "holder": "siedler",
+   "strength": 3,
+   "note": "Weizenort an der Bahn nach Mullewa."
+  },
+  {
+   "id": "koorda",
+   "name": "Koorda",
+   "lon": 117.45,
+   "lat": -30.8,
+   "weight": 1,
+   "group": "norden",
+   "holder": "siedler",
+   "strength": 3,
+   "note": "Siedlerland der 1910er und 1920er Jahre."
+  },
+  {
+   "id": "beacon",
+   "name": "Beacon",
+   "lon": 117.85,
+   "lat": -30.35,
+   "weight": 1,
+   "group": "norden",
+   "holder": "nordemus",
+   "strength": 3,
+   "note": "Letzte Farmen vor dem Busch."
+  },
+  {
+   "id": "campion",
+   "name": "Campion",
+   "lon": 118.55,
+   "lat": -30.95,
+   "weight": 1.25,
+   "group": "campion",
+   "holder": "armee",
+   "strength": 4,
+   "note": "Bahnhalt östlich von Mukinbudin; hier begann am 2. November 1932 der Einsatz."
+  },
+  {
+   "id": "mukinbudin",
+   "name": "Mukinbudin",
+   "lon": 118.1,
+   "lat": -30.82,
+   "weight": 1.15,
+   "group": "campion",
+   "holder": "siedler",
+   "strength": 2,
+   "note": "Weizenort nordwestlich von Campion."
+  },
+  {
+   "id": "nungarin",
+   "name": "Nungarin",
+   "lon": 118.0,
+   "lat": -31.2,
+   "weight": 1.15,
+   "group": "campion",
+   "holder": "siedler",
+   "strength": 2,
+   "note": "Bahnknoten; auch hier zogen Emus durch die Felder."
+  },
+  {
+   "id": "walgoolan",
+   "name": "Walgoolan und Burracoppin",
+   "lon": 118.62,
+   "lat": -31.45,
+   "weight": 1.2,
+   "group": "campion",
+   "holder": "siedler",
+   "strength": 3,
+   "note": "Walgoolan bat im November 1932 um Hilfe; bei Burracoppin kreuzt der Kaninchenzaun Nr. 1 die Bahn."
+  },
+  {
+   "id": "westonia",
+   "name": "Westonia",
+   "lon": 118.95,
+   "lat": -31.15,
+   "weight": 1.15,
+   "group": "campion",
+   "holder": "ostemus",
+   "strength": 3,
+   "note": "Goldgräber- und Farmort am östlichen Rand des Weizenlandes."
+  },
+  {
+   "id": "merredin",
+   "name": "Merredin",
+   "lon": 118.15,
+   "lat": -31.62,
+   "weight": 1.15,
+   "group": "campion",
+   "holder": "armee",
+   "strength": 2,
+   "note": "Bahnknoten der Hauptstrecke nach Kalgoorlie."
+  },
+  {
+   "id": "kellerberrin",
+   "name": "Kellerberrin",
+   "lon": 117.55,
+   "lat": -31.65,
+   "weight": 1,
+   "group": "sueden",
+   "holder": "siedler",
+   "strength": 2,
+   "note": "Weizenort an der Hauptbahn."
+  },
+  {
+   "id": "brucerock",
+   "name": "Bruce Rock",
+   "lon": 118.0,
+   "lat": -32.0,
+   "weight": 1,
+   "group": "sueden",
+   "holder": "siedler",
+   "strength": 2,
+   "note": "Weizenort südwestlich von Merredin."
+  },
+  {
+   "id": "corrigin",
+   "name": "Corrigin",
+   "lon": 117.75,
+   "lat": -32.4,
+   "weight": 1,
+   "group": "sueden",
+   "holder": "siedler",
+   "strength": 2,
+   "note": "Südlicher Weizengürtel."
+  },
+  {
+   "id": "narembeen",
+   "name": "Narembeen",
+   "lon": 118.6,
+   "lat": -32.15,
+   "weight": 1,
+   "group": "sueden",
+   "holder": "ostemus",
+   "strength": 2,
+   "note": "Junges Weizenland südlich von Merredin."
+  },
+  {
+   "id": "hyden",
+   "name": "Hyden",
+   "lon": 119.05,
+   "lat": -32.5,
+   "weight": 1,
+   "group": "sueden",
+   "holder": "ostemus",
+   "strength": 2,
+   "note": "Spät erschlossener Rand; bei Hyden steht der Wave Rock."
+  },
+  {
+   "id": "lakegrace",
+   "name": "Lake Grace",
+   "lon": 118.35,
+   "lat": -33.0,
+   "weight": 1,
+   "group": "sueden",
+   "holder": "siedler",
+   "strength": 2,
+   "note": "Salzseen und Weizen im Süden."
+  },
+  {
+   "id": "lakemoore",
+   "name": "Lake Moore",
+   "lon": 117.55,
+   "lat": -29.75,
+   "weight": 1,
+   "group": "murchison",
+   "holder": "nordemus",
+   "strength": 4,
+   "note": "Langer Salzsee am Rand des Weizengürtels."
+  },
+  {
+   "id": "paynesfind",
+   "name": "Paynes Find",
+   "lon": 118.4,
+   "lat": -29.35,
+   "weight": 1,
+   "group": "murchison",
+   "holder": "nordemus",
+   "strength": 4,
+   "note": "Mulga-Busch und Schafstationen."
+  },
+  {
+   "id": "karroun",
+   "name": "Karroun Hill",
+   "lon": 118.45,
+   "lat": -30.05,
+   "weight": 1,
+   "group": "murchison",
+   "holder": "nordemus",
+   "strength": 3,
+   "note": "Dornbusch nördlich des Farmlandes."
+  },
+  {
+   "id": "mountjackson",
+   "name": "Mount Jackson",
+   "lon": 119.25,
+   "lat": -30.2,
+   "weight": 1,
+   "group": "murchison",
+   "holder": "nordemus",
+   "strength": 3,
+   "note": "Trockenes Hügelland der Yilgarn."
+  },
+  {
+   "id": "lakebarlee",
+   "name": "Lake Barlee",
+   "lon": 119.45,
+   "lat": -29.35,
+   "weight": 1,
+   "group": "murchison",
+   "holder": "nordemus",
+   "strength": 3,
+   "note": "Großer Salzsee; nach Regen brüten hier Wasservögel."
+  },
+  {
+   "id": "bullfinch",
+   "name": "Bullfinch",
+   "lon": 119.35,
+   "lat": -30.85,
+   "weight": 1,
+   "group": "goldfelder",
+   "holder": "ostemus",
+   "strength": 3,
+   "note": "Aufgegebenes Goldfeld, Endpunkt einer Zweigbahn."
+  },
+  {
+   "id": "southerncross",
+   "name": "Southern Cross",
+   "lon": 119.45,
+   "lat": -31.4,
+   "weight": 1,
+   "group": "goldfelder",
+   "holder": "ostemus",
+   "strength": 4,
+   "note": "Ältester Goldgräberort der Yilgarn; östlich davon kaum noch Weizen."
+  },
+  {
+   "id": "boorabbin",
+   "name": "Boorabbin",
+   "lon": 120.2,
+   "lat": -31.35,
+   "weight": 1,
+   "group": "goldfelder",
+   "holder": "ostemus",
+   "strength": 2,
+   "note": "Sandheide an Bahn und Goldfields-Wasserleitung."
+  },
+  {
+   "id": "jaurdi",
+   "name": "Busch von Jaurdi",
+   "lon": 120.15,
+   "lat": -30.6,
+   "weight": 1,
+   "group": "goldfelder",
+   "holder": "ostemus",
+   "strength": 2,
+   "note": "Eukalyptuswald der Großen Westlichen Wälder."
+  },
+  {
+   "id": "coolgardie",
+   "name": "Busch um Coolgardie",
+   "lon": 120.95,
+   "lat": -31.0,
+   "weight": 1,
+   "group": "goldfelder",
+   "holder": "ostemus",
+   "strength": 2,
+   "note": "Goldfelder des Ostens; aus dem trockenen Inneren ziehen die Emus nach Südwesten."
+  },
+  {
+   "id": "menzies",
+   "name": "Menzies",
+   "lon": 120.75,
+   "lat": -29.75,
+   "weight": 1,
+   "group": "goldfelder",
+   "holder": "nordemus",
+   "strength": 3,
+   "note": "Nördliche Goldfelder, Mulga-Busch."
+  },
+  {
+   "id": "forrestania",
+   "name": "Forrestania",
+   "lon": 119.85,
+   "lat": -32.35,
+   "weight": 1,
+   "group": "goldfelder",
+   "holder": "ostemus",
+   "strength": 2,
+   "note": "Unbesiedelte Heide zwischen Weizenland und Norseman."
+  },
+  {
+   "id": "norseman",
+   "name": "Busch von Norseman",
+   "lon": 120.85,
+   "lat": -32.2,
+   "weight": 1,
+   "group": "goldfelder",
+   "holder": "ostemus",
+   "strength": 2,
+   "note": "Salzseen und Wälder im Südosten."
+  }
+ ],
+ "borders": [
+  {
+   "a": "perth",
+   "b": "moora"
+  },
+  {
+   "a": "perth",
+   "b": "northam"
+  },
+  {
+   "a": "perth",
+   "b": "narrogin"
+  },
+  {
+   "a": "moora",
+   "b": "threesprings"
+  },
+  {
+   "a": "moora",
+   "b": "northam"
+  },
+  {
+   "a": "moora",
+   "b": "dalwallinu"
+  },
+  {
+   "a": "moora",
+   "b": "wonganhills"
+  },
+  {
+   "a": "threesprings",
+   "b": "perenjori"
+  },
+  {
+   "a": "threesprings",
+   "b": "dalwallinu"
+  },
+  {
+   "a": "northam",
+   "b": "narrogin"
+  },
+  {
+   "a": "northam",
+   "b": "wonganhills"
+  },
+  {
+   "a": "northam",
+   "b": "kellerberrin"
+  },
+  {
+   "a": "northam",
+   "b": "corrigin",
+   "blocked": true
+  },
+  {
+   "a": "narrogin",
+   "b": "corrigin"
+  },
+  {
+   "a": "narrogin",
+   "b": "lakegrace"
+  },
+  {
+   "a": "perenjori",
+   "b": "dalwallinu"
+  },
+  {
+   "a": "perenjori",
+   "b": "lakemoore"
+  },
+  {
+   "a": "dalwallinu",
+   "b": "wonganhills"
+  },
+  {
+   "a": "dalwallinu",
+   "b": "koorda"
+  },
+  {
+   "a": "dalwallinu",
+   "b": "beacon"
+  },
+  {
+   "a": "dalwallinu",
+   "b": "lakemoore"
+  },
+  {
+   "a": "wonganhills",
+   "b": "koorda"
+  },
+  {
+   "a": "wonganhills",
+   "b": "kellerberrin"
+  },
+  {
+   "a": "koorda",
+   "b": "beacon"
+  },
+  {
+   "a": "koorda",
+   "b": "mukinbudin"
+  },
+  {
+   "a": "koorda",
+   "b": "nungarin"
+  },
+  {
+   "a": "koorda",
+   "b": "kellerberrin"
+  },
+  {
+   "a": "beacon",
+   "b": "mukinbudin"
+  },
+  {
+   "a": "beacon",
+   "b": "lakemoore"
+  },
+  {
+   "a": "beacon",
+   "b": "karroun"
+  },
+  {
+   "a": "campion",
+   "b": "mukinbudin"
+  },
+  {
+   "a": "campion",
+   "b": "nungarin"
+  },
+  {
+   "a": "campion",
+   "b": "walgoolan"
+  },
+  {
+   "a": "campion",
+   "b": "westonia"
+  },
+  {
+   "a": "campion",
+   "b": "karroun"
+  },
+  {
+   "a": "campion",
+   "b": "mountjackson",
+   "blocked": true
+  },
+  {
+   "a": "campion",
+   "b": "bullfinch"
+  },
+  {
+   "a": "mukinbudin",
+   "b": "nungarin"
+  },
+  {
+   "a": "mukinbudin",
+   "b": "karroun"
+  },
+  {
+   "a": "nungarin",
+   "b": "walgoolan"
+  },
+  {
+   "a": "nungarin",
+   "b": "merredin"
+  },
+  {
+   "a": "nungarin",
+   "b": "kellerberrin"
+  },
+  {
+   "a": "walgoolan",
+   "b": "westonia"
+  },
+  {
+   "a": "walgoolan",
+   "b": "merredin"
+  },
+  {
+   "a": "walgoolan",
+   "b": "narembeen"
+  },
+  {
+   "a": "walgoolan",
+   "b": "southerncross"
+  },
+  {
+   "a": "westonia",
+   "b": "bullfinch"
+  },
+  {
+   "a": "westonia",
+   "b": "southerncross"
+  },
+  {
+   "a": "merredin",
+   "b": "kellerberrin"
+  },
+  {
+   "a": "merredin",
+   "b": "brucerock"
+  },
+  {
+   "a": "merredin",
+   "b": "narembeen"
+  },
+  {
+   "a": "kellerberrin",
+   "b": "brucerock"
+  },
+  {
+   "a": "kellerberrin",
+   "b": "corrigin"
+  },
+  {
+   "a": "brucerock",
+   "b": "corrigin"
+  },
+  {
+   "a": "brucerock",
+   "b": "narembeen"
+  },
+  {
+   "a": "corrigin",
+   "b": "narembeen"
+  },
+  {
+   "a": "corrigin",
+   "b": "lakegrace"
+  },
+  {
+   "a": "narembeen",
+   "b": "hyden"
+  },
+  {
+   "a": "narembeen",
+   "b": "lakegrace"
+  },
+  {
+   "a": "narembeen",
+   "b": "southerncross"
+  },
+  {
+   "a": "hyden",
+   "b": "lakegrace"
+  },
+  {
+   "a": "hyden",
+   "b": "southerncross"
+  },
+  {
+   "a": "hyden",
+   "b": "forrestania"
+  },
+  {
+   "a": "lakemoore",
+   "b": "paynesfind"
+  },
+  {
+   "a": "lakemoore",
+   "b": "karroun"
+  },
+  {
+   "a": "paynesfind",
+   "b": "karroun"
+  },
+  {
+   "a": "paynesfind",
+   "b": "lakebarlee"
+  },
+  {
+   "a": "karroun",
+   "b": "mountjackson"
+  },
+  {
+   "a": "karroun",
+   "b": "lakebarlee"
+  },
+  {
+   "a": "mountjackson",
+   "b": "lakebarlee"
+  },
+  {
+   "a": "mountjackson",
+   "b": "bullfinch"
+  },
+  {
+   "a": "mountjackson",
+   "b": "jaurdi"
+  },
+  {
+   "a": "mountjackson",
+   "b": "menzies"
+  },
+  {
+   "a": "lakebarlee",
+   "b": "menzies"
+  },
+  {
+   "a": "bullfinch",
+   "b": "southerncross"
+  },
+  {
+   "a": "bullfinch",
+   "b": "boorabbin"
+  },
+  {
+   "a": "bullfinch",
+   "b": "jaurdi"
+  },
+  {
+   "a": "southerncross",
+   "b": "boorabbin"
+  },
+  {
+   "a": "southerncross",
+   "b": "forrestania"
+  },
+  {
+   "a": "boorabbin",
+   "b": "jaurdi"
+  },
+  {
+   "a": "boorabbin",
+   "b": "coolgardie"
+  },
+  {
+   "a": "boorabbin",
+   "b": "forrestania"
+  },
+  {
+   "a": "boorabbin",
+   "b": "norseman"
+  },
+  {
+   "a": "jaurdi",
+   "b": "coolgardie"
+  },
+  {
+   "a": "jaurdi",
+   "b": "menzies"
+  },
+  {
+   "a": "coolgardie",
+   "b": "menzies"
+  },
+  {
+   "a": "coolgardie",
+   "b": "norseman"
+  },
+  {
+   "a": "forrestania",
+   "b": "norseman"
+  }
+ ],
+ "features": [
+  {
+   "type": "city",
+   "name": "Perth",
+   "lon": 115.86,
+   "lat": -31.95
+  },
+  {
+   "type": "city",
+   "name": "Northam",
+   "lon": 116.67,
+   "lat": -31.65
+  },
+  {
+   "type": "city",
+   "name": "Moora",
+   "lon": 116.0,
+   "lat": -30.64
+  },
+  {
+   "type": "city",
+   "name": "Three Springs",
+   "lon": 115.76,
+   "lat": -29.53
+  },
+  {
+   "type": "city",
+   "name": "Dalwallinu",
+   "lon": 116.66,
+   "lat": -30.28
+  },
+  {
+   "type": "city",
+   "name": "Wongan Hills",
+   "lon": 116.72,
+   "lat": -30.89
+  },
+  {
+   "type": "city",
+   "name": "Mukinbudin",
+   "lon": 118.207,
+   "lat": -30.914
+  },
+  {
+   "type": "city",
+   "name": "Campion",
+   "lon": 118.5,
+   "lat": -31.029
+  },
+  {
+   "type": "city",
+   "name": "Nungarin",
+   "lon": 118.101,
+   "lat": -31.187
+  },
+  {
+   "type": "city",
+   "name": "Merredin",
+   "lon": 118.279,
+   "lat": -31.482
+  },
+  {
+   "type": "city",
+   "name": "Westonia",
+   "lon": 118.697,
+   "lat": -31.302
+  },
+  {
+   "type": "city",
+   "name": "Southern Cross",
+   "lon": 119.328,
+   "lat": -31.231
+  },
+  {
+   "type": "city",
+   "name": "Bullfinch",
+   "lon": 119.114,
+   "lat": -30.986
+  },
+  {
+   "type": "city",
+   "name": "Coolgardie",
+   "lon": 121.17,
+   "lat": -30.95
+  },
+  {
+   "type": "city",
+   "name": "Narrogin",
+   "lon": 117.18,
+   "lat": -32.93
+  },
+  {
+   "type": "city",
+   "name": "Kellerberrin",
+   "lon": 117.72,
+   "lat": -31.63
+  },
+  {
+   "type": "city",
+   "name": "Bruce Rock",
+   "lon": 118.15,
+   "lat": -31.88
+  },
+  {
+   "type": "city",
+   "name": "Corrigin",
+   "lon": 117.87,
+   "lat": -32.33
+  },
+  {
+   "type": "battle",
+   "name": "Damm bei Campion 1932",
+   "lon": 118.55,
+   "lat": -31.0
+  },
+  {
+   "type": "river",
+   "name": "Avon",
+   "points": [
+    [
+     117.2,
+     -32.4
+    ],
+    [
+     116.95,
+     -32.1
+    ],
+    [
+     116.77,
+     -31.89
+    ],
+    [
+     116.67,
+     -31.65
+    ],
+    [
+     116.35,
+     -31.55
+    ],
+    [
+     116.05,
+     -31.75
+    ],
+    [
+     115.86,
+     -31.95
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,798 @@
+{
+  "scenario": "emukrieg",
+  "checked": "2026-12-21",
+  "method": "Desk research on 21 December 2026. Trove and Historic Hansard blocked direct automated access; the block was not circumvented. Articles from those sites were read as text extracts returned by web search, partly with scanning errors. Reprints in WAtoday and SMH, and ParlInfo pages, were also read as search extracts. Scientific American, MeatEater, Evidiant, the Substack essay, the Walgoolan page, the DPIRD fence page and Wikipedia were fetched directly. Johnson 2006 is paywalled: only the abstract and quotations by others were seen. Britannica blocks automated access and is not used as evidence.",
+  "claims": [
+    {
+      "id": "c01",
+      "claim": "About 5,030 returned soldiers received farms in Western Australia, many on marginal land; nearly 100 settlers, mostly veterans, took up land around Walgoolan.",
+      "used_in": "dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Bec Crew, \"The Great Emu War\" (2014), quoting Johnson",
+          "publisher": "Scientific American",
+          "kind": "press",
+          "url": "https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/",
+          "says": "About 5,030 ex-soldiers were given plots, some in marginal areas."
+        },
+        {
+          "title": "Walgoolan",
+          "publisher": "Ghost Towns of Western Australia",
+          "kind": "archive",
+          "url": "https://ghostswa.au/walgoolan/",
+          "says": "Nearly 100 settlers, most of them veterans, farmed around Walgoolan."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Crew words the 5,030 as covering \"all states\"; other accounts give about 5,000 for Western Australia."
+    },
+    {
+      "id": "c02",
+      "claim": "Farmers were urged in 1930 to grow more wheat and were offered 4 shillings a bushel; the Senate rejected the bill and they received about 20 pence.",
+      "used_in": "dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "\"The Wheat Crisis of the 1930s\"",
+          "publisher": "ANU Press",
+          "kind": "scholarly",
+          "url": "https://press-files.anu.edu.au/downloads/press/p223611/pdf/ch056.pdf",
+          "says": "Guarantee of 48 pence failed; farmers received approximately 20 pence."
+        },
+        {
+          "title": "Year Book Australia 1934, chapter XIX",
+          "publisher": "Australian Bureau of Statistics",
+          "kind": "primary",
+          "url": "https://www.ausstats.abs.gov.au/ausstats/free.nsf/0/F726FF466E4A5ADCCA2573AD0020062E/$File/13010_1934%20section%2019.pdf",
+          "says": "Average Melbourne price fell from 5s 2d (1928) to about 2s 5d (1931)."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c03",
+      "claim": "Campion townsite was gazetted in 1928 and named after Governor Sir William Campion; its farmers were involved in the wheat growers' protest and the 1932 wheat strike.",
+      "used_in": "dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "Campion townsite, heritage inventory",
+          "publisher": "inHerit, State of Western Australia",
+          "kind": "archive",
+          "url": "https://inherit.dplh.wa.gov.au/public/inventory/details/d74c676f-9a29-4b73-89f4-9d81cc6f8060",
+          "says": "Gazetted 28 March 1928; Campion farmers joined the protest that led to the Wheatgrowers' Union and the 1932 strike."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Single official source."
+    },
+    {
+      "id": "c04",
+      "claim": "Emus were protected by the Game Act and were declared vermin in Western Australia in 1922.",
+      "used_in": "dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "J. L. Long and T. J. Tozer, \"Migratory movements of emus and control efforts\" (1964)",
+          "publisher": "Journal of Agriculture, WA",
+          "kind": "scholarly",
+          "url": "https://library.dpird.wa.gov.au/cgi/viewcontent.cgi?article=3606&context=journal_agriculture4",
+          "says": "Emu first declared vermin in 1922."
+        },
+        {
+          "title": "Bec Crew, \"The Great Emu War\" (2014), quoting Johnson",
+          "publisher": "Scientific American",
+          "kind": "press",
+          "url": "https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/",
+          "says": "Protected until 1922, then reclassified as vermin."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Robin gives 1923 for the area north of 30 degrees south."
+    },
+    {
+      "id": "c05",
+      "claim": "In spring 1932 thousands of emus came from the dry interior into the outer wheat belt, damaging crops and rabbit-proof fences.",
+      "used_in": "dossier.md Vorgeschichte",
+      "sources": [
+        {
+          "title": "House of Representatives, 9 November 1932, p. 2167",
+          "publisher": "ParlInfo, Parliament of Australia",
+          "kind": "primary",
+          "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22hansard80%2Fhansardr80%2F1932-11-09%2F0055%22",
+          "says": "Thousands of emus were damaging fences and devastating crops by rolling on them."
+        },
+        {
+          "title": "\"Attack on Emus\", The Argus, 12 November 1932",
+          "publisher": "Trove via Internet Archive (search extract)",
+          "kind": "press",
+          "url": "https://web.archive.org/web/20181225015626/https:/trove.nla.gov.au/newspaper/article/4508317",
+          "says": "Heat and lack of water inland brought emus in thousands."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c06",
+      "claim": "The number of 20,000 emus is an estimate; the press of the time also gave about 10,000.",
+      "used_in": "dossier.md Streitfragen",
+      "sources": [
+        {
+          "title": "\"Lewis Guns Opens Fire on Emu Hordes\" (satire), Mirror (Perth), 5 November 1932, p. 5",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article75623490.txt",
+          "says": "Some 20,000 strong."
+        },
+        {
+          "title": "\"Lewis Gun Party's Poor Bag\" and \"Birds Beat a Retreat\", The Age, 4 and 7 November 1932 (reprint 2022)",
+          "publisher": "WAtoday",
+          "kind": "press",
+          "url": "https://www.watoday.com.au/national/western-australia/from-the-archives-1932-the-great-emu-war-begins-20221027-p5bth1.html",
+          "says": "Ranks estimated at about 10,000."
+        }
+      ],
+      "status": "disputed",
+      "note": "The Mirror piece is satire but shows the figure was current in 1932."
+    },
+    {
+      "id": "c07",
+      "claim": "A deputation of soldier settlers asked Defence Minister Sir George Pearce for Lewis guns; he agreed on condition that soldiers fired them and that the Commonwealth paid nothing.",
+      "used_in": "dossier.md Vorgeschichte; Die Seiten",
+      "sources": [
+        {
+          "title": "Senate, 18 November 1932, \"Destruction of Emus\"",
+          "publisher": "Historic Hansard",
+          "kind": "primary",
+          "url": "https://historichansard.net/senate/1932/19321118_senate_13_137/",
+          "says": "Pearce: three members of the permanent forces, State to give fares and pay for ammunition, no extra pay."
+        },
+        {
+          "title": "House of Representatives, 9 November 1932, p. 2167",
+          "publisher": "ParlInfo, Parliament of Australia",
+          "kind": "primary",
+          "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22hansard80%2Fhansardr80%2F1932-11-09%2F0055%22",
+          "says": "Deputation of soldier settlers; costs borne by State and settlers jointly."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c08",
+      "claim": "Major G. P. W. Meredith, Sergeant S. McMurray and Gunner J. O'Halloran arrived at Campion on 2 November 1932 with two Lewis guns and 10,000 rounds; the first shots were fired at noon by McMurray.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "\"Emu War Opens\", News (Adelaide), 3 November 1932, p. 10",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article128942100.txt",
+          "says": "First shot at noon by Sgt. McMurray, O'Halloran second man; 50 pounds for 10,000 rounds."
+        },
+        {
+          "title": "\"Lewis Gun Party's Poor Bag\" and \"Birds Beat a Retreat\", The Age, 4 and 7 November 1932 (reprint 2022)",
+          "publisher": "WAtoday",
+          "kind": "press",
+          "url": "https://www.watoday.com.au/national/western-australia/from-the-archives-1932-the-great-emu-war-begins-20221027-p5bth1.html",
+          "says": "Truck with two Lewis guns, Meredith, McMurray, O'Halloran."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c09",
+      "claim": "Meredith (1887-1975) was born in Swansea, Tasmania, commanded the artillery in Western Australia from 1932 and ended as a brigadier.",
+      "used_in": "dossier.md Die Seiten",
+      "sources": [
+        {
+          "title": "Brigadier Gwynydd Purves Wynn-Aubrey Meredith (obituary)",
+          "publisher": "Royal Australian Artillery Historical Company",
+          "kind": "archive",
+          "url": "https://artilleryhistory.org/gunners_past_and_present/obituaries/obituaries_m/meredeth_gwynydd_purves_wynn.html",
+          "says": "Born 19 April 1887 Swansea, Tasmania; died 5 May 1975."
+        },
+        {
+          "title": "Brigadier Gwynydd Meredith",
+          "publisher": "Harbour Trust",
+          "kind": "archive",
+          "url": "https://www.harbourtrust.gov.au/discover-and-learn/harbour-history/historical-people-and-landmarks/brigadier-gwynydd-meredith/",
+          "says": "Born in Swansea, Tasmania, 1887; brigadier."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Cook and Jovanovic wrongly place Swansea in Wales."
+    },
+    {
+      "id": "c10",
+      "claim": "Before the soldiers came, settlers chased emus with a lorry and sticks, and boys on bicycles killed 27 in one morning.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "\"Emu War Opens\", News (Adelaide), 3 November 1932, p. 10",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article128942100.txt",
+          "says": "Lorry with men on the running board; boys on bicycles killed 27 in one morning."
+        },
+        {
+          "title": "\"Lewis Gun Party's Poor Bag\" and \"Birds Beat a Retreat\", The Age, 4 and 7 November 1932 (reprint 2022)",
+          "publisher": "WAtoday",
+          "kind": "press",
+          "url": "https://www.watoday.com.au/national/western-australia/from-the-archives-1932-the-great-emu-war-begins-20221027-p5bth1.html",
+          "says": "Birds could earlier be run down by cars and even by boys on bicycles."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c11",
+      "claim": "On 2 November about 40 to 50 emus were sighted near Campion; six to about twelve were killed on the first day.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "\"Emu War Opens\", News (Adelaide), 3 November 1932, p. 10",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article128942100.txt",
+          "says": "Flock of about 40; half a dozen hit at 1,400 yards."
+        },
+        {
+          "title": "\"Lewis Gun Party's Poor Bag\" and \"Birds Beat a Retreat\", The Age, 4 and 7 November 1932 (reprint 2022)",
+          "publisher": "WAtoday",
+          "kind": "press",
+          "url": "https://www.watoday.com.au/national/western-australia/from-the-archives-1932-the-great-emu-war-begins-20221027-p5bth1.html",
+          "says": "Only a dozen or so deaths on the first day."
+        }
+      ],
+      "status": "confirmed",
+      "note": "ABC cites a figure of 20."
+    },
+    {
+      "id": "c12",
+      "claim": "Military headquarters ordered 100 emu skins for the feathers on light horsemen's hats.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "\"Machine Guns Sent Against Emu Pests\", The Argus, 3 November 1932, p. 2",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article2315329.txt",
+          "says": "Orders from military headquarters in Sydney for 100 emu skins, feathers for hats worn by light horsemen."
+        },
+        {
+          "title": "\"Lewis Guns Opens Fire on Emu Hordes\" (satire), Mirror (Perth), 5 November 1932, p. 5",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article75623490.txt",
+          "says": "Satire of 5 November jokes about feathers for light horsemen's hats."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Whether the skins were delivered is not known."
+    },
+    {
+      "id": "c13",
+      "claim": "About 50 settlers and a Fox Movietone cameraman were present; the film appeared as a newsreel on 5 January 1933.",
+      "used_in": "dossier.md Verlauf; Folgen",
+      "sources": [
+        {
+          "title": "Peter Simmons, essay with quotations from the 1932 newspapers (2026)",
+          "publisher": "Substack",
+          "kind": "press",
+          "url": "https://plutarchtx.substack.com/p/australia-sent-machine-guns-against",
+          "says": "Quotes West Australian, 3 November 1932, on some fifty settlers and the Fox Movietone photographer."
+        },
+        {
+          "title": "\"Western Australia Makes War on Emus\", British Movietone News 187A, 5 January 1933",
+          "publisher": "Learning on Screen",
+          "kind": "archive",
+          "url": "https://learningonscreen.ac.uk/newsonscreen/search/index.php/story/3998",
+          "says": "British Movietone News issue 187A, 5 January 1933, with shot list."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The West Australian article was seen only in quotation. That Pearce himself sent the cameraman is not documented here."
+    },
+    {
+      "id": "c14",
+      "claim": "On 3 November nine cars followed the guns; 150 rounds at a group of thirty a mile away killed none outright.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "\"Lewis Gun Party's Poor Bag\" and \"Birds Beat a Retreat\", The Age, 4 and 7 November 1932 (reprint 2022)",
+          "publisher": "WAtoday",
+          "kind": "press",
+          "url": "https://www.watoday.com.au/national/western-australia/from-the-archives-1932-the-great-emu-war-begins-20221027-p5bth1.html",
+          "says": "Nine cars followed the lorry; 150 rounds, no birds killed outright."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Single contemporary report."
+    },
+    {
+      "id": "c15",
+      "claim": "At dawn on 4 November the gunners lay at a dam: about 50 birds came within 50 yards and three fell; a flock of about 1,000 stayed 1,200 yards away and fled when fired on.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "\"Not Easy to Kill Emus\", 5 November 1932",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/article/247321207",
+          "says": "Three dropped at 50 yards; about 1,000 birds did not come within 1,200 yards."
+        },
+        {
+          "title": "Peter Simmons, essay with quotations from the 1932 newspapers (2026)",
+          "publisher": "Substack",
+          "kind": "press",
+          "url": "https://plutarchtx.substack.com/p/australia-sent-machine-guns-against",
+          "says": "Quotes Telegraph (Brisbane), 7 November 1932, on the flock of a thousand at 1,200 yards."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Conflicts with the later story, see next claim."
+    },
+    {
+      "id": "c16",
+      "claim": "In the well-known version the gun jammed on 4 November after about twelve of 1,000 emus had fallen at close range.",
+      "used_in": "dossier.md Verlauf; Streitfragen",
+      "sources": [
+        {
+          "title": "Adrian Burton, \"Tell me, mate, what were emus like?\", Frontiers in Ecology and the Environment 11/6 (2013)",
+          "publisher": "Ecological Society of America",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1890/1540-9295-11.6.336",
+          "says": "The gun jammed and only 12 birds fell."
+        },
+        {
+          "title": "Libby Robin, \"Emu: national symbols and ecological limits\", in Boom and Bust (2009), pp. 255-257",
+          "publisher": "ANU Open Research",
+          "kind": "scholarly",
+          "url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/c76f8ca1-5e83-4be7-981a-c7e9e2689bd0/content",
+          "says": "About 1,000 emus at a watering point, 12 shot before the gun jammed."
+        },
+        {
+          "title": "\"Hardest Bird to Kill\", Daily News (Perth), 8 November 1932",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article82875055.txt",
+          "says": "Against: Meredith said nearly 2,000 rounds were fired without a single major stoppage."
+        }
+      ],
+      "status": "disputed",
+      "note": "The report of 5 November does not mention a jam. Faded Scrolls lists Western Mail, 10 November 1932, for the jam; not seen."
+    },
+    {
+      "id": "c17",
+      "claim": "A Lewis gun mounted on a truck chased about a dozen emus at 35 miles an hour; the birds kept a lead of about 60 yards and the gunners could not shoot.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "\"War on Emus. Lewis-gunners Kill 200\", Sydney Morning Herald, 8 November 1932 (reprint 2022)",
+          "publisher": "Sydney Morning Herald",
+          "kind": "press",
+          "url": "https://www.smh.com.au/national/from-the-archives-1932-first-shots-fired-in-the-emu-war-20221025-p5bsux.html",
+          "says": "35 miles an hour, lead of about 60 yards, impossible to shoot from the bumping vehicle."
+        },
+        {
+          "title": "\"The Great Emu War of 1932\" (2023), quoting Johnson and Meredith's report",
+          "publisher": "MeatEater",
+          "kind": "press",
+          "url": "https://www.themeateater.com/conservation/wildlife-management/the-great-emu-war-of-1932",
+          "says": "Not contradicted; quotes Meredith on 45 miles an hour."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c18",
+      "claim": "In a separate chase a killed emu became wedged in a vehicle's steering and the vehicle tore down part of a fence.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "Bec Crew, \"The Great Emu War\" (2014), quoting Johnson",
+          "publisher": "Scientific American",
+          "kind": "press",
+          "url": "https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/",
+          "says": "Corpse tangled in the steering; vehicle destroyed half a length of fence."
+        },
+        {
+          "title": "Vice-regal visit to zoo: Lord Huntingfield meets an emu (object text)",
+          "publisher": "Victorian Collections, City of Melbourne Libraries",
+          "kind": "archive",
+          "url": "https://victoriancollections.net.au/items/6a44a5bcf6043b089111636a",
+          "says": "Body wedged in the steering gear; half a chain of the rabbit proof fence down."
+        }
+      ],
+      "status": "probable",
+      "note": "Only later accounts seen; date not given. Half a chain is about 10 metres."
+    },
+    {
+      "id": "c19",
+      "claim": "Meredith said on 4 November 1932 that with a division of men who could carry bullets like the emus he would take on any army corps in the world.",
+      "used_in": "dossier.md Verlauf; Streitfragen",
+      "sources": [
+        {
+          "title": "\"Not Easy to Kill Emus\", 5 November 1932",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/article/247321207",
+          "says": "Quotes the remark."
+        },
+        {
+          "title": "\"The Great Emu War: Did Australia Really Lose to Birds?\" (extracts from 1932 newspapers)",
+          "publisher": "Evidiant",
+          "kind": "press",
+          "url": "https://evidiant.com/t/great-emu-war-1932",
+          "says": "Extract from Telegraph (Brisbane), 7 November 1932, with a similar wording."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c20",
+      "claim": "The comparison with tanks was printed on 10 November 1932; the comparison with Zulus was found only in the Sunday Herald of 5 July 1953.",
+      "used_in": "dossier.md Streitfragen",
+      "sources": [
+        {
+          "title": "Emu Wars: sources (quotes Western Mail, 10 November 1932)",
+          "publisher": "Google Sites",
+          "kind": "press",
+          "url": "https://sites.google.com/view/sources-emuwars/",
+          "says": "Quotes Western Mail, 10 November 1932: \"invulnerability of tanks\", without the Zulus."
+        },
+        {
+          "title": "Richard J. Cook and Srdan M. Jovanovic, \"The Emu Strikes Back\", Romanian Journal of Historical Studies 2/1 (2019)",
+          "publisher": "Academia.edu",
+          "kind": "scholarly",
+          "url": "https://www.academia.edu/72771008/The_Emu_Strikes_Back_An_Inquiry_Into_Australias_Peculiar_Military_Action_of_1932",
+          "says": "Quotes the 1953 article with tanks and Zulus."
+        }
+      ],
+      "status": "disputed",
+      "note": "Neither original was seen. The Western Mail text may continue beyond the quotation."
+    },
+    {
+      "id": "c21",
+      "claim": "Figures for the first week differ: about 200 birds with over 2,500 rounds, nearly 300 with 1,870 rounds, or 50 birds with over 2,500 rounds.",
+      "used_in": "dossier.md Verlauf; Streitfragen",
+      "sources": [
+        {
+          "title": "\"War on Emus. Lewis-gunners Kill 200\", Sydney Morning Herald, 8 November 1932 (reprint 2022)",
+          "publisher": "Sydney Morning Herald",
+          "kind": "press",
+          "url": "https://www.smh.com.au/national/from-the-archives-1932-first-shots-fired-in-the-emu-war-20221025-p5bsux.html",
+          "says": "Lewis-gunners kill 200; more than a quarter of 10,000 rounds used."
+        },
+        {
+          "title": "\"Hardest Bird to Kill\", Daily News (Perth), 8 November 1932",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article82875055.txt",
+          "says": "1,870 rounds, nearly 300 casualties."
+        },
+        {
+          "title": "Libby Robin, \"Emu: national symbols and ecological limits\", in Boom and Bust (2009), pp. 255-257",
+          "publisher": "ANU Open Research",
+          "kind": "scholarly",
+          "url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/c76f8ca1-5e83-4be7-981a-c7e9e2689bd0/content",
+          "says": "50 birds for more than 2,500 rounds."
+        }
+      ],
+      "status": "disputed",
+      "note": ""
+    },
+    {
+      "id": "c22",
+      "claim": "On 8 November 1932 Harold Thorby asked in the House who was responsible for this farce and who paid; Prime Minister Lyons said the Defence Department did not.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "House of Representatives, 8 November 1932, p. 2024",
+          "publisher": "ParlInfo, Parliament of Australia",
+          "kind": "primary",
+          "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22hansard80%2Fhansardr80%2F1932-11-08%2F0018%22",
+          "says": "Question and answer."
+        },
+        {
+          "title": "\"The Great Emu War: Did Australia Really Lose to Birds?\" (extracts from 1932 newspapers)",
+          "publisher": "Evidiant",
+          "kind": "press",
+          "url": "https://evidiant.com/t/great-emu-war-1932",
+          "says": "Extract from Sydney Morning Herald, 9 November 1932."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c23",
+      "claim": "Newspapers report that Rowley James asked about a medal and A. E. Green replied that the emus had won every round so far; the Hansard page does not contain this.",
+      "used_in": "dossier.md Verlauf; Streitfragen",
+      "sources": [
+        {
+          "title": "\"The Great Emu War: Did Australia Really Lose to Birds?\" (extracts from 1932 newspapers)",
+          "publisher": "Evidiant",
+          "kind": "press",
+          "url": "https://evidiant.com/t/great-emu-war-1932",
+          "says": "Extract from Sydney Morning Herald, 9 November 1932, with both remarks."
+        },
+        {
+          "title": "House of Representatives, 8 November 1932, p. 2024",
+          "publisher": "ParlInfo, Parliament of Australia",
+          "kind": "primary",
+          "url": "https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id%3A%22hansard80%2Fhansardr80%2F1932-11-08%2F0018%22",
+          "says": "Records only Thorby and Lyons."
+        }
+      ],
+      "status": "confirmed",
+      "note": "James and Green were both federal members. The remark that the emus themselves should get the medal is a later paraphrase."
+    },
+    {
+      "id": "c24",
+      "claim": "Pearce ordered the withdrawal on 8 November because of press reports of poor results; the order was carried out in Perth on 9 November.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "Senate, 18 November 1932, \"Destruction of Emus\"",
+          "publisher": "Historic Hansard",
+          "kind": "primary",
+          "url": "https://historichansard.net/senate/1932/19321118_senate_13_137/",
+          "says": "Withdrew the guns, assuming the press paragraphs to be correct."
+        },
+        {
+          "title": "\"Emu War Over\", Daily News (Perth), 9 November 1932",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article82880800.txt",
+          "says": "Brigadier Martyn received the order and withdrew the gunners."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c25",
+      "claim": "The settlers telegraphed that the gunners must stay, and Premier Sir James Mitchell protested; Pearce announced the return on Friday 11 November.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "\"Emu War Over\", Daily News (Perth), 9 November 1932",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article82880800.txt",
+          "says": "Telegram signed Dixon."
+        },
+        {
+          "title": "\"Attack on Emus\", The Argus, 12 November 1932",
+          "publisher": "Trove via Internet Archive (search extract)",
+          "kind": "press",
+          "url": "https://web.archive.org/web/20181225015626/https:/trove.nla.gov.au/newspaper/article/4508317",
+          "says": "Canberra, Friday: return approved, 300 emus killed, representations by the premier."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Often dated 12 November, the day of publication."
+    },
+    {
+      "id": "c26",
+      "claim": "From 13 November the guns were back; about 40 emus fell in two days, by 2 December about 100 a week, until the recall on 10 December.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "Emu War",
+          "publisher": "English Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Emu_War",
+          "says": "Cites Johnson for 13 and 15 November, 2 and 10 December."
+        },
+        {
+          "title": "\"The Great Emu War of 1932\" (2023), quoting Johnson and Meredith's report",
+          "publisher": "MeatEater",
+          "kind": "press",
+          "url": "https://www.themeateater.com/conservation/wildlife-management/the-great-emu-war-of-1932",
+          "says": "About twenty on the first day, about 100 a week by 2 December, end on 10 December."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Both depend on Johnson 2006."
+    },
+    {
+      "id": "c27",
+      "claim": "Meredith reported 986 definite kills with 9,860 rounds and a further 2,500 birds dead of wounds; nobody counted independently.",
+      "used_in": "dossier.md Verlauf; Streitfragen",
+      "sources": [
+        {
+          "title": "\"The Great Emu War of 1932\" (2023), quoting Johnson and Meredith's report",
+          "publisher": "MeatEater",
+          "kind": "press",
+          "url": "https://www.themeateater.com/conservation/wildlife-management/the-great-emu-war-of-1932",
+          "says": "986 definite kills, exactly a tenth of the rounds."
+        },
+        {
+          "title": "Emu War",
+          "publisher": "English Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Emu_War",
+          "says": "986, 9,860 and 2,500, citing Johnson; calls the figures disputed."
+        }
+      ],
+      "status": "disputed",
+      "note": "Always attribute to Meredith."
+    },
+    {
+      "id": "c28",
+      "claim": "On 18 November 1932 Pearce defended the guns in the Senate, and Senator Dunn called him the minister for the emu war.",
+      "used_in": "dossier.md Verlauf",
+      "sources": [
+        {
+          "title": "Senate, 18 November 1932, \"Destruction of Emus\"",
+          "publisher": "Historic Hansard",
+          "kind": "primary",
+          "url": "https://historichansard.net/senate/1932/19321118_senate_13_137/",
+          "says": "Pearce's defence, and the presence of an animal protection officer."
+        },
+        {
+          "title": "\"Attack on Emus\", Riverine Herald, 19 November 1932, p. 2",
+          "publisher": "Trove, National Library of Australia",
+          "kind": "press",
+          "url": "https://trove.nla.gov.au/newspaper/rendition/nla.news-article116591334.txt",
+          "says": "Dunn aroused laughter with the title."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c29",
+      "claim": "In December 1933 the Senate discussed a 24 pound ammunition bill sent to D. J. O'Leary of Walgoolan and his 900 pound counter-claim.",
+      "used_in": "dossier.md Folgen",
+      "sources": [
+        {
+          "title": "Senate, 6 December 1933, \"Destruction of Emus\"",
+          "publisher": "Historic Hansard",
+          "kind": "primary",
+          "url": "https://historichansard.net/senate/1933/19331206_senate_13_143/",
+          "says": "Senator E. B. Johnston's question of 6 December 1933."
+        },
+        {
+          "title": "Richard J. Cook and Srdan M. Jovanovic, \"The Emu Strikes Back\", Romanian Journal of Historical Studies 2/1 (2019)",
+          "publisher": "Academia.edu",
+          "kind": "scholarly",
+          "url": "https://www.academia.edu/72771008/The_Emu_Strikes_Back_An_Inquiry_Into_Australias_Peculiar_Military_Action_of_1932",
+          "says": "Quotes the same question, but dates it to 1932."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The Hansard date is 1933."
+    },
+    {
+      "id": "c30",
+      "claim": "Western Australia voted on 8 April 1933 by 66.23 per cent to leave the federation; Mitchell lost office the same day.",
+      "used_in": "dossier.md Vorgeschichte; Folgen",
+      "sources": [
+        {
+          "title": "1933 Western Australian secession referendum",
+          "publisher": "English Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/1933_Western_Australian_secession_referendum",
+          "says": "66.23 per cent for secession; held with the state election that Mitchell lost."
+        }
+      ],
+      "status": "confirmed",
+      "note": "That the emu operation was meant to calm secessionists is an interpretation, not a documented reason."
+    },
+    {
+      "id": "c31",
+      "claim": "Bounties were paid on 57,034 emus in six months; the year is given as 1934 or 1935.",
+      "used_in": "dossier.md Folgen; Streitfragen",
+      "sources": [
+        {
+          "title": "Libby Robin, \"Emu: national symbols and ecological limits\", in Boom and Bust (2009), pp. 255-257",
+          "publisher": "ANU Open Research",
+          "kind": "scholarly",
+          "url": "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/c76f8ca1-5e83-4be7-981a-c7e9e2689bd0/content",
+          "says": "57,034 birds in six months in 1935."
+        },
+        {
+          "title": "Emu War",
+          "publisher": "English Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Emu_War",
+          "says": "57,034 in 1934, citing the same book."
+        },
+        {
+          "title": "J. L. Long and T. J. Tozer, \"Migratory movements of emus and control efforts\" (1964)",
+          "publisher": "Journal of Agriculture, WA",
+          "kind": "scholarly",
+          "url": "https://library.dpird.wa.gov.au/cgi/viewcontent.cgi?article=3606&context=journal_agriculture4",
+          "says": "56,204 beaks in six months in the 1935-36 invasion."
+        }
+      ],
+      "status": "disputed",
+      "note": "Safe wording: in the mid-1930s."
+    },
+    {
+      "id": "c32",
+      "claim": "Farmers asked for military help again in 1934, 1943 and 1948 and were refused.",
+      "used_in": "dossier.md Folgen",
+      "sources": [
+        {
+          "title": "Amy Linsell, \"Environmental issues from the not so distant past\" (2022)",
+          "publisher": "National Archives of Australia",
+          "kind": "archive",
+          "url": "https://www.naa.gov.au/blog/environmental-issues-not-so-distant-past",
+          "says": "Requests in 1934, 1943 and 1948 refused."
+        },
+        {
+          "title": "Emu War",
+          "publisher": "English Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Emu_War",
+          "says": "Same years, citing Johnson."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c33",
+      "claim": "Between 1945 and 1960 about 284,700 emus were killed in Western Australia.",
+      "used_in": "dossier.md Folgen",
+      "sources": [
+        {
+          "title": "\"The Great Emu War of 1932\" (2023), quoting Johnson and Meredith's report",
+          "publisher": "MeatEater",
+          "kind": "press",
+          "url": "https://www.themeateater.com/conservation/wildlife-management/the-great-emu-war-of-1932",
+          "says": "284,704 birds, 1945 to 1960."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Australian Geographic gives around 284,700."
+    },
+    {
+      "id": "c34",
+      "claim": "The rabbit-proof fences were built between 1902 and 1907 (work from 1901); No. 1 ran through Burracoppin. The State Barrier Fence is now 1,650 km long and holds back emus and wild dogs.",
+      "used_in": "dossier.md Vorgeschichte; Folgen",
+      "sources": [
+        {
+          "title": "State Barrier Fence",
+          "publisher": "Department of Primary Industries and Regional Development, WA",
+          "kind": "primary",
+          "url": "https://www.dpird.wa.gov.au/businesses/pests-weeds-and-diseases/control-methods/state-barrier-fence/",
+          "says": "Built 1902-1907; 1,650 km; emus and wild dogs."
+        },
+        {
+          "title": "J. S. Crawford, History of the state vermin barrier fences (1969)",
+          "publisher": "Department of Agriculture, WA",
+          "kind": "archive",
+          "url": "https://library.dpird.wa.gov.au/cgi/viewcontent.cgi?article=1013&context=reports",
+          "says": "No. 1 fence 1,139 miles, depot at Burracoppin."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "c35",
+      "claim": "In 1976 a great emu migration was stopped at the fence; tens of thousands of birds were destroyed.",
+      "used_in": "dossier.md Folgen",
+      "sources": [
+        {
+          "title": "M. Sexton, \"Emus on the move: 1976\"",
+          "publisher": "Journal of Agriculture, WA",
+          "kind": "scholarly",
+          "url": "https://library.dpird.wa.gov.au/cgi/viewcontent.cgi?article=2375&context=journal_agriculture4",
+          "says": "50,000 birds estimated in mid June 1976; 70,000 destroyed."
+        }
+      ],
+      "status": "confirmed",
+      "note": "A later report to the State parliament says at least 90,000."
+    }
+  ]
+}

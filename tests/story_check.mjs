@@ -42,7 +42,9 @@ for (const [name, p] of Object.entries(pictures)) {
   const died = [...p.by.matchAll(/–(\d{4})\)/g)].map(m => +m[1]);
   // nobody knows when the maker died, but the work is older than 1900 (its own year says so) and an archive has it: anonymous, or by someone who had grown up by then
   const old = /^Werk vor 1900, (Urheber unbekannt|Lebensdaten des Urhebers unbekannt|der Fotograf ist 18\d\d geboren)/.test(p.basis) && Math.max(...(p.date.match(/\d{4}/g) || [9999]).map(Number)) < 1900 && / \/ Wikimedia Commons$/.test(p.where);
-  if (p.licence === 'PD' && !old && !/^(Dienstwerk der US-Bundesregierung|Werk vor 1700)/.test(p.basis)) check(died.length && died.every(y => y < new Date().getFullYear() - 70), name + ': every creator has been dead for more than 70 years');
+  // taken in Australia before 1946 by nobody knows whom: free there since 1996 at the latest, and so in the United States as well
+  const south = /^Australisches Foto vor 1946, Urheber unbekannt/.test(p.basis) && /^Unbekannt/.test(p.by) && Math.max(...(p.date.match(/\d{4}/g) || [9999]).map(Number)) < 1946;
+  if (p.licence === 'PD' && !old && !south && !/^(Dienstwerk der US-Bundesregierung|Werk vor 1700)/.test(p.basis)) check(died.length && died.every(y => y < new Date().getFullYear() - 70), name + ': every creator has been dead for more than 70 years');
 }
 for (const { id } of FILMS) {
   const film = json(id + '/film.json'), dir = json(id + '/direction.json'), map = await loadMap(id), part = existsSync(file(id + '/quellen.md')) ? readFileSync(file(id + '/quellen.md'), 'utf8') : '';

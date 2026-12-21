@@ -1,0 +1,118 @@
+{
+ "title": "Der Emu-Krieg",
+ "subtitle": "Drei Soldaten, zwei Gewehre und zwanzigtausend Emus, 1932",
+ "scenes": [
+  {
+   "title": "Land für Heimkehrer",
+   "place": "Weizengürtel, Westaustralien",
+   "date": "1919 bis 1932",
+   "sentences": [
+    "Nach dem Ersten Weltkrieg bekommen in Westaustralien rund 5000 heimgekehrte Soldaten Land.",
+    "Viele ihrer Farmen liegen am trockenen Rand des Weizengürtels.",
+    "In der Wirtschaftskrise ruft die Regierung nach mehr Weizen und stellt einen festen Preis in Aussicht.",
+    "Das Gesetz scheitert. Statt 48 Pence je Bushel gibt es etwa 20."
+   ]
+  },
+  {
+   "title": "Die Emus kommen",
+   "place": "Campion und Walgoolan",
+   "date": "Oktober 1932",
+   "sentences": [
+    "Wird es im Inneren trocken, ziehen Emus nach Südwesten, dem Wasser und dem Futter nach.",
+    "1932 kommen sie zu Tausenden in den Weizen. Geschätzt werden bis zu 20 000.",
+    "Sie fressen die Ähren und wälzen das Getreide nieder.",
+    "In den Kaninchenzaun reißen sie Löcher, und durch die Löcher kommen die Kaninchen."
+   ]
+  },
+  {
+   "title": "Die Bitte um Maschinengewehre",
+   "place": "Perth, Canberra und Campion",
+   "date": "Oktober 1932",
+   "sentences": [
+    "Die Siedler wehren sich zuerst selbst. Jungen auf Fahrrädern erschlagen an einem Morgen 27 Emus.",
+    "Dann bitten frühere Soldaten Verteidigungsminister Sir George Pearce um Lewis-Gewehre.",
+    "Pearce willigt ein: Schießen dürfen nur Soldaten, und den Bund darf es nichts kosten.",
+    "Noch bevor ein Schuss fällt, schreiben die Zeitungen vom Krieg gegen die Emus."
+   ]
+  },
+  {
+   "title": "Der erste Schuss",
+   "place": "Campion",
+   "date": "2. und 3. November 1932",
+   "sentences": [
+    "Am 2. November trifft das Kommando in Campion ein: drei Mann, zwei Lewis-Gewehre, 10 000 Schuss.",
+    "Major Meredith führt es, Sergeant McMurray und Kanonier O’Halloran bedienen die Gewehre.",
+    "Rund fünfzig Siedler und ein Kameramann der Wochenschau sehen zu, als McMurray feuert.",
+    "Die Emus sind über einen Kilometer entfernt. Höchstens zwölf fallen an diesem Tag.",
+    "Am nächsten Tag fahren neun Autos voller Zuschauer hinter den Gewehren her."
+   ]
+  },
+  {
+   "title": "Tausend Emus am Damm",
+   "place": "Farmland bei Campion",
+   "date": "4. bis 7. November 1932",
+   "sentences": [
+    "Am 4. November lauern die Soldaten am Morgen an einem Damm, der Tränke einer Farm.",
+    "Fünfzig Emus kommen heran, drei bleiben liegen. Dann erscheinen tausend und halten Abstand.",
+    "Meredith setzt ein Gewehr auf einen Lastwagen und jagt ihnen mit 35 Meilen in der Stunde nach.",
+    "Die Emus halten den Vorsprung, und auf dem holprigen Feld kommt der Schütze nicht zum Schuss."
+   ]
+  },
+  {
+   "title": "Rückzug und Rückkehr",
+   "place": "Canberra, Perth und Campion",
+   "date": "8. bis 13. November 1932",
+   "sentences": [
+    "Am 8. November fragt ein Abgeordneter im Parlament, wer für diese Farce verantwortlich sei.",
+    "Pearce ruft die Soldaten zurück.",
+    "Farmer Dixon telegrafiert aus Campion: Die Schützen müssen bleiben, die Emus kommen in Scharen.",
+    "Auch Premier Sir James Mitchell protestiert. Drei Tage später erlaubt Pearce die Rückkehr."
+   ]
+  },
+  {
+   "title": "Der zweite Einsatz",
+   "place": "Campion und Walgoolan",
+   "date": "13. November bis 10. Dezember 1932",
+   "sentences": [
+    "Ab dem 13. November schießen Merediths Männer wieder. In zwei Tagen fallen etwa vierzig Emus.",
+    "Anfang Dezember sind es rund hundert in der Woche.",
+    "Am 10. Dezember endet der Einsatz. Meredith meldet 986 tote Emus und 9860 Schuss.",
+    "Genau zehn Schuss für jeden Vogel. Nachgezählt hat niemand."
+   ]
+  },
+  {
+   "title": "Der Zaun bleibt",
+   "place": "Westaustralien",
+   "date": "1933 bis heute",
+   "sentences": [
+    "1933 soll Farmer O’Leary Munition bezahlen. Er verlangt 900 Pfund für seinen verlorenen Weizen.",
+    "Die Armee sei nicht auf ihrem Magen marschiert, schreibt er, sondern in seinem Auto.",
+    "Neue Gesuche um Soldaten lehnt die Regierung ab. Prämien für erlegte Emus und Zäune wirken stärker.",
+    "Heute hält ein 1650 Kilometer langer Zaun Emus und wilde Hunde vom Weizen fern.",
+    "Die Emus gibt es noch immer."
+   ]
+  }
+ ],
+ "names": {
+  "perth": "Perth",
+  "merredin": "Merredin",
+  "campion": "Campion",
+  "walgoolan": "Walgoolan",
+  "damm": "Damm",
+  "weizenguertel": "WEIZENGÜRTEL",
+  "goldfelder": "GOLDFELDER",
+  "lakemoore": "Lake Moore"
+ },
+ "pictures": {
+  "emukrieg-weizen": "Schulkinder im Weizen, Toodyay in Westaustralien, 1920er Jahre",
+  "emukrieg-rudel": "Emus im Busch, Aufnahme von 2015",
+  "emukrieg-zaun": "Totes Emu in einem Drahtzaun, um 1930",
+  "emukrieg-pearce": "Verteidigungsminister Sir George Pearce, 1927",
+  "emukrieg-lewis": "Australischer Soldat mit einem Lewis-Gewehr auf dem Sinai, 1916",
+  "emukrieg-traenke": "Ein Emu trinkt, Aufnahme von 2014",
+  "emukrieg-mitchell": "Sir James Mitchell, Premier von Westaustralien, um 1935",
+  "emukrieg-mann": "Mann mit einem erlegten Emu, Zeitungsfoto vom November 1932",
+  "emukrieg-barriere": "Der State Barrier Fence in Westaustralien, 2025",
+  "emukrieg-emu": "Emu, Aufnahme von 2020"
+ }
+}

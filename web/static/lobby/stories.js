@@ -21,6 +21,8 @@ export const SCENE = {
     alt: $t`Eine Gräfin kniet vor bewaffneten Bauern`, credit: 'Matthäus Merian, 1629' },
   kosovo: { picture: 'kukes', focus: '45% 60%', line: $t`Aufstand, Vertreibung und Luftkrieg auf dem Balkan.`,
     alt: $t`Flüchtlingslager vor hohen Bergen`, credit: 'Albinfo, 1999' },
+  emukrieg: { picture: 'rudel', focus: '50% 40%', line: $t`Zwei Maschinengewehre gegen zwanzigtausend Emus.`,
+    alt: $t`Vier Emus im Busch, eines blickt in die Kamera`, credit: 'Jim Bendon, 2015' },
   odyssee: { picture: 'polyphem', focus: '42% 50%', years: $t`Sage`, line: $t`Zehn Jahre Irrfahrt, und nur ein Weg nach Hause.`,
     alt: $t`Das Schiff des Odysseus im Morgenlicht vor der Insel des Kyklopen`, credit: 'J. M. W. Turner, 1829' },
   polo: { picture: 'abfahrt', focus: '60% 45%', line: $t`Von Venedig zum Großkhan, und übers Meer zurück.`,

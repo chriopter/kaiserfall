@@ -2,6 +2,29 @@
  "generator": "tools/build_map.py",
  "maps": [
   {
+   "id": "welt",
+   "title": "Schlacht um die Kontinente",
+   "war": "Ein erfundener Krieg um die ganze Erde",
+   "dates": "",
+   "grid": [
+    110,
+    48
+   ],
+   "landCells": 1713,
+   "inertCells": 0,
+   "regions": 42,
+   "groups": 6,
+   "borders": 83,
+   "landBorders": 62,
+   "seaBorders": 21,
+   "sides": 0,
+   "built": "2026-12-15T19:03:39Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": []
+  },
+  {
    "id": "weltkrieg",
    "title": "Der Erste Weltkrieg",
    "war": "Erster Weltkrieg",
@@ -147,6 +170,31 @@
     "region Erzstift Salzburg und obersteirisches Ennstal is large: 156 cells (median 32)"
    ],
    "notes": []
+  },
+  {
+   "id": "emukrieg",
+   "title": "Der Emu-Krieg",
+   "war": "Der große Emu-Krieg",
+   "dates": "November – Dezember 1932",
+   "grid": [
+    44,
+    41
+   ],
+   "landCells": 1753,
+   "inertCells": 0,
+   "regions": 35,
+   "groups": 6,
+   "borders": 86,
+   "landBorders": 86,
+   "seaBorders": 0,
+   "sides": 4,
+   "built": "2026-12-21T18:58:33Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": [
+    "region Lake Barlee: its point's cell is taken or water, seeded 1.0 cells away"
+   ]
   },
   {
    "id": "imjin",
@@ -468,29 +516,6 @@
     "region Gaudos (wohl Gozo): topped up from 3 to 7 cells",
     "region Ithaka: topped up from 6 to 7 cells"
    ]
-  },
-  {
-   "id": "welt",
-   "title": "Schlacht um die Kontinente",
-   "war": "Ein erfundener Krieg um die ganze Erde",
-   "dates": "",
-   "grid": [
-    110,
-    48
-   ],
-   "landCells": 1713,
-   "inertCells": 0,
-   "regions": 42,
-   "groups": 6,
-   "borders": 83,
-   "landBorders": 62,
-   "seaBorders": 21,
-   "sides": 0,
-   "built": "2026-12-15T19:03:39Z",
-   "checksPassed": true,
-   "errors": [],
-   "warnings": [],
-   "notes": []
   },
   {
    "id": "burg",
