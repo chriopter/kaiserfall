@@ -347,11 +347,10 @@ const crest = t => { const [light, deep] = ARMS[t] || ['none', 'none'], n = el('
  *  free power to lead it */
 function place(x, i) {
   const s = x?.person, b = x?.bot, me = s && s.seat === seat, war = room.mode === 'scenario', key = 'seat' + i, can = seat === 0 && !s, free = !s && !b, move = x?.free && war && seat > 0 && conf().chairs;
-  // what sits there is said in one word at the right end: you, a person, the CPU, nobody
-  const words = s && !s.present ? $t`gerade weg` : '';
-  const kind = me ? ['you', $t`Du`] : s ? ['human', $t`Spieler`] : b ? ['cpu', ''] : ['none', $t`Frei`];
-  const inner = [x ? dot(x.color) : el('i', 'nobody'), b ? face(b) : el('span', 'person', null, [s ? icon('person') : '']),
-    el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', null, words) : null]), el('span', 'side', x?.side ? $t(x.side) : ''), b ? el('span', 'kind cpu', null, [level(b)]) : el('span', 'kind ' + kind[0], kind[1])];
+  // the strength is worn as an order is: six lozenges in an arc under the face; what may be changed has its arrow right behind the name
+  const words = me ? $t`Du` : s && !s.present ? $t`gerade weg` : '', worn = b && level(b); if (worn) worn.className = 'arc';
+  const inner = more => [x ? dot(x.color) : el('i', 'nobody'), el('span', 'head', null, [b ? face(b) : el('span', 'person', null, [s ? icon('person') : '']), worn || '']),
+    el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', me ? 'you' : null, words) : null]), more ? el('i', 'fold') : '', el('span', 'side', x?.side ? $t(x.side) : '')];
   const n = el('li', 'place field' + (s && !s.present ? ' away' : '') + (free ? ' free' : '')), side = () => {
     if (war && !conf().sides || !x) return;
     const at = 'team' + x.key, may = leads() || me && !conf().auto, who = s ? $name(s.name) : b ? x.called : $t`Freier Platz`;
@@ -366,11 +365,11 @@ function place(x, i) {
     n.append(list);
   };
   if (s) {
-    n.append(el('div', 'sit', null, inner));
+    n.append(el('div', 'sit', null, inner(false)));
     if (seat === 0 && !me) { const out = el('button', 'x', '×'); out.type = 'button'; out.setAttribute('aria-label', $t`${$name(s.name)} vom Tisch nehmen`); side(); out.onclick = async () => { await api('/api/rooms/' + here.id + '/setup', { remove: s.seat }).catch(() => {}); news(); }; n.append(out); } else side();
     return n;
   }
-  const line = el('button', 'sit', null, [...inner, el('i', 'fold')]); line.type = 'button'; line.disabled = !can && !move; line.dataset.key = key;
+  const line = el('button', 'sit', null, inner(can || move)); line.type = 'button'; line.disabled = !can && !move; line.dataset.key = key;
   line.setAttribute('aria-haspopup', 'listbox'); line.setAttribute('aria-expanded', String(unfolded === key)); line.title = can ? $t`Platz besetzen` : move ? $t`Diese Macht führen` : ''; line.onclick = () => (move ? take(x.at) : fold(unfolded === key ? '' : key));
   n.append(line);
   if (can && unfolded === key) {
