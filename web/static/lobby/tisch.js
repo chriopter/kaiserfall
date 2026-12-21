@@ -352,8 +352,8 @@ function place(x, i) {
   const n = el('li', 'place field' + (s && !s.present ? ' away' : '') + (free ? ' free' : '')), side = () => {
     if (war && !conf().sides || !x) return;
     const at = 'team' + x.key, may = leads() || me && !conf().auto, called = t => (t === undefined ? $t`Kein Team` : $t`Team ${t + 1}`), who = s ? $name(s.name) : b ? x.called : $t`Freier Platz`;
-    const t = el('button', 'team' + (x.team === undefined ? ' none' : ''), null, [crest(x.team), el('b', null, called(x.team)), el('i', may ? 'fold' : '')]); t.type = 'button'; t.disabled = !may; t.dataset.key = at;
-    t.setAttribute('aria-haspopup', 'listbox'); t.setAttribute('aria-expanded', String(unfolded === at)); t.setAttribute('aria-label', who + ': ' + called(x.team)); t.onclick = () => fold(unfolded === at ? '' : at); n.append(t);
+    const t = el('button', 'team' + (x.team === undefined ? ' none' : ''), null, [crest(x.team), el('i', may ? 'fold' : '')]); t.type = 'button'; t.disabled = !may; t.dataset.key = at;
+    t.title = called(x.team); t.setAttribute('aria-haspopup', 'listbox'); t.setAttribute('aria-expanded', String(unfolded === at)); t.setAttribute('aria-label', who + ': ' + called(x.team)); t.onclick = () => fold(unfolded === at ? '' : at); n.append(t);
     if (!may || unfolded !== at) return;
     const list = choices($t`Team`, 'teams-of');
     for (const v of [...(war && x.team !== undefined ? [] : [undefined]), ...Array.from({ length: war ? conf().sides : 3 }, (_, i) => i)]) {
