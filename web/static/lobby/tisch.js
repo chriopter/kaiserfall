@@ -13,6 +13,7 @@ import { keepTable } from '/site/newroom.js?v=22';
 import { load as myGames } from '/site/mygames.js?v=22';
 import { LIST } from '/maps/list.js';
 import { WILD, isWorld, kindred, loadMap } from '/maps/index.js?v=10';
+import { ALLIANCES } from '/maps/alliances.js?v=1';
 import { SCENE, years } from './stories.js?v=49';
 import { corner } from './corner.js?v=1';
 import { aim, photo } from '/maps/photo.js?v=8';
@@ -186,7 +187,7 @@ function ask() {
     catch (e) { box.close(); said = e.status === 409 ? $t`Gerade hat sich am Tisch etwas geändert. Sieh kurz nach und starte noch einmal.` : $t`Nicht gestartet: ${e.message}`; await news(); }
   };
   box.append(el('h2', null, guests.length ? $t`Sind alle Menschen da?` : $t`Ohne Mitspieler starten?`),
-    el('ul', null, null, settled().filter(x => !x.neutral).map(x => el('li', x.person && !x.person.present ? 'away' : '', null, [dot(x.color), x.person ? $name(x.person.name) : x.called, el('small', null, [x.team === undefined ? '' : $t`Team ${x.team + 1}`, $t(x.side), x.bot ? $t`Computer` : x.person.present ? '' : $t`gerade weg`].filter(Boolean).join(' · '))]))),
+    el('ul', null, null, settled().filter(x => !x.neutral).map(x => el('li', x.person && !x.person.present ? 'away' : '', null, [dot(x.color), x.person ? $name(x.person.name) : x.called, el('small', null, [x.team === undefined ? '' : called(x.team), $t(x.side), x.bot ? $t`Computer` : x.person.present ? '' : $t`gerade weg`].filter(Boolean).join(' · '))]))),
     el('p', null, !lineup().some(x => x.free) ? $t`Nach dem Start kann niemand mehr dazukommen.` : room.mode === 'scenario' ? $t`Freie Plätze übernimmt der Computer. Nach dem Start kann niemand mehr dazukommen.` : $t`Freie Plätze bleiben leer. Nach dem Start kann niemand mehr dazukommen.`),
     el('div', 'row', null, [no, yes]));
   box.onclose = () => box.remove();
@@ -333,6 +334,8 @@ addEventListener('keydown', e => { if (e.key === 'Escape' && unfolded) { e.preve
 let played = null;
 const times = id => played?.get(id) || 0;
 myGames().then(list => { played = new Map(); for (const { room: r } of list) if (r.started) { const id = kindred(r.map); played.set(id, (played.get(id) || 0) + 1); } draw(); }).catch(() => {});
+/** what a team is called: in a war as history has it */
+const called = t => (room.mode === 'scenario' ? t === undefined ? $t`Ohne Bündnis` : ALLIANCES[room.map]?.[t] : '') || (t === undefined ? $t`Kein Team` : $t`Team ${t + 1}`);
 /** a team's coat of arms: a shield in its colour with its number; none: only its outline */
 const ARMS = [['#d8584c', '#7d241f'], ['#4c8ddb', '#1d3f70'], ['#4fae70', '#1c5433']];
 const crest = t => { const [light, deep] = ARMS[t] || ['none', 'none'], n = el('span', 'crest'); n.setAttribute('aria-hidden', 'true');
@@ -351,7 +354,7 @@ function place(x, i) {
     el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', null, words) : null]), el('span', 'side', x?.side ? $t(x.side) : ''), b ? el('span', 'kind cpu', null, [level(b)]) : el('span', 'kind ' + kind[0], kind[1])];
   const n = el('li', 'place field' + (s && !s.present ? ' away' : '') + (free ? ' free' : '')), side = () => {
     if (war && !conf().sides || !x) return;
-    const at = 'team' + x.key, may = leads() || me && !conf().auto, called = t => (t === undefined ? $t`Kein Team` : $t`Team ${t + 1}`), who = s ? $name(s.name) : b ? x.called : $t`Freier Platz`;
+    const at = 'team' + x.key, may = leads() || me && !conf().auto, who = s ? $name(s.name) : b ? x.called : $t`Freier Platz`;
     const t = el('button', 'team' + (x.team === undefined ? ' none' : ''), null, [crest(x.team), el('i', may ? 'fold' : '')]); t.type = 'button'; t.disabled = !may; t.dataset.key = at;
     t.title = called(x.team); t.setAttribute('aria-haspopup', 'listbox'); t.setAttribute('aria-expanded', String(unfolded === at)); t.setAttribute('aria-label', who + ': ' + called(x.team)); t.onclick = () => fold(unfolded === at ? '' : at); n.append(t);
     if (!may || unfolded !== at) return;
@@ -408,14 +411,13 @@ function open() {
   return el('div', 'field', null, [b]);
 }
 function invite() {
-  const url = location.origin + '/' + here.id, copy = el('button', null, null, [icon('copy')]); copy.type = 'button'; copy.dataset.key = 'copy'; copy.title = $t`Link kopieren`; copy.setAttribute('aria-label', copy.title);
-  copy.onclick = async () => {
-    try { await navigator.clipboard.writeText(url); copy.replaceChildren(icon('ok'), $t`Kopiert`); setTimeout(() => copy.replaceChildren(icon('copy')), 1800); }
+  const url = location.origin + '/' + here.id, link = el('button', 'link', null, [el('span', null, location.host + '/'), el('b', null, here.id), icon('copy')]); link.type = 'button'; link.dataset.key = 'copy'; link.title = $t`Link kopieren`; link.setAttribute('aria-label', $t`Link kopieren` + ': ' + url);
+  link.onclick = async () => {
+    if (navigator.share && matchMedia('(pointer: coarse)').matches) return navigator.share({ title: $t`Kaiserfall`, text: $t`Spiel mit mir Kaiserfall`, url }).catch(() => {});      // a phone has its own way to pass it on
+    try { await navigator.clipboard.writeText(url); link.classList.add('done'); link.lastChild.replaceWith(icon('ok')); link.append(el('i', null, $t`Kopiert`)); setTimeout(() => link.isConnected && link.replaceWith(invite()), 1800); }
     catch { prompt($t`Einladungslink`, url); }
   };
-  const box = el('div', 'invite', null, [copy]);
-  if (navigator.share && matchMedia('(pointer: coarse)').matches) { const s = el('button', null, $t`Teilen`); s.type = 'button'; s.dataset.key = 'share'; s.onclick = () => navigator.share({ title: $t`Kaiserfall`, text: $t`Spiel mit mir Kaiserfall`, url }).catch(() => {}); box.append(s); }
-  return box;
+  return link;
 }
 function comeIn() {
   if (freeSeats(room) < 1) return el('p', 'full', $t`Alle Plätze sind besetzt.`);
@@ -522,7 +524,7 @@ function everyMap(all, now, name, take) {
     if (wild) o.firstChild.style.backgroundImage = `url(${photo(WILD, true)})`; else { o.firstChild.alt = ''; aim(o.firstChild, x.id, { bottom: .27 }); }
     o.type = 'button'; o.title = SCENE[x.id].line || ''; o.onclick = () => { box.close(); take(x); }; if (x.id === now) o.setAttribute('aria-current', 'true'); return o;
   };
-  box.setAttribute('aria-label', $t`Alle Karten`); box.append(el('header', null, null, [el('h2', null, $t`Alle Karten`), shut]), el('div', 'maps', null, all.map(tile)));
+  box.setAttribute('aria-label', $t`Alle Karten`); box.append(el('header', null, null, [el('h2', null, $t`Alle Karten`), shut]), el('div', 'maps', null, [...all].sort((a, b) => (b.id === WILD) - (a.id === WILD)).map(tile)));
   box.onclick = e => { if (e.target === box) box.close(); }; box.onclose = () => box.remove(); document.body.append(box); box.showModal(); box.querySelector('[aria-current]')?.focus();
 }
 /** under the screen one row: three maps, the one that is played lit, and beside them the list of all and the dice */
@@ -565,13 +567,13 @@ function draw() {
   if (war && teams) table.sort((a, b) => (a.team ?? 9) - (b.team ?? 9));
   const vacant = table.filter(x => x.free).length, taken = table.length - vacant, all = against(table) < 2, enough = war ? !all : against(table.filter(x => !x.free)) > 1, waits = c.kind === 'turn' && vacant > 0;
   const count = war && teams ? versus([...Array(c.sides).keys()].map(t => table.filter(x => x.team === t).length)) : war ? '' : $t`${taken} von ${c.max}`;
-  clear(frame.state).append(el('i', 'pulse'), el('b', null, title), seat === 0 ? '' : el('span', null, seat === null ? $t`Du bist eingeladen` : $t`${$name(guests[0].name)} bereitet das Spiel vor`));
+  clear(frame.state).append(el('i', 'pulse'), invite(), seat === 0 ? '' : el('span', null, seat === null ? $t`Du bist eingeladen` : $t`${$name(guests[0].name)} bereitet das Spiel vor`));
   if (count) frame.state.title = count; else frame.state.removeAttribute('title');
   const free = war || c.chairs ? 0 : Math.max(0, c.max - table.length);
-  frame.entry.replaceChildren(...(seat === null ? [] : [open(), invite()]));
+  frame.entry.replaceChildren(...(seat === null ? [] : [open()]));
   clear(frame.who).append(
     beginning(m),
-    el('ul', null, null, [...table, ...Array(free).fill(null)].map(place)),
+    el('ul', null, null, [...table, ...Array(free).fill(null)].flatMap((x, i, all) => (war && teams && (!i || all[i - 1].team !== x.team) ? [el('li', 'union', called(x.team)), place(x, i)] : [place(x, i)]))),
     leads() && !war && c.max < 6 ? more() : '',
     seat === null ? comeIn() : '');
   frame.speak.hidden = seat === null; company(); tint(table);

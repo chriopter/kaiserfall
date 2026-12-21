@@ -130,14 +130,13 @@ html, body, canvas#board { cursor: url(./assets/cursor.png?v=12) 2 2, auto; }
 #dice .feed .skip { margin-top: 4px; font: 11px var(--sans); color: var(--bw-ink-quiet); }
 .die { width: 26px; height: 26px; } .die.lost { opacity: .38; } .die.lost rect { stroke-dasharray: 3 2; }
 
-/* the notices ("Einblendungen"): a stack under the bar at the right; window.bollwerk.toast() puts one there */
+/* the notices ("Einblendungen"), only to be read, every click goes through to the board: a stack under the bar at the right; window.bollwerk.toast() puts one there */
 #toasts { position: fixed; right: 10px; top: calc(var(--bar-h, 40px) + 8px); z-index: 6; display: flex; flex-direction: column; gap: 6px; align-items: flex-end;
           width: min(320px, calc(100vw - 70px)); pointer-events: none; }
-.toast { pointer-events: auto; display: flex; align-items: center; gap: 8px; max-width: 100%; box-sizing: border-box; padding: 6px 10px 6px 8px;
+.toast { pointer-events: none; display: flex; align-items: center; gap: 8px; max-width: 100%; box-sizing: border-box; padding: 6px 10px 6px 8px;
          background: var(--bw-pop); color: var(--text); border: 1px solid var(--bw-pop-edge); border-left: 5px solid var(--c, var(--gold)); font: 600 13px/1.3 var(--serif);
          box-shadow: 0 3px 10px rgba(0, 0, 0, .5); opacity: 0; transform: translateX(16px); transition: opacity .18s, transform .18s; }
 .toast.in { opacity: 1; transform: none; }
-.toast.go { cursor: pointer; }
 .toast .ti { flex: none; width: 18px; height: 18px; text-align: center; font: 700 15px/1 var(--serif); color: var(--c, var(--gold)); }
 .toast.old { display: none; }
 
@@ -1005,7 +1004,7 @@ button.primary { box-shadow: inset 0 1px #fff4d4, 0 2px 6px #0005; }
 }
 /* === what happens === some seconds at the right above, without boxes: a shade that runs out to the left, the player's colour at the edge */
 #reports #toasts { width: min(360px,calc(100vw - 24px)); gap: 3px; justify-content: flex-start; overflow: visible; } #reports .toast { justify-content: flex-end; width: 100%; padding: 5px 13px 5px 60px; gap: 9px; font: 400 16px/1.3 var(--display); text-align: right; color: #f6ecd6; text-shadow: 0 1px 2px #000,0 0 8px #000; background: linear-gradient(90deg,transparent,#05090ecc 45%,#05090ee6); border: 0; border-radius: 0; box-shadow: none; } #reports .toast .ti { order: 2; width: 17px; height: 17px; }
-#reports .toast[data-kind=event] { font-size: 14.5px; color: #cfd3d0; } #reports .toast[data-kind=event] .ti { display: none; } #reports .toast[data-kind=turn] { font-size: 21px; color: #ffdfa0; } #reports .toast.go:hover { color: #fff; }
+#reports .toast[data-kind=event] { font-size: 14.5px; color: #cfd3d0; } #reports .toast[data-kind=event] .ti { display: none; } #reports .toast[data-kind=turn] { font-size: 21px; color: #ffdfa0; }
 /* === a phone's title line === two rows: whose and what to do, with the signs; below it the numbers and the cards */
 @media (max-width:960px), (max-height:550px) {
   #bar:has(#identity) { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 4px 8px; height: auto; min-height: 0; padding: 6px 10px 7px; } .bar-left, .bar-right, .bar-mid { display: flex; align-items: center; min-width: 0; } .bar-left { gap: 10px; } .bar-right { gap: 0; } .bar-mid { grid-column: 1/-1; justify-content: space-between; gap: 10px; }

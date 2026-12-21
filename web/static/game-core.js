@@ -31,6 +31,7 @@
 import { $t, $name } from './lang/t.js';
 import * as MAPS from './maps/index.js?v=10';
 import { EDITION as NEWEST, inEdition } from './maps/edition.js?v=1';
+import { allianceOf } from './maps/alliances.js?v=1';
 import { grown } from './site/bonus.js?v=1';
 import { bot, BONUS, EVEN, FORMER, GROWTH, RELIEF, ROUNDS, SLOTS, SPOILS } from './site/bots.js?v=6';
 
@@ -316,7 +317,10 @@ function makeState(config, me, total) {
   // sides: who fights together (config.teams, per seat); everybody for himself without
   if (config.teams) {
     const order = [...new Set(players.filter(p => !p.neutral).map(p => config.teams[p.id] ?? p.id))].sort((a, b) => a - b);
-    for (const p of players) { p.team = config.teams[p.id] ?? p.id; if (!p.neutral) { p.side = order.indexOf(p.team) + 1; p.tag += ' · ' + $t`Team ${p.side}`; } }
+    if (scenario) { const ally = t => DATA.sides?.[players.find(p => !p.neutral && (config.teams[p.id] ?? p.id) === t).id]?.ally || 9; order.sort((a, b) => ally(a) - ally(b) || a - b); }      // numbered as at the table (lobby/tisch.js)
+    for (const p of players) { p.team = config.teams[p.id] ?? p.id; if (!p.neutral) p.side = order.indexOf(p.team) + 1; }
+    // what a side is called: in a war by its alliance, a power alone by its own name
+    for (const p of players) if (p.side) { const mates = players.filter(q => q.side === p.side); p.union = scenario && (allianceOf(MAP, mates.map(q => DATA.sides?.[q.id]?.ally)) || (mates.length === 1 ? p.name : '')) || $t`Team ${p.side}`; p.tag += ' · ' + p.union; }
   }
   const map = buildMap();
   return { map, terr: map.terr, players, cur: 0, phase: 'reinforce', left: 0, turnNo: 1, winner: null, log: [],
@@ -430,7 +434,7 @@ function tell(s, d) {
   else if (d.t === 'attack' && d.conquered) say(s, you(d.p) ? $t`Du eroberst ${T(d.to).name} von ${P(d.foe).name}` : you(d.foe) ? $t`${P(d.p).name} erobert ${T(d.to).name} von dir` : $t`${P(d.p).name} erobert ${T(d.to).name} von ${P(d.foe).name}`);
   else if (d.t === 'card' && you(d.p)) say(s, $t`Du erhältst eine Karte: ${d.card < s.terr.length ? T(d.card).name : $t`Joker`}`);
   else if (d.t === 'eliminated') say(s, you(d.p) ? $t`Du bist besiegt` : $t`${P(d.p).name} ist besiegt`);
-  else if (d.t === 'over') say(s, you(d.winner) ? $t`Du gewinnst das Spiel` : P(d.winner).side ? $t`Team ${P(d.winner).side} gewinnt das Spiel` : $t`${P(d.winner).name} gewinnt das Spiel`);
+  else if (d.t === 'over') say(s, you(d.winner) ? $t`Du gewinnst das Spiel` : P(d.winner).side ? $t`${P(d.winner).union}: Sieg` : $t`${P(d.winner).name} gewinnt das Spiel`);
   if (!s.quiet) emit(d);
 }
 

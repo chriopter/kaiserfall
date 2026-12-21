@@ -589,7 +589,7 @@ function refresh() {
       <span class="plus" title="${$t`Verstärkung`}">${p.alive ? '+' + G.reinforcements(state, p.id) : ''}</span>`;
     row.firstChild.style.background = p.color;
     const who = row.querySelector('em');                 // who leads it: a column of its own
-    if (p.side) { row.classList.toggle('first', before !== null && before !== p.side); before = p.side; const team = document.createElement('var'); team.className = 'side'; team.textContent = ROMAN[p.side]; team.title = $t`Team ${p.side}`; team.dataset.side = p.side; row.firstChild.after(team); }
+    if (p.side) { row.classList.toggle('first', before !== null && before !== p.side); before = p.side; const team = document.createElement('var'); team.className = 'side'; team.textContent = ROMAN[p.side]; team.title = p.union; team.dataset.side = p.side; row.firstChild.after(team); }
     else if (state.players.some(q => q.side)) { const none = document.createElement('var'); row.firstChild.after(none); }      // who stands on nobody's side keeps the column free
     if (p.id === state.cur) { const tick = document.createElement('time'); tick.className = 'tick'; row.querySelector('em').append(tick); }
     const name = row.querySelector('b');
@@ -618,7 +618,7 @@ function refresh() {
     return `<div class="${holder ? 'held' : 'free'}" style="--land:${zoneColour(ci) || '#8b929a'}"><i></i><b>+${worth(ci)}</b><span class="words">${k.name}${holder ? `<small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v9c0 5-4 8-8 10-4-2-8-5-8-10z"/></svg>${esc(holder.person || holder.name)}</small>` : ''}</span></div>`;
   }).join('');
   if (bonusOn) tintBonuses();                          // somebody has won or lost a whole group meanwhile
-  const winner = state.players[state.winner], team = winner?.side && $t`Team ${winner.side}`;
+  const winner = state.players[state.winner], team = winner?.side && winner.union;
   const [order, instruction] = winner ? [team || winner.name, $t`Spiel gewonnen`]
     : !cur.human ? [cur.name, $t`ist am Zug …`]
     : state.phase === 'reinforce' ? [state.mustTrade ? $t`Karten tauschen` : $t`Gebiet wählen`, '']
@@ -1356,7 +1356,7 @@ function drawOverlay(now) {
 }
 
 // --- the HUD's own controls (gfx/ui.js): the mode buttons, the keys, the rail of helpers, the notices, "minimieren" ---
-UI.initToasts({ on: true, onGo: tid => { const t = state.terr[tid]; if (t) goTo(t.x, t.z); } });
+UI.initToasts({ on: true });
 const storyApi = () => window.bollwerk?.story;                 // the story module's own door (story.js): open, credits, facts
 playerCard($('players'), seat => { const p = state?.players[seat]; return !p || p.kind === 'neutral' ? null : { bot: p.kind === 'human' ? null : p.bot, person: p.person, me: p.human, color: p.color, away: p.kind === 'human' && !p.human && !p.present }; });
 UI.initHud({ onChange: () => { if (state) showRanks(); tipFor = ''; ptr.dirty = true; } });

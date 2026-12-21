@@ -96,16 +96,14 @@ export function initHud({ onChange }) {
 }
 
 // === toasts ===
-let box = null, toastsOn = true, hovering = false, goTo = null;
+let box = null, toastsOn = true;
 const live = [];
-export function initToasts({ on = true, onGo = null } = {}) {
+export function initToasts({ on = true } = {}) {
   box = document.createElement('div'); box.id = 'toasts'; box.setAttribute('aria-live', 'polite');
   (document.getElementById('reports') || document.body).append(box);
-  toastsOn = on; goTo = onGo;
-  box.addEventListener('pointerenter', e => { hovering = e.pointerType === 'mouse'; });
-  box.addEventListener('pointerleave', () => { hovering = false; });
-  setInterval(() => {                       // the clock of the stack: it waits while the mouse is on it, but not for ever: it may only happen to lie there
-    for (let i = live.length - 1; i >= 0; i--) { const t = live[i]; if (hovering && t.waits > 0) { t.waits -= 250; continue; } t.left -= 250; if (t.left <= 0) leave(t); }
+  toastsOn = on;
+  setInterval(() => {                       // the clock of the stack
+    for (let i = live.length - 1; i >= 0; i--) { const t = live[i]; t.left -= 250; if (t.left <= 0) leave(t); }
     stack();
   }, 250);
 }
@@ -116,8 +114,8 @@ function stack() {
   // the last four; what is older has been read
   live.forEach((t, i) => t.el.classList.toggle('old', i < live.length - 4));
 }
-/** a notice: {icon (one character), text, color (a player's colour, for the sign), terr (a territory id: a click
- *  jumps there), ttl (ms, default 5000), kind (a word; what still stands there is not shown twice)} */
+/** a notice: {icon (one character), text, color (a player's colour, for the sign), terr (the territory it is about),
+ *  ttl (ms, default 5000), kind (a word; what still stands there is not shown twice)} */
 export function toast({ icon = '•', text = '', color = '', terr = null, ttl = 5000, kind = '' } = {}) {
   if (!box || !toastsOn || !text || kind === 'sound' || kind === 'perf') return;
   const now = Date.now();
@@ -130,11 +128,9 @@ export function toast({ icon = '•', text = '', color = '', terr = null, ttl = 
   ic.className = 'ti';
   const tx = document.createElement('span'); tx.textContent = text;
   el.append(ic, tx);
-  if (terr !== null && terr !== undefined && goTo) { el.classList.add('go'); el.title = $t`zur Stelle springen`; el.onclick = () => goTo(terr); }
-  else el.onclick = () => leave(live.find(t => t.el === el));      // read: a click takes it away
   box.append(el);
   requestAnimationFrame(() => el.classList.add('in'));
-  live.push({ el, left: ttl, waits: 5000, kind, text, at: now });
+  live.push({ el, left: ttl, kind, text, at: now });
   if (live.length > 12) { live[0].el.remove(); live.shift(); }
   stack();
 }
