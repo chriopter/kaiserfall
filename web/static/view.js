@@ -890,7 +890,10 @@ function stake(from) { if (wearing()) return 'weardown'; const count = state.ter
 const stakeText = m => m === 'once' ? $t`ein Wurf` : m === 'all' ? UI.onward() ? $t`bis zum Sieg, alle ziehen weiter` : $t`bis zum Sieg` : m === 'weardown' ? $t`niederringen` : $t`mit ${m.commit}`;
 let rollLog = null;                    // the rolls of the player's running fight
 const foreign = [];                    // the rolls of the others' fights since their turn began (runAI shows them)
+const raised = [];                     // [land, troops]: what the others placed in the turn being fetched, before their fights
 if (G.onAction) G.onAction(d => {
+  if (aiBusy && d?.t === 'place') raised.push([d.terr, d.n]);
+  if (aiBusy && d?.t === 'trade') for (const t of d.bonus || []) raised.push([t, 2]);
   if (d?.t !== 'attack' || !Array.isArray(d.a)) return;
   plan.strike(d.from, d.to);
   if (rollLog) rollLog.push(d);
@@ -1680,32 +1683,37 @@ async function runAI() {                        // async: a computer turn (or an
   // the turn happens at once; its battles are shown from what changed (at most a handful per turn)
   const before = state.terr.map(t => t.owner), armies = state.terr.map(t => t.armies), alive = state.players.map(p => p.alive);
   const game = state;
-  aiBusy = true;
+  aiBusy = true; raised.length = 0;
   let touched;
   try { touched = new Set(await G.aiTurn(state)); }
   catch (e) { finishBattle(); throw e; }
   finally { aiBusy = false; }
   if (game !== state) { if (state && !myTurn()) aiTimer = setTimeout(runAI, 0); return; }                   // a new game began meanwhile
   let shown = 0, placed = 0;
-  // the fights of this turn, roll by roll: one battle per pair of territories, sized by what stood there before
-  const evs = foreign.splice(0), groups = new Map();
+  // the fights of this turn, roll by roll: one battle per run of rolls between two territories, sized by what stood there before
+  const evs = foreign.splice(0), fights = [];
   for (const d of evs) {
     if (!state.terr[d.from] || !state.terr[d.to]) continue;
-    let g = groups.get(d.from + '>' + d.to);
-    if (!g) groups.set(d.from + '>' + d.to, g = { p: d.p, from: d.from, to: d.to, foe: d.foe, lossA: 0, lossD: 0, conquered: false, rolls: [], last: null });
+    let g = fights.at(-1);
+    if (g?.from !== d.from || g.to !== d.to) fights.push(g = { p: d.p, from: d.from, to: d.to, foe: d.foe, lossA: 0, lossD: 0, conquered: false, rolls: [], last: null });
     g.lossA += d.lossA; g.lossD += d.lossD; g.conquered = g.conquered || d.conquered; g.rolls.push(d); g.last = d;
   }
-  const fights = [...groups.values()], fromEvents = fights.length > 0;
+  const fromEvents = fights.length > 0;
+  // the fights begin with what stands there after placing
+  const stood = armies.slice(), fresh = raised.splice(0);
+  for (const [t, n] of fresh) stood[t] += n;
   let feed = null;
   const staged = fights.length > 0 && !document.hidden && !unseen() && !(tape?.pace > 1) && !UI.racing(), still = () => game === state && tape?.jumps === jumps;
   if (staged) {
     game.telling = Date.now();
-    try { await tellTurn(fights, before, armies, still); } catch (e) { console.error(e); battles.clear(); finishBattle(); } finally { game.telling = 0; }
+    for (const [t, n] of fresh) fx.place(state.terr[t].x, board.terr[t].y, state.terr[t].z, colors[before[t]], n);
+    placed = 2;
+    try { await tellTurn(fights, before, stood, still); } catch (e) { console.error(e); battles.clear(); finishBattle(); } finally { game.telling = 0; }
     if (!still()) return;
     feed = fights.find(g => me && before[g.to] === me.id) || null;
   } else for (const g of fights) {
     if (me && before[g.to] === me.id) feed = g;
-    if (shown++ < 3 && !UI.racing()) battleFx(g.from, g.to, { lossA: g.lossA, lossD: g.lossD, conquered: g.conquered, eliminated: null }, g.rolls.length, before[g.to], false, Math.max(0, armies[g.from] - 1), armies[g.to]);
+    if (shown++ < 3 && !UI.racing()) battleFx(g.from, g.to, { lossA: g.lossA, lossD: g.lossD, conquered: g.conquered, eliminated: null }, g.rolls.length, before[g.to], false, Math.max(0, stood[g.from] - 1), stood[g.to]);
   }
   const lastLost = {};
   const lost = [];
