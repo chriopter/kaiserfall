@@ -30,7 +30,7 @@ import { groundOf, layers } from '../maps/relief.js?v=1';
 
 // the maps that lie somewhere on earth; a fictional one with a `theme` has its land drawn for it (tools/build_fiction.py); any
 // other (the tutorial's) is drawn from its cells
-const REAL = ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'kosovo', 'bauernkrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen'];
+const REAL = ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'kosovo', 'bauernkrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'emukrieg'];
 /** the real land under a map (tools/build_ground.py): {land: how much of each texel, high: 0..1} in the size of the fields;
  *  near, far: the textures of the board's paint and of the world around it (null: the whole earth); shore(u, v): the fine
  *  coast, 0..255, 128 on the line; coast, light: the same picture as numbers, nw x nh; or null without the pictures.
@@ -156,6 +156,7 @@ export async function buildTerrain(G, state) {
     if (real?.kind) { const k = real.kind(x, z); return s < 0.5 && k !== KIND.snow ? KIND.beach : k; }
     if (theme) { const t = tidAt(x, z); if (s < 0.5 && !theme.sea) return KIND.beach; return t === null || t < 0 ? KIND.rock : KIND[theme.ground[t]]; }      // a fictional map says it itself
     const a = zone(x, z), m = moist(x, z);
+    if (state.mapId === 'emukrieg' && s >= 0.5) { const inland = x / (COLS * SQ3) + (m - 0.5) * 0.5; return inland < 0.12 ? KIND.grass : inland < 0.56 ? KIND.steppe : KIND.desert; }      // low land: wheat, then the red earth of the interior
     if (s < 0.5) return a > 66 ? KIND.snow : KIND.beach;
     const snowline = 3.2 - smooth(30, 62, a) * 1.9;
     if (y > snowline) return KIND.snow;
@@ -318,6 +319,7 @@ export async function buildTerrain(G, state) {
       for (const [name, share] of Object.entries(mix)) { if (pickv < share) { sp = name; break; } pickv -= share; }
       if (sp === 'leaf' && (Math.abs(latAt(z)) > 50 || theme?.ground[tt] === 'snow')) sp = 'fir';
       if (sp === 'palm' && Math.abs(latAt(z)) > 32) sp = 'bush';
+      if (state.mapId === 'emukrieg' && (sp === 'palm' || sp === 'fir')) sp = 'acacia';
       const v = 0.82 + 0.36 * hash2(c * 3 + j, r * 5);
       lists[sp].push({ x, y, z, s: (0.8 + 0.7 * hash2(r + j, c)) * (0.75 + 0.2 * S), yaw: hash2(c, r + j) * 6.283, v });
     }

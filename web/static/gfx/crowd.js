@@ -31,13 +31,13 @@
 import * as THREE from '../vendor/three.module.min.js';
 import { hash2, merge, modelMaterial } from './geo.js?v=15';
 import { HIGH, SHEET } from './earth.js';
-import { parts, epochOf, inherit } from './arsenal.js?v=2';
+import { parts, epochOf, wildOf, inherit } from './arsenal.js?v=2';
 
 // === numbers ===
 /** men per army, by map. Orders of magnitude, not muster rolls: an army of the world map is about a regiment, of the
  *  world war a corps, of Hannibal's war a legion with its allies. What is more than the budget cannot be drawn man by
  *  man: it is drawn up to the budget, whole blocks in their order, the rear ones stay away (stats() says how many) */
-export const MEN = { welt: 1000, weltkrieg: 20000, mittelmeer: 2500, mesopotamien: 2000, nordamerika: 500 };
+export const MEN = { welt: 1000, weltkrieg: 20000, mittelmeer: 2500, mesopotamien: 2000, nordamerika: 500, emukrieg: 60 };
 const MEN_ELSE = 1000;
 /** the budget's steps on the highest quality (it starts on the first); the middle quality keeps the first */
 export const STEPS = [1500, 3000];      // 6000 was tried: the men get so small that it looks like less
@@ -51,8 +51,8 @@ const D_ON = D0 * 1.12, D_OFF = D0 * 1.35, MAX_ON = 10;   // hysteresis: taken i
 export const crowdLevel = (zoom, far) => Math.min(4, Math.max(0, LK * Math.log(D0 / Math.max(zoom, far, 1e-3))));
 const SQ3 = Math.sqrt(3), G = 0.15, M = 2, FORT = 0.9, U_MAX = 0.05, U_MIN = 0.008, H_MAN = 1.8, STRIDE = 12;
 // what the figures of a kind may be at most (at the largest budget), and their size at step 0 against a board piece
-const CAP = { man: 6000, rider: 1300, elephant: 120, chariot: 200, tank: 200, gun: 200, flag: 500, tent: 320 };
-export const K0 = { man: 1, rider: 0.8, elephant: 0.6, chariot: 0.6, tank: 0.45, gun: 0.55, flag: 0.5, tent: 0.5 };
+const CAP = { man: 6000, emu: 3000, rider: 1300, elephant: 120, chariot: 200, tank: 200, gun: 200, flag: 500, tent: 320 };
+export const K0 = { man: 1, emu: 1, rider: 0.8, elephant: 0.6, chariot: 0.6, tank: 0.45, gun: 0.55, flag: 0.5, tent: 0.5 };
 const HEAVY = new Set(['elephant', 'chariot', 'tank', 'gun']);
 const WEIGHT = { tank: 10, gun: 5 };                    // the board pieces' armies (units.js figures())
 const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -67,10 +67,10 @@ function sat(src, nx, nz) {                              // summed areas: any re
 const rect = (s, nx, i0, j0, i1, j1) => s[j1 * (nx + 1) + i1] - s[j0 * (nx + 1) + i1] - s[j1 * (nx + 1) + i0] + s[j0 * (nx + 1) + i0];
 
 /** the detailed model of a kind: [the epoch it is borrowed from, its slot in the arsenal, its size against the plain body]; a flag stays as it is */
-const FINE = { man: [null, 'soldier', 1], rider: [null, 'rider', 0.97], elephant: [null, 'tank', 0.9], tank: [null, 'tank', 2.7], gun: [null, 'gun', 1.7], chariot: [null, 'tank', 0.85] };
-const FINE_OF = { welt: { rider: ['nordamerika', 'rider', 0.9] }, nordamerika: { gun: [null, 'tank', 1.7] } };
+const FINE = { man: [null, 'soldier', 1], emu: [null, 'emu', 1], rider: [null, 'rider', 0.97], elephant: [null, 'tank', 0.9], tank: [null, 'tank', 2.7], gun: [null, 'gun', 1.7], chariot: [null, 'tank', 0.85] };
+const FINE_OF = { welt: { rider: ['nordamerika', 'rider', 0.9] }, nordamerika: { gun: [null, 'tank', 1.7] }, emukrieg: { tank: [null, 'tank', 1.6], gun: [null, 'gun', 1] } };
 const FEW = 700;                                       // the men on a slow machine: fewer, and nearly all of them detailed
-const FINE_MAX = { man: 900, rider: 160 }, FINE_HEAVY = 48, FINE_PX = 13;            // at most so many of a kind; the height in the picture from which on it is worth it
+const FINE_MAX = { man: 900, emu: 500, rider: 160 }, FINE_HEAVY = 48, FINE_PX = 13;            // at most so many of a kind; the height in the picture from which on it is worth it
 // === formation ===
 // corps of an epoch, in their strict order: kind; share of the men drawn (null: the rest); line (0 the front); a block's
 // files x ranks, or `spread` rows over the main line's width; spacing across and along in files; the gap between blocks in
@@ -80,6 +80,14 @@ const FORMATION = {
     { kind: 'tank', share: 1 / 150, line: 0, spread: 2, sx: 5, sz: 8 },
     { kind: 'man', share: null, line: 1, cols: 4, rows: 25, sx: 1, sz: 1.3, gap: 1.5, flags: 1 },
     { kind: 'gun', share: 1 / 200, line: 2, spread: 1, sx: 4.5, sz: 6 },
+  ],
+  emukrieg: [        // 1932: farmers and gunners in open order, the lorries behind them
+    { kind: 'man', share: null, line: 0, cols: 6, rows: 2, sx: 2.2, sz: 2.4, gap: 0.6, loose: 0.5, flags: 0 },
+    { kind: 'gun', share: 1 / 60, line: 1, spread: 1, sx: 4, sz: 4 },
+    { kind: 'tank', share: 1 / 240, line: 2, spread: 1, sx: 5, sz: 6 },
+  ],
+  emus: [            // no order at all
+    { kind: 'emu', share: null, line: 0, spread: 3, sx: 2.1, sz: 2.4, loose: 1 },
   ],
   weltkrieg: [       // 1914: no tanks yet (they came in 1916): companies in column, the guns behind, cavalry on the wings
     { kind: 'man', share: null, line: 1, cols: 4, rows: 25, sx: 1, sz: 1.3, gap: 1.5, flags: 1 },
@@ -162,12 +170,12 @@ const FORMATION = {
 };
 /** how the army of seat `owner` is drawn up: on a start position each side in its own way (the seats are the map's sides:
  *  maps/mittelmeer.js has Carthage first, then Rome), in a dealt game all alike */
-const formOf = (state, owner) => state.mapId === 'mittelmeer' && state.mode === 'scenario' ? ['karthago', 'mittelmeer'][owner] || 'phalanx' : listOf(state.mapId);
+const formOf = (state, owner) => wildOf(state)(owner) ? 'emus' : state.mapId === 'mittelmeer' && state.mode === 'scenario' ? ['karthago', 'mittelmeer'][owner] || 'phalanx' : listOf(state.mapId);
 /** a map's own list, else its epoch's */
 const listOf = map => FORMATION[map] ? map : epochOf(map);
 /** the maps whose armies need more bodies than their own list has */
-const ALSO = { mittelmeer: ['elephant'] };
-const GAP_LINE = { welt: 6, weltkrieg: 6, mittelmeer: 4, karthago: 4, phalanx: 5, mesopotamien: 3, mittelalter: 5, ostasien: 5, nordamerika: 8, weltraum: 6 };   // between two lines, in files
+const ALSO = { mittelmeer: ['elephant'], emukrieg: ['emu'] };
+const GAP_LINE = { welt: 6, weltkrieg: 6, mittelmeer: 4, karthago: 4, phalanx: 5, mesopotamien: 3, mittelalter: 5, ostasien: 5, nordamerika: 8, weltraum: 6, emukrieg: 3, emus: 3 };   // between two lines, in files
 
 /** n men as blocks of the epoch, whole blocks, the last one shorter */
 function plan(n, form) {
@@ -307,6 +315,7 @@ const LOOK = {
   mittelalter: { leg: '#524b42', hat: '#7a8086', arm: [0.03, 2.2, 0.03, 0.19, 1.08, 0.16, WOOD, 0.16], horse: '#8a5c36', gun: IRON },
   ostasien: { leg: '#3b3834', hat: '#2a2625', arm: [0.03, 2.05, 0.03, 0.19, 1.02, 0.13, WOOD, 0.13], horse: '#6e4429', gun: '#b88844' },
   nordamerika: { leg: '#e6ddc8', hat: '#25221f', arm: [0.035, 1.0, 0.035, 0.16, 0.86, -0.03, WOOD, 0.14], horse: '#5a3a24', gun: '#b08040' },
+  emukrieg: { leg: '#8f8358', hat: '#a08a5c', arm: [0.035, 0.8, 0.035, 0.15, 0.62, -0.09, DARK, -0.4], horse: '#6a4a30', gun: IRON },
   weltraum: { leg: '#dfe5ea', hat: '#eef2f5', face: '#f0b24a', arm: [0.05, 0.7, 0.05, 0.16, 0.6, 0.16, '#4b535c', -1.1], horse: '#8a949e', gun: '#8fa3b5' },
 };
 inherit(LOOK);
@@ -315,6 +324,8 @@ const BODY = {
   man: o => body([box(0.085, 0.44, 0.11, -0.062, 0.21, 0.015, o.leg, { skip: 'tb' }), box(0.085, 0.44, 0.11, 0.062, 0.21, -0.02, o.leg, { skip: 'tb' }), box(0.24, 0.2, 0.15, 0, 0.5, 0, WHITE, { team: 1, skip: 't' }), box(0.29, 0.2, 0.17, 0, 0.69, 0, WHITE, { team: 1, skip: 'b' }), box(0.07, 0.32, 0.08, -0.18, 0.61, 0.03, WHITE, { team: 1, skip: 'tb', rx: -0.25 }), box(0.07, 0.3, 0.08, 0.175, 0.62, 0.05, WHITE, { team: 1, skip: 'tb', rx: -0.5 }), head(0.1, 0, 0.87, 0.01, o.hat, o.face || SKIN),
     box(o.arm[0], o.arm[1], o.arm[2], o.arm[3], o.arm[4], o.arm[5], o.arm[6], { skip: 'tb', rx: o.arm[7] }),
     ...(o.shield ? [box(o.shield[0], o.shield[1], 0.03, -0.12, 0.5, o.shield[2], WHITE, { team: 1, skip: 'tbklr' })] : []), foot(0.32, 0.72)]),
+  emu: () => body([box(0.34, 0.34, 0.66, 0, 0.62, -0.04, '#5f4833'), box(0.2, 0.05, 0.42, 0, 0.81, -0.05, WHITE, { team: 1 }), box(0.045, 0.46, 0.05, -0.08, 0.22, 0.02, '#6e675c', { skip: 'tb' }), box(0.045, 0.46, 0.05, 0.08, 0.22, -0.03, '#6e675c', { skip: 'tb' }),
+    box(0.075, 0.44, 0.075, 0, 0.92, 0.29, '#58656e', { skip: 'tb', rx: 0.1 }), box(0.08, 0.075, 0.2, 0, 1.13, 0.36, '#241d19'), foot(0.42, 0.9)]),
   rider: o => body([box(0.3, 0.34, 1.3, 0, 0.78, 0, o.horse), box(0.24, 0.62, 0.12, 0, 0.31, 0.45, o.horse, { skip: 'tb' }), box(0.24, 0.62, 0.12, 0, 0.31, -0.45, o.horse, { skip: 'tb' }),
     box(0.16, 0.5, 0.22, 0, 1.1, 0.62, o.horse, { skip: 'tb', rx: 0.45 }), box(0.3, 0.55, 0.22, 0, 1.2, -0.05, WHITE, { team: 1 }), foot(0.45, 0.94)]),
   elephant: () => body([box(0.9, 0.9, 1.6, 0, 1.35, 0, '#8b8680'), box(0.8, 0.95, 0.3, 0, 0.47, 0.5, '#7f7a74', { skip: 'tb' }), box(0.8, 0.95, 0.3, 0, 0.47, -0.5, '#7f7a74', { skip: 'tb' }),
@@ -753,7 +764,7 @@ export class Crowd {
       if ((k & 255) === 255 && performance.now() > this.deadline) yield;
     }
     // the camp behind the men: the more armies, the more tents, in rows, a lane between; it stands before the pieces are gone
-    { const want = Math.min(28, 5 + Math.round(3.2 * Math.sqrt(this.armies[tid]))), row = Math.ceil(want / 2), pitch = 2.9 * u, T = [], mid = left + A.W * u / 2, back = front - A.D * u - 2.6 * u;
+    if (this.forms[tid] !== 'emus') { const want = Math.min(28, 5 + Math.round(3.2 * Math.sqrt(this.armies[tid]))), row = Math.ceil(want / 2), pitch = 2.9 * u, T = [], mid = left + A.W * u / 2, back = front - A.D * u - 2.6 * u;
       for (let i = 0; i < want * 3 && T.length < want; i++) { const r = Math.floor(i / row), c = i % row, x = mid + (c % 2 ? 1 : -1) * Math.ceil(c / 2) * pitch + (hash2(tid + i, 7) - 0.5) * u * 0.5, z = back - r * 3.8 * u, g = land.groundAt(x, z); if (g.tid === tid && (x - b.x) ** 2 + (z - b.z) ** 2 > fort * 1.1) T.push([x, g.y, z, (hash2(i, tid) - 0.5) * 0.16]); }
       if (T.length) { const data = new Float32Array(T.length * STRIDE), a = new Float32Array(T.length); T.forEach((q, i) => { const o = i * STRIDE; a[i] = Math.fround(0.15 + 2.7 * (i / T.length) ** 0.75); data.set([q[0] - b.x, q[1] - b.y, q[2] - b.z, q[3], q[0] - b.x, q[1] - b.y, q[2] - b.z, a[i], H_MAN * u, tid, hash2(i, 3), 0], o); }); kinds.tent = { data, a }; } }
     const expect = [0, 1, 2].map(L => [...gn].reduce((a, v) => a + Math.min(v, PER[L]), 0)).concat(total);

@@ -37,13 +37,13 @@
 // === pool ===  === battle ===  === on land ===  === across the water ===  === in the air ===  === shooting ===  === clock ===  === actors ===
 import * as THREE from '../vendor/three.module.min.js';
 import { figureMaterial, figureMesh, MUZZLE } from './units.js?v=17';
-import { PIVOT, inherit } from './arsenal.js?v=2';
+import { PIVOT, HERD, inherit } from './arsenal.js?v=2';
 import { Routes, track } from './route.js?v=2';
 import * as W from './warfx.js?v=2';
 
-const CAP = { soldier: 44, soldier2: 44, rider: 14, gun: 14, tank: 12, turret: 12, engine: 6, arm: 6, boat: 18, warship: 10, sub: 5, air: 8, bomber: 6, arrow: 170, rock: 36 };
+const CAP = { soldier: 44, soldier2: 44, rider: 14, gun: 14, tank: 12, turret: 12, engine: 6, arm: 6, boat: 18, warship: 10, sub: 5, air: 8, bomber: 6, arrow: 170, rock: 36, emu: 24, emu2: 12, emurun: 44, emu5: 10, emu10: 8 };
 const BEAM = [0.16, 0.85, 1];                 // a shot among the stars
-const MAX_BATTLES = 6, FOOT = new Set(['soldier', 'soldier2']);
+const MAX_BATTLES = 6, FOOT = new Set(['soldier', 'soldier2', 'emu', 'emu2', 'emurun']);
 const rnd = (a, b) => a + Math.random() * (b - a), any = l => l[Math.floor(Math.random() * l.length)];
 const ease = t => t * t * (3 - 2 * t), clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 const ladder = n => n >= 100 ? 4 : n >= 40 ? 3 : n >= 15 ? 2 : n >= 5 ? 1 : 0;
@@ -57,6 +57,7 @@ const ARMS = {
   ostasien: { soldier2: 'musket', rider: 'arrow', gun: 'ball', tank: 'arrow', engine: 'stone', warship: 'ball' },
   nordamerika: { soldier: 'musket', soldier2: 'musket', tank: 'ball', engine: 'bomb', warship: 'broadside' },
   weltraum: { soldier: 'rifle', soldier2: 'rifle', gun: 'shell', tank: 'shell', warship: 'shell' },
+  emukrieg: { soldier: 'rifle', soldier2: 'rifle', gun: 'lewis', tank: 'lewis' },      // (the emus have nothing but their legs)
   xuanzang: { soldier2: 'arrow', rider: 'arrow', engine: 'stone', warship: 'arrow' },
   peloponnes: { soldier2: 'arrow', warship: 'arrow' },
   mongolen: { soldier2: 'arrow', rider: 'arrow', engine: 'stone', warship: 'arrow' },
@@ -70,16 +71,19 @@ const PIECES = {
   ostasien: [[], [['rider', 2]], [['gun', 2], ['rider', 1]], [['tank', 1], ['gun', 2], ['rider', 2]], [['tank', 2], ['engine', 1], ['gun', 3]]],
   nordamerika: [[], [['tank', 1], ['gun', 1]], [['tank', 2], ['gun', 2]], [['tank', 2], ['engine', 1], ['gun', 2]], [['tank', 3], ['engine', 2], ['gun', 3]]],
   weltraum: [[], [['gun', 1]], [['gun', 1], ['tank', 2]], [['gun', 1], ['tank', 3]], [['gun', 2], ['tank', 4]]],
+  emukrieg: [[], [['gun', 1]], [['gun', 1], ['tank', 1]], [['gun', 2], ['tank', 2]], [['gun', 2], ['tank', 3]]],
   xuanzang: [[], [['rider', 2]], [['rider', 3]], [['engine', 1], ['rider', 3]], [['engine', 2], ['rider', 4]]],
   peloponnes: [[], [['rider', 2]], [['rider', 2]], [['tank', 1], ['rider', 2]], [['tank', 2], ['rider', 3]]],
   mongolen: [[], [['rider', 3]], [['rider', 4]], [['engine', 1], ['rider', 4]], [['engine', 2], ['rider', 5]]],
 };
-const CHARGES = { mittelmeer: new Set(['rider', 'tank']), mesopotamien: new Set(['gun', 'tank']), nordamerika: new Set(['gun']), mittelalter: new Set(['rider', 'tank']), ostasien: new Set(['rider']), welt: new Set(['tank']), weltraum: new Set(['tank']) };
+const CHARGES = { mittelmeer: new Set(['rider', 'tank']), mesopotamien: new Set(['gun', 'tank']), nordamerika: new Set(['gun']), mittelalter: new Set(['rider', 'tank']), ostasien: new Set(['rider']), welt: new Set(['tank']), weltraum: new Set(['tank']), emukrieg: new Set() };
 /** the epochs with engines and rifles: they keep their distance, fly and shell; everybody else closes in */
-const MODERN = new Set(['welt', 'weltraum']);
-const STYLES = { welt: ['line', 'rush', 'rush'], mittelmeer: ['storm', 'storm', 'shower'], mesopotamien: ['shower', 'storm'], nordamerika: ['line', 'storm', 'storm'], mittelalter: ['storm', 'shower', 'storm'], ostasien: ['line', 'storm', 'shower'], weltraum: ['line', 'rush', 'rush'] };
+const MODERN = new Set(['welt', 'weltraum', 'emukrieg']);
+/** modern, but without shells, aircraft and what comes from behind the line */
+const SMALL = new Set(['emukrieg']);
+const STYLES = { welt: ['line', 'rush', 'rush'], mittelmeer: ['storm', 'storm', 'shower'], mesopotamien: ['shower', 'storm'], nordamerika: ['line', 'storm', 'storm'], mittelalter: ['storm', 'shower', 'storm'], ostasien: ['line', 'storm', 'shower'], weltraum: ['line', 'rush', 'rush'], emukrieg: ['line'] };
 // ships: scale, the half length and half width of the hull at scale 1, the deck the men stand on
-const SHIP = { boat: { k: 0.62, l: { welt: 1.1, mittelmeer: 1.4, mesopotamien: 1.3, nordamerika: 1.15, mittelalter: 1.3, ostasien: 1.3, weltraum: 1.05 }, w: 0.42, deck: 0.13 }, warship: { k: 0.52, w: 0.45 }, sub: { k: 0.52, w: 0.28 } };
+const SHIP = { boat: { k: 0.62, l: { welt: 1.1, mittelmeer: 1.4, mesopotamien: 1.3, nordamerika: 1.15, mittelalter: 1.3, ostasien: 1.3, weltraum: 1.05, emukrieg: 1.1 }, w: 0.42, deck: 0.13 }, warship: { k: 0.52, w: 0.45 }, sub: { k: 0.52, w: 0.28 } };
 [STYLES, CHARGES, SHIP.boat.l].forEach(inherit);
 /** without gunpowder nothing bursts */
 const COLD = new Set(['mesopotamien', 'xuanzang', 'peloponnes', 'mongolen']);
@@ -160,7 +164,7 @@ export class Battles {
                  nA, nD, fallA: Math.min(b.lossA, nA - 1), fallD: b.conquered ? nD : Math.min(b.lossD, nD - 1), fa: 0, fd: 0, style: any(STYLES[epoch]), wreckA: b.lossA >= 10, wreckD: b.lossD >= 10 };
     if (way.sea) this._landing(bt); else this._field(bt);
     this.battles.push(bt);
-    if (MODERN.has(epoch)) this._airForce(bt);
+    if (MODERN.has(epoch) && !SMALL.has(epoch)) this._airForce(bt);
     if (b.focus) b.focus(bt.mx, bt.mz);
     return bt;
   }
@@ -169,6 +173,8 @@ export class Battles {
   settle(bt, r) {
     Object.assign(bt, { open0: false, lossA: r.lossA, lossD: r.lossD, conquered: r.conquered, fallA: Math.min(r.lossA, bt.nA - 1), fallD: r.conquered ? bt.nD : Math.min(r.lossD, bt.nD - 1), wreckA: r.lossA >= 10, wreckD: r.lossD >= 10 });
   }
+  /** what stands for a slot on this side: a man, or in a herd a bird that runs */
+  _of(kind, color) { if (!this.army.herd?.(color)) return kind; const k = HERD[kind] || kind; return FOOT.has(k) ? 'emurun' : k; }
   _at(bt, t, fn) { bt.queue.push({ t, fn }); }
 
   // === on land ===
@@ -213,7 +219,7 @@ export class Battles {
       // the bows stand behind the shields
       const kind = MODERN.has(bt.epoch) ? (j % 2 ? 'soldier2' : 'soldier') : bt.epoch === 'nordamerika' ? (bt.style === 'line' || row || j % 3 ? 'soldier' : 'soldier2') : row || (n <= per && j % 2) || bt.style === 'shower' && j % 3 === 1 ? 'soldier2' : 'soldier';
       const at = this._slot(bt, tr, s + back * row * 0.55 * S, side + rnd(-0.06, 0.06) * S);
-      const a = this._recruit(bt, kind, color, tr, at, back, dir, side, j);
+      const a = this._recruit(bt, this._of(kind, color), color, tr, at, back, dir, side, j);
       if (a) list.push(a);
     }
   }
@@ -228,7 +234,7 @@ export class Battles {
       let at = this._slot(bt, tr, s + back * row * S, side, 0.5);
       if (Math.abs(this._wing(bt, at.x, at.z)) < 1.25 * S || taken(at)) at = this._slot(bt, tr, s + (dir > 0 ? -back * 0.95 : back * (1.3 + row)) * S, -0.75 * S, 0.45);
       if (taken(at) || this.routes.sea(at.x, at.z) > -0.35) continue;
-      const a = this._recruit(bt, kind, color, tr, at, back, dir, side, k);
+      const a = this._recruit(bt, this._of(kind, color), color, tr, at, back, dir, side, k);
       if (a) { a.heavy = true; list.push(a); }
     }
   }
@@ -262,6 +268,12 @@ export class Battles {
       this._move(a, c.x, c.z, dur); a.close = true;
     });
     if (MODERN.has(ep)) {
+      // a herd does not stand to be shot at: it runs through the line and scatters, again and again
+      const herd = l => l.filter(a => /^emu/.test(a.kind));
+      for (const [list, foes] of [[[...bt.a, ...bt.ha], bt.d], [[...bt.d, ...bt.hd], bt.a]]) for (const a of herd(list)) for (let w = 0, t = t0 + 0.1 + rnd(0, 0.35); t < T - 0.5; w++, t += rnd(0.55, 0.85)) this._at(bt, t, () => {
+        if (a.state !== 'fight') return; const f = foes.length && w % 2 === 0 ? any(foes) : null, k = a.dir * (f ? 0 : -rnd(0.2, 1.1)) * S, side = rnd(-1.5, 1.5) * S;
+        const c = this.routes.clip(a.x, a.z, (f ? f.x + bt.hx * a.dir * 0.3 * S : a.tx) + bt.hx * k - bt.hz * side * (f ? 0.3 : 1), (f ? f.z + bt.hz * a.dir * 0.3 * S : a.tz) + bt.hz * k + bt.hx * side * (f ? 0.3 : 1), a.heavy ? 0.45 : 0.12); this._move(a, c.x, c.z, rnd(0.5, 0.7));
+      });
       // rushes: the line goes forward by halves, a few steps at a time
       if (bt.style === 'rush') for (let w = 0; w < 3; w++) bt.a.forEach((a, i) => { if (i % 2 === w % 2) this._at(bt, t0 + 0.25 + w * (T - t0 - 0.7) / 3 + rnd(0, 0.1), () => { if (a.state !== 'fight') return; const c = dry(a, a.x + bt.hx * 0.5 * S, a.z + bt.hz * 0.5 * S); this._move(a, c.x, c.z, 0.3); }); });
       for (const a of bt.ha) if (a.kind === 'tank') this._at(bt, t0 + 0.35 + rnd(0, 0.2), () => { if (a.state !== 'fight') return; const c = this.routes.clip(a.x, a.z, a.x + bt.hx * 1.3 * S, a.z + bt.hz * 1.3 * S, 0.45); this._move(a, c.x, c.z, Math.max(0.8, T - t0 - 1)); });
@@ -550,7 +562,9 @@ export class Battles {
       const aim = ship && a.dir > 0 && bt.guard && bt.guard.state === 'station' && Math.random() < 0.6 ? bt.guard : targets.length ? any(targets) : null, m = this._muzzle(a);
       const short = a.dir < 0 && !ship ? 0.7 * S : 0, tx = (aim ? aim.x : bt.D.x) + bt.hx * short + rnd(-0.6, 0.6) * S, tz = (aim ? aim.z : bt.D.z) + bt.hz * short + rnd(-0.6, 0.6) * S, dry = this.routes.dry(tx, tz), ty = dry ? land.groundAt(tx, tz).y : 0.05, d = Math.hypot(tx - m.x, tz - m.z) || 1, dx = (tx - m.x) / d, dz = (tz - m.z) / d;
       const ball = () => dry ? (W.crash(fx, tx, ty, tz, 0.6 * S), this._cue('impact', tx, tz, 0.6, 'stone')) : (W.splash(fx, tx, tz, 1.1 * S), this._cue('impact', tx, tz, 0.35, 'splash'));
-      if (w === 'shell') {
+      if (w === 'lewis') {                                  // a drum of rounds: a burst that walks through the foe
+        for (let i = 0; i < 7; i++) this._at(bt, bt.t + i * 0.07, () => { if (a.state !== 'fight') return; const n = this._muzzle(a), x = tx + rnd(-0.7, 0.7) * S, z = tz + rnd(-0.7, 0.7) * S; fx.muzzle(n.x, n.y, n.z, x, z); fx.tracer(n.x, n.y, n.z, x, ty + rnd(0.05, 0.6) * S, z); if (i % 2) fx.dirt(x, ty, z, 0.25 * S); a.kick = 0.05; if (i % 2 === 0) this._cue('shot', n.x, n.z, 0.6); });
+      } else if (w === 'shell') {
         fx.muzzle(m.x, m.y, m.z, tx, tz); a.kick = a.kind === 'tank' ? 0.16 : ship ? 0.05 : 0.24;
         this._cue(a.kind === 'tank' ? 'tankshot' : 'cannon', m.x, m.z, 0.8, ship ? 'naval' : undefined);
         fx.shell(m, { x: tx, y: ty, z: tz }, Math.min(5, 0.4 + d * 0.16), Math.min(0.7, 0.25 + d * 0.03), 0, [1, 0.85, 0.4], 0.4 * S, () => { if (!this.battles.includes(bt)) return; if (dry) { W.burst(fx, tx, ty, tz, 0.6 * S); this._cue('impact', tx, tz, 0.7); } else { W.splash(fx, tx, tz, 1.3 * S); this._cue('impact', tx, tz, 0.35, 'splash'); } });
@@ -621,6 +635,7 @@ export class Battles {
     const a = list.find(q => q.state === 'fight' && !SHIP[q.kind]);
     if (!a) return;
     a.state = 'fallen'; a.wreck = true; a.go = null; a.t = 0; a.keep = this.level === 2 ? 16 : 7;
+    if (/^emu/.test(a.kind)) { this.fx.dirt(a.x, a.y, a.z, 0.8 * this.S); this._cue('impact', a.x, a.z, 0.3); return; }
     if (MODERN.has(this.epoch) || this.epoch === 'nordamerika' && a.kind !== 'gun') { this.fx.explosion(a.x, a.y, a.z, 0.8 * this.S); a.stand = true; } else W.crash(this.fx, a.x, a.y, a.z, 0.7 * this.S);
     if (MODERN.has(this.epoch) || (this.epoch === 'mesopotamien' && a.kind !== 'gun')) { this.fx.fire(a.x, a.y + 0.3 * this.S, a.z, 0.7 * this.S, 4); a.stand = true; }
     this._cue('impact', a.x, a.z, 0.8);
@@ -695,7 +710,7 @@ export class Battles {
     const slow = bt.epoch === 'nordamerika' ? 0.62 : MODERN.has(bt.epoch) ? 0.42 : 0.4;
     if (bt.t >= bt.volley) { bt.volley += (this.level === 2 ? slow : slow * 1.4) / (1 + bt.step * 0.2); bt.side ^= 1; this._volley(bt, bt.side ? bt.a : bt.d, bt.side ? bt.d : bt.a, bt.side); }
     if (bt.t >= bt.shell) { bt.shell += 1.05 / (1 + bt.step * 0.25); this._heavy(bt, bt.ha, bt.d); if (bt.t > 1.1) { this._heavy(bt, bt.hd, bt.a); if (bt.guard) this._heavy(bt, [bt.guard], bt.boats); } }
-    if (bt.step >= 2 && bt.t >= bt.barrage) { bt.barrage += [0, 0, 0.5, 0.36, 0.25][bt.step] * (this.level === 2 ? 1 : 2); this._barrage(bt); }
+    if (bt.step >= 2 && !SMALL.has(bt.epoch) && bt.t >= bt.barrage) { bt.barrage += [0, 0, 0.5, 0.36, 0.25][bt.step] * (this.level === 2 ? 1 : 2); this._barrage(bt); }
     if (bt.clash && bt.t > bt.clash && bt.t >= bt.melee) { bt.melee = bt.t + 0.13; this._blades(bt); }
     if (this.level === 2 && bt.t >= bt.haze) { bt.haze += MODERN.has(bt.epoch) || bt.epoch === 'nordamerika' ? 0.4 : 0.8; if (!bt.sea || bt.t > bt.tLand) fx.haze(bt.bx, bt.D.y, bt.bz, S); }
     if (bt.open0) { if (bt.t > bt.T - 0.7) bt.T = bt.t + 0.7; return; }
@@ -727,7 +742,7 @@ export class Battles {
         g.t += dt; const u = Math.min(1, g.t / g.dur), e = ease(u);
         const x = g.x0 + (g.x - g.x0) * e, z = g.z0 + (g.z - g.z0) * e; if (this.routes.dry(x, z)) { a.x = x; a.z = z; }
         a.y = land.groundAt(a.x, a.z).y;
-        this._turn(a, a.kind === 'tank' || rides ? g.yaw : a.face, dt, 12); this._gait(a, rides, 1 - u * u);
+        this._turn(a, a.kind === 'tank' || rides || /^emu/.test(a.kind) ? g.yaw : a.face, dt, 12); this._gait(a, rides, 1 - u * u);
         if (Math.random() < dt * (a.heavy ? 12 : 5)) fx.puff(a.x, a.y, a.z, (a.heavy ? 0.9 : 0.5) * S);
         if (u >= 1) { a.go = null; a.bob = a.pitch = 0; a.tx = a.x; a.tz = a.z; }
       } else this._turn(a, a.face, dt, 9);
@@ -750,7 +765,8 @@ export class Battles {
   /** how a figure moves: men bounce, horses gallop, elephants sway, wheels roll */
   _gait(a, rides, k) {
     const S = this.S, t = Math.max(0, a.t) + (a.go ? a.go.t : 0) + a.i;
-    if (FOOT.has(a.kind)) { a.bob = Math.abs(Math.sin(t * 14)) * 0.06 * S * k; a.roll = Math.sin(t * 14) * 0.07 * k; }
+    if (/^emu/.test(a.kind)) { a.bob = Math.abs(Math.sin(t * 11)) * 0.1 * S * k; a.pitch = Math.sin(t * 22) * 0.06 * k; }
+    else if (FOOT.has(a.kind)) { a.bob = Math.abs(Math.sin(t * 14)) * 0.06 * S * k; a.roll = Math.sin(t * 14) * 0.07 * k; }
     else if (rides) { a.bob = Math.abs(Math.sin(t * 9)) * 0.09 * S * k; a.pitch = Math.sin(t * 18) * 0.09 * k; }
     else if (a.kind === 'tank' && this.epoch === 'mittelmeer') { a.roll = Math.sin(t * 7) * 0.06 * k; a.bob = Math.abs(Math.sin(t * 7)) * 0.04 * S * k; }
   }

@@ -49,13 +49,13 @@ export const CODE = { alt: 'de', grc: 'grc' }, RTL = new Set(['ar', 'fa', 'he'])
 /** the powers of a war, in the order of maps/<id>.js sides */
 export const SIDES = {
   bauernkrieg: 'alt alt alt alt alt alt', dreissig: 'alt sv fr es alt nl', europa1939: 'en de fr pl it ru', imjin: 'ko ja ja zh', kosovo: 'en sr sq sq', mesopotamien: 'ar ar fa ar he fa', mittelmeer: 'he la grc grc la la',
-  mongolen: 'mn fa zh zh ru tr', napoleon: 'fr en de ru de es', nordamerika: 'en fr en fr en es', peloponnes: 'grc grc grc grc grc grc', sezession: 'en en en en en', vietnam: 'vi vi vi en vi fr', weltkrieg: 'fr en tr de de ru',
+  emukrieg: 'en en en en', mongolen: 'mn fa zh zh ru tr', napoleon: 'fr en de ru de es', nordamerika: 'en fr en fr en es', peloponnes: 'grc grc grc grc grc grc', sezession: 'en en en en en', vietnam: 'vi vi vi en vi fr', weltkrieg: 'fr en tr de de ru',
 };
 /** the groups of lands, in the order of maps/<id>.js continents and then maps/edition.js; several: land by land. No entry: a place that never was */
 export const LANDS = {
   bauernkrieg: ['alt'], dreissig: ['sv', 'alt', 'alt', 'nl', 'fr', 'alt', 'alt', 'it', 'pl', 'alt'], europa1939: ['en', 'sv', 'fr', 'de', 'pl', 'sr', 'es it', 'ar', 'ru', 'de'], ibnbattuta: ['ar', 'ar', 'ar fa', 'tr', 'fa hi', 'hi', 'zh', 'ar es'],
   imjin: ['zh', 'zh', 'zh', 'ko', 'ko', 'ja', 'ja', 'ja'], kosovo: ['sq', 'sr', 'sr', 'sr', 'sr', 'sq', 'sr', 'en', 'it'], mesopotamien: ['ar', 'ar', 'ar', 'fa', 'fa', 'he', 'ar'], mittelmeer: ['la', 'la', 'la', 'grc', 'he', 'grc'],
-  mongolen: ['mn', 'zh', 'zh', 'fa', 'fa', 'tr', 'tr', 'ru', 'tr'], napoleon: ['en', 'es', 'fr', 'it', 'de', 'sv', 'de', 'tr', 'pl'], nordamerika: ['fr', 'en', 'en', 'en', 'fr', 'fr', 'es'], odyssee: ['grc'], peloponnes: ['grc'],
+  emukrieg: ['en'], mongolen: ['mn', 'zh', 'zh', 'fa', 'fa', 'tr', 'tr', 'ru', 'tr'], napoleon: ['en', 'es', 'fr', 'it', 'de', 'sv', 'de', 'tr', 'pl'], nordamerika: ['fr', 'en', 'en', 'en', 'fr', 'fr', 'es'], odyssee: ['grc'], peloponnes: ['grc'],
   polo: ['it', 'fa', 'fa', 'mn zh', 'zh', 'zh', 'hi', 'it'], sezession: ['en'], vietnam: ['vi', 'vi', 'vi', 'vi', 'vi', 'vi', 'fr', 'fr', 'vi'], welt: ['en', 'es', 'de fr it pl', 'ar fr', 'zh ja hi ru', 'en'],
   weltkrieg: ['en', 'fr', 'de', 'de', 'sr', 'it', 'sv', 'ru', 'tr ar'], xuanzang: ['zh', 'zh', 'fa', 'hi', 'hi', 'hi', 'hi', 'zh'], zhenghe: ['zh', 'zh', 'zh', 'hi', 'hi', 'ar', 'ar', 'ar'],
 };

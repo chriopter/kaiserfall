@@ -32,7 +32,7 @@ export const TONE = {
 const EARTH = { metres: null, top: 2600, bare: false, craters: 0, sea: 'water', clouds: 1, stars: 0, soil: 0, floor: 8 };
 const REALMS = {
   welt: { top: 4600 }, mesopotamien: { top: 3000 }, nordamerika: { top: 1200 }, vietnam: { top: 2000 }, odyssee: { top: 2200 }, polo: { top: 4600 }, zhenghe: { top: 3000 }, bauernkrieg: { top: 2200 },
-  dreissig: { top: 2200 }, ibnbattuta: { top: 3600 }, xuanzang: { top: 5200 }, imjin: { top: 2200 },
+  dreissig: { top: 2200 }, ibnbattuta: { top: 3600 }, xuanzang: { top: 5200 }, imjin: { top: 2200 }, emukrieg: { top: 700 },
   burg: { metres: 2000, top: 900 }, piraten: { metres: 2000, top: 900 }, drachenwinter: { metres: 5000, top: 2600 },
   unterwelt: { metres: 2000, top: 1500, bare: true, sea: 'lava', clouds: 0, soil: 0.75 },
   weltraum: { metres: 20000, top: 5000, bare: true, craters: 1, sea: 'void', clouds: 0, stars: 1, soil: 0.7 },

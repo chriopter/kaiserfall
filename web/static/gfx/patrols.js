@@ -20,7 +20,7 @@ import { bits, HIGH } from './earth.js';
 export const cellAt = (i, j) => (i + 1048576) * 2097152 + j + 1048576;
 export const CELL = 210; const TOP = 11, MESH = 0.5;                  // metres of the finest cell; how many levels; a cell's width in the picture, as a share of the distance
 const SHIP = 9 / 1.8;                                    // a ship's model against a man
-const MOST = { man: 1100, rider: 240, gun: 60, tent: 260, flag: 90, fire: 60, ship: 60 }, FINE = { man: 130, rider: 30, gun: 12 }, STRIDE = 12;
+const MOST = { man: 1100, emu: 1100, rider: 240, gun: 60, tent: 260, flag: 90, fire: 60, ship: 60 }, FINE = { man: 130, emu: 160, rider: 30, gun: 12 }, STRIDE = 12;
 const frac = v => v - Math.floor(v);
 
 // === squads ===
@@ -42,7 +42,7 @@ export class Patrols {
   }
   _equip(epoch) {
     if (epoch === this.epoch) return; this.epoch = epoch; this._clear(); this.meshes = {};
-    const all = { ...Object.fromEntries(['man', 'rider', 'gun', 'tent', 'flag'].map(k => [k, figure(epoch, k)])), fire: { plain: fire() }, ship: { plain: ship(epoch) } };
+    const all = { ...Object.fromEntries(['man', 'rider', 'gun', 'tent', 'flag', ...(parts(epoch, 'emu', 1) ? ['emu'] : [])].map(k => [k, figure(epoch, k)])), fire: { plain: fire() }, ship: { plain: ship(epoch) } };
     for (const [kind, g] of Object.entries(all)) this.meshes[kind] = [this._mesh(g.plain, MOST[kind], kind, false), g.fine && FINE[kind] ? this._mesh(g.fine, FINE[kind], kind, true) : null];
     this._all = Object.values(this.meshes).flat().filter(Boolean);
   }
@@ -116,7 +116,7 @@ export class Patrols {
       if (this.taken) (m.who ||= [])[m.n] = who; const A = m.buf.array, o = m.n++ * STRIDE; A[o] = x - ax; A[o + 1] = 0; A[o + 2] = z - az; A[o + 3] = yaw; A[o + 4] = size; A[o + 5] = seed; A[o + 6] = walk; A[o + 7] = 0; A[o + 8] = hue.r; A[o + 9] = hue.g; A[o + 10] = hue.b;
     };
     for (const s of this.list) {
-      const t = terr[s.tid]; if (!t) continue; const hue = near.colour(s.tid), dense = clamp(0.8 + 0.09 * t.armies, 0.85, 1.7);
+      const t = terr[s.tid]; if (!t) continue; const herd = army.wild?.(t.owner), hue = near.colour(s.tid), dense = clamp(0.8 + 0.09 * t.armies, 0.85, 1.7);
       let cx = s.x, cz = s.z, ch = s.h, along = 0, back = false;
       if (s.path) { const P = s.path, way = (s.start + P.v * now) % (2 * P.long); back = way > P.long; along = back ? 2 * P.long - way : way; this._on(P, along, at); cx = at.x; cz = at.z; ch = at.h; }
       const dx = cx - ex, dz = cz - ez, flat = Math.hypot(dx, dz), board = Math.max(0, earth.base.hF(cx / M, cz / M)) * M * c.flat, base = board + Math.max(0, ch) * c.tall * c.true, far = Math.hypot(flat, base - ey);
@@ -124,7 +124,7 @@ export class Patrols {
       let here = share * smooth(MESH * 0.62, MESH * 0.95, s.g * dense / far) * Math.min(1, (now - s.born) * 1.6); { const b = near.spots[s.tid].banner, q = Math.hypot(b.x * M - cx, b.z * M - cz); here *= smooth(3.2, 4.6, q / (c.camp * M)); }
       if (here < 0.02 || !near.sees(cx, cz, Math.max(60, far * 0.12))) continue; this.squads++;
       for (const who of s.men) {
-        const [kind, a, b, w, seed] = who;
+        const [slot, a, b, w, seed] = who, kind = herd && slot !== 'ship' ? 'emu' : slot; if (herd && slot !== 'man' && slot !== 'rider' && slot !== 'ship') continue;      // a herd has neither tents nor flags
         const u = kind === 'ship' ? man * SHIP ** c.done : man; let x, z, yaw;
         if (s.path) { this._on(s.path, along + (back ? 1 : -1) * b * u, at); yaw = at.yaw + (back ? Math.PI : 0); x = at.x + Math.cos(yaw) * a * u; z = at.z - Math.sin(yaw) * a * u; }
         else { const q = Math.cos(s.yaw), r = Math.sin(s.yaw); x = cx + (q * a - r * b) * u; z = cz - (r * a + q * b) * u; yaw = s.yaw + w; }

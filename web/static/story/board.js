@@ -77,7 +77,7 @@ class Crowd {
   }
   set(kind) {
     if (this.sets[kind] !== undefined) return this.sets[kind];
-    const cap = kind === 'soldier' || kind === 'soldier2' ? 260 : 40;
+    const cap = kind === 'soldier' || kind === 'soldier2' ? 260 : /^emu/.test(kind) ? 120 : 40;
     const make = (group, lod) => {
       if (kind !== 'flag') return figureMesh(group, this.mat, this.epoch, kind, lod, cap);
       const cloth = part(new THREE.BoxGeometry(0.03, 0.46, 0.72), '#ffffff', [0, 1.72, -0.38], [0, 0, 0], [1, 1, 1], true, TILE.cloth), pole = part(new THREE.CylinderGeometry(0.025, 0.03, 2, 5), '#6a4a2c', [0, 1, 0], [0, 0, 0], [1, 1, 1], false, TILE.planks);
@@ -229,7 +229,7 @@ export class Board {
     const spots = this.spots = lands.map(t => land.spots(t));
     this.army = new Army(lands.length, spots, S); scene.add(this.army.group); this.epoch = epochOf(map.id); this.army._equip(this.epoch);
     this.battles = new Battles(scene, this.fx); this.battles._cue = () => {}; this.battles._flag = (bt) => this.fx.addRing(bt.D.x, bt.D.y + 0.3, bt.D.z, 0.4 * S, 3 * S, 1, bt.colorA);      // no fountain over a taken town
-    this.ring = { spots: [], epoch: this.epoch, state: null, face() {}, orbitOf: () => null };
+    this.ring = { spots: [], epoch: this.epoch, state: null, face() {}, orbitOf: () => null, herd: c => this.army.herd(c) };
     scene.onBeforeRender = (_r, _s, camera) => this.battles._lod(this.small ? null : camera); this.battles.setBoard(land, this.ring, S); this.battles.routes = this.ways;
     this.crowd = new Crowd(scene, this.epoch, S);
     this.hue = lands.map(() => ({ now: new THREE.Color(GREY), from: new THREE.Color(GREY), to: new THREE.Color(GREY), t: 1, glow: 0 }));
@@ -333,7 +333,7 @@ export class Board {
   }
   garrison() {
     const bare = new Set(this.direction.open || []), held = this.terr.filter(t => { const s = this.holder(t); return s && s !== 'neutral' && s !== 'gold' && !bare.has(s); }), ids = [...this.sides.keys()];
-    this.army.spots = held.map(t => this.spots[t.id]); this.army.update({ mapId: this.map.id, terr: held.map(t => ({ owner: ids.indexOf(this.holder(t)), armies: t.cells.length > 12 ? 3 : 2 })) }, [...this.sides.values()]);
+    this.army.spots = held.map(t => this.spots[t.id]); this.army.update({ mapId: this.map.id, wild: (this.direction.wild || []).map(k => ids.indexOf(k)), terr: held.map(t => ({ owner: ids.indexOf(this.holder(t)), armies: t.cells.length > 12 ? 3 : 2 })) }, [...this.sides.values()]);
   }
   hues(dt) {
     const tint = mix(0.04, 0.17, smooth(14, 60, this.view?.dist ?? 60)), all = Math.abs(tint - this.tint) > 0.006; let any = all; if (all) this.tint = tint;      // from afar the holders' colours are stronger
@@ -353,13 +353,14 @@ export class Board {
     // the board's coasts are rounder than the earth's: a column keeps to the land, a ship to the water
     if (!people) { way = way.map(p => this.ways.snap(p, sea, sea ? 0.45 : 0.15, sea ? 6 : 3) || p); for (let r = 0; r < 12; r++) way = way.map((p, i) => { const a = way[i - 1], b = way[i + 1]; if (!a || !b) return p; const q = { x: (a.x + 2 * p.x + b.x) / 4, z: (a.z + 2 * p.z + b.z) / 4 }; return sea === !this.ways.dry(q.x, q.z) ? q : p; }); }
     const tr = track(way), long = tr.len, every = Math.max(0.25, long / 400), laid = []; for (let s = 0; s <= long; s += every) laid.push(tr.at(s));
-    const men = inherit({ mittelmeer: ['rider', 'rider', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier2', 'soldier2'], mesopotamien: ['gun', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier2', 'soldier2'], nordamerika: ['soldier', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier2', 'soldier2'], mittelalter: ['rider', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier2', 'soldier2'], ostasien: ['rider', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier2', 'soldier2'], welt: ['soldier', 'soldier2', 'soldier', 'soldier2', 'soldier', 'soldier2', 'soldier', 'soldier2'], weltraum: ['tank', 'soldier', 'soldier2', 'soldier', 'soldier2', 'soldier', 'soldier2'] })[this.epoch];
+    const men = inherit({ mittelmeer: ['rider', 'rider', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier2', 'soldier2'], mesopotamien: ['gun', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier2', 'soldier2'], nordamerika: ['soldier', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier2', 'soldier2'], mittelalter: ['rider', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier2', 'soldier2'], ostasien: ['rider', 'soldier', 'soldier', 'soldier', 'soldier', 'soldier2', 'soldier2'], welt: ['soldier', 'soldier2', 'soldier', 'soldier2', 'soldier', 'soldier2', 'soldier', 'soldier2'], weltraum: ['tank', 'soldier', 'soldier2', 'soldier', 'soldier2', 'soldier', 'soldier2'],
+      emukrieg: this.direction.wild?.includes(side) ? ['emu10', 'emurun', 'emurun', 'emurun', 'emurun', 'emurun', 'emurun'] : ['soldier', 'soldier', 'soldier', 'gun'] })[this.epoch];
     const slots = people ? [] : who || (sea ? ['warship', 'boat', 'boat'] : kind === 'flight' ? men.slice(-4) : men);
     const quiet = kind === 'flight' || kind === 'trail', band = ribbon(this.scene, color, (quiet ? 0.13 : 0.2) * S * clamp(long / 14, 0.8, 1.5), quiet || sea ? 0.8 * S : 0, { tip: !slots.length }); band.lay(laid, (x, z) => Math.max(0.1, this.height(x, z)));
     const m = { tr, color, sea, quiet, band, slots, side, t: -wait, span: this.calm ? 0.01 : span, s: 0, out: null, head: tr.at(0), spots: [] };
     // who walks where: two abreast, the heavy ones alone, the flag at the head
     let back = 0; let left = true;
-    for (const k of slots) { const foot = k === 'soldier' || k === 'soldier2', ship = sea; m.spots.push(ship ? { k, back: back, side: m.spots.length % 2 ? 0.75 : m.spots.length ? -0.75 : 0 } : foot ? { k, back, side: left ? -0.22 : 0.22 } : { k, back: back + 0.35, side: 0 }); if (ship) back += 1.25; else if (foot) { if (!left) back += 0.5; left = !left; } else { back += k === 'rider' ? 0.95 : 1.5; left = true; } }
+    for (const k of slots) { const foot = k === 'soldier' || k === 'soldier2' || k === 'emurun' || k === 'emu', ship = sea; m.spots.push(ship ? { k, back: back, side: m.spots.length % 2 ? 0.75 : m.spots.length ? -0.75 : 0 } : foot ? { k, back, side: left ? -0.22 : 0.22 } : { k, back: back + 0.35, side: 0 }); if (ship) back += 1.25; else if (foot) { if (!left) back += 0.5; left = !left; } else { back += k === 'rider' ? 0.95 : 1.5; left = true; } }
     this.marches.push(m); return m;
   }
   walk(m, dt) {
@@ -380,7 +381,7 @@ export class Board {
       crowd.put(p.k, px, this.height(px, pz) - 0.02 + (moving ? Math.abs(Math.sin(gait)) * (foot ? 0.05 : 0.035) * S : 0), pz, yaw, size, m.color, 0, moving ? Math.sin(gait) * 0.05 : 0);
       if (moving && !this.calm && Math.random() < dt * 1.6) fx.puff(px, this.height(px, pz), pz, 0.4 * S);
     });
-    if (!m.quiet && !m.sea && m.side !== 'gold') { const o = m.tr.at(here, 0.5 * S); if (this.ways.dry(o.x, o.z)) crowd.put('flag', o.x + o.ux * 0.35 * S, this.height(o.x, o.z), o.z + o.uz * 0.35 * S, Math.atan2(o.ux, o.uz), a, m.color, 0, Math.sin(this.time * 2) * 0.03); }
+    if (!m.quiet && !m.sea && m.side !== 'gold' && !this.direction.wild?.includes(m.side)) { const o = m.tr.at(here, 0.5 * S); if (this.ways.dry(o.x, o.z)) crowd.put('flag', o.x + o.ux * 0.35 * S, this.height(o.x, o.z), o.z + o.uz * 0.35 * S, Math.atan2(o.ux, o.uz), a, m.color, 0, Math.sin(this.time * 2) * 0.03); }
     return true;
   }
 

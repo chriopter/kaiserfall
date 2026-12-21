@@ -6,6 +6,7 @@
 //   mittelalter   13th-early 16th c.: pikemen in kettle hats, crossbowmen, steppe horse archers, bombards, barded lancers, trebuchets; cogs and galleys
 //   ostasien      13th-17th c.: ashigaru spearmen and arquebusiers, brigandine horse archers, chongtong cannon, hwacha, siege catapults; junks and turtle ships
 //   nordamerika   1754-1763: line infantry with tricorne and musket, rangers, dragoons, cannon, mortars; rowing boats, frigates
+//   emukrieg      Western Australia, 1932: riflemen in slouch hats, a Lewis gun, a Ford with another on its bed; and emus (slots emu .. emu10, wildOf)
 //   weltraum      no time at all: pressure suits, beam guns, rovers, domed bases; ferries, frigates and fighters between the worlds
 //
 //   slots on the board (every epoch fills them): soldier, soldier2 (1 army), gun (5), tank (10) with its turret, fort, bomber (what
@@ -285,6 +286,7 @@ const sail = (z, h, w, t, c = LINEN, team = true, y = 0.1) => {
 };
 
 // === world war ===
+/** v: 0 helmet and pack, 1 field cap and haversack, 2 the same without a hat */
 function soldier(v) {
   const stride = v ? 0.065 : 0.02;
   const stock = loft([
@@ -308,10 +310,12 @@ function soldier(v) {
     P(bevelBox(0.072, 0.068, 0.048, 0.01), LEATHER, [0.088, 0.448, 0.116], [0, -0.18, 0], ONE, TILE.skin),
     P(bevelBox(0.055, 0.085, 0.045, 0.012), PACK, [-0.145, 0.42, -0.06], [0, 0, 0.12], ONE, TILE.skin),
     ...(v ? [
+      ...(v > 1 ? [] : [
       // peaked field cap, slung greatcoat roll and haversack
       Q(cloth(lathe([[0.094, 0.905], [0.096, 0.935], [0.108, 0.968], [0.072, 0.985], [0.001, 0.99]], 10)), '#c6c6c6', [0, 0, 0.004], [-0.06, 0, 0], [0.95, 1, 1.05], TILE.cloth),
       P(cyl(0.097, 0.097, 0.022, 9), LEATHER, [0, 0.914, 0.006], [-0.06, 0, 0], [0.95, 1, 1.05], TILE.skin),
       P(curvedPlate(0.135, 0.055, 0.03, 0.01, 3), DARK, [0, 0.908, 0.106], [HP + 0.2, 0, 0], ONE, TILE.skin),
+      ]),
       P(tube([[-0.15, 0.72, 0.04, 0.04], [-0.06, 0.66, -0.135, 0.046], [0.06, 0.55, -0.14, 0.046], [0.155, 0.45, -0.05, 0.04], [0.12, 0.44, 0.06, 0.032]], 6), PACK, I, I, ONE, TILE.cloth),
       P(bevelBox(0.14, 0.13, 0.07, 0.018), '#7a6e4c', [0.04, 0.43, -0.125], I, ONE, TILE.cloth),
     ] : [
@@ -2195,6 +2199,106 @@ EPOCHS.xuanzang = { ...OSTASIEN, soldier2: () => MITTELALTER.soldier2(), gun: ()
 EPOCHS.peloponnes = { ...MITTELMEER, soldier: () => hoplite(), tank: () => MESOPOTAMIEN.tank(), engine: () => MESOPOTAMIEN.tank(), arm: undefined };
 // 1206-60: no bombards, no knights in plate: five are a horse archer, ten a siege catapult of the Chinese kind, as the Mongols led with them
 EPOCHS.mongolen = { ...MITTELALTER, gun: () => MITTELALTER.rider(), tank: () => OSTASIEN.engine(), engine: () => OSTASIEN.engine() };
+
+// === the emu war ===
+// 1932: no guns, no tanks, no aircraft. One army is a man with a rifle, five a Lewis gun and its gunner, ten a lorry with a Lewis gun on its bed.
+const KHAKI = '#8f8358', FELT = '#a08a5c', RUST = '#5b4a3c';
+/** the slouch hat, its left side turned up */
+const slouch = (y = 0.918) => [
+  P(cyl(0.15, 0.156, 0.014, 12), FELT, [0.012, y, 0.004], [-0.05, 0, 0.03], [1, 1, 1.08], TILE.cloth),
+  P(lathe([[0.098, 0], [0.096, 0.05], [0.082, 0.082], [0.03, 0.07], [0.001, 0.068]], 10), FELT, [0, y, 0.002], [-0.05, 0, 0], [0.94, 1, 1.1], TILE.cloth),
+  Q(cyl(0.1, 0.101, 0.022, 10), '#ffffff', [0, y + 0.018, 0.002], [-0.05, 0, 0], [0.95, 1, 1.1], TILE.cloth),
+  ...fine(() => [P(box(0.012, 0.09, 0.17), FELT, [-0.128, y + 0.045, 0], [0, 0, 0.2], ONE, TILE.cloth)]),
+];
+/** a Lewis gun, its muzzle at z = 0.52: the fat cooling jacket, the round pan on top, the butt */
+const lewis = () => [
+  P(cyl(0.034, 0.034, 0.44, LO ? 4 : 9), IRON, [0, 0, 0.26], [HP, 0, 0]), P(cyl(0.02, 0.024, 0.06, 6), DARK, [0, 0, 0.5], [HP, 0, 0]),
+  P(cyl(0.085, 0.085, 0.032, LO ? 5 : 12), DARK, [0, 0.058, 0.02]), P(box(0.05, 0.07, 0.2), IRON, [0, -0.005, -0.02]),
+  P(box(0.034, 0.075, 0.2), WOOD, [0, -0.03, -0.2], [0.14, 0, 0], ONE, TILE.planks), ...fine(() => [P(box(0.024, 0.09, 0.034), WOOD, [0, -0.07, -0.08], [0.2, 0, 0], ONE, TILE.planks)]),
+];
+function lorry() {
+  const tyre = (x, z) => LO ? [P(cyl(0.15, 0.15, 0.07, 7), DARK, [x, 0.15, z], [0, 0, HP])] : [P(new THREE.TorusGeometry(0.125, 0.032, 6, 14), DARK, [x, 0.157, z], [0, HP, 0]), P(cyl(0.05, 0.05, 0.075, 8), RUST, [x, 0.157, z], [0, 0, HP]), ...[0, 1, 2, 3].map(i => P(box(0.018, 0.22, 0.018), '#b9a273', [x, 0.157, z], [i * Math.PI / 4, 0, 0], ONE, TILE.planks))];
+  return [
+    ...[-0.3, 0.3].flatMap(x => [...tyre(x, 0.47), ...tyre(x, -0.42)]), P(box(0.34, 0.06, 1.24), RUST, [0, 0.2, 0]),
+    P(prism([[0.26, 0.23], [0.26, 0.5], [0.66, 0.46], [0.66, 0.23]], 0.34, 0.012), KHAKI), P(box(0.3, 0.2, 0.02), IRON, [0, 0.35, 0.668]),
+    ...fine(() => [-1, 1].flatMap(k => [P(ball(0.045, 8, 6), '#fff2c4', [k * 0.18, 0.4, 0.69]), Q(prism([[0.3, 0.29], [0.38, 0.35], [0.56, 0.35], [0.68, 0.24], [0.55, 0.32], [0.39, 0.32]], 0.1, 0), '#ffffff', [k * 0.3, 0, 0])])),
+    P(box(0.5, 0.05, 0.36), KHAKI, [0, 0.27, 0.08]), P(box(0.46, 0.12, 0.08), LEATHER, [0, 0.4, -0.08], [-0.15, 0, 0], ONE, TILE.skin), Q(box(0.56, 0.03, 0.42), '#ffffff', [0, 0.83, 0.06], I, ONE, TILE.cloth),
+    ...[-1, 1].flatMap(k => [rod([k * 0.25, 0.28, 0.25], [k * 0.25, 0.82, 0.22], 0.012, DARK, TILE.plate), rod([k * 0.25, 0.28, -0.12], [k * 0.25, 0.82, -0.12], 0.012, DARK, TILE.plate)]),
+    P(box(0.62, 0.035, 0.62), WOOD, [0, 0.26, -0.44], I, ONE, TILE.planks), ...[-1, 1].map(k => Q(box(0.03, 0.13, 0.62), '#ffffff', [k * 0.3, 0.33, -0.44], I, ONE, TILE.planks)), Q(box(0.6, 0.13, 0.03), '#ffffff', [0, 0.33, -0.74], I, ONE, TILE.planks),
+    rod([0, 0.28, -0.36], [0, 0.9, -0.36], 0.02, IRON, TILE.plate), ...put(lewis(), [0, 0.94, -0.36]),
+    ...put(LO ? plain(FELT, SKIN, KHAKI) : [...man({ hem: 0.36, flare: 0.15, leg: KHAKI, shoe: BOOT, right: [[0.2, 0.56, 0.02], [0.05, 0.62, 0.16]], left: [[-0.2, 0.56, 0.02], [-0.05, 0.64, 0.2]], compact: true }), ...slouch()], [0, 0.28, -0.6]),
+  ];
+}
+const DIGGER = {
+  soldier: () => LO ? WELT.soldier().slice(0, 3).concat(P(cyl(0.15, 0.15, 0.03, 6), FELT, [0, 0.93, 0]), P(box(0.04, 0.05, 0.6), WOOD, [0.14, 0.5, 0.3], I, ONE, TILE.planks)) : [...soldier(2), ...slouch(0.925)],
+  gun: () => [
+    ...put(lewis(), [0, 0.36, 0.2]), ...[-1, 1].map(k => rod([0, 0.36, 0.56], [k * 0.13, 0, 0.64], 0.012, IRON, TILE.plate)),
+    ...put(LO ? plain(FELT, SKIN, KHAKI) : [...man({ hem: 0.3, flare: 0.17, leg: KHAKI, shoe: BOOT, stride: 0.1, right: [[0.2, 0.56, 0.1], [0.05, 0.42, 0.26]], left: [[-0.19, 0.56, 0.1], [-0.03, 0.44, 0.32]], compact: true }), ...slouch()], [0, -0.09, -0.2]),
+    P(bevelBox(0.26, 0.14, 0.18, 0.012), '#6f6a45', [0.32, 0.07, 0.08], [0, 0.3, 0], ONE, TILE.planks), ...fine(() => [Q(box(0.27, 0.04, 0.19), '#ffffff', [0.32, 0.12, 0.08], [0, 0.3, 0]), P(cyl(0.085, 0.085, 0.032, 12), DARK, [0.31, 0.16, 0.08])]),
+  ],
+};
+// The emu: a haystack of drooping double feathers on two long grey legs, a small dark head on a bluish bare neck. The owner's colour is a band
+// round the neck and the light on the plumes: the bird itself stays brown.
+const PLUME = '#6b513a', PLUME2 = '#4b3828', SHANK = '#6e675c', NECK = '#5d615f', CROWN = '#241d19';
+/** pose: 0 standing on watch, 1 running with its neck stretched, 2 head down in the wheat; s: its size, black: the plumes of a leader */
+function emuBird(pose = 0, s = 1, black = false) {
+  const coat = black ? '#2f2722' : PLUME, dark = black ? '#1d1815' : PLUME2, run = pose === 1, eat = pose === 2;
+  const y = run ? 0.66 : 0.62, head = run ? [0, 1.0, 0.62] : eat ? [0, 0.1, 0.56] : [0, 1.16, 0.3], mid = run ? [0, 0.86, 0.42] : eat ? [0, 0.46, 0.5] : [0, 0.92, 0.27], root = [0, y + 0.06, 0.24];
+  const leg = (x, f, up) => {
+    const knee = [x, 0.36, -0.03 + f * 0.5 - 0.06], foot = [x, up, 0.02 + f];
+    return [P(bar([x * 0.9, y - 0.06, 0], knee, 0.036, 0.062, LO ? 4 : 7), dark, I, I, ONE, TILE.cloth), P(bar(knee, foot, 0.016, 0.02, LO ? 3 : 6), SHANK, I, I, ONE, TILE.skin),
+      ...(LO ? [P(box(0.05, 0.02, 0.13), SHANK, [foot[0], up + 0.01, foot[2] + 0.04])] : [-0.45, 0, 0.45].map(a => P(bar([foot[0], up + 0.016, foot[2]], [foot[0] + Math.sin(a) * 0.13, up + 0.007, foot[2] + Math.cos(a) * 0.13], 0.008, 0.014, 4), SHANK, I, I, ONE, TILE.skin)))];
+  };
+  const out = LO ? [P(new THREE.SphereGeometry(0.25, 7, 4), coat, [0, y - 0.02, -0.06], [run ? 0.05 : eat ? 0.2 : -0.12, 0, 0], [0.86, 0.95, 1.42], TILE.cloth), Q(box(0.17, 0.05, 0.4), '#ffffff', [0, y + 0.21, -0.04], I, ONE, TILE.cloth), rod(root, mid, 0.05, NECK, TILE.skin, 0.035, 4), rod(mid, head, 0.035, NECK, TILE.skin, 0.03, 4), P(box(0.07, 0.07, 0.16), CROWN, [head[0], head[1], head[2] + 0.03])] : [
+    // the body, the plumes hanging from the parting along its back
+    P(tube([[0, y + 0.03, -0.42, 0.03, 0.05], [0, y + 0.02, -0.32, 0.13, 0.17], [0, y + 0.01, -0.12, 0.215, 0.235], [0, y + 0.01, 0.06, 0.205, 0.225], [0, y + 0.04, 0.2, 0.13, 0.16], [0, y + 0.08, 0.28, 0.06, 0.08]], 11), coat, I, I, ONE, TILE.cloth),
+    ...[-1, 1].flatMap(k => Array.from({ length: 7 }, (_, i) => { const z = -0.4 + i * 0.095, w = 0.1 + 0.12 * Math.sin((i + 1) / 8 * Math.PI), low = 0.2 + 0.05 * hash2(i, k + 3); return P(tube([[k * 0.03, y + 0.23 * Math.sin((i + 1.6) / 9 * Math.PI) + 0.02, z + 0.05, 0.03, 0.02], [k * w, y + 0.06, z, 0.04, 0.03], [k * (w + 0.03), y - low * 0.7, z - 0.06, 0.03, 0.022], [k * (w + 0.015), y - low, z - 0.1, 0.006, 0.006]], 5), i % 2 ? dark : coat, I, I, ONE, TILE.cloth); })),
+    ...[-0.07, 0, 0.07].map((x, i) => P(tube([[x * 0.4, y + 0.09, -0.34, 0.035], [x, y - 0.03, -0.47, 0.04], [x * 1.3, y - 0.22, -0.5, 0.008]], 5), i % 2 ? coat : dark, I, I, ONE, TILE.cloth)),
+    // whose bird it is: the light along the parting, and a kerchief round the root of the neck
+    Q(tube([[0, y + 0.215, -0.3, 0.05, 0.022], [0, y + 0.255, -0.1, 0.078, 0.026], [0, y + 0.245, 0.06, 0.07, 0.026], [0, y + 0.2, 0.19, 0.04, 0.022]], 6), '#ffffff', I, I, ONE, TILE.cloth),
+    P(tube([[...root, 0.092, 0.1], [(root[0] + mid[0]) / 2, (root[1] + mid[1]) / 2 + (eat ? 0.05 : 0), (root[2] + mid[2]) / 2 + (eat ? 0.07 : 0.03), 0.055, 0.06]], 8), dark, I, I, ONE, TILE.cloth),
+    P(tube([[...root, 0.07], [...mid, 0.036], [head[0], (mid[1] + head[1]) / 2, (mid[2] + head[2]) / 2 + (eat ? 0.03 : -0.015), 0.029], [...head, 0.027]], 8), NECK, I, I, ONE, TILE.skin),
+    Q(tube([[root[0], root[1] + (mid[1] - root[1]) * 0.42, root[2] + (mid[2] - root[2]) * 0.42, 0.074], [root[0], root[1] + (mid[1] - root[1]) * 0.7, root[2] + (mid[2] - root[2]) * 0.7, 0.056]], 9), '#ffffff', I, I, ONE, TILE.cloth),
+    ...put([P(ball(0.046, 9, 7), CROWN, [0, 0.008, 0.01], I, [0.88, 0.95, 1.25], TILE.skin), P(cone(0.026, 0.1, 6).rotateX(HP), '#3a352f', [0, -0.006, 0.105], I, [1, 0.6, 1]), ...[-1, 1].map(k => P(ball(0.0105, 6, 5), '#d98a2b', [k * 0.037, 0.018, 0.034])), ...[-0.4, 0, 0.4].map(a => P(cone(0.008, 0.05, 3), CROWN, [a * 0.03, 0.055, -0.012], [-0.5, 0, a], ONE, TILE.cloth))].map(p => { if (eat) p.m.premultiply(new THREE.Matrix4().makeRotationX(1.15)); return p; }), head),
+  ];
+  out.push(...(run ? [...leg(0.075, 0.3, 0.1), ...leg(-0.075, -0.3, 0.05)] : [...leg(0.08, 0.05, 0), ...leg(-0.08, -0.04, 0)]));
+  return put(out, I, 0, s);
+}
+/** the birds of the board: one, one with its head down; five are a leader with black plumes and one that eats, ten three on the run behind him */
+const EMU = {
+  emu: () => emuBird(0, 0.92), emu2: () => emuBird(2, 0.95), emurun: () => emuBird(1, 0.92),
+  emu5: () => [...put(emuBird(0, 1.12, true), [0.14, 0, 0.12]), ...put(emuBird(2, 0.82), [-0.32, 0, -0.12], 0.5)],
+  emu10: () => [...put(emuBird(1, 1.2, true), [0, 0, 0.34]), ...put(emuBird(1, 0.95), [-0.42, 0, -0.16], 0.1), ...put(emuBird(1, 0.98), [0.42, 0, -0.24], -0.12)],
+};
+/** the place of a district: a weatherboard homestead with a verandah under corrugated iron in the owner's colour, a windpump, a tank on its stand */
+function homestead() {
+  const roof = (w, d, h, y, z = 0, ov = 0.06) => Q(prism([[-d / 2 - ov, y], [0, y + h], [d / 2 + ov, y], [d / 2 + ov - 0.03, y - 0.015], [0, y + h - 0.035], [-d / 2 - ov + 0.03, y - 0.015]], w + ov * 2, 0), '#ffffff', [0, 0, z], I, ONE, TILE.planks), BOARDS = '#e3d6b8', POST = '#8d6a45';
+  const wheelY = 1.72, blades = LO ? 6 : 14;
+  return [
+    P(box(1.3, 0.05, 1.05), STONE2, [-0.08, 0.025, 0.02], I, ONE, TILE.masonry),
+    P(bevelBox(0.92, 0.42, 0.52, 0.01), BOARDS, [-0.12, 0.26, -0.12], I, ONE, TILE.planks), P(prism([[-0.26, 0.46], [0, 0.74], [0.26, 0.46]], 0.9, 0), BOARDS, [-0.12, 0, -0.12], I, ONE, TILE.planks), put([roof(0.92, 0.52, 0.32, 0.46)], [-0.12, 0, -0.12])[0],
+    // the verandah along the front
+    Q(prism([[0.13, 0.475], [0.13, 0.5], [0.5, 0.375], [0.5, 0.35]], 1.02, 0), '#dcdcdc', [-0.12, 0, 0], I, ONE, TILE.planks), ...(LO ? [-0.55, 0.31] : [-0.59, -0.28, 0.04, 0.35]).map(x => rod([x, 0.05, 0.46], [x, 0.37, 0.46], 0.014, POST)),
+    ...fine(() => [P(box(1.02, 0.018, 0.02), POST, [-0.12, 0.18, 0.46], I, ONE, TILE.planks), P(box(0.13, 0.27, 0.02), '#5b4431', [-0.12, 0.185, 0.145], I, ONE, TILE.planks), ...[-0.4, 0.16].flatMap(x => [P(box(0.15, 0.13, 0.016), '#f4efe2', [x, 0.29, 0.144]), P(box(0.115, 0.1, 0.02), '#33414a', [x, 0.29, 0.146])]),
+      P(bevelBox(0.13, 0.36, 0.13, 0.01), BRICK2, [-0.42, 0.72, -0.2], I, ONE, TILE.masonry), P(box(0.16, 0.035, 0.16), BRICK, [-0.42, 0.9, -0.2], I, ONE, TILE.masonry)]),
+    // the tank that holds the roof's rain
+    P(cyl(0.15, 0.15, 0.3, 14), '#9fa6a4', [0.52, 0.36, 0.26], I, ONE, TILE.planks), P(cone(0.16, 0.06, 14), '#8a918f', [0.52, 0.54, 0.26]), ...[-1, 1].flatMap(a => [-1, 1].map(b => rod([0.52 + a * 0.1, 0.04, 0.26 + b * 0.1], [0.52 + a * 0.1, 0.22, 0.26 + b * 0.1], 0.014, POST))),
+    // the windpump: a lattice tower, the many blades, the vane in the owner's colour
+    ...[-1, 1].flatMap(a => [-1, 1].map(b => rod([0.5 + a * 0.15, 0, -0.34 + b * 0.15], [0.5 + a * 0.025, wheelY - 0.05, -0.34 + b * 0.025], 0.012, IRON, TILE.plate, 0.008, 4))),
+    ...fine(() => [0.45, 0.85, 1.2].flatMap(y => { const r = 0.15 - 0.125 * y / (wheelY - 0.05); return [[1, 1, 1, -1], [1, -1, -1, -1], [-1, -1, -1, 1], [-1, 1, 1, 1]].flatMap(([a, b, c, d]) => [rod([0.5 + a * r, y, -0.34 + b * r], [0.5 + c * r, y, -0.34 + d * r], 0.006, IRON, TILE.plate, 0.006, 3), rod([0.5 + a * r, y, -0.34 + b * r], [0.5 + c * r * 0.8, y + 0.34, -0.34 + d * r * 0.8], 0.005, IRON, TILE.plate, 0.005, 3)]); })),
+    ...Array.from({ length: blades }, (_, i) => { const a = i / blades * Math.PI * 2; return P(box(LO ? 0.1 : 0.062, 0.2, 0.008), i % 2 ? '#c9cfcd' : '#b4bbb9', [0.5 + Math.sin(a) * 0.19, wheelY + Math.cos(a) * 0.19, -0.25], [0, 0, -a]); }), P(cyl(0.035, 0.035, 0.1, 8), DARK, [0.5, wheelY, -0.27], [HP, 0, 0]),
+    ...fine(() => [P(new THREE.TorusGeometry(0.2, 0.005, 3, 20), IRON, [0.5, wheelY, -0.252])]), rod([0.5, wheelY, -0.3], [0.5, wheelY, -0.62], 0.01, IRON, TILE.plate), Q(prism([[-0.86, -0.1], [-0.86, 0.1], [-0.6, 0.045], [-0.6, -0.045]], 0.012, 0), '#ffffff', [0.5, wheelY, 0]),
+    ...flag([-0.66, 0.04, 0.42], 1.15, 0.36),
+  ];
+}
+EPOCHS.emukrieg = { ...WELT, fort: homestead, soldier: DIGGER.soldier, soldier2: DIGGER.soldier, gun: DIGGER.gun, tank: lorry, turret: undefined, bomber: eagle, air: undefined, trader: undefined, ...EMU };
+/** the sides of a start position that are herds, not armies; in a dealt game every second seat is one */
+const WILD = { emukrieg: [2, 3] };
+/** state -> (seat) -> is it a herd? A film says so itself (state.wild) */
+export const wildOf = state => { const w = state.wild || WILD[state.mapId]; return w ? seat => (state.wild || state.mode === 'scenario' ? w.includes(seat) : seat % 2 === 1) : () => false; };
+/** which slot stands for an army's in a herd */
+export const HERD = { soldier: 'emu', soldier2: 'emu2', gun: 'emu5', tank: 'emu10' };
+
 /** the epoch of a map (an unknown map: the world's) */
 /** maps without pieces of their own borrow those of the nearest time */
 const LIKE = {
@@ -2224,6 +2328,7 @@ export const MUZZLE = {
   weltraum: { soldier: [0.125, 0.515, 0.7], soldier2: [0.125, 0.515, 0.7], gun: [0, 0.54, 0.84], tank: [0.07, 0.48, 0.78], warship: [0, 0.48, 1.45], air: [0, 0, 0.6] },
 };
 Object.assign(MUZZLE, {
+  emukrieg: { ...MUZZLE.welt, gun: [0, 0.36, 0.74], tank: [0, 0.94, 0.18] },
   xuanzang: { ...MUZZLE.ostasien, soldier2: MUZZLE.mittelalter.soldier2, gun: MUZZLE.ostasien.rider, tank: MUZZLE.ostasien.engine },
   peloponnes: { ...MUZZLE.mittelmeer, soldier: [0.2, 1.2, 0.75], tank: MUZZLE.mesopotamien.tank },
   mongolen: { ...MUZZLE.mittelalter, gun: MUZZLE.mittelalter.rider, tank: MUZZLE.ostasien.engine, engine: MUZZLE.ostasien.engine },

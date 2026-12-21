@@ -21,18 +21,18 @@
 // === models ===  === army ===
 import * as THREE from '../vendor/three.module.min.js';
 import { merge, modelMaterial, shadowMesh } from './geo.js?v=15';
-import { parts, epochOf, MUZZLE } from './arsenal.js?v=2';
+import { parts, epochOf, wildOf, HERD, MUZZLE } from './arsenal.js?v=2';
 import { Crowd, crowdPatch } from './crowd.js?v=1';
 
 // === models ===
 /** the slots of the figures on the board */
-export const KINDS = ['soldier', 'soldier2', 'gun', 'tank', 'turret', 'fort', 'bomber'];
+export const KINDS = ['soldier', 'soldier2', 'gun', 'tank', 'turret', 'fort', 'bomber', ...Object.values(HERD)];
 export const MAX_FIGURES = 12;
 export { MUZZLE };
 // how far up the ground's shade reaches on a model (baked ambient occlusion)
-const AO = { soldier: 0.45, soldier2: 0.45, rider: 0.45, gun: 0.3, tank: 0.3, engine: 0.4, fort: 0.4 };
+const AO = { emu: 0.45, emu2: 0.45, emurun: 0.45, emu5: 0.4, emu10: 0.35, soldier: 0.45, soldier2: 0.45, rider: 0.45, gun: 0.3, tank: 0.3, engine: 0.4, fort: 0.4 };
 // the blob shadow under a kind (the plain quality): half width, half length of the model at scale 1
-const SHADOW = { soldier: [0.3, 0.26], soldier2: [0.3, 0.26], gun: [0.46, 0.66], tank: [0.56, 0.72], fort: [0.74, 0.74] };
+const SHADOW = { emu: [0.3, 0.42], emu2: [0.3, 0.46], emu5: [0.52, 0.5], emu10: [0.62, 0.72], soldier: [0.3, 0.26], soldier2: [0.3, 0.26], gun: [0.46, 0.66], tank: [0.56, 0.72], fort: [0.74, 0.74] };
 
 const _geo = new Map();
 /** the geometry of a slot, built once: {team} with the attribute aTeam (1: takes the owner's colour), or null */
@@ -101,6 +101,7 @@ export class Army {
     this.loG.visible = false;
     this.figs = [];                                   // {kind, i, ti (the turret's instance), tid, o: spot, yaw: now}
     this.aims = new Map();                            // tid -> {x, z, until}
+    this.wild = () => false; this.colors = null;      // (seat) -> a herd, not an army (gfx/arsenal.js)
     this.turning = false; this.time = 0; this.dirty = true; this.touched = new Set(); this.was = [];      // touched: the lands whose pieces are others since it was last emptied
     this.shadow = shadowMesh(nTerr * (MAX_FIGURES + 1));
     this.group.add(this.shadow);
@@ -168,7 +169,7 @@ export class Army {
   }
 
   update(state, colors) {
-    this._equip(epochOf(state.mapId)); this.state = state; this.colors = colors;
+    this._equip(epochOf(state.mapId)); this.state = state; this.colors = colors; this.wild = wildOf(state);
     const kinds = Object.keys(this.sets[0]), turret = !!this.sets[0].turret;
     for (const k of kinds) this.sets[0][k].n = 0;
     this.ns = 0;
@@ -177,8 +178,8 @@ export class Army {
     state.terr.forEach((t, tid) => {
       const sp = this.spots[tid], color = colors[t.owner], now = t.owner + ':' + t.armies + ':' + this.most; if (now !== this.was[tid]) { this.was[tid] = now; this.touched.add(tid); }
       this._put('fort', sp.banner, 0, color, tid);
-      figures(t.armies, Math.min(this.most ?? MAX_FIGURES, MAX_FIGURES, sp.figs.length)).forEach((kind, j) => {
-        const o = sp.figs[j], yaw = old.get(o) ?? o.yaw, tank = kind === 'tank' && turret;
+      figures(t.armies, Math.min(this.most ?? MAX_FIGURES, MAX_FIGURES, sp.figs.length)).forEach((slot, j) => {
+        const kind = this.wild(t.owner) ? HERD[slot] : slot, o = sp.figs[j], yaw = old.get(o) ?? o.yaw, tank = kind === 'tank' && turret;
         const i = this._put(kind, o, tank ? o.yaw : yaw, color, tid);
         this.figs.push({ kind, i, ti: tank ? this._put('turret', o, yaw, color, tid) : -1, tid, o, yaw });
       });
@@ -193,6 +194,9 @@ export class Army {
     this.crowd?.update(state, colors);
     this.dirty = true;
   }
+
+  /** is the side that wears this colour a herd? (the battles know their sides by colour) */
+  herd(color) { return !!this.colors && this.wild(this.colors.indexOf(color)); }
 
   /** who has a bomber circling: called by update() while it places the figures */
   _orbits(state, colors) {

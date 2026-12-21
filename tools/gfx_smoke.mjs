@@ -53,8 +53,8 @@ const army = new Army(state.terr.length, spots, land.S);
 state.terr[3].armies = 57; state.terr[4].armies = 23; state.terr[5].armies = 7;
 army.update(state, colors);
 const geo = modelGeometries();
-console.log('models', KINDS.map(k => k + ' hi ' + (geo[k].hi.team.attributes.position.count + (geo[k].hi.rest ? geo[k].hi.rest.attributes.position.count : 0)) / 3 + ' lo ' + (geo[k].lo.team.attributes.position.count + (geo[k].lo.rest ? geo[k].lo.rest.attributes.position.count : 0)) / 3).join(' | '));
-let bad = 0; for (const k of KINDS) for (const d of ['hi', 'lo']) for (const g of [geo[k][d].team, geo[k][d].rest]) if (g) for (const v of g.attributes.position.array) if (!Number.isFinite(v)) bad++;
+console.log('models', KINDS.filter(k => geo[k]).map(k => k + ' hi ' + (geo[k].hi.team.attributes.position.count + (geo[k].hi.rest ? geo[k].hi.rest.attributes.position.count : 0)) / 3 + ' lo ' + (geo[k].lo.team.attributes.position.count + (geo[k].lo.rest ? geo[k].lo.rest.attributes.position.count : 0)) / 3).join(' | '));
+let bad = 0; for (const k of KINDS.filter(k => geo[k])) for (const d of ['hi', 'lo']) for (const g of [geo[k][d].team, geo[k][d].rest]) if (g) for (const v of g.attributes.position.array) if (!Number.isFinite(v)) bad++;
 console.log('nan in models', bad, 'figures(57)', figures(57).join(','), 'figures(7)', figures(7).join(','));
 const scene = new THREE.Scene(); const water = makeWater(W, D, '#000'); water.setField(land.field);
 const fx = new FX(scene); fx.setLand(land.groundAt, land.S);
@@ -115,7 +115,7 @@ assert(crowd.fineNow > 0 && crowd.fine.every(f => !f || f.mesh.count * f.mesh.ge
 cam.position.set(c3.x, 140, c3.z + 70); cam.lookAt(c3.x, 0, c3.z); crowd.tick(0.016, cam, 150);
 assert.equal(cnt(), 0, 'crowd: drawn while far away');
 // every epoch fights at every size, by land and by sea, with its own pieces: a table without one of them breaks here, not in a game
-for (const map of ['welt', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'imjin', 'weltraum', 'xuanzang', 'peloponnes', 'mongolen']) {
+for (const map of ['welt', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'imjin', 'weltraum', 'xuanzang', 'peloponnes', 'mongolen', 'emukrieg']) {
   bt.clear(); const home = state.mapId; state.mapId = map; army.update(state, colors);
   let most = 0;
   for (const force of [3, 9, 24, 60, 130]) for (const [from, to] of [[3, dId], [4, 5]]) {
