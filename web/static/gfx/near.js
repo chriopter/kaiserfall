@@ -220,7 +220,8 @@ export class Near {
   async prepare(renderer, scene, camera, hurry = () => false) {
     this.X ||= (await WebAssembly.instantiate(landModule(), {})).exports; this.steps ||= this._steps(); while (!this.built && !this.disposed && !this.steps.next().done) await new Promise(r => setTimeout(r, hurry() ? 0 : 12)); if (this.disposed || !this.group.parent) return;
     const shown = this.group.visible, all = this.sorts.flatMap(s => s.meshes.flat()).filter(Boolean); this.group.visible = this.ground.mesh.visible = true; for (const m of all) m.mesh.visible = true; const bodies = Object.values(this.patrols.meshes).flat().filter(Boolean); for (const m of bodies) m.mesh.visible = true; this._castle(0, 1);
-    const done = renderer.compileAsync(this.group, camera, scene); for (const m of [...all, ...bodies]) m.mesh.visible = false; this.castle.visible = false; this.group.visible = shown; await done; if (this.disposed || !this.group.parent) return; this.ready = true;
+    const done = renderer.compileAsync(this.group, camera, scene); for (const m of [...all, ...bodies]) m.mesh.visible = false; this.castle.visible = false; this.group.visible = shown; await done; if (this.disposed || !this.group.parent) return;
+    await this.ground.ahead(renderer); if (this.disposed || !this.group.parent) return; this.ready = true;
   }
   setAnchor(x, z) { this.earth.setAnchor(x, z); this.group.position.set(x, 0, z); this.group.updateMatrixWorld(true); for (const s of this.sorts) s.dirty = true; }
   /** 2: all, 1: fewer, 0: the ground alone */
@@ -279,7 +280,8 @@ export class Near {
   _troops(c, e, target, dist) {
     const p = this.patrols, M = this.M, share = this.level ? 1 - smooth(4, 9, dist) : 0; if (!share || !this.army?.state) { if (p.count) p.hide(); return; }
     p.rich = this.level > 1 ? 1 : 0.45; p._equip(this.army.epoch); const x = (e.x + target.x) / 2 * M, z = (e.z + target.z) / 2 * M, high = e.y * M, key = [Math.round(x / (dist * M * 0.12)), Math.round(z / (dist * M * 0.12)), Math.round(Math.log2(dist) * 5)].join();
-    if (key !== this._squads) { this._squads = key; p.look(x, z, 0, 14 * dist * M + 4000); }
+    const now = performance.now(); if (key !== this._squads && (!p.count || !(now - this._looked < 150))) { this._squads = key; this._looked = now;      // (while the view flies, some six times a second)
+      p.look(x, z, 0, 14 * dist * M + 4000); }
     const until = performance.now() + this.slice * 0.6; while (performance.now() < until && p.work()); p.fill(c, e.x * M, high, e.z * M, share);
   }
   _symbols(c) {

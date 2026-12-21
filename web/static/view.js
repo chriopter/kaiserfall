@@ -98,6 +98,8 @@ const booth = {
   renderer, sheet: new Smooth(renderer), next: null, now: false, stained: false,
   /** next(now): the small film's picture, right before the board's */
   turn(now) { const f = this.next; if (!f) return; this.next = null; this.now = true; try { f(now); } finally { this.now = false; } },
+  /** the board zooms: every picture belongs to it. The small film's time goes on, its next picture waits; in a long zoom it has one twice a second */
+  get busy() { const t = performance.now(); if (!zooming()) { this.since = 0; return false; } this.since ||= t; if (t - this.since < 2500) return true; this.since = t - 2000; return false; },
   /** the largest picture there can be */
   get room() { return renderer.domElement; },
   /** draw() once for the film's canvas (`pen`: its 2D context) */
@@ -1296,7 +1298,8 @@ function renderBoard() {
 /** down there rivers and the sea are the ground's own paint: how often (ms) it has to be drawn anew for them to flow, a third of a metre a second, by less than a
  *  pixel at a time; 0: no water in the picture */
 function flowing(dist) {
-  for (let y = -0.9; y < 1; y += 0.36) for (let x = -0.9; x < 1; x += 0.3) { const p = dive.under(x, y, new THREE.Vector3()); if (p && near.wet(p.x, p.z)) return clamp(2 * dist * near.M / innerHeight * 2000, foot?.on ? 160 : 33, 250); }
+  camera.updateMatrixWorld(); const ground = near.groundY(controls.target.x, controls.target.z);      // asked right when a zoom ends: a look at the ground's height there, no walk along every ray
+  for (let y = -0.9; y < 1; y += 0.36) for (let x = -0.9; x < 1; x += 0.3) { const p = dive.glance(x, y, ground); if (p && near.wet(p.x, p.z)) return clamp(2 * dist * near.M / innerHeight * 2000, foot?.on ? 160 : 33, 250); }
   return 0;
 }
 const octx = over2d.getContext('2d'), _v = new THREE.Vector3();
@@ -1900,6 +1903,8 @@ const pace = new Pace({ levels: LADDER.length, floor: FLOOR, level: startLevel, 
   onLevel: i => prepare(i) });
 /** shadows or none are other shaders for every model: they are made first, the old level is drawn until they are there */
 async function prepare(i) {
+  while (zooming()) await new Promise(done => setTimeout(done, 120));      // never in the middle of a zoom: that is when it would be felt
+  if (pace.level !== i) return;
   const l = LADDER[i], casts = Math.min(FX_START, l.fx) === 2 && !!l.shadow;
   if (casts !== sun.castShadow) await rewarm(renderer, scene, camera, () => { sun.castShadow = !sun.castShadow; });
   if (pace.level === i) pendingLevel = i;
@@ -2026,6 +2031,7 @@ if (!SIM) {
 // the player zooms, so a view he turned himself stays until the next zoom
 const _off = new THREE.Vector3(), _sph = new THREE.Spherical();
 let lastDist = 0, zoomedAt = -1e9;
+const zooming = () => dive.goal !== null || performance.now() - zoomedAt < 160;
 renderer.domElement.addEventListener('wheel', () => { zoomedAt = performance.now(); }, { passive: true });
 for (const type of ['wheel', 'pointerdown']) renderer.domElement.addEventListener(type, () => { touched = true; if (glide) glide.centre = false; }, { passive: true });      // his hand goes first
 function tiltWithZoom(dt) {
@@ -2124,7 +2130,7 @@ function beat(now) {
   // --- the scene ---
   sceneDt += Math.min(0.1, raw / 1000);
   let rendered = false, what = 'Oberfläche';
-  if (pendingLevel !== null && !unseen() && !warming) { applyLevel(pendingLevel); pendingLevel = null; frameNo = -1; drawnAt = 0; }
+  if (pendingLevel !== null && !unseen() && !warming && !zooming()) { applyLevel(pendingLevel); pendingLevel = null; frameNo = -1; drawnAt = 0; }
   const gap = now - drawnAt;                           // the camera's own moves at the display's rate, all else at sixty, at rest at the beat's
   if (!unseen() && !warming && ++frameNo % sceneEvery === 0 && (now - movedAt < 250 || gap >= (idle ? calm() - 4 : rate(now) === 2 ? SIXTY : THIRTY))) { drawnAt = now; booth.turn(now); what = drawScene(now, Math.min(0.1, sceneDt), idle); sceneDt = 0; rendered = true; }
   if (now - idleAt > 5000 && !hint && settings.hints && G.suggest && state && myTurn()) askHint();

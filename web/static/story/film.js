@@ -368,7 +368,7 @@ export class Film {
     if (!still && !this.flying) this.stage.beat(now);
     const gone = now - (this.last || now); if (this.last && gone < 21) return; this.last = now;      // 40 pictures a second are plenty
     this.tick(Math.min(0.1, gone / 1000));
-    this.move(); this.progress(); if (!this.flying) this.stage.draw(this.t);
+    this.move(); this.progress(); if (!this.flying && !(still && this.booth?.busy)) this.stage.draw(this.t);
   }
   /** the film's time goes on, to the hundredth: what is left of a step belongs to the next sentence */
   tick(dt) {
@@ -414,7 +414,7 @@ export class Film {
       if (this.gone || this.parked || !this.stage || !this.last) return;
       const now = performance.now(), gone = now - this.last; if (gone < 250) return;
       this.last = now; for (let left = Math.min(gone / 1000, 120); left > 0; left -= 0.5) this.tick(Math.min(left, 0.5));
-      if (!document.hidden) { this.move(); this.progress(); if (!this.flying) this.stage.draw(this.t); }
+      if (!document.hidden) { this.move(); this.progress(); if (!this.flying && !(this.small && this.booth?.busy)) this.stage.draw(this.t); }
     };
     try { this.clock = new Worker('/story/clock.js?v=1'); this.clock.onmessage = late; this.clock.onerror = () => { this.clock = null; this.unseen ??= setInterval(late, 200); }; } catch { this.unseen = setInterval(late, 200); }
   }

@@ -29,6 +29,11 @@ export class Dive {
   }
   /** the place under a point of the window (its own measure -1 .. 1) */
   under(x, y, out = this._p) { this.camera.updateMatrixWorld(); this._ray.setFromCamera({ x, y }, this.camera); return this.hit(this._ray.ray, out); }
+  /** the same in a rough way: where the ray meets the level `y`, then the ground's own height there */
+  glance(x, y, level) {
+    this._ray.setFromCamera({ x, y }, this.camera); const { origin: o, direction: d } = this._ray.ray; if (d.y > -0.02) return null; const p = this._p;
+    for (let k = 0; k < 2; k++) { p.copy(d).multiplyScalar((level - o.y) / d.y).add(o); if (!k) level = Math.min(o.y, this.near.groundY(p.x, p.z)); } return p;
+  }
   /** the same for the zoom: in the sky or far off it is the ground that way, twice as far as one looks now at most */
   aim(x, y) {
     const { hold, camera } = this, o = camera.position, far = 2 * this.dist; if (!this.under(x, y, hold) || hold.distanceTo(o) > far) { const d = this._ray.ray.direction, k = far * 0.85 / Math.max(1e-9, Math.hypot(d.x, d.z)); hold.set(o.x + d.x * k, 0, o.z + d.z * k); hold.y = this.near.groundY(hold.x, hold.z); }
@@ -40,9 +45,9 @@ export class Dive {
     p.copy(d).multiplyScalar((hold.y - o.y) / d.y).add(o); const dx = hold.x - p.x, dz = hold.z - p.z; if (Math.hypot(dx, dz) > this.dist * 0.5) return; camera.position.x += dx; camera.position.z += dz; controls.target.x += dx; controls.target.z += dz;
   }
   wheel(units, x, y) {
-    const [lo, hi] = this.limits(); this.flying = false; this.x = x; this.y = y;
+    const [lo, hi] = this.limits(), held = this.goal !== null && !this.flying && Math.hypot(x - this.x, y - this.y) < 0.004; this.flying = false; if (!held) { this.x = x; this.y = y; }
     this.goal = clamp((this.goal ?? this.dist) * 2 ** (clamp(units, -400, 400) * NOTCH), lo, hi);
-    this.aim(x, y);
+    if (!held) this.aim(x, y);                          // the place held stays under the pointer: it is looked for anew only when that has moved (a trackpad sends a hundred of these a second)
   }
   /** two fingers: at once, by the factor they have moved */
   pinch(factor, x, y) {

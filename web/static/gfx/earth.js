@@ -427,9 +427,15 @@ export class Ground {
   /** the sheet of heights, whenever anything it hangs on has changed; base: metres, a height near the eye's ground (so that a half float would do) */
   paint(renderer, base) {
     const U = this.U, e = U.uEyeM.value, key = [U.uRing.value[0].x, U.uRing.value[0].y, U.uRing.value[0].z, U.uFirst.value, U.uMid.value.x, U.uMid.value.y, e.x, e.y, e.z, U.uTrue.value, U.uFlat.value, U.uTall.value, U.uTrees.value, U.uAnchor.value.x, U.uAnchor.value.y, U.uFort.value.x, U.uFort.value.y].join(); if (key === this._drawn) return; this._drawn = key; U.uBase.value = base;
-    if (this.sheet.texture.type === THREE.FloatType && !renderer.extensions.has('EXT_color_buffer_float')) for (const t of this.sheet.textures) t.type = THREE.HalfFloatType;
+    this._fits(renderer);
     const old = renderer.getRenderTarget(), shadow = renderer.shadowMap.needsUpdate; renderer.shadowMap.needsUpdate = false; renderer.setRenderTarget(this.sheet); renderer.render(this.stage, this.look); renderer.setRenderTarget(old); renderer.shadowMap.needsUpdate = shadow;
   }
+  /** what the first look below would wait for, beforehand: the sheet's own shader (made for its surface, so asked for with it) and the pictures, one a breath */
+  async ahead(renderer) {
+    const old = renderer.getRenderTarget(); this._fits(renderer); renderer.setRenderTarget(this.sheet); const done = renderer.compileAsync(this.stage, this.look); renderer.setRenderTarget(old); await done;
+    for (const { value: t } of Object.values(this.U)) if (t?.isTexture && !t.isRenderTargetTexture && (t.image?.width || t.image?.data)) { renderer.initTexture(t); await new Promise(r => setTimeout(r, 8)); }
+  }
+  _fits(renderer) { if (this.sheet.texture.type === THREE.FloatType && !renderer.extensions.has('EXT_color_buffer_float')) for (const t of this.sheet.textures) t.type = THREE.HalfFloatType; }
   /** x, z: the middle of the rings, d: how far the eye is, both in metres, the place from the anchor */
   place(x, z, d) {
     const { uRing, uMid, uFirst } = this.U, want = Math.max(d, 10) / this.half, cell = 2 ** Math.floor(Math.log2(want));

@@ -16,7 +16,7 @@ import { clamp, smooth } from './geo.js?v=15';
 import { cue } from './fx.js?v=15';
 import { FLOOR } from './rubble.js';
 import { ARMS, HOLD, armOf, weapon, missile } from './arms.js';
-import { CELL } from './patrols.js';
+import { CELL, cellAt } from './patrols.js';
 import { curves } from './near.js';
 
 export const HIGH = 5000, NEAR = 45;                     // metres: from so high the boots are offered; from so near one steps down at once, else one flies there first
@@ -39,7 +39,7 @@ export function spot(near, x, z, dist) {
   if (!dry(x, z)) { const step = Math.max(250 / M, dist * 0.04); let found = false; for (let i = 1; i < 3500 && !found; i++) { const a = i * 2.4, r = step * Math.exp(i * 0.004), u = x + Math.cos(a) * r, v = z + Math.sin(a) * r; if (dry(u, v)) { x = u; z = v; found = true; } } if (!found) return null; }
   const C = CELL, i0 = Math.floor(x * M / C), j0 = Math.floor(z * M / C); let best = null;
   for (let j = -9; j <= 9; j++) for (let i = -9; i <= 9; i++) {
-    const key = (i0 + i) + ',' + (j0 + j); if (!P.made.has(key)) { const q = P._make(i0 + i, j0 + j); if (q) q.born = near.U.uNow.value; P.made.set(key, q); } const q = P.made.get(key); if (!q || q.sort === 'fleet' || q.sort === 'horse') continue; let { x: sx, z: sz } = q;
+    const key = cellAt(i0 + i, j0 + j); if (!P.made.has(key)) { const q = P._make(i0 + i, j0 + j); if (q) q.born = near.U.uNow.value; P.made.set(key, q); } const q = P.made.get(key); if (!q || q.sort === 'fleet' || q.sort === 'horse') continue; let { x: sx, z: sz } = q;
     if (q.path) { const way = (q.start + q.path.v * near.U.uNow.value) % (2 * q.path.long), at = P._on(q.path, way > q.path.long ? 2 * q.path.long - way : way, {}); sx = at.x; sz = at.z; } const a = sx / M, b = (sz + 9) / M; if (!dry(a, b)) continue;
     const cost = Math.hypot(sx - x * M, sz - z * M) + (q.path ? 500 : 0) + (earth.cover(sx, sz + 9).forest > -0.1 ? 900 : 0); if (!best || cost < best.cost) best = { cost, x: a, z: b };
   }

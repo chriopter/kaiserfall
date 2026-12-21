@@ -16,6 +16,8 @@ import { parts } from './arsenal.js?v=2';
 import { figure, CLOTH, K0 } from './crowd.js?v=1';
 import { bits, HIGH } from './earth.js';
 
+/** a finest cell as one number: thousands of them are asked for while the view flies */
+export const cellAt = (i, j) => (i + 1048576) * 2097152 + j + 1048576;
 export const CELL = 210; const TOP = 11, MESH = 0.5;                  // metres of the finest cell; how many levels; a cell's width in the picture, as a share of the distance
 const SHIP = 9 / 1.8;                                    // a ship's model against a man
 const MOST = { man: 1100, rider: 240, gun: 60, tent: 260, flag: 90, fire: 60, ship: 60 }, FINE = { man: 130, rider: 30, gun: 12 }, STRIDE = 12;
@@ -55,10 +57,10 @@ export class Patrols {
 
   /** the finest cell whose place stands for the cell (i, j) of level n: towards land first, else as the dice fall */
   _site(n, i, j) {
-    if (!n) return [i, j]; const key = n + ',' + i + ',' + j, old = this.sites.get(key); if (old) return old;
+    if (!n) return [i, j]; const key = cellAt(i, j) * 16 + n, old = this.sites.get(key); if (old) return old;
     const h = bits(i, j, 100 + n) & 3, g = CELL * 2 ** (n - 1); let best = null, got = -1;
     for (let k = 0; k < 4; k++) { const q = (h + k) & 3, a = 2 * i + (q & 1), b = 2 * j + (q >> 1), v = this._worth(n - 1, (a + 0.5) * g, (b + 0.5) * g); if (v > got) { got = v; best = [a, b]; } }
-    const s = this._site(n - 1, ...best); this.sites.set(key, s); if (this.sites.size > 6000) this.sites.clear(); return s;
+    const s = this._site(n - 1, ...best); this.sites.set(key, s); if (this.sites.size > 40000) this.sites.clear(); return s;
   }
   _worth(n, x, z) { const M = this.near.M, t = this.near.land.tidAt(x / M, z / M); return t === null ? 0 : t < 0 ? 0.5 : n > 1 ? 2 : this.near.earth.cover(x, z).road < 160 ? 4 : 2; }
   /** who is at a finest cell; null: nobody can be there */
@@ -96,10 +98,10 @@ export class Patrols {
     const seen = new Map(); this.wait.length = 0;
     for (let n = TOP; n >= 0; n--) {
       const g = CELL * 2 ** n, R = Math.min(far, g / MESH * 1.9); if (R < high * 0.8) break;
-      for (let j = Math.floor((z - R) / g); j <= (z + R) / g; j++) for (let i = Math.floor((x - R) / g); i <= (x + R) / g; i++) { const s = this._site(n, i, j), key = s[0] + ',' + s[1]; if (!seen.has(key)) seen.set(key, g); }
+      for (let j = Math.floor((z - R) / g); j <= (z + R) / g; j++) for (let i = Math.floor((x - R) / g); i <= (x + R) / g; i++) { const s = this._site(n, i, j), key = cellAt(s[0], s[1]); if (!seen.has(key)) seen.set(key, [s, g]); }
     }
-    this.list = []; for (const [key, g] of seen) { const q = this.made.get(key); if (q === undefined) { const [i, j] = key.split(',').map(Number); this.wait.push([Math.hypot((i + 0.5) * CELL - x, (j + 0.5) * CELL - z) / g, i, j, key, g]); } else if (q) { q.g = g; this.list.push(q); } }
-    this.wait.sort((a, b) => b[0] - a[0]); if (this.made.size > 1500) { const keep = new Set(this.list); for (const [k, q] of this.made) if (!keep.has(q)) this.made.delete(k); }
+    this.list = []; for (const [key, [[i, j], g]] of seen) { const q = this.made.get(key); if (q === undefined) { this.wait.push([Math.hypot((i + 0.5) * CELL - x, (j + 0.5) * CELL - z) / g, i, j, key, g]); } else if (q) { q.g = g; this.list.push(q); } }
+    this.wait.sort((a, b) => b[0] - a[0]); if (this.made.size > 1500) for (const k of this.made.keys()) if (!seen.has(k)) this.made.delete(k);      // (that nobody can be at a place in sight is kept as well)
   }
   work() { const w = this.wait.pop(); if (!w) return false; const q = this._make(w[1], w[2]); this.made.set(w[3], q); if (q) { q.g = w[4]; q.born = this.U.uNow.value; this.list.push(q); } return true; }
 
