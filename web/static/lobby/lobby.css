@@ -335,11 +335,3 @@ body.bw-page { background: #090e14; }
 .open-game.mail .how i { width: 22px; height: 16px; border-radius: 3px; box-shadow: 0 0 12px #e0483a99; background: #c0352a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 16' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M3 3.500l8 6 8-6'/%3E%3C/svg%3E") center/cover; }
 /* at once: as many maps as there are, three or four in a row, all of one shape; the page grows with them */
 @media (min-width: 1300px) { .wars-now { grid-template-columns: repeat(4,minmax(0,1fr)); } }
-/* one's own name as a golden plate over the lessons (lobby.js) */
-.hero > .mine.golden { position: relative; display: inline-flex; align-items: center; gap: 14px; width: fit-content; min-height: 0; margin: clamp(14px,2.2vh,26px) 0 clamp(4px,1vh,10px); padding: 9px 28px 9px 12px; font: 400 clamp(22px,1.9vw,32px)/1.2 var(--display); letter-spacing: .02em; color: #2b1a0b; text-shadow: 0 1px 0 #fbe9bd; background: linear-gradient(100deg,#c39a4f,#f2d593 38%,#fbe8b4 50%,#dcb56b 66%,#b88a3f); border: 2px solid #6f5022; border-radius: 6px; box-shadow: inset 0 0 0 2px #f8e7b955, inset 0 0 0 3px #8f6a2e66, 0 6px 18px #000a; cursor: pointer; transition: filter .15s, transform .15s; }
-.hero > .mine.golden:is(:hover,:focus-visible) { filter: brightness(1.08); transform: translateY(-1px); }
-.hero > .mine.golden svg:not(.pf-crest) { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; }
-.hero > .mine.golden svg.pf-crest { flex: none; width: 34px; height: 42px; overflow: visible; filter: drop-shadow(0 1px 1px #0006); } .hero > .mine.golden .letter { font: 400 66px var(--display); fill: #fbeecf; stroke: #160c06; stroke-width: 5px; paint-order: stroke; }
-:is(#_,.hero) > .mine.golden span { flex: none; max-width: 12em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.hero > .mine.golden + #site-menu:not([hidden]) { margin-top: clamp(8px,1.2vh,14px); }
-:is(#_,.hero) > .mine.golden { width: fit-content; min-width: 0; max-width: calc(100vw - 2 * var(--gutter,4vw)); }

@@ -168,8 +168,6 @@ coach.show = on => { if (on) trainer ||= import('/training/training.js?v=27').ca
 const next = screens(games,[cpu,join,{ ...rank, show: on => rank.show(on) },{ ...coach, show: on => coach.show(on) },{ id: mine.id, title: mine.title, opener: resume, panel: mine.panel, show: on => mine.show(on) }]), tabs = tabbed(house,$t`Szenarien`,[wars]);
 // friends, sound, language, one's own name; whether to be told when it is one's turn stands under the profile
 const { profile } = corner(hero,{ profile: [mine.tools] });
-// one's own name, a golden plate in the menu, over the lessons (a trial, owner 2026-12-19)
-{ const me = hero.querySelector('.menu-audio > .mine'); if (me && menu) { me.classList.add('golden'); hero.insertBefore(me, menu); } }
 
 // Addresses: #rules and #profile are windows; #cpu, #online, #rank, #training and #continue are views of the menu, #friends the list in the corner, #stories the wars below; the recordings have their own page. The German ones of before lead there (OLD).
 function addressed(hash) { return [wars].find(v => '#' + v.id === hash); }
