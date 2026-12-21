@@ -96,6 +96,8 @@ services:
       BOLLWERK_REFEREE: /srv/core/bollwerk-referee
       # on: the server leads new rooms (server.py "led rooms"). Back to off at any time: games it leads already go on
       BOLLWERK_LED: ${BOLLWERK_LED:-off}
+      # the address the title page's "Imprint" leads to, from .secrets/compose.env; empty: no such link
+      BOLLWERK_IMPRINT: ${BOLLWERK_IMPRINT:-}
       BOLLWERK_PORT: "8788"
       BOLLWERK_ACCOUNTS: "on"
       BOLLWERK_RP_ID: kaiserfall.com

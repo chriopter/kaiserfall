@@ -102,6 +102,8 @@ DATA = os.environ.get('BOLLWERK_DATA', os.path.join(HERE, '..', 'data'))
 SCHEMA = os.path.join(HERE, 'schema')
 PORT = int(os.environ.get('BOLLWERK_PORT', '8788'))
 BIND = os.environ.get('BOLLWERK_BIND', '0.0.0.0')
+IMPRINT = os.environ.get('BOLLWERK_IMPRINT', '').strip()       # whose site this is: the address /imprint leads to. Set on the host alone (.secrets/compose.env), never in git; empty: no imprint
+IMPRINT = IMPRINT if re.match(r'^https?://[^\s"<>]+$', IMPRINT) else ''
 
 MAX_BODY = 256 * 1024            # one request's body
 MAX_BATCH = 400                  # log entries per batch
@@ -4034,7 +4036,7 @@ def api_pulse():
     """the header's light: somebody plays"""
     with _lock:
         live = _db.execute("SELECT COUNT(*) FROM rooms WHERE state = 'running'").fetchone()[0]
-    return {'live': live, 'header': app.header_files}
+    return {'live': live, 'header': app.header_files, 'imprint': bool(IMPRINT)}
 
 
 class Raw:
@@ -4449,6 +4451,8 @@ class Handler(BaseHTTPRequestHandler):
         lang = visitor_lang(self)
         # '/' is the main page since 2026-10-02; the game moved to /spiel.html: old links to a room, a map or a seed follow it
         q = {k: v[0] for k, v in parse_qs(u.query, max_num_fields=8).items()} if u.query else {}
+        if path.rstrip('/') == '/imprint' and IMPRINT:
+            return self.send(302, b'', 'text/plain', [('Location', IMPRINT), ('Cache-Control', 'no-store')])
         if path == '/favicon.ico':
             path = '/assets/favicon-32.png'
         if path == '/lang.js':

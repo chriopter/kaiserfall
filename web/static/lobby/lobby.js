@@ -96,7 +96,10 @@ function section(id) {
 }
 const games = section('games');       // games: the menu's next page (screen.js)
 const house = section('house');                 // everything that is one's own, and what the game keeps count of: tabs.js
-const foot = el('footer','page-foot',null,[code,system]);
+// whose site this is: only where the server has been told (server.py IMPRINT); /imprint leads there
+const imprint = el('a','to-imprint',$t`Impressum`); imprint.href = '/imprint'; imprint.target = '_blank'; imprint.rel = 'noopener'; imprint.hidden = true;
+fetch('/api/pulse').then(r => r.json()).then(d => { imprint.hidden = !d.imprint; }).catch(() => {});
+const foot = el('footer','page-foot',null,[code,imprint,system]);
 page.append(hero,games,house,foot);
 rights();
 const q = new URLSearchParams(location.search);
