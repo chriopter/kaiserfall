@@ -78,10 +78,11 @@ const SEES = {
     [$t`Länder in Reichweite`, part, 'd'], [$t`Reicht, um einen Bonus zu brechen`, part, 'd'], [$t`Der gebrochene Bonus`, part, 'd'], ...TABLE, ...HUNT_P],
 };
 const GROUPS = {
-  attack: [[$t`Truppen`, [0, 1, 2, 3, 30, 31, 32, 45]], [$t`Gefahr`, [14, 15, 16, 17, 33, 47]], [$t`Kontinent`, [4, 5, 37, 6, 7, 8, 9, 35, 36]], [$t`Gegner`, [10, 38, 39, 40, 11, 12, 13, 44, 20, 21, 41, 42, 46, 22, 43, 28]], [$t`Lage`, [18, 19, 23, 24, 25, 26, 27, 29, 34]], [$t`Weitblick`, [48, 49, 50, 51, 52, 53, 54, 55, 56, 57]], [$t`Reihenfolge`, [58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87]], [$t`Jagd`, [88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107]], [$t`Tore`, [108, 109, 110, 111, 112, 113]], [$t`Front`, [114, 115, 116]]],
-  place: [[$t`Truppen`, [0, 6, 28, 37, 38, 39]], [$t`Gefahr`, [1, 2, 3, 4, 5, 7, 12, 42, 43]], [$t`Kontinent`, [8, 29, 9, 10, 11, 24, 13, 31, 32, 33]], [$t`Gegner`, [14, 15, 16, 34, 35, 36, 40]], [$t`Lage`, [17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 30, 41]], [$t`Weitblick`, [44, 45, 46, 47, 48, 49, 50, 51, 52, 53]], [$t`Reihenfolge`, [54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83]], [$t`Jagd`, [84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103]], [$t`Tore`, [104, 105, 106, 107, 108, 109]], [$t`Front`, [110, 111, 112]]],
+  attack: [[$t`Truppen`, [0, 1, 2, 3, 30, 31, 32, 45]], [$t`Gefahr`, [14, 15, 16, 17, 33, 47]], [$t`Kontinent`, [4, 5, 37, 6, 7, 8, 9, 35, 36]], [$t`Gegner`, [10, 38, 39, 40, 11, 12, 20, 21, 41, 42, 46, 22, 43, 28]], [$t`Lage`, [18, 19, 23, 24, 27, 29, 34]], [$t`Karten`, [13, 25, 26, 44, 49, 50, 60, 61, 66, 67, 79, 89, 90, 96, 98, 103, 104, 105, 107, 116]], [$t`Weitblick`, [48, 51, 52, 53, 54, 55, 56, 57]], [$t`Reihenfolge`, [58, 59, 62, 63, 64, 65, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 80, 81, 82, 83, 84, 85, 86, 87]], [$t`Jagd`, [88, 91, 92, 93, 94, 95, 97, 99, 100, 101, 102, 106]], [$t`Tore`, [108, 109, 110, 111, 112, 113]], [$t`Front`, [114, 115]]],
+  place: [[$t`Truppen`, [0, 6, 28, 37, 38, 39]], [$t`Gefahr`, [1, 2, 3, 4, 5, 7, 12, 42, 43]], [$t`Kontinent`, [8, 29, 9, 10, 11, 24, 13, 31, 32, 33]], [$t`Gegner`, [14, 15, 16, 34, 36, 40]], [$t`Lage`, [17, 18, 19, 20, 21, 22, 25, 26, 30, 41]], [$t`Karten`, [23, 27, 35, 45, 46, 56, 57, 62, 63, 75, 85, 86, 92, 94, 99, 100, 101, 103, 112]], [$t`Weitblick`, [44, 47, 48, 49, 50, 51, 52, 53]], [$t`Reihenfolge`, [54, 55, 58, 59, 60, 61, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 76, 77, 78, 79, 80, 81, 82, 83]], [$t`Jagd`, [84, 87, 88, 89, 90, 91, 93, 95, 96, 97, 98, 102]], [$t`Tore`, [104, 105, 106, 107, 108, 109]], [$t`Front`, [110, 111]]],
 };
 /** the groups of a net's inputs; a net may hear only the first ones */
+const SPREAD = .7;      // a card takes so much more room than a dot
 const groupsOf = (key, size) => GROUPS[key].map(([name, list]) => [name, list.filter(i => i < size)]).filter(g => g[1].length);
 const ASK = { place: $t`Wo setzen?`, attack: $t`Wen angreifen?`, more: $t`Weiter?`, stop: $t`Aufhören?`, move: $t`Alle nachrücken?`, march: $t`Wohin verlegen?` };
 const roomName = id => id.split('-').map(s => s[0].toUpperCase() + s.slice(1)).join(' ');
@@ -89,16 +90,16 @@ const roomName = id => id.split('-').map(s => s[0].toUpperCase() + s.slice(1)).j
 // === the nets ===
 /** neurons and the strongest wires of the nets in `show` (both, or the one that is asked) between top and the table */
 function netPlan(brain, show, W, top, low, narrow) {
-  const nodes = [], wires = [], groups = [], pad = narrow ? 14 : W * .035, gap = narrow ? 1 : 1.3, wide = k => brain[k].size[0] + (groupsOf(k, brain[k].size[0]).length - 1) * gap, between = 4;
+  const nodes = [], wires = [], groups = [], pad = narrow ? 14 : W * .035, gap = narrow ? 1 : 1.3, wide = k => brain[k].size[0] + (groupsOf(k, brain[k].size[0]).length - 1) * gap + SPREAD * (groupsOf(k, brain[k].size[0]).find(g => g[0] === $t`Karten`)?.[1].length || 0), between = 4;
   const step = (W - 2 * pad) / (show.reduce((s, k) => s + wide(k), 0) + between * (show.length - 1));
   let left = pad;
   for (const key of show) {
     const net = brain[key], size = net.size, width = wide(key) * step, cx = left + width / 2, R = width / 2, last = size.length - 1, dome = narrow ? 12 : 26, rows = [[]];
     let at = left + step / 2;
     for (const [name, list] of groupsOf(key, size[0])) {
-      const from = at;
-      for (const i of list) { const u = (at - cx) / R; nodes.push(rows[0][i] = { net: key, kind: 'in', l: 0, i, x: at, y: low - dome + dome * u * u * 1.3, r: clamp(step * .34, 2, 5) }); at += step; }
-      groups.push({ net: key, name, x: (from + at - step) / 2 }); at += gap * step;
+      const from = at, card = name === $t`Karten`;      // what the net knows of the cards: each a little card instead of a dot
+      for (const i of list) { const u = (at - cx) / R; nodes.push(rows[0][i] = { net: key, kind: 'in', l: 0, i, card, x: at, y: low - dome + dome * u * u * 1.3, r: clamp(step * .34, 2, 5) }); at += step * (card ? 1 + SPREAD : 1); }
+      groups.push({ net: key, name, x: (from + at - step * (card ? 1 + SPREAD : 1)) / 2 }); at += gap * step;
     }
     for (let l = 1; l <= last; l++) {
       const n = size[l], w = net.layers[l - 1], from = rows[l - 1], y = low + (top - low) * (l / last) ** .92, row = rows[l] = [], made = [];
@@ -519,7 +520,7 @@ export function mountBrain(host, opt = {}) {
       g.globalAlpha = 1;
     }
   }
-  function disk(n, c, line, edge) { g.beginPath(); g.arc(n.x, n.y, n.r, 0, TAU); g.fillStyle = '#111c26'; g.fill(); g.fillStyle = rgba(c, .1 + .9 * clamp(Math.abs(n.v))); g.fill(); g.lineWidth = line; g.strokeStyle = edge; g.stroke(); }
+  function disk(n, c, line, edge) { g.beginPath(); if (n.card) { const w = n.r * .95, h = n.r * 1.45; g.roundRect(n.x - w, n.y - h, 2 * w, 2 * h, n.r * .35); } else g.arc(n.x, n.y, n.r, 0, TAU); g.fillStyle = '#111c26'; g.fill(); g.fillStyle = rgba(c, .1 + .9 * clamp(Math.abs(n.v))); g.fill(); g.lineWidth = line; g.strokeStyle = edge; g.stroke(); }
 
   // --- on the table ---
   const arc = (a, b) => [(a.x + b.x) / 2, Math.min(a.y, b.y) - Math.min(46, 8 + .22 * Math.hypot(a.x - b.x, a.y - b.y))], far = (a, b) => Math.abs(a.x - b.x) > table.box.w * .5;

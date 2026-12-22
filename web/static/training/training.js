@@ -207,7 +207,7 @@ function think() {
 const near = new IntersectionObserver(([entry]) => {
   if (!entry.isIntersecting) return;
   near.disconnect();
-  Promise.all([import('/training/brain.js?v=16'), first]).then(([m]) => { think(); brain = m.mountBrain(mind, { ...wish(), onShow: id => { shown = id; mark(); } }); }).catch(() => { mind.hidden = true; });
+  Promise.all([import('/training/brain.js?v=17'), first]).then(([m]) => { think(); brain = m.mountBrain(mind, { ...wish(), onShow: id => { shown = id; mark(); } }); }).catch(() => { mind.hidden = true; });
 }, { rootMargin: '250px' });
 
 // === the round ===

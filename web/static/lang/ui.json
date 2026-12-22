@@ -803,6 +803,7 @@
  "Saigon und Verbündete": ["Saigon and allies", "サイゴンと同盟者"],
  "{0}: Sieg": ["{0} win the game", "{0}の勝利"],
  "Nicht auf dieser Karte": ["Not on this map", "このマップでは不可"],
+ "Karten": ["Cards", "カード"],
  "Kein Team": ["No team", "チームなし"],
  "Team": ["Team", "チーム"],
  "Zufällige Verteilung": ["Lands dealt at random", "ランダムに配分"],
