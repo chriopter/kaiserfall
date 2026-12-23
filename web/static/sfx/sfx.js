@@ -25,6 +25,7 @@ import { Engine, DEFAULT_TAKES, brew } from './engine.js?v=28';
 import { idly } from '../gfx/warm.js';
 import { Director } from './director.js?v=28';
 import { Tracks } from './tracks.js?v=28';
+import { heard, since } from '../site/clock.js?v=1';
 import { Ambience } from './ambience.js?v=28';
 import { spatial, ambienceMix, clamp, musicMix } from './core.js?v=28';
 
@@ -173,7 +174,7 @@ function play() {
   try {
     dir = new Director(eng, host, { seed: (Math.random() * 1e9) | 0 });
     const map = mapId() || 'welt';
-    music = new Tracks(eng, { map });
+    music = new Tracks(eng, { map, when: () => { const t = since(window.bollwerk?.state); return t === null ? null : { t, at: heard(ctx) }; } });
     music.place = placeOf(music.map);
     eng.prepare();
     amb = new Ambience(eng);
@@ -484,7 +485,7 @@ function tick() {
 /** for the tests and the System page */
 const api = {
   info, tick, status: () => ({ ...info, takes: eng ? { ...eng.takes } : null, volumes: { ...info.volumes }, mainMsTotal: Math.round(mainMs * 10) / 10, nodes: eng ? eng.stats.nodes : 0, gated: eng ? eng.stats.gated : 0,
-    timers: dir ? dir.timers.size : 0, musicOn: !!music && music.on, ambOn: !!amb && amb.on, button: uiState() }),
+    timers: dir ? dir.timers.size : 0, off: music ? music.off : null, musicOn: !!music && music.on, ambOn: !!amb && amb.on, button: uiState() }),
   mute, play: (name, o) => (audible() && eng ? eng.play(name, o) : 0),
   set(k, v) { if (BUSES.includes(k)) { set[k] = clamp(Number(v) || 0, 0, 1); save(); work(() => { volumes(); layers(); }); render(); } },
   /** a storm of events through the same handlers the game's events take (not dispatched: nobody else sees them) */

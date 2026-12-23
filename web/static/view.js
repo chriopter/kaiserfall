@@ -46,6 +46,7 @@ import { quiet, warm, rewarm, idly } from './gfx/warm.js';
 import { GpuClock } from './gfx/gpu.js';
 import { Still, Smooth } from './gfx/still.js';
 import { Planet } from './gfx/planet.js';
+import { now, since, together } from './site/clock.js?v=1';
 
 /** the tutorial leads this game (tutorial/tutorial.js), on its own little map; else null */
 const tutor = G.MAP === 'tutorial' ? await import('./tutorial/tutorial.js?v=13') : null;
@@ -1662,6 +1663,8 @@ $('look-on').onclick = () => { $('over').classList.add('small'); };
 
 // === turns ===
 let aiTimer = 0, aiBusy = false;
+/** between two turns, ms; with others up to the next stroke of the common clock, so that all go on together (site/clock.js) */
+const breath = () => { if (since(state) === null) return 220; const left = BEAT - now() % BEAT; return left < 120 ? left + BEAT : left; }, BEAT = 300;
 /** other people play in this game */
 const company = () => state.players.some(p => p.kind === 'human' && !p.human);
 /** a turn of several fights is told one after the other, each land changing hands before the next fight begins: quick, but so
@@ -1670,13 +1673,14 @@ async function tellTurn(fights, before, armies, still) {
   const terr = state.terr.map((t, i) => Object.assign(Object.create(Object.getPrototypeOf(t)), t, { owner: before[i], armies: armies[i] }));
   const told = Object.assign(Object.create(Object.getPrototypeOf(state)), state, { terr });
   let pace = clamp(8 / fights.length, 0.5, 1.2);
-  const me = human(), onMe = fights.filter(g => me && terr[g.to].owner === me.id).length;      // a few attacks on the player take their time
+  // a few attacks on the player take their time; several people at a table: on any of them, so that all are told it alike
+  const me = human(), all = together(state), mine = p => all ? state.players[p]?.kind === 'human' : !!me && p === me.id, onMe = fights.filter(g => mine(terr[g.to].owner)).length;
   for (const g of fights) {
     if (UI.racing()) return;
     const from = terr[g.from], to = terr[g.to];
     beginBattle();
     battles.start({ from: g.from, to: g.to, lossA: g.lossA, lossD: g.lossD, conquered: g.conquered, rounds: g.rolls.length, force: Math.max(0, from.armies - 1), garrison: to.armies, colorA: colors[g.p], colorD: colors[to.owner], focus: null });
-    const now = presentation, long = me && to.owner === me.id && pace >= 0.5 ? Math.max(pace, onMe <= 3 ? 1.8 : 0.9) : pace;
+    const now = presentation, long = mine(to.owner) && pace >= 0.5 ? Math.max(pace, onMe <= 3 ? 1.8 : 0.9) : pace;
     now.brief = pace < 0.5;
     // its result first, then the show
     from.armies = Math.max(1, from.armies - g.lossA); to.armies = Math.max(1, to.armies - g.lossD);
@@ -1758,7 +1762,7 @@ async function runAI() {                        // async: a computer turn (or an
   if (myTurn()) { UI.toast({ icon: 'notice-turn', text: $t`Du bist am Zug`, color: me?.color, kind: 'turn' }); idle(); }
   // between two turns of computer players a breath; another person's next move is shown as soon as it is here (aiTurn waits for it)
   const cur = state.players[state.cur], person = cur.kind === 'human' && !cur.deputy && !state.room?.stopped;
-  aiTimer = setTimeout(runAI, tape ? 900 / tape.pace : person || UI.racing() ? 0 : 220);
+  aiTimer = setTimeout(runAI, tape ? 900 / tape.pace : person || UI.racing() ? 0 : breath());
 }
 /** the recording was set to another moment, or goes on */
 let tapeUi = null;

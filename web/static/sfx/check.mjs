@@ -422,6 +422,16 @@ const cost = {};
   m.stop(); m.stop(); check(!m.on && !m.deck, 'the music stops');
   ctx.fileSeconds = 0; m.start(); for (let i = 0; i < 40 && !m.live; i++) await settle();
   check(m.live && m.live.on, 'a browser that cannot read the files: the orchestra plays live'); m.tick(); m.stop(); check(!m.live, '…and stops');
+  { // two people at one table, their audio clocks begun at other times and heard later: the same bar at the same moment
+    ctx.fileSeconds = 46; let slept = 0; const gap = 0.12, lay = (t) => 100 + slept + t;      // seconds into the piece now
+    const t1 = ctx.currentTime, d = new Tracks(eng, { map: 'welt', when: () => ({ t: lay(ctx.currentTime - t1), at: ctx.currentTime - gap }) }), true_ = (p) => p.t0 + gap - t1, from = starts.length;
+    d.start(); await settle(); const p = d.deck.parts[0], off = (q) => Math.abs(lay(true_(q)) - q.sec.start);
+    check(p.sec.i === S.findLast(s => s.start <= lay(gap)).i && off(p) < 1e-6 && starts[from][1] > 0, 'it begins in the middle of the section the others hear: ' + [off(p), p.sec.i]);
+    for (let i = 0; i < 400 && d.deck.parts.at(-1).sec === p.sec; i++) { ctx.currentTime += 0.5; d.tick(); await settle(); }
+    const q = d.deck.parts.at(-1); check(q.sec.i === p.sec.i + 1 && off(q) < 1e-6, 'and the next one is set by the common clock as well');
+    for (const how of ['the audio stood still', 'the page did']) { if (how[4] === 'a') slept = 200; else ctx.currentTime += 200; ctx.currentTime += 3; d.tick(); await settle(); const r = d.deck.parts.at(-1); check(off(r) < 1e-6 && r.t0 < ctx.currentTime + 0.2 && r.end > ctx.currentTime, how + ': with them again'); }
+    d.stop();
+  }
   // the ambience
   ctx.fileSeconds = 32.2; const a = new Loops(eng), n0 = asked.length; a.start(); a.set(C.ambienceMix({ sea: 1, zoomOut: 0.2 })); await settle();
   check(asked.slice(n0).sort().join() === ['sea', 'wind'].map(k => FILES.bed(k, LIST.beds[k])).sort().join() && a.beds.sea.src.loop && !a.beds.insects.gain, 'by day, from near: the sea and the wind, no more');

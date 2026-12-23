@@ -7,6 +7,8 @@
 //   and is let go when the tension has gone
 //
 //   new Tracks(engine, {map})   setMap(id, place)   start() / stop()   tick()   bump(): as Music has them (music.js)
+//   when: () => {t: seconds into the piece that are to be heard now, at: the audio clock's second that is heard now} (site/clock.js): several
+//   people at one table hear the same bar; every section is set anew by it, and whoever is far off (a tab that slept) begins again there. null: he plays alone
 //   place: {map, bar}: the section it stands in, so that a reload goes on        busy: the tick is wanted often
 //   a piece that is not rendered on this server, a browser that cannot read the files (Safari before 15.4): Music plays live, as it did
 //
@@ -28,9 +30,10 @@ export async function open(ctx, file) {
 export const bedFile = (name) => FILES.bed(name, LIST.beds[name]);
 
 // === tracks ===
-const AHEAD = 9, AGAIN = 5000, BACK = 0.3;      // how far the calm steps back in a fight
+const AHEAD = 9, AGAIN = 5000, BACK = 0.3, OFF = 0.08;      // how far the calm steps back in a fight
 export class Tracks {
-  constructor(eng, { map = 'welt' } = {}) {
+  constructor(eng, { map = 'welt', when = null } = {}) {
+    this.when = when;
     this.eng = eng; this.ctx = eng.ctx; this.on = false; this.tension = 0; this.bar = 0; this.lastTick = 0; this.deck = null; this.live = null;
     this.score = new Score(map, 1);
   }
@@ -48,22 +51,32 @@ export class Tracks {
     if (this.on) this.raise();
     return true;
   }
+  /** for the tests: how far, in s, what is heard is from what the others hear */
+  get off() { const now = this.ctx.currentTime, c = this.common(), p = c && this.deck?.parts.find(p => p.t0 <= now && p.end > now); return p && p.sec === c.sec ? p.t0 - c.t0 : null; }
   start() { if (this.on) return; this.on = true; this.lastTick = this.ctx.currentTime; this.bar = this.score.sectionAt(this.bar).from; this.raise(); }
   stop() { if (!this.on) return; this.on = false; this.fade(); }
   bump(o) { this.tension = tensionBump(this.tension, o); }
 
+  /** with others: the section that is to be heard at the audio clock's second `at`, and that clock's second of its first beat */
+  common(at = this.ctx.currentTime) {
+    const w = this.when?.(); if (!w) return null;
+    const S = this.score.sections, t = w.t + at - w.at, all = this.score.seconds, k = ((t % all) + all) % all, sec = S.findLast(s => s.start <= k) || S[0];
+    return { sec, t0: at - (k - sec.start) };
+  }
   raise() {
     const g = (v, to) => { const n = this.ctx.createGain(); n.gain.value = v; n.connect(to); return n; }, out = g(0, this.eng.bus.music.in);
     const D = this.deck = { out, calm: g(1, out), fight: g(0, out), x: 0, parts: [], begun: false, at: 0 };
-    this.ask(D, this.score.sectionAt(this.bar).i);
+    this.ask(D, (this.common()?.sec || this.score.sectionAt(this.bar)).i);
   }
   /** fetch section i and let it begin when the last one ends (the first: at once) */
   ask(D, i) {
     D.asked = true;
     const sec = this.score.sections[i % this.score.sections.length];
     this.open(D, sec, false).then(buf => {
-      const t0 = Math.max(D.at, this.ctx.currentTime + 0.1), p = { sec, t0, end: t0 + sec.seconds, over: t0 - LEAD + buf.duration, nodes: [], hot: 0 };
-      if (!D.begun) { D.begun = true; D.out.gain.setValueAtTime(0, t0); D.out.gain.linearRampToValueAtTime(1 / LEVEL, t0 + 1.2); }
+      const now = this.ctx.currentTime + 0.1, c = this.common(D.begun ? Math.max(now, D.at + 0.5) : now), with_ = c && c.sec === sec && (!D.begun || Math.abs(c.t0 - D.at) < 0.5);
+      if (c && !with_ && !D.begun) return this.ask(D, c.sec.i);      // it took so long that the next one sounds by now
+      const t0 = with_ ? c.t0 : Math.max(D.at, now), p = { sec, t0, end: t0 + sec.seconds, over: t0 - LEAD + buf.duration, nodes: [], hot: 0 };
+      if (!D.begun) { D.begun = true; const s = Math.max(t0, now); D.out.gain.setValueAtTime(0, s); D.out.gain.linearRampToValueAtTime(1 / LEVEL, s + 1.2); }
       this.run(p, buf, D.calm); D.parts.push(p); D.at = p.end; D.asked = false;
       this.mix(D);
     }).catch(() => { /* open() has seen to it */ });
@@ -122,6 +135,11 @@ export class Tracks {
     if (!D || !D.begun) return;
     D.parts = D.parts.filter(p => p.over > now);
     for (const p of D.parts) if (p.t0 <= now && p.end > now && this.told !== p) { this.told = p; this.bar = p.sec.from; this.eng.tonal = tonal(p.sec); }
+    const c = this.common(), here = c && D.parts.find(p => p.t0 <= now && p.end > now);
+    if (c && now - (this.checked || 0) > 2) {                      // the tab slept, the game became one with others: over to where they are
+      this.checked = now;
+      if (here ? here.sec !== c.sec ? Math.min(now - here.t0, here.end - now) > 0.5 : Math.abs(here.t0 - c.t0) > OFF : !D.asked && D.at < now) { this.fade(0.25); return this.raise(); }
+    }
     const last = D.parts[D.parts.length - 1];
     if (!D.asked && D.at - now < AHEAD) this.ask(D, last ? last.sec.i + 1 : this.score.sectionAt(this.bar).i + 1);
     this.mix(D);

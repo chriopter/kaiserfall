@@ -17,6 +17,7 @@ import { $t } from '../lang/t.js';
 import { told } from '../lang/story.js';
 import { gameMap, kindred } from '../maps/index.js?v=10';
 import { normalise } from './logic.js?v=14';
+import { since } from '../site/clock.js?v=1';
 import { STORIES as VERSION } from './index.js?v=14';
 import { openFilm, loadFilm, hasFilm, filmCovers, filmOpen } from './film.js?v=42';
 
@@ -75,13 +76,16 @@ function seats() {
   const g = game(), me = g && typeof g.me === 'number' ? g.me : -1;
   return g?.mode === 'scenario' ? { you: me } : { players: (g?.players || []).map((p, i) => ({ short: p.name, color: p.color, you: i === me })) };
 }
+const OPENS = 12;
 /** the film of the played map over the running game; closing it leads back to exactly where one was */
 function film(auto = false) {
   const id = state.id || game()?.mapId;
   if (!hasFilm(id)) return false;
   if (auto && filmOpen()) return true;
   note('film ' + id + (auto ? ' auto' : ''));
-  api.opener(id, { auto, small: true, seats, turn: waiting, board: () => window.bollwerk?.filmWay, closed: () => note('film closed') });
+  // with others at the table: OPENS seconds after the game began, whoever comes a minute later sees it from its start by himself
+  const g = game(), t = auto ? since(g) : null, all = t !== null && t < OPENS + 60 ? () => { const s = since(g); return s === null ? null : s - OPENS; } : null;
+  api.opener(id, { auto, since: all, small: true, seats, turn: waiting, board: () => window.bollwerk?.filmWay, closed: () => note('film closed') });
   return true;
 }
 /** a round begins: everybody sees the film once, each for himself, small beside the running game. The action may come before the page has the new game. */

@@ -1334,7 +1334,7 @@ async function joinLed(id, T, j, heard) {
   s.touched.clear();
   chatFrom(s, j.entries);
   const r = s.room = roomOf(s, T, { id, kind: facts.kind, role: j.role, url: j.url });
-  r.led = true; r.host = false;
+  r.led = true; r.host = false; r.started = facts.started || 0;
   r.check = { state: 'ok', n: first.n, h: s.hash };
   s.led = new Led(s, T, { call, absorb, refuse, live, sitsOut, rung, stop: (s, why) => stop(s, $t`Der Server nimmt deine Züge nicht an (${why}). Bitte die Seite neu laden.`) }, first);
   if (!fresh) s.resumed = `fortgesetzt aus Raum ${id}`;

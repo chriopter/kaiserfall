@@ -45,6 +45,7 @@
    GET  /api/gallery[/file/<g>/<name>]   admin    the pictures put before the owner (data/gallery/, tools/gallery.py)
    GET  /api/rank                        anyone   the leaderboard: humans by name, computers by kind, bot ratings
    GET  /api/pulse                       anyone   the header's light: rooms running
+   GET  /api/clock                       anyone   the server's time, ms: what is to sound at the same moment for all (site/clock.js)
    GET  /api/status                      admin    uptime, database, counts, container facts, the last 24 hours as curves
    GET  /api/admin/check                 admin    is this key the admin's
 
@@ -557,7 +558,7 @@ def valid_event(e, n_terr, n_players):
 #     'status'       fn(result)                                    append to result['services'] and result['tiles']
 #                                                                  ({'k', 'v', 's', 'link'?}): shown on the System page
 #   An account whose hook answer has admin = True passes every admin check; the admin key stays valid beside it.
-CORE_PATHS = ('rooms', 'gallery', 'arena', 'ice', 'test', 'lobby', 'rank', 'status', 'pulse', 'admin')
+CORE_PATHS = ('rooms', 'gallery', 'arena', 'ice', 'test', 'lobby', 'rank', 'status', 'pulse', 'clock', 'admin')
 _req = threading.local()
 
 
@@ -4180,6 +4181,8 @@ def route(handler, method, path, q, key):
             return 200, api_status()
         if parts[0] == 'pulse':
             return 200, api_pulse()
+        if parts[0] == 'clock':
+            return 200, {'t': round(time.time() * 1000, 2)}
 
         if parts[0] == 'ice':
             return 200, api_ice()

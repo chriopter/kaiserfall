@@ -13,7 +13,8 @@
 //   The same player at two windows: the other one's steps come as mine, and while a wish of this one is on its way they only wait to be
 //   shown; the server does both, one after the other. What cannot be done any more is said (22), nothing is lost without a word.
 //   A wish refused, or the game gone on without it (he was away, his deputy played): back to the server's state.
-const wait = ms => new Promise(r => setTimeout(r, ms));
+import { now, since } from './site/clock.js?v=1';
+const wait = ms => new Promise(r => setTimeout(r, ms)), SOON = 150;
 const SEATS = 8, HEAD = SEATS + 4 + 8;                 // core/wasm bw_save, core/src/play.rs save
 const MODE = m => (m && typeof m === 'object' && m.commit !== undefined ? [1, Math.max(0, Math.trunc(m.commit))] : m === 'all' ? [2, 0] : m === 'weardown' ? [3, 0] : [0, 0]);
 const MOVE = m => (typeof m === 'number' ? Math.max(0, Math.trunc(m)) : m === 'half' ? -2 : m === 'min' ? -3 : -1);
@@ -35,6 +36,7 @@ export class Led {
   /** api: {call(msg) the engine, absorb(s, reply), refuse(s, code, reason), live(s), sitsOut(s), rung(ms), stop(s, reason)} */
   constructor(s, T, api, first) {
     Object.assign(this, { s, T, api, n: first.n, seen: first, steps: [], ahead: [], missed: [], at: first.n, sending: false, chain: Promise.resolve() });
+    since(s);                                                    // the clock is read before it is needed
   }
   /** one after the other: whatever asks the engine and then changes the picture */
   one(fn) { const p = this.chain.then(fn, fn); this.chain = p.catch(() => {}); return p; }
@@ -49,8 +51,8 @@ export class Led {
       if (e.kind !== 'cmd' || typeof d?.core !== 'string' || d.n <= this.n) continue;
       this.n = d.n; this.seen = d;
       const mine = this.ahead[0], q = mine?.batch ?? mine?.fixed;
-      if (q !== undefined && d.q === q && e.seat === s.me) { this.ahead.shift(); if (mine.done) mine.done(d); else if (!this.ahead.length) this.settle(d); continue; }
-      d.own = e.seat === s.me && !['deputy', 'overdue', 'bot'].includes(d.k);      // my other window
+      if (q !== undefined && d.q === q && e.seat === s.me) { d.t = e.t; this.ahead.shift(); if (mine.done) mine.done(d); else if (!this.ahead.length) this.settle(d); continue; }
+      d.t = e.t; d.own = e.seat === s.me && !['deputy', 'overdue', 'bot'].includes(d.k);      // my other window
       if (this.ahead.length && this.mineStill(d)) { this.missed.push(d); continue; }
       if (this.ahead.length) this.drop(d.own ? 22 : 0);
       this.steps.push(d);
@@ -91,6 +93,7 @@ export class Led {
   }
   /** the waiting steps into the picture, inside the chain */
   async tell() {
+    if (this.steps.length) await this.beat(this.steps[0]);
     if (!this.api.live(this.s)) return false;
     const take = [];
     while (this.steps.length) { const d = this.steps.shift(); take.push(d); if (d.ev.some(e => e.t === 'turn' || e.t === 'over')) break; }
@@ -100,6 +103,9 @@ export class Led {
     this.api.absorb(this.s, { ...reply, ev: take.flatMap(d => d.ev.map(e => this.mine(e, d))) });
     return true;
   }
+
+  /** several people: what happened is shown and heard at the same moment by all, SOON after the server did it (site/clock.js) */
+  beat(step) { const g = this.s, left = since(g) === null || !step.t ? 0 : step.t + SOON - now(); return left > 2 && left < 2 * SOON ? wait(left) : null; }
 
   // === to the server ===
   /** one wish of the local player (as engine.js op 'do' takes it) -> its result, null when refused */
@@ -111,7 +117,7 @@ export class Led {
     const catchUp = async () => { while (this.steps.length && this.steps.every(d => this.mineStill(d))) await this.tell(); if (this.steps.some(d => d.own)) api.refuse(s, 22, 'the game has gone on at another window'); };
     if (it.k === 'attack') {
       const step = await this.one(async () => { await catchUp(); return ({ answer: gone() ? null : new Promise(done => this.send([it.from, it.to, ...MODE(it.mode), Math.max(0, Math.trunc(it.keep || 0)), MOVE(it.move)], 'attack', done)) }); });
-      const d = await step.answer;
+      const d = await step.answer; if (d) await this.beat(d);
       return d && this.one(async () => {
         if (!api.live(s)) return null;
         // my other window's next step may have come along and been told already: then only the dice are told

@@ -16,6 +16,9 @@
 //                 text runs, the touch only adds the sound
 //     the keys:   Space plays and pauses, ← → change the scene, M the sound, Esc closes. They are caught before the
 //                 page sees them, so nothing in the game behind moves
+//     together:   several people see it at the same moment: since() is the second of the film everybody is at (site/clock.js). The rests
+//                 between the sentences are as long as it takes to begin the next one with the others; who is far off goes over to them.
+//                 Whoever moves the film himself sees it by himself from then on
 //     the music:  'bollwerk:narration' start … end lowers the page's music and puts it back
 //
 // === words === loading === the film: open and close === the board becomes the film === clock === the time bar === the last picture === voice === picture === controls === credits ===
@@ -93,6 +96,8 @@ const GOES = 'bollwerk.film.goes';
 const goesOn = id => { try { const g = JSON.parse(sessionStorage.getItem(GOES) || 'null'); sessionStorage.removeItem(GOES); return g?.id === id && Date.now() - g.t < 120000; } catch { return false; } };
 const leftAt = id => { try { return JSON.parse(localStorage.getItem('bollwerk.film') || '{}')[id] || 0; } catch { return 0; } };
 export const filmOpen = () => !!showing;
+/** for the tests: how far, in s, the picture and the voice are from where everybody is */
+export const filmOff = () => { const f = showing, t = f?.since?.(); return t == null ? null : { phase: f.phase, t, picture: f.phase === 'scene' ? f.time() - t : null, voice: f.speaking && f.tape.src ? f.tape.at() + f.plan.scenes[f.i].lines[f.s].at - t : null }; };
 /** the film covers the page (the small one in the corner does not) */
 export const filmCovers = () => !!showing && (showing.wide ? showing.drives : !showing.small);
 /** @param auto    it opened by itself
@@ -103,10 +108,10 @@ export const filmCovers = () => !!showing && (showing.wide ? showing.drives : !s
  *  @param closed  called once when the film is gone
  *  @param asked   somebody pressed for it, though it is `auto`: no still before it
  *  @param offer   [word, act]: a button under the picture (the title page: play this war) */
-export function openFilm(id, { auto = false, small = false, seats = null, turn = null, board = null, closed = null, offer = null, asked = false } = {}) {
+export function openFilm(id, { auto = false, small = false, seats = null, turn = null, board = null, closed = null, offer = null, asked = false, since = null } = {}) {
   if (showing) { if (showing.parked) showing.park(false); else if (!auto && !showing.el.classList.contains('docked')) showing.grow(); return showing; }
   wake();
-  showing = new Film(id, { auto, small, seats, turn, board, closed, offer, asked });
+  showing = new Film(id, { auto, small, seats, turn, board, closed, offer, asked, since });
   showing.start();
   return showing;
 }
@@ -199,7 +204,7 @@ export class Film {
       if (this.tape.book) { if (touched()) this.tape.wake(); this.tape.load(0).catch(() => {}); }
       this.blocked = this.hasVoice && !touched();
       this.stage.scene(0, 0, true); this.stage.line(0, 0); this.built();
-      this.playing = true; this.gap = this.auto && !this.asked ? STILL : .05; this.last = 0; this.paint(); const at = (!this.auto || goesOn(this.id)) && leftAt(this.id); if (at > 3 && at < this.plan.total - 5) this.later = at;      // the still comes first, unless somebody asked for the film: then it begins
+      this.playing = true; this.gap = this.auto && !this.asked ? STILL : .05; const all = this.since?.(); if (all != null) this.gap = clamp(-all, 0.05, 30); this.last = 0; this.paint(); const at = all == null && (!this.auto || goesOn(this.id)) && leftAt(this.id); if (at > 3 && at < this.plan.total - 5) this.later = at;      // the still comes first, unless somebody asked for the film: then it begins
       if (this.parked) { this.parked = false; this.park(true); }
       this.raf = requestAnimationFrame((n) => this.frame(n));
       navigator.wakeLock?.request('screen').then(l => { if (this.gone) l.release(); else this.lock = l; }).catch(() => {});
@@ -269,7 +274,7 @@ export class Film {
   /** something of the game lies over the small film: then nothing is drawn */
   hidden() { const r = this.el.getBoundingClientRect?.(); return !!r && [0.2, 0.5, 0.8].every(k => { const on = document.elementFromPoint?.(r.left + r.width * k, r.top + r.height * 0.4); return on && !this.el.contains(on); }); }
   /** does the game behind wait for the visitor? */
-  look() { if (this.parked) return; this.aged(); this.corner(); this.behind = this.small && this.hidden(); if (this.wide && !this.turn?.(true)) this.passed = true; const w = this.turn && !this.small ? this.turn(this.wide && this.passed) : ''; if (this.waits.textContent !== w) this.waits.textContent = w; this.waits.hidden = !w; }
+  look() { if (this.parked) return; this.gather(); this.aged(); this.corner(); this.behind = this.small && this.hidden(); if (this.wide && !this.turn?.(true)) this.passed = true; const w = this.turn && !this.small ? this.turn(this.wide && this.passed) : ''; if (this.waits.textContent !== w) this.waits.textContent = w; this.waits.hidden = !w; }
 
   // === the board becomes the film ===
   // The bars of the game glide away; one camera flies from the game's view into the film's, and both boards are drawn through it, so
@@ -340,7 +345,7 @@ export class Film {
     if (this.plan) this.name.classList.toggle('past', this.phase === 'scene' && this.t > 7);
   }
   /** to scene `i` */
-  go(i, play = true) { if (this.stage) this.seek(this.plan.scenes[clamp(i, 0, this.plan.scenes.length - 1)].at, play); }
+  go(i, play = true) { this.since = null; if (this.stage) this.seek(this.plan.scenes[clamp(i, 0, this.plan.scenes.length - 1)].at, play); }
   /** to second `t` of the film: everything stands as if it had run until then. Played over, unseen, is what happened since the
    *  scene before began: the view comes from there, its last painting may still be fading */
   seek(t, play = this.playing || this.phase !== 'scene') {
@@ -388,8 +393,17 @@ export class Film {
   /** where the film is, in seconds of its plan */
   time() { if (this.phase !== 'scene') return this.phase === 'title' || this.phase === 'load' ? 0 : this.plan.total; const l = this.plan.scenes[this.i].lines[this.s]; return l.at + (this.gap > 0 ? l.len + (this.s < this.lines.length - 1 ? REST : TURN) - this.gap : Math.min(this.pos, l.len)); }
   /** the sentence is over */
-  spoken() { this.speaking = false; this.pos = this.lines[this.s].len; this.place(); this.gap = this.s < this.lines.length - 1 ? REST : TURN; }
+  spoken() { this.speaking = false; this.pos = this.lines[this.s].len; this.place(); this.gap = this.s < this.lines.length - 1 ? REST : TURN; this.meet(); }
+  /** the rest, as long as the others still have it; a sentence that has begun without him is joined where it is (begin) */
+  meet() { const t = this.since?.(); if (t == null) return; const l = this.plan.scenes[this.i].lines[this.s], left = l.at + l.len + this.gap - t; if (Math.abs(left - this.gap) < 1) this.gap = Math.max(0.01, left); }
+  /** with the others again: after the game's pane had the map, a zoom, a page that slept */
+  gather() {
+    const t = this.since?.(); if (t == null || !this.stage || !this.playing || this.flying || this.over) return;
+    if (this.phase === 'title') { if (t > 0) this.gap = Math.min(this.gap, 0.02); return; }
+    if (this.phase === 'scene' && Math.abs(t - this.time()) > (this.tape.book || !this.audible() ? 0.35 : 4)) { if (t >= this.plan.total - 0.5) { this.since = null; return; } this.seek(t, true); }
+  }
   onward() {
+    if (this.phase === 'title') { const t = this.since?.(); if (t > 1) this.later = Math.min(t, this.plan.total - 0.5); }
     if (this.phase === 'title' && this.later) { const at = this.later; this.later = 0; this.seek(at, true); return; }
     if (this.phase === 'title' || (this.phase === 'scene' && this.s === this.lines.length - 1 && this.i < this.text.scenes.length - 1)) { this.enter(this.phase === 'title' ? 0 : this.i + 1, false); this.show(); this.begin(0); this.paint(); return; }
     if (this.phase !== 'scene') return;
@@ -401,7 +415,7 @@ export class Film {
   finish() { if (this.lastB.hidden) { this.credits(true); return this.backToMap(); } this.situation(); if (this.wide) setTimeout(() => { if (this.wide && this.phase === 'last') this.leaveBig(); }, 14000); }
   jump(by) { if (!this.stage) return; if (this.phase === 'last') return by < 0 ? this.go(this.text.scenes.length - 1) : this.small ? null : this.credits(true); if (this.phase === 'end') return by < 0 && this.go(this.text.scenes.length - 1); const i = (this.phase === 'scene' ? this.i : -1) + by; if (i >= this.text.scenes.length) this.finish(); else this.go(Math.max(0, i), this.playing || this.phase === 'title'); }
   toggle() {
-    if (!this.stage) return;
+    if (!this.stage) return; this.since = null;
     if (this.phase === 'last') return this.go(0);
     if (this.phase === 'end') return this.go(this.over ? 0 : Math.max(0, this.i));       // looked at in between: back to the scene
     if (this.playing) { this.playing = false; this.hush(); this.speaking = false; }
@@ -432,7 +446,7 @@ export class Film {
     const tip = (e) => { const { t, i } = under(e), r = this.bar.getBoundingClientRect(); this.tip.replaceChildren(el('b', '', clock(t)), this.text.scenes[i].title); this.tip.hidden = false; const w = this.tip.offsetWidth; this.tip.style.left = clamp(e.clientX - r.left - w / 2, 0, Math.max(0, r.width - w)) + 'px'; return t; };
     let held = null, want = null;
     const pull = () => { want = null; if (held && !this.gone) this.seek(held.t, false); };
-    b.onpointerdown = (e) => { if (e.button) return; this.unlock(); held = { t: tip(e), play: this.playing || this.phase !== 'scene' }; b.setPointerCapture?.(e.pointerId); this.hush(); pull(); };
+    b.onpointerdown = (e) => { if (e.button) return; this.unlock(); this.since = null; held = { t: tip(e), play: this.playing || this.phase !== 'scene' }; b.setPointerCapture?.(e.pointerId); this.hush(); pull(); };
     b.onpointermove = (e) => { const t = tip(e); if (held && Math.abs(t - held.t) > 0.05) { held.t = t; want ??= requestAnimationFrame(pull); } };
     b.onpointerup = (e) => { if (!held) return; const { play } = held, t = tip(e); held = null; cancelAnimationFrame(want); want = null; this.seek(t, play); if (e.pointerType === 'touch') this.tip.hidden = true; };
     b.onpointercancel = () => { if (held) this.seek(held.t, held.play); held = null; this.tip.hidden = true; };
@@ -446,7 +460,7 @@ export class Film {
     const step = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5 }[e.key], z = this.plan.scenes, t = this.time(); let to = null;
     if (e.ctrlKey || e.metaKey || e.altKey) return false;
     if (step) to = t + step; else if (e.key === 'Home') to = 0; else if (e.key === 'End') to = z.at(-1).at; else if (e.key === 'PageUp' || e.key === 'PageDown') to = z[clamp((this.phase === 'scene' ? this.i : z.length - 1) + (e.key === 'PageUp' ? 1 : -1), 0, z.length - 1)].at;
-    if (to === null) return false; e.preventDefault(); this.seek(clamp(to, 0, this.plan.total - 0.5)); return true;
+    if (to === null) return false; e.preventDefault(); this.since = null; this.seek(clamp(to, 0, this.plan.total - 0.5)); return true;
   }
   /** how far the film has come, in each scene's own part */
   progress() {
@@ -486,7 +500,7 @@ export class Film {
       else this.broken++;
       this.paint();
     };
-    if (tape) this.tape.say(this.i, this.s, from, { word: (k) => heard(k - from), end, fail }, into);
+    if (tape) this.tape.say(this.i, this.s, from, { word: (k) => heard(k - from), end, fail }, into, this.since && ((late) => { const t = this.since?.(); return t == null ? null : t + late - this.plan.scenes[this.i].lines[this.s].at; }));
     else this.voice.say(text, { word: (c) => { let k = 0; while (k < ws.length - 1 && starts[k + 1] <= c) k++; heard(k); }, end, fail }, total / this.rate);
   }
   sound(on) {
