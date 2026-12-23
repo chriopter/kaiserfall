@@ -2,7 +2,7 @@
 //
 //   offer(): from HIGH metres down a button stands in the middle below (F) ─▶ enter(): from high up host.descend() first flies down to spot(), where somebody
 //     stands; then the eye glides to the ground, a hop, one stands
-//     keys and mouse (a finger: left half goes, right half looks) ─▶ drive(): the view's camera is led from here, in metres, instead of by gfx/view.js
+//     keys and mouse (a finger: left half goes, right half looks; the arrows left and right turn) ─▶ drive(): the view's camera is led from here, in metres, instead of by gfx/view.js
 //     click ─▶ shoot(): what flies is followed step by step, Play.hit() says what it meets, Play.blow() what that does; the right button looks over the sights,
 //     C: down on one knee
 //     fired(): somebody shoots back ─▶ the same flight ─▶ _near(): past the ear, or _struck() ─▶ gfx/hurt.js; too much of it: one falls, all is dark, one comes to
@@ -118,7 +118,8 @@ export class Walk {
   _key(e, down) {
     const c = e.code; if (!this.on) { if (down && c === 'KeyF' && (this.there || this.host.below()) && !e.repeat && !e.ctrlKey && !e.metaKey && !e.altKey && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName || '') && this.host.may()) { e.preventDefault(); e.stopImmediatePropagation(); this.enter(); } return; }
     if (!this._ours(e) || e.metaKey || /^(F\d+|KeyM|Tab)$/.test(c)) return; e.stopImmediatePropagation(); if (!e.ctrlKey) e.preventDefault(); if (this.host.key?.(c, down)) return; if (this.seat) { if (down && (c === 'Escape' || c === 'KeyF' || c === 'KeyE')) this.seat.leave(); else if (down && (c === 'Space' || c === 'Enter')) this.seat.skip(); return; }
-    if (!down) return void this.keys.delete(c); if (e.repeat) return; if (c === 'Escape' || c === 'KeyF') return this.off(); if (c === 'KeyE' || c === 'Enter') return this._use(); if (c === 'Space' && !this.air && !this.glide && !this.roll) { this.v.y = HOP; this.air = true; } this.keys.add(c); this.host.stir();
+    if (!down) return void this.keys.delete(c); if (e.repeat) return; if (c === 'Escape' || c === 'KeyF') return this.off(); if (c === 'KeyE' || c === 'Enter') return this._use(); if (!this.locked && !this.asked) this._lock();      // (after a long flight down the browser refuses it: with the next key it is given)
+    if (c === 'Space' && !this.air && !this.glide && !this.roll) { this.v.y = HOP; this.air = true; } this.keys.add(c); this.host.stir();
   }
   _down(e) {
     if (!this.on || e.target !== this.host.canvas) return; e.stopPropagation(); if (!this.locked) e.preventDefault(); this.host.pressed?.();      // (prevented, the buttons after the first would not be told: _press()) if (this.seat) return this.seat.press?.(e); if (this.asked) return;
@@ -129,7 +130,7 @@ export class Walk {
   _press(e, down) { if (!this.on || this.seat || !down && !this.aim && !this.trig || down && (!this.locked || this.asked)) return; if (down) { e.stopPropagation(); e.preventDefault(); } if (e.button === 2) this.aim = down; else if (e.button === 0) { this.trig = down; if (down) this.shoot(); } this.host.stir(); }
   _move(e) {
     if (!this.on) return; if (this.seat) { this.seat.move?.(e); return; } const turn = (dx, dy, k) => { if (this.glide || this.roll) return; k *= 1 - 0.55 * this.sight; this.lag[0] = clamp(this.lag[0] + dx * k * 0.35, -0.07, 0.07); this.lag[1] = clamp(this.lag[1] + dy * k * 0.35, -0.05, 0.05); this.yaw -= dx * k; this.pitch = clamp(this.pitch - dy * k, -1.35, 1.35); this.host.stir(); };
-    if (this.locked) { e.stopPropagation(); return turn(clamp(e.movementX, -200, 200), clamp(e.movementY, -200, 200), 0.0023); } const l = this.look, t = this.thumb;
+    if (this.locked || e.pointerType === 'mouse' && !this.look && !this.asked && e.target === this.host.canvas) { e.stopPropagation(); return turn(clamp(e.movementX, -200, 200), clamp(e.movementY, -200, 200), 0.0023); } const l = this.look, t = this.thumb;
     if (l?.id === e.pointerId) { e.stopPropagation(); turn(e.clientX - l.x, e.clientY - l.y, e.pointerType === 'touch' ? 0.0065 : 0.0042); l.far += Math.hypot(e.clientX - l.x, e.clientY - l.y); l.x = e.clientX; l.y = e.clientY; } else if (t?.id === e.pointerId) { e.stopPropagation(); t.dx = clamp((e.clientX - t.x) / 48, -1, 1); t.dy = clamp((e.clientY - t.y) / 48, -1, 1); this.stick.firstChild.style.transform = `translate(${t.dx * 34}px,${t.dy * 34}px)`; this.host.stir(); }
   }
   _up(e) {
@@ -205,7 +206,8 @@ export class Walk {
     if (!this.on) return false; const { play, host, near } = this; if (!play.live || host.near() !== near) { this.off(true); return false; }
     if (this.seat) { const s = this.seat.pose(dt); if (!s) return this.on; this._set(s.p, s.q, s.ahead || 6, s.glass ?? 1); this._hands(dt); return true; }
     if (this.glide) { const g = this.glide, k = ease(Math.min(1, (g.t += dt) / g.secs)), to = g.pose(), p = _v.copy(g.from).lerp(to.p, k), q = new THREE.Quaternion().slerpQuaternions(g.q, to.q, k); p.y = Math.max(p.y, play.ground(p.x, p.z) + Math.min(1.2, EYE)); this._set(p, q, AHEAD, g.g0 + (g.g1 - g.g0) * k); if (g.t >= g.secs) { this.glide = null; g.then?.(); } this._hands(dt); return true; }
-    const k = this.keys, has = (...c) => c.some(x => k.has(x)) ? 1 : 0, T = this.thumb; let fx = has('KeyD', 'ArrowRight') - has('KeyA', 'ArrowLeft') + (T?.dx || 0), fz = has('KeyS', 'ArrowDown') - has('KeyW', 'ArrowUp') + (T?.dy || 0); const l = Math.hypot(fx, fz); if (l > 1) { fx /= l; fz /= l; } if (this.roll || this.asked) fx = fz = 0; const run = (has('ShiftLeft', 'ShiftRight') || T && l > 0.97) && !this.aim && !this.trig && fz < 0.3, knee = has('KeyC') && !this.air && !this.roll;
+    const k = this.keys, has = (...c) => c.some(x => k.has(x)) ? 1 : 0, T = this.thumb; const about = has('ArrowLeft') - has('ArrowRight'); if (about && !this.roll && !this.asked) this.yaw += about * dt * 2.3 * (1 - 0.55 * this.sight);      // (many a touchpad is dead while a key is down)
+    let fx = has('KeyD') - has('KeyA') + (T?.dx || 0), fz = has('KeyS', 'ArrowDown') - has('KeyW', 'ArrowUp') + (T?.dy || 0); const l = Math.hypot(fx, fz); if (l > 1) { fx /= l; fz /= l; } if (this.roll || this.asked) fx = fz = 0; const run = (has('ShiftLeft', 'ShiftRight') || T && l > 0.97) && !this.aim && !this.trig && fz < 0.3, knee = has('KeyC') && !this.air && !this.roll;
     const wet = near.earth.height(this.p.x + play.o.x, this.p.z + play.o.z) < -0.05, speed = (run ? RUN : GO) * (wet ? 0.5 : 1) * (1 - 0.45 * this.low) * (1 - 0.4 * this.sight), s = Math.sin(this.yaw), c = Math.cos(this.yaw), vx = (c * fx + s * fz) * speed, vz = (c * fz - s * fx) * speed, grip = 1 - Math.exp(-dt * (this.air ? 2 : 11)); if (!this.roll) { this.v.x += (vx - this.v.x) * grip; this.v.z += (vz - this.v.z) * grip; } else if (!this.air) { this.v.x *= Math.exp(-dt * 5); this.v.z *= Math.exp(-dt * 5); }
     const n = Math.max(1, Math.ceil(Math.hypot(this.v.x, this.v.z) * dt / 0.25)); for (let i = 0; i < n; i++) this._go(this.v.x * dt / n, this.v.z * dt / n); const low = this.floor(this.p.x, this.p.z);
     if (this.air) { this.v.y -= G * dt; this.p.y += this.v.y * dt; if (this.p.y <= low) { ear('land', { gain: clamp(-this.v.y / 7, 0.2, 1) }); this.p.y = low; this.air = false; this.fall = clamp(-this.v.y / 9, 0, 0.5); play.bits.dust(this.p.x, low, this.p.z, 4, 0.5, 0.5); } } else { const d = low - this.p.y; if (d < -0.5) { this.air = true; this.v.y = 0; } else this.p.y += d * (1 - Math.exp(-dt * 18)); }

@@ -22,14 +22,14 @@ export const ARMS = {
 const I = [0, 0, 0], O = [1, 1, 1], HP = Math.PI / 2, P = (g, c, at = I, rot = I, scale = O, tile = TILE.plate) => part(g, c, at, rot, scale, false, tile), cyl = (a, b, h, n = 10) => new THREE.CylinderGeometry(a, b, h, n), box = (w, h, d, b = 0.004) => bevelBox(w, h, d, b);
 const WOOD = '#6d4526', DARKWOOD = '#4a2f1b', IRON = '#6b7076', STEEL = '#9aa1a8', BRASS = '#c39a4a', SKIN = '#d9a47c', LEATHER = '#5a3d28', CORD = '#cbb98f';
 const lie = [HP, 0, 0];
-/** a hand closed around something that runs along `axis` through `at`, its back to the side `s`, the sleeve going off along `arm` */
+/** a hand closed around something that runs along `axis` through `at`, its back to the side `s`, the sleeve going off along `arm`, past the eye: its end is never seen */
 function hand(at, s, arm, coat, axis = 'z') {
   const [x, y, z] = at, out = [], turn = axis === 'z' ? p => p : ([a, b, c]) => [a, c, -b];
   const put = (g, c, tile) => out.push(P(g, c, at, I, O, tile)), T = p => { const [a, b, c] = turn(p); return [a, b, c]; };
   for (let i = 0; i < 4; i++) { const k = -0.033 + i * 0.021, r = 0.0105 - 0.0008 * Math.abs(i - 1.2); put(tube([[s * 0.030, -0.012, k], [s * 0.036, 0.014, k], [s * 0.014, 0.034, k - 0.001], [-s * 0.016, 0.030, k - 0.002], [-s * 0.028, 0.008, k - 0.002], [-s * 0.017, -0.010, k - 0.001]].map(([a, b, c], j) => [...T([a, b, c]), r * [1.12, 1.15, 1.05, 1, 0.92, 0.8][j]]), 7, true), SKIN, TILE.skin); }
   put(tube([[s * 0.028, -0.022, 0.030], [s * 0.012, -0.010, 0.046], [-s * 0.012, 0.016, 0.044], [-s * 0.020, 0.030, 0.030]].map(([a, b, c], j) => [...T([a, b, c]), [0.015, 0.014, 0.0125, 0.010][j]]), 7, true), SKIN, TILE.skin);
   const palm = T([s * 0.034, -0.012, 0.004]); put(tube([[...T([s * 0.030, 0.004, -0.030]), 0.018], [...palm, 0.027], [...T([s * 0.032, -0.020, 0.034]), 0.026], [palm[0] + arm[0] * 0.07, palm[1] + arm[1] * 0.07, palm[2] + arm[2] * 0.07, 0.026]], 9, true), SKIN, TILE.skin);
-  const w = k => [palm[0] + arm[0] * k, palm[1] + arm[1] * k, palm[2] + arm[2] * k]; put(tube([[...w(0.060), 0.030], [...w(0.064), 0.041], [...w(0.105), 0.043], [...w(0.109), 0.038]], 12), coat.cuff, TILE.cloth); put(tube([[...w(0.100), 0.039], [...w(0.20), 0.046], [...w(0.34), 0.054], [...w(0.52), 0.062]], 12, true), coat.wool, TILE.cloth);
+  const w = k => [palm[0] + arm[0] * k, palm[1] + arm[1] * k, palm[2] + arm[2] * k]; put(tube([[...w(0.060), 0.030], [...w(0.064), 0.041], [...w(0.105), 0.043], [...w(0.109), 0.038]], 12), coat.cuff, TILE.cloth); put(tube([[...w(0.100), 0.039], [...w(0.20), 0.046], [...w(0.34), 0.054], [...w(0.52), 0.062], [...w(1.4), 0.078]], 12, true), coat.wool, TILE.cloth);
   return out;
 }
 const shaft = (z0, z1, r0, r1, c, x = 0, y = 0, tile = TILE.planks, n = 8) => P(tube([[x, y, z0, r0], [x, y, (z0 + z1) / 2, (r0 + r1) / 2], [x, y, z1, r1]], n, true), c, I, I, O, tile);
@@ -76,7 +76,7 @@ const READY = { bow: ARROW, crossbow: BOLT, spear: SPEAR }, READY_AT = { bow: [0
 /** where it is held before the eye, and how it lies there: [x, y, z], [pitch, yaw, roll]; muzzle: where the smoke comes out (its own frame) */
 export const HOLD = { musket: [[0.155, -0.150, -0.34], [0.02, 0.06, 0.02], [0, 0.012, -1.0]], rifle: [[0.150, -0.145, -0.33], [0.02, 0.06, 0.02], [0, 0.013, -0.79]], crossbow: [[0.135, -0.165, -0.34], [0.03, 0.05, 0.02], [0, 0.017, -0.45]], bow: [[0.085, -0.135, -0.30], [0.02, 0.04, -0.38], [0, 0, -0.5]], spear: [[0.300, 0.020, -0.42], [0.06, 0.12, 0], [0, 0, -1.4]], blaster: [[0.165, -0.165, -0.40], [0.02, 0.07, 0], [0, 0.006, -0.41]] };
 /** before the eye, over the sights: [x, y, z], [pitch, yaw, roll]; bare: it has none, a dot shows the way */
-export const AIM = { musket: [[0, -0.043, -0.38], [0.010, 0, 0], true], rifle: [[0, -0.049, -0.48], [0.008, 0, 0]], crossbow: [[0, -0.062, -0.46], [0.02, 0, 0], true], bow: [[0.004, -0.085, -0.36], [0.01, 0, -0.20], true], spear: [[0.22, 0.06, -0.36], [0.03, 0.08, 0], true], blaster: [[0, -0.106, -0.48], [0.01, 0, 0], true] };
+export const AIM = { musket: [[0, -0.043, -0.38], [0.010, 0, 0], true], rifle: [[0, -0.049, -0.39], [0.008, 0, 0]], crossbow: [[0, -0.062, -0.46], [0.02, 0, 0], true], bow: [[0.004, -0.085, -0.36], [0.01, 0, -0.20], true], spear: [[0.22, 0.06, -0.36], [0.03, 0.08, 0], true], blaster: [[0, -0.106, -0.48], [0.01, 0, 0], true] };
 /** the coat: the owner's colour as dull as cloth */
 const coatOf = own => { const l = own.r * 0.3 + own.g * 0.59 + own.b * 0.11, f = k => '#' + new THREE.Color((l + (own.r - l) * 0.7) * k, (l + (own.g - l) * 0.7) * k, (l + (own.b - l) * 0.7) * k).getHexString(); return { wool: f(0.5), cuff: f(0.85) }; };
 export function weapon(name, own) {
