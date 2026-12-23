@@ -137,6 +137,9 @@ fn swell(base: u32, percent: u32, times: u32) -> u32 {
     ((base as u64 * f + 500_000) / 1_000_000) as u32
 }
 
+/// how the lands' own armies grow, out of the same number (bits 21 to 27)
+pub fn levy(bonus: u32) -> u32 { (bonus >> 21 & 127).min(103) }
+
 /// a table's choice as it is sent and saved, the growth in the first byte and the cards' row in the second; what there is
 /// not becomes the nearest below
 pub fn chosen(bonus: u32) -> (u32, u32) {
@@ -196,6 +199,8 @@ pub struct Game<'a> {
     /// the trainer, every game begun before this existed). 101, 102, 103: no per cent, but one army more every fifth, every
     /// second, every round
     pub growth: u32,
+    /// how what the lands themselves bring (one army for every three, at least three) grows: the same steps as `growth`
+    pub levy: u32,
     /// what the sets of cards bring (set_worth): 0 the row every game had before 2026-12-15, grown like the continents;
     /// else a row of its own, which nothing grows
     pub series: u32,
@@ -243,7 +248,7 @@ impl<'a> Game<'a> {
         let mut g = Game {
             map, players, owner: vec![0; n], armies: vec![1; n], alive: vec![true; players], hands: vec![vec![]; players],
             deck: vec![], kinds: vec![], cards: 0, trades: 0, cur: 0, turns: 0, winner: NONE, rng: Rng(seed),
-            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, series: 0, relief: false, rounds: false, spoils: false, bond: false, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
+            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, levy: 0, series: 0, relief: false, rounds: false, spoils: false, bond: false, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
         };
         let mut order: Vec<u8> = (0..n as u8).collect();
         g.rng.shuffle(&mut order);
@@ -327,16 +332,20 @@ impl<'a> Game<'a> {
 
     /// what `base` armies are worth in this round: `growth` per cent more each round, or an army more in steps of rounds,
     /// for sixty rounds at most (web/static/site/bonus.js grown() is the same sum)
-    pub fn grown(&self, base: u32) -> u32 {
+    pub fn grown(&self, base: u32) -> u32 { self.risen(base, self.growth) }
+    fn risen(&self, base: u32, growth: u32) -> u32 {
         let rounds = self.played().min(60);
-        match self.growth { 0 => base, 101 => base + rounds / 5, 102 => base + rounds / 2, 103 => base + rounds, g => swell(base, g, rounds) }
+        match growth { 0 => base, 101 => base + rounds / 5, 102 => base + rounds / 2, 103 => base + rounds, g => swell(base, g, rounds) }
     }
 
     /// the armies the next set brings now
     pub fn next_set(&self) -> u32 { let n = set_worth(self.series, self.trades); if self.series == 0 { self.grown(n) } else { n } }
 
+    /// the armies so many lands bring now
+    pub fn levied(&self, lands: u32) -> u32 { self.risen(std::cmp::max(3, lands / 3), self.levy) }
+
     pub fn reinforcements(&self, p: u8) -> u32 {
-        let mut n = std::cmp::max(3, self.count(p) / 3);
+        let mut n = self.levied(self.count(p) as u32);
         for c in 0..self.map.bonus.len() { n += self.share(p, c); }
         n
     }

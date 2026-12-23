@@ -19,6 +19,7 @@ export async function openNewRoom({ map, public: open, kind, film, bots, go } = 
   if (busy) return;
   busy = true;
   const last = lastTable(), want = { kind: 'live', map: 'welt', mode: 'random', bots: ['pip', 'juno', 'rook'], max: 6, ...BONUS, public: true, ...last };
+  if (last.growth !== undefined) want.levy = last.levy ?? last.growth;      // a table remembered from before the lands had steps: the continents'
   if (isWorld(want.map)) want.map = WILD;                // the server draws a new one and answers with its name
   if (open !== undefined) want.public = open;
   if (kind) want.kind = kind;
@@ -30,7 +31,7 @@ export async function openNewRoom({ map, public: open, kind, film, bots, go } = 
   try {
     // a table for others keeps a place free for somebody from the start; the rest are computer players
     if (want.public && !go) want.bots = want.bots.slice(0, want.max - 2);
-    const d = await api('/api/rooms', { lobby: true, name: playerName() || 'Gast', kind: want.kind, map: want.map, mode: want.mode, bots: want.bots, max: want.max, growth: want.growth, cards: want.cards, clock: want.clock || 0, sides: 0, public: want.public, chairs: {} });
+    const d = await api('/api/rooms', { lobby: true, name: playerName() || 'Gast', kind: want.kind, map: want.map, mode: want.mode, bots: want.bots, max: want.max, growth: want.growth, levy: want.levy, cards: want.cards, clock: want.clock || 0, sides: 0, public: want.public, chairs: {} });
     remember(d.room.id, d.you.seat, d.room.seats[0].name);
     if (film) try { sessionStorage.setItem('bollwerk.tell', d.room.id); } catch { /* then without */ }      // he has seen the war's film: the game does not begin with it again (lobby/tisch.js)
     window.top.location.href = '/' + d.room.id + (go ? '?go' : '');

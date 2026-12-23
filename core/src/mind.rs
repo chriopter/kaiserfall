@@ -66,7 +66,7 @@ impl<'a> Game<'a> {
         for p in 0..self.players {
             s.all += s.armies[p];
             if !self.alive[p] { continue; }
-            let mut n = std::cmp::max(3, s.lands[p] / 3);
+            let mut n = self.levied(s.lands[p] as u32);
             for (c, lands) in self.map.cont_terr.iter().enumerate().take(32) { if s.of[p][c] as usize == lands.len() { n += self.share(p as u8, c); } }
             s.income[p] = n; s.incomes += n;
             if !self.foe(me, p as u8) { continue; }

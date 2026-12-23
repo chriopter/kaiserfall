@@ -1200,6 +1200,7 @@ def table_config(body):
         out[k] = v
     out['max'] = integer(body, 'max', 2, MAX_PLAYERS, 6)
     out['growth'] = integer(body, 'growth', 0, 103, 3)         # the continents' bonuses: per cent a round, 101 to 103 by steps (web/static/site/bonus.js)
+    out['levy'] = integer(body, 'levy', 0, 103, 0)             # what the lands bring, by the same steps
     out['edition'] = referee.EDITION                           # the maps' edition (web/static/maps/edition.js)
     out['relief'] = 1                                          # the rules new games are begun with (the same file's RELIEF, ROUNDS, SPOILS, EVEN, BOND)
     out['rounds'] = out['spoils'] = out['even'] = out['bond'] = 1
@@ -1465,7 +1466,7 @@ def begin(r, seats, now):
         _beats[(r['id'], moves[old])] = t
     _db.executemany('INSERT INTO seats (room_id, seat, kind, version, name, color) VALUES (?,?,?,?,?,?)', bots)
     conf = json.loads(r['config'])
-    conf = {**table_rules(conf), **({'teams': teams} if teams else {}), 'rounds': 1, 'spoils': 1, 'even': 1, 'bond': 1, 'kind': conf['kind'], 'map': conf['map'], 'mode': conf['mode'], 'growth': conf.get('growth', 3), 'cards': conf.get('cards', 1), 'relief': 1, 'edition': referee.EDITION, 'public': bool(conf.get('public')), 'owner': moves.get(0, 0), 'seats': [{k: x[k] for k in ('kind', 'net', 'name', 'color', 'bot') if isinstance(x.get(k), str)} for x in seats]}
+    conf = {**table_rules(conf), **({'teams': teams} if teams else {}), 'rounds': 1, 'spoils': 1, 'even': 1, 'bond': 1, 'kind': conf['kind'], 'map': conf['map'], 'mode': conf['mode'], 'growth': conf.get('growth', 3), 'levy': conf.get('levy', 0), 'cards': conf.get('cards', 1), 'relief': 1, 'edition': referee.EDITION, 'public': bool(conf.get('public')), 'owner': moves.get(0, 0), 'seats': [{k: x[k] for k in ('kind', 'net', 'name', 'color', 'bot') if isinstance(x.get(k), str)} for x in seats]}
     led = bool(LED and _judge)
     if led:
         conf = led_config(conf, conf)
@@ -1547,7 +1548,7 @@ def api_again(rid, body, key):
                 new = next_slug(new)
             people = [x for x in seats_of(old['id']) if x['kind'] == 'human']
             owner = next((x for x in people if x['seat'] == conf.get('owner')), people[0])
-            table = table_config({**{k: conf[k] for k in ('growth', 'cards', 'public', 'clock', 'sides') if conf.get(k) is not None and (k != 'public' or conf[k])}, 'kind': old['kind'], 'map': old['map'], 'mode': old['mode'], 'bots': [x['bot'] for x in conf.get('seats', []) if isinstance(x, dict) and WORD_RE.match(str(x.get('bot', '')))][:MAX_PLAYERS - 1]})
+            table = table_config({**{k: conf[k] for k in ('growth', 'levy', 'cards', 'public', 'clock', 'sides') if conf.get(k) is not None and (k != 'public' or conf[k])}, 'kind': old['kind'], 'map': old['map'], 'mode': old['mode'], 'bots': [x['bot'] for x in conf.get('seats', []) if isinstance(x, dict) and WORD_RE.match(str(x.get('bot', '')))][:MAX_PLAYERS - 1]})
             table['after'] = old['id']
             if len(people) == 1:                               # alone against computers: the same place, as many of them
                 table.update(max=sum(x.get('kind') != 'neutral' for x in conf['seats']), chairs={str(owner['seat']): 0} if old['mode'] == 'scenario' else {})
@@ -2152,7 +2153,7 @@ def led(r):
 
 def led_config(conf, room):
     """what a led room keeps of its description, checked: can this game be played?"""
-    conf = dict(conf, led=True, edition=referee.EDITION, growth=integer(conf, 'growth', 0, 103, 3), cards=integer(conf, 'cards', 0, 120, 1), relief=1, rounds=1, spoils=1, even=1, bond=1)      # what there is: referee.describe (GROWTHS, CARDS)
+    conf = dict(conf, led=True, edition=referee.EDITION, growth=integer(conf, 'growth', 0, 103, 3), levy=integer(conf, 'levy', 0, 103, 0), cards=integer(conf, 'cards', 0, 120, 1), relief=1, rounds=1, spoils=1, even=1, bond=1)      # what there is: referee.describe (GROWTHS, CARDS)
     if conf.get('clock') not in (None, 0) + clock.CHOICES:
         raise Bad(400, 'bad rules')
     teams, seats = conf.get('teams'), conf.get('seats')

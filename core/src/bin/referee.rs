@@ -30,7 +30,7 @@
 use bollwerk_core::council::Council;
 use bollwerk_core::net::Net;
 use bollwerk_core::play::{Cmd, Event, Mode, Phase, Reject, Session, RULES};
-use bollwerk_core::{chosen, Map, Rng};
+use bollwerk_core::{chosen, levy, Map, Rng};
 use std::fmt::Write as _;
 use std::io::{BufRead, Read, Write};
 
@@ -78,7 +78,7 @@ fn begin<'a>(map: &'a Map, seats: &[i32; 8], line: &str) -> Result<Session<'a>, 
     if !(2..=if scenario { 8 } else { 6 }).contains(&count) || team.len() != count { return Err("2 to 6 seats (a start position: its sides)".into()); }
     let human = seats[..count].iter().map(|&k| k == -1).collect();
     let mut s = if scenario { Session::scenario(map, seed, human, vec![None; count], seats[..count].iter().map(|&k| k == -2).collect())? } else { Session::dealt(map, seed, human, vec![None; count], bonus >> 19 & 1 == 1) };
-    (s.game.growth, s.game.series) = chosen(bonus); s.game.relief = bonus >> 16 & 1 == 1; s.game.rounds = bonus >> 17 & 1 == 1; s.game.spoils = bonus >> 18 & 1 == 1; s.game.bond = bonus >> 20 & 1 == 1;
+    (s.game.growth, s.game.series) = chosen(bonus); s.game.levy = levy(bonus); s.game.relief = bonus >> 16 & 1 == 1; s.game.rounds = bonus >> 17 & 1 == 1; s.game.spoils = bonus >> 18 & 1 == 1; s.game.bond = bonus >> 20 & 1 == 1;
     let players = s.game.players as u64;
     for (p, t) in s.game.team.iter_mut().enumerate() { if p < count && team[p] < players { *t = team[p] as u8; } }
     Ok(s)

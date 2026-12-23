@@ -179,7 +179,7 @@ class Match {
     this.room = null; this.team = null; this.seed = (this.seed || Math.floor(Date.now() / 6e5)) + 1;
     const at = net ? [net, ...BOTS.filter(b => b.net !== net).slice(-3).map(b => b.net)] : BOTS.map((_, i) => BOTS[(i * 5 + this.seed) % 6].net);
     await this.sit(at);
-    this.take(await this.core.ask({ op: 'new', seed: this.seed, seats: at.map(n => SLOTS.indexOf(n) + 1), growth: BONUS.growth, cards: BONUS.cards, rounds: ROUNDS, relief: RELIEF, spoils: SPOILS, even: EVEN, view: -1 }));
+    this.take(await this.core.ask({ op: 'new', seed: this.seed, seats: at.map(n => SLOTS.indexOf(n) + 1), growth: BONUS.growth, levy: BONUS.levy, cards: BONUS.cards, rounds: ROUNDS, relief: RELIEF, spoils: SPOILS, even: EVEN, view: -1 }));
     this.start = await this.read();
   }
   /** where the room is now: its turns, or -1 when its game is over */

@@ -24,7 +24,7 @@ export const SLOTS = ['A', 'B', 'pip', 'juno', 'rook', 'atlas', 'rat-1', 'rat-2'
 export const GROWTH = 5;
 /** what a table chooses, and what it begins with: the continents' growth and the cards' row (bonus.js). FORMER: what it began with until December 2026; a room
  *  that does not say what it chose was begun with that */
-export const BONUS = { growth: 101, cards: 3 }, FORMER = { growth: 102, cards: 1 };
+export const BONUS = { levy: 101, growth: 101, cards: 3 }, FORMER = { growth: 102, cards: 1 };
 /** the rules a new game is begun with beside them: who stood alone may march on when others have come (Game::relief) */
 export const RELIEF = 1;
 /** the late seats of a random deal get the stronger make-up (core/src/lib.rs EVEN; games begun since 2026-12-20): every seat wins about as often */

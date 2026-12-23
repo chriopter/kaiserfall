@@ -8,7 +8,7 @@ import { $t, $name } from '/lang/t.js';
 import { el, icon, clear, api, dot, victors, MAPS, KINDS, playerName, setPlayerName, versus, freeSeats } from '/site/site.js?v=15';
 import { RoomClient, fromUrl, forget } from '/site/room.js?v=15';
 import { FORMER, BOTS, bot, botSeat, face, level } from '/site/bots.js?v=6';
-import { CHOICES, NO_CARDS, grown, kindOf, percent, setWorth } from '/site/bonus.js?v=2';
+import { CHOICES, NO_CARDS, grown, kindOf, levied, percent, setWorth } from '/site/bonus.js?v=2';
 import { crest as arms } from '/site/crest.js?v=2';
 import { keepTable } from '/site/newroom.js?v=22';
 import { load as myGames } from '/site/mygames.js?v=22';
@@ -93,7 +93,7 @@ const allied = map => !!LIST.find(m => m.id === map)?.allies;
 const another = () => { drawing = true; return setup({ map: WILD, mode: 'random' }).finally(() => { drawing = false; draw(); }); };
 let drawing = false;
 async function setup(change) {
-  const next = { kind: room.kind, map: room.map, mode: room.mode, bots: conf().bots, max: conf().max, public: conf().public, growth: conf().growth ?? FORMER.growth, cards: conf().cards ?? FORMER.cards, clock: conf().clock || 0, sides: conf().sides || 0, team: conf().team || {}, chairs: conf().chairs, auto: !!conf().auto, ...change };
+  const next = { kind: room.kind, map: room.map, mode: room.mode, bots: conf().bots, max: conf().max, public: conf().public, growth: conf().growth ?? FORMER.growth, levy: conf().levy || 0, cards: conf().cards ?? FORMER.cards, clock: conf().clock || 0, sides: conf().sides || 0, team: conf().team || {}, chairs: conf().chairs, auto: !!conf().auto, ...change };
   // a war as it was has the alliances of its time, dealt lands begin without teams
   const sides = next.mode === 'scenario' ? (allied(next.map) ? 2 : 0) : next.mode !== room.mode && !('sides' in change) ? 0 : next.sides;
   if (sides !== next.sides || next.mode !== room.mode || (next.mode === 'scenario' && next.map !== room.map)) Object.assign(next, { sides, team: {} });
@@ -114,7 +114,7 @@ async function setup(change) {
   try {
     if (next.auto) next.ready = await seats(true);
     const d = await api('/api/rooms/' + here.id + '/setup', next);
-    if (mine === sending) { room = d.room; keepTable({ kind: next.kind, map: d.room.map, mode: next.mode, bots: next.bots, max: next.max, growth: next.growth, cards: next.cards, clock: next.clock, sides: next.sides, public: next.public }); draw(); }
+    if (mine === sending) { room = d.room; keepTable({ kind: next.kind, map: d.room.map, mode: next.mode, bots: next.bots, max: next.max, growth: next.growth, levy: next.levy, cards: next.cards, clock: next.clock, sides: next.sides, public: next.public }); draw(); }
   } catch (e) { said = e.status === 409 ? $t`So viele Plätze hat diese Karte nicht.` : e.status === 429 && next.map === WILD ? $t`So schnell entstehen keine neuen Welten. Bitte gleich noch einmal.` : $t`Nicht übernommen: ${e.message}`; news(); }
 }
 
@@ -208,16 +208,20 @@ function table(label, columns) {
   return list;
 }
 const numbers = (list, cls = '') => el('span', 'numbers ' + cls, null, list.map(v => el('span', null, String(v))));
-/** the two bonuses, one setting; in its menu side by side and built alike: above, the kind (in whole armies, by per cent), under it the steps of that
- *  kind, each with what it brings: a continent worth 5 by the round, the sets of cards one after the other (site/bonus.js) */
+/** how the three bonuses grow (the lands, the continents, the sets of cards), one setting: the same step for all, or each its own; under it what they
+ *  bring: twelve lands and a continent worth 5 by the round, the sets of cards one after the other (site/bonus.js). His own: for each the kind (in whole
+ *  armies, by per cent) and its steps */
 const KIND = { fixed: $t`Fest`, percent: $t`Prozentual`, off: $t`Aus` }, STEP = [$t`Gleich§Bonus`, $t`Normal§Bonus`, $t`Zügig§Bonus`, $t`Steil`];      // by the round, or by the set; "normal" is what a table begins with (site/bots.js BONUS)
 const stepName = (what, v) => (kindOf(what, v) === 'off' ? KIND.off : percent[what](v) ? `+${percent[what](v)} %` : STEP[CHOICES[what].fixed.indexOf(v)]);
+let ownSteps = false;      // he has opened the steps one by one, though they are still all the same
 const kept = {};      // the step a kind had when another was chosen: it comes back with it
-function bonuses(growth, cards) {
+function bonuses(levy, growth, cards) {
   // a table from before the sets had a per cent of their own: theirs was the continents'
   if (!cards) cards = percent.growth(growth) ? 100 + growth : 1;
-  const now = { growth, cards };
+  const now = { levy, growth, cards };
+  const all = CHOICES.levy.fixed.findIndex((x, i) => x === levy && CHOICES.growth.fixed[i] === growth && CHOICES.cards.fixed[i] === cards), own = all < 0 || ownSteps;
   const column = (what, title, head, at, worth, look) => {
+    if (!own) return el('div', null, null, [el('p', null, null, [head, numbers(at)]), el('p', 'brings', null, [title, numbers(at.map(n => worth(now[what], n)), look)])]);
     const v = now[what], kind = kindOf(what, v), set = to => setup({ ...now, [what]: to });
     const ways = el('span', 'ways', null, Object.entries(KIND).filter(([k]) => CHOICES[what][k]).map(([k, name]) => {
       const b = el('button', null, name); b.type = 'button'; b.dataset.key = what + k; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(k === kind));
@@ -230,11 +234,16 @@ function bonuses(growth, cards) {
     steps.setAttribute('role', 'listbox'); steps.setAttribute('aria-label', title + ': ' + KIND[kind]);
     return el('div', null, null, [el('h3', null, title), ways, el('p', null, null, [head, numbers(at)]), steps]);
   };
-  const key = 'bonus', said = [stepName('growth', growth), stepName('cards', cards)], title = $t`Kontinente` + ': ' + said[0] + ' · ' + $t`Kartensätze` + ': ' + said[1];
-  const box = setting(pick(key, $t`Boni`, said.join(' · '), title, leads(), [signed('land', said[0]), signed('cards', said[1])]), 'wide');
+  const key = 'bonus', said = [stepName('levy', levy), stepName('growth', growth), stepName('cards', cards)], title = [$t`Länder`, $t`Kontinente`, $t`Kartensätze`].map((x, i) => x + ': ' + said[i]).join(' · '), name = all < 0 ? $t`Eigene§Bonus` : STEP[all];
+  const box = setting(pick(key, $t`Boni`, name, title, leads(), [signed('lands', $t`Boni` + ': ' + name)]), 'wide');
   if (!leads() || unfolded !== key) return box;
-  const list = choices($t`Boni`, 'table bonus'); list.setAttribute('role', 'group');
-  list.append(column('growth', $t`Kontinente`, $t`Bonus 5 in Runde`, [1, 10, 20], (x, n) => grown(5, x, n - 1), 'counters'),
+  const list = choices($t`Boni`, 'table bonus'); list.setAttribute('role', 'group'); list.classList.toggle('own', own);
+  const ways = el('span', 'ways', null, [...STEP, $t`Eigene§Bonus`].map((x, i) => {
+    const b = el('button', null, x), on = own ? i === STEP.length : i === all; b.type = 'button'; b.dataset.key = 'all' + i; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(on));
+    b.onclick = () => { if (on) return; ownSteps = i === STEP.length; if (ownSteps || i === all) draw(); else setup({ levy: CHOICES.levy.fixed[i], growth: CHOICES.growth.fixed[i], cards: CHOICES.cards.fixed[i] }); }; return b; }));
+  ways.setAttribute('role', 'radiogroup'); ways.setAttribute('aria-label', $t`Boni`);
+  list.append(ways, column('levy', $t`Länder`, $t`12 Länder in Runde`, [1, 10, 20], (x, n) => levied(12, x, n - 1), 'counters'),
+    column('growth', $t`Kontinente`, $t`Bonus 5 in Runde`, [1, 10, 20], (x, n) => grown(5, x, n - 1), 'counters'),
     column('cards', $t`Kartensätze`, $t`Truppen für Satz`, [1, 5, 10], (x, n) => setWorth(x, n - 1), 'cards'));
   box.append(list); return box;
 }
@@ -243,7 +252,7 @@ const dial = sec => drawn(`<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="1
 /** a setting stands under the players: a sign with what holds, that opens a menu */
 const setting = (control, cls = '') => el('div', 'setting ' + cls, null, [control]);
 const SIGN = { clock: '<circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/>',
-  land: '<circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c3.800 4.600 3.800 12.400 0 17M12 3.500c-3.800 4.600-3.800 12.400 0 17"/>', cards: '<rect x="4" y="6" width="10" height="14" rx="1.500"/><path d="M9 3.500h9.500A1.500 1.500 0 0 1 20 5v12"/>',
+  lands: '<path d="M6 21V3.500M6 4.500h12l-3 4 3 4H6"/>', land: '<circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c3.800 4.600 3.800 12.400 0 17M12 3.500c-3.800 4.600-3.800 12.400 0 17"/>', cards: '<rect x="4" y="6" width="10" height="14" rx="1.500"/><path d="M9 3.500h9.500A1.500 1.500 0 0 1 20 5v12"/>',
   live: '<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>', turn: '<rect x="3.500" y="6" width="17" height="12.500" rx="1.500"/><path d="M4 7l8 6.500L20 7"/>' };
 const signed = (key, text) => { const n = el('span', 'signed', null, [el('b', null, text)]); n.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 24 24" aria-hidden="true">${SIGN[key]}</svg>`); return n; };
 /** the tile that opens a menu */
@@ -674,7 +683,7 @@ function draw() {
   clear(frame.name).append(el('h2', null, scene?.title || $t(m.title)), el('span', null, [when, $t`${m.regions} Länder`].filter(Boolean).join(' · '))); if (isWorld(room.map)) worldName(when); strip();
   clear(frame.game).append(
     el('h2', null, $t`Regeln`),
-    pace(), bonuses(c.growth ?? FORMER.growth, c.cards ?? FORMER.cards), clock());      // how one plays, what it brings, how long one has
+    pace(), bonuses(c.levy || 0, c.growth ?? FORMER.growth, c.cards ?? FORMER.cards), clock());      // how one plays, what it brings, how long one has
   clear(frame.foot); clear(frame.go);
   if (said) { const p = el('p', 'said', said); p.setAttribute('role', 'alert'); frame.foot.append(p); }
   if (seat === 0) { // the start: on a wide screen at the top right, on a phone under the rules (tisch.css)

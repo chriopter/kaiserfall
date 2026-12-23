@@ -3,6 +3,7 @@
 // killed in the middle of a turn.
 //
 //   BASE=<a test server, BOLLWERK_AWAY_S=3 BOLLWERK_PRESENT_S=2 BOLLWERK_SWEEP_S=0.5> node tests/led_games.mjs [games | sides | people | edges]
+import { levied } from '../web/static/site/bonus.js';
 import { RoomClient } from '../web/static/site/room.js';
 import { world } from './world.mjs';
 import { BOTS } from '../web/static/site/bots.js';
@@ -64,7 +65,7 @@ async function games() {
     for (const cards of [0, 1, 2, 3, 4, 5, 103, 110, 120]) {
       const growth = [0, 3, 10, 20, 101, 102, 103][n % 7];
       const mode = G.MODES[n % G.MODES.length];
-      const s = await G.newGame({ ai: 1 + n % 5, seed: 4711, opponents: ['nova', 'builtin', 'juno', 'atlas', 'rook'], mode, growth, cards, name: 'Ada', transport: client(), start: 'normal', fresh: true });
+      const s = await G.newGame({ levy: [0, 101, 10, 103][n % 4], ai: 1 + n % 5, seed: 4711, opponents: ['nova', 'builtin', 'juno', 'atlas', 'rook'], mode, growth, cards, name: 'Ada', transport: client(), start: 'normal', fresh: true });
       ok(s.led && s.room.led && s.turnNo === 1 && s.seed === 0, 'the server leads it');
       const off = witness(G, s);
       let i = 0;
@@ -95,10 +96,10 @@ async function sides() {
       const seats = war ? data.map((x, i) => (x.neutral ? { kind: 'neutral', name: x.name } : i === (data.findIndex(y => y.human) + k) % 6 ? { kind: 'human', name: 'Ada' } : { kind: k % 2 ? 'builtin' : 'net', ...(k % 2 ? {} : { net: 'nova', bot: 'nova' }), name: x.name }))
         : Array.from({ length: 6 }, (_, i) => (i === k ? { kind: 'human', name: 'Ada' } : { kind: 'net', net: 'nova', bot: 'nova', name: 'N' + i }));
       const side = war ? data.map((x, i) => (x.neutral ? 'n' + i : x.ally ?? 'alone' + i)) : [[0, 1, 0, 1, 0, 1], [0, 0, 1, 1, 2, 2], [0, 0, 0, 0, 1, 1]][k], teams = side.map((x, i) => (first[x] ??= i));
-      const T = client(), made = await T.create({ kind: 'live', map, mode: war ? 'scenario' : 'random', rules: G.RULES, name: 'Seiten', growth: 3, cards: k % 5, teams, seats });
+      const T = client(), made = await T.create({ kind: 'live', map, mode: war ? 'scenario' : 'random', rules: G.RULES, name: 'Seiten', growth: 3, levy: [0, 102, 20][k % 3], cards: k % 5, teams, seats });
       const s = await G.joinGame(made.room.id, made.codes[0].code, T), me = s.me;
       ok(s.led && JSON.stringify(s.config.teams) === JSON.stringify(teams) && s.config.rounds === 1 && s.config.spoils === 1 && s.config.even === 1 && s.config.bond === 1, map + ': the sides are in the game');
-      let shared = 0, crossed = 0; const plus = p => Math.max(3, Math.floor(G.owned(s, p.id).length / 3)) + G.CONTINENTS.reduce((n, c, ci) => n + G.bonusShare(s, p.id, ci), 0);
+      let shared = 0, crossed = 0; const plus = p => levied(G.owned(s, p.id).length, s.config.levy, s.round) + G.CONTINENTS.reduce((n, c, ci) => n + G.bonusShare(s, p.id, ci), 0);
       const off = G.onAction(d => { if (d.t === 'attack' && s.players[d.p].team === s.players[d.foe].team) ok(false, `${map}: ${d.p} attacks his ally ${d.foe}`); });
       let tried = false;
       for (const t = Date.now(); s.winner === null;) {

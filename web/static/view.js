@@ -605,10 +605,11 @@ function refresh() {
     return row;
   }));
   if (state.mapId) document.documentElement.dataset.theme = kindred(state.mapId);      // the scenario's material (themes.css)
-  const { growth = 0, cards = 0 } = state.config || {};
+  const { growth = 0, levy = 0, cards = 0 } = state.config || {};
   const every = { 101: 5, 102: 2 }[growth], more = percent.growth(growth), sets = percent.cards(cards);
   document.querySelector('#bonus-map .grow').textContent = [!growth ? $t`Die Boni bleiben gleich.` : !more ? (every ? $t`Boni wachsen alle ${every} Runden um 1.` : $t`Boni wachsen jede Runde um 1.`) : cards ? $t`Boni wachsen jede Runde um ${more} %.` : $t`Boni und Kartensätze wachsen jede Runde um ${more} %.`,
-    cards === NO_CARDS ? $t`Ohne Karten: Niemand zieht oder tauscht welche.` : sets ? $t`Kartensätze: 5, mit jedem Satz +${sets} %.` : cards ? $t`Kartensätze: ${[0, 1, 2, 3, 4, 5].map(n => setWorth(cards, n)).join(' ') + ' …'}` : ''].join(' ');
+    cards === NO_CARDS ? $t`Ohne Karten: Niemand zieht oder tauscht welche.` : sets ? $t`Kartensätze: 5, mit jedem Satz +${sets} %.` : cards ? $t`Kartensätze: ${[0, 1, 2, 3, 4, 5].map(n => setWorth(cards, n)).join(' ') + ' …'}` : '',
+    !levy ? '' : percent.levy(levy) ? $t`Truppen für Länder wachsen jede Runde um ${levy} %.` : levy === 103 ? $t`Truppen für Länder wachsen jede Runde um 1.` : $t`Truppen für Länder wachsen alle ${levy === 101 ? 5 : 2} Runden um 1.`].filter(Boolean).join(' ');
   $('continents').innerHTML = G.CONTINENTS.map((k, ci) => {
     const all = G.holderOf(state, ci), holder = all && state.players[all.id], who = all?.shared ? holder.union : holder?.name;      // allies hold it together: their side's name
     if (holder && holders[ci] !== holder.id && holders[ci] !== undefined) {

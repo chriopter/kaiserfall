@@ -278,7 +278,7 @@ impl<'a> Session<'a> {
         let mut game = Game {
             map, players, owner: vec![sides as u8; n], armies: vec![NEUTRAL_ARMIES; n], alive: vec![true; players], hands: vec![vec![]; players],
             deck: vec![], kinds: vec![], cards: 0, trades: 0, cur: 0, turns: 0, winner: NONE, rng: Rng(seed),
-            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, series: 0, relief: false, rounds: false, spoils: false, bond: false, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
+            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, levy: 0, series: 0, relief: false, rounds: false, spoils: false, bond: false, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
         };
         for &(t, side, armies) in &map.holders { game.owner[t as usize] = side; game.armies[t as usize] = armies; }
         if let Some(side) = (0..sides).find(|&s| !garrison[s] && game.count(s as u8) == 0) { return Err(format!("side {} holds nothing", side)); }
@@ -782,7 +782,7 @@ impl<'a> Game<'a> {
         Game {
             map: self.map, players: self.players, owner: self.owner.clone(), armies: self.armies.clone(), alive: self.alive.clone(),
             hands: self.hands.clone(), deck: self.deck.clone(), kinds: self.kinds.clone(), cards: self.cards, trades: self.trades,
-            cur: self.cur, turns: self.turns, winner: self.winner, rng: Rng(self.rng.0), nets: self.nets.clone(), council: vec![None; self.players], plan: None, max_turns: self.max_turns, growth: self.growth, series: self.series, relief: self.relief, rounds: self.rounds, spoils: self.spoils, bond: self.bond, round: self.round, team: self.team.clone(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
+            cur: self.cur, turns: self.turns, winner: self.winner, rng: Rng(self.rng.0), nets: self.nets.clone(), council: vec![None; self.players], plan: None, max_turns: self.max_turns, growth: self.growth, levy: self.levy, series: self.series, relief: self.relief, rounds: self.rounds, spoils: self.spoils, bond: self.bond, round: self.round, team: self.team.clone(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
         }
     }
 }
@@ -899,7 +899,7 @@ impl<'a> Session<'a> {
             None => b.push(0),
         }
         let sides = g.team.iter().enumerate().any(|(p, &t)| t != p as u8);
-        let bonus = g.growth | g.series << 8 | (g.relief as u32) << 16 | (g.rounds as u32) << 17 | (g.spoils as u32) << 18 | (g.bond as u32) << 20;
+        let bonus = g.growth | g.series << 8 | (g.relief as u32) << 16 | (g.rounds as u32) << 17 | (g.spoils as u32) << 18 | (g.bond as u32) << 20 | g.levy << 21;
         if bonus != 0 || sides { b.extend(bonus.to_le_bytes()); }
         if g.rounds { b.extend(g.round.to_le_bytes()); }
         if sides { b.extend(&g.team); }
@@ -947,13 +947,14 @@ impl<'a> Session<'a> {
         // the growth stands at the end, and only when there is one: games from before it load as they are
         let bonus = if r.at < bytes.len() { r.u32()? } else { 0 };
         let (growth, series, relief, rounds, spoils, bond) = (bonus & 255, bonus >> 8 & 255, bonus >> 16 & 1 == 1, bonus >> 17 & 1 == 1, bonus >> 18 & 1 == 1, bonus >> 20 & 1 == 1);      // the cards' row in the next byte, then the relief, the counted rounds, the spoils, the bond
-        if chosen(bonus) != (growth, series) || bonus & !0x17_ffff != 0 || right && !spoils { return Err("bad growth".into()); }
+        let levy = crate::levy(bonus);
+        if chosen(bonus) != (growth, series) || levy != bonus >> 21 || bonus & 1 << 19 != 0 || right && !spoils { return Err("bad growth".into()); }
         let round = if rounds { r.u32()? } else { 0 };
         // then the sides, when there are any
         let team: Vec<u8> = if r.at < bytes.len() { (0..players).map(|_| r.u8()).collect::<Result<_, _>>()? } else { (0..players as u8).collect() };
         if team.iter().any(|&t| t as usize >= players) { return Err("bad sides".into()); }
         if r.at != bytes.len() { return Err("the saved game is too long".into()); }
-        let mut game = Game { map, players, owner, armies, alive, hands, deck, kinds, cards, trades, cur, turns, winner, rng: Rng(rng), nets: vec![None; players], council: vec![None; players], plan: None, max_turns, growth, series, relief, rounds, spoils, bond, round, team, log: Some(vec![]), rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None };
+        let mut game = Game { map, players, owner, armies, alive, hands, deck, kinds, cards, trades, cur, turns, winner, rng: Rng(rng), nets: vec![None; players], council: vec![None; players], plan: None, max_turns, growth, levy, series, relief, rounds, spoils, bond, round, team, log: Some(vec![]), rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None };
         for (seat, net) in nets.into_iter().enumerate().take(players) { game.nets[seat] = net; }
         Ok(Session { game, human, phase, left, placed, conquered, pending, last, spoils: right, movable, relieved, neutral })
     }
@@ -985,7 +986,7 @@ mod tests {
         a.max_turns = max_turns;
         a.start_log();
         let mut b = Session::new(map, seed, vec![true; players], vec![None; players]);
-        b.game.max_turns = max_turns; b.game.growth = a.growth; b.game.series = a.series; b.game.rounds = a.rounds; b.game.spoils = a.spoils;
+        b.game.max_turns = max_turns; b.game.growth = a.growth; b.game.levy = a.levy; b.game.series = a.series; b.game.rounds = a.rounds; b.game.spoils = a.spoils;
         b.left = b.game.reinforcements(b.game.cur as u8);
         let mut done = 0;
         while a.winner == NONE {
@@ -1672,6 +1673,23 @@ A 0 1\nA 1 2\nA 2 3\nA 3 4\nA 4 5\nA 5 6\nA 0 6\nA 1 5\nS 0 Rom\nS 1 Karthago mi
         assert_eq!(t.check_attack(from, to), Err(Reject::NotAdjacent));
         t.game.owner[by] = 1; t.game.owner[to] = 0; t.phase = Phase::Fortify; t.movable[from] = 8;
         assert_eq!(t.fortify(from, to, 3), Ok(3));
+    }
+
+    /// the lands' own armies grow by steps of their own, whatever the continents do; saved and loaded; none: as ever
+    #[test]
+    fn the_lands_bring_more_by_the_round() {
+        let map = map();
+        let mut s = Session::new(&map, 3, vec![true, false, false, false], vec![None; 4]);
+        s.game.rounds = true;
+        for o in s.game.owner.iter_mut() { *o = 1; }
+        for c in 0..14 { s.game.owner[c * 3] = 0; }                      // no continent is all his
+        for (levy, want) in [(0, [4, 4, 4, 4]), (101, [4, 5, 6, 8]), (102, [4, 6, 9, 14]), (103, [4, 9, 14, 24]), (10, [4, 6, 10, 27])] {
+            s.game.levy = levy;
+            for (round, n) in [0, 5, 10, 20].into_iter().zip(want) { s.game.round = round; assert_eq!(s.game.reinforcements(0), n, "{levy} {round}"); }
+            let t = Session::load(&map, &s.save(), vec![None; 4]).unwrap();
+            assert_eq!((t.game.levy, t.game.growth, t.save()), (levy, 0, s.save()));
+        }
+        s.game.levy = 104; assert!(Session::load(&map, &s.save(), vec![None; 4]).is_err());
     }
 
     /// the growth: nothing in the first round, five per cent more each round after; saved and loaded; none: as ever

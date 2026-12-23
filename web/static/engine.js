@@ -63,7 +63,7 @@ export function createEngine() {
   /** the next game's seats, all eight: they are part of the saved state, a larger game before this one must leave nothing in it */
   const sit = (seats, teams) => { for (let i = 0; i < 8; i++) { X.bw_seat(i, seats[i] ?? 0); X.bw_team(i, teams?.[i] ?? i); } };
   /** the rules a game is begun with, as one number (core/wasm bw_growth) */
-  const bonusOf = (msg) => (msg.growth || 0) | (msg.cards || 0) << 8 | (msg.relief ? 1 : 0) << 16 | (msg.rounds ? 1 : 0) << 17 | (msg.spoils ? 1 : 0) << 18 | (msg.even ? 1 : 0) << 19 | (msg.bond ? 1 : 0) << 20;
+  const bonusOf = (msg) => (msg.growth || 0) | (msg.cards || 0) << 8 | (msg.relief ? 1 : 0) << 16 | (msg.rounds ? 1 : 0) << 17 | (msg.spoils ? 1 : 0) << 18 | (msg.even ? 1 : 0) << 19 | (msg.bond ? 1 : 0) << 20 | (msg.levy || 0) << 21;
   const hash = () => { const [lo, hi] = nums(X.bw_state_hash()); return hex(lo, hi); };
 
   async function boot({ rules, nets = [], b = 'dev' }) {

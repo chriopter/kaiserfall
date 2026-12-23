@@ -18,7 +18,7 @@
 // GAME=<file> tests another layer file (default ../web/static/game.js).
 import { readFileSync } from 'node:fs';
 import { BOTS, SLOTS } from '../web/static/site/bots.js';
-import { CHOICES, grown, setWorth } from '../web/static/site/bonus.js';
+import { CHOICES, grown, levied, setWorth } from '../web/static/site/bonus.js';
 const t0 = performance.now();
 const G = await import(process.env.GAME || '../web/static/game-core.js');
 const loadMs = performance.now() - t0;
@@ -671,7 +671,7 @@ async function playTurn(X, s) {
 // === growth ===
 { // a new game's continents and sets grow as site/bots.js BONUS says; the page's own sum is the core's
   const s = await G.newGame({ ai: 3, seed: 77, human: false, room: false });
-  eq([s.config.growth, s.config.cards].join(), '101,3', 'a new game grows');
+  eq([s.config.growth, s.config.cards, s.config.levy].join(), '101,3,0', 'a new game grows');
   let seen = 0;
   for (let i = 0; i < 400 && s.winner === null; i++) {
     await G.aiTurn(s);
@@ -685,8 +685,9 @@ async function playTurn(X, s) {
   check(seen > 5, 'continents were held: ' + seen);
   // every choice of a table, with nets at it: the page's sums (site/bonus.js) are the core's, turn after turn
   let held = 0, sets = 0;
+  const LEVIES = Object.values(CHOICES.levy).flat();
   for (const growth of Object.values(CHOICES.growth).flat()) for (const cards of [0, ...Object.values(CHOICES.cards).flat()]) {
-    const s = await G.newGame({ ai: 4, seed: 300 + growth * 7 + cards, human: false, room: false, opponents: ['pip', 'juno', 'rook', 'atlas'], growth, cards, fresh: true });
+    const s = await G.newGame({ ai: 4, seed: 300 + growth * 7 + cards, human: false, room: false, opponents: ['pip', 'juno', 'rook', 'atlas'], growth, cards, levy: LEVIES[(growth + cards) % 7], fresh: true });
     for (let i = 0; i < 160 && s.winner === null; i++) {
       await G.aiTurn(s);
       if (s.winner !== null) break;
@@ -696,7 +697,7 @@ async function playTurn(X, s) {
         const conts = p.alive ? G.CONTINENTS.filter((_, c) => G.ownsContinent(s, p.id, c)) : [];
         if (!conts.length) continue;
         held++;
-        must(p.plus === Math.max(3, Math.floor(G.owned(s, p.id).length / 3)) + conts.reduce((n, c) => n + grown(c.bonus, growth, s.round), 0), `the bonus: growth ${growth} round ${s.round}`);
+        must(p.plus === levied(G.owned(s, p.id).length, s.config.levy, s.round) + conts.reduce((n, c) => n + grown(c.bonus, growth, s.round), 0), `the bonus: growth ${growth} round ${s.round}`);
       }
     }
     checks++;

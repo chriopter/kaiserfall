@@ -12,7 +12,7 @@ use bollwerk_core::mind::Notes;
 use bollwerk_core::net::Net;
 use bollwerk_core::play::{Cmd, Event, Mode, Phase, Reject, Roll, Session, REJECTS, RULES};
 use bollwerk_core::council::Council;
-use bollwerk_core::{chosen, Map};
+use bollwerk_core::{chosen, levy, Map};
 
 // === world ===
 /// what plays from a slot: a net (core/src/net.rs) or a council of nets (core/src/council.rs)
@@ -190,9 +190,9 @@ pub extern "C" fn bw_team(seat: i32, team: i32) -> i32 {
     world().teams[seat as usize] = team as u8; 0
 }
 
-/// the next games' bonuses: the continents' growth (Game::growth; 0: none) | the cards' row << 8 (core/src/lib.rs set_worth) | the relief << 16 | the counted rounds << 17 | the spoils << 18 | the stronger make-up for late seats << 19 (lib.rs EVEN) | the allies' bond << 20
+/// the next games' bonuses: the continents' growth (Game::growth; 0: none) | the cards' row << 8 (core/src/lib.rs set_worth) | the relief << 16 | the counted rounds << 17 | the spoils << 18 | the stronger make-up for late seats << 19 (lib.rs EVEN) | the allies' bond << 20 | the lands' growth (Game::levy) << 21
 #[no_mangle]
-pub extern "C" fn bw_growth(bonus: i32) -> i32 { let (growth, series) = chosen(bonus as u32); world().growth = growth | series << 8 | (bonus as u32 >> 16 & 31) << 16; 0 }
+pub extern "C" fn bw_growth(bonus: i32) -> i32 { let (growth, series) = chosen(bonus as u32); world().growth = growth | series << 8 | (bonus as u32 >> 16 & 31) << 16 | levy(bonus as u32) << 21; 0 }
 
 /// a new game. scenario 0: the random deal for `seats` players; 1: the map's start position (its sides are the
 /// seats) -> the seats including a neutral garrison, or -1 (bw_text: why)
@@ -213,7 +213,7 @@ pub extern "C" fn bw_new(seed_hi: u32, seed_lo: u32, seats: i32, scenario: i32) 
     let mut session = session;
     let (nets, council) = match brains(w, &w.seats[..seats]) { Ok(x) => x, Err(e) => { say(w, &e); return -1; } };
     for (seat, net) in nets.into_iter().enumerate() { session.game.nets[seat] = net; }
-    session.game.growth = w.growth & 255; session.game.series = w.growth >> 8 & 255; session.game.relief = w.growth >> 16 & 1 == 1; session.game.rounds = w.growth >> 17 & 1 == 1; session.game.spoils = w.growth >> 18 & 1 == 1; session.game.bond = w.growth >> 20 & 1 == 1;
+    session.game.growth = w.growth & 255; session.game.levy = levy(w.growth); session.game.series = w.growth >> 8 & 255; session.game.relief = w.growth >> 16 & 1 == 1; session.game.rounds = w.growth >> 17 & 1 == 1; session.game.spoils = w.growth >> 18 & 1 == 1; session.game.bond = w.growth >> 20 & 1 == 1;
     let sides = std::mem::replace(&mut w.teams, [0, 1, 2, 3, 4, 5, 6, 7]);
     for (p, t) in session.game.team.iter_mut().enumerate() { if sides[p] < players as u8 { *t = sides[p]; } }
     for (seat, c) in council.into_iter().enumerate() { session.game.council[seat] = c; }

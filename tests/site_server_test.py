@@ -879,7 +879,7 @@ def tables(tmp):
         return {'Cookie': r.getheader('Set-Cookie').split(';')[0], 'X-Bollwerk': '1'}
     ip = fresh_ip()
     st, d, r, _ = call('POST', '/api/rooms', {'lobby': True, 'map': 'welt', 'name': 'Ada', 'bots': ['zero', 'b', 'c', 'd', 'e']}, ip=ip)
-    ok(st == 200 and d['room']['config'] == {'lobby': True, 'public': False, 'kind': 'live', 'mode': 'random', 'map': 'welt', 'max': 6, 'bots': ['zero', 'b', 'c', 'd', 'e'], 'growth': 3, 'cards': 1, 'relief': 1, 'rounds': 1, 'spoils': 1, 'even': 1, 'bond': 1, 'edition': 4} and len(d['room']['seats']) == 1, 'a table has its creator and nobody else')
+    ok(st == 200 and d['room']['config'] == {'lobby': True, 'public': False, 'kind': 'live', 'mode': 'random', 'map': 'welt', 'max': 6, 'bots': ['zero', 'b', 'c', 'd', 'e'], 'growth': 3, 'levy': 0, 'cards': 1, 'relief': 1, 'rounds': 1, 'spoils': 1, 'even': 1, 'bond': 1, 'edition': 4} and len(d['room']['seats']) == 1, 'a table has its creator and nobody else')
     rid, ada = d['room']['id'], cookie(r)
     act = lambda what, body, who=None, at=ip: call('POST', '/api/rooms/%s/%s' % (rid, what), body, headers=who, ip=at)
     ok(rid not in call('GET', '/api/rooms?limit=100')[3].decode(), 'it is in no list')
@@ -900,7 +900,7 @@ def tables(tmp):
     for bonus in ((101, 103), (102, 110), (103, 120), (0, 2), (101, 5), (20, 0)):
         st, d, _, _ = act('setup', {'map': 'welt', 'growth': bonus[0], 'cards': bonus[1]}, ada)
         ok(st == 200 and (d['room']['config']['growth'], d['room']['config']['cards']) == bonus, 'its bonuses: %s %s' % bonus)
-    ok([act('setup', {'map': 'welt', k: v}, ada)[0] for k, v in (('growth', 104), ('growth', -1), ('cards', 6), ('cards', 100), ('cards', 121))] == [400] * 5, 'no other ones')
+    ok([act('setup', {'map': 'welt', k: v}, ada)[0] for k, v in (('levy', 104), ('growth', 104), ('growth', -1), ('cards', 6), ('cards', 100), ('cards', 121))] == [400] * 6, 'no other ones')
     # a world drawn by chance: the server draws it, only for who may choose the map, and gives it out as a map's file that never changes
     n_worlds = lambda: sqlite3.connect(os.path.join(tmp, 'bollwerk.db')).execute('SELECT COUNT(*) FROM worlds').fetchone()[0]
     ok(act('setup', {'map': 'zufall'}, bea, ipb)[0] == 403 and act('setup', {'map': 'zufall'})[0] == 403 and n_worlds() == 0, 'nobody else has one drawn')
