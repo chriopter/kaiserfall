@@ -12,10 +12,10 @@ import { part, merge, tube, lathe, bevelBox, modelMaterial, TILE } from './geo.j
 const OF = { odyssee: 'bow', mesopotamien: 'bow', mongolen: 'bow', xuanzang: 'bow', burg: 'bow', drachenwinter: 'bow', zufall: 'bow', mittelmeer: 'spear', peloponnes: 'spear', bauernkrieg: 'crossbow', polo: 'crossbow', ibnbattuta: 'crossbow', zhenghe: 'crossbow', unterwelt: 'crossbow',
   imjin: 'musket', dreissig: 'musket', nordamerika: 'musket', napoleon: 'musket', sezession: 'musket', piraten: 'musket', weltraum: 'blaster' };
 export const armOf = map => OF[String(map).replace(/^zufall-.*/, 'zufall')] || 'rifle';
-/** v: metres a second, fall: how much of gravity, load: seconds, kick: how it throws the hands up, push: how hard one is struck (metres a second), blow: what a wall takes */
+/** hurt: how much of him it takes, zoom: degrees the eye narrows when one aims, v: metres a second, fall: how much of gravity, load: seconds, kick: how it throws the hands up, push: how hard one is struck (metres a second), blow: what a wall takes */
 export const ARMS = {
-  spear: { v: 24, fall: 1, load: 1.1, kick: 0.2, push: 7, blow: 1, sticks: true, sound: ['shot', 'javelin', 0.2] }, bow: { v: 52, fall: 0.8, load: 0.95, kick: 0.25, push: 5.5, blow: 1, sticks: true, sound: ['volley', 'arrows', 0.05] }, crossbow: { v: 66, fall: 0.6, load: 1.9, kick: 0.5, push: 7, blow: 1.3, sticks: true, sound: ['volley', 'arrows', 0.02] },
-  musket: { v: 190, fall: 0.5, load: 2.6, kick: 1, push: 8, blow: 1.6, smoke: 16, sound: ['shot', null, 0.5] }, rifle: { v: 420, fall: 0.2, load: 0.85, kick: 0.7, push: 7.5, blow: 1.3, smoke: 4, sound: ['shot', null, 0.35] }, blaster: { v: 85, fall: 0, load: 0.38, kick: 0.4, push: 8, blow: 1.5, smoke: 0, sound: ['shot', 'strafe', 0.1] },
+  spear: { hurt: 0.45, zoom: 8, v: 24, fall: 1, load: 1.1, kick: 0.2, push: 7, blow: 1, sticks: true, sound: ['shot', 'javelin', 0.2] }, bow: { hurt: 0.34, zoom: 16, v: 52, fall: 0.8, load: 0.95, kick: 0.25, push: 5.5, blow: 1, sticks: true, sound: ['volley', 'arrows', 0.05] }, crossbow: { hurt: 0.42, zoom: 16, v: 66, fall: 0.6, load: 1.9, kick: 0.5, push: 7, blow: 1.3, sticks: true, sound: ['volley', 'arrows', 0.02] },
+  musket: { hurt: 0.5, zoom: 16, v: 190, fall: 0.5, load: 2.6, kick: 1, push: 8, blow: 1.6, smoke: 16, sound: ['shot', null, 0.5] }, rifle: { hurt: 0.34, zoom: 22, v: 420, fall: 0.2, load: 0.85, kick: 0.7, push: 7.5, blow: 1.3, smoke: 4, sound: ['shot', null, 0.35] }, blaster: { hurt: 0.2, zoom: 18, v: 85, fall: 0, load: 0.38, kick: 0.4, push: 8, blow: 1.5, smoke: 0, sound: ['shot', 'strafe', 0.1] },
 };
 
 // === pieces ===
@@ -75,6 +75,8 @@ const made = {
 const READY = { bow: ARROW, crossbow: BOLT, spear: SPEAR }, READY_AT = { bow: [0.012, 0.004, 0.02], crossbow: [0, 0.017, -0.02], spear: [0, 0, 0.05] };
 /** where it is held before the eye, and how it lies there: [x, y, z], [pitch, yaw, roll]; muzzle: where the smoke comes out (its own frame) */
 export const HOLD = { musket: [[0.155, -0.150, -0.34], [0.02, 0.06, 0.02], [0, 0.012, -1.0]], rifle: [[0.150, -0.145, -0.33], [0.02, 0.06, 0.02], [0, 0.013, -0.79]], crossbow: [[0.135, -0.165, -0.34], [0.03, 0.05, 0.02], [0, 0.017, -0.45]], bow: [[0.085, -0.135, -0.30], [0.02, 0.04, -0.38], [0, 0, -0.5]], spear: [[0.300, 0.020, -0.42], [0.06, 0.12, 0], [0, 0, -1.4]], blaster: [[0.165, -0.165, -0.40], [0.02, 0.07, 0], [0, 0.006, -0.41]] };
+/** before the eye, over the sights: [x, y, z], [pitch, yaw, roll]; bare: it has none, a dot shows the way */
+export const AIM = { musket: [[0, -0.043, -0.38], [0.010, 0, 0], true], rifle: [[0, -0.049, -0.48], [0.008, 0, 0]], crossbow: [[0, -0.062, -0.46], [0.02, 0, 0], true], bow: [[0.004, -0.085, -0.36], [0.01, 0, -0.20], true], spear: [[0.22, 0.06, -0.36], [0.03, 0.08, 0], true], blaster: [[0, -0.106, -0.48], [0.01, 0, 0], true] };
 /** the coat: the owner's colour as dull as cloth */
 const coatOf = own => { const l = own.r * 0.3 + own.g * 0.59 + own.b * 0.11, f = k => '#' + new THREE.Color((l + (own.r - l) * 0.7) * k, (l + (own.g - l) * 0.7) * k, (l + (own.b - l) * 0.7) * k).getHexString(); return { wool: f(0.5), cuff: f(0.85) }; };
 export function weapon(name, own) {
@@ -82,8 +84,8 @@ export function weapon(name, own) {
   if (READY[name]) { shot = new THREE.Mesh(merge(READY[name]()), mat); shot.position.set(...READY_AT[name]); shot.frustumCulled = false; group.add(shot); } return { group, shot, muzzle: new THREE.Vector3(...HOLD[name][2]) };
 }
 const flying = {};
-/** what flies: an arrow, a bolt, a spear; a ball of light; nothing one could see of a bullet */
+/** what flies: an arrow, a bolt, a spear; a ball of light; of a bullet a short bright streak */
 export function missile(name) {
   if (name === 'blaster') { flying.blaster ||= [new THREE.CapsuleGeometry(0.035, 0.5, 4, 10).rotateX(HP), new THREE.MeshBasicMaterial({ color: '#9ff8ff', fog: false, toneMapped: false })]; return new THREE.Mesh(...flying.blaster); }
-  if (!READY[name]) return null; flying[name] ||= [merge(READY[name]()), modelMaterial()]; const m = new THREE.Mesh(...flying[name]); m.castShadow = true; return m;
+  if (!READY[name]) { flying.ball ||= [new THREE.BoxGeometry(0.022, 0.022, 5).translate(0, 0, 2.5), new THREE.MeshBasicMaterial({ color: '#ffdf9a', transparent: true, opacity: 0.5, blending: THREE.AdditiveBlending, depthWrite: false, fog: false, toneMapped: false })]; const m = new THREE.Mesh(...flying.ball); m.visible = false; return m; } flying[name] ||= [merge(READY[name]()), modelMaterial()]; const m = new THREE.Mesh(...flying[name]); m.castShadow = true; return m;
 }

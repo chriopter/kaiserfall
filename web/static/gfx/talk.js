@@ -9,6 +9,7 @@
 import * as THREE from '../vendor/three.module.min.js';
 import { $t } from '../lang/t.js';
 import { clamp } from './geo.js?v=15';
+import { volume } from './ear.js';
 import { CODE, RTL, line, tongue } from './words.js';
 
 // === voice ===
@@ -16,13 +17,11 @@ import { CODE, RTL, line, tongue } from './words.js';
 class Voice {
   constructor() { this.made = new Map(); this.index = null; this.level = 0; }
   async _index() { return this.index ||= fetch(new URL('./voice/index.json', import.meta.url)).then(r => (r.ok ? r.json() : {})).catch(() => ({})); }
-  /** the sound's own settings (sfx/sfx.js): off there is off here */
-  get volume() { const s = globalThis.bollwerkSfx?.status?.(); if (s) return s.muted || s.sound === false ? 0 : s.volumes?.master ?? 0.65; try { const l = JSON.parse(localStorage.getItem('bollwerk.sfx') || '{}'); return l.mute || l.soundOn === false ? 0 : l.master ?? 0.65; } catch { return 0.65; } }
   async _load(t, id) { const key = t + '/' + id; if (!this.made.has(key)) this.made.set(key, this._index().then(async ix => { const v = ix[t]?.[id]; if (!v) return null; const r = await fetch(new URL(`./voice/${key}.mp3?v=${v}`, import.meta.url)); return r.ok ? this.ctx.decodeAudioData(await r.arrayBuffer()) : null; }).catch(() => null)); return this.made.get(key); }
   /** -> seconds it lasts; 0: nothing to be heard. place(): [side -1 .. 1, how near 0 .. 1], asked again while it plays */
   async play(t, id, place) {
-    const volume = this.volume, C = globalThis.AudioContext || globalThis.webkitAudioContext; if (!volume || !C) return 0; try { this.ctx ||= new C(); if (this.ctx.state === 'suspended') await this.ctx.resume(); } catch { return 0; }
-    const sound = await this._load(t, id); if (!sound) return 0; this.hush(); const { ctx } = this, src = ctx.createBufferSource(), gain = ctx.createGain(), pan = ctx.createStereoPanner(), ear = ctx.createAnalyser(); ear.fftSize = 512; src.buffer = sound; src.connect(ear).connect(gain).connect(pan).connect(ctx.destination); const set = () => { const [side, near] = place(); pan.pan.value = clamp(side, -1, 1) * 0.8; gain.gain.value = volume * near; }; set(); src.start();
+    const loud = volume(), C = globalThis.AudioContext || globalThis.webkitAudioContext; if (!loud || !C) return 0; try { this.ctx ||= new C(); if (this.ctx.state === 'suspended') await this.ctx.resume(); } catch { return 0; }
+    const sound = await this._load(t, id); if (!sound) return 0; this.hush(); const { ctx } = this, src = ctx.createBufferSource(), gain = ctx.createGain(), pan = ctx.createStereoPanner(), ear = ctx.createAnalyser(); ear.fftSize = 512; src.buffer = sound; src.connect(ear).connect(gain).connect(pan).connect(ctx.destination); const set = () => { const [side, near] = place(); pan.pan.value = clamp(side, -1, 1) * 0.8; gain.gain.value = loud * near; }; set(); src.start();
     dispatchEvent(new CustomEvent('bollwerk:narration', { detail: { state: 'start' } })); this.now = { src, ear, set, data: new Uint8Array(512) }; const mine = this.now; src.onended = () => { if (this.now === mine) this.hush(); }; return sound.duration;
   }
   hush() { if (!this.now) return; const n = this.now; this.now = null; this.level = 0; try { n.src.stop(); } catch { /* it has ended */ } dispatchEvent(new CustomEvent('bollwerk:narration', { detail: { state: 'end' } })); }
