@@ -790,13 +790,10 @@ function publish(s) {
 // the game goes on without the view: when nothing has asked for the next step for a while (the page minimised, its
 // tab in the background), this timer takes it: the room's commands, the computer players when this client hosts
 let lastStep = 0;
-/** the view is telling a turn (view.js sets state.telling to the time it began): it does not ask because it is busy, not because it sleeps. What comes
- *  next waits until it is told, a minute at most: run behind its back, the lands of several turns changed hands at once */
-const telling = (s) => !!s.telling && Date.now() - s.telling < 60000;
 if (typeof setInterval === 'function' && !NODE) setInterval(() => {
   const s = current;
   if (s) watchAway(s);
-  if (!s || s.tape || s.winner !== null || s.myTurn || telling(s) || Date.now() - lastStep < 1500) return;
+  if (!s || s.tape || s.winner !== null || s.myTurn || Date.now() - lastStep < 1500) return;
   if (s.led ? s.led.steps.length : (s.room && s.room.inbox.length) || mayPlay(s)) aiTurn(s);
 }, 1000);
 
@@ -1101,13 +1098,13 @@ function incoming(s, entries) {
   // the view does not ask (it is covered, or something stands still): what has waited since now is run without it. Only that:
   // a command that has just come is the view's, or it would be on the board's books and not on the screen
   const last = r.inbox[r.inbox.length - 1];
-  const without = () => { if (!live(s) || !r.inbox.includes(last)) return; if (telling(s)) return setTimeout(without, 500); pump(s, true); };
+  const without = () => { if (!live(s) || !r.inbox.includes(last)) return; pump(s, true); };
   if (last) setTimeout(without, NODE ? 0 : 1500);
 }
 /** aiTurn() waits for the room: something came */
 let ring = () => {};
 const rung = (ms) => new Promise(done => { const t = setTimeout(done, ms); ring = () => { clearTimeout(t); done(); }; });
-/** somebody has already placed armies that are not on the board yet: the view cuts the fight before them short */
+/** somebody has already placed armies that are not on the board yet: the view goes on at once */
 export const placedSince = (s) => (s.led ? s.led.steps : s.room?.inbox || []).some(c => c.k === 'place');
 
 let pumping = null;

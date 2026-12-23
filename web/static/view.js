@@ -46,7 +46,7 @@ import { quiet, warm, rewarm, idly } from './gfx/warm.js';
 import { GpuClock } from './gfx/gpu.js';
 import { Still, Smooth } from './gfx/still.js';
 import { Planet } from './gfx/planet.js';
-import { now, since, together } from './site/clock.js?v=1';
+import { now, since } from './site/clock.js?v=1';
 import { familyOf } from './maps/families.js?v=1';
 
 /** the tutorial leads this game (tutorial/tutorial.js), on its own little map; else null */
@@ -725,9 +725,9 @@ function applyWater() { stale(); water.uniforms.uQ.value = lowDetail ? 0 : plain
 setFx(fxLevel);
 
 // The core commits immediately. Keep its old board and HUD on screen until the
-// last clash (or the flag change), including when several AI fights run together.
+// last clash (or the flag change), so that the click is answered by the fight.
 let presentation = null;
-/** the player's own fight once its result stands on the board: its show goes on beside the game and holds nothing up; his next attack ends it */
+/** a fight whose result stands on the board, the player's own or the others' (stage): it goes on beside the game and holds nothing up; his next attack ends it */
 let parade = null;
 function beginBattle() {
   stir();
@@ -741,6 +741,7 @@ function beginBattle() {
   hover = hint = null;
 }
 function finishBattle() {
+  shows.length = 0;
   if (parade) { parade = null; $('battle-window').hidden = true; document.body.classList.remove('fighting'); }
   if (!presentation) return;
   const pending = presentation;
@@ -765,7 +766,7 @@ function tellOrder(stage, order, instruction) {
 }
 /** the click on an enemy land, the shown battle's beginning and its skipping, for the sound */
 const tellBattle = detail => dispatchEvent(new CustomEvent('bollwerk:battle', { detail }));
-function revealAfterCombat(mine, seconds = mine ? 3.2 : 1.1) {
+function revealAfterCombat(seconds = 3.2) {
   if (!presentation) return;
   const pending = presentation;
   pending.playing = true;
@@ -779,7 +780,7 @@ function revealAfterCombat(mine, seconds = mine ? 3.2 : 1.1) {
     pending.speed = Math.max(1, duration / seconds);
     pending.ms = 1000 * duration / pending.speed;
     setTimeout(() => { if (presentation === pending || parade === pending) skipCombat(); }, pending.ms * 1.5 + 400);      // a slow screen does not hold the game up: by the clock it is over now
-    tellBattle({ state: 'start', ms: pending.ms, mine, force: pending.subject.force });
+    tellBattle({ state: 'start', ms: pending.ms, mine: true, force: pending.subject.force });
   }
   return pending.finished;
 }
@@ -902,7 +903,6 @@ if (G.onAction) G.onAction(d => {
   if (rollLog) rollLog.push(d);
   else if (human() && d.p === human().id) return;      // fought at the player's other window: the board has the result
   else {
-    if (aiBusy) beginBattle();
     if (foreign.length < 400) foreign.push(d);
   }
 });
@@ -967,13 +967,13 @@ async function order(tid) {                    // async: the game's commands ans
       try {
         // the server throws the dice (led.js): the men run at once, how it ends is put in when it is known
         const mode = stake(from), charge = state.led && battles.charge({ from, to: tid, force, garrison, rounds: mode === 'once' ? 1 : clamp(Math.round((force + garrison) / 2), 2, 9), colorA: colors[state.cur], colorD: colors[defender] });
-        const shown = charge && revealAfterCombat(true);
+        const shown = charge && revealAfterCombat();
         r = await fight(from, tid, mode);
         if (state !== game) return;
         if (!r) battles.clear();
         else {
           if (charge) battles.settle(charge, r); else battleFx(from, tid, r, r.rounds, defender, true, force, garrison);
-          if (!shown) revealAfterCombat(true);
+          if (!shown) revealAfterCombat();
           if (onward && r.conquered && state.winner === null && r.last.max > r.last.min && await G.moveIn(state, r.last.max)) r.last.moved = r.last.max;      // Ctrl and Shift: everybody moves on with the result, not after the show
           showDice(from, tid, r); letDance();      // the result at once, the show beside it
         }
@@ -1669,37 +1669,44 @@ let aiTimer = 0, aiBusy = false;
 const breath = () => { if (since(state) === null) return 220; const left = BEAT - now() % BEAT; return left < 120 ? left + BEAT : left; }, BEAT = 300;
 /** other people play in this game */
 const company = () => state.players.some(p => p.kind === 'human' && !p.human);
-/** a turn of several fights is told one after the other, each land changing hands before the next fight begins: quick, but so
- *  that one can follow, half a second for each at least. A click ends the fight on the screen, the next one is told again */
-async function tellTurn(fights, before, armies, still) {
-  const terr = state.terr.map((t, i) => Object.assign(Object.create(Object.getPrototypeOf(t)), t, { owner: before[i], armies: armies[i] }));
-  const told = Object.assign(Object.create(Object.getPrototypeOf(state)), state, { terr });
-  let pace = clamp(8 / fights.length, 0.5, 1.2);
-  // a few attacks on the player take their time; several people at a table: on any of them, so that all are told it alike
-  const me = human(), all = together(state), mine = p => all ? state.players[p]?.kind === 'human' : !!me && p === me.id, onMe = fights.filter(g => mine(terr[g.to].owner)).length;
-  for (const g of fights) {
-    if (UI.racing()) return;
-    const from = terr[g.from], to = terr[g.to];
-    beginBattle();
-    battles.start({ from: g.from, to: g.to, lossA: g.lossA, lossD: g.lossD, conquered: g.conquered, rounds: g.rolls.length, force: Math.max(0, from.armies - 1), garrison: to.armies, colorA: colors[g.p], colorD: colors[to.owner], focus: null });
-    const now = presentation, long = mine(to.owner) && pace >= 0.5 ? Math.max(pace, onMe <= 3 ? 1.8 : 0.9) : pace;
-    now.brief = pace < 0.5;
-    // its result first, then the show
-    from.armies = Math.max(1, from.armies - g.lossA); to.armies = Math.max(1, to.armies - g.lossD);
-    if (g.conquered) { const moved = Math.min(from.armies - 1, g.last.moved || g.last.a.length) || 1; to.owner = g.p; to.armies = moved; from.armies = Math.max(1, from.armies - moved); board.terr[g.to].flash = 1; }
-    paintLand(told);
-    await revealAfterCombat(false, long);
-    if (G.placedSince(state)) pace = 0.35;      // the next player has placed already: the rest in a hurry, but told
-    if (!still()) return;
+/** the fights of a turn, roll by roll: one for every run of rolls between two lands -> what battles.start() shows of each: the armies and the
+ *  colours as they were when it began. before, armies: owners and troops at the turn's beginning, after placing */
+function fightsOf(rolls, before, armies) {
+  const owner = before.slice(), troops = armies.slice(), out = [];
+  for (const d of rolls) {
+    if (!state.terr[d.from] || !state.terr[d.to]) continue;
+    let g = out.at(-1);
+    if (g?.from !== d.from || g.to !== d.to) out.push(g = { p: d.p, from: d.from, to: d.to, foe: owner[d.to], lossA: 0, lossD: 0, conquered: false, rolls: [], last: null });
+    g.force ??= Math.max(0, troops[d.from] - 1); g.garrison ??= troops[d.to];
+    g.lossA += d.lossA; g.lossD += d.lossD; g.conquered ||= d.conquered; g.rolls.push(d); g.last = d;
+    troops[d.from] = Math.max(1, troops[d.from] - d.lossA); troops[d.to] = Math.max(d.conquered ? 0 : 1, troops[d.to] - d.lossD);
+    if (d.conquered) { const moved = Math.min(troops[d.from] - 1, d.moved || d.a.length) || 1; owner[d.to] = d.p; troops[d.to] = moved; troops[d.from] = Math.max(1, troops[d.from] - moved); }
   }
+  return out.map(g => ({ ...g, rounds: g.rolls.length, colorA: colors[g.p], colorD: colors[g.foe], focus: null }));
+}
+/** The others' fights, beside the game: the board has their result already, nothing waits for them. They begin one after the other, the newest
+ *  count when there are too many; the player's own attack ends them (beginBattle) */
+const shows = [], SHOWN = 6, STAGGER = 0.45;
+let showAt = 0;
+function stage(fights) {
+  if (!fights.length || presentation || document.hidden || unseen() || UI.racing()) return;
+  shows.push(...fights); shows.splice(0, shows.length - SHOWN);
+  if (parade) return;
+  parade = { game: state, playing: true, speed: 2.4, resolve() {} }; showAt = 0;
+  tellBattle({ state: 'start', ms: 1500 + 1000 * STAGGER * shows.length, mine: false, force: shows[0].force });
+}
+/** one picture on: the next fight begins, one that concerns the player gets the close view */
+function showOn(dt) {
+  if (!shows.length || (showAt -= dt) > 0) return;
+  const bt = battles.start(shows.shift()); showAt = STAGGER;
+  if (parade && bt && (concerns(bt) || !parade.subject)) parade.subject = bt;
 }
 async function runAI() {                        // async: a computer turn (or another player's, from the room) comes from the core's worker
   clearTimeout(aiTimer);
   if (aiBusy || presentation) return;
-  const me = human(), tape = state.tape, jumps = tape?.jumps;
+  const me = human(), tape = state.tape;
   if (SIM && tape && !tape.playing) { aiTimer = setTimeout(() => { tape.seek(0); tape.playing = true; tapeJumped(); }, 4000); return refresh(); }      // from the beginning again
   if (tape ? !tape.playing : state.winner !== null || myTurn() || (me && !me.alive && !company() && !state.players.some(p => p.alive && G.ally(state, me.id, p.id)))) { tapeUi?.draw(); return refresh(); }
-  // the turn happens at once; its battles are shown from what changed (at most a handful per turn)
   const before = state.terr.map(t => t.owner), armies = state.terr.map(t => t.armies), alive = state.players.map(p => p.alive);
   const game = state;
   aiBusy = true; raised.length = 0;
@@ -1708,63 +1715,36 @@ async function runAI() {                        // async: a computer turn (or an
   catch (e) { finishBattle(); throw e; }
   finally { aiBusy = false; }
   if (game !== state) { if (state && !myTurn()) aiTimer = setTimeout(runAI, 0); return; }                   // a new game began meanwhile
-  let shown = 0, placed = 0;
-  // the fights of this turn, roll by roll: one battle per run of rolls between two territories, sized by what stood there before
-  const evs = foreign.splice(0), fights = [];
-  for (const d of evs) {
-    if (!state.terr[d.from] || !state.terr[d.to]) continue;
-    let g = fights.at(-1);
-    if (g?.from !== d.from || g.to !== d.to) fights.push(g = { p: d.p, from: d.from, to: d.to, foe: d.foe, lossA: 0, lossD: 0, conquered: false, rolls: [], last: null });
-    g.lossA += d.lossA; g.lossD += d.lossD; g.conquered = g.conquered || d.conquered; g.rolls.push(d); g.last = d;
-  }
-  const fromEvents = fights.length > 0;
-  // the fights begin with what stands there after placing
-  const stood = armies.slice(), fresh = raised.splice(0);
-  for (const [t, n] of fresh) stood[t] += n;
-  let feed = null;
-  const staged = fights.length > 0 && !document.hidden && !unseen() && !(tape?.pace > 1) && !UI.racing(), still = () => game === state && tape?.jumps === jumps;
-  if (staged) {
-    game.telling = Date.now();
-    for (const [t, n] of fresh) fx.place(state.terr[t].x, board.terr[t].y, state.terr[t].z, colors[before[t]], n);
-    placed = 2;
-    try { await tellTurn(fights, before, stood, still); } catch (e) { console.error(e); battles.clear(); finishBattle(); } finally { game.telling = 0; }
-    if (!still()) return;
-    feed = fights.find(g => me && before[g.to] === me.id) || null;
-  } else for (const g of fights) {
-    if (me && before[g.to] === me.id) feed = g;
-    if (shown++ < 3 && !UI.racing()) battleFx(g.from, g.to, { lossA: g.lossA, lossD: g.lossD, conquered: g.conquered, eliminated: null }, g.rolls.length, before[g.to], false, Math.max(0, stood[g.from] - 1), stood[g.to]);
-  }
-  const lastLost = {};
-  const lost = [];
+  // the board and every number first, whatever is shown of it comes after
+  let placed = 0, marched = 0;
+  const stood = armies.slice(), fresh = raised.splice(0), rolls = foreign.splice(0);
+  for (const [t, n] of fresh) stood[t] += n;                       // the fights begin with what stands there after placing
+  const fights = fightsOf(rolls, before, stood), feed = fights.findLast(g => me && g.foe === me.id) || fights.at(-1);
+  refresh();
+  for (const [t, n] of fresh.slice(0, 6)) { placed++; fx.place(state.terr[t].x, board.terr[t].y, state.terr[t].z, colors[before[t]], n); }
+  const lastLost = {}, lost = [];
   for (const t of state.terr) {
     if (t.owner === before[t.id]) {
       if (touched.has(t.id) && t.armies > armies[t.id] && placed++ < 2) fx.place(t.x, board.terr[t.id].y, t.z, colors[t.owner], t.armies - armies[t.id]);
       continue;
     }
     lastLost[before[t.id]] = t.id;
-    if (me && before[t.id] === me.id && shown < 4) lost.push(t);
-    if (fromEvents || shown++ >= 3) continue;
-    const near = t.adj.map(o => state.terr[o]).filter(o => o.owner === t.owner), src = near.find(o => touched.has(o.id)) || near[0];
-    if (src) battleFx(src.id, t.id, { conquered: true, lossA: clamp(armies[src.id] - src.armies - t.armies, 0, 5), lossD: armies[t.id], eliminated: null }, 3, before[t.id]);
-    else fx.conquest(t.x, board.terr[t.id].y, t.z, colors[t.owner]);
+    if (me && before[t.id] === me.id) lost.push(t);
+    if (!fights.length && marched++ < 3) fx.conquest(t.x, board.terr[t.id].y, t.z, colors[t.owner]);
   }
+  if (!(tape?.pace > 1)) stage(fights);
   tapeUi?.draw();
-  if (battles.resolving) beginBattle();
-  if (tape?.pace > 1) rush();
-  game.telling = Date.now(); try { await revealAfterCombat(false); } finally { game.telling = 0; }
-  if (game !== state || tape?.jumps !== jumps) return;
   for (const id of touched) board.terr[id].flash = 1;
-  if (fights.length) { const g = feed || fights[fights.length - 1]; duel = [state.players[g.p] || null, state.players[g.foe ?? before[g.to]]]; showDice(g.from, g.to, { ...g, rounds: g.rolls.length }); }
+  if (feed) { duel = [state.players[feed.p] || null, state.players[feed.foe]]; showDice(feed.from, feed.to, feed); }
   for (const t of lost.slice(0, 4)) UI.toast({ icon: 'notice-lost', text: $t`${t.name} verloren an ${state.players[t.owner].name}`, color: state.players[t.owner].color, terr: t.id, kind: 'lost' });
   state.players.forEach((p, i) => {
     const tid = lastLost[i];
     if (alive[i] && !p.alive && tid !== undefined) { fx.eliminated(state.terr[tid].x, board.terr[tid].y, state.terr[tid].z, colors[i]); UI.toast({ icon: 'notice-out', text: $t`${p.name} ist besiegt`, color: p.color, kind: 'out', ttl: 8000 }); }
   });
-  refresh();
   if (myTurn()) { UI.toast({ icon: 'notice-turn', text: $t`Du bist am Zug`, color: me?.color, kind: 'turn' }); idle(); }
-  // between two turns of computer players a breath; another person's next move is shown as soon as it is here (aiTurn waits for it)
-  const cur = state.players[state.cur], person = cur.kind === 'human' && !cur.deputy && !state.room?.stopped;
-  aiTimer = setTimeout(runAI, tape ? 900 / tape.pace : person || UI.racing() ? 0 : breath());
+  // after a computer player's turn a moment to see it, the longer the more it fought; another person's next move is shown as soon as it is here
+  const cur = state.players[state.cur], person = cur.kind === 'human' && !cur.deputy && !state.room?.stopped, look = Math.min(1000, 250 * fights.length);
+  aiTimer = setTimeout(runAI, tape ? (900 + (tape.pace > 1 ? 0 : 450 * fights.length)) / tape.pace : person || UI.racing() || G.placedSince(state) ? 0 : breath() + Math.floor(look / BEAT) * BEAT);
 }
 /** the recording was set to another moment, or goes on */
 let tapeUi = null;
@@ -2278,8 +2258,8 @@ function drawScene(now, dt, idle = false) {
     battles.close = dist < 16 && !!board.army.crowd?.B; battles.tick(step); bDirty ||= battles.dirty; fx.tick(step);
     remaining -= step;
   }
-  if ((presentation || parade)?.playing && !battles.resolving) finishBattle();
-  else if (presentation?.playing && !presentation.brief && !acting && !state.tape && G.placedSince(state)) skipCombat();      // the others are further on already
+  showOn(dt);
+  if ((presentation || parade)?.playing && !battles.resolving && !shows.length) finishBattle();
   ambient.tick(dt, now / 1000);
   if (board.army.dirty || bDirty) { shadowDirty ||= !nested; board.army.dirty = false; }      // (nested: the board on the table has shadows of its own, made anew when an army changes)
   sky.material.uniforms.uStars.value = low ? Math.max(near.realm.stars, dark) * near.now.true : 0; sky.material.uniforms.uNight.value = low ? dark : 0; sky.material.uniforms.uClouds.value = low ? near.now.true * near.realm.clouds : 0; sky.material.uniforms.uTime.value = now / 1000;

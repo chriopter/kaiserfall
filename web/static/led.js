@@ -14,7 +14,7 @@
 //   shown; the server does both, one after the other. What cannot be done any more is said (22), nothing is lost without a word.
 //   A wish refused, or the game gone on without it (he was away, his deputy played): back to the server's state.
 import { now, since } from './site/clock.js?v=1';
-const wait = ms => new Promise(r => setTimeout(r, ms)), SOON = 150;
+const wait = ms => new Promise(r => setTimeout(r, ms)), SOON = 80;
 const SEATS = 8, HEAD = SEATS + 4 + 8;                 // core/wasm bw_save, core/src/play.rs save
 const MODE = m => (m && typeof m === 'object' && m.commit !== undefined ? [1, Math.max(0, Math.trunc(m.commit))] : m === 'all' ? [2, 0] : m === 'weardown' ? [3, 0] : [0, 0]);
 const MOVE = m => (typeof m === 'number' ? Math.max(0, Math.trunc(m)) : m === 'half' ? -2 : m === 'min' ? -3 : -1);
