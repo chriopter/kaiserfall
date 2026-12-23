@@ -94,16 +94,19 @@ export class Patrols {
     const a = P[k], b = P[k + 1], u = (s - a.s) / Math.max(1e-6, b.s - a.s), w = clamp(u, 0, 1); out.x = a.x + (b.x - a.x) * u; out.z = a.z + (b.z - a.z) * u; out.h = a.h + (b.h - a.h) * w; out.yaw = Math.atan2(b.x - a.x, b.z - a.z); return out;
   }
   /** which places count around (x, z): per level the cells in whose range the eye is; the widest level of a place is its own */
-  look(x, z, high, far) {
-    const seen = new Map(); this.wait.length = 0;
+  look(x, z, high, far) { this.search = this._seek(x, z, high, far); }
+  /** the search itself, a cell at a time (work() takes its steps): who stood in the picture stays until it is done */
+  *_seek(x, z, high, far) {
+    const seen = new Map();
     for (let n = TOP; n >= 0; n--) {
       const g = CELL * 2 ** n, R = Math.min(far, g / MESH * 1.9); if (R < high * 0.8) break;
-      for (let j = Math.floor((z - R) / g); j <= (z + R) / g; j++) for (let i = Math.floor((x - R) / g); i <= (x + R) / g; i++) { const s = this._site(n, i, j), key = cellAt(s[0], s[1]); if (!seen.has(key)) seen.set(key, [s, g]); }
+      for (let j = Math.floor((z - R) / g); j <= (z + R) / g; j++) for (let i = Math.floor((x - R) / g); i <= (x + R) / g; i++) { const s = this._site(n, i, j), key = cellAt(s[0], s[1]); if (!seen.has(key)) seen.set(key, [s, g]); yield; }
     }
-    this.list = []; for (const [key, [[i, j], g]] of seen) { const q = this.made.get(key); if (q === undefined) { this.wait.push([Math.hypot((i + 0.5) * CELL - x, (j + 0.5) * CELL - z) / g, i, j, key, g]); } else if (q) { q.g = g; this.list.push(q); } }
+    this.wait.length = 0; this.list = []; for (const [key, [[i, j], g]] of seen) { const q = this.made.get(key); if (q === undefined) { this.wait.push([Math.hypot((i + 0.5) * CELL - x, (j + 0.5) * CELL - z) / g, i, j, key, g]); } else if (q) { q.g = g; this.list.push(q); } }
     this.wait.sort((a, b) => b[0] - a[0]); if (this.made.size > 1500) for (const k of this.made.keys()) if (!seen.has(k)) this.made.delete(k);      // (that nobody can be at a place in sight is kept as well)
   }
-  work() { const w = this.wait.pop(); if (!w) return false; const q = this._make(w[1], w[2]); this.made.set(w[3], q); if (q) { q.g = w[4]; q.born = this.U.uNow.value; this.list.push(q); } return true; }
+  get busy() { return !!this.search || this.wait.length > 0; }
+  work() { if (this.search) { if (this.search.next().done) this.search = null; return true; } const w = this.wait.pop(); if (!w) return false; const q = this._make(w[1], w[2]); this.made.set(w[3], q); if (q) { q.g = w[4]; q.born = this.U.uNow.value; this.list.push(q); } return true; }
 
   /** the men in sight into the buffers; c: the curves of this distance, share: how present they are at all, 0 .. 1 */
   fill(c, ex, ey, ez, share) {

@@ -11,6 +11,7 @@
 //
 // === shaders ===  === helpers ===  === prints ===  === planet ===
 import * as THREE from '../vendor/three.module.min.js';
+import { settle } from './warm.js';
 import { clamp, smooth } from './geo.js?v=15';
 import { kindred, mapInfo } from '../maps/index.js?v=10';
 import { LIGHT, Smooth } from './still.js';
@@ -556,8 +557,13 @@ export class Planet {
     this._mats = [sphereMat, starMat, rimMat];
     if (this.isReal) {                                     // the earth's continents and heights for what lies outside the board
       const img = new Image(); img.src = new URL('../maps/ground/welt.webp', import.meta.url).href;
-      img.decode().then(() => { if (this.disposed) return; u.uEarth.value = this._attach(new THREE.Texture(img), false); u.uEarthSize.value.set(img.naturalWidth, img.naturalHeight); u.uHasEarth.value = 1; stir(); }).catch(() => {});
+      img.decode().then(() => { if (this.disposed) return; const t = this._attach(new THREE.Texture(img), false); this.renderer?.initTexture(t); u.uEarth.value = t; u.uEarthSize.value.set(img.naturalWidth, img.naturalHeight); u.uHasEarth.value = 1; stir(); }).catch(() => {});
     }
+  }
+
+  /** made ready beside the running game, before anybody zooms out so far */
+  async prepare(renderer, camera, stir) {
+    this.renderer = renderer; this._init(stir); if (!this.scene) return; await renderer.compileAsync(this.scene, camera); if (this.disposed) return; await settle(renderer); if (!this.disposed) renderer.initTexture(this.u.uHeld.value);
   }
 
   /** the board as it is now, onto the sheet; sheet: {renderer, draw(camera)} of the view */

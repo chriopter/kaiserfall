@@ -98,8 +98,8 @@ const booth = {
   renderer, sheet: new Smooth(renderer), next: null, now: false, stained: false,
   /** next(now): the small film's picture, right before the board's */
   turn(now) { const f = this.next; if (!f) return; this.next = null; this.now = true; try { f(now); } finally { this.now = false; } },
-  /** the board zooms: every picture belongs to it. The small film's time goes on, its next picture waits; in a long zoom it has one twice a second */
-  get busy() { const t = performance.now(); if (!zooming()) { this.since = 0; return false; } this.since ||= t; if (t - this.since < 2500) return true; this.since = t - 2000; return false; },
+  /** the board zooms: every picture belongs to it. The small film's time goes on, its next picture waits */
+  get busy() { return zooming(); },
   /** the largest picture there can be */
   get room() { return renderer.domElement; },
   /** draw() once for the film's canvas (`pen`: its 2D context) */
@@ -1769,7 +1769,7 @@ async function start(seed = Math.floor(Math.random() * 1e6), joined = null) {
   if (built) {
     battles.warm(); if (pendingLevel !== null) { applyLevel(pendingLevel); pendingLevel = null; }
     warming = true; try { await warm(renderer, scene, camera); } finally { warming = false; }      // no picture until its shaders are there
-    if (near) { const n = near; setTimeout(() => { if (n === near) n.prepare(renderer, scene, camera, () => camera.position.distanceTo(controls.target) < fit * .7).catch(e => console.error(e)); }, 300); }      // the way down is made ready once the game runs
+    if (near) { const n = near; setTimeout(() => { if (n === near) n.prepare(renderer, scene, camera, () => camera.position.distanceTo(controls.target) < fit * .7).then(() => { if (n === near) return planet?.prepare(renderer, camera, stir); }).catch(e => console.error(e)); }, 300); }      // the way down is made ready once the game runs
     const now = board; idly(battles.rehearse(), () => board === now);
   }
   // for the tests: the state, the rules, the frame time, and where a territory is on the screen
@@ -2246,7 +2246,7 @@ function drawScene(now, dt, idle = false) {
   if (above) board.land.setBand(clamp(0.08 + dist * 0.0035, 0.14, 0.6));
   scene.fog.near = Math.max(fit * 1.6, dist * 2.2) * (dist < fit * 0.5 ? 0.55 : 1); scene.fog.far = Math.max(fit * 4.5, dist * 7);
   water.uniforms.uNear.value = scene.fog.near; water.uniforms.uFar.value = scene.fog.far;
-  const low = deep(dist); if (near) { near.tick(dt, camera, controls.target, plan.on ? DOWN + 1 : dist, Object.assign(nearLight, { sky: scene.background, night: dark })); if (!nested) atHand(dist, dt); near.paint(renderer); earthly(low, dist); }
+  const low = deep(dist); if (near) { near.swift = zooming(); near.tick(dt, camera, controls.target, plan.on ? DOWN + 1 : dist, Object.assign(nearLight, { sky: scene.background, night: dark })); if (!nested) atHand(dist, dt); near.paint(renderer); earthly(low, dist); }
   if (planet && !inPicture && !plan.on) planet.tick(dt, camera, controls.target, dist, scene.fog, sunDir, fit, stir, boardSheet);
   if (now - dayAt > 500) { dayAt = now; const dp = dayFixed !== null ? dayFixed : fxLevel > 0 && NIGHTS.includes(state.mapId) ? DAY_START + now / 1000 / DAY_S : 0.38; dayInfo.phase = ((dp % 1) + 1) % 1; dayInfo.night = dayInfo.phase > 0.78 && dayInfo.phase < 0.985; if (dp !== dayShown) setDaylight(dayShown = dp); }      // where the sun stands still, so do the shadows
   water.uniforms.uTime.value = now / 1000;

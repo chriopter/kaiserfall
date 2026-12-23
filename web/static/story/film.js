@@ -124,7 +124,7 @@ export class Film {
   build() {
     const d = this.el = el('dialog', 'cinema'); d.setAttribute('aria-label', SAY.film + ': ' + $t(mapInfo(this.id)?.title || '')); d.dataset.phase = 'load';
     this.screen = el('div', 'cinema-screen'); this.pics = el('div', 'cinema-pics'); this.shade = el('div', 'cinema-shade'); this.grain = el('div', 'cinema-grain');
-    this.screen.append(this.pics, this.shade, this.grain);
+    this.screen.append(this.pics, this.shade, this.grain); new ResizeObserver(() => { this.size = null; }).observe(this.screen);
     this.still = el('img', 'cinema-still'); this.still.alt = '';
     this.card = el('div', 'cinema-card'); this.head = el('header', 'cinema-head'); this.credit = el('p', 'cinema-credit');
     this.sub = el('div', 'cinema-sub'); this.sub.setAttribute('role', 'region'); this.sub.setAttribute('aria-label', SAY.subtitles); this.sub.tabIndex = -1;
@@ -326,7 +326,7 @@ export class Film {
   /** scene `i` begins, now; `cut`: there at once, else the view flies on from the scene before */
   enter(i, cut) {
     this.i = i; this.s = 0; this.phase = 'scene'; this.el.dataset.phase = 'scene'; this.lines = this.plan.scenes[i].lines.map(l => Object.assign(l.words, { len: l.len }));
-    if (!cut) this.stage.run(this.t); this.stage.scene(i, this.t, cut); this.plates(null);
+    if (cut) this.held = null; else { this.held?.(); this.stage.run(this.t); } this.stage.scene(i, this.t, cut); this.plates(null);
   }
   /** its title and its text */
   show() {
@@ -356,7 +356,9 @@ export class Film {
   }
   begin(s) {
     this.s = s; this.gap = 0; this.pos = 0; this.mark = 0;
-    this.stage.run(this.t); this.stage.line(s, this.t); this.plates(s); this.place();
+    // what the sentence sets going on the board waits, like the pictures, while the game's board zooms
+    const t = this.t, act = () => { this.held = null; this.stage.run(t); this.stage.line(s, t); }; if (this.small && !this.flying && this.booth?.busy) this.held = act; else { this.held = null; act(); }
+    this.plates(s); this.place();
     if (!this.audible()) { this.aloud.textContent = this.text.scenes[this.i].sentences[s]; }
     if (this.playing && this.audible()) this.speak(0);
   }
@@ -368,7 +370,7 @@ export class Film {
     if (!still && !this.flying) this.stage.beat(now);
     const gone = now - (this.last || now); if (this.last && gone < 21) return; this.last = now;      // 40 pictures a second are plenty
     this.tick(Math.min(0.1, gone / 1000));
-    this.move(); this.progress(); if (!this.flying && !(still && this.booth?.busy)) this.stage.draw(this.t);
+    this.move(); this.progress(); if (!this.flying && !(still && this.booth?.busy)) { this.held?.(); this.stage.draw(this.t); }
   }
   /** the film's time goes on, to the hundredth: what is left of a step belongs to the next sentence */
   tick(dt) {
@@ -414,7 +416,7 @@ export class Film {
       if (this.gone || this.parked || !this.stage || !this.last) return;
       const now = performance.now(), gone = now - this.last; if (gone < 250) return;
       this.last = now; for (let left = Math.min(gone / 1000, 120); left > 0; left -= 0.5) this.tick(Math.min(left, 0.5));
-      if (!document.hidden) { this.move(); this.progress(); if (!this.flying && !(this.small && this.booth?.busy)) this.stage.draw(this.t); }
+      if (!document.hidden) { this.move(); this.progress(); if (!this.flying && !(this.small && this.booth?.busy)) { this.held?.(); this.stage.draw(this.t); } }
     };
     try { this.clock = new Worker('/story/clock.js?v=1'); this.clock.onmessage = late; this.clock.onerror = () => { this.clock = null; this.unseen ??= setInterval(late, 200); }; } catch { this.unseen = setInterval(late, 200); }
   }
@@ -534,7 +536,7 @@ export class Film {
     const next = list.find(p => p[0] === s + 1); if (next) new Image().src = `${HERE}${this.files[next[1]].file}?v=${VERSION(this.id)}`;
   }
   move() {
-    const W = this.screen.clientWidth, H = this.screen.clientHeight; let cover = 0;
+    const [W, H] = this.size ||= [this.screen.clientWidth, this.screen.clientHeight]; let cover = 0;      // (asked for only when it has changed: the question makes the whole page be laid out)
     for (const p of this.shown || []) {
       const a = p.img.complete ? Math.min(clamp((this.t - p.t) / 1.6, 0, 1), 1 - clamp((this.t - p.until) / 1.4, 0, 1)) : 0;
       if (p.late && this.t >= p.t) { p.late = 0; if (p.until === Infinity) this.credit.classList.add('in'); }

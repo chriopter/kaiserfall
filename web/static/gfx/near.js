@@ -21,6 +21,7 @@ import { homes } from './homes.js';
 import { realm } from './realm.js';
 import { Earth, Ground, SHADE, HIGH, SHEET } from './earth.js';
 import { landModule } from './land.js';
+import { settle, warmShadows } from './warm.js';
 
 // === curves ===
 export const DOWN = 20;                                  // units: from here on down there is more than the board
@@ -221,9 +222,9 @@ export class Near {
     this.X ||= (await WebAssembly.instantiate(landModule(), {})).exports; this.steps ||= this._steps(); while (!this.built && !this.disposed && !this.steps.next().done) await new Promise(r => setTimeout(r, hurry() ? 0 : 12)); if (this.disposed || !this.group.parent) return;
     const shown = this.group.visible, all = this.sorts.flatMap(s => s.meshes.flat()).filter(Boolean); this.group.visible = this.ground.mesh.visible = true; for (const m of all) m.mesh.visible = true; const bodies = Object.values(this.patrols.meshes).flat().filter(Boolean); for (const m of bodies) m.mesh.visible = true; this._castle(0, 1);
     const done = renderer.compileAsync(this.group, camera, scene); for (const m of [...all, ...bodies]) m.mesh.visible = false; this.castle.visible = false; this.group.visible = shown; await done; if (this.disposed || !this.group.parent) return;
-    await this.ground.ahead(renderer); if (this.disposed || !this.group.parent) return; this.ready = true;
+    await settle(renderer); await warmShadows(renderer, this.group, camera, scene); await this.ground.ahead(renderer); if (this.disposed || !this.group.parent) return; this.ready = true;
   }
-  setAnchor(x, z) { this.earth.setAnchor(x, z); this.group.position.set(x, 0, z); this.group.updateMatrixWorld(true); for (const s of this.sorts) s.dirty = true; }
+  setAnchor(x, z) { this.earth.setAnchor(x, z); this.group.position.set(x, 0, z); this.group.updateMatrixWorld(true); this.whole = true; for (const s of this.sorts) s.dirty = true; }
   /** 2: all, 1: fewer, 0: the ground alone */
   setLevel(l) { if (l === this.level) return; this.level = l; this.rich = [0, 0.4, 1][l]; if (!this.ready) return; for (const s of this.sorts) s.dirty = true; this._key = ''; }
   /** the board as it is above, for the small picture of a fight while the player is down here; -> what puts everything back */
@@ -261,26 +262,29 @@ export class Near {
     const at = [e.x, e.y, e.z, dist, ax * dist, az * dist].map(v => (v / dist * 500).toFixed(0)).join(); this._stand(c, at !== this._at); this._at = at;
     const mid = 0.45; this.ground.place((e.x + (target.x - e.x) * mid - ax) * M, (e.z + (target.z - e.z) * mid - az) * M, dist * M); this.ground.mesh.visible = true;
     if (light) { U.uSunDir.value.copy(light.dir); U.uSunCol.value.copy(light.sun); U.uSkyCol.value.copy(light.sky); U.uNight.value = light.night || 0; }
-    camera.updateMatrixWorld(); _m.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse); this._fr.setFromProjectionMatrix(_m); this._low = this.groundY(target.x, target.z); this._room = 40 / M;
+    camera.updateMatrixWorld(); _m.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse); this._fr.setFromProjectionMatrix(_m); this._low = this.groundY(target.x, target.z); this._room = 40 / M + (this.swift ? 0.15 * dist : 0);
     const t0_ = performance.now(); this._troops(c, e, target, dist); this._last = Math.max(this._last, Math.min(1.5, performance.now() - t0_));
-    if (!this.level || dist * M > 9000) { for (const s of this.sorts) { if (s.count || s.wait.length) s.hide(); s.share = 0; } this.busy = this.patrols.wait.length > 0; return; }
+    if (!this.level || dist * M > 9000) { for (const s of this.sorts) { if (s.count || s.wait.length) s.hide(); s.share = 0; } this.busy = this.patrols.busy; return; }
     // what stands on the ground: the tiles around the eye, made in slices
     const high = Math.max(0, e.y * M - Math.max(0, earth.height(e.x * M, e.z * M)) * c.tall * c.true - Math.max(0, earth.base.hF(e.x, e.z)) * M * c.flat), X = e.x * M, Z = e.z * M;
     const q = camera.quaternion, key = [Math.round(X / (0.5 + high * 0.04)), Math.round(Z / (0.5 + high * 0.04)), Math.round(Math.log2(high + 1) * 8), q.x.toFixed(2), q.y.toFixed(2), q.z.toFixed(2), this.level].join();
     const moved = key !== this._key; this._key = key;
-    for (const s of this.sorts) { s.share = high > s.reach ? 0 : Math.sqrt(1 - (high / s.reach) ** 2); if (!s.share) { if (s.count || s.wait.length) s.hide(); } else if (moved) s.look(X, Z, s.share); }
+    for (const s of this.sorts) { s.share = high > s.reach ? 0 : Math.sqrt(1 - (high / s.reach) ** 2); if (!s.share) { if (s.count || s.wait.length) s.hide(); } else if (moved) s.due = true; }
+    // while the view zooms (swift) one sort a picture looks round and is filled, in turn; everything at once only when the anchor has moved, on which all places hang
+    const all = !this.swift || this.whole; this.whole = false; for (let k = 0; k < this.sorts.length; k++) { this._turn = (this._turn + 1) % this.sorts.length; const s = this.sorts[this._turn]; if (s.share && (s.due || s.dirty)) break; }
+    this.sorts.forEach((s, i) => { if (s.due && s.share && (all || i === this._turn)) { s.due = false; s.look(X, Z, s.share); } });
     U.uTrees.value = this.sorts[0].share ? this.sorts[0].edge : 0; U.uHouses.value = this.sorts[1].share ? this.sorts[1].edge : 0;
     const until = performance.now() + this.slice - this._last; let more = true;
     while (more && performance.now() < until) { more = false; for (const s of this.sorts) if (s.share && s.work()) { more = true; if (performance.now() > until) break; } }
-    this.busy = this.patrols.wait.length > 0 || this.sorts.some(s => s.wait.length + s.asked.size > 0); const t0 = performance.now();
+    this.busy = this.patrols.busy || this.sorts.some(s => s.wait.length + s.asked.size > 0); const t0 = performance.now();
     // into the buffers: one sort a frame, unless the view itself has moved; what that took is taken off the next slice
-    this._turn = (this._turn + 1) % this.sorts.length; this.sorts.forEach((s, i) => { if (s.share && s.dirty && (moved || i === this._turn || !this.busy)) s.fill(X, e.y * M, Z, s.share); }); this._last = Math.min(1.5, performance.now() - t0);
+    this.sorts.forEach((s, i) => { if (s.share && s.dirty && (i === this._turn || all && (moved || this.swift || !this.busy))) s.fill(X, e.y * M, Z, s.share); }); this._last = Math.min(1.5, performance.now() - t0);
   }
   /** the squads in the country (gfx/patrols.js): which ones, when the eye has moved; where they are, every time */
   _troops(c, e, target, dist) {
     const p = this.patrols, M = this.M, share = this.level ? 1 - smooth(4, 9, dist) : 0; if (!share || !this.army?.state) { if (p.count) p.hide(); return; }
     p.rich = this.level > 1 ? 1 : 0.45; p._equip(this.army.epoch); const x = (e.x + target.x) / 2 * M, z = (e.z + target.z) / 2 * M, high = e.y * M, key = [Math.round(x / (dist * M * 0.12)), Math.round(z / (dist * M * 0.12)), Math.round(Math.log2(dist) * 5)].join();
-    const now = performance.now(); if (key !== this._squads && (!p.count || !(now - this._looked < 150))) { this._squads = key; this._looked = now;      // (while the view flies, some six times a second)
+    const now = performance.now(); if (key !== this._squads && !p.search && (!p.count || !(now - this._looked < 150))) { this._squads = key; this._looked = now;      // (while the view flies, some six times a second)
       p.look(x, z, 0, 14 * dist * M + 4000); }
     const until = performance.now() + this.slice * 0.6; while (performance.now() < until && p.work()); p.fill(c, e.x * M, high, e.z * M, share);
   }
@@ -293,7 +297,7 @@ export class Near {
   anew() { if (this.ground) this.ground._drawn = ''; }
   paint(renderer) { if (this.on) this.ground.paint(renderer, Math.round((this._low || 0) * this.M)); }
   /** are trees or houses still to come? (the squads move anyway) */
-  get growing() { return this.sorts.some(s => s.share && (s.dirty || s.wait.length + s.asked.size > 0)); }
+  get growing() { return this.sorts.some(s => s.share && (s.dirty || s.due || s.wait.length + s.asked.size > 0)); }
   /** for the layer of what stands (gfx/still.js): the ground, the castle, houses and fences; and what moves: squads, grass, and trees once their swaying is more than
    *  a pixel. px: pixels a metre has in the picture */
   split(px) {
