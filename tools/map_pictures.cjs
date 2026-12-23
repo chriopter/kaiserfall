@@ -29,7 +29,8 @@ function frameLand([l, WIDEST, TALLEST, AIR]) {
   const browser = await chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox', '--enable-unsafe-swiftshader', '--disable-dev-shm-usage'] });
   for (const map of list.filter(m => !wanted.length || wanted.includes(m.id))) {
     const context = await browser.newContext({ viewport: { width: 1600, height: 720 }, reducedMotion: 'reduce' }), page = await context.newPage();
-    page.setDefaultTimeout(150000); page.on('pageerror', e => console.log(map.id, String(e).slice(0, 300)));
+    page.setDefaultTimeout(150000); await context.addInitScript(() => localStorage.setItem('bollwerk.set', '{"view":"tilt"}'));      // seen aslant, whatever a game begins with
+    page.on('pageerror', e => console.log(map.id, String(e).slice(0, 300)));
     await page.route('**/*', r => {
       const path = decodeURIComponent(new URL(r.request().url()).pathname), file = '/site' + path;
       if (AWAY.test(path)) return r.fulfill({ contentType: TYPE.js, body: '' });
@@ -42,6 +43,7 @@ function frameLand([l, WIDEST, TALLEST, AIR]) {
     await page.addStyleTag({ content: 'body>*:not(#board){display:none!important}' });
     await page.evaluate(() => bareBoard());                             // lands, borders and colours: no armies, no numbers
     await page.evaluate(day => { bollwerk.setDay(day); dispatchEvent(new Event('resize')); }, NOON);
+    await page.waitForTimeout(3000);                                    // the sea and the coasts are painted bit by bit: a picture taken before shows them in blocks
     const dark = await context.newPage();                               // an empty page turns the photograph into WebP
     const first = await page.evaluate(lands), w0 = first.right - first.left, h0 = first.bottom - first.top;
     const shape = Math.max(w0, h0 * WIDEST) / Math.max(h0, w0 / TALLEST);                            // the picture's own, as the map needs it

@@ -35,6 +35,9 @@ const check = (ok, what) => { must(ok, what); checks++; };
   const status = JSON.parse(readFileSync(here('../web/static/core/status.json'), 'utf8')), h = createHash('sha256');
   for (const name of status.files) { h.update(name + '\0'); h.update(readFileSync(here('../web/static/' + name))); h.update('\0'); }
   eq(status.build, h.digest('hex').slice(0, 12), 'core/status.json is stale: run python3 core/wasm/status.py');
+  // a map's file is asked for with its version: changed without it, browsers keep the old one for hours
+  const { LIST } = await import('../web/static/maps/list.js');
+  for (const { id, v } of LIST) { const t = readFileSync(here(`../web/static/maps/${id}.js`), 'utf8'); eq(v, createHash('sha1').update(t.slice(t.indexOf('MAP = ') + 6, t.lastIndexOf(';'))).digest('hex').slice(0, 8), 'maps/list.js has an old version of ' + id); }
   const loader = readFileSync(here('../web/static/game.js'), 'utf8');
   const missing = Object.keys(G).filter(name => !new RegExp('\\b' + name + '\\b').test(loader));
   eq(missing, [], 'game.js (the loader) lacks exports of game-core.js');
