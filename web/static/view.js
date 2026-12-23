@@ -588,7 +588,7 @@ function refresh() {
     const row = document.createElement('div');
     row.className = `player${p.human ? ' me' : ''}${p.id === state.cur && state.winner === null ? ' cur' : ''}${p.alive ? '' : ' dead'}`;
     row.innerHTML = `<i></i><b></b><em></em><span title="${$t`Gebiete`}">${ICON.terr}${own.length}</span><span title="${$t`Truppen`}">${ICON.troops}${armies}</span>
-      <span class="plus" title="${$t`Verstärkung`}">${p.alive ? '+' + G.reinforcements(state, p.id) : ''}</span>`;
+      ${state.config?.cards === NO_CARDS ? '' : `<span class="held" title="${$t`Karten`}">${ICON.cards}${p.cards || 0}</span>`}<span class="plus" title="${$t`Verstärkung`}">${p.alive ? '+' + G.reinforcements(state, p.id) : ''}</span>`;
     row.firstChild.style.background = p.color;
     const who = row.querySelector('em');                 // who leads it: a column of its own
     if (p.side) { row.classList.toggle('first', before !== null && before !== p.side); before = p.side; const team = document.createElement('var'); team.className = 'side'; team.textContent = ROMAN[p.side]; team.title = p.union; team.dataset.side = (familyOf(state.players.filter(q => q.side === p.side).map(q => q.color)) ?? p.side - 1) + 1; row.firstChild.after(team); }
