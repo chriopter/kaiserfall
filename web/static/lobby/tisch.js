@@ -139,13 +139,13 @@ function lineup() {
 /** the same computer player may sit at a table more than once: then they are counted, Nova 1, Nova 2 */
 function number(list) { const bots = list.filter(x => x.bot); for (const x of bots) { const twins = bots.filter(y => y.bot === x.bot); x.nth = twins.indexOf(x) + 1; x.called = x.bot.name + (twins.length > 1 ? ' ' + x.nth : ''); } return list; }
 /** with teams: who is on which side (0, 1, 2) under the name the room keeps it by; a free place by the number of the person who will come. What nobody
- *  has said: in a war the alliance of the map (maps/<id>.js sides[].ally, 1 to 3); everybody else stands alone */
+ *  has said stands alone. In a war of history the team belongs to the country, not to who leads it: the alliance of the map (maps/<id>.js sides[].ally) */
 function teamed(list) {
   number(list);
   const n = conf().sides || 0, said = conf().team || {}, war = room.mode === 'scenario';
   for (const x of list) if (!x.neutral) {
     x.key = war ? 's' + x.at : x.person ? 'h' + x.person.seat : x.free || x.bot.id + (x.nth > 1 ? '-' + x.nth : '');
-    const t = said[x.key] ?? (war && n === 2 && x.ally ? x.ally - 1 : undefined); if (t < n) x.team = t;
+    const t = war ? n && x.ally ? x.ally - 1 : undefined : said[x.key]; if (t < n) x.team = t;
   }
   return list;
 }
@@ -159,11 +159,11 @@ function reteam(bots, was, k) {
   bots.forEach((id, i) => { const nth = seen[id] = (seen[id] || 0) + 1; if (of[i] !== undefined) team[id + (nth > 1 ? '-' + nth : '')] = of[i]; });
   return { team };
 }
-/** somebody gets his team (-1: none); a guest says it himself */
+/** dealt lands: somebody gets his team (-1: none); a guest says it himself */
 async function side_with(x, to) {
   if (!leads()) { try { const d = await api('/api/rooms/' + here.id + '/setup', { own: to }); room = d.room; draw(); } catch { news(); } return; }
   const all = lineup().filter(y => !y.neutral), team = Object.fromEntries(all.filter(y => y.team !== undefined).map(y => [y.key, y.team])); delete team[x.key]; if (to >= 0) team[x.key] = to;
-  setup({ team, ...(room.mode === 'scenario' ? {} : { sides: Object.keys(team).length ? 3 : 0 }) });
+  setup({ team, sides: Object.keys(team).length ? 3 : 0 });
 }
 /** as it begins now: in a war a computer player takes every place still free, else it stays empty */
 function settled() {
@@ -356,12 +356,14 @@ function place(x, i) {
     el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', me ? 'you' : null, words) : null]), more ? el('i', 'fold') : '', el('span', 'side', x?.side ? $t(x.side) : ''), might];
   const n = el('li', 'place field' + (s && !s.present ? ' away' : '') + (free ? ' free' : '')), side = () => {
     if (war && !conf().sides || !x) return;
-    const at = 'team' + x.key, may = leads() || me && !conf().auto, who = s ? $name(s.name) : b ? x.called : $t`Freier Platz`;
+    // in a war the arms open the same list as the name: the countries by their alliances
+    const at = war ? key : 'team' + x.key, may = war ? me : leads() || me && !conf().auto, who = s ? $name(s.name) : b ? x.called : $t`Freier Platz`;
     const t = el('button', 'team' + (x.team === undefined ? ' none' : ''), null, [crest(x.team), el('i', may ? 'fold' : '')]); t.type = 'button'; t.disabled = !may; t.dataset.key = at;
     t.title = called(x.team); t.setAttribute('aria-haspopup', 'listbox'); t.setAttribute('aria-expanded', String(unfolded === at)); t.setAttribute('aria-label', who + ': ' + called(x.team)); t.onclick = () => fold(unfolded === at ? '' : at); n.append(t);
-    if (!may || unfolded !== at) return;
+    if (war) t.dataset.key = 'team' + x.key;
+    if (war || !may || unfolded !== at) return;
     const list = choices($t`Team`, 'teams-of');
-    for (const v of [...(war && x.team !== undefined ? [] : [undefined]), ...Array.from({ length: war ? conf().sides : 3 }, (_, i) => i)]) {
+    for (const v of [undefined, 0, 1, 2]) {
       const o = el('button', null, null, [crest(v), el('b', null, called(v)), el('i', 'tick')]); o.type = 'button'; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(v === x.team)); o.dataset.key = at + (v ?? 'no');
       o.onclick = () => { unfolded = ''; if (v === x.team) draw(); else side_with(x, v ?? -1); }; list.append(o);
     }
@@ -373,7 +375,9 @@ function place(x, i) {
       line.setAttribute('aria-haspopup', 'listbox'); line.setAttribute('aria-expanded', String(unfolded === key)); line.onclick = () => fold(unfolded === key ? '' : key); n.append(line);
       if (unfolded === key) {
         const list = choices($t`Land wechseln`, 'bots');
-        for (const y of lineup().filter(y => !y.neutral)) {
+        const all = lineup().filter(y => !y.neutral).sort((a, b) => (a.team ?? 9) - (b.team ?? 9));
+        for (const [j, y] of all.entries()) {
+          if (conf().sides && (!j || all[j - 1].team !== y.team)) list.append(el('p', 'union', null, [crest(y.team), called(y.team)]));
           const mine = y.at === x.at, o = el('button', 'who-way', null, [dot(y.color), el('b', null, $t(y.side)), el('small', null, mine ? $t`Du` : y.person ? $name(y.person.name) : y.bot ? y.called : $t`Frei`)]); o.type = 'button'; o.dataset.key = 'power' + y.at;
           o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(mine)); o.disabled = !mine && !led(y); o.onclick = () => { unfolded = ''; if (mine) draw(); else take(y.at); }; list.append(o);
         }

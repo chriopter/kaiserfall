@@ -574,6 +574,7 @@ body.table { overflow-x: clip; } body.table #table { display: flex; flex-directi
 #table .place.free .team:enabled .fold { visibility: visible; }
 /* a war's alliances: each a heading over its powers */
 #table .who .union { display: block; padding: 13px 0 5px; font: 400 15px/1.2 var(--sans); letter-spacing: .02em; color: #d9b273; border-bottom: 1px solid var(--hair,#b0956022); } #table .who .union:first-child { padding-top: 6px; }
+#table .who .options p.union { display: grid; grid-template-columns: 34px minmax(0,1fr); align-items: center; gap: 0 10px; margin: 0; padding: 9px 10px 5px; } #table .options p.union .crest { justify-self: center; } #table .options p.union svg { display: block; width: 20px; height: 23px; }
 @media (min-width: 1000px) { #table .who.war.teams ul { grid-auto-rows: auto !important; } #table .who.war.teams ul .place { height: 46px; } } @media (min-width: 1000px) and (max-height: 860px) { #table .who.war.teams ul .place { height: 41px; } #table .who .union { padding: 8px 0 3px; } }
 #table .options.teams-of { width: max-content; min-width: 172px; }
 /* one line of the table: colour, face, name with its arrow (who sits there) and smaller his power; then, always at the same place, the strength, and at the very end the team */

@@ -1269,7 +1269,7 @@ def free_chairs(conf, people):
 
 def table_rules(conf):
     """what a table may choose beside the bonuses; left out: the game as it always was. clock: the seconds a player has (clock.py);
-    sides: how many teams, team: who is in which, as far as it was said ({'h<seat>' | a computer player's id | 's<side of the war>': 0 to 2})"""
+    sides: how many teams, team: who is in which, as far as it was said ({'h<seat>' | a computer player's id: 0 to 2}); a war's come from its map"""
     out, seconds, sides, team = {}, conf.get('clock') or 0, conf.get('sides') or 0, conf.get('team') or {}
     if seconds not in (0,) + clock.CHOICES or sides not in (0, 2, 3) or isinstance(sides, bool):
         raise Bad(400, 'bad rules')
@@ -1356,22 +1356,15 @@ def table_seat(r, body, key):
 
 
 def own_side(r, s, side):
-    """somebody at the table goes over to a side of his own choice; computers make room (tisch.js teamed()). In a war of history it is
-    the power he leads that changes: the creator has the one the map gives its player, the guests the next ones"""
+    """dealt lands: somebody at the table goes over to a side of his own choice, -1: he stands alone. In a war of history the side belongs
+    to the country he leads (change_chair)"""
     conf, me = json.loads(r['config']), 'h%d' % s['seat']
-    if conf['mode'] == 'scenario' and not 0 <= side < conf.get('sides', 0):
-        raise Bad(409, 'no such team')
     if conf['mode'] == 'scenario':
-        play, at = powers_of(conf), [x['seat'] for x in seats_of(r['id'])].index(s['seat'])
-        chair = next((k for k, v in conf.get('chairs', {}).items() if v == s['seat']), None)
-        if chair is None and at >= len(play):
-            raise Bad(409, 'no power of his own')
-        me = 's%s' % (play[at] if chair is None else chair)
+        raise Bad(409, 'the country has its side')
     team = {k: v for k, v in (conf.get('team') or {}).items() if k != me}
     if side >= 0:
         team[me] = side
-    if conf['mode'] != 'scenario':                             # dealt lands: everybody chooses, -1: he stands alone
-        conf['sides'] = 3 if team else 0
+    conf['sides'] = 3 if team else 0
     save_table(r, dict(conf, team=team))
 
 
@@ -1559,10 +1552,10 @@ def api_again(rid, body, key):
             if len(people) == 1:                               # alone against computers: the same place, as many of them
                 table.update(max=sum(x.get('kind') != 'neutral' for x in conf['seats']), chairs={str(owner['seat']): 0} if old['mode'] == 'scenario' else {})
                 seat_chairs(table, [0])
-            if conf.get('teams') and table.get('sides'):       # the same sides again; who comes back finds his own (below)
+            if conf.get('teams') and table.get('sides') and old['mode'] != 'scenario':       # the same sides again; who comes back finds his own (below)
                 order = teams_in(conf)
                 table['team'] = {k: order.index(conf['teams'][i]) for i, x in enumerate(conf['seats']) if x.get('kind') != 'neutral'
-                                 for k in ['s%d' % i if old['mode'] == 'scenario' else 'h0' if i == owner['seat'] else x.get('bot')] if k and conf['teams'][i] in order[:3]}
+                                 for k in ['h0' if i == owner['seat'] else x.get('bot')] if k and conf['teams'][i] in order[:3]}
             table['colors'] = {x['bot']: x['color'] for x in conf.get('seats', []) if isinstance(x, dict) and x.get('color') and WORD_RE.match(str(x.get('bot', '')))}
             _db.execute("INSERT INTO rooms (id, kind, map, mode, rules, seed, created, updated, config) VALUES (?,?,?,?,'',?,?,?,?)",
                         (new, table['kind'], table['map'], table['mode'], '' if LED and _judge else str(secrets.randbits(48)), int(now), int(now), json.dumps(table, separators=(',', ':'), ensure_ascii=False)))
