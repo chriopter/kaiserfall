@@ -964,6 +964,8 @@
  "Freie Plätze bleiben leer. Nach dem Start kann niemand mehr dazukommen.": ["Free seats stay empty. Nobody can join after the start.", "空席はそのままです。開始後は誰も参加できません。"],
  "Wartet auf Spieler": ["Waiting for a player", "プレイヤー待ち"],
  "Platz besetzen": ["Choose who sits here", "この席を選ぶ"],
+ "Frei": ["Free", "空き"],
+ "Land wechseln": ["Change country", "国を変える"],
  "Diese Macht führen": ["Lead this power", "この勢力を率いる"],
  "Bleibt frei, bis jemand beitritt": ["Stays free until somebody joins", "誰かが参加するまで空席"],
  "Ich": ["Me", "自分"],

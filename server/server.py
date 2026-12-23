@@ -1376,13 +1376,20 @@ def own_side(r, s, side):
 
 
 def change_chair(r, s, to):
-    """somebody leads another power: a guest a free one, the creator also a computer player's; his own becomes what that one was"""
+    """somebody leads another power, a free one or a computer player's; his own becomes what that one was. Where a field post begins by
+    itself (config.ready) only the creator, whose page lays the seats out anew, takes a computer player's"""
     conf = json.loads(r['config'])
-    chairs = conf.get('chairs')
-    was = next((k for k, v in (chairs or {}).items() if v == s['seat']), None)
-    there = (chairs or {}).get(to)
-    if was is None or conf['mode'] != 'scenario' or int(to) not in powers_of(conf) or not (there == -1 or (there is None and leads(r, s))):
+    play = powers_of(conf) if conf['mode'] == 'scenario' else []
+    chairs = conf['chairs'] if 'chairs' in conf else {str(i): x['seat'] for i, x in zip(play, seats_of(r['id']))}
+    was, there = next((k for k, v in chairs.items() if v == s['seat']), None), chairs.get(to)
+    if was is None or int(to) not in play or not (there == -1 or (there is None and (leads(r, s) or not conf.get('auto')))):
         raise Bad(409, 'this seat is not free')
+    if there is None:                                          # config.bots lead what is left, in the map's order: each keeps his power, the one who makes room gets the other
+        left, bots = [str(i) for i in sorted(play) if str(i) not in chairs], conf['bots']
+        led = dict(zip(left, bots))
+        if to in led:
+            led[was] = led.pop(to)
+        conf['bots'] = [led[k] for k in sorted(led, key=int)] + bots[len(left):]
     chairs = {k: v for k, v in chairs.items() if k not in (was, to)}
     save_table(r, dict(conf, chairs=dict(chairs, **({was: -1} if there == -1 else {}), **{to: s['seat']})))
 

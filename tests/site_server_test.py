@@ -979,7 +979,11 @@ def chairs(tmp):
     bea = cookie(r)
     ok(st == 200 and now()['config']['chairs'] == {str(play[0]): 0, str(play[1]): 1}, 'the newcomer leads the free power')
     ok(act('join', {'join': True, 'name': 'Cem'}, at=ipc)[0] == 409, 'nobody takes a computer player\'s place')
-    ok(act('setup', {'chair': play[2]}, bea, ipb)[0] == 409 and act('setup', {'chair': play[2]}, ada)[0] == 200 and now()['config']['chairs'] == {str(play[1]): 1, str(play[2]): 0}, 'the creator may lead a computer player\'s power, a guest may not')
+    bots = now()['config']['bots']
+    ok(act('setup', {'chair': play[2]}, bea, ipb)[0] == 200 and now()['config']['chairs'] == {str(play[0]): 0, str(play[2]): 1} and sorted(now()['config']['bots']) == sorted(bots), 'a guest may lead a computer player\'s power, who gets his')
+    ok(act('setup', {'chair': play[2]}, ada)[0] == 409 and act('setup', {'chair': play[0]}, bea, ipb)[0] == 409, 'nobody takes another person\'s')
+    ok(act('setup', {'chair': play[1]}, bea, ipb)[0] == 200 and now()['config']['bots'] == bots, 'and back: every computer player is where he was')
+    ok(act('setup', {'chair': play[2]}, ada)[0] == 200 and now()['config']['chairs'] == {str(play[1]): 1, str(play[2]): 0}, 'the creator may as well')
     act('setup', {'leave': True}, bea, ipb)
     ok(now()['config']['chairs'] == {str(play[1]): -1, str(play[2]): 0}, 'who leaves leaves his place free')
     ready = [{'kind': 'neutral', 'name': x['name']} if x.get('neutral') else {'kind': 'human', 'from': 0} if i == play[2] else {'kind': 'human', 'from': -1} if i == play[1] else {'kind': 'net', 'net': 'zero-2', 'bot': 'zero', 'name': x['name']} for i, x in enumerate(sides)]

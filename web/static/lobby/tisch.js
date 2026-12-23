@@ -345,10 +345,10 @@ const crest = t => { const [light, deep] = ARMS[t] || ['none', 'none'], n = el('
     : `<svg viewBox="0 0 24 28"><path d="M3 3.500h18v11c0 5.500-4 9-9 11-5-2-9-5.500-9-11z" fill="${deep}" stroke="#e6bd78" stroke-width="1.500" stroke-linejoin="round"/><path d="M4.600 5.100H12v18.400c-4.300-1.800-7.400-4.700-7.400-9z" fill="${light}"/><path d="M12 5.100h7.400v9.400c0 4.300-3.100 7.200-7.400 9z" fill="${light}" opacity=".62"/><text x="12" y="17.600" text-anchor="middle" fill="#fff8e6" stroke="#0007" stroke-width=".6" paint-order="stroke" font-size="13" font-family="var(--display)">${t + 1}</text></svg>`;
   return n; };
 /** one of the seats, all alike: a person, a computer player or free, which is to say it waits for a person. The creator presses a computer's or a
- *  free one and chooses who sits there: himself (in a war, where each place is a power), a person to come, or a computer player. A guest presses a
- *  free power to lead it */
+ *  free one and chooses who sits there: himself (in a war, where each place is a power), a person to come, or a computer player. In a war
+ *  everybody presses his own place to choose another power, or that power itself */
 function place(x, i) {
-  const s = x?.person, b = x?.bot, me = s && s.seat === seat, war = room.mode === 'scenario', key = 'seat' + i, can = seat === 0 && !s, free = !s && !b, move = x?.free && war && seat > 0 && conf().chairs;
+  const s = x?.person, b = x?.bot, me = s && s.seat === seat, war = room.mode === 'scenario', key = 'seat' + i, can = seat === 0 && !s, free = !s && !b, led = y => y.free || y.bot && (leads() || !conf().auto), move = x && war && seat > 0 && !s && led(x);
   // the arrow belongs to the name: it changes who sits there; how strong he is has a column of its own
   const asked = x?.free && friends().filter(f => f.invited === 'open' && !f.here)[lineup().filter(y => y.free).findIndex(y => y.key === x.key)];      // somebody has a letter to this table: a free place says whom it waits for
   const words = me ? $t`Du` : s && !s.present ? $t`gerade weg` : asked ? $t`${asked.name} eingeladen` : '', might = b ? level(b) : ''; if (b) might.className = 'might';
@@ -368,7 +368,18 @@ function place(x, i) {
     n.append(list);
   };
   if (s) {
-    n.append(el('div', 'sit', null, inner(false)));
+    if (me && war) {
+      const line = el('button', 'sit', null, inner(true)); line.type = 'button'; line.dataset.key = key; line.title = $t`Land wechseln`;
+      line.setAttribute('aria-haspopup', 'listbox'); line.setAttribute('aria-expanded', String(unfolded === key)); line.onclick = () => fold(unfolded === key ? '' : key); n.append(line);
+      if (unfolded === key) {
+        const list = choices($t`Land wechseln`, 'bots');
+        for (const y of lineup().filter(y => !y.neutral)) {
+          const mine = y.at === x.at, o = el('button', 'who-way', null, [dot(y.color), el('b', null, $t(y.side)), el('small', null, mine ? $t`Du` : y.person ? $name(y.person.name) : y.bot ? y.called : $t`Frei`)]); o.type = 'button'; o.dataset.key = 'power' + y.at;
+          o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(mine)); o.disabled = !mine && !led(y); o.onclick = () => { unfolded = ''; if (mine) draw(); else take(y.at); }; list.append(o);
+        }
+        n.append(list);
+      }
+    } else n.append(el('div', 'sit', null, inner(false)));
     if (seat === 0 && !me) { const out = el('button', 'x', '×'); out.type = 'button'; out.setAttribute('aria-label', $t`${$name(s.name)} vom Tisch nehmen`); side(); out.onclick = async () => { await api('/api/rooms/' + here.id + '/setup', { remove: s.seat }).catch(() => {}); news(); }; n.append(out); } else side();
     return n;
   }
