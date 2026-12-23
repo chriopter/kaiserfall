@@ -43,10 +43,10 @@ async function games() {
     const map = await world(name, BASE, fetcher);
     const G = await layer(map);
     for (const [growth, cards] of [...[0, 3, 10, 20].flatMap(g => [1, 2, 3, 4].map(c => [g, c])), [101, 103], [102, 110], [103, 120], [103, 1], [3, 120], [0, 110]]) {
-      const mode = G.MODES[n % G.MODES.length], relief = n % 5 ? 1 : 0, rounds = n % 4 ? 1 : 0, spoils = n % 2, even = n % 3 ? 1 : 0, T = client();
+      const mode = G.MODES[n % G.MODES.length], relief = n % 5 ? 1 : 0, rounds = n % 4 ? 1 : 0, spoils = n % 2, even = n % 3 ? 1 : 0, bond = n % 2, T = client();
       // every third game with two sides, the seats in turn (a war's neutral garrison is on nobody's)
       const count = mode === 'scenario' ? G.SIDES.length : 2 + n % 5, teams = n % 3 || count < 4 ? undefined : Array.from({ length: count }, (_, i) => (G.SIDES[i]?.neutral && mode === 'scenario' ? i : i % 2));
-      const s = await G.newGame({ ai: 1 + n % 5, seed: 1000 + n, opponents: ['nova', 'builtin', 'juno', 'atlas', 'rook'], mode, growth, cards, relief, rounds, spoils, even, teams, name: 'Ada', transport: T, start: 'normal', fresh: true });
+      const s = await G.newGame({ ai: 1 + n % 5, seed: 1000 + n, opponents: ['nova', 'builtin', 'juno', 'atlas', 'rook'], mode, growth, cards, relief, rounds, spoils, even, bond, teams, name: 'Ada', transport: T, start: 'normal', fresh: true });
       let steps = 0;
       while (s.winner === null) {
         ok(!s.room.stopped && steps++ < 6000, `game ${n} goes on: ${s.room.error}`);

@@ -500,7 +500,7 @@ async function playTurn(X, s) {
     eq([Old.BUILD, o.hash, o.turnNo], ['another-build', a.hash, a.turnNo], 'another build goes on with the room');
     Old.leaveRoom(o);
     // a game left in its first turn: the server has no snapshot of it yet, and keeps no word about the build
-    const e = await E.newGame({ seed: 4242, ai: 2, fresh: true, growth: 102, cards: 1, even: 0 });      // (as tables began then: site/bots.js FORMER, the old make-up)
+    const e = await E.newGame({ seed: 4242, ai: 2, fresh: true, growth: 102, cards: 1, even: 0, bond: 0 });      // (as tables began then: site/bots.js FORMER, the old make-up, no bond)
     await until(() => e.room.id && e.room.pending === 0, 'a room');
     check(await E.place(e, e.terr.find(t => t.owner === 0).id, 1) === 1, 'one army placed');
     await until(() => e.room.pending === 0 && !e.room.sending, 'it is in the room');

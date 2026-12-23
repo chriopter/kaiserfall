@@ -1201,8 +1201,8 @@ def table_config(body):
     out['max'] = integer(body, 'max', 2, MAX_PLAYERS, 6)
     out['growth'] = integer(body, 'growth', 0, 103, 3)         # the continents' bonuses: per cent a round, 101 to 103 by steps (web/static/site/bonus.js)
     out['edition'] = referee.EDITION                           # the maps' edition (web/static/maps/edition.js)
-    out['relief'] = 1                                          # the rules new games are begun with (the same file's RELIEF, ROUNDS, SPOILS, EVEN)
-    out['rounds'] = out['spoils'] = out['even'] = 1
+    out['relief'] = 1                                          # the rules new games are begun with (the same file's RELIEF, ROUNDS, SPOILS, EVEN, BOND)
+    out['rounds'] = out['spoils'] = out['even'] = out['bond'] = 1
     out['cards'] = integer(body, 'cards', 0, 120, 1)           # the row of the card sets (the same file)
     if out['cards'] not in referee.CARDS:
         raise Bad(400, 'bad cards')
@@ -1465,7 +1465,7 @@ def begin(r, seats, now):
         _beats[(r['id'], moves[old])] = t
     _db.executemany('INSERT INTO seats (room_id, seat, kind, version, name, color) VALUES (?,?,?,?,?,?)', bots)
     conf = json.loads(r['config'])
-    conf = {**table_rules(conf), **({'teams': teams} if teams else {}), 'rounds': 1, 'spoils': 1, 'even': 1, 'kind': conf['kind'], 'map': conf['map'], 'mode': conf['mode'], 'growth': conf.get('growth', 3), 'cards': conf.get('cards', 1), 'relief': 1, 'edition': referee.EDITION, 'public': bool(conf.get('public')), 'owner': moves.get(0, 0), 'seats': [{k: x[k] for k in ('kind', 'net', 'name', 'color', 'bot') if isinstance(x.get(k), str)} for x in seats]}
+    conf = {**table_rules(conf), **({'teams': teams} if teams else {}), 'rounds': 1, 'spoils': 1, 'even': 1, 'bond': 1, 'kind': conf['kind'], 'map': conf['map'], 'mode': conf['mode'], 'growth': conf.get('growth', 3), 'cards': conf.get('cards', 1), 'relief': 1, 'edition': referee.EDITION, 'public': bool(conf.get('public')), 'owner': moves.get(0, 0), 'seats': [{k: x[k] for k in ('kind', 'net', 'name', 'color', 'bot') if isinstance(x.get(k), str)} for x in seats]}
     led = bool(LED and _judge)
     if led:
         conf = led_config(conf, conf)
@@ -2152,7 +2152,7 @@ def led(r):
 
 def led_config(conf, room):
     """what a led room keeps of its description, checked: can this game be played?"""
-    conf = dict(conf, led=True, edition=referee.EDITION, growth=integer(conf, 'growth', 0, 103, 3), cards=integer(conf, 'cards', 0, 120, 1), relief=1, rounds=1, spoils=1, even=1)      # what there is: referee.describe (GROWTHS, CARDS)
+    conf = dict(conf, led=True, edition=referee.EDITION, growth=integer(conf, 'growth', 0, 103, 3), cards=integer(conf, 'cards', 0, 120, 1), relief=1, rounds=1, spoils=1, even=1, bond=1)      # what there is: referee.describe (GROWTHS, CARDS)
     if conf.get('clock') not in (None, 0) + clock.CHOICES:
         raise Bad(400, 'bad rules')
     teams, seats = conf.get('teams'), conf.get('seats')

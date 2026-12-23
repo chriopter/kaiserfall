@@ -276,7 +276,7 @@ impl Table {
             let n = self.plays.len();
             Session::scenario(map, self.seed, vec![false; n], vec![None; n], idle).expect("a start position").game
         } else { let mut g = Game::new(map, self.seed, self.team.len()); g.team = self.team.clone(); g };
-        g.log = None; g.growth = self.growth; g.series = self.series; g.rounds = true; g.relief = true; g.spoils = std::env::var_os("OLD_RULES").is_none();
+        g.log = None; g.growth = self.growth; g.series = self.series; g.rounds = true; g.relief = true; g.spoils = std::env::var_os("OLD_RULES").is_none(); g.bond = g.spoils;
         g
     }
 }

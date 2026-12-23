@@ -208,6 +208,9 @@ pub struct Game<'a> {
     /// a land taken needs one army to move in, not as many as rolled, and who drives an enemy out may trade a set at once, with fewer
     /// than five cards too (games begun since 2026-12-17)
     pub spoils: bool,
+    /// allies do not stand in each other's way (games begun since 2026-12-23; `share`, `around`): a continent that is all theirs
+    /// brings its bonus, divided by the lands each holds, and one land of an ally's may be crossed by an attack or a march
+    pub bond: bool,
     /// the rounds played to the end, where they are counted
     pub round: u32,
     /// per seat the side it fights for: seats of one side do not attack each other and win together. Everybody for
@@ -240,7 +243,7 @@ impl<'a> Game<'a> {
         let mut g = Game {
             map, players, owner: vec![0; n], armies: vec![1; n], alive: vec![true; players], hands: vec![vec![]; players],
             deck: vec![], kinds: vec![], cards: 0, trades: 0, cur: 0, turns: 0, winner: NONE, rng: Rng(seed),
-            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, series: 0, relief: false, rounds: false, spoils: false, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
+            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, series: 0, relief: false, rounds: false, spoils: false, bond: false, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
         };
         let mut order: Vec<u8> = (0..n as u8).collect();
         g.rng.shuffle(&mut order);
@@ -281,8 +284,42 @@ impl<'a> Game<'a> {
         self.owner.iter().filter(|&&o| o == p).count() as u32
     }
 
-    pub fn owns_continent(&self, p: u8, c: usize) -> bool {
-        self.map.cont_terr[c].iter().all(|&t| self.owner[t as usize] == p)
+    /// continent `c` is all his; with `bond` all his side's
+    pub fn owns_continent(&self, p: u8, c: usize) -> bool { self.held(p, c) == self.map.cont_terr[c].len() }
+
+    /// how many lands of continent `c` count for him: his own, with `bond` his allies' too
+    pub fn held(&self, p: u8, c: usize) -> usize {
+        self.map.cont_terr[c].iter().filter(|&&t| { let o = self.owner[t as usize]; o == p || self.bond && !self.foe(p, o) }).count()
+    }
+
+    /// what continent `c` brings seat `p`: the bonus of a whole one. Held by several allies it is divided by the lands of each,
+    /// rounded down, and what is left over goes to who holds most of it (of equals the first seat): the sum stays the bonus
+    /// (web/static/game-core.js bonusShare() is the same)
+    pub fn share(&self, p: u8, c: usize) -> u32 {
+        if !self.owns_continent(p, c) { return 0; }
+        let (all, bonus) = (self.map.cont_terr[c].len() as u64, self.grown(self.map.bonus[c]) as u64);
+        let mut lands = [0u64; 9];
+        for &t in &self.map.cont_terr[c] { lands[self.owner[t as usize] as usize] += 1; }
+        let most = (0..9).rev().max_by_key(|&q| lands[q]).unwrap();
+        let part = |q: usize| bonus * lands[q] / all;
+        (part(p as usize) + if most == p as usize { bonus - (0..9).map(part).sum::<u64>() } else { 0 }) as u32
+    }
+
+    /// seat `o` fights on the side of `p`, and is another
+    fn friend(&self, p: u8, o: u8) -> bool { o != p && !self.foe(p, o) }
+
+    /// the lands p's armies in `t` get to: the neighbours; with `bond` also what lies beyond one land of an ally's
+    pub fn around(&self, p: u8, t: usize) -> std::borrow::Cow<'a, [u8]> {
+        let map: &'a Map = self.map;
+        let near: &'a [u8] = &map.adj[t];
+        if !self.bond || !near.iter().any(|&x| self.friend(p, self.owner[x as usize])) { return near.into(); }
+        let mut all = near.to_vec();
+        for &x in near {
+            if !self.friend(p, self.owner[x as usize]) { continue; }
+            for &o in &map.adj[x as usize] { if o as usize != t && !all.contains(&o) { all.push(o); } }
+        }
+        all.sort_unstable();
+        all.into()
     }
 
     /// the rounds played so far
@@ -300,7 +337,7 @@ impl<'a> Game<'a> {
 
     pub fn reinforcements(&self, p: u8) -> u32 {
         let mut n = std::cmp::max(3, self.count(p) / 3);
-        for c in 0..self.map.bonus.len() { if self.owns_continent(p, c) { n += self.grown(self.map.bonus[c]); } }
+        for c in 0..self.map.bonus.len() { n += self.share(p, c); }
         n
     }
 
@@ -315,7 +352,7 @@ impl<'a> Game<'a> {
     }
 
     fn has_enemy(&self, t: usize) -> bool {
-        self.map.adj[t].iter().any(|&o| self.foe(self.owner[t], self.owner[o as usize]))
+        self.around(self.owner[t], t).iter().any(|&o| self.foe(self.owner[t], self.owner[o as usize]))
     }
 
     // --- cards ---
@@ -367,13 +404,14 @@ impl<'a> Game<'a> {
 
     // === computer player ===
     /// the continent a player works on: the one it owns the largest part of and not yet all. With sides none that an ally
-    /// holds a part of: nobody takes it from him, so it would never be whole (the seats each for himself: nothing changes)
+    /// holds a part of: nobody takes it from him, so it would never be whole (the seats each for himself: nothing changes).
+    /// With `bond` an ally's lands count, for it need not be in one hand
     fn target(&self, p: u8) -> usize {
         let (mut best, mut bs) = (0usize, -1i64);
         for c in 0..self.map.bonus.len() {
-            if self.map.cont_terr[c].iter().any(|&t| { let o = self.owner[t as usize]; o != p && !self.foe(p, o) }) { continue; }
+            if !self.bond && self.map.cont_terr[c].iter().any(|&t| { let o = self.owner[t as usize]; o != p && !self.foe(p, o) }) { continue; }
             let all = self.map.cont_terr[c].len() as i64;
-            let own = self.map.cont_terr[c].iter().filter(|&&t| self.owner[t as usize] == p).count() as i64;
+            let own = self.held(p, c) as i64;
             if own == all { continue; }
             let score = (own * 1000 + 150 * self.map.bonus[c] as i64) / all;
             if score > bs { bs = score; best = c; }
@@ -390,7 +428,7 @@ impl<'a> Game<'a> {
         for t in 0..self.owner.len() {
             if self.owner[t] != p || !self.has_enemy(t) { continue; }
             let (mut threat, mut weakest, mut in_target, mut foes) = (0u32, u32::MAX, self.map.cont[t] as usize == target, 0u32);
-            for &o in &self.map.adj[t] {
+            for &o in self.around(p, t).iter() {
                 let o = o as usize;
                 if !self.foe(p, self.owner[o]) { continue; }
                 threat += self.armies[o]; weakest = weakest.min(self.armies[o]); foes += 1;
@@ -515,7 +553,7 @@ impl<'a> Game<'a> {
                 };
                 if self.notes.is_some() { self.watch_more(p, target, conquered, (from, to), go); }
                 if !go { break; }
-                let others = self.map.adj[from].iter().any(|&o| o as usize != to && self.foe(p, self.owner[o as usize]));
+                let others = self.around(p, from).iter().any(|&o| o as usize != to && self.foe(p, self.owner[o as usize]));
                 let keep = if others { std::cmp::max(1, self.armies[from] / 3) } else { 1 };
                 let foe = self.owner[to] as usize;
                 if !self.roll(from, to, keep) { continue; }
@@ -562,8 +600,8 @@ impl<'a> Game<'a> {
         if let Some(deep) = net.and_then(|n| n.deep.as_ref()) { return self.deep_attack(p, target, conquered, false, deep); }
         for a in 0..self.owner.len() {
             if self.owner[a] != p || self.armies[a] < (if net.is_some() { 2 } else { 3 }) { continue; }
-            for i in 0..self.map.adj[a].len() {
-                let d = self.map.adj[a][i] as usize;
+            for &d in self.around(p, a).iter() {
+                let d = d as usize;
                 if !self.foe(p, self.owner[d]) { continue; }
                 let score = match net {
                     // the neural player: every attack it scores above 0 is a candidate
@@ -597,7 +635,7 @@ impl<'a> Game<'a> {
         let mut i = 0;
         while i < queue.len() {
             let t = queue[i];
-            for &o in &self.map.adj[t] {
+            for &o in self.around(p, t).iter() {
                 let o = o as usize;
                 if self.owner[o] == p && dist[o] == u32::MAX { dist[o] = dist[t] + 1; queue.push(o); }
             }
@@ -607,7 +645,7 @@ impl<'a> Game<'a> {
         let mut out = vec![];
         for t in 0..n {
             if movable[t] == 0 { continue; }
-            if let Some(&next) = self.map.adj[t].iter().find(|&&o| self.owner[o as usize] == p && dist[o as usize] + 1 == dist[t]) {
+            if let Some(&next) = self.around(p, t).iter().find(|&&o| self.owner[o as usize] == p && dist[o as usize] + 1 == dist[t]) {
                 out.push((t, next as usize, movable[t]));
             }
         }

@@ -610,14 +610,14 @@ function refresh() {
   document.querySelector('#bonus-map .grow').textContent = [!growth ? $t`Die Boni bleiben gleich.` : !more ? (every ? $t`Boni wachsen alle ${every} Runden um 1.` : $t`Boni wachsen jede Runde um 1.`) : cards ? $t`Boni wachsen jede Runde um ${more} %.` : $t`Boni und Kartensätze wachsen jede Runde um ${more} %.`,
     cards === NO_CARDS ? $t`Ohne Karten: Niemand zieht oder tauscht welche.` : sets ? $t`Kartensätze: 5, mit jedem Satz +${sets} %.` : cards ? $t`Kartensätze: ${[0, 1, 2, 3, 4, 5].map(n => setWorth(cards, n)).join(' ') + ' …'}` : ''].join(' ');
   $('continents').innerHTML = G.CONTINENTS.map((k, ci) => {
-    const holder = state.players.find(p => p.alive && G.ownsContinent(state, p.id, ci));
+    const all = G.holderOf(state, ci), holder = all && state.players[all.id], who = all?.shared ? holder.union : holder?.name;      // allies hold it together: their side's name
     if (holder && holders[ci] !== holder.id && holders[ci] !== undefined) {
       claims.add(state, ci, holder.color, performance.now());
-      UI.toast({ icon: 'notice-group', text: $t`${holder.name}: ${k.name} vollständig (+${worth(ci)})`, color: holder.color, kind: 'group', terr: state.terr.find(t => t.cont === ci)?.id });
+      UI.toast({ icon: 'notice-group', text: $t`${who}: ${k.name} vollständig (+${worth(ci)})`, color: holder.color, kind: 'group', terr: state.terr.find(t => t.cont === ci)?.id });
     } else if (!holder && holders[ci] !== null && holders[ci] !== undefined)
       UI.toast({ icon: 'bad', text: $t`${k.name} ist nicht mehr in einer Hand`, color: state.players[holders[ci]]?.color, kind: 'group' });
     holders[ci] = holder ? holder.id : null;
-    return `<div class="${holder ? 'held' : 'free'}" style="--land:${zoneColour(ci) || '#8b929a'}"><i></i><b>+${worth(ci)}</b><span class="words">${k.name}${holder ? `<small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v9c0 5-4 8-8 10-4-2-8-5-8-10z"/></svg>${esc(holder.person || holder.name)}</small>` : ''}</span></div>`;
+    return `<div class="${holder ? 'held' : 'free'}" style="--land:${zoneColour(ci) || '#8b929a'}"><i></i><b>+${worth(ci)}</b><span class="words">${k.name}${holder ? `<small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v9c0 5-4 8-8 10-4-2-8-5-8-10z"/></svg>${esc(all.shared ? who : holder.person || holder.name)}</small>` : ''}</span></div>`;
   }).join('');
   if (bonusOn) tintBonuses();                          // somebody has won or lost a whole group meanwhile
   const winner = state.players[state.winner], team = winner?.side && winner.union;
@@ -868,7 +868,7 @@ function select(tid) {
   chosen = follow = null;
   selected = tid; targets = new Set();
   if (tid === null) return;
-  if (state.phase === 'attack') state.terr[tid].adj.forEach(o => { const p = state.terr[o].owner; if (p !== state.cur && !G.ally(state, state.cur, p)) targets.add(o); });
+  if (state.phase === 'attack') G.around(state, tid).forEach(o => { const p = state.terr[o].owner; if (p !== state.cur && !G.ally(state, state.cur, p)) targets.add(o); });
   if (state.phase === 'fortify') targets = G.reachable(state, tid);
 }
 
@@ -1410,7 +1410,7 @@ let bonusOn = false, bonusSheets = [], bonusTint = [], bonusAt = [], bonusEdge =
 const edges = new Zones($('bonus-edge')), TONES = ['#6a8db0', '#bf9f63', '#5aa394', '#a37bab', '#8fae5e', '#bd7f66', '#7f8fc0'];
 let bonusTone = [];
 /** colour means that somebody has the whole group: his own; a free one is grey */
-function zoneColour(c) { const holder = state.players.find(p => p.alive && G.ownsContinent(state, p.id, c)); return holder ? holder.color : ''; }
+function zoneColour(c) { const holder = G.holderOf(state, c); return holder ? state.players[holder.id].color : ''; }
 /** the board without armies and numbers, the lands in their groups' tones; or as the game has it */
 function bareBoard() {
   if (!board?.terr) return;                            // the board is still being made: paintLand() comes back to it
@@ -1628,7 +1628,7 @@ async function playOn() {
 
 /** the armies in hand, scattered by chance over the own lands at the front (no front: over all) */
 async function scatter() {
-  const game = state, own = G.owned(state, state.cur), front = own.filter(t => t.adj.some(o => state.terr[o].owner !== state.cur && !G.ally(state, state.cur, state.terr[o].owner))), pool = front.length ? front : own, share = new Map();
+  const game = state, own = G.owned(state, state.cur), front = own.filter(t => [...G.around(state, t.id)].some(o => state.terr[o].owner !== state.cur && !G.ally(state, state.cur, state.terr[o].owner))), pool = front.length ? front : own, share = new Map();
   for (let i = state.left; i > 0; i--) { const t = pool[Math.floor(Math.random() * pool.length)]; share.set(t, (share.get(t) || 0) + 1); }
   for (const [t, n] of share) {
     if (state !== game || !myTurn() || state.phase !== 'reinforce' || !await G.place(state, t.id, n) || state !== game) break;

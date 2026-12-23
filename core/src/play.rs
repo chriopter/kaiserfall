@@ -278,7 +278,7 @@ impl<'a> Session<'a> {
         let mut game = Game {
             map, players, owner: vec![sides as u8; n], armies: vec![NEUTRAL_ARMIES; n], alive: vec![true; players], hands: vec![vec![]; players],
             deck: vec![], kinds: vec![], cards: 0, trades: 0, cur: 0, turns: 0, winner: NONE, rng: Rng(seed),
-            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, series: 0, relief: false, rounds: false, spoils: false, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
+            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, series: 0, relief: false, rounds: false, spoils: false, bond: false, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
         };
         for &(t, side, armies) in &map.holders { game.owner[t as usize] = side; game.armies[t as usize] = armies; }
         if let Some(side) = (0..sides).find(|&s| !garrison[s] && game.count(s as u8) == 0) { return Err(format!("side {} holds nothing", side)); }
@@ -422,7 +422,7 @@ impl<'a> Session<'a> {
         let (from, to) = (self.terr(from)?, self.terr(to)?);
         if self.game.owner[from] != p { return Err(Reject::NotOwner); }
         if !self.game.foe(p, self.game.owner[to]) { return Err(Reject::NotEnemy); }
-        if !self.game.map.adj[from].contains(&(to as u8)) { return Err(Reject::NotAdjacent); }
+        if !self.game.around(p, from).contains(&(to as u8)) { return Err(Reject::NotAdjacent); }
         if self.game.armies[from] < 2 { return Err(Reject::TooFewArmies); }
         Ok(())
     }
@@ -492,13 +492,13 @@ impl<'a> Session<'a> {
         true
     }
 
-    /// `n` armies march from an own territory into an adjacent own one
+    /// `n` armies march from an own territory into an adjacent own one (Game::bond: or the next beyond an ally's)
     pub fn fortify(&mut self, from: usize, to: usize, n: u32) -> Result<u32, Reject> {
         let p = self.mine()?;
         if self.phase != Phase::Fortify { return Err(Reject::WrongPhase); }
         let (from, to) = (self.terr(from)?, self.terr(to)?);
         if self.game.owner[from] != p || self.game.owner[to] != p { return Err(Reject::NotOwner); }
-        if !self.game.map.adj[from].contains(&(to as u8)) { return Err(Reject::NotAdjacent); }
+        if !self.game.around(p, from).contains(&(to as u8)) { return Err(Reject::NotAdjacent); }
         if n == 0 || n > self.movable[from] { return Err(Reject::BadAmount); }
         self.game.armies[from] -= n;
         self.game.armies[to] += n;
@@ -597,7 +597,7 @@ impl<'a> Session<'a> {
             copy.place(p, self.left, target);
             let (t, n) = match copy.log.as_ref().and_then(|l| l.first()) { Some(&Event::Place { t, n, .. }) => (t as usize, n), _ => (g.owned(p)[0] as usize, self.left) };
             let (mut threat, mut weakest, mut in_target) = (0u32, u32::MAX, g.map.cont[t] as usize == target);
-            for &o in &g.map.adj[t] {
+            for &o in g.around(p, t).iter() {
                 let o = o as usize;
                 if !g.foe(p, g.owner[o]) { continue; }
                 threat += g.armies[o]; weakest = weakest.min(g.armies[o]);
@@ -612,7 +612,7 @@ impl<'a> Session<'a> {
                 Some((a, d)) => {
                     let foe = g.owner[d];
                     let c = g.map.cont[d] as usize;
-                    let own = g.map.cont_terr[c].iter().filter(|&&x| g.owner[x as usize] == p).count();
+                    let own = g.held(p, c);
                     let why = if g.count(foe) == 1 { Why::FinishPlayer } else if g.owns_continent(foe, c) { Why::BreaksBonus }
                         else if own + 1 == g.map.cont_terr[c].len() { Why::CompletesGroup } else if c == target { Why::TargetGroup } else { Why::WeakNeighbour };
                     Ok(Hint { cmd: Cmd::Attack(a, d), why, a: g.armies[a], d: g.armies[d], n: 0, odds: None })
@@ -782,7 +782,7 @@ impl<'a> Game<'a> {
         Game {
             map: self.map, players: self.players, owner: self.owner.clone(), armies: self.armies.clone(), alive: self.alive.clone(),
             hands: self.hands.clone(), deck: self.deck.clone(), kinds: self.kinds.clone(), cards: self.cards, trades: self.trades,
-            cur: self.cur, turns: self.turns, winner: self.winner, rng: Rng(self.rng.0), nets: self.nets.clone(), council: vec![None; self.players], plan: None, max_turns: self.max_turns, growth: self.growth, series: self.series, relief: self.relief, rounds: self.rounds, spoils: self.spoils, round: self.round, team: self.team.clone(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
+            cur: self.cur, turns: self.turns, winner: self.winner, rng: Rng(self.rng.0), nets: self.nets.clone(), council: vec![None; self.players], plan: None, max_turns: self.max_turns, growth: self.growth, series: self.series, relief: self.relief, rounds: self.rounds, spoils: self.spoils, bond: self.bond, round: self.round, team: self.team.clone(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
         }
     }
 }
@@ -899,7 +899,7 @@ impl<'a> Session<'a> {
             None => b.push(0),
         }
         let sides = g.team.iter().enumerate().any(|(p, &t)| t != p as u8);
-        let bonus = g.growth | g.series << 8 | (g.relief as u32) << 16 | (g.rounds as u32) << 17 | (g.spoils as u32) << 18;
+        let bonus = g.growth | g.series << 8 | (g.relief as u32) << 16 | (g.rounds as u32) << 17 | (g.spoils as u32) << 18 | (g.bond as u32) << 20;
         if bonus != 0 || sides { b.extend(bonus.to_le_bytes()); }
         if g.rounds { b.extend(g.round.to_le_bytes()); }
         if sides { b.extend(&g.team); }
@@ -946,14 +946,14 @@ impl<'a> Session<'a> {
         } else { None };
         // the growth stands at the end, and only when there is one: games from before it load as they are
         let bonus = if r.at < bytes.len() { r.u32()? } else { 0 };
-        let (growth, series, relief, rounds, spoils) = (bonus & 255, bonus >> 8 & 255, bonus >> 16 & 1 == 1, bonus >> 17 & 1 == 1, bonus >> 18 & 1 == 1);      // the cards' row in the next byte, then the relief, the counted rounds, the spoils
-        if chosen(bonus) != (growth, series) || bonus >> 19 != 0 || right && !spoils { return Err("bad growth".into()); }
+        let (growth, series, relief, rounds, spoils, bond) = (bonus & 255, bonus >> 8 & 255, bonus >> 16 & 1 == 1, bonus >> 17 & 1 == 1, bonus >> 18 & 1 == 1, bonus >> 20 & 1 == 1);      // the cards' row in the next byte, then the relief, the counted rounds, the spoils, the bond
+        if chosen(bonus) != (growth, series) || bonus & !0x17_ffff != 0 || right && !spoils { return Err("bad growth".into()); }
         let round = if rounds { r.u32()? } else { 0 };
         // then the sides, when there are any
         let team: Vec<u8> = if r.at < bytes.len() { (0..players).map(|_| r.u8()).collect::<Result<_, _>>()? } else { (0..players as u8).collect() };
         if team.iter().any(|&t| t as usize >= players) { return Err("bad sides".into()); }
         if r.at != bytes.len() { return Err("the saved game is too long".into()); }
-        let mut game = Game { map, players, owner, armies, alive, hands, deck, kinds, cards, trades, cur, turns, winner, rng: Rng(rng), nets: vec![None; players], council: vec![None; players], plan: None, max_turns, growth, series, relief, rounds, spoils, round, team, log: Some(vec![]), rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None };
+        let mut game = Game { map, players, owner, armies, alive, hands, deck, kinds, cards, trades, cur, turns, winner, rng: Rng(rng), nets: vec![None; players], council: vec![None; players], plan: None, max_turns, growth, series, relief, rounds, spoils, bond, round, team, log: Some(vec![]), rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None };
         for (seat, net) in nets.into_iter().enumerate().take(players) { game.nets[seat] = net; }
         Ok(Session { game, human, phase, left, placed, conquered, pending, last, spoils: right, movable, relieved, neutral })
     }
@@ -1625,7 +1625,7 @@ A 0 1\nA 1 2\nA 2 3\nA 3 4\nA 4 5\nA 5 6\nA 0 6\nA 1 5\nS 0 Rom\nS 1 Karthago mi
         for seed in 1..=60u64 {
             let mut s = Session::new(&map, seed, vec![false; 3], vec![None; 3]);
             let plain = s.save();
-            s.game.team = vec![0, 1, 1];
+            s.game.team = vec![0, 1, 1]; s.game.bond = seed % 2 == 0;
             assert!(s.save().len() == plain.len() + 4 + 3);
             assert_eq!(Session::load(&map, &s.save(), vec![None; 3]).unwrap().game.team, vec![0, 1, 1]);
             let (g, mut turns) = (&mut s.game, 0);
@@ -1638,6 +1638,40 @@ A 0 1\nA 1 2\nA 2 3\nA 3 4\nA 4 5\nA 5 6\nA 0 6\nA 1 5\nS 0 Rom\nS 1 Karthago mi
             }
             assert!((0..3).all(|p| !g.alive[p] || !g.foe(g.winner, p as u8)) || g.turns >= g.max_turns);
         }
+    }
+
+    /// the bond: a continent held by allies brings its bonus once, divided by their lands; an ally's land is crossed, two are not
+    #[test]
+    fn allies_do_not_block_each_other() {
+        let map = map();
+        let mut s = Session::new(&map, 3, vec![true, false, false, false], vec![None; 4]);
+        s.game.team = vec![0, 0, 2, 0];
+        for o in s.game.owner.iter_mut() { *o = 2; }
+        let c = (0..map.bonus.len()).max_by_key(|&c| map.cont_terr[c].len()).unwrap();
+        let lands = &map.cont_terr[c];
+        for (i, &t) in lands.iter().enumerate() { s.game.owner[t as usize] = if i % 4 == 3 { 1 } else { 0 }; }
+        let of = |s: &Session, p| (s.game.owns_continent(p, c), s.game.share(p, c));
+        assert_eq!((of(&s, 0), of(&s, 1)), ((false, 0), (false, 0)));
+        s.game.bond = true;
+        let (a, b, all, k) = (of(&s, 0), of(&s, 1), lands.len() as u32, (lands.len() / 4) as u32);
+        assert!(a.0 && b.0 && a.1 + b.1 == map.bonus[c] && b.1 == map.bonus[c] * k / all);
+        assert_eq!((of(&s, 3), of(&s, 2)), ((true, 0), (false, 0)));      // an ally without a land there gets nothing of it
+        let mut t = Session::load(&map, &s.save(), vec![None; 4]).unwrap();
+        assert!(t.game.bond && t.hash() == s.hash());
+        // from - ally - foe: across one land, not two
+        let (from, by, to) = (0..42).flat_map(|x| map.adj[x].iter().map(move |&y| (x, y as usize))).flat_map(|(x, y)| map.adj[y].iter().map(move |&z| (x, y, z as usize)))
+            .find(|&(x, _, z)| x != z && !map.adj[x].contains(&(z as u8))).unwrap();
+        for o in t.game.owner.iter_mut() { *o = 1; }
+        t.game.owner[from] = 0; t.game.owner[to] = 2; t.game.armies[from] = 9;
+        t.phase = Phase::Attack; t.left = 0;
+        assert_eq!(t.check_attack(from, to), Ok(()));
+        t.game.bond = false; assert_eq!(t.check_attack(from, to), Err(Reject::NotAdjacent)); t.game.bond = true;
+        let far = (0..42).find(|&f| f != from && !t.game.around(0, from).contains(&(f as u8))).unwrap();
+        t.game.owner[far] = 2; assert_eq!(t.check_attack(from, far), Err(Reject::NotAdjacent));
+        for x in 0..42 { if map.adj[from].contains(&(x as u8)) { t.game.owner[x] = 2; } }      // enemies all round: no way through them
+        assert_eq!(t.check_attack(from, to), Err(Reject::NotAdjacent));
+        t.game.owner[by] = 1; t.game.owner[to] = 0; t.phase = Phase::Fortify; t.movable[from] = 8;
+        assert_eq!(t.fortify(from, to, 3), Ok(3));
     }
 
     /// the growth: nothing in the first round, five per cent more each round after; saved and loaded; none: as ever

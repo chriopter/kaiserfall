@@ -879,7 +879,7 @@ def tables(tmp):
         return {'Cookie': r.getheader('Set-Cookie').split(';')[0], 'X-Bollwerk': '1'}
     ip = fresh_ip()
     st, d, r, _ = call('POST', '/api/rooms', {'lobby': True, 'map': 'welt', 'name': 'Ada', 'bots': ['zero', 'b', 'c', 'd', 'e']}, ip=ip)
-    ok(st == 200 and d['room']['config'] == {'lobby': True, 'public': False, 'kind': 'live', 'mode': 'random', 'map': 'welt', 'max': 6, 'bots': ['zero', 'b', 'c', 'd', 'e'], 'growth': 3, 'cards': 1, 'relief': 1, 'rounds': 1, 'spoils': 1, 'even': 1, 'edition': 4} and len(d['room']['seats']) == 1, 'a table has its creator and nobody else')
+    ok(st == 200 and d['room']['config'] == {'lobby': True, 'public': False, 'kind': 'live', 'mode': 'random', 'map': 'welt', 'max': 6, 'bots': ['zero', 'b', 'c', 'd', 'e'], 'growth': 3, 'cards': 1, 'relief': 1, 'rounds': 1, 'spoils': 1, 'even': 1, 'bond': 1, 'edition': 4} and len(d['room']['seats']) == 1, 'a table has its creator and nobody else')
     rid, ada = d['room']['id'], cookie(r)
     act = lambda what, body, who=None, at=ip: call('POST', '/api/rooms/%s/%s' % (rid, what), body, headers=who, ip=at)
     ok(rid not in call('GET', '/api/rooms?limit=100')[3].decode(), 'it is in no list')

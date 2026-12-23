@@ -58,11 +58,16 @@ impl<'a> Game<'a> {
                 if self.map.adj[t].iter().any(|&x| self.owner[x as usize] == me) { s.touch[o] += self.armies[t] as u64; }
             } else if o == me as usize { s.top = s.top.max(self.armies[t]); s.fronts += self.has_enemy(t) as u32; }
         }
+        // with `bond` a continent counts by what the whole side has of it
+        if self.bond {
+            let own = s.of;
+            for p in 0..self.players.min(8) { for q in 0..self.players.min(8) { if self.friend(p as u8, q as u8) { for c in 0..32 { s.of[p][c] += own[q][c]; } } } }
+        }
         for p in 0..self.players {
             s.all += s.armies[p];
             if !self.alive[p] { continue; }
             let mut n = std::cmp::max(3, s.lands[p] / 3);
-            for (c, lands) in self.map.cont_terr.iter().enumerate().take(32) { if s.of[p][c] as usize == lands.len() { n += self.grown(self.map.bonus[c]); } }
+            for (c, lands) in self.map.cont_terr.iter().enumerate().take(32) { if s.of[p][c] as usize == lands.len() { n += self.share(p as u8, c); } }
             s.income[p] = n; s.incomes += n;
             if !self.foe(me, p as u8) { continue; }
             s.foes += 1;
@@ -124,7 +129,7 @@ impl<'a> Game<'a> {
             let at = open[i] as usize; len -= 1; open[i] = open[len];
             done[at] = true;
             if at != t && way[at] <= force { near += 1.0; }
-            for &o in &self.map.adj[at] {
+            for &o in self.around(s.me, at).iter() {
                 let o = o as usize;
                 if done[o] || !self.foe(s.me, self.owner[o]) { continue; }
                 let w = way[at] + cost(o);
@@ -138,7 +143,7 @@ impl<'a> Game<'a> {
         for o in 0..n {
             let (his, c) = (self.owner[o] as usize, self.map.cont[o] as usize & 31);
             if his == me || (taken && o == t) { continue; }
-            if !self.foe(s.me, his as u8) { closed[c] = true; continue; }
+            if !self.foe(s.me, his as u8) { closed[c] |= !self.bond; continue; }
             let k = cost(o);
             out[his] += k; whole[c] += k;
             if way[o] == f32::INFINITY { shut[his] = true; closed[c] = true; continue; }
@@ -321,7 +326,7 @@ impl<'a> Game<'a> {
     fn see_place(&self, s: &Sums, t: usize, target: usize, phase: u8, n: u32, conquered: bool, x: &mut [f32]) {
         let (me, c) = (s.me as usize, self.map.cont[t] as usize);
         let (mut threat, mut weakest, mut strongest, mut foes, mut near, mut last, mut broken, mut weak, mut top) = (0u64, u32::MAX, 0u32, 0u32, c == target, false, false, false, false);
-        for &o in &self.map.adj[t] {
+        for &o in self.around(s.me, t).iter() {
             let o = o as usize;
             if !self.foe(s.me, self.owner[o]) { continue; }
             let (his, k) = (self.owner[o] as usize, self.map.cont[o] as usize);
@@ -334,7 +339,7 @@ impl<'a> Game<'a> {
         // the continent it could take best from here, and the enemy it could best drive out
         let (mut take, mut prey) = ((-1.0f32, 0usize), (-1.0f32, 0usize));
         let (mut round, mut friends, mut own_next, mut closes) = (0u32, 0u64, 0u32, false);
-        for &o in &self.map.adj[t] {
+        for &o in self.around(s.me, t).iter() {
             let o = o as usize;
             if self.owner[o] == s.me { friends += self.armies[o] as u64; own_next += 1; continue; }
             if !self.foe(s.me, self.owner[o]) { continue; }
@@ -509,7 +514,7 @@ impl<'a> Game<'a> {
         let mut v = vec![];
         for a in 0..self.owner.len() {
             if self.owner[a] != p || self.armies[a] < 2 { continue; }
-            for &d in &self.map.adj[a] { if self.foe(p, self.owner[d as usize]) { v.push((a as u8, d)); } }
+            for &d in self.around(p, a).iter() { if self.foe(p, self.owner[d as usize]) { v.push((a as u8, d)); } }
         }
         v
     }
@@ -589,7 +594,7 @@ impl<'a> Game<'a> {
     /// the last army of `to` has fallen: how many stay behind in `from` (`dice`: so many must move in)
     fn deep_keep(&mut self, from: usize, to: usize, dice: u32, target: usize, deep: &'a Deep) -> u32 {
         let p = self.owner[from];
-        let others = self.map.adj[from].iter().any(|&o| o as usize != to && self.foe(p, self.owner[o as usize]));
+        let others = self.around(p, from).iter().any(|&o| o as usize != to && self.foe(p, self.owner[o as usize]));
         if !others || self.armies[from] <= dice + 1 { return 1; }
         let his = self.owner[to];
         self.owner[to] = p; self.armies[to] = dice; self.armies[from] -= dice;
@@ -655,7 +660,7 @@ impl<'a> Game<'a> {
         for &t in &queue { dist[t] = 0; }
         // the way to the front is walked backwards: who may go from o to t. Where every way goes both ways (all our maps) that is adj itself
         let mut back: Vec<Vec<u8>> = vec![vec![]; n];
-        for (o, near) in self.map.adj.iter().enumerate() { for &t in near { back[t as usize].push(o as u8); } }
+        for o in (0..n).filter(|&o| self.owner[o] == p) { for &t in self.around(p, o).iter() { back[t as usize].push(o as u8); } }
         let mut i = 0;
         while i < queue.len() {
             let t = queue[i]; i += 1;
@@ -672,11 +677,11 @@ impl<'a> Game<'a> {
         for t in 0..n {
             if free[t] == 0 { continue; }
             if dist[t] > 1 {                                    // behind the lines: the shortest way
-                if let Some(&o) = self.map.adj[t].iter().find(|&&o| self.owner[o as usize] == p && dist[o as usize] + 1 == dist[t]) { out.push((t, o as usize, free[t])); }
+                if let Some(&o) = self.around(p, t).iter().find(|&&o| self.owner[o as usize] == p && dist[o as usize] + 1 == dist[t]) { out.push((t, o as usize, free[t])); }
                 continue;
             }
             let mut to: Vec<(u8, u8)> = if dist[t] == 0 { vec![(t as u8, t as u8)] } else { vec![] };
-            for &o in &self.map.adj[t] { if at[o as usize] != usize::MAX { to.push((t as u8, o)); } }
+            for &o in self.around(p, t).iter() { if at[o as usize] != usize::MAX { to.push((t as u8, o)); } }
             if to.is_empty() { continue; }
             let mut pick = 0;
             if to.len() > 1 {
