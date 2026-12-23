@@ -21,6 +21,7 @@ import { homes } from './homes.js';
 import { realm } from './realm.js';
 import { Earth, Ground, SHADE, HIGH, SHEET } from './earth.js';
 import { landModule } from './land.js';
+import { Rays } from './rays.js';
 import { settle, warmShadows } from './warm.js';
 
 // === curves ===
@@ -55,7 +56,7 @@ const PLACE = `
   vec3 place = vec3(cy * body.x + sy * body.z, body.y + foot, cy * body.z - sy * body.x) + vec3(aAt.x, 0.0, aAt.z);`;      // aBig: width, height, the board's height there, since when; aHue: its colour
 function thingMaterial(U, own, leafy, depth = false) {
   const cut = leafy ? { map: foliage(), alphaTest: 0.42, side: THREE.DoubleSide } : {}, m = depth ? new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, ...cut }) : leafy ? new THREE.MeshLambertMaterial({ vertexColors: true, ...cut }) : modelMaterial();
-  m.customProgramCacheKey = () => 'near-thing-2' + depth + !!leafy;
+  m.customProgramCacheKey = () => 'near-thing-3' + depth + !!leafy;
   m.onBeforeCompile = sh => {
     Object.assign(sh.uniforms, U, own);
     sh.vertexShader = THING + sh.vertexShader.replace('#include <begin_vertex>', PLACE + '\nvec3 transformed = place;\n//inside');
@@ -68,7 +69,9 @@ function thingMaterial(U, own, leafy, depth = false) {
       sh.fragmentShader = 'varying vec4 vPane; uniform float uNight;\n' + sh.fragmentShader.replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n if (vPane.w > 0.5) totalEmissiveRadiance += vec3(1.0, 0.56, 0.20) * 1.5 * uNight * step(0.42, fract(sin(dot(floor(vPane.xyz * 0.55), vec3(12.99, 78.23, 37.72))) * 43758.55));');
     }
     // a twig is lit as the crown it belongs to, from whichever side one sees it
-    if (leafy) sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_begin>', 'vec3 normal = normalize(vNormal), nonPerturbedNormal = normal;');
+    if (leafy) sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_begin>', 'vec3 normal = normalize(vNormal), nonPerturbedNormal = normal;')
+      // against the sun a leaf is lit through: warm and green, the more the nearer one looks towards it
+      .replace('#include <lights_fragment_end>', '#include <lights_fragment_end>\n#if NUM_DIR_LIGHTS > 0\n { float through = max(dot(-normalize(vViewPosition), directionalLights[0].direction), 0.0); reflectedLight.directDiffuse += diffuseColor.rgb * vec3(1.15, 1.25, 0.45) * directionalLights[0].color * (0.13 + 0.55 * through * through * through); }\n#endif');
   };
   return m;
 }
@@ -211,6 +214,7 @@ export class Near {
       { tile: 66, reach: 300, cap: 2600, shadow: false, kinds: { fence: [homes.fence(), null] }, sort: 2 },
       { tile: 9, reach: 70, cap: 9000, fine: 0, sway: 0.25, thin: 1, shadow: false, kinds: { tuft: [tuft(), null, true], bloom: [bloom(), null, true], stone: [boulder(1, 3), null, true] }, sort: 3 }];
     this.sorts = []; for (const o of sorts) { this.sorts.push(new Things(this, o)); yield; }
+    this.rays = new Rays(this); yield;
     this.patrols = new Patrols(this, this.army?.epoch || 'welt'); yield;
     this.setAnchor(0, 0); this.built = true;
   }
@@ -220,8 +224,8 @@ export class Near {
    *  picture stands until the new one is complete. hurry(): somebody is on his way */
   async prepare(renderer, scene, camera, hurry = () => false) {
     this.X ||= (await WebAssembly.instantiate(landModule(), {})).exports; this.steps ||= this._steps(); while (!this.built && !this.disposed && !this.steps.next().done) await new Promise(r => setTimeout(r, hurry() ? 0 : 12)); if (this.disposed || !this.group.parent) return;
-    const shown = this.group.visible, all = this.sorts.flatMap(s => s.meshes.flat()).filter(Boolean); this.group.visible = this.ground.mesh.visible = true; for (const m of all) m.mesh.visible = true; const bodies = Object.values(this.patrols.meshes).flat().filter(Boolean); for (const m of bodies) m.mesh.visible = true; this._castle(0, 1);
-    const done = renderer.compileAsync(this.group, camera, scene); for (const m of [...all, ...bodies]) m.mesh.visible = false; this.castle.visible = false; this.group.visible = shown; await done; if (this.disposed || !this.group.parent) return;
+    const shown = this.group.visible, all = this.sorts.flatMap(s => s.meshes.flat()).filter(Boolean); this.group.visible = this.ground.mesh.visible = true; for (const m of all) m.mesh.visible = true; const bodies = Object.values(this.patrols.meshes).flat().filter(Boolean); for (const m of bodies) m.mesh.visible = true; for (const m of this.rays.meshes) m.visible = true; this._castle(0, 1);
+    const done = renderer.compileAsync(this.group, camera, scene); for (const m of [...all, ...bodies]) m.mesh.visible = false; for (const m of this.rays.meshes) m.visible = false; this.castle.visible = false; this.group.visible = shown; await done; if (this.disposed || !this.group.parent) return;
     await settle(renderer); await warmShadows(renderer, this.group, camera, scene); await this.ground.ahead(renderer); if (this.disposed || !this.group.parent) return; this.ready = true;
   }
   setAnchor(x, z) { this.earth.setAnchor(x, z); this.group.position.set(x, 0, z); this.group.updateMatrixWorld(true); this.whole = true; for (const s of this.sorts) s.dirty = true; }
@@ -252,7 +256,7 @@ export class Near {
   /** once a frame, before the picture: the eye, how far from what it looks at; light: {sun, dir, sky} */
   tick(dt, camera, target, dist, light) {
     const down = dist < DOWN && this.ready; this.on = down; this._eye = camera.position; this.group.visible = down; this.land.ground.visible = !down;
-    if (!down) { if (this.now.d !== 1e3) { this.now = curves(1e3, 2e4); if (this.ready && !this.aside) { for (const s of this.sorts) s.hide(); this.patrols.hide(); } this._stand(null);      // aside: only for one picture (the board on the soldier's table, gfx/table.js)
+    if (!down) { if (this.now.d !== 1e3) { this.now = curves(1e3, 2e4); if (this.ready && !this.aside) { for (const s of this.sorts) s.hide(); this.patrols.hide(); this.rays.hide(); } this._stand(null);      // aside: only for one picture (the board on the soldier's table, gfx/table.js)
       this._symbols(null); } this.busy = false; return; }
     const M = this.M, c = this.now = curves(dist, M), earth = this.earth, U = this.ground.U, e = camera.position; this._symbols(c);
     if (Math.hypot(e.x - earth.anchor.x, e.z - earth.anchor.z) > Math.max(1500 / M, Math.min(1, 10 * dist))) this.setAnchor(e.x, e.z);
@@ -264,7 +268,7 @@ export class Near {
     if (light) { U.uSunDir.value.copy(light.dir); U.uSunCol.value.copy(light.sun); U.uSkyCol.value.copy(light.sky); U.uNight.value = light.night || 0; }
     camera.updateMatrixWorld(); _m.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse); this._fr.setFromProjectionMatrix(_m); this._low = this.groundY(target.x, target.z); this._room = 40 / M + (this.swift ? 0.15 * dist : 0);
     const t0_ = performance.now(); this._troops(c, e, target, dist); this._last = Math.max(this._last, Math.min(1.5, performance.now() - t0_));
-    if (!this.level || dist * M > 9000) { for (const s of this.sorts) { if (s.count || s.wait.length) s.hide(); s.share = 0; } this.busy = this.patrols.busy; return; }
+    if (!this.level || dist * M > 9000) { for (const s of this.sorts) { if (s.count || s.wait.length) s.hide(); s.share = 0; } this.rays.hide(); this.busy = this.patrols.busy; return; }
     // what stands on the ground: the tiles around the eye, made in slices
     const high = Math.max(0, e.y * M - Math.max(0, earth.height(e.x * M, e.z * M)) * c.tall * c.true - Math.max(0, earth.base.hF(e.x, e.z)) * M * c.flat), X = e.x * M, Z = e.z * M;
     const q = camera.quaternion, key = [Math.round(X / (0.5 + high * 0.04)), Math.round(Z / (0.5 + high * 0.04)), Math.round(Math.log2(high + 1) * 8), q.x.toFixed(2), q.y.toFixed(2), q.z.toFixed(2), this.level].join();
@@ -273,6 +277,7 @@ export class Near {
     // while the view zooms (swift) one sort a picture looks round and is filled, in turn; everything at once only when the anchor has moved, on which all places hang
     const all = !this.swift || this.whole; this.whole = false; for (let k = 0; k < this.sorts.length; k++) { this._turn = (this._turn + 1) % this.sorts.length; const s = this.sorts[this._turn]; if (s.share && (s.due || s.dirty)) break; }
     this.sorts.forEach((s, i) => { if (s.due && s.share && (all || i === this._turn)) { s.due = false; s.look(X, Z, s.share); } });
+    this.rays.tick(X, Z, high, moved, camera.fov);
     U.uTrees.value = this.sorts[0].share ? this.sorts[0].edge : 0; U.uHouses.value = this.sorts[1].share ? this.sorts[1].edge : 0;
     const until = performance.now() + this.slice - this._last; let more = true;
     while (more && performance.now() < until) { more = false; for (const s of this.sorts) if (s.share && s.work()) { more = true; if (performance.now() > until) break; } }
@@ -302,12 +307,12 @@ export class Near {
    *  a pixel. px: pixels a metre has in the picture */
   split(px) {
     const of = list => list.flatMap(s => s.meshes.flat()).filter(Boolean).map(m => m.mesh), [wood, homes, fences, grass] = this.sorts, sways = px > 2;
-    return { stands: [this.ground.mesh, this.castle, ...of([homes, fences]), ...sways ? [] : of([wood])].filter(Boolean), moves: [...of([grass]), ...sways ? of([wood]) : [], ...Object.values(this.patrols.meshes).flat().filter(Boolean).map(m => m.mesh)] };
+    return { stands: [this.ground.mesh, this.castle, ...of([homes, fences]), ...sways ? [] : of([wood])].filter(Boolean), moves: [...of([grass]), ...sways ? of([wood]) : [], ...Object.values(this.patrols.meshes).flat().filter(Boolean).map(m => m.mesh), ...this.rays.meshes] };
   }
   /** is there water at a place (units)? */
   wet(x, z) { const M = this.M; return this.earth.height(x * M, z * M) < 0.5 || this.earth.cover(x * M, z * M).river < 20; }
   /** right before the picture: the shadow map as the things near the anchor see it; r: its half width in units */
   shade(sun, r) { if (this.on && this.ready) { this.U.uShade.value.multiplyMatrices(sun.shadow.matrix, this.group.matrixWorld); this.U.uLift.value = r * this.M * 0.004; } }
   stats() { return { tris: this.on && this.ready ? Math.round(this.ground.tris + this.sorts.reduce((a, s) => a + s.tris, 0) + this.patrols.tris) : 0, squads: this.ready ? this.patrols.squads : 0, men: this.ready ? this.patrols.count : 0, things: this.ready ? this.sorts.map(s => s.count) : [], wait: this.ready ? this.sorts.map(s => s.wait.length) : [], M: this.M }; }
-  dispose() { this.disposed = true; this.depth.dispose(); this.castle?.material.dispose(); this.castle?.customDepthMaterial?.dispose(); this.patrols?.dispose(); this.ground?.dispose(); this.earth?.dispose(); for (const s of this.sorts || []) s.dispose(); }
+  dispose() { this.disposed = true; this.depth.dispose(); this.castle?.material.dispose(); this.castle?.customDepthMaterial?.dispose(); this.patrols?.dispose(); this.rays?.dispose(); this.ground?.dispose(); this.earth?.dispose(); for (const s of this.sorts || []) s.dispose(); }
 }

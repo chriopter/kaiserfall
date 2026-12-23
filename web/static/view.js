@@ -2264,7 +2264,7 @@ function drawScene(now, dt, idle = false) {
   ambient.tick(dt, now / 1000);
   if (board.army.dirty || bDirty) { shadowDirty ||= !nested; board.army.dirty = false; }      // (nested: the board on the table has shadows of its own, made anew when an army changes)
   sky.material.uniforms.uStars.value = low ? Math.max(near.realm.stars, dark) * near.now.true : 0; sky.material.uniforms.uNight.value = low ? dark : 0; sky.material.uniforms.uClouds.value = low ? near.now.true * near.realm.clouds : 0; sky.material.uniforms.uTime.value = now / 1000;
-  renderer.toneMappingExposure = low ? 1.06 + 0.12 * near.now.true : 1.06;
+  renderer.toneMappingExposure = low ? 1.06 + 0.24 * near.now.true : 1.06;
   const inSpace = !inPicture && !plan.on && !!planet?.opaque;
   if (!inSpace) { fitShadow(dist); if (low) { sun.shadow.updateMatrices(sun); near.shade(sun, sun.shadow.camera.right); } }
   const a2 = performance.now();
