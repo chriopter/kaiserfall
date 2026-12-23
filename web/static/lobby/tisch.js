@@ -16,7 +16,7 @@ import { LIST } from '/maps/list.js';
 import { WILD, isWorld, kindred, loadMap } from '/maps/index.js?v=10';
 import { ALLIANCES } from '/maps/alliances.js?v=1';
 import { dress, familyOf } from '/maps/families.js?v=1';
-import { SCENE, years } from './stories.js?v=49';
+import { SCENE, divide, years } from './stories.js?v=50';
 import { corner } from './corner.js?v=2';
 import { aim, photo } from '/maps/photo.js?v=8';
 import { openFilm, hasFilm, loadFilm } from '/story/film.js?v=42';
@@ -620,7 +620,7 @@ function everyMap(all, now, name, take) {
     if (wild) o.firstChild.style.backgroundImage = `url(${photo(WILD, true)})`; else { o.firstChild.alt = ''; aim(o.firstChild, x.id, { bottom: .27 }); }
     o.type = 'button'; o.title = SCENE[x.id].line || ''; o.onclick = () => { box.close(); take(x); }; if (x.id === now) o.setAttribute('aria-current', 'true'); return o;
   };
-  box.setAttribute('aria-label', $t`Alle Karten`); box.append(el('header', null, null, [el('h2', null, $t`Alle Karten`), shut]), el('div', 'maps', null, [...all].sort((a, b) => (b.id === WILD) - (a.id === WILD)).map(tile)));
+  box.setAttribute('aria-label', $t`Alle Karten`); box.append(el('header', null, null, [el('h2', null, $t`Alle Karten`), shut]), ...[false, true].flatMap(made => [made && divide(), el('div', 'maps', null, all.filter(x => !!SCENE[x.id].fiction === made).sort((a, b) => (b.id === WILD) - (a.id === WILD)).map(tile))]).filter(Boolean));
   box.onclick = e => { if (e.target === box) box.close(); }; box.onclose = () => box.remove(); document.body.append(box); box.showModal(); box.querySelector('[aria-current]')?.focus();
 }
 /** under the screen one row: three maps, the one that is played lit, and beside them the list of all and the dice */

@@ -75,9 +75,11 @@ function turn(card,id) {
   card.addEventListener('pointerenter',e => { if (e.pointerType !== 'touch') come(); }); card.addEventListener('focusin',come);
 }
 
+/** between the wars that were and the invented ones: a line across, what follows named in its middle */
+export const divide = () => el('h3','divide',null,[el('span',null,$t`Fiktive Szenarien`)]);
 /** one war after the other: its painting, at its foot years, title and one line; pointed at, its map (turn) above it the film, below the way straight to the table: begin(id); in `tools` the choice of all, real or invented wars. -> mark(the played maps): the others get a ribbon */
 export function renderStories(host,play,begin,tools) {
-  const row = el('div','stories'), cards = [];
+  const row = el('div'), cards = [];
   for (const map of LIST.filter(m => SCENE[m.id])) {
     const scene = SCENE[map.id], title = scene.title || $t(map.title), picture = el('img','poster-art');
     picture.loading = 'lazy'; picture.decoding = 'async';
@@ -102,7 +104,8 @@ export function renderStories(host,play,begin,tools) {
   let at = 0;
   const show = () => {
     word.textContent = ways[at][0];
-    row.replaceChildren(...cards.filter(([,fiction]) => ways[at][1](fiction)).map(([card]) => card));
+    const [real,made] = [false,true].map(kind => ways[at][1](kind) && el('div','stories',null,cards.filter(c => c[1] === kind).map(([card]) => card)));
+    row.replaceChildren(...[real,real && made && divide(),made].filter(Boolean));
   };
   choice.onclick = () => { at = (at + 1) % ways.length; show(); };
   show(); tools?.append(choice);

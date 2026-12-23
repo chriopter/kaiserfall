@@ -604,3 +604,6 @@ body.table { overflow-x: clip; } body.table #table { display: flex; flex-directi
 #table .options.table.bonus > .ways:has(> :nth-child(3)) { grid-area: 1 / 1 / auto / -1; grid-template-columns: repeat(5,auto); box-sizing: border-box; width: 100%; max-width: none; } #table .options.bonus:not(.own) { gap: 6px 0; }
 #table .bonus p.brings { height: 28px; margin: 0; font: 16px/1 var(--display); color: #e9dcc0; } #table .bonus p.brings .numbers { font-size: 15px; color: #ffe2a8; } #table .bonus p.brings .numbers span { justify-self: center; }
 @media (max-width: 999px) { #table .settings > .setting.wide .options.table.bonus.own { gap: 18px 0; } #table .settings > .setting.wide:has(.options.bonus) { height: auto; } #table .settings > .setting.wide .tile { height: 46px; } #table .settings > .setting.wide .options.table.bonus { position: static; width: auto; box-sizing: border-box; margin-top: 8px; } }
+
+/* the line between the wars that were and the invented ones */
+:is(#page,.maps-box) h3.divide { display: flex; align-items: center; gap: 24px; margin: 26px 0 18px; font: 400 clamp(21px,2vw,28px)/1.2 var(--display); letter-spacing: 0; text-transform: none; color: #f3d9a8; white-space: nowrap; } .divide::before, .divide::after { content: ''; flex: 1; height: 1px; background: #c9a56c99; }

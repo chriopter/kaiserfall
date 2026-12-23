@@ -3,7 +3,7 @@ import { icon, $, el, clear, api, GAME, STATUS, sidesOf, freeSeats } from '/site
 import { alone, load, openGames, surrender } from '/site/mygames.js?v=22';
 import { roomTitle } from './parties.js?v=20';
 import { crest, livery } from '/site/crest.js?v=2';
-import { renderStories, SCENE, years } from './stories.js?v=49';
+import { renderStories, SCENE, years } from './stories.js?v=50';
 import { LIST } from '/maps/list.js';
 import { aim, photo } from '/maps/photo.js?v=8';
 import { WILD, kindred } from '/maps/index.js?v=10';
