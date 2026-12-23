@@ -897,10 +897,10 @@ def tables(tmp):
     good = {'map': 'mittelmeer', 'mode': 'scenario', 'kind': 'turn', 'max': 3, 'bots': ['zero']}
     ok(act('setup', good, bea, ipb)[0] == 403 and act('setup', good)[0] == 403, 'only the creator sets it up')
     ok(act('setup', {'map': '../x'}, ada)[0] == 400 and act('setup', {'map': 'welt', 'bots': [1]}, ada)[0] == 400 and act('setup', {'map': 'welt', 'max': 2}, ada)[0] == 409, 'and not with nonsense')
-    for bonus in ((101, 103), (102, 110), (103, 120), (0, 2), (20, 0)):
+    for bonus in ((101, 103), (102, 110), (103, 120), (0, 2), (101, 5), (20, 0)):
         st, d, _, _ = act('setup', {'map': 'welt', 'growth': bonus[0], 'cards': bonus[1]}, ada)
         ok(st == 200 and (d['room']['config']['growth'], d['room']['config']['cards']) == bonus, 'its bonuses: %s %s' % bonus)
-    ok([act('setup', {'map': 'welt', k: v}, ada)[0] for k, v in (('growth', 104), ('growth', -1), ('cards', 5), ('cards', 100), ('cards', 121))] == [400] * 5, 'no other ones')
+    ok([act('setup', {'map': 'welt', k: v}, ada)[0] for k, v in (('growth', 104), ('growth', -1), ('cards', 6), ('cards', 100), ('cards', 121))] == [400] * 5, 'no other ones')
     # a world drawn by chance: the server draws it, only for who may choose the map, and gives it out as a map's file that never changes
     n_worlds = lambda: sqlite3.connect(os.path.join(tmp, 'bollwerk.db')).execute('SELECT COUNT(*) FROM worlds').fetchone()[0]
     ok(act('setup', {'map': 'zufall'}, bea, ipb)[0] == 403 and act('setup', {'map': 'zufall'})[0] == 403 and n_worlds() == 0, 'nobody else has one drawn')

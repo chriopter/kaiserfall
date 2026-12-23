@@ -966,7 +966,7 @@ impl<'a> Session<'a> {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::{net, players_for, Rng};
+    use crate::{net, players_for, Rng, NO_CARDS};
 
     fn map() -> Map { Map::parse(include_str!("../data/worldmap.txt")).unwrap() }
 
@@ -1740,13 +1740,25 @@ A 0 1\nA 1 2\nA 2 3\nA 3 4\nA 4 5\nA 5 6\nA 0 6\nA 1 5\nS 0 Rom\nS 1 Karthago mi
     #[test]
     fn the_rows_of_the_cards() {
         let map = map();
-        for (series, want) in [(1, [4, 6, 8, 10, 15, 20, 25, 30]), (2, [5; 8]), (3, [2, 2, 3, 3, 4, 4, 5, 5]), (4, [5, 10, 15, 20, 25, 30, 35, 40])] {
+        for (series, want) in [(1, [4, 6, 8, 10, 15, 20, 25, 30]), (2, [5; 8]), (3, [2, 2, 3, 3, 4, 4, 5, 5]), (4, [5, 10, 15, 20, 25, 30, 35, 40]), (NO_CARDS, [0; 8])] {
             let mut s = Session::new(&map, 9, vec![true, false, false, false], vec![None; 4]);
             s.game.growth = 10; s.game.series = series; s.game.turns = 40;
             let row: Vec<u32> = (0..8).map(|n| { s.game.trades = n; s.game.next_set() }).collect();
             assert_eq!(row, want);
             let t = Session::load(&map, &s.save(), vec![None; 4]).unwrap();
             assert_eq!((t.game.growth, t.game.series, t.save()), (10, series, s.save()));
+        }
+    }
+
+    /// a table without cards: whoever conquers draws none, nobody ever trades, and the games come to their end all the same
+    #[test]
+    fn a_game_without_cards() {
+        let map = map();
+        for seed in 1..=20 {
+            let mut g = Game::new(&map, seed, 4);
+            g.series = NO_CARDS; g.spoils = true; g.rounds = true; g.log = Some(vec![]);
+            while g.winner == NONE { g.step(); assert!(g.hands.iter().all(|h| h.is_empty())); }
+            assert!(g.trades == 0 && !g.log.as_ref().unwrap().iter().any(|e| matches!(e, Event::Trade { .. })));
         }
     }
 
@@ -1772,11 +1784,11 @@ A 0 1\nA 1 2\nA 2 3\nA 3 4\nA 4 5\nA 5 6\nA 0 6\nA 1 5\nS 0 Rom\nS 1 Karthago mi
             let t = Session::load(&map, &s.save(), vec![None; 4]).unwrap();
             assert_eq!((t.game.growth, t.game.series, t.save()), (103, series, s.save()));
         }
-        for (growth, series) in [(104, 1), (3, 5), (3, 100), (3, 201)] {
+        for (growth, series) in [(104, 1), (3, 6), (3, 100), (3, 201)] {
             s.game.growth = growth; s.game.series = series;
             assert!(Session::load(&map, &s.save(), vec![None; 4]).is_err());
         }
-        assert_eq!([0x0103, 0x0468, 0x6467, 0xffff].map(chosen), [(3, 1), (103, 4), (103, 4), (103, 200)]);
+        assert_eq!([0x0103, 0x0468, 0x6467, 0xffff].map(chosen), [(3, 1), (103, 4), (103, 5), (103, 200)]);
     }
 
     /// the last territory of a player falls: its cards are taken, five or more must be traded at once, the armies

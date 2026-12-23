@@ -1,6 +1,7 @@
 // Share the game's instruments and mix, without starting its simulation or director.
 import { $t } from '/lang/t.js';
 import { Engine } from '/sfx/engine.js?v=28';
+import { waves, wheel } from '/sfx/level.js?v=1';
 import { Tracks } from '/sfx/tracks.js?v=28';
 /** out of sight, or the tutorial plays in a window over the page: picture and music rest */
 const asleep = () => document.hidden || document.documentElement.classList.contains('tutored');
@@ -51,17 +52,18 @@ export function menuAudio(hero) {
   }
   const controls = document.createElement('div');
   controls.className = 'menu-audio';
-  function volumes() { if (context) for (const bus of ['master','music','ui']) engine.volume(bus,bus === 'ui' && !set.soundOn ? 0 : set[bus]); }
-  // one sign: a press silences all of it, the next brings it back; how loud is set in the game
+  function volumes() { if (context) for (const bus of ['master','music','ui']) engine.volume(bus,bus === 'ui' && !set.soundOn ? 0 : bus === 'ui' ? set.ui * (set.sound ?? 1) : set[bus]); }
+  // one sign: a press silences all of it, the next brings it back; the wheel over it makes all of it louder and quieter
   const box = document.createElement('div'), mute = document.createElement('button');
   box.className = 'sound'; mute.type = 'button'; mute.title = $t`Ton aus und an`; mute.setAttribute('aria-label',$t`Ton`);
-  mute.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9H7L12 5V19L7 15H3ZM15 8Q19 12 15 16M18 5Q25 12 18 19"/></svg>';
   function show() {
+    mute.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9H7L12 5V19L7 15H3Z"/>${waves(loud() ? set.master : 0,['M15 9.500Q17 12 15 14.500','M17.500 7Q21.500 12 17.500 17','M20 4.500Q26 12 20 19.500'])}</svg>`;
     mute.setAttribute('aria-pressed',String(loud()));
     box.classList.toggle('silent',!loud());
   }
   function changed() { show(); keep(); unlock(); volumes(); power(); }
   mute.onclick = () => { if (loud()) set.mute = true; else { set.mute = false; if (set.master <= .005) set.master = .65; if (!set.musicOn && !set.soundOn) set.musicOn = set.soundOn = true; } changed(); };
+  wheel(mute,() => (loud() ? set.master : 0),v => { if (v > 0) { set.mute = false; set.master = v; if (!set.musicOn && !set.soundOn) set.musicOn = set.soundOn = true; } else set.mute = true; changed(); });
   box.append(mute); controls.append(box); show();
   hero.append(controls);
   document.addEventListener('pointerdown', e => {

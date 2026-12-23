@@ -2,19 +2,20 @@
 // (a classic script, no imports; the header loads it on every page: /api/pulse `header`, menu.js; a page without the header
 //  loads it itself: <script defer src="/site/friends.js"></script>. friends.css comes along)
 //
-//   GET /api/friends/state (server/plugins/friends.py) every 15 s while the page is visible: also the sign "I am online"
+//   GET /api/friends/state (server/plugins/friends.py) every 3 s while the page is visible (15 s in a running game): also the sign "I am online"
 //     ├─▶ the button   "Freunde" under the own name on the title page, and whoever is online right below it; in the header of the other pages, in the corner of a
 //     │                table's page; none in a running game, none for guests ─▶ the list: requests, friends, last played with
 //     └─▶ the top      an invitation: a letter; a click opens it ─▶ "Beitreten" ─▶ the core's join ─▶ the table's page
 //                      a request: a slip with "Annehmen" (not in a running game)
+//     every friend at a table with a free chair: "Beitreten"; in a running game: "Zuschauen". The title page puts such tables above its menu (lobby.js)
 //   "Einladen"         to the table I sit at; without one a table is made first (as newroom.js makes it), then we go there
 //
-//   window.bollwerkFriends: { state(), refresh(), open(), close() }
+//   window.bollwerkFriends: { state(), refresh(), open(), close(), tables(), join({room}), invite(id) }; the event 'bollwerk-friends': something has changed
 (function () {
   'use strict';
   if (window.bollwerkFriends || (/[?&]embed=1(&|$)/.test(location.search) && window.parent !== window)) return;
   var L = window.bollwerkLang, $t = L.t;
-  var POLL = 15000, ROOM = /^\/([a-z]{2,24}-[a-z]{2,24}-\d{3})\/?$/;
+  var POLL = 3000, REST = 15000, ROOM = /^\/([a-z]{2,24}-[a-z]{2,24}-\d{3})\/?$/;
   var MAPS = { welt: $t`Schlacht um die Kontinente`, weltkrieg: $t`Der Erste Weltkrieg`, mittelmeer: $t`Mittelmeer`, mesopotamien: $t`Mesopotamien`, nordamerika: $t`Nordamerika`, bauernkrieg: $t`Der Bauernkrieg`, kosovo: $t`Der Kosovokrieg`, emukrieg: $t`Der Emu-Krieg`, odyssee: $t`Die Odyssee`, polo: $t`Die Reise des Marco Polo`, zhenghe: $t`Die Fahrten des Zheng He`, dreissig: $t`Der Dreißigjährige Krieg`, europa1939: $t`Der Zweite Weltkrieg in Europa`, vietnam: $t`Der Vietnamkrieg`, ibnbattuta: $t`Die Reisen des Ibn Battuta`, napoleon: $t`Die Napoleonischen Kriege`, mongolen: $t`Die Eroberungen der Mongolen`, peloponnes: $t`Der Peloponnesische Krieg`, imjin: $t`Der Imjin-Krieg`, sezession: $t`Der Sezessionskrieg`, xuanzang: $t`Xuanzangs Pilgerfahrt`,
     burg: $t`Der Sturm auf Grauwacht`, weltraum: $t`Krieg der Trabanten`, unterwelt: $t`Das Reich unter dem Berg`, piraten: $t`Die Kaperinseln`, drachenwinter: $t`Drachenwinter`, zufall: $t`Zufallswelt` };
   var header = document.getElementById('site-menu'), game = !!header && header.dataset.page === 'game';
@@ -116,6 +117,14 @@
     });
   }
 
+  /** where friends wait for company: [{room, map, title, seats, max, friends}] */
+  function tables() {
+    var by = {};
+    (state.friends || []).forEach(function (p) { if (!p.at || p.at.go !== 'join') return; var t = by[p.at.room] = by[p.at.room] || Object.assign({ title: titled(p.at.map), friends: [] }, p.at); t.friends.push(p); });
+    return Object.keys(by).map(function (k) { return by[k]; });
+  }
+  function titled(map) { return MAPS[map.replace(/^zufall-.*/, 'zufall')] || map; }
+
   // === the button and the list ===
   var count = el('b', 'fr-count'), open = button('fr-open', '', [sign('friends'), el('span', 'fr-word', $t`Freunde`), count], function () { if (panel.open) close(); else show(); }); open.title = $t`Freunde`; open.setAttribute('aria-label', $t`Freunde`);
   open.setAttribute('aria-haspopup', 'dialog'); open.setAttribute('aria-expanded', 'false');
@@ -140,21 +149,23 @@
   function act(what, body) { return function () { run(this, say, function () { return send(what, body); }); }; }
   function row(p, cls, kids) { return el('li', cls, null, [arms(p), el('span', 'fr-name', p.name)].concat(kids)); }
   function part(title, rows) { if (!rows.length) return; if (title) lists.append(el('h2', null, title)); lists.append(el('ul', null, null, rows)); }
+  var GO = { join: $t`Beitreten`, watch: $t`Zuschauen`, back: $t`Fortsetzen` };
   var DOING = { online: 'online', table: $t`am Tisch`, playing: $t`spielt gerade` };
   function friend(p) {
-    var side, full = state.table && state.table.seats >= state.table.max;
+    var side, go = null, full = state.table && state.table.seats >= state.table.max;
+    if (p.at && GO[p.at.go] && !p.here) { go = button('fr-go', p.name + ': ' + GO[p.at.go], [GO[p.at.go]], function () { if (p.at.go === 'join') run(go, say, function () { return join(p.at); }); else location.href = '/' + p.at.room; }); go.title = titled(p.at.map); }
     if (p.here) side = el('small', 'fr-done', null, [sign('check'), $t`bei dir`]);
-    else if (p.invited) side = el('small', p.invited === 'open' ? 'fr-done' : '', null, p.invited === 'open' ? [sign('letter'), $t`eingeladen`] : [$t`kann nicht`]);
+    else if (p.invited) { side = el('small', p.invited === 'open' ? 'fr-done' : '', null, p.invited === 'open' ? [sign('letter'), !go && $t`eingeladen`] : [$t`kann nicht`]); side.title = p.invited === 'open' ? $t`eingeladen` : ''; }
     else {
-      side = button('fr-invite' + (p.state ? '' : ' quiet'), $t`${p.name} einladen`, [sign('letter'), p.state && el('span', null, $t`Einladen`)], function () { run(side, say, function () { return invite(p); }); });
+      side = button('fr-invite' + (p.state && !go ? '' : ' quiet'), $t`${p.name} einladen`, [sign('letter'), p.state && !go && el('span', null, $t`Einladen`)], function () { run(side, say, function () { return invite(p); }); });
       if (full) { side.disabled = true; side.title = $t`Der Tisch ist voll`; }
     }
     var out = button('fr-x', $t`${p.name} entfernen`, [sign('close')], function () {
       var sure = button('fr-sure', '', [$t`Entfernen?`], act('remove', { id: p.id }));
-      side.replaceWith(sure); out.remove(); sure.focus();
+      if (go) go.remove(); side.replaceWith(sure); out.remove(); sure.focus();
       sure.onblur = function () { setTimeout(function () { if (sure.isConnected && !sure.disabled) { drawn = ''; draw(); } }, 150); };
     });
-    var n = row(p, p.state ? 'on' : 'off', [side, out]);
+    var n = row(p, p.state ? 'on' : 'off', [go, side, out]);
     n.children[1].append(el('small', null, null, p.state ? [p.state === 'online' ? null : sign(p.state), DOING[p.state]] : [$t`nicht da`]));
     return n;
   }
@@ -229,7 +240,7 @@
         var no = button('fr-no', $t`Einladung ablehnen`, [$t`Ablehnen`], function () { run(no, msg, function () { return send('decline', { room: i.room }); }); });
         no.dataset.key += i.room;
         card.append(el('section', null, null, [arms(i.from), el('h2', null, null, invites(i.from.name)),
-          el('p', null, (MAPS[i.map.replace(/^zufall-.*/, 'zufall')] || i.map) + ' · ' + $t`${i.seats} von ${i.max} am Tisch`), game && el('p', null, $t`Du verlässt dafür dieses Spiel.`), el('div', 'fr-do', null, [go, no]), msg]));
+          el('p', null, titled(i.map) + ' · ' + $t`${i.seats} von ${i.max} am Tisch`), game && el('p', null, $t`Du verlässt dafür dieses Spiel.`), el('div', 'fr-do', null, [go, no]), msg]));
       });
       letter.append(card);
     }
@@ -251,6 +262,7 @@
     var now = JSON.stringify(state);
     if (now === drawn) return;
     drawn = now;
+    window.dispatchEvent(new Event('bollwerk-friends'));
     if (!state.user) { top.remove(); return; }
     if (!top.isConnected) document.body.prepend(top);
     count.textContent = state.online; count.hidden = !state.online; top_.lastChild.textContent = state.online ? $t`${state.online} online` : '';
@@ -277,16 +289,16 @@
   // logging in or out (account.js); it also tells what we know already
   window.addEventListener('bollwerk-account', function (e) { if (e.detail.loaded && (e.detail.user && e.detail.user.id) !== (state.user && state.user.id)) refresh(); });
   if (!document.querySelector('link[href^="/site/friends.css"]')) {
-    var css = el('link'); css.rel = 'stylesheet'; css.href = '/site/friends.css?v=13'; document.head.append(css);
+    var css = el('link'); css.rel = 'stylesheet'; css.href = '/site/friends.css?v=14'; document.head.append(css);
   }
   // the title page builds its corner late, and anew
   if (!game) new MutationObserver(function () { if (state.user && !open.isConnected) mount(); }).observe(document.documentElement, { childList: true, subtree: true });
   import('/site/crest.js?v=2').then(function (m) { crest = m.crest; drawn = ''; if (state.user) draw(); }).catch(function () { /* names alone */ });
   refresh();
-  setInterval(function () { if (!document.hidden && state.user) refresh(); }, POLL);
+  setInterval(function () { if (!document.hidden && state.user) refresh(); }, game ? REST : POLL);
 
   // a guest has no list to load: the link he came by is kept all the same
   window.addEventListener('bollwerk-account', function (e) { if (e.detail.loaded) setTimeout(befriend, 0); }); if (window.bollwerkAccount && window.bollwerkAccount.me().loaded) setTimeout(befriend, 0);
   window.addEventListener('hashchange', befriend);
-  window.bollwerkFriends = { state: function () { return state; }, refresh: refresh, open: show, close: close };
+  window.bollwerkFriends = { state: function () { return state; }, refresh: refresh, open: show, close: close, tables: tables, join: join, invite: function (id) { return send('invite', { id: id, room: at }); } };
 })();

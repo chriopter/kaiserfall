@@ -73,7 +73,7 @@ function render() {
   if (seen === s && rev === s.rev) return;
   seen = s; rev = s.rev;
   roomNotice(s);
-  box.hidden = false;
+  box.hidden = s.config?.cards === 5;      // a table without cards (site/bonus.js NO_CARDS)
   box.dataset.open = '0';
   const can = s.mayTrade && !!b.G.bestSet(s);
   fan.disabled = !s.hand.length;

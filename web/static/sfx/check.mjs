@@ -454,7 +454,7 @@ async function page({ audio = 'ok', stored = null } = {}) {
   }
   const terr = Array.from({ length: 12 }, (_, i) => ({ id: i, x: i * 5, z: (i % 3) * 4, adj: [(i + 1) % 12, (i + 11) % 12], owner: i < 6 ? 0 : 1 + (i % 2), armies: 3, cont: i < 4 ? 0 : 1 }));
   const state = { terr, players: [{ human: true, alive: true }, { alive: true }, { alive: true }], cur: 0, phase: 'attack', winner: null, error: null };
-  const doc = { hidden: false, readyState: 'complete', head: el('head'), activeElement: null, getElementById: (id) => (id.startsWith('snd') ? el(id) : null), createElement: () => el('new' + Math.random()),
+  const doc = { hidden: false, readyState: 'complete', head: el('head'), activeElement: null, getElementById: (id) => (id.startsWith('snd') ? el(id) : null), createElement: () => el('new' + Math.random()), querySelector: () => null,
     addEventListener(t, f) { (L['doc:' + t] ||= []).push(f); } };
   Object.assign(globalThis, { window: globalThis, document: doc, location: { search: '' }, innerWidth: 1200, innerHeight: 800,
     localStorage: { getItem: (k) => store[k] ?? null, setItem: (k, v) => { store[k] = v; } }, matchMedia: () => ({ matches: false }),
@@ -462,7 +462,7 @@ async function page({ audio = 'ok', stored = null } = {}) {
     bollwerk: { state, fx: { level: 2 }, camera: { tx: 20, tz: 4, zoom: 0.6 }, dayPhase: { phase: 0.3, night: false }, toast: (o) => toasts.push(o),
       projectPoint: (x, z) => { asked.push([x, z]); shared.x = x / 60; shared.y = 0.5; shared.off = x > 1e6; return shared; } } });
   if (audio === 'none') { delete globalThis.AudioContext; delete globalThis.webkitAudioContext; } else globalThis.AudioContext = AC;
-  await import('./sfx.js?v=28&page=' + audio + (stored ? stored.length : ''));
+  await import('./sfx.js?v=29&page=' + audio + (stored ? stored.length : ''));
   const fire = (t, e = {}) => { for (const f of L[t] || []) f({ target: el('board'), clientX: 5, clientY: 5, code: '', ...e }); };
   const settle = async () => { for (let i = 0; i < 5; i++) await new Promise(r => setTimeout(r, 0)); };
   const api = globalThis.bollwerkSfx, tick = api.tick;

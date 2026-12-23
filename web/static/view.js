@@ -21,7 +21,7 @@ import { OrbitControls } from './vendor/OrbitControls.js';
 import { bot, level as strength } from './site/bots.js?v=6';
 import { playerCard } from './site/playercard.js';
 import { kindred } from './maps/index.js?v=10';
-import { percent, setWorth } from './site/bonus.js?v=1';
+import { NO_CARDS, percent, setWorth } from './site/bonus.js?v=2';
 import { showTape } from './gfx/tape.js?v=2';
 import * as G from './game.js?v=17';
 import { clamp, dashedRing } from './gfx/geo.js?v=15';
@@ -574,7 +574,7 @@ function refresh() {
     $('res').innerHTML = res('terr', `${own.length}<small>/${state.terr.length}</small>`, $t`Gebiete`, $t`Deine Gebiete von allen Gebieten`)
       + res('troops', own.reduce((a, t) => a + t.armies, 0), $t`Truppen`, $t`Deine Truppen auf der Karte`)
       + res('plus', '+' + (placing ? state.left : me.alive ? G.reinforcements(state, me.id) : 0), $t`Nachschub`, placing ? $t`Truppen, die du jetzt setzt` : $t`Neue Truppen in jeder Runde`)
-      + res('cards', state.hand?.length || 0, $t`Handkarten`, $t`Handkarten`);
+      + (state.config?.cards === NO_CARDS ? '' : res('cards', state.hand?.length || 0, $t`Handkarten`, $t`Handkarten`));
   }
   $('round').textContent = $t`Runde` + ' ' + round;
   $('hud').classList.toggle('solo', !multiplayer());
@@ -606,7 +606,7 @@ function refresh() {
   const { growth = 0, cards = 0 } = state.config || {};
   const every = { 101: 5, 102: 2 }[growth], more = percent.growth(growth), sets = percent.cards(cards);
   document.querySelector('#bonus-map .grow').textContent = [!growth ? $t`Die Boni bleiben gleich.` : !more ? (every ? $t`Boni wachsen alle ${every} Runden um 1.` : $t`Boni wachsen jede Runde um 1.`) : cards ? $t`Boni wachsen jede Runde um ${more} %.` : $t`Boni und Kartensätze wachsen jede Runde um ${more} %.`,
-    sets ? $t`Kartensätze: 5, mit jedem Satz +${sets} %.` : cards ? $t`Kartensätze: ${[0, 1, 2, 3, 4, 5].map(n => setWorth(cards, n)).join(' ') + ' …'}` : ''].join(' ');
+    cards === NO_CARDS ? $t`Ohne Karten: Niemand zieht oder tauscht welche.` : sets ? $t`Kartensätze: 5, mit jedem Satz +${sets} %.` : cards ? $t`Kartensätze: ${[0, 1, 2, 3, 4, 5].map(n => setWorth(cards, n)).join(' ') + ' …'}` : ''].join(' ');
   $('continents').innerHTML = G.CONTINENTS.map((k, ci) => {
     const holder = state.players.find(p => p.alive && G.ownsContinent(state, p.id, ci));
     if (holder && holders[ci] !== holder.id && holders[ci] !== undefined) {
@@ -641,7 +641,7 @@ function refresh() {
     $('overText').textContent = won ? (team ? $t`Die Welt gehört deinem Team: ${side}.` : $t`Die Welt gehört dir.`) : end === 'won' ? (team ? $t`${team} hat gewonnen: ${side}.` : $t`${winner.name} hat gewonnen.`) : watch && mates ? $t`Dein Team kämpft weiter. Gewinnt es, gewinnst auch du.` : watch ? $t`Du schaust zu. Die nächste Runde spielt ihr wieder zusammen.` : $t`Dein letztes Gebiet ist gefallen.`;
     $('overAsk').hidden = end !== 'won' || !others;
     $('overAsk').textContent = $t`Gemeinsam weiterspielen?`;
-    $('again').textContent = $t`Erneut spielen`;
+    $('again').textContent = end === 'won' && others ? $t`Gemeinsam an den Tisch` : $t`Erneut spielen`; if (end === 'won' && others) whoWaits(state);
     $('again').hidden = watch;
     // the next map of the list, against the same opponents; among people the next round is everybody's
     $('next-map').hidden = end !== 'won' || others || !!tutor; $('again').classList.toggle('primary', $('next-map').hidden);
@@ -1589,6 +1589,19 @@ async function replay(room) {
     await start(undefined, next);
     return true;
   } catch (e) { console.warn('replay:', e); return false; }
+}
+/** the game among people is over: whoever has gone on to the next table already is told here, until one follows (or stays) */
+async function whoWaits(game) {
+  const id = game.room?.id, read = async room => { const r = await fetch('/api/rooms/' + room); return r.ok ? r.json() : null; }; if (!id) return;
+  while (state === game && !$('again').disabled) {
+    if (!document.hidden) try {
+      const next = (await read(id))?.config?.again, table = next && await read(next.room), mine = next?.seats[human()?.id];
+      const there = (table?.state === 'waiting' ? table.seats : []).filter(s => s.kind === 'human' && s.present && s.seat !== mine).map(s => $name(s.name));
+      if (state !== game) return;
+      $('overAsk').textContent = there.length ? $t`Schon am Tisch: ${new Intl.ListFormat(locale).format(there)}` : $t`Gemeinsam weiterspielen?`; $('overAsk').classList.toggle('there', there.length > 0);
+    } catch { /* the next time */ }
+    await new Promise(done => setTimeout(done, 3000));
+  }
 }
 async function playOn() {
   // the room may have let go of this page when the game ended: its name still stands in the address; whether he sat in it, the server knows

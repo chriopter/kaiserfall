@@ -329,7 +329,7 @@ def forged(tmp):
     call('/api/rooms/%s/rest' % g.id, {'code': g.codes[1], 'do': 'go'}, 1)
     g.see()
     # games nobody can play
-    for conf in ({'seats': [{'kind': 'human'}]}, {'map': 'nirgends'}, {'mode': 'scenario'}, {'growth': 900}, {'growth': 104}, {'cards': 5}, {'cards': 119}, {'seats': [{'kind': 'human'}] * 8}, {'start': 'late'}):
+    for conf in ({'seats': [{'kind': 'human'}]}, {'map': 'nirgends'}, {'mode': 'scenario'}, {'growth': 900}, {'growth': 104}, {'cards': 6}, {'cards': 119}, {'seats': [{'kind': 'human'}] * 8}, {'start': 'late'}):
         ok(call('/api/rooms', {'map': 'welt', 'mode': 'random', 'growth': 3, 'cards': 1, 'seats': [{'kind': 'human'}, {'kind': 'builtin'}], **conf})[0] == 400, 'refused at the door: %s' % conf)
     g.here()
     g.do(0, ('turn',))

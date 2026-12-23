@@ -61,7 +61,7 @@ async function games() {
   for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'zufall', 'zufall']) {
     const map = await world(name, BASE, fetcher);
     const G = await layer(map);
-    for (const cards of [0, 1, 2, 3, 4, 103, 110, 120]) {
+    for (const cards of [0, 1, 2, 3, 4, 5, 103, 110, 120]) {
       const growth = [0, 3, 10, 20, 101, 102, 103][n % 7];
       const mode = G.MODES[n % G.MODES.length];
       const s = await G.newGame({ ai: 1 + n % 5, seed: 4711, opponents: ['nova', 'builtin', 'juno', 'atlas', 'rook'], mode, growth, cards, name: 'Ada', transport: client(), start: 'normal', fresh: true });

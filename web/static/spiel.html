@@ -9,7 +9,7 @@
 <link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="./assets/favicon-180.png">
 <meta property="og:image" content="https://kaiserfall.com/assets/social.jpg">
-<link rel="stylesheet" id="game-style" href="./hud.css?v=72">
+<link rel="stylesheet" id="game-style" href="./hud.css?v=73">
 <script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
 <link rel="stylesheet" href="/themes.css?v=3">
 <!-- what the view needs deep down, asked for now and not one after the other -->
@@ -48,9 +48,10 @@
     <h2 data-t>Ton</h2>
     <div class="snd-row"><label for="snd-master" data-t>Gesamt</label><input type="range" id="snd-master" min="0" max="100" step="1"><input data-t-attr="aria-label" type="checkbox" class="switch" id="snd-on" aria-label="Ton an"></div>
     <div class="snd-row"><label for="snd-music" data-t>Musik</label><input type="range" id="snd-music" min="0" max="100" step="1"><input data-t-attr="aria-label" type="checkbox" class="switch" id="snd-music-on" aria-label="Musik an"></div>
+    <div class="snd-row"><label for="snd-sound" data-t>Geräusche</label><input type="range" id="snd-sound" min="0" max="100" step="1"><input data-t-attr="aria-label" type="checkbox" class="switch" id="snd-sound-on" aria-label="Geräusche an"></div>
     <div class="snd-row"><label for="snd-amb" data-t>Umgebung</label><input type="range" id="snd-amb" min="0" max="100" step="1"><input data-t-attr="aria-label" type="checkbox" class="switch" id="snd-amb-on" aria-label="Umgebung an"></div>
   </section>
-  <script type="module" src="./sfx/sfx.js?v=28"></script>
+  <script type="module" src="./sfx/sfx.js?v=29"></script>
   <!-- sound end -->
       <section data-t-attr="aria-label" id="settings-panel" aria-label="Spiel">
         <h2 data-t>Spiel</h2>
@@ -117,13 +118,13 @@
 <!-- story end -->
 <div id="reports">
 <!-- cards-ui start -->
-<script type="module" src="./cards.js?v=27"></script>
+<script type="module" src="./cards.js?v=28"></script>
 <!-- cards-ui end -->
 </div>
 <!-- site-recorder start -->
 <script type="module" src="./site/recorder.js?v=10"></script>
 <!-- site-recorder end -->
 <script type="module" src="./lang/language.js?v=6"></script>
-<script type="module" src="./view.js?v=102"></script>
+<script type="module" src="./view.js?v=103"></script>
 </body>
 </html>

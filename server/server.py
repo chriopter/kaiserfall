@@ -647,6 +647,9 @@ class App:
     def rows(self, sql, args=()):
         return rows(sql, args)
 
+    def free_chairs(self, conf, people):
+        return free_chairs(conf, people)
+
     def db(self):
         return _db
 

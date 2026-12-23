@@ -124,9 +124,10 @@ pub fn set_value(trades: u32) -> u32 {
 }
 
 /// the rows a table chooses from: 1: 4 6 8 10 15 20 … · 2: always 5 · 3: 2 2 3 3 4 4 … · 4: 5 10 15 20 … ·
-/// 101 to 200: 5, and with every set 1 to 100 per cent more, for forty sets at most (web/static/site/bonus.js: the same sums)
+/// 5: a game without cards (NO_CARDS), a set is worth nothing · 101 to 200: 5, and with every set 1 to 100 per cent more, for forty sets at most (web/static/site/bonus.js: the same sums)
+pub const NO_CARDS: u32 = 5;
 pub fn set_worth(series: u32, trades: u32) -> u32 {
-    match series { 2 => 5, 3 => 2 + trades / 2, 4 => 5 * (trades + 1), 101..=200 => swell(5, series - 100, trades.min(40)), _ => set_value(trades) }
+    match series { 2 => 5, 3 => 2 + trades / 2, 4 => 5 * (trades + 1), NO_CARDS => 0, 101..=200 => swell(5, series - 100, trades.min(40)), _ => set_value(trades) }
 }
 
 /// `base` with `percent` more, `times` over. Whole numbers only, so every client gets the same
@@ -140,7 +141,7 @@ fn swell(base: u32, percent: u32, times: u32) -> u32 {
 /// not becomes the nearest below
 pub fn chosen(bonus: u32) -> (u32, u32) {
     let series = bonus >> 8 & 255;
-    ((bonus & 255).min(103), if series > 100 { series.min(200) } else { series.min(4) })
+    ((bonus & 255).min(103), if series > 100 { series.min(200) } else { series.min(NO_CARDS) })
 }
 
 /// the armies a late seat gets on top, in steps of territories / 30 (one army on a map below 60 lands): the second of two
@@ -354,8 +355,9 @@ impl<'a> Game<'a> {
         value
     }
 
-    /// the top card; an empty deck makes a new wild card
+    /// the top card; an empty deck makes a new wild card; without cards there is none
     fn draw(&mut self, p: usize) {
+        if self.series == NO_CARDS { return; }
         match self.deck.pop() {
             Some(card) => self.hands[p].push(card),
             None => { self.hands[p].push(self.cards); self.cards += 1; }

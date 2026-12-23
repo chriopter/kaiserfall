@@ -112,3 +112,5 @@
 
 /* the sign is enough; the word is its title */
 .fr-open .fr-word { display: none; }
+/* at his table there is room: the way there; the letter beside it is only its sign */
+.fr-panel .fr-go { flex: none; color: #241808; background: linear-gradient(110deg,#d9ab63,#ffe3a8 52%,#dfb06a); border-color: #ffe6ae; } .fr-panel .fr-go:enabled:hover { background: linear-gradient(110deg,#e6ba73,#fff0c8 52%,#ecc07c); }

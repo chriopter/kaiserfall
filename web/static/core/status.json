@@ -1,9 +1,9 @@
 {
  "rules": "bollwerk-rules-2",
- "build": "3c2f9a6ed747",
- "wasm": 212046,
- "sha256": "570077cf538e96dea524eec42378db30c09a4b6c3ba28acac060307f720e529a",
- "built": "2026-12-21 20:52 UTC",
+ "build": "957525bb701e",
+ "wasm": 212064,
+ "sha256": "e99858bc7bbd83276ddb3ae8cddccd9e98cefa2aa4e98b258d60e5511f100b40",
+ "built": "2026-12-23 19:34 UTC",
  "files": [
   "game-core.js",
   "led.js",

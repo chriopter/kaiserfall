@@ -32,7 +32,7 @@ import { $t, $name } from './lang/t.js';
 import * as MAPS from './maps/index.js?v=10';
 import { EDITION as NEWEST, inEdition } from './maps/edition.js?v=1';
 import { allianceOf } from './maps/alliances.js?v=1';
-import { grown } from './site/bonus.js?v=1';
+import { grown } from './site/bonus.js?v=2';
 import { bot, BONUS, EVEN, FORMER, GROWTH, RELIEF, ROUNDS, SLOTS, SPOILS } from './site/bots.js?v=6';
 
 const NODE = typeof window === 'undefined' && typeof process !== 'undefined' && !!process.versions?.node;

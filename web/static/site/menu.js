@@ -228,7 +228,7 @@
     if (!own) {
       if (!document.querySelector('link[href^="/lobby/corner.css"]')) { var css = el('link'); css.rel = 'stylesheet'; css.href = '/lobby/corner.css?v=1'; document.head.appendChild(css); }
       var row = el('div', 'sm-corner'); panel.appendChild(row);
-      import('/lobby/corner.js?v=1').then(function (m) { m.corner(row); }).catch(function () { panel.appendChild(slots.account); });
+      import('/lobby/corner.js?v=2').then(function (m) { m.corner(row); }).catch(function () { panel.appendChild(slots.account); });
     } else panel.appendChild(slots.account);
     myRooms(roomsB, badge, mine, notify);
     function role(state) {

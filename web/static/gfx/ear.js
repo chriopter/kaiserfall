@@ -5,7 +5,7 @@
 import { clamp } from './geo.js?v=15';
 
 /** the sound's own settings (sfx/sfx.js): off there is off here */
-export function volume() { const s = globalThis.bollwerkSfx?.status?.(); if (s) return s.muted || s.sound === false ? 0 : s.volumes?.master ?? 0.65; try { const l = JSON.parse(localStorage.getItem('bollwerk.sfx') || '{}'); return l.mute || l.soundOn === false ? 0 : l.master ?? 0.65; } catch { return 0.65; } }
+export function volume() { const s = globalThis.bollwerkSfx?.status?.(); if (s) return s.muted || s.sound === false ? 0 : (s.volumes?.master ?? 0.65) * (s.volumes?.sound ?? 1); try { const l = JSON.parse(localStorage.getItem('bollwerk.sfx') || '{}'); return l.mute || l.soundOn === false ? 0 : (l.master ?? 0.65) * (l.sound ?? 1); } catch { return 0.65; } }
 
 // a layer: [the filter, or a wave's name, from Hz, to Hz, how narrow, seconds to swell, seconds to fade, how loud, seconds later]
 const LAYERS = {

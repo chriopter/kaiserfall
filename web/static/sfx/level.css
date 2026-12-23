@@ -1,0 +1,2 @@
+/* how loud, while the wheel turns (level.js) */
+.loudness { position: fixed; z-index: 90; transform: translateX(-50%); padding: 5px 9px; font: 600 13px/1 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; color: #ffe2a8; background: #0c1620; border: 1px solid #c9a26299; border-radius: 4px; pointer-events: none; }

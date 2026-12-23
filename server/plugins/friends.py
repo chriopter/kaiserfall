@@ -5,9 +5,10 @@
    ask      by nickname or from "last played with" ─▶ the other one sees a request ─▶ accept: friends, for both
             decline: the one who asked is not told (it still says "asked" there) and can knock again after DECLINED_S;
             asking somebody whose request is open (or was declined) accepts it
-   online   GET state is the heartbeat: the pages ask every 15 s while they are visible. Kept in memory only (_seen),
+   online   GET state is the heartbeat: the pages ask every 3 s while they are visible (15 s in a running game). Kept in memory only (_seen),
             never written. Whoever is present on a seat of a running room is online too: 'playing', at a table: 'table'.
-            Only friends see it, and never in which room
+            Only friends see it, and to them it says where: a table with a free chair is one to join, a running game one to watch
+            (nobody sits down in a game that has begun). It is no more than the friend could hand on himself: the room's link
    invite   a letter to a friend: come to the table (server.py "tables") I sit at. It counts for INVITE_S and only while the
             table is open, the sender sits there, both are friends and the guest is not there yet: all read from the
             tables when asked. Who leaves the table again has used the letter up (the core's 'unseated' hook). Joining is the core's own POST /api/rooms/<id>/join
@@ -16,7 +17,7 @@
    ──────────────────────────────────────────────────────────────────────────────────────────────────────────────
    GET  state[?at=<room>]        everything the header shows, in one answer (at: the table this page belongs to):
                                  {user: {id, name} | null, online,
-                                  friends: [{id, name, state: online | table | playing | null, invited: open | declined | null, here}],
+                                  friends: [{id, name, state: online | table | playing | null, invited: open | declined | null, here, at: {room, map, seats, max, go: join | watch | back | full} | null}],
                                   requests: [{id, name}], asked: [{id, name}], recent: [{id, name}], guests: [name] (last played with, together at most 3),
                                   invites: [{room, from: {id, name}, map, seats, max}], table: {room, seats, max} | null}
    POST ask     {name} | {id}    answer {id, accept}    remove {id} (a friend, or the own request)
@@ -24,6 +25,7 @@
 
    id is always an account's public id; internal numbers never leave this file.
 """
+import json
 import os
 import re
 import time
@@ -32,7 +34,7 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCHEMA = os.path.join(HERE, '..', 'schema', 'friends')
 ONLINE_S = 60                    # seen this recently: online
-PRESENT_S = 3                    # who sits where is looked up at most this often, for everybody at once
+PRESENT_S = 1                    # who sits where is looked up at most this often, for everybody at once
 INVITE_S = 30 * 60
 DECLINED_S = 30 * 86400          # a declined request can be made again after this
 MAX_FRIENDS = 100                # friends and own open requests
@@ -42,13 +44,14 @@ RECENT, RECENT_ROOMS = 3, 60     # "last played with": so many people, out of th
 LIMITS = {'friends': (40, 1 / 3), 'friendask': (20, 1 / 60), 'friendinvite': (20, 1 / 30)}
 PUBLIC_RE = re.compile(r'^[a-z0-9]{12}$')
 ROOM_RE = re.compile(r'^[a-z]{2,24}-[a-z]{2,24}-\d{3}$')
+PEOPLE = "r.id AS room, r.config, (SELECT COUNT(*) FROM seats s WHERE s.room_id = r.id AND s.kind = 'human') AS seats "
 LOBBY = "r.state = 'waiting' AND json_extract(r.config, '$.lobby') = 1"
 NOT_FRIENDS = 'Ihr seid nicht befreundet.'
 NO_TABLE = 'An diesem Tisch kannst du gerade niemanden einladen.'
 
 S = None                         # the server's app object (register)
 _seen = {}                       # account id -> when one of its pages last asked (monotonic)
-_present = [-1e9, {}]            # when looked up, {account id: 'table' | 'playing'}
+_present = [-1e9, {}]            # when looked up, {account id: {state: 'table' | 'playing', room, map, seats, max}}
 
 
 # === helpers ===
@@ -81,24 +84,40 @@ def person(value):
 
 
 def table_of(me, room):
-    """{room, seats, max} when this is an open table where the account sits, else None"""
+    """{room, seats, max} when this is an open table where the account sits, else None. max: with every chair taken that waits for a person"""
     if not isinstance(room, str) or not ROOM_RE.match(room):
         return None
-    got = S.rows("SELECT r.id AS room, (SELECT COUNT(*) FROM seats s WHERE s.room_id = r.id AND s.kind = 'human') AS seats, json_extract(r.config, '$.max') AS max "
-                 'FROM rooms r JOIN account_seats l ON l.room_id = r.id WHERE r.id = ? AND l.account_id = ? AND ' + LOBBY, (room, me))
-    return got[0] if got else None
+    got = S.rows('SELECT ' + PEOPLE + 'FROM rooms r JOIN account_seats l ON l.room_id = r.id WHERE r.id = ? AND l.account_id = ? AND ' + LOBBY, (room, me))
+    return counted(got[0]) if got else None
+
+
+def counted(r):
+    r['max'] = r['seats'] + max(0, S.free_chairs(json.loads(r.pop('config')), r['seats']))
+    return r
 
 
 def present():
     now = time.monotonic()
     if now - _present[0] > PRESENT_S:
         who = {}
-        for account, lobby in S.db().execute("SELECT l.account_id, r.state = 'waiting' FROM rooms r JOIN seats s ON s.room_id = r.id JOIN account_seats l ON l.room_id = s.room_id AND l.seat = s.seat "
-                                             "WHERE r.state IN ('waiting', 'running', 'paused') AND s.present = 1"):
-            if who.get(account) != 'playing':
-                who[account] = 'table' if lobby else 'playing'
+        # somebody with two pages open: the table comes first, that is where company is wanted; then the newest
+        for r in S.rows("SELECT l.account_id AS account, r.map, " + LOBBY + " AS lobby, " + PEOPLE + "FROM rooms r JOIN seats p ON p.room_id = r.id JOIN account_seats l ON l.room_id = p.room_id AND l.seat = p.seat "
+                        "WHERE r.state IN ('waiting', 'running', 'paused') AND p.present = 1 ORDER BY lobby, r.created"):
+            account, lobby = r.pop('account'), r.pop('lobby')
+            if lobby:
+                counted(r)
+            else:
+                r.pop('config')
+                r['max'] = r['seats']
+            who[account] = dict(r, state='table' if lobby else 'playing')
         _present[:] = [now, who]
     return _present[1]
+
+
+def whereabouts(at, mine):
+    """what a friend's place is to me; mine: the rooms where I have a seat"""
+    go = 'back' if at['room'] in mine else 'watch' if at['state'] == 'playing' else 'join' if at['seats'] < at['max'] else 'full'
+    return dict({k: at[k] for k in ('room', 'map', 'seats', 'max')}, go=go)
 
 
 def seen(me):
@@ -125,13 +144,15 @@ def state(account, at=None):
     sitting, tick = present(), time.monotonic()
     out = {'user': {'id': account['public_id'], 'name': account['name']}, 'online': 0, 'friends': [], 'requests': [], 'asked': [], 'recent': [], 'guests': [], 'invites': [], 'table': table}
     known = {me}
+    mine = {r[0] for r in S.db().execute('SELECT room_id FROM account_seats WHERE account_id = ?', (me,))}
     for f in S.rows('SELECT a.id, a.public_id, a.name, f.asked_by, f.state, f.hidden FROM (SELECT high AS other, asked_by, state, hidden FROM friends WHERE low = ? '
                     'UNION ALL SELECT low, asked_by, state, hidden FROM friends WHERE high = ?) f JOIN accounts a ON a.id = f.other ORDER BY a.name_key', (me, me)):
         who = {'id': f['public_id'], 'name': f['name']}
         if f['state'] == 'friends':
-            doing = sitting.get(f['id']) or ('online' if tick - _seen.get(f['id'], -1e9) < ONLINE_S else None)
+            at_ = sitting.get(f['id'])
+            doing = at_['state'] if at_ else 'online' if tick - _seen.get(f['id'], -1e9) < ONLINE_S else None
             out['online'] += doing is not None
-            out['friends'].append(dict(who, state=doing, here=f['id'] in here, invited={0: 'open', 1: 'declined'}.get(sent.get(f['id']))))
+            out['friends'].append(dict(who, state=doing, here=f['id'] in here, at=at_ and whereabouts(at_, mine), invited={0: 'open', 1: 'declined'}.get(sent.get(f['id']))))
         elif f['asked_by'] == me and not f['hidden']:
             out['asked'].append(who)
         elif f['asked_by'] != me and f['state'] == 'asked':

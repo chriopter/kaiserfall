@@ -2,7 +2,7 @@ import { $t, $name } from '/lang/t.js';
 import { icon, $, el, clear, api, GAME, STATUS, sidesOf, freeSeats } from '/site/site.js?v=15';
 import { alone, load, openGames, surrender } from '/site/mygames.js?v=22';
 import { roomTitle } from './parties.js?v=20';
-import { livery } from '/site/crest.js?v=2';
+import { crest, livery } from '/site/crest.js?v=2';
 import { renderStories, SCENE, years } from './stories.js?v=49';
 import { LIST } from '/maps/list.js';
 import { aim, photo } from '/maps/photo.js?v=8';
@@ -11,7 +11,7 @@ import { screens, frame } from './screen.js?v=13';
 import { tabbed } from './tabs.js?v=6';
 import { openNewRoom } from '/site/newroom.js?v=22';
 import { renderRank } from '/rank/rank.js?v=19';
-import { corner } from './corner.js?v=1';
+import { corner } from './corner.js?v=2';
 
 const page = clear($('page'));
 const resume = el('button', null, $t`Fortsetzen`); resume.type = 'button'; resume.disabled = true;      // the list of one's open games, also when it is a single one
@@ -88,6 +88,21 @@ hero.addEventListener('click',e => {
   setTimeout(() => location.assign(destination), 240);
 });
 window.addEventListener('pageshow', () => { leaving = false; hero.classList.remove('entering'); });
+// a friend sits at a table and has room there: it stands above the menu (site/friends.js knows them)
+const company = el('div','company'); company.setAttribute('role','region'); company.setAttribute('aria-label',$t`Tische deiner Freunde`); company.hidden = true; commands.before(company);
+let waiting = '';
+function friendsTables() {
+  const F = window.bollwerkFriends, list = (F?.tables() || []).slice(0,2), now = JSON.stringify(list); if (now === waiting) return; waiting = now;
+  company.hidden = !list.length;
+  company.replaceChildren(...list.map(t => {
+    const b = el('button','friend-table'), img = el('img'), names = t.friends.map(f => f.name).join(', '), about = el('small',null,t.title + ' · ' + $t`${t.seats} von ${t.max}`); b.type = 'button'; img.alt = ''; about.setAttribute('role','status');
+    b.append(img,crest(t.friends[0].id,t.friends[0].name),el('span',null,null,[el('b',null,$t`Am Tisch: ${names}`),about]),el('i',null,$t`Beitreten`));
+    b.onclick = () => { b.disabled = true; F.join(t).catch(e => { b.disabled = false; about.textContent = e.status ? $t(e.message) : $t`Gerade keine Verbindung.`; F.refresh(); }); };
+    return b;
+  }));
+  list.forEach((t,i) => aim(company.children[i].firstChild,kindred(t.map)));
+}
+window.addEventListener('bollwerk-friends',friendsTables); friendsTables();
 hero.id = 'menu';
 function section(id) {
   const box = el('section', 'catalog');
@@ -208,7 +223,7 @@ async function waitingTables(kind) {
   return rooms.filter(r => r.config?.lobby && r.config.public && freeSeats(r) > 0 && (kind === 'turn' || r.seats[0]?.present));
 }
 async function countTables() { try { const n = (await Promise.all(['live','turn'].map(waitingTables))).flat().length; joins.replaceChildren($t`Online spielen`, ...(n ? [el('small', null, $t`${n} offen`)] : [])); } catch { /* the next time */ } }
-countTables(); setInterval(() => { if (!document.hidden) countTables(); }, 15000);
+countTables(); setInterval(() => { if (!document.hidden) countTables(); }, 4000);
 /** what people play right now, to look on: live somebody is there, by field post two people write to each other; never the computers' training, a private table or a game alone against the computer */
 async function runningGames(kind) {
   const { rooms } = await api(`/api/rooms?state=${kind === 'turn' ? 'played' : 'running'}&kind=${kind}&limit=50`);
@@ -238,7 +253,7 @@ function serverList(host) {
     host.replaceChildren(...PARTS.flatMap((part,i) => [partHead(part),
       el('div','open-games',null,[...parts[i][0].map(r => game(r,true)),...parts[i][1].map(r => game(r,false)),own(part[0])])]));
   };
-  return on => { clearInterval(again); if (on) { fill(); again = setInterval(fill,5000); } };
+  return on => { clearInterval(again); if (on) { fill(); again = setInterval(fill,3000); } };
 }
 
 // --- my games

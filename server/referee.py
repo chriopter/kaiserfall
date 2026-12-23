@@ -101,7 +101,7 @@ MOVED = [
 GROWS_SINCE = 1797328000
 GROWTH = 5
 BONUS = {'growth': 3, 'cards': 1, 'relief': 1}                        # rooms that do not say what they chose: from before `rounds` and `spoils`
-GROWTHS, CARDS = range(104), (0, 1, 2, 3, 4, 103, 110, 120)          # what a table may choose (site/bonus.js)
+GROWTHS, CARDS = range(104), (0, 1, 2, 3, 4, 5, 103, 110, 120)          # what a table may choose (site/bonus.js)
 
 
 class Site:

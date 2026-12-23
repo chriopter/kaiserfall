@@ -6,7 +6,7 @@ import { $t } from '/lang/t.js';
 import { el } from '/site/site.js?v=15';
 import { crest } from '/site/crest.js?v=2';
 import { languageButton } from '/lang/language.js?v=5';
-import { menuAudio } from './audio.js?v=12';
+import { menuAudio } from './audio.js?v=13';
 import { frame } from './screen.js?v=12';
 
 const user = () => window.bollwerkAccount?.me().user;

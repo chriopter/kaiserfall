@@ -8,14 +8,15 @@ import { $t, $name } from '/lang/t.js';
 import { el, icon, clear, api, dot, victors, MAPS, KINDS, playerName, setPlayerName, versus, freeSeats } from '/site/site.js?v=15';
 import { RoomClient, fromUrl, forget } from '/site/room.js?v=15';
 import { FORMER, BOTS, bot, botSeat, face, level } from '/site/bots.js?v=6';
-import { CHOICES, grown, kindOf, percent, setWorth } from '/site/bonus.js?v=1';
+import { CHOICES, NO_CARDS, grown, kindOf, percent, setWorth } from '/site/bonus.js?v=2';
+import { crest as arms } from '/site/crest.js?v=2';
 import { keepTable } from '/site/newroom.js?v=22';
 import { load as myGames } from '/site/mygames.js?v=22';
 import { LIST } from '/maps/list.js';
 import { WILD, isWorld, kindred, loadMap } from '/maps/index.js?v=10';
 import { ALLIANCES } from '/maps/alliances.js?v=1';
 import { SCENE, years } from './stories.js?v=49';
-import { corner } from './corner.js?v=1';
+import { corner } from './corner.js?v=2';
 import { aim, photo } from '/maps/photo.js?v=8';
 import { openFilm, hasFilm, loadFilm } from '/story/film.js?v=42';
 
@@ -208,8 +209,8 @@ function table(label, columns) {
 const numbers = (list, cls = '') => el('span', 'numbers ' + cls, null, list.map(v => el('span', null, String(v))));
 /** the two bonuses, one setting; in its menu side by side and built alike: above, the kind (in whole armies, by per cent), under it the steps of that
  *  kind, each with what it brings: a continent worth 5 by the round, the sets of cards one after the other (site/bonus.js) */
-const KIND = { fixed: $t`Fest`, percent: $t`Prozentual` }, STEP = [$t`Gleich§Bonus`, $t`Normal§Bonus`, $t`Zügig§Bonus`, $t`Steil`];      // by the round, or by the set; "normal" is what a table begins with (site/bots.js BONUS)
-const stepName = (what, v) => (percent[what](v) ? `+${percent[what](v)} %` : STEP[CHOICES[what].fixed.indexOf(v)]);
+const KIND = { fixed: $t`Fest`, percent: $t`Prozentual`, off: $t`Aus` }, STEP = [$t`Gleich§Bonus`, $t`Normal§Bonus`, $t`Zügig§Bonus`, $t`Steil`];      // by the round, or by the set; "normal" is what a table begins with (site/bots.js BONUS)
+const stepName = (what, v) => (kindOf(what, v) === 'off' ? KIND.off : percent[what](v) ? `+${percent[what](v)} %` : STEP[CHOICES[what].fixed.indexOf(v)]);
 const kept = {};      // the step a kind had when another was chosen: it comes back with it
 function bonuses(growth, cards) {
   // a table from before the sets had a per cent of their own: theirs was the continents'
@@ -217,10 +218,11 @@ function bonuses(growth, cards) {
   const now = { growth, cards };
   const column = (what, title, head, at, worth, look) => {
     const v = now[what], kind = kindOf(what, v), set = to => setup({ ...now, [what]: to });
-    const ways = el('span', 'ways', null, Object.entries(KIND).map(([k, name]) => {
+    const ways = el('span', 'ways', null, Object.entries(KIND).filter(([k]) => CHOICES[what][k]).map(([k, name]) => {
       const b = el('button', null, name); b.type = 'button'; b.dataset.key = what + k; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', String(k === kind));
       b.onclick = () => { if (k === kind) return; kept[what + kind] = v; set(kept[what + k] ?? CHOICES[what][k][k === 'fixed' ? 1 : 0]); }; return b; }));
     ways.setAttribute('role', 'radiogroup'); ways.setAttribute('aria-label', title);
+    if (kind === 'off') return el('div', null, null, [el('h3', null, title), ways, el('p', 'none', $t`Ohne Karten: Niemand zieht oder tauscht welche.`)]);
     const steps = el('div', 'steps', null, CHOICES[what][kind].map(x => {
       const o = el('button', null, null, [el('i', 'tick'), el('b', null, stepName(what, x)), numbers(at.map(n => worth(x, n)), look)]);
       o.type = 'button'; o.dataset.key = what + x; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(x === v)); o.onclick = () => { if (x !== v) set(x); }; return o; }));
@@ -348,7 +350,8 @@ const crest = t => { const [light, deep] = ARMS[t] || ['none', 'none'], n = el('
 function place(x, i) {
   const s = x?.person, b = x?.bot, me = s && s.seat === seat, war = room.mode === 'scenario', key = 'seat' + i, can = seat === 0 && !s, free = !s && !b, move = x?.free && war && seat > 0 && conf().chairs;
   // the arrow belongs to the name: it changes who sits there; how strong he is has a column of its own
-  const words = me ? $t`Du` : s && !s.present ? $t`gerade weg` : '', might = b ? level(b) : ''; if (b) might.className = 'might';
+  const asked = x?.free && friends().filter(f => f.invited === 'open' && !f.here)[lineup().filter(y => y.free).findIndex(y => y.key === x.key)];      // somebody has a letter to this table: a free place says whom it waits for
+  const words = me ? $t`Du` : s && !s.present ? $t`gerade weg` : asked ? $t`${asked.name} eingeladen` : '', might = b ? level(b) : ''; if (b) might.className = 'might';
   const inner = more => [x ? dot(x.color) : el('i', 'nobody'), b ? face(b) : el('span', 'person', null, [s ? icon('person') : '']),
     el('span', 'name', null, [el('b', null, s ? $name(s.name) : b ? x.called : $t`Wartet auf Spieler`), words ? el('small', me ? 'you' : null, words) : null]), more ? el('i', 'fold') : '', el('span', 'side', x?.side ? $t(x.side) : ''), might];
   const n = el('li', 'place field' + (s && !s.present ? ' away' : '') + (free ? ' free' : '')), side = () => {
@@ -376,8 +379,10 @@ function place(x, i) {
     const at = lineup().filter(y => y.bot).sort((y, z) => y.n - z.n).map(y => y.bot.id), k = b ? x.n : war ? lineup().filter(y => y.bot && y.at < x.at).length : at.length, list = choices($t`Platz besetzen`, 'bots');
     const way = (key, sign, name, means, on, act) => { const o = el('button', 'who-way', null, [icon(sign), el('b', null, name), el('small', null, means)]); o.type = 'button'; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(on)); o.dataset.key = key; o.onclick = () => { unfolded = ''; if (on) return draw(); act(); }; return o; };
     const seated = change => ({ ...chairs(), ...change });
+    const vacate = () => { const next = at.filter((_, j) => !b || j !== k); return setup({ bots: next, ...(war ? { chairs: seated({ [x.at]: -1 }) } : { chairs: {} }), ...(b ? reteam(next, x, k) : {}) }); };
     list.append(
-      way('person', 'person', $t`Spieler`, $t`Bleibt frei, bis jemand beitritt`, free, () => { const next = at.filter((_, j) => !b || j !== k); setup({ bots: next, ...(war ? { chairs: seated({ [x.at]: -1 }) } : { chairs: {} }), ...(b ? reteam(next, x, k) : {}) }); }),
+      way('person', 'person', $t`Spieler`, $t`Bleibt frei, bis jemand beitritt`, free, vacate),
+      ...friendWays(free ? null : vacate),
       ...(!war && conf().max > 2 ? [way('nobody', 'close', $t`Niemand`, $t`Der Platz fällt weg`, false, () => { const next = at.filter((_, j) => !b || j !== k); setup({ max: conf().max - 1, chairs: {}, bots: next, ...(b ? reteam(next, x, k) : {}) }); })] : []),
       ...(war ? [way('self', 'rank', $t`Ich`, $t`Diese Macht führe ich selbst`, false, () => take(x.at))] : []));
     for (const c of BOTS) {
@@ -391,6 +396,19 @@ function place(x, i) {
   side();
   return n;
 }
+const friends = () => window.bollwerkFriends?.state().friends || [];
+/** the friends who are online, each a line of the place's menu: pressed, he gets a letter to this table, and the place becomes free for him (vacate) */
+function friendWays(vacate) {
+  if (!window.bollwerkFriends?.state().user) return [];
+  const line = (key, sign, name, means, go) => { const o = el('button', 'who-way friend', null, [sign, el('b', null, name), el('small', null, means)]); o.type = 'button'; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', 'false'); o.dataset.key = key; o.disabled = !go; o.onclick = go; return o; };
+  const there = friends().filter(f => f.state && !f.here);
+  if (!there.length) return [line('friend', icon('online'), $t`Freund einladen`, $t`Gerade ist niemand online`, () => { unfolded = ''; draw(); window.bollwerkFriends.open(); })];
+  return there.map(f => line('friend' + f.id, arms(f.id, f.name), f.name, f.invited === 'open' ? $t`eingeladen` : f.invited ? $t`kann nicht` : $t`Freund einladen`, f.invited ? null : async () => {
+    unfolded = ''; draw();
+    try { if (vacate) await vacate(); await window.bollwerkFriends.invite(f.id); } catch (e) { said = $t`Nicht eingeladen: ${$t(e.message)}`; draw(); }
+  }));
+}
+addEventListener('bollwerk-friends', () => { if (room) draw(); });
 /** who sits where, as the room keeps it; a table that follows a game learns it with the creator's first choice */
 const chairs = () => conf().chairs || (room.mode === 'scenario' ? Object.fromEntries(lineup().filter(x => x.person).map(x => [x.at, x.person.seat])) : {});
 /** to lead another power oneself */

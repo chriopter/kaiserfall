@@ -19,6 +19,7 @@
 // page and tests.
 //
 // === settings === state === camera === boot === events === control === tick ===
+import { waves, wheel } from './level.js?v=1';
 import { $t } from '../lang/t.js';
 import { Engine, DEFAULT_TAKES, brew } from './engine.js?v=28';
 import { idly } from '../gfx/warm.js';
@@ -36,8 +37,8 @@ const KEY = 'bollwerk.sfx';
 const reduced = (() => { try { return matchMedia('(prefers-reduced-motion: reduce)').matches; } catch { return false; } })();
 // the levels of the second pass (2026-10-02): the ambience is the floor, effects sit over it, the interface is quiet;
 // the music is on, quietly (the owner, D-13). Settings stored before that (v 3) keep everything but the music switch.
-const DEFAULTS = { v: 4, mute: false, master: reduced ? 0.5 : 0.65, sfx: 0.7, ui: 0.45, amb: 0.5, music: 0.3, musicOn: true, ambOn: true, soundOn: true };
-const BUSES = ['master', 'sfx', 'ui', 'amb', 'music'];
+const DEFAULTS = { v: 4, mute: false, master: reduced ? 0.5 : 0.65, sfx: 0.7, ui: 0.45, amb: 0.5, music: 0.3, sound: 1, musicOn: true, ambOn: true, soundOn: true };
+const BUSES = ['master', 'sfx', 'ui', 'amb', 'music', 'sound'];      // sound: everything but the music, a share of the three buses' own levels
 const set = { ...DEFAULTS };
 try {
   const s = JSON.parse(localStorage.getItem(KEY) || 'null');
@@ -197,7 +198,7 @@ function volumes(tc = 0.05) {
   if (!eng) return;
   const off = set.mute || document.hidden;
   eng.volume('master', off ? 0 : set.master, off ? 0.04 : tc);
-  eng.volume('music', set.music, tc); for (const b of ['sfx', 'ui', 'amb']) eng.volume(b, set.soundOn ? set[b] : 0, set.soundOn ? tc : 0.04);
+  eng.volume('music', set.music, tc); for (const b of ['sfx', 'ui', 'amb']) eng.volume(b, set.soundOn ? set[b] * set.sound : 0, set.soundOn ? tc : 0.04);
   eng.duck('music', narrating ? 0.25 : 1, narrating ? 0.15 : 0.6);
   eng.duck('amb', narrating ? 0.35 : 1, narrating ? 0.15 : 0.6);
   eng.duck('sfx', narrating ? 0.6 : 1, 0.2);
@@ -205,7 +206,7 @@ function volumes(tc = 0.05) {
 /** music and ambience run when switched on and audible; else they are taken down (no cost) */
 function layers() {
   if (!eng) return;
-  const can = audible(), around = set.soundOn && set.ambOn && set.amb > 0.005;
+  const can = audible(), around = set.soundOn && set.ambOn && set.amb * set.sound > 0.005;
   if (can && eng.resting && (set.musicOn && set.music > 0.005 || around)) eng.wake();
   if (music) { if (can && set.musicOn && set.music > 0.005) music.start(); else if (music.on && (!set.musicOn || set.music <= 0.005)) music.stop(); }
   if (amb) { if (can && around) { amb.start(); amb.set(mix, ctx.currentTime, 0.1); } else if (amb.on && !around) amb.stop(); }
@@ -225,7 +226,14 @@ function power() {
 /** M and the switch in the settings: all of it; when it comes back, something is to be heard */
 function mute(on = !set.mute && (set.musicOn || set.soundOn)) { set.mute = !!on; if (!on && !set.musicOn && !set.soundOn) set.musicOn = set.soundOn = true; settle(); }
 /** the two signs in the bar: the music (musicOn) or everything else that sounds (soundOn). Out of the silence of both comes only the one that was pressed */
-function turn(part) { const on = !set.mute && set[part]; if (set.mute) set.mute = set.musicOn = set.soundOn = false; set[part] = !on; settle(); }
+function turn(part) { const on = !set.mute && set[part]; if (set.mute) set.mute = set.musicOn = set.soundOn = false; set[part] = !on; const b = LEVEL[part]; if (!on && set[b] < 0.1) set[b] = DEFAULTS[b]; settle(); }
+/** the same two signs, turned by the wheel (level.js): down to nothing is off, up from nothing is on */
+const LEVEL = { musicOn: 'music', soundOn: 'sound' }, level = part => (!set.mute && set[part] ? set[LEVEL[part]] : 0);
+function loud(part, v) {
+  if (v > 0 && set.mute) set.mute = set.musicOn = set.soundOn = false;
+  if (v > 0) set[LEVEL[part]] = v; else if (level(part)) set[LEVEL[part]] = 0;
+  set[part] = !set.mute && v > 0 || set.mute && set[part]; settle();
+}
 function settle() { save(); if (!ctx && !set.mute) work(boot); power(); render(); }
 
 // the first gesture starts the audio; later ones wake a context the system put to sleep
@@ -301,12 +309,13 @@ addEventListener('keydown', (e) => {
 
 // === control ===
 const ICON = {
-  on: '<path d="M2 6h3l4-3v10l-4-3H2z"/><path d="M11 5.2a4 4 0 0 1 0 5.6M12.8 3.4a6.6 6.6 0 0 1 0 9.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>',
+  on: '<path d="M2 6h3l4-3v10l-4-3H2z"/>',
   muted: '<path d="M2 6h3l4-3v10l-4-3H2z"/><path d="M11 6l4 4M15 6l-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>',
   blocked: '<path d="M2 6h3l4-3v10l-4-3H2z"/><circle cx="13" cy="8" r="1.4"/>',
   off: '<path d="M2 6h3l4-3v10l-4-3H2z" opacity=".45"/><path d="M11 8h4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>',
 };
 const NOTE = '<path d="M6 11.700V3.600l7-1.500v8.100" fill="none" stroke="currentColor" stroke-width="1.500" stroke-linejoin="round"/><ellipse cx="4.300" cy="11.900" rx="2.100" ry="1.700"/><ellipse cx="11.300" cy="10.400" rx="2.100" ry="1.700"/>', STRUCK = '<path d="M2 2l12 12" fill="none" stroke="currentColor" stroke-width="1.400" stroke-linecap="round"/>';
+const ARCS = ['M11 5.8a3.300 3.300 0 0 1 0 4.400', 'M12.900 4a6 6 0 0 1 0 8', 'M14.800 2.200a8.700 8.700 0 0 1 0 11.600'];
 const STATE_TEXT = {
   on: [$t`Geräusche`, $t`Geräusche aus`], muted: [$t`Geräusche`, $t`Geräusche an`],
   blocked: [$t`Ton: klicken`, $t`Der Ton startet mit dem ersten Klick oder Tastendruck`], suspended: [$t`Ton pausiert`, $t`Der Browser hat den Ton angehalten: ein Klick weckt ihn`],
@@ -326,24 +335,25 @@ function render() {
   info.music = set.musicOn; info.sound = set.soundOn; info.ambience = set.ambOn; info.ducked = narrating;
   BUSES.forEach(b => { info.volumes[b] = set[b]; });
   if (!btn) return;
-  if (s !== lastUi) {
-    lastUi = s;
+  if (s + set.sound !== lastUi) {
+    lastUi = s + set.sound;
     const [label, title] = STATE_TEXT[s];
-    btn.innerHTML = `<svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">${ICON[s === 'suspended' ? 'blocked' : s === 'ducked' ? 'on' : s]}</svg><span>${label}</span>`;
+    btn.innerHTML = `<svg viewBox="0 0 20 16" width="20" height="16" fill="currentColor" aria-hidden="true">${ICON[s === 'suspended' ? 'blocked' : s === 'ducked' ? 'on' : s]}${s === 'on' || s === 'ducked' ? waves(set.sound, ARCS) : ''}</svg><span>${label}</span>`;
     btn.title = title + (dead && deadWhy ? ' (' + deadWhy + ')' : '');
     btn.dataset.state = s;
     btn.setAttribute('aria-pressed', String(s === 'on' || s === 'ducked'));
   }
   const tune = $('snd-tune'), plays = !dead && !set.mute && set.musicOn;
-  if (tune && tune.dataset.state !== (plays ? 'on' : 'muted')) {
+  if (tune && tune.dataset.at !== plays + ' ' + set.music) {
+    tune.dataset.at = plays + ' ' + set.music;
     tune.dataset.state = plays ? 'on' : 'muted'; tune.title = plays ? $t`Musik aus` : $t`Musik an`; tune.setAttribute('aria-label', $t`Musik`); tune.setAttribute('aria-pressed', String(plays));
-    tune.innerHTML = `<svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true">${NOTE}${plays ? '' : STRUCK}</svg>`;
+    tune.innerHTML = `<svg viewBox="1 0 21 16" width="21" height="16" fill="currentColor" aria-hidden="true">${NOTE}${plays ? `<g transform="translate(4)">${waves(set.music, ARCS)}</g>` : STRUCK}</svg>`;
   }
   if (!panel || panel.hidden) return;
   const txt = (id, v) => { const el = $(id); if (el && el.textContent !== v) el.textContent = v; };
   txt('snd-state', STATE_TEXT[s][1] + (dead && deadWhy ? ' (' + deadWhy + ')' : ''));
   const chk = (id, v, off) => { const el = $(id); if (el) { el.checked = v; el.disabled = !!off; } };
-  chk('snd-on', !set.mute, dead); chk('snd-music-on', set.musicOn, dead); chk('snd-amb-on', set.ambOn, dead);
+  chk('snd-on', !set.mute, dead); chk('snd-music-on', set.musicOn, dead); chk('snd-sound-on', set.soundOn, dead); chk('snd-amb-on', set.ambOn, dead);
   for (const b of BUSES) { const el = $('snd-' + b); if (el) { if (document.activeElement !== el) el.value = String(Math.round(set[b] * 100)); el.disabled = dead; } }
   const playing = audible();
   txt('snd-music-now', !set.musicOn ? $t`aus` : !playing || !music || !music.on ? $t`wartet` : narrating ? $t`leiser (Erzähler)` : info.layer === 'tension' ? $t`Spannung` : info.layer === 'rising' ? $t`zieht an` : $t`ruhig`);
@@ -378,7 +388,8 @@ function wire() {
   css.rel = 'stylesheet'; css.href = new URL('./sfx.css?v=28', import.meta.url).href;
   document.head.appendChild(css);
   btn.hidden = false;
-  const tune = $('snd-tune'); if (tune) { tune.hidden = false; tune.addEventListener('click', () => turn('musicOn')); }
+  const tune = $('snd-tune'); if (tune) { tune.hidden = false; tune.addEventListener('click', () => turn('musicOn')); wheel(tune, () => level('musicOn'), v => loud('musicOn', v)); }
+  wheel(btn, () => level('soundOn'), v => loud('soundOn', v));
   let touch = false, closeTimer = 0;
   const open = (on) => {
     if (!panel || panel.dataset?.inline) return;
@@ -413,7 +424,7 @@ function wire() {
         set[b] = clamp(Number(el.value) / 100, 0, 1);
         work(() => { volumes(0.03); layers(); });
         const now = performance.now();
-        if (audible() && eng && now - preview > 280 && (b === 'sfx' || b === 'ui' || b === 'master')) { preview = now; work(() => eng.play(b === 'ui' ? 'die' : 'impact', { size: 0.3 })); }
+        if (audible() && eng && now - preview > 280 && (b === 'sound' || b === 'master')) { preview = now; work(() => eng.play('impact', { size: 0.3 })); }
         render();
       });
       el.addEventListener('change', save);
@@ -421,6 +432,7 @@ function wire() {
     const sw = (id, fn) => { const el = $(id); if (el) el.addEventListener('change', () => { fn(el.checked); save(); work(() => { volumes(); layers(); }); render(); }); };
     sw('snd-on', (v) => mute(!v));
     sw('snd-music-on', (v) => { set.musicOn = v; });
+    sw('snd-sound-on', (v) => { set.soundOn = v; });
     sw('snd-amb-on', (v) => { set.ambOn = v; });
   }
   render();
@@ -472,7 +484,7 @@ function tick() {
 /** for the tests and the System page */
 const api = {
   info, tick, status: () => ({ ...info, takes: eng ? { ...eng.takes } : null, volumes: { ...info.volumes }, mainMsTotal: Math.round(mainMs * 10) / 10, nodes: eng ? eng.stats.nodes : 0, gated: eng ? eng.stats.gated : 0,
-    timers: dir ? dir.timers.size : 0, musicOn: !!music && music.on, ambOn: !!amb && amb.on, button: lastUi }),
+    timers: dir ? dir.timers.size : 0, musicOn: !!music && music.on, ambOn: !!amb && amb.on, button: uiState() }),
   mute, play: (name, o) => (audible() && eng ? eng.play(name, o) : 0),
   set(k, v) { if (BUSES.includes(k)) { set[k] = clamp(Number(v) || 0, 0, 1); save(); work(() => { volumes(); layers(); }); render(); } },
   /** a storm of events through the same handlers the game's events take (not dispatched: nobody else sees them) */
