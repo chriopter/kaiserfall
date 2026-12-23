@@ -344,11 +344,72 @@ const crest = t => { const [light, deep] = ARMS[t] || ['none', 'none'], n = el('
   n.innerHTML = t === undefined ? '<svg viewBox="0 0 24 28"><path d="M3 3.500h18v11c0 5.500-4 9-9 11-5-2-9-5.500-9-11z" fill="none" stroke="#6f7f8b" stroke-width="1.400" stroke-dasharray="2.600 2.600"/></svg>'
     : `<svg viewBox="0 0 24 28"><path d="M3 3.500h18v11c0 5.500-4 9-9 11-5-2-9-5.500-9-11z" fill="${deep}" stroke="#e6bd78" stroke-width="1.500" stroke-linejoin="round"/><path d="M4.600 5.100H12v18.400c-4.300-1.800-7.400-4.700-7.400-9z" fill="${light}"/><path d="M12 5.100h7.400v9.400c0 4.300-3.100 7.200-7.400 9z" fill="${light}" opacity=".62"/><text x="12" y="17.600" text-anchor="middle" fill="#fff8e6" stroke="#0007" stroke-width=".6" paint-order="stroke" font-size="13" font-family="var(--display)">${t + 1}</text></svg>`;
   return n; };
+const union = t => { const n = el('li', 'union', called(t)); n.dataset.team = t ?? ''; return n; };
+/** may I lead this power? */
+const open_to = y => y.free || y.bot && (leads() || !conf().auto);
+/** the powers of a war by their alliances: where x is to go. The creator moves everybody, and whoever is there changes places with him */
+function countries(x) {
+  const list = choices($t`Land wechseln`, 'bots'), all = lineup().filter(y => !y.neutral).sort((a, b) => (a.team ?? 9) - (b.team ?? 9));
+  for (const [j, y] of all.entries()) {
+    if (conf().sides && (!j || all[j - 1].team !== y.team)) list.append(el('p', 'union', null, [crest(y.team), called(y.team)]));
+    const same = y.at === x.at, o = el('button', 'who-way', null, [dot(y.color), el('b', null, $t(y.side)), el('small', null, y.person ? (y.person.seat === seat ? $t`Du` : $name(y.person.name)) : y.bot ? y.called : $t`Frei`)]); o.type = 'button'; o.dataset.key = 'power' + y.at;
+    o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(same)); o.disabled = !same && !leads() && !open_to(y); o.onclick = () => { unfolded = ''; if (same) draw(); else go_to(x, y); }; list.append(o);
+  }
+  return list;
+}
+/** x leads y's power, and y his */
+function go_to(x, y) {
+  if (x.person?.seat === seat && !y.person) return take(y.at);
+  const all = lineup().filter(z => !z.neutral), who = z => (z.at === x.at ? y : z.at === y.at ? x : z), next = {}, bots = [];
+  for (const z of all) { const w = who(z); if (w.bot) bots.push(w.bot.id); else next[z.at] = w.person ? w.person.seat : -1; }
+  return setup({ chairs: next, bots });
+}
+// === the creator carries somebody to another place: with the mouse at once, with a finger after a short hold ===
+let carried = null, late = false;      // {key, x, y, touch, ghost: while he is carried}; late: there was news meanwhile
+const over = e => document.elementFromPoint(e.clientX, e.clientY)?.closest('.who .place[data-who], .who li.union');
+function lift() {
+  const from = document.querySelector(`.who .place[data-who="${carried.key}"]`), x = lineup().find(y => y.key === carried.key); if (!from || !x) { carried = null; return; }
+  if (unfolded) { unfolded = ''; draw(); }
+  carried.ghost = el('div', 'carried', null, [dot(x.color), el('b', null, x.person ? $name(x.person.name) : x.bot ? x.called : $t`Wartet auf Spieler`)]); document.body.append(carried.ghost); document.body.classList.add('carrying'); hover(carried);
+}
+function hover(e) {
+  carried.ghost.style.transform = `translate(${e.clientX + 12}px, ${e.clientY - 20}px)`;
+  const to = over(e); for (const n of document.querySelectorAll('.who .onto')) if (n !== to) n.classList.remove('onto');
+  if (to && to.dataset.who !== carried.key) to.classList.add('onto');
+}
+function put(e) {
+  const was = carried, to = was?.ghost && e ? over(e) : null; if (!was) return; clearTimeout(was.timer); carried = null; if (!was.ghost) return;
+  was.ghost.remove(); document.body.classList.remove('carrying'); for (const n of document.querySelectorAll('.who .onto')) n.classList.remove('onto');
+  const stop = c => { c.preventDefault(); c.stopPropagation(); }; addEventListener('click', stop, { capture: true, once: true }); setTimeout(() => removeEventListener('click', stop, true), 50);
+  if (late) { late = false; draw(); }
+  const all = lineup().filter(y => !y.neutral), x = all.find(y => y.key === was.key); if (!to || !x) return;
+  if (room.mode === 'scenario') {
+    const side = all.filter(y => String(y.team ?? '') === to.dataset.team), y = to.dataset.who ? all.find(z => z.key === to.dataset.who) : side.includes(x) ? null : side.find(z => z.free) || side.find(z => z.bot) || side[0];      // on an alliance's name: the place there that is easiest to give
+    if (y && y !== x) go_to(x, y);
+    return;
+  }
+  const y = all.find(z => z.key === to.dataset.who); if (!y || y === x) return;
+  if (x.team !== y.team) return side_with(x, y.team ?? -1);
+  const fresh = [0, 1, 2].find(t => all.every(z => z.team !== t)); if (x.team !== undefined || fresh === undefined) return;      // two who stood alone: a team of their own
+  setup({ sides: 3, team: { ...Object.fromEntries(all.filter(z => z.team !== undefined).map(z => [z.key, z.team])), [x.key]: fresh, [y.key]: fresh } });
+}
+addEventListener('pointerdown', e => {
+  const from = e.target.closest?.('.who .place[data-who]'); if (!room || !leads() || !from || e.button || !e.isPrimary || e.target.closest('.options, .x')) return;
+  carried = { key: from.dataset.who, clientX: e.clientX, clientY: e.clientY, touch: e.pointerType === 'touch' }; if (carried.touch) carried.timer = setTimeout(lift, 350);
+});
+addEventListener('pointermove', e => {
+  if (!carried) return;
+  if (!carried.ghost) { if (Math.hypot(e.clientX - carried.clientX, e.clientY - carried.clientY) < 8) return; if (carried.touch) return put(); lift(); }
+  if (carried) hover(e);
+});
+addEventListener('pointerup', put); addEventListener('pointercancel', () => put()); addEventListener('blur', () => put());
+addEventListener('touchmove', e => { if (carried?.ghost) e.preventDefault(); }, { passive: false });
+addEventListener('contextmenu', e => { if (carried?.touch) e.preventDefault(); });
 /** one of the seats, all alike: a person, a computer player or free, which is to say it waits for a person. The creator presses a computer's or a
  *  free one and chooses who sits there: himself (in a war, where each place is a power), a person to come, or a computer player. In a war
  *  everybody presses his own place to choose another power, or that power itself */
 function place(x, i) {
-  const s = x?.person, b = x?.bot, me = s && s.seat === seat, war = room.mode === 'scenario', key = 'seat' + i, can = seat === 0 && !s, free = !s && !b, led = y => y.free || y.bot && (leads() || !conf().auto), move = x && war && seat > 0 && !s && led(x);
+  const s = x?.person, b = x?.bot, me = s && s.seat === seat, war = room.mode === 'scenario', key = 'seat' + i, can = seat === 0 && !s, free = !s && !b, move = x && war && seat > 0 && !s && open_to(x);
   // the arrow belongs to the name: it changes who sits there; how strong he is has a column of its own
   const asked = x?.free && friends().filter(f => f.invited === 'open' && !f.here)[lineup().filter(y => y.free).findIndex(y => y.key === x.key)];      // somebody has a letter to this table: a free place says whom it waits for
   const words = me ? $t`Du` : s && !s.present ? $t`gerade weg` : asked ? $t`${asked.name} eingeladen` : '', might = b ? level(b) : ''; if (b) might.className = 'might';
@@ -357,11 +418,12 @@ function place(x, i) {
   const n = el('li', 'place field' + (s && !s.present ? ' away' : '') + (free ? ' free' : '')), side = () => {
     if (war && !conf().sides || !x) return;
     // in a war the arms open the same list as the name: the countries by their alliances
-    const at = war ? key : 'team' + x.key, may = war ? me : leads() || me && !conf().auto, who = s ? $name(s.name) : b ? x.called : $t`Freier Platz`;
+    const at = war && me ? key : 'team' + x.key, may = leads() || me && (war || !conf().auto), who = s ? $name(s.name) : b ? x.called : $t`Freier Platz`;
     const t = el('button', 'team' + (x.team === undefined ? ' none' : ''), null, [crest(x.team), el('i', may ? 'fold' : '')]); t.type = 'button'; t.disabled = !may; t.dataset.key = at;
     t.title = called(x.team); t.setAttribute('aria-haspopup', 'listbox'); t.setAttribute('aria-expanded', String(unfolded === at)); t.setAttribute('aria-label', who + ': ' + called(x.team)); t.onclick = () => fold(unfolded === at ? '' : at); n.append(t);
     if (war) t.dataset.key = 'team' + x.key;
-    if (war || !may || unfolded !== at) return;
+    if (!may || unfolded !== at || war && me) return;
+    if (war) return n.append(countries(x));
     const list = choices($t`Team`, 'teams-of');
     for (const v of [undefined, 0, 1, 2]) {
       const o = el('button', null, null, [crest(v), el('b', null, called(v)), el('i', 'tick')]); o.type = 'button'; o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(v === x.team)); o.dataset.key = at + (v ?? 'no');
@@ -369,20 +431,12 @@ function place(x, i) {
     }
     n.append(list);
   };
+  if (x) n.dataset.who = x.key;
   if (s) {
     if (me && war) {
       const line = el('button', 'sit', null, inner(true)); line.type = 'button'; line.dataset.key = key; line.title = $t`Land wechseln`;
       line.setAttribute('aria-haspopup', 'listbox'); line.setAttribute('aria-expanded', String(unfolded === key)); line.onclick = () => fold(unfolded === key ? '' : key); n.append(line);
-      if (unfolded === key) {
-        const list = choices($t`Land wechseln`, 'bots');
-        const all = lineup().filter(y => !y.neutral).sort((a, b) => (a.team ?? 9) - (b.team ?? 9));
-        for (const [j, y] of all.entries()) {
-          if (conf().sides && (!j || all[j - 1].team !== y.team)) list.append(el('p', 'union', null, [crest(y.team), called(y.team)]));
-          const mine = y.at === x.at, o = el('button', 'who-way', null, [dot(y.color), el('b', null, $t(y.side)), el('small', null, mine ? $t`Du` : y.person ? $name(y.person.name) : y.bot ? y.called : $t`Frei`)]); o.type = 'button'; o.dataset.key = 'power' + y.at;
-          o.setAttribute('role', 'option'); o.setAttribute('aria-selected', String(mine)); o.disabled = !mine && !led(y); o.onclick = () => { unfolded = ''; if (mine) draw(); else take(y.at); }; list.append(o);
-        }
-        n.append(list);
-      }
+      if (unfolded === key) n.append(countries(x));
     } else n.append(el('div', 'sit', null, inner(false)));
     if (seat === 0 && !me) { const out = el('button', 'x', '×'); out.type = 'button'; out.setAttribute('aria-label', $t`${$name(s.name)} vom Tisch nehmen`); side(); out.onclick = async () => { await api('/api/rooms/' + here.id + '/setup', { remove: s.seat }).catch(() => {}); news(); }; n.append(out); } else side();
     return n;
@@ -592,6 +646,7 @@ function board() {
   document.body.style.setProperty('--art', `url(${painting})`); frame.board.src = painting; frame.board.style.objectPosition = art.focus;
 }
 function draw() {
+  if (carried?.ghost) { late = true; return; }
   const focus = document.activeElement?.dataset?.key, c = conf(), guests = people(), m = LIST.find(x => x.id === kindred(room.map)) || LIST[0];
   if (room.mode === 'scenario' && sidesFor !== room.map) { const map = room.map; sidesOf(map).then(x => { sides = x; sidesFor = map; draw(); }).catch(() => {}); }
   const table = lineup().filter(x => !x.neutral), war = room.mode === 'scenario', teams = !war || !!c.sides;
@@ -605,7 +660,7 @@ function draw() {
   frame.entry.replaceChildren(...(seat === null ? [] : [open()]));
   clear(frame.who).append(
     beginning(m),
-    el('ul', null, null, [...table, ...Array(free).fill(null)].flatMap((x, i, all) => (war && teams && (!i || all[i - 1].team !== x.team) ? [el('li', 'union', called(x.team)), place(x, i)] : [place(x, i)]))),
+    el('ul', null, null, [...table, ...Array(free).fill(null)].flatMap((x, i, all) => (war && teams && (!i || all[i - 1].team !== x.team) ? [union(x.team), place(x, i)] : [place(x, i)]))),
     leads() && !war && c.max < 6 ? more() : '',
     seat === null ? comeIn() : '');
   frame.speak.hidden = seat === null; company(); tint(table);

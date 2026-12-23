@@ -597,3 +597,6 @@ body.table { overflow-x: clip; } body.table #table { display: flex; flex-directi
 
 #table .options.bonus .ways:has(> :nth-child(3)) { grid-template-columns: repeat(3,auto); } #table .bonus p.none { height: auto; margin-top: 14px; line-height: 1.45; }
 #table .options.bots .friend .pf-crest { justify-self: center; width: 24px; height: 30px; } .friend .letter { font: 400 66px var(--display); fill: #fbeecf; stroke: #160c06; stroke-width: 5px; paint-order: stroke; } #table .options.bots .friend:enabled small { color: #e6c690; } #table .options.bots .friend:disabled { opacity: .6; filter: none; }
+/* the creator carries somebody to another place */
+.who .place[data-who] { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; } .carrying, .carrying * { cursor: grabbing !important; } #table .who .onto { background: #efc57726; box-shadow: inset 0 0 0 1px #c9a56c; }
+.carried { position: fixed; z-index: 60; top: 0; left: 0; display: flex; align-items: center; gap: 10px; padding: 9px 16px 9px 12px; pointer-events: none; color: #fff3da; background: #1b3044; border: 1px solid #b09560; border-radius: 5px; box-shadow: 0 12px 30px #000b; } .carried b { font: 400 17px/1.2 var(--display); }
