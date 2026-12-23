@@ -23,7 +23,7 @@
     "line": "Handelsmacht mit starkem Heer in Hispanien",
     "human": true,
     "minor": false,
-    "color": "#7b2d8b",
+    "color": "#7a4fb0",
     "short": "Karthago"
    },
    {
@@ -33,7 +33,7 @@
     "line": "Republik mit großen Reserven an Wehrfähigen",
     "human": false,
     "minor": false,
-    "color": "#b3261e",
+    "color": "#b92d25",
     "short": "Rom"
    },
    {
@@ -43,7 +43,7 @@
     "line": "König Philipp V., ab 215 mit Hannibal verbündet",
     "human": false,
     "minor": true,
-    "color": "#2f5fa8",
+    "color": "#2b62b8",
     "short": "Makedonien"
    },
    {
@@ -53,7 +53,7 @@
     "line": "reiches Königreich, erst Roms Freund",
     "human": false,
     "minor": true,
-    "color": "#d4a017",
+    "color": "#dd7a2a",
     "short": "Syrakus"
    },
    {
@@ -63,7 +63,7 @@
     "line": "zwei Reiterkönigreiche, von beiden umworben",
     "human": false,
     "minor": true,
-    "color": "#c77d2e",
+    "color": "#73b7e2",
     "short": "Numider"
    },
    {
@@ -73,7 +73,7 @@
     "line": "Boier und Insubrer, eben erst unterworfen",
     "human": false,
     "minor": true,
-    "color": "#3d7a3a",
+    "color": "#1f9a94",
     "short": "Kelten"
    }
   ]

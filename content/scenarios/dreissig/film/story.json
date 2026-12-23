@@ -23,7 +23,7 @@
     "line": "weite Erblande, von vielen Gegnern bedrängt",
     "human": true,
     "minor": false,
-    "color": "#d4a82a",
+    "color": "#e3b82e",
     "short": "Kaiser"
    },
    {
@@ -33,7 +33,7 @@
     "line": "Ostseemacht mit schlagkräftigem Heer in Pommern",
     "human": false,
     "minor": false,
-    "color": "#245aa6",
+    "color": "#2b62b8",
     "short": "Schweden"
    },
    {
@@ -43,7 +43,7 @@
     "line": "zahlt Hilfsgelder, ab 1635 offen im Krieg",
     "human": false,
     "minor": false,
-    "color": "#73489c",
+    "color": "#7a4fb0",
     "short": "Frankreich"
    },
    {
@@ -53,7 +53,7 @@
     "line": "kämpft von Mailand über den Rhein bis Flandern",
     "human": false,
     "minor": false,
-    "color": "#b02a24",
+    "color": "#b92d25",
     "short": "Spanien"
    },
    {
@@ -63,7 +63,7 @@
     "line": "führt die Katholische Liga im Reich",
     "human": false,
     "minor": false,
-    "color": "#2b824c",
+    "color": "#dd7a2a",
     "short": "Bayern"
    },
    {
@@ -73,7 +73,7 @@
     "line": "reiche Handelsrepublik mit starker Flotte",
     "human": false,
     "minor": false,
-    "color": "#de7322",
+    "color": "#73b7e2",
     "short": "Niederlande"
    }
   ]

@@ -47,6 +47,7 @@ import { GpuClock } from './gfx/gpu.js';
 import { Still, Smooth } from './gfx/still.js';
 import { Planet } from './gfx/planet.js';
 import { now, since, together } from './site/clock.js?v=1';
+import { familyOf } from './maps/families.js?v=1';
 
 /** the tutorial leads this game (tutorial/tutorial.js), on its own little map; else null */
 const tutor = G.MAP === 'tutorial' ? await import('./tutorial/tutorial.js?v=13') : null;
@@ -590,7 +591,7 @@ function refresh() {
       <span class="plus" title="${$t`Verstärkung`}">${p.alive ? '+' + G.reinforcements(state, p.id) : ''}</span>`;
     row.firstChild.style.background = p.color;
     const who = row.querySelector('em');                 // who leads it: a column of its own
-    if (p.side) { row.classList.toggle('first', before !== null && before !== p.side); before = p.side; const team = document.createElement('var'); team.className = 'side'; team.textContent = ROMAN[p.side]; team.title = p.union; team.dataset.side = p.side; row.firstChild.after(team); }
+    if (p.side) { row.classList.toggle('first', before !== null && before !== p.side); before = p.side; const team = document.createElement('var'); team.className = 'side'; team.textContent = ROMAN[p.side]; team.title = p.union; team.dataset.side = (familyOf(state.players.filter(q => q.side === p.side).map(q => q.color)) ?? p.side - 1) + 1; row.firstChild.after(team); }
     else if (state.players.some(q => q.side)) { const none = document.createElement('var'); row.firstChild.after(none); }      // who stands on nobody's side keeps the column free
     if (p.id === state.cur) { const tick = document.createElement('time'); tick.className = 'tick'; row.querySelector('em').append(tick); }
     const name = row.querySelector('b');

@@ -14,12 +14,12 @@
     "Spanien, die Cherokee, die Haudenosaunee und die westlichen Nationen sind kleine Seiten (minor: true); bei weniger Spielern werden ihre Regionen neutral."
   ],
   "sides": [
-    {"id": "grossbritannien", "ally": 1, "name": "Großbritannien und seine Kolonien", "colour": "rot (#b3261e)", "leader": "König Georg II., ab 1760 Georg III.; 1757–1761 Minister William Pitt; dreizehn Kolonien", "human": true},
-    {"id": "frankreich", "ally": 2, "name": "Frankreich (Neufrankreich)", "colour": "weiß-blau (#3b6fb6)", "leader": "König Ludwig XV.; Gouverneur Vaudreuil, General Montcalm", "human": false},
-    {"id": "haudenosaunee", "ally": 1, "name": "Haudenosaunee (Irokesenbund)", "colour": "violett (#6a4c93)", "leader": "Großer Rat von Onondaga; sechs Nationen", "human": false, "minor": true},
-    {"id": "westliche_nationen", "ally": 2, "name": "Nationen des Ohiolandes und der Großen Seen", "colour": "grün (#3d7a3a)", "leader": "Lenape, Shawnee, Odawa, Ojibwe, Potawatomi, Wyandot und Miami; keine gemeinsame Führung", "human": false, "minor": true},
-    {"id": "cherokee", "ally": 1, "name": "Cherokee", "colour": "ocker (#c77d2e)", "leader": "Räte der Städte; Attakullakulla, Oconostota", "human": false, "minor": true},
-    {"id": "spanien", "ally": 2, "name": "Spanien", "colour": "gelb (#e0b100)", "leader": "König Ferdinand VI., ab 1759 Karl III.", "human": false, "minor": true}
+    {"id": "grossbritannien", "ally": 1, "name": "Großbritannien und seine Kolonien", "colour": "#b92d25", "leader": "König Georg II., ab 1760 Georg III.; 1757–1761 Minister William Pitt; dreizehn Kolonien", "human": true},
+    {"id": "frankreich", "ally": 2, "name": "Frankreich (Neufrankreich)", "colour": "#2b62b8", "leader": "König Ludwig XV.; Gouverneur Vaudreuil, General Montcalm", "human": false},
+    {"id": "haudenosaunee", "ally": 1, "name": "Haudenosaunee (Irokesenbund)", "colour": "#e3b82e", "leader": "Großer Rat von Onondaga; sechs Nationen", "human": false, "minor": true},
+    {"id": "westliche_nationen", "ally": 2, "name": "Nationen des Ohiolandes und der Großen Seen", "colour": "#73b7e2", "leader": "Lenape, Shawnee, Odawa, Ojibwe, Potawatomi, Wyandot und Miami; keine gemeinsame Führung", "human": false, "minor": true},
+    {"id": "cherokee", "ally": 1, "name": "Cherokee", "colour": "#dd7a2a", "leader": "Räte der Städte; Attakullakulla, Oconostota", "human": false, "minor": true},
+    {"id": "spanien", "ally": 2, "name": "Spanien", "colour": "#7a4fb0", "leader": "König Ferdinand VI., ab 1759 Karl III.", "human": false, "minor": true}
   ],
   "groups": [
     {"id": "kanada", "name": "Kanada", "bonus": 4},

@@ -23,7 +23,7 @@
       "id": "christliche_vereinigung",
       "ally": 1,
       "name": "Christliche Vereinigung",
-      "colour": "#2f7d4a",
+      "colour": "#73b7e2",
       "leader": "Ulrich Schmid, Hans Jakob Humpis (Seehaufen), Dietrich Hurlewagen und Hans Müller von Bulgenbach; Erasmus Gerber im Elsass",
       "human": true
     },
@@ -31,7 +31,7 @@
       "id": "fraenkische_haufen",
       "ally": 1,
       "name": "Fränkische Haufen",
-      "colour": "#d06a28",
+      "colour": "#2b62b8",
       "leader": "Georg Metzler, Wendel Hipler, Jakob Köhl, Florian Geyer und Hans Schnabel; Matern Feuerbacher",
       "human": false
     },
@@ -39,7 +39,7 @@
       "id": "thueringer_haufen",
       "ally": 1,
       "name": "Thüringer Haufen",
-      "colour": "#9b3b72",
+      "colour": "#7a4fb0",
       "leader": "Thomas Müntzer und Heinrich Pfeiffer (Ewiger Rat in Mühlhausen); Hans Sippel",
       "human": false,
       "minor": true
@@ -48,7 +48,7 @@
       "id": "schwaebischer_bund",
       "ally": 2,
       "name": "Schwäbischer Bund",
-      "colour": "#b3261e",
+      "colour": "#b92d25",
       "leader": "Georg III. Truchsess von Waldburg, oberster Feldhauptmann; Bundesrat in Ulm",
       "human": false
     },
@@ -56,7 +56,7 @@
       "id": "habsburg",
       "ally": 2,
       "name": "Haus Habsburg",
-      "colour": "#d4a62a",
+      "colour": "#e3b82e",
       "leader": "Erzherzog Ferdinand I. von Österreich, Statthalter im Reich",
       "human": false
     },
@@ -64,7 +64,7 @@
       "id": "sachsen_hessen",
       "ally": 2,
       "name": "Sachsen und Hessen",
-      "colour": "#2f5fa8",
+      "colour": "#dd7a2a",
       "leader": "Landgraf Philipp I. von Hessen; Herzog Georg von Sachsen; ab Mai Kurfürst Johann",
       "human": false
     },

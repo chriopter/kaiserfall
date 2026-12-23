@@ -11,12 +11,12 @@
     "Zusammengelegt: Sardinien und Korsika; Lukanien mit Tarent und dem Absatz des Stiefels; Gades mit dem Tal des Baetis. Getrennt: Sizilien in den römischen Westen und das Königreich Syrakus im Osten."
   ],
   "sides": [
-    {"id": "karthago", "ally": 1, "name": "Karthago", "colour": "purpur (#7b2d8b)", "leader": "Hannibal Barkas, Feldherr; der Rat von Karthago", "human": true},
-    {"id": "rom", "ally": 2, "name": "Römische Republik", "colour": "rot (#b3261e)", "leader": "Senat und Volk von Rom; Konsuln, später Publius Cornelius Scipio", "human": false},
-    {"id": "makedonien", "ally": 1, "name": "Makedonien", "colour": "blau (#2f5fa8)", "leader": "König Philipp V.", "human": false, "minor": true},
-    {"id": "syrakus", "ally": 2, "name": "Syrakus", "colour": "gold (#d4a017)", "leader": "König Hieron II., ab 215 v. Chr. Hieronymos", "human": false, "minor": true},
-    {"id": "numider", "ally": 1, "name": "Numidische Königreiche", "colour": "ocker (#c77d2e)", "leader": "Massylier unter Gala und Massinissa; Masaesylier unter Syphax", "human": false, "minor": true},
-    {"id": "kelten", "ally": 1, "name": "Kelten der Poebene", "colour": "grün (#3d7a3a)", "leader": "Stämme der Boier und Insubrer", "human": false, "minor": true}
+    {"id": "karthago", "ally": 1, "name": "Karthago", "colour": "#7a4fb0", "leader": "Hannibal Barkas, Feldherr; der Rat von Karthago", "human": true},
+    {"id": "rom", "ally": 2, "name": "Römische Republik", "colour": "#b92d25", "leader": "Senat und Volk von Rom; Konsuln, später Publius Cornelius Scipio", "human": false},
+    {"id": "makedonien", "ally": 1, "name": "Makedonien", "colour": "#2b62b8", "leader": "König Philipp V.", "human": false, "minor": true},
+    {"id": "syrakus", "ally": 2, "name": "Syrakus", "colour": "#dd7a2a", "leader": "König Hieron II., ab 215 v. Chr. Hieronymos", "human": false, "minor": true},
+    {"id": "numider", "ally": 1, "name": "Numidische Königreiche", "colour": "#73b7e2", "leader": "Massylier unter Gala und Massinissa; Masaesylier unter Syphax", "human": false, "minor": true},
+    {"id": "kelten", "ally": 1, "name": "Kelten der Poebene", "colour": "#1f9a94", "leader": "Stämme der Boier und Insubrer", "human": false, "minor": true}
   ],
   "groups": [
     {"id": "hispanien", "name": "Hispanien", "bonus": 5},

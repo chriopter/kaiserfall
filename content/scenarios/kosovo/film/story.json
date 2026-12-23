@@ -23,7 +23,7 @@
     "line": "Luft- und Seemacht jenseits der Adria",
     "human": true,
     "minor": false,
-    "color": "#2b5fa6",
+    "color": "#2b62b8",
     "short": "NATO"
    },
    {
@@ -33,7 +33,7 @@
     "line": "Armee und Sonderpolizei in Serbien und im Kosovo",
     "human": false,
     "minor": false,
-    "color": "#8f3d2e",
+    "color": "#b92d25",
     "short": "Jugoslawien"
    },
    {
@@ -43,7 +43,7 @@
     "line": "Aufständische in den Hügeln des inneren Kosovo",
     "human": false,
     "minor": false,
-    "color": "#c98a24",
+    "color": "#7a4fb0",
     "short": "UÇK"
    },
    {
@@ -53,7 +53,7 @@
     "line": "Nachbarstaat und Rückhalt an der Gebirgsgrenze",
     "human": false,
     "minor": true,
-    "color": "#3d7a47",
+    "color": "#73b7e2",
     "short": "Albanien"
    }
   ]

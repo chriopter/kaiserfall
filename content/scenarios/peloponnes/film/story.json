@@ -23,7 +23,7 @@
     "line": "Seereich mit großer Flotte und Silberreserve",
     "human": true,
     "minor": false,
-    "color": "#2b6cb0",
+    "color": "#2b62b8",
     "short": "Athen"
    },
    {
@@ -33,7 +33,7 @@
     "line": "zahlt Tribut; Lesbos und Chios stellen Schiffe",
     "human": false,
     "minor": true,
-    "color": "#63b3ed",
+    "color": "#73b7e2",
     "short": "Seebund"
    },
    {
@@ -43,7 +43,7 @@
     "line": "stärkste Landmacht, Führerin der Peloponnes",
     "human": false,
     "minor": false,
-    "color": "#b3261e",
+    "color": "#b92d25",
     "short": "Sparta"
    },
    {
@@ -53,7 +53,7 @@
     "line": "Handels- und Seestadt am Isthmus",
     "human": false,
     "minor": true,
-    "color": "#22948c",
+    "color": "#dd8f8a",
     "short": "Korinth"
    },
    {
@@ -63,7 +63,7 @@
     "line": "Vormacht Böotiens mit starkem Hoplitenheer",
     "human": false,
     "minor": true,
-    "color": "#3d8238",
+    "color": "#dd7a2a",
     "short": "Theben"
    },
    {
@@ -73,7 +73,7 @@
     "line": "größte Griechenstadt Siziliens, Spartas Freund",
     "human": false,
     "minor": true,
-    "color": "#d9a01b",
+    "color": "#e3b82e",
     "short": "Syrakus"
    }
   ]

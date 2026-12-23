@@ -30,7 +30,7 @@
       "id": "athen",
       "ally": 1,
       "name": "Athen",
-      "colour": "#2b6cb0",
+      "colour": "#2b62b8",
       "leader": "Strategen der Volksversammlung; Perikles, später Kleon, Nikias, Alkibiades",
       "human": true
     },
@@ -38,7 +38,7 @@
       "id": "seebund",
       "ally": 1,
       "name": "Attischer Seebund",
-      "colour": "#63b3ed",
+      "colour": "#73b7e2",
       "leader": "Bundesstädte und Inseln unter Athens Führung; Lesbos und Chios mit eigenen Schiffen",
       "human": false,
       "minor": true
@@ -47,7 +47,7 @@
       "id": "sparta",
       "ally": 2,
       "name": "Sparta",
-      "colour": "#b3261e",
+      "colour": "#b92d25",
       "leader": "König Archidamos II. und die Ephoren; später Brasidas, Agis II., Lysander",
       "human": false
     },
@@ -55,7 +55,7 @@
       "id": "korinth",
       "ally": 2,
       "name": "Korinth",
-      "colour": "#22948c",
+      "colour": "#dd8f8a",
       "leader": "Oligarchischer Rat; Feldherr Aristeus",
       "human": false,
       "minor": true
@@ -64,7 +64,7 @@
       "id": "theben",
       "ally": 2,
       "name": "Theben",
-      "colour": "#3d8238",
+      "colour": "#dd7a2a",
       "leader": "Böotarchen des Böotischen Bundes; Pythangelos und Diemporos, später Pagondas",
       "human": false,
       "minor": true
@@ -73,7 +73,7 @@
       "id": "syrakus",
       "ally": 2,
       "name": "Syrakus",
-      "colour": "#d9a01b",
+      "colour": "#e3b82e",
       "leader": "Volksversammlung; später Feldherr Hermokrates, ab 405 v. Chr. Tyrann Dionysios I.",
       "human": false,
       "minor": true

@@ -32,7 +32,7 @@
       "id": "korea",
       "ally": 2,
       "name": "Joseon (Korea)",
-      "colour": "#2b5fa8",
+      "colour": "#2b62b8",
       "leader": "König Seonjo; Kanzler Ryu Seong-ryong, Admiral Yi Sun-sin",
       "human": true
     },
@@ -40,7 +40,7 @@
       "id": "japan",
       "ally": 1,
       "name": "Japan (Toyotomi)",
-      "colour": "#b83b2a",
+      "colour": "#b92d25",
       "leader": "Taikō Toyotomi Hideyoshi; Kampaku Toyotomi Hidetsugu, Oberbefehlshaber Ukita Hideie",
       "human": false
     },
@@ -48,7 +48,7 @@
       "id": "ostjapan",
       "ally": 1,
       "name": "Ostjapan (Tokugawa und Daimyō)",
-      "colour": "#e07a3f",
+      "colour": "#dd7a2a",
       "leader": "Tokugawa Ieyasu im Kantō; Uesugi Kagekatsu in Echigo, Gamō Ujisato und Date Masamune in Ōshū",
       "human": false,
       "minor": true
@@ -57,7 +57,7 @@
       "id": "ming",
       "ally": 2,
       "name": "Ming-Reich (China)",
-      "colour": "#d49b1a",
+      "colour": "#73b7e2",
       "leader": "Kaiser Wanli; Kommissar Song Yingchang, General Li Rusong",
       "human": false
     },

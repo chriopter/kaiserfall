@@ -23,7 +23,7 @@
     "line": "Industrie, starke Flotte, große Bevölkerung",
     "human": true,
     "minor": false,
-    "color": "#1f569e",
+    "color": "#2b62b8",
     "short": "Union (Ost)"
    },
    {
@@ -33,7 +33,7 @@
     "line": "Mittelwesten, Kansas, Colorado und Neu-Mexiko",
     "human": false,
     "minor": false,
-    "color": "#5aa7d6",
+    "color": "#73b7e2",
     "short": "Union (West)"
    },
    {
@@ -43,7 +43,7 @@
     "line": "sieben Baumwollstaaten auf Basis der Sklaverei",
     "human": false,
     "minor": false,
-    "color": "#b8332a",
+    "color": "#b92d25",
     "short": "Konföderation"
    },
    {
@@ -53,7 +53,7 @@
     "line": "vier Sklavenstaaten im Übergang zum Süden",
     "human": false,
     "minor": false,
-    "color": "#d49a22",
+    "color": "#dd7a2a",
     "short": "Oberer Süden"
    },
    {
@@ -63,7 +63,7 @@
     "line": "fünf Vertragsnationen, ab 1861 tief gespalten",
     "human": false,
     "minor": true,
-    "color": "#2e7d47",
+    "color": "#e3b82e",
     "short": "Fünf Nationen"
    }
   ]

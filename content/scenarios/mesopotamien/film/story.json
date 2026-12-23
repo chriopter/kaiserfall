@@ -23,7 +23,7 @@
     "line": "König Nabopolassar hat den Süden befreit",
     "human": true,
     "minor": false,
-    "color": "#1f5fa8",
+    "color": "#2b62b8",
     "short": "Babylonien"
    },
    {
@@ -33,7 +33,7 @@
     "line": "das alte Großreich, von allen Seiten bedrängt",
     "human": false,
     "minor": false,
-    "color": "#8c1c13",
+    "color": "#b92d25",
     "short": "Assyrien"
    },
    {
@@ -43,7 +43,7 @@
     "line": "Reiterkrieger aus dem iranischen Hochland",
     "human": false,
     "minor": false,
-    "color": "#3d7a3a",
+    "color": "#73b7e2",
     "short": "Meder"
    },
    {
@@ -53,7 +53,7 @@
     "line": "stützt Assyrien und greift nach Syrien",
     "human": false,
     "minor": false,
-    "color": "#d4a017",
+    "color": "#e3b82e",
     "short": "Ägypten"
    },
    {
@@ -63,7 +63,7 @@
     "line": "kleines Königreich um Jerusalem",
     "human": false,
     "minor": true,
-    "color": "#8e7cc3",
+    "color": "#7a4fb0",
     "short": "Juda"
    },
    {
@@ -73,7 +73,7 @@
     "line": "Bergkönigreich, Assyriens Verbündeter",
     "human": false,
     "minor": true,
-    "color": "#8a5a2b",
+    "color": "#dd7a2a",
     "short": "Mannäer"
    }
   ]

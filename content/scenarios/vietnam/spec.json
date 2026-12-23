@@ -32,7 +32,7 @@
       "id": "nordvietnam",
       "ally": 1,
       "name": "Demokratische Republik Vietnam (Nordvietnam)",
-      "colour": "#b3261e",
+      "colour": "#b92d25",
       "leader": "Präsident Hồ Chí Minh; Erster Sekretär Lê Duẩn, Verteidigungsminister Võ Nguyên Giáp",
       "human": true
     },
@@ -40,7 +40,7 @@
       "id": "nlf",
       "ally": 1,
       "name": "Nationale Befreiungsfront Südvietnams (NLF)",
-      "colour": "#2e7d32",
+      "colour": "#e3b82e",
       "leader": "Vorsitzender Nguyễn Hữu Thọ; Oberkommando im Süden (COSVN) unter Nguyễn Chí Thanh und Trần Văn Trà",
       "human": false
     },
@@ -48,7 +48,7 @@
       "id": "suedvietnam",
       "ally": 2,
       "name": "Republik Vietnam (Südvietnam)",
-      "colour": "#e0b116",
+      "colour": "#7a4fb0",
       "leader": "Staatsoberhaupt Phan Khắc Sửu, Premierminister Phan Huy Quát; ab Juni 1965 Nguyễn Văn Thiệu und Nguyễn Cao Kỳ",
       "human": false
     },
@@ -56,7 +56,7 @@
       "id": "usa",
       "ally": 2,
       "name": "Vereinigte Staaten von Amerika",
-      "colour": "#265dab",
+      "colour": "#2b62b8",
       "leader": "Präsident Lyndon B. Johnson; Oberbefehlshaber General William Westmoreland (MACV)",
       "human": false
     },
@@ -64,7 +64,7 @@
       "id": "pathet_lao",
       "ally": 1,
       "name": "Pathet Lao",
-      "colour": "#7b2d8b",
+      "colour": "#dd7a2a",
       "leader": "Prinz Souphanouvong; Generalsekretär Kaysone Phomvihane",
       "human": false,
       "minor": true
@@ -73,7 +73,7 @@
       "id": "koenigreich_laos",
       "ally": 2,
       "name": "Königreich Laos",
-      "colour": "#1f9a94",
+      "colour": "#73b7e2",
       "leader": "König Savang Vatthana, Premierminister Prinz Souvanna Phouma; General Vang Pao",
       "human": false,
       "minor": true

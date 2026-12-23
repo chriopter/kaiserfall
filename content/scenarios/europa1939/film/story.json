@@ -23,7 +23,7 @@
     "line": "beherrscht die See, hält Ägypten und Suez",
     "human": true,
     "minor": false,
-    "color": "#c98b27",
+    "color": "#73b7e2",
     "short": "Großbritannien"
    },
    {
@@ -33,7 +33,7 @@
     "line": "hochgerüstete Diktatur im Zentrum Europas",
     "human": false,
     "minor": false,
-    "color": "#3b495c",
+    "color": "#b92d25",
     "short": "Deutschland"
    },
    {
@@ -43,7 +43,7 @@
     "line": "starkes Festlandsheer und Nordafrika",
     "human": false,
     "minor": false,
-    "color": "#2f63b8",
+    "color": "#2b62b8",
     "short": "Frankreich"
    },
    {
@@ -53,7 +53,7 @@
     "line": "von drei Seiten bedroht, mit Westmächten im Bund",
     "human": false,
     "minor": true,
-    "color": "#8f4aa8",
+    "color": "#7a4fb0",
     "short": "Polen"
    },
    {
@@ -63,7 +63,7 @@
     "line": "mit Berlin verbündet, greift im Juni 1940 ein",
     "human": false,
     "minor": false,
-    "color": "#358f49",
+    "color": "#dd7a2a",
     "short": "Italien"
    },
    {
@@ -73,7 +73,7 @@
     "line": "1939 Pakt mit Berlin, ab 1941 Hauptlast im Osten",
     "human": false,
     "minor": false,
-    "color": "#b83a2e",
+    "color": "#2f8f4e",
     "short": "Sowjetunion"
    }
   ]

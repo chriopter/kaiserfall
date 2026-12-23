@@ -23,7 +23,7 @@
     "line": "volkreiche Kolonien, stärkste Flotte",
     "human": true,
     "minor": false,
-    "color": "#b3261e",
+    "color": "#b92d25",
     "short": "Großbritannien"
    },
    {
@@ -33,7 +33,7 @@
     "line": "wenige Siedler, viele Forts und Verbündete",
     "human": false,
     "minor": false,
-    "color": "#3b6fb6",
+    "color": "#2b62b8",
     "short": "Frankreich"
    },
    {
@@ -43,7 +43,7 @@
     "line": "Bund der Sechs Nationen, lange neutral",
     "human": false,
     "minor": true,
-    "color": "#6a4c93",
+    "color": "#e3b82e",
     "short": "Haudenosaunee"
    },
    {
@@ -53,7 +53,7 @@
     "line": "viele Nationen, jede für sich",
     "human": false,
     "minor": true,
-    "color": "#3d7a3a",
+    "color": "#73b7e2",
     "short": "Ohio-Nationen"
    },
    {
@@ -63,7 +63,7 @@
     "line": "erst Verbündete der Briten, ab 1759 im Krieg",
     "human": false,
     "minor": true,
-    "color": "#c77d2e",
+    "color": "#dd7a2a",
     "short": "Cherokee"
    },
    {
@@ -73,7 +73,7 @@
     "line": "hält Florida und Havanna",
     "human": false,
     "minor": true,
-    "color": "#e0b100",
+    "color": "#7a4fb0",
     "short": "Spanien"
    }
   ]

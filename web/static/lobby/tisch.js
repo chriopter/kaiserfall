@@ -15,6 +15,7 @@ import { load as myGames } from '/site/mygames.js?v=22';
 import { LIST } from '/maps/list.js';
 import { WILD, isWorld, kindred, loadMap } from '/maps/index.js?v=10';
 import { ALLIANCES } from '/maps/alliances.js?v=1';
+import { dress, familyOf } from '/maps/families.js?v=1';
 import { SCENE, years } from './stories.js?v=49';
 import { corner } from './corner.js?v=2';
 import { aim, photo } from '/maps/photo.js?v=8';
@@ -127,7 +128,7 @@ function lineup() {
     const worn = new Set(), wear = wish => { const c = wish && !worn.has(wish) ? wish : COLORS.find(x => !worn.has(x)); worn.add(c); return c; };
     const all = guests.map(person => ({ person, color: wear(person.color) })), kept = conf().colors || {};
     const free = conf().chairs ? Math.max(0, freeSeats(room)) : 0, next = [0, 1, 2, 3, 4, 5].filter(n => !guests.some(g => g.seat === n));
-    return teamed([...all, ...bots.map((b, n) => ({ bot: b, n, color: wear(kept[b.id]) })), ...Array.from({ length: free }, (_, i) => ({ free: 'h' + next[i], color: wear() }))]);
+    return dress(teamed([...all, ...bots.map((b, n) => ({ bot: b, n, color: wear(kept[b.id]) })), ...Array.from({ length: free }, (_, i) => ({ free: 'h' + next[i], color: wear() }))]));
   }
   if (sidesFor !== room.map) return [];
   let first = sides.findIndex(s => s.human); if (first < 0) first = sides.findIndex(s => !s.neutral);
@@ -340,7 +341,7 @@ myGames().then(list => { played = new Map(); for (const { room: r } of list) if 
 const called = t => (room.mode === 'scenario' ? t === undefined ? $t`Ohne Bündnis` : ALLIANCES[room.map]?.[t] : '') || (t === undefined ? $t`Kein Team` : $t`Team ${t + 1}`);
 /** a team's coat of arms: a shield in its colour with its number; none: only its outline */
 const ARMS = [['#d8584c', '#7d241f'], ['#4c8ddb', '#1d3f70'], ['#4fae70', '#1c5433']];
-const crest = t => { const [light, deep] = ARMS[t] || ['none', 'none'], n = el('span', 'crest'); n.setAttribute('aria-hidden', 'true');
+const crest = t => { const [light, deep] = ARMS[room.mode === 'scenario' && t !== undefined ? familyOf(sides.filter(s => s.ally === t + 1).map(s => s.color)) ?? t : t] || ['none', 'none'], n = el('span', 'crest'); n.setAttribute('aria-hidden', 'true');
   n.innerHTML = t === undefined ? '<svg viewBox="0 0 24 28"><path d="M3 3.500h18v11c0 5.500-4 9-9 11-5-2-9-5.500-9-11z" fill="none" stroke="#6f7f8b" stroke-width="1.400" stroke-dasharray="2.600 2.600"/></svg>'
     : `<svg viewBox="0 0 24 28"><path d="M3 3.500h18v11c0 5.500-4 9-9 11-5-2-9-5.500-9-11z" fill="${deep}" stroke="#e6bd78" stroke-width="1.500" stroke-linejoin="round"/><path d="M4.600 5.100H12v18.400c-4.300-1.800-7.400-4.700-7.400-9z" fill="${light}"/><path d="M12 5.100h7.400v9.400c0 4.300-3.100 7.200-7.400 9z" fill="${light}" opacity=".62"/><text x="12" y="17.600" text-anchor="middle" fill="#fff8e6" stroke="#0007" stroke-width=".6" paint-order="stroke" font-size="13" font-family="var(--display)">${t + 1}</text></svg>`;
   return n; };

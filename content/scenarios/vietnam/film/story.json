@@ -23,7 +23,7 @@
     "line": "kämpft für die Vereinigung unter der Partei",
     "human": true,
     "minor": false,
-    "color": "#b3261e",
+    "color": "#b92d25",
     "short": "Nordvietnam"
    },
    {
@@ -33,7 +33,7 @@
     "line": "Guerilla und Basisgebiete auf dem Land im Süden",
     "human": false,
     "minor": false,
-    "color": "#2e7d32",
+    "color": "#e3b82e",
     "short": "NLF"
    },
    {
@@ -43,7 +43,7 @@
     "line": "hält Städte, Küstenstraßen und Hochlandstädte",
     "human": false,
     "minor": false,
-    "color": "#e0b116",
+    "color": "#7a4fb0",
     "short": "Südvietnam"
    },
    {
@@ -53,7 +53,7 @@
     "line": "Luftmacht, Flotte und erste Küstenstützpunkte",
     "human": false,
     "minor": false,
-    "color": "#265dab",
+    "color": "#2b62b8",
     "short": "Vereinigte Staaten"
    },
    {
@@ -63,7 +63,7 @@
     "line": "hält Nordostlaos und schützt den Nachschubpfad",
     "human": false,
     "minor": true,
-    "color": "#7b2d8b",
+    "color": "#dd7a2a",
     "short": "Pathet Lao"
    },
    {
@@ -73,7 +73,7 @@
     "line": "hält das Mekongtal, gestützt auf Hmong-Verbände",
     "human": false,
     "minor": true,
-    "color": "#1f9a94",
+    "color": "#73b7e2",
     "short": "Königreich Laos"
    }
   ]

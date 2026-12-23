@@ -22,12 +22,12 @@
     }
   },
   "sides": [
-    {"id": "babylonien", "ally": 1, "name": "Babylonien", "colour": "blau (#1f5fa8, Lasurblau des Ischtar-Tors)", "leader": "König Nabopolassar, später Kronprinz Nebukadnezar", "human": true},
-    {"id": "assyrien", "ally": 2, "name": "Assyrien", "colour": "dunkelrot (#8c1c13)", "leader": "König Sin-schar-ischkun, ab 612 v. Chr. Assur-uballit II.", "human": false},
-    {"id": "meder", "ally": 1, "name": "Meder", "colour": "grün (#3d7a3a)", "leader": "König Kyaxares (babylonisch Umakischtar)", "human": false},
-    {"id": "aegypten", "ally": 2, "name": "Ägypten", "colour": "gold (#d4a017)", "leader": "Pharao Psammetich I., ab 610 v. Chr. Necho II.", "human": false},
-    {"id": "juda", "ally": 1, "name": "Juda", "colour": "weiß-violett (#8e7cc3)", "leader": "König Joschija", "human": false, "minor": true},
-    {"id": "mannaeer", "ally": 2, "name": "Mannäer", "colour": "braun (#8a5a2b)", "leader": "Königreich Mannai, Verbündeter Assyriens", "human": false, "minor": true}
+    {"id": "babylonien", "ally": 1, "name": "Babylonien", "colour": "#2b62b8", "leader": "König Nabopolassar, später Kronprinz Nebukadnezar", "human": true},
+    {"id": "assyrien", "ally": 2, "name": "Assyrien", "colour": "#b92d25", "leader": "König Sin-schar-ischkun, ab 612 v. Chr. Assur-uballit II.", "human": false},
+    {"id": "meder", "ally": 1, "name": "Meder", "colour": "#73b7e2", "leader": "König Kyaxares (babylonisch Umakischtar)", "human": false},
+    {"id": "aegypten", "ally": 2, "name": "Ägypten", "colour": "#e3b82e", "leader": "Pharao Psammetich I., ab 610 v. Chr. Necho II.", "human": false},
+    {"id": "juda", "ally": 1, "name": "Juda", "colour": "#7a4fb0", "leader": "König Joschija", "human": false, "minor": true},
+    {"id": "mannaeer", "ally": 2, "name": "Mannäer", "colour": "#dd7a2a", "leader": "Königreich Mannai, Verbündeter Assyriens", "human": false, "minor": true}
   ],
   "groups": [
     {"id": "kernland", "name": "Assyrisches Kernland", "bonus": 5},

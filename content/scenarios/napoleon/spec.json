@@ -31,12 +31,12 @@
     {"id": "malta", "points": [[14.1, 35.75], [14.65, 35.75], [14.65, 36.15], [14.1, 36.15]]}
   ],
   "sides": [
-    {"id": "fr", "ally": 1, "name": "Kaiserreich Frankreich", "colour": "#26539c", "leader": "Kaiser Napoleon I.", "human": true},
-    {"id": "gb", "ally": 2, "name": "Vereinigtes Königreich", "colour": "#b8292f", "leader": "König Georg III.; Premierminister William Pitt der Jüngere", "human": false},
-    {"id": "at", "ally": 2, "name": "Kaisertum Österreich", "colour": "#d9b438", "leader": "Kaiser Franz I.; Erzherzog Karl", "human": false},
-    {"id": "ru", "ally": 2, "name": "Russisches Reich", "colour": "#2b7a57", "leader": "Zar Alexander I.; General Michail Kutusow", "human": false},
-    {"id": "pr", "ally": 2, "name": "Königreich Preußen", "colour": "#5b4b8a", "leader": "König Friedrich Wilhelm III.; später Generalfeldmarschall Gebhard Leberecht von Blücher", "human": false},
-    {"id": "es", "ally": 1, "name": "Königreich Spanien", "colour": "#d46a24", "leader": "König Karl IV. und Staatsminister Manuel Godoy; ab 1808 Regierungsjuntas, ab 1810 Cortes von Cádiz", "human": false},
+    {"id": "fr", "ally": 1, "name": "Kaiserreich Frankreich", "colour": "#2b62b8", "leader": "Kaiser Napoleon I.", "human": true},
+    {"id": "gb", "ally": 2, "name": "Vereinigtes Königreich", "colour": "#b92d25", "leader": "König Georg III.; Premierminister William Pitt der Jüngere", "human": false},
+    {"id": "at", "ally": 2, "name": "Kaisertum Österreich", "colour": "#e3b82e", "leader": "Kaiser Franz I.; Erzherzog Karl", "human": false},
+    {"id": "ru", "ally": 2, "name": "Russisches Reich", "colour": "#dd7a2a", "leader": "Zar Alexander I.; General Michail Kutusow", "human": false},
+    {"id": "pr", "ally": 2, "name": "Königreich Preußen", "colour": "#dd8f8a", "leader": "König Friedrich Wilhelm III.; später Generalfeldmarschall Gebhard Leberecht von Blücher", "human": false},
+    {"id": "es", "ally": 1, "name": "Königreich Spanien", "colour": "#73b7e2", "leader": "König Karl IV. und Staatsminister Manuel Godoy; ab 1808 Regierungsjuntas, ab 1810 Cortes von Cádiz", "human": false},
     {"id": "neutral", "name": "Unabhängige", "colour": "#8a8478", "human": false, "neutral": true}
   ],
   "groups": [

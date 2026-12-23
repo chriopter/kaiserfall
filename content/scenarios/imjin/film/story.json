@@ -23,7 +23,7 @@
     "line": "starke Flotte im Süden, bedrohtes Festland",
     "human": true,
     "minor": false,
-    "color": "#2b5fa8",
+    "color": "#2b62b8",
     "short": "Joseon"
    },
    {
@@ -33,7 +33,7 @@
     "line": "kampferprobte Heere, abhängig vom Seeweg",
     "human": false,
     "minor": false,
-    "color": "#b83b2a",
+    "color": "#b92d25",
     "short": "Japan"
    },
    {
@@ -43,7 +43,7 @@
     "line": "Hideyoshis Vasallen mit geschontem Ostheer",
     "human": false,
     "minor": true,
-    "color": "#e07a3f",
+    "color": "#dd7a2a",
     "short": "Ostjapan"
    },
    {
@@ -53,7 +53,7 @@
     "line": "Großreich mit Artillerie und langen Wegen",
     "human": false,
     "minor": false,
-    "color": "#d49b1a",
+    "color": "#73b7e2",
     "short": "Ming-Reich"
    }
   ]

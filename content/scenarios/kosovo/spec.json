@@ -23,7 +23,7 @@
       "id": "nato",
       "ally": 2,
       "name": "NATO",
-      "colour": "#2b5fa6",
+      "colour": "#2b62b8",
       "leader": "Generalsekretär Javier Solana; Oberbefehlshaber Europa General Wesley Clark",
       "human": true
     },
@@ -31,7 +31,7 @@
       "id": "jugoslawien",
       "ally": 1,
       "name": "Bundesrepublik Jugoslawien",
-      "colour": "#8f3d2e",
+      "colour": "#b92d25",
       "leader": "Präsident Slobodan Milošević; Generalstabschef Momčilo Perišić, ab November 1998 Dragoljub Ojdanić",
       "human": false
     },
@@ -39,7 +39,7 @@
       "id": "uck",
       "ally": 2,
       "name": "Befreiungsarmee des Kosovo (UÇK)",
-      "colour": "#c98a24",
+      "colour": "#7a4fb0",
       "leader": "Generalstab der UÇK; politische Führung ab 1999 unter Hashim Thaçi, Stabschef ab Frühjahr 1999 Agim Çeku",
       "human": false
     },
@@ -47,7 +47,7 @@
       "id": "albanien",
       "ally": 2,
       "name": "Albanien",
-      "colour": "#3d7a47",
+      "colour": "#73b7e2",
       "leader": "Präsident Rexhep Meidani; Ministerpräsident Fatos Nano, ab Oktober 1998 Pandeli Majko",
       "human": false,
       "minor": true

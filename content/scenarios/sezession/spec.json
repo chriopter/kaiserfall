@@ -36,7 +36,7 @@
       "id": "union",
       "ally": 1,
       "name": "Union: Oststaaten",
-      "colour": "#1f569e",
+      "colour": "#2b62b8",
       "leader": "Präsident Abraham Lincoln; Oberbefehlshaber Winfield Scott",
       "human": true
     },
@@ -44,7 +44,7 @@
       "id": "union_west",
       "ally": 1,
       "name": "Union: Weststaaten",
-      "colour": "#5aa7d6",
+      "colour": "#73b7e2",
       "leader": "Präsident Abraham Lincoln; im Westen später Ulysses S. Grant",
       "human": false
     },
@@ -52,7 +52,7 @@
       "id": "konfoederation",
       "ally": 2,
       "name": "Konföderierte Staaten",
-      "colour": "#b8332a",
+      "colour": "#b92d25",
       "leader": "Präsident Jefferson Davis; später General Robert E. Lee",
       "human": false
     },
@@ -60,7 +60,7 @@
       "id": "oberer_sueden",
       "ally": 2,
       "name": "Staaten des Oberen Südens",
-      "colour": "#d49a22",
+      "colour": "#dd7a2a",
       "leader": "Gouverneure John Letcher (Virginia), John W. Ellis (North Carolina), Isham G. Harris (Tennessee) und Henry M. Rector (Arkansas)",
       "human": false
     },
@@ -68,7 +68,7 @@
       "id": "fuenf_nationen",
       "ally": 2,
       "name": "Fünf Nationen im Indianerterritorium",
-      "colour": "#2e7d47",
+      "colour": "#e3b82e",
       "leader": "Cherokee (John Ross, Stand Watie), Choctaw, Chickasaw, Muscogee (Opothleyahola) und Seminolen",
       "human": false,
       "minor": true

@@ -26,7 +26,7 @@
    "id": "armee",
    "ally": 1,
    "name": "7. Schwere Batterie",
-   "colour": "#3f6f9e",
+   "colour": "#2b62b8",
    "leader": "Major G. P. W. Meredith; Verteidigungsminister Sir George Pearce",
    "human": true
   },
@@ -34,7 +34,7 @@
    "id": "siedler",
    "ally": 1,
    "name": "Siedler des Weizengürtels",
-   "colour": "#d0a02c",
+   "colour": "#73b7e2",
    "leader": "Heimgekehrte Soldaten auf neuen Farmen; Premier Sir James Mitchell",
    "human": false
   },
@@ -42,7 +42,7 @@
    "id": "nordemus",
    "ally": 2,
    "name": "Emus vom Lake Moore",
-   "colour": "#8a3f2c",
+   "colour": "#b92d25",
    "leader": "Ohne Führung",
    "human": false
   },
@@ -50,7 +50,7 @@
    "id": "ostemus",
    "ally": 2,
    "name": "Emus aus den Goldfeldern",
-   "colour": "#3f8f76",
+   "colour": "#dd7a2a",
    "leader": "Ohne Führung",
    "human": false
   }

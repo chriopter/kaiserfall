@@ -23,7 +23,7 @@
     "line": "Bauernbünde am Bodensee, Allgäu und Oberrhein",
     "human": true,
     "minor": false,
-    "color": "#2f7d4a",
+    "color": "#73b7e2",
     "short": "Christlicher Bund"
    },
    {
@@ -33,7 +33,7 @@
     "line": "Haufen an Neckar, Tauber, Main und in Bamberg",
     "human": false,
     "minor": false,
-    "color": "#d06a28",
+    "color": "#2b62b8",
     "short": "Fränkische Haufen"
    },
    {
@@ -43,7 +43,7 @@
     "line": "Ewiger Rat in Mühlhausen, Aufstand in Fulda",
     "human": false,
     "minor": true,
-    "color": "#9b3b72",
+    "color": "#7a4fb0",
     "short": "Thüringer Haufen"
    },
    {
@@ -53,7 +53,7 @@
     "line": "Fürsten und Reichsstädte mit starkem Söldnerheer",
     "human": false,
     "minor": false,
-    "color": "#b3261e",
+    "color": "#b92d25",
     "short": "Schwäbischer Bund"
    },
    {
@@ -63,7 +63,7 @@
     "line": "regiert Tirol, Vorderösterreich und Württemberg",
     "human": false,
     "minor": false,
-    "color": "#d4a62a",
+    "color": "#e3b82e",
     "short": "Habsburg"
    },
    {
@@ -73,7 +73,7 @@
     "line": "Fürstenbündnis über die Konfessionsgrenze hinweg",
     "human": false,
     "minor": false,
-    "color": "#2f5fa8",
+    "color": "#dd7a2a",
     "short": "Sachsen und Hessen"
    }
   ]

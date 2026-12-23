@@ -308,7 +308,7 @@ function makeState(config, me, total) {
   const scenario = config.mode === 'scenario', said = (seat, i) => seat.name || (seat.kind === 'human' ? 'Platz ' + (i + 1) : AI_NAMES[i % AI_NAMES.length]);
   // name, person: as shown here; raw: as the room's log has it, the same in every language
   const players = config.seats.map((seat, i) => ({ id: i, name: $name(said(seat, i)), raw: said(seat, i),
-    color: seat.color || PLAYER_COLORS[i % PLAYER_COLORS.length], human: i === me, alive: true, kind: seat.kind, tag: seat.bot ? bot(seat.bot).title : TAGS[seat.kind] + (seat.net ? ' ' + seat.net : ''),
+    color: (scenario && SIDES[i]?.color) || seat.color || PLAYER_COLORS[i % PLAYER_COLORS.length], human: i === me, alive: true, kind: seat.kind, tag: seat.bot ? bot(seat.bot).title : TAGS[seat.kind] + (seat.net ? ' ' + seat.net : ''),
     ...(seat.net ? { net: seat.net } : {}), ...(seat.bot ? { bot: seat.bot } : {}), ...(seat.kind === 'neutral' ? { neutral: true } : {}), ...(seat.kind === 'human' && i !== me ? { remote: true } : {}),
     person: seat.kind === 'human' ? $name(seat.person || (scenario ? '' : seat.name) || '') : '', present: seat.kind !== 'human' || i === me, cards: 0, plus: 0, label: '' }));
   // the view speaks to the local player as "Du" in a dealt game; a start position keeps the sides' names

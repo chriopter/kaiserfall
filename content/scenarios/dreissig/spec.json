@@ -26,7 +26,7 @@
       "id": "kaiser",
       "ally": 1,
       "name": "Kaiser und Habsburg",
-      "colour": "#d4a82a",
+      "colour": "#e3b82e",
       "leader": "Kaiser Ferdinand II., ab 1637 Ferdinand III.; Feldherr Albrecht von Wallenstein",
       "human": true
     },
@@ -34,7 +34,7 @@
       "id": "schweden",
       "ally": 2,
       "name": "Königreich Schweden",
-      "colour": "#245aa6",
+      "colour": "#2b62b8",
       "leader": "König Gustav II. Adolf; ab 1632 Reichskanzler Axel Oxenstierna für Königin Christina",
       "human": false
     },
@@ -42,7 +42,7 @@
       "id": "frankreich",
       "ally": 2,
       "name": "Königreich Frankreich",
-      "colour": "#73489c",
+      "colour": "#7a4fb0",
       "leader": "König Ludwig XIII.; Erster Minister Kardinal Richelieu, ab 1642 Kardinal Mazarin",
       "human": false
     },
@@ -50,7 +50,7 @@
       "id": "spanien",
       "ally": 1,
       "name": "Spanische Monarchie",
-      "colour": "#b02a24",
+      "colour": "#b92d25",
       "leader": "König Philipp IV.; Graf-Herzog von Olivares, Feldherren Ambrogio Spinola und Kardinalinfant Ferdinand",
       "human": false
     },
@@ -58,7 +58,7 @@
       "id": "bayern",
       "ally": 1,
       "name": "Bayern und Liga",
-      "colour": "#2b824c",
+      "colour": "#dd7a2a",
       "leader": "Kurfürst Maximilian I. von Bayern; Feldherr Johann Tserclaes Graf von Tilly",
       "human": false
     },
@@ -66,7 +66,7 @@
       "id": "niederlande",
       "ally": 2,
       "name": "Vereinigte Niederlande",
-      "colour": "#de7322",
+      "colour": "#73b7e2",
       "leader": "Generalstaaten; Statthalter Friedrich Heinrich von Oranien",
       "human": false
     },

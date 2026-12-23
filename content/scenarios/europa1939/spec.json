@@ -27,7 +27,7 @@
       "id": "gb",
       "ally": 2,
       "name": "Vereinigtes Königreich",
-      "colour": "#c98b27",
+      "colour": "#73b7e2",
       "leader": "Premierminister Neville Chamberlain, ab Mai 1940 Winston Churchill",
       "human": true
     },
@@ -35,7 +35,7 @@
       "id": "de",
       "ally": 1,
       "name": "Deutsches Reich",
-      "colour": "#3b495c",
+      "colour": "#b92d25",
       "leader": "Adolf Hitler, Reichskanzler (NS-Diktatur)",
       "human": false
     },
@@ -43,7 +43,7 @@
       "id": "fr",
       "ally": 2,
       "name": "Französische Republik",
-      "colour": "#2f63b8",
+      "colour": "#2b62b8",
       "leader": "Ministerpräsident Édouard Daladier; ab Juni 1940 Freies Frankreich unter Charles de Gaulle",
       "human": false
     },
@@ -51,7 +51,7 @@
       "id": "pl",
       "ally": 2,
       "name": "Polen",
-      "colour": "#8f4aa8",
+      "colour": "#7a4fb0",
       "leader": "Präsident Ignacy Mościcki, Marschall Edward Rydz-Śmigły; Exilregierung unter Władysław Sikorski",
       "human": false,
       "minor": true
@@ -60,14 +60,14 @@
       "id": "it",
       "ally": 1,
       "name": "Königreich Italien",
-      "colour": "#358f49",
+      "colour": "#dd7a2a",
       "leader": "König Viktor Emanuel III.; Ministerpräsident Benito Mussolini",
       "human": false
     },
     {
       "id": "su",
       "name": "Sowjetunion",
-      "colour": "#b83a2e",
+      "colour": "#2f8f4e",
       "leader": "Josef Stalin, Generalsekretär der Kommunistischen Partei (WKP(B))",
       "human": false
     },
