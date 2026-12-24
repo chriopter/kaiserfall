@@ -4,6 +4,7 @@
 //
 //   BASE=<a test server with BOLLWERK_LED=on> [DELAY=0: up to so many ms each way] [ROUNDS=40] node tests/led_two.mjs
 import { RoomClient } from '../web/static/site/room.js';
+import { EDITION } from '../web/static/maps/edition.js';
 const BASE = process.env.BASE || 'http://127.0.0.1:8788', DELAY = Number(process.env.DELAY || 0), ROUNDS = Number(process.env.ROUNDS || 40);
 let checks = 0, ip = Math.floor(Math.random() * 1e6); const sleep = ms => new Promise(r => setTimeout(r, ms));
 const ok = (c, t) => { checks++; if (!c) { console.error('FAILED: ' + t); process.exit(1); } };
@@ -11,7 +12,7 @@ const until = async (fn, t, ms = 20000, more) => { const t0 = Date.now(); while 
 const sent = [];                                                // every wish that went out, once for each batch
 const fetcher = async (url, opt = {}) => { ip++; if (DELAY) await sleep(Math.random() * DELAY); if (url.endsWith('/act')) { const b = JSON.parse(opt.body); if (!sent.some(x => x.batch === b.batch)) sent.push({ batch: b.batch, list: b.list }); }
   const r = await fetch(url, { ...opt, headers: { ...opt.headers, 'CF-Connecting-IP': `10.${ip >> 16 & 63}.${ip >> 8 & 255}.${ip & 255}` } }); if (DELAY) await sleep(Math.random() * DELAY); return r; };
-const client = () => new RoomClient({ base: BASE, fetch: fetcher, wait: 10, beatMs: 3000, pollMs: 100 }), layer = t => import(`../web/static/game-core.js?map=welt&edition=4&t=${t}`);
+const client = () => new RoomClient({ base: BASE, fetch: fetcher, wait: 10, beatMs: 3000, pollMs: 100 }), layer = t => import(`../web/static/game-core.js?map=welt&edition=${EDITION}&t=${t}`);
 const G = await layer('a'); let H = await layer('b');
 const a = await G.newGame({ ai: 2, opponents: ['nova', 'juno'], growth: 3, cards: 1, name: 'Ada', transport: client(), start: 'normal', fresh: true }), id = a.room.id, code = a.room.T.code;
 let b = await H.joinGame(id, code, client()); ok(a.led && b.led && a.me === b.me, 'one seat, two windows');

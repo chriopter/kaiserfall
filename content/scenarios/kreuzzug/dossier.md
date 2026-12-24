@@ -34,16 +34,16 @@ Den freigelassenen Guido ließ Konrad nicht nach Tyrus hinein [3]. Guido zog des
 
 ## Mächte, Länder und Truppen
 
-Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine Heereszahlen. Die Tabelle zeigt Fassung 5 (`web/static/maps/edition.js`): Sie ist auf Partien mit Bündnissen abgestimmt; `spec.json` hat die erste.
+Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine Heereszahlen. Die Tabelle zeigt Fassung 6 (`web/static/maps/edition.js`): Sie ist auf Partien mit Bündnissen abgestimmt; `spec.json` hat die erste.
 
 | Macht | Länder mit Truppen | Länder | Truppen |
 |---|---|---|---|
 | Saladin (Ayyubiden) | Edessa und Harran 4, Aleppo 6, Latakia und Dschabala 2, Hama und Homs 4, Beirut und Sidon 2, Akkon 8, Tiberias 2, Damaskus 8, Jerusalem 6, Jaffa und Askalon 4, Kerak und Montréal 2, Sinai (al-Arisch) 2, Damiette 2, Alexandria 2, Kairo 8 | 15 | 62 |
 | Byzantinisches Reich | Thessalien (Larissa) 3, Thessaloniki 9, Strymon und Serres 3, Anchialos 5, Gallipoli und Rhaidestos 3, Konstantinopel 22, Rhodos 3, Nikomedia (Optimaton) 5, Nikaia und Prusa (Opsikion) 3, Neokastra (Pergamon) 3, Thrakesion (Smyrna) 5, Mylasa und Melanoudion 3, Laodikeia am Lykos 3, Attaleia 5, Paphlagonien (Amastris) 3 | 15 | 78 |
 | Rum-Seldschuken | Kastamonu und Gangra 3, Amaseia (Amasya) 3, Neokaisareia und Tokat 6, Dorylaion und Kotyaion 7, Philomelion und Sozopolis 9, Ankyra 7, Ikonion (Konya) 16, Herakleia und Niğde 6, Kaisareia (Kayseri) 6, Sebasteia (Sivas) 7, Melitene (Malatya) 6, Albistan und Marasch 3 | 12 | 79 |
-| Barbarossas Kreuzheer | Philippopolis 9, Beroe 6, Adrianopel 14, Didymoteichon 7 | 4 | 36 |
-| Richard Löwenherz | Antiochia 22, Tortosa und Krak 14, Tripolis 15 | 3 | 51 |
-| Philipp II. von Frankreich | Kephallonia und Zakynthos 4, Tyrus 18, Lager vor Akkon 21 | 3 | 43 |
+| Barbarossas Kreuzheer | Philippopolis 8, Beroe 5, Adrianopel 13, Didymoteichon 6 | 4 | 32 |
+| Richard Löwenherz | Antiochia 20, Tortosa und Krak 13, Tripolis 14 | 3 | 47 |
+| Philipp II. von Frankreich | Kephallonia und Zakynthos 4, Tyrus 16, Lager vor Akkon 19 | 3 | 39 |
 | Unabhängige | Nikopolis (Epirus) 2, Hellas (Theben) 3, Peloponnes (Korinth) 3, Serdica und Nisch 2, Bulgarien (Tarnowo) 4, Kykladen 2, Kreta 3, Zypern 4, Philadelphia 3, Trapezunt (Chaldia) 3, Erzincan (Mengüdschekiden) 3, Seleukeia (Isaurien) 2, Tarsos 3, Sis (Kleinarmenien) 3, Amid (Diyar Bakr) 3, Nisibis und Sindschar 3, Mossul 5 | 17 | 51 |
 
 ## Verlauf in Phasen

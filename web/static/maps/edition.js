@@ -7,7 +7,7 @@
 // bonus and name, '' ─▶ 'C …' a group more (with its colour; it comes behind the last), 'T …' a territory goes to another
 // group, 'H …' who holds a territory at the start. A way between two lands that do not touch goes over land unless it is
 // marked 'sea'. The server has the same list (server/referee.py MOVED, tests/maps_check.mjs compares them).
-export const EDITION = 5;
+export const EDITION = 6;
 /** [since which edition, map, the old line, the new line, 'sea' or a new group's colour] */
 export const MOVED = [
   [2, 'mittelmeer', 'A 3 25', 'A 4 25', 'sea'],      // the Balearic ships land at Saguntum, not at New Carthage
@@ -156,6 +156,23 @@ export const MOVED = [
   [5, 'kreuzzug', 'H 66 0 1', 'H 66 0 2'],
   [5, 'kreuzzug', 'H 67 0 1', 'H 67 0 2'],
   [5, 'kreuzzug', 'H 68 0 4', 'H 68 0 8'],
+  [6, 'maurya', 'C 6 2 Tosali', 'C 6 5 Tosali'],      // every free people of the south lives from what its cities and lands bring: with these it holds against Maurya and Seleucus
+  [6, 'maurya', 'C 7 2 Dhanyakataka', 'C 7 4 Dhanyakataka'],
+  [6, 'maurya', 'C 11 2 Baktra', 'C 11 1 Baktra'],
+  [6, 'maurya', 'C 12 2 Alexandria in Arachosien', 'C 12 1 Alexandria in Arachosien'],
+  [6, 'maurya', 'C 18 2 Kalinga und Waldländer', 'C 18 5 Kalinga und Waldländer'],
+  [6, 'maurya', 'C 20 2 Andhra', 'C 20 4 Andhra'],
+  [6, 'maurya', 'C 22 3 Ariana', 'C 22 2 Ariana'],
+  [6, 'maurya', 'C 23 2 Baktrien und Sogdien', 'C 23 1 Baktrien und Sogdien'],
+  [6, 'kreuzzug', 'H 10 3 9', 'H 10 3 8'],      // a tenth fewer crusaders: with their alliances they still won more than half of the games
+  [6, 'kreuzzug', 'H 11 3 6', 'H 11 3 5'],
+  [6, 'kreuzzug', 'H 12 3 14', 'H 12 3 13'],
+  [6, 'kreuzzug', 'H 13 3 7', 'H 13 3 6'],
+  [6, 'kreuzzug', 'H 51 4 22', 'H 51 4 20'],
+  [6, 'kreuzzug', 'H 54 4 14', 'H 54 4 13'],
+  [6, 'kreuzzug', 'H 55 4 15', 'H 55 4 14'],
+  [6, 'kreuzzug', 'H 57 5 18', 'H 57 5 16'],
+  [6, 'kreuzzug', 'H 58 5 21', 'H 58 5 19'],
 ];
 
 const numbers = line => line.split(' ').slice(1).map(Number);

@@ -4,6 +4,7 @@
 //
 //   BASE=<a test server with its referee, BOLLWERK_CLOCK_TEST=1 (the clock's choices may be a few seconds)> node tests/clock_games.mjs
 import { RoomClient } from '../web/static/site/room.js';
+import { EDITION } from '../web/static/maps/edition.js';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:18480';
 let checks = 0, ip = 0;
@@ -20,7 +21,7 @@ const fetcher = async (url, opt = {}) => {
 const client = () => new RoomClient({ base: BASE, fetch: fetcher, wait: 5, beatMs: 500, pollMs: 100 });
 const post = async (path, body) => { const r = await fetcher(BASE + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }); return { status: r.status, d: await r.json() }; };
 const room = async id => (await fetcher(BASE + '/api/rooms/' + id)).json();
-const layer = tag => import(`../web/static/game-core.js?map=welt&edition=4&t=${tag}`);
+const layer = tag => import(`../web/static/game-core.js?map=welt&edition=${EDITION}&t=${tag}`);
 const G = await layer('a'), H = await layer('b');
 
 /** a table of two people and computers, set up and begun as the pages do it */

@@ -23,7 +23,7 @@ Zwanzig Jahre nach Alexanders Rückzug trafen sich seine Erben und das erste Gro
 
 ## Mächte, Länder und Truppen
 
-Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine Heereszahlen.
+Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine Heereszahlen. Seit Fassung 6 (`web/static/maps/edition.js`) bringen die Städte und Länder des Südens mehr und der Westen weniger, damit jede Macht etwa gleich oft gewinnt; die Stadttabelle zeigt diese Fassung, `spec.json` die erste.
 
 | Macht | Länder mit Truppen | Länder | Truppen |
 |---|---|---|---|
@@ -44,13 +44,13 @@ Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine He
 | Kaushambi | 1 | Kaushambi |
 | Bharukaccha | 1 | Bharukaccha |
 | Tamralipti | 1 | Tamralipti |
-| Tosali | 2 | Tosali |
-| Dhanyakataka | 2 | Dhanyakataka |
+| Tosali | 5 | Tosali |
+| Dhanyakataka | 4 | Dhanyakataka |
 | Pratishthana | 2 | Pratishthana |
 | Madurai | 2 | Madurai |
 | Anuradhapura | 1 | Anuradhapura |
-| Baktra | 2 | Baktra |
-| Alexandria in Arachosien | 2 | Alexandria in Arachosien |
+| Baktra | 1 | Baktra |
+| Alexandria in Arachosien | 1 | Alexandria in Arachosien |
 
 ## Handelswege
 

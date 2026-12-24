@@ -127,7 +127,8 @@ for (const info of MAPS) {
   if (typeof first.rules !== 'string') { check(!MOVED.some(m => m[1] === info.id), info.id + ': without a text it cannot change'); continue; }
   for (let e = 2; e <= EDITION; e++) {
     const m = inEdition(first, e), of = k => m.rules.split('\n').filter(l => l.startsWith(k + ' ')), n = m.terr.length, same = (a, b) => a.sort().join() === b.sort().join(), what = `${info.id}, edition ${e}: `;
-    for (const [since, map, old, now] of MOVED) if (map === info.id && since <= e) check((!now || m.rules.includes(`\n${now}\n`)) && (!old || !m.rules.includes(`\n${old}\n`)), what + (old || '+') + ' -> ' + (now || '-'));
+    const moved = MOVED.filter(x => x[1] === info.id && x[0] <= e);      // a line may change more than once: the last change counts
+    for (const [since, , old, now] of moved) if (!moved.some(x => x[0] > since && x[2] === now)) check((!now || m.rules.includes(`\n${now}\n`)) && (!old || !m.rules.includes(`\n${old}\n`)), what + (old || '+') + ' -> ' + (now || '-'));
     check(same(of('A'), m.adj.map(p => 'A ' + p.join(' '))) && new Set(of('A')).size === m.adj.length && m.adj.every(([a, b]) => a < b && b < n), what + 'the same borders');
     check(same(of('C'), m.continents.map((c, i) => `C ${i} ${m.bonus[i]} ${c}`)) && same(of('H'), m.start.map(h => 'H ' + h.join(' '))), what + 'the same bonuses and start');
     check(same(of('T'), m.terr.map((t, i) => `T ${i} ${t.cont} ${t.name}`)) && m.colors.length === m.continents.length && m.continents.every((_, c) => m.terr.some(t => t.cont === c)), what + 'the same groups, each with a colour and a land');

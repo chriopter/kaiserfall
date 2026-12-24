@@ -7,6 +7,7 @@ import { levied } from '../web/static/site/bonus.js';
 import { RoomClient } from '../web/static/site/room.js';
 import { world } from './world.mjs';
 import { BOTS } from '../web/static/site/bots.js';
+import { EDITION } from '../web/static/maps/edition.js';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:18480', what = process.argv[2] || '';
 const ONLY = process.env.MAPS?.split(',');      // MAPS=zufall,zufall: only these; 'zufall' is each time another world (world.mjs)
@@ -29,7 +30,7 @@ const fetcher = async (url, opt = {}) => {
 };
 const client = () => new RoomClient({ base: BASE, fetch: fetcher, wait: 5, beatMs: 500, pollMs: 100 });
 const room = async id => (await fetcher(BASE + '/api/rooms/' + id)).json();
-const layer = (map, tag = '') => import(`../web/static/game-core.js?map=${map}&edition=4&t=${tag}`);
+const layer = (map, tag = '') => import(`../web/static/game-core.js?map=${map}&edition=${EDITION}&t=${tag}`);
 const board = s => JSON.stringify([s.terr.map(t => [t.owner, t.armies]), s.cur, s.turnNo, s.winner]);
 
 /** the local player's next step, as the hint says */

@@ -74,7 +74,7 @@ def until(fn, what, seconds=40):
 class Game:
     """a room, and an honest client of it: the same core computes every command's hash beforehand"""
     def __init__(self, seats=('human', 'human', 'builtin'), map_id='welt', mode='random', seed=7, **more):
-        conf = {'kind': 'live', 'map': map_id, 'mode': mode, 'rules': 'bollwerk-rules-2', 'seed': seed, 'name': 'Test', 'growth': 3, 'cards': 1, 'relief': 1, 'edition': 5, 'start': 'normal',
+        conf = {'kind': 'live', 'map': map_id, 'mode': mode, 'rules': 'bollwerk-rules-2', 'seed': seed, 'name': 'Test', 'growth': 3, 'cards': 1, 'relief': 1, 'edition': 6, 'start': 'normal',
                 'seats': [{'kind': 'net', 'net': k} if k in ref.site.slots() else {'kind': k} for k in seats], **more}
         st, d = call('/api/rooms', conf)
         ok(st == 200, 'a room: %s' % d)

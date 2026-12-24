@@ -4,6 +4,7 @@
 //   BASE=<a test server with BOLLWERK_LED=on> [SECONDS=120] [AT_ONCE=6] [DELAY=0: up to so many ms more per answer] [SEED=1] [TURNS=5000] node tests/led_soak.mjs
 import { RoomClient } from '../web/static/site/room.js';
 import { LIST } from '../web/static/maps/list.js';
+import { EDITION } from '../web/static/maps/edition.js';
 
 const env = (k, d) => Number(process.env[k] ?? d), BASE = process.env.BASE || 'http://127.0.0.1:18480';
 const SECONDS = env('SECONDS', 120), AT_ONCE = env('AT_ONCE', 6), DELAY = env('DELAY', 0), STILL_S = env('STILL_S', 120), STILL_N = env('STILL_N', 400), TURNS = env('TURNS', 5000);
@@ -47,7 +48,7 @@ async function play(G, map) {
 }
 const layers = {};
 await Promise.all(Array.from({ length: AT_ONCE }, async (_, k) => {
-  while (!up()) { const map = MAPS[rnd(MAPS.length)], G = await (layers[k + map] ??= import(`../web/static/game-core.js?map=${map}&edition=4&t=soak${k}`)); try { await play(G, map); } catch (e) { stuck++; console.log('FAILED ' + map + ' ' + (e.stack || e)); } }
+  while (!up()) { const map = MAPS[rnd(MAPS.length)], G = await (layers[k + map] ??= import(`../web/static/game-core.js?map=${map}&edition=${EDITION}&t=soak${k}`)); try { await play(G, map); } catch (e) { stuck++; console.log('FAILED ' + map + ' ' + (e.stack || e)); } }
 }));
 console.log(`led_soak: ${games} games, ${steps} steps, ${stuck} stood still, the longest ${longest} turns, the largest army ${largest}, ${((Date.now() - T0) / 1000).toFixed(0)} s; refused: ${JSON.stringify(refused)}`);
 process.exit(stuck ? 1 : 0);

@@ -5,6 +5,7 @@
 //   BASE=<a test server with its referee, BOLLWERK_AWAY_S=3 BOLLWERK_PRESENT_S=2 BOLLWERK_SWEEP_S=0.5> node tests/referee_games.mjs [games | client]
 import { RoomClient } from '../web/static/site/room.js';
 import { world } from './world.mjs';
+import { EDITION } from '../web/static/maps/edition.js';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:18480', what = process.argv[2] || '';
 const ONLY = process.env.MAPS?.split(',');      // MAPS=zufall,zufall: only these; 'zufall' is each time another world (world.mjs)
@@ -22,7 +23,7 @@ const fetcher = async (url, opt = {}) => {
 };
 const client = () => new RoomClient({ base: BASE, fetch: fetcher, wait: 5, beatMs: 500, pollMs: 100 });
 const room = async id => (await fetcher(BASE + '/api/rooms/' + id)).json();
-const layer = (map, tag = '') => import(`../web/static/game-core.js?map=${map}&edition=4&t=${tag}`);
+const layer = (map, tag = '') => import(`../web/static/game-core.js?map=${map}&edition=${EDITION}&t=${tag}`);
 
 /** the local player's next step, as the built-in player would do it */
 async function step(G, s) {
@@ -107,7 +108,7 @@ async function behaviour() {
 
   // two people: a break, a player who leaves and the computer in his place, a snapshot for who joins
   const A = client(), B = client();
-  const made = await A.create({ kind: 'live', map: 'welt', mode: 'random', rules: G.RULES, seed: 44, name: 'Zwei', growth: 3, cards: 3, relief: 1, edition: 5, start: 'normal', seats: [{ kind: 'human', person: 'Ada' }, { kind: 'human', person: 'Bea' }, { kind: 'net', net: 'nova', bot: 'nova' }] });
+  const made = await A.create({ kind: 'live', map: 'welt', mode: 'random', rules: G.RULES, seed: 44, name: 'Zwei', growth: 3, cards: 3, relief: 1, edition: 6, start: 'normal', seats: [{ kind: 'human', person: 'Ada' }, { kind: 'human', person: 'Bea' }, { kind: 'net', net: 'nova', bot: 'nova' }] });
   const a = await G.joinGame(made.room.id, made.codes[0].code, A), b = await H.joinGame(made.room.id, made.codes[1].code, B);
   const both = async (goal, text) => {
     for (const t = Date.now(); !goal();) {
