@@ -134,7 +134,7 @@ class Things {
   dispose() { for (const m of this.meshes.flat()) if (m) m.mesh.geometry.dispose(); for (const m of this.mats) m.dispose(); }
 }
 
-export const OLD = ['mittelmeer', 'mesopotamien', 'odyssee', 'peloponnes'];      // the wars from before there were churches
+export const OLD = ['mittelmeer', 'mesopotamien', 'streitende', 'alexander', 'hammurabi', 'kadesch', 'reichskrise', 'maurya', 'odyssee', 'peloponnes'];      // the wars from before there were churches
 // === near ===
 const faded = new WeakSet();
 /** a material of the board learns to shrink its things around their foot, on the ground as it is drawn (uLow: below the board) */

@@ -59,7 +59,7 @@ function witness(G, s) {
 async function games() {
   const t0 = Date.now();
   let n = 0, steps = 0;
-  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'kaiserstadt', 'erben', 'sternenzitadelle', 'haefen', 'moor', 'sturmfels', 'zufall', 'zufall']) {
+  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'kreuzzug', 'hammurabi', 'alexander', 'heraclius', 'maurya', 'reichskrise', 'kadesch', 'streitende', 'kaiserstadt', 'erben', 'sternenzitadelle', 'haefen', 'moor', 'sturmfels', 'zufall', 'zufall']) {
     const map = await world(name, BASE, fetcher);
     const G = await layer(map);
     for (const cards of [0, 1, 2, 3, 4, 5, 103, 110, 120]) {
@@ -88,7 +88,7 @@ async function games() {
 /** sides: as history had them on every war's map (a power without allies stands alone), and drawn on the world; nobody attacks an ally, a side wins together, the fallen of it too */
 async function sides() {
   let n = 0, worn = 0, fallen = 0, ways = 0, together = 0;
-  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'kaiserstadt', 'erben', 'sternenzitadelle', 'haefen', 'moor', 'sturmfels', 'zufall', 'zufall']) {
+  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'kreuzzug', 'hammurabi', 'alexander', 'heraclius', 'maurya', 'reichskrise', 'kadesch', 'streitende', 'kaiserstadt', 'erben', 'sternenzitadelle', 'haefen', 'moor', 'sturmfels', 'zufall', 'zufall']) {
     const map = await world(name, BASE, fetcher);
     const G = await layer(map, 's');
     for (let k = 0; k < 3; k++) {

@@ -1,0 +1,2571 @@
+{
+  "id": "kadesch",
+  "version": 1,
+  "title": "Kadesch",
+  "war": {
+    "name": "Krieg um Syrien",
+    "from": "1274 v. Chr.",
+    "to": "1259 v. Chr.",
+    "start_situation": "Mai 1274 v. Chr.: Ramses II. zieht durch Kanaan nach Norden, Amurru ist zu ihm übergelaufen, Muwatalli II. wartet mit seinen Verbündeten bei Kadesch"
+  },
+  "window": {
+    "west": 20.9,
+    "east": 47.6,
+    "south": 18.0,
+    "north": 42.0
+  },
+  "design_notes": [
+    "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und Fernwege mit sea: true); was dort nicht steht, ist nicht benachbart.",
+    "Ausgangslage ist der Mai 1274 v. Chr. (5. Jahr Ramses' II., 9. Tag des dritten Sommermonats, niedrige Chronologie), unmittelbar vor der Schlacht. Andere Ansätze liegen einige Jahre früher oder später.",
+    "Vereinfachung: 'Kusch und Irem' ist als Macht erfunden zusammengefasst. Belegt sind Aufstände des Landes Irem unter Sethos I. (vermutlich 8. Jahr) und Ramses II. (etwa 15. bis 20. Jahr). 1274 verwaltete Ägypten Nubien bis Napata; die Karte lässt den Aufstand früher und größer ausbrechen, die Oasen Charga und Dachla eingeschlossen.",
+    "Vereinfachung: Die kanaanäischen Kleinfürsten (Urusalim, Megiddo, Tyros, Byblos), der Sinai, die Oase Bahrija und die Festung Umm el-Racham gehörten zu Ägyptens Machtbereich. Sie beginnen unabhängig, weil Ägypten sonst fast zwei Drittel der Probepartien gewann.",
+    "Vereinfachung: Wilusa, das Seha-Flussland, Mira und Hapalla waren Vasallen Hattis, Leute aus Masa und Lukka kämpften bei Kadesch auf Hattis Seite. Sie beginnen unabhängig, weil sie eigene Könige oder gar keinen hatten.",
+    "Hanigalbat beginnt unabhängig: Adad-nirari I. unterwarf Schattuara und eroberte das Land später ganz, doch die Jahre dieser Feldzüge sind nicht sicher.",
+    "Die Lage von Tarhuntascha ist unbekannt. Die Karte folgt dem Vorschlag Türkmen-Karahöyük bei Çumra; er ist nicht bewiesen. Auch Kassija, Pitassa, Hapalla und Masa sind nur ungefähr zu verorten.",
+    "Achijawa wird hier mit der mykenischen Welt gleichgesetzt, wie es die Mehrheit der Forschung tut. Dass alle Paläste einem König gehorchten, ist eine Vereinfachung; ob er in Mykene oder in Theben saß, ist offen.",
+    "Wer 1274 über Zypern, Terqa, Suchu und Siwa herrschte, ist unsicher; diese Gebiete beginnen unabhängig.",
+    "Städte mit eigenem Bonus sind runde Gebiete. Theben (Ost- und Westufer) und Hattuscha (Unter- und Oberstadt) sind Großstädte aus zwei Hälften.",
+    "Städte sind viel größer gezeichnet als in Wirklichkeit. Einige Punkte sind leicht verschoben, damit die Kreise an Land liegen und einander nicht berühren: Kadesch nach Osten, Ugarit nach Nordosten, Karkemisch nach Osten, Memphis nach Süden, Mykene nach Westen. Der Orontes fließt deshalb auf der Karte westlich an Kadesch vorbei.",
+    "Die Truppenstärken und Boni sind nach Probepartien der Computer angepasst und keine Heereszahlen.",
+    "'points', 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Es sind Spielflächen und keine vermessenen Grenzen."
+  ],
+  "options": {
+    "landCells": 3250,
+    "reachKm": 104,
+    "mountainCost": 4,
+    "island": 1.5,
+    "tight": true
+  },
+  "sides": [
+    {
+      "id": "aegypten",
+      "name": "Ägypten",
+      "colour": "#e3b82e",
+      "leader": "Pharao Ramses II.",
+      "human": true
+    },
+    {
+      "id": "hatti",
+      "name": "Hatti",
+      "colour": "#b03a2e",
+      "leader": "Großkönig Muwatalli II.; sein Bruder Hattusili im Norden",
+      "human": false
+    },
+    {
+      "id": "assyrien",
+      "name": "Assyrien",
+      "colour": "#2f8f4e",
+      "leader": "König Adad-nirari I.",
+      "human": false
+    },
+    {
+      "id": "babylonien",
+      "name": "Babylonien",
+      "colour": "#2b62b8",
+      "leader": "König Kadaschman-Turgu aus dem Haus der Kassiten",
+      "human": false
+    },
+    {
+      "id": "achijawa",
+      "name": "Achijawa",
+      "colour": "#73b7e2",
+      "leader": "Der Großkönig von Achijawa, in den Texten ohne Namen",
+      "human": false
+    },
+    {
+      "id": "irem",
+      "name": "Kusch und Irem",
+      "colour": "#7a4fb0",
+      "leader": "Aufständische Fürsten in Nubien, ihre Namen sind nicht überliefert",
+      "human": false
+    },
+    {
+      "id": "neutral",
+      "name": "Unabhängige",
+      "colour": "#8a8478",
+      "leader": "",
+      "human": false,
+      "neutral": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "theben",
+      "name": "Theben",
+      "bonus": 5
+    },
+    {
+      "id": "memphis",
+      "name": "Memphis",
+      "bonus": 2
+    },
+    {
+      "id": "ramsesstadt",
+      "name": "Ramsesstadt",
+      "bonus": 2
+    },
+    {
+      "id": "gaza",
+      "name": "Gaza",
+      "bonus": 1
+    },
+    {
+      "id": "kadesch",
+      "name": "Kadesch",
+      "bonus": 2
+    },
+    {
+      "id": "ugarit",
+      "name": "Ugarit",
+      "bonus": 2
+    },
+    {
+      "id": "karkemisch",
+      "name": "Karkemisch",
+      "bonus": 2
+    },
+    {
+      "id": "assur",
+      "name": "Assur",
+      "bonus": 2
+    },
+    {
+      "id": "babylon",
+      "name": "Babylon",
+      "bonus": 3
+    },
+    {
+      "id": "hattuscha",
+      "name": "Hattuscha",
+      "bonus": 5
+    },
+    {
+      "id": "tarhuntascha",
+      "name": "Tarhuntascha",
+      "bonus": 2
+    },
+    {
+      "id": "mykene",
+      "name": "Mykene",
+      "bonus": 2
+    },
+    {
+      "id": "kerma",
+      "name": "Kerma",
+      "bonus": 1
+    },
+    {
+      "id": "nubien",
+      "name": "Nubien",
+      "bonus": 2
+    },
+    {
+      "id": "niltal",
+      "name": "Ober- und Mittelägypten",
+      "bonus": 2
+    },
+    {
+      "id": "libyen",
+      "name": "Libyen und die Oasen",
+      "bonus": 2
+    },
+    {
+      "id": "kanaan",
+      "name": "Kanaan und Sinai",
+      "bonus": 3
+    },
+    {
+      "id": "syrien",
+      "name": "Syrien",
+      "bonus": 3
+    },
+    {
+      "id": "obermeso",
+      "name": "Oberes Mesopotamien",
+      "bonus": 2
+    },
+    {
+      "id": "assyrien",
+      "name": "Assyrisches Bergland",
+      "bonus": 3
+    },
+    {
+      "id": "babylonien",
+      "name": "Babylonien",
+      "bonus": 3
+    },
+    {
+      "id": "oberland",
+      "name": "Oberes Land und Kaskäer",
+      "bonus": 2
+    },
+    {
+      "id": "unterland",
+      "name": "Unteres Land und Kizzuwatna",
+      "bonus": 4
+    },
+    {
+      "id": "arzawa",
+      "name": "Arzawa und Lukka",
+      "bonus": 3
+    },
+    {
+      "id": "achijawa",
+      "name": "Ägäis",
+      "bonus": 3
+    }
+  ],
+  "regions": [
+    {
+      "id": "napata",
+      "name": "Napata (Karoi)",
+      "lon": 31.8,
+      "lat": 18.8,
+      "group": "nubien",
+      "holder": "irem",
+      "strength": 1,
+      "note": "Südlichster Bezirk der ägyptischen Verwaltung am heiligen Berg Barkal beim vierten Katarakt; Vereinfachung: beginnt bei den Aufständischen."
+    },
+    {
+      "id": "kerma",
+      "name": "Kerma (Dritter Katarakt)",
+      "lon": 30.6,
+      "lat": 19.8,
+      "group": "kerma",
+      "holder": "irem",
+      "strength": 3,
+      "note": "Alte Hauptstadt von Kusch, daneben das ägyptische Pnubs; das nahe Irem erhob sich unter Sethos I. und Ramses II. gegen Ägypten.",
+      "city": "aegypten"
+    },
+    {
+      "id": "amara",
+      "name": "Amara (Schaat)",
+      "lon": 30.4,
+      "lat": 21.2,
+      "group": "nubien",
+      "holder": "irem",
+      "strength": 1,
+      "note": "Von Sethos I. gegründete Verwaltungsstadt im oberen Nubien auf einer Nilinsel."
+    },
+    {
+      "id": "buhen",
+      "name": "Buhen (Zweiter Katarakt)",
+      "lon": 31.3,
+      "lat": 22.0,
+      "group": "nubien",
+      "holder": "irem",
+      "strength": 1,
+      "note": "Alte Festung am zweiten Katarakt, dem Ende der bequemen Nilfahrt."
+    },
+    {
+      "id": "aniba",
+      "name": "Aniba (Wawat)",
+      "lon": 32.4,
+      "lat": 23.0,
+      "group": "nubien",
+      "holder": "aegypten",
+      "strength": 1,
+      "note": "Verwaltungssitz Unternubiens; Tor zu den Goldminen im Wadi Allaqi.",
+      "points": [
+        [
+          33.4,
+          22.7
+        ]
+      ]
+    },
+    {
+      "id": "elephantine",
+      "name": "Elephantine (Erster Katarakt)",
+      "lon": 33.0,
+      "lat": 24.1,
+      "group": "niltal",
+      "holder": "aegypten",
+      "strength": 1,
+      "note": "Grenzinsel Ägyptens am ersten Katarakt mit den Granitbrüchen."
+    },
+    {
+      "id": "edfu",
+      "name": "Edfu und Elkab",
+      "lon": 32.3,
+      "lat": 24.7,
+      "group": "niltal",
+      "holder": "aegypten",
+      "strength": 2,
+      "note": "Tempelstädte südlich von Theben; im Norden des Bezirks beginnt der Wüstenweg zu den Goldminen.",
+      "weight": 0.9
+    },
+    {
+      "id": "theben_ost",
+      "name": "Theben-Ost (Karnak)",
+      "lon": 32.95,
+      "lat": 25.7,
+      "group": "theben",
+      "holder": "aegypten",
+      "strength": 3,
+      "note": "Waset, die Stadt des Amun: die Tempel von Karnak und Luxor am Ostufer.",
+      "city": "aegypten"
+    },
+    {
+      "id": "theben_west",
+      "name": "Theben-West (Totenstadt)",
+      "lon": 32.3,
+      "lat": 25.7,
+      "group": "theben",
+      "holder": "aegypten",
+      "strength": 3,
+      "note": "Königsgräber und Totentempel am Westufer, dabei das Ramesseum mit Bildern der Schlacht von Kadesch.",
+      "city": "aegypten"
+    },
+    {
+      "id": "koptos",
+      "name": "Koptos und Wadi Hammamat",
+      "lon": 33.6,
+      "lat": 26.5,
+      "group": "niltal",
+      "holder": "aegypten",
+      "strength": 1,
+      "note": "Wüstenstraße vom Nil ans Rote Meer zu Steinbrüchen, Gold und den Schiffen zum Sinai.",
+      "points": [
+        [
+          34.1,
+          26.0
+        ]
+      ]
+    },
+    {
+      "id": "abydos",
+      "name": "Abydos",
+      "lon": 31.6,
+      "lat": 26.5,
+      "group": "niltal",
+      "holder": "aegypten",
+      "strength": 1,
+      "note": "Kultort des Osiris; Sethos I. und Ramses II. bauten hier Tempel, an deren Wänden die Schlacht steht."
+    },
+    {
+      "id": "hermopolis",
+      "name": "Hermopolis",
+      "lon": 30.8,
+      "lat": 27.7,
+      "group": "niltal",
+      "holder": "aegypten",
+      "strength": 2,
+      "note": "Chemenu, die Stadt des Thot, in Mittelägypten.",
+      "points": [
+        [
+          32.0,
+          27.6
+        ]
+      ]
+    },
+    {
+      "id": "fajum",
+      "name": "Fajum (Gurob)",
+      "lon": 30.9,
+      "lat": 28.7,
+      "group": "niltal",
+      "holder": "aegypten",
+      "strength": 2,
+      "note": "Oase am Möris-See mit dem Königspalast von Gurob."
+    },
+    {
+      "id": "memphis",
+      "name": "Memphis",
+      "lon": 31.2,
+      "lat": 29.75,
+      "group": "memphis",
+      "holder": "aegypten",
+      "strength": 1,
+      "note": "Alte Hauptstadt an der Spitze des Deltas, Waffenschmiede und Hafen Perunefer; nach Ptah von Memphis hieß eine der vier Divisionen.",
+      "city": "aegypten",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "ramsesstadt",
+      "name": "Ramsesstadt",
+      "lon": 31.75,
+      "lat": 30.85,
+      "group": "ramsesstadt",
+      "holder": "aegypten",
+      "strength": 3,
+      "note": "Pi-Ramesse im östlichen Delta, neue Residenz mit Ställen und Werkstätten für Streitwagen; von hier brach das Heer auf.",
+      "city": "aegypten",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "westdelta",
+      "name": "Westliches Delta (Sais)",
+      "lon": 30.4,
+      "lat": 30.7,
+      "group": "libyen",
+      "holder": "aegypten",
+      "strength": 1,
+      "note": "Weideland und Weingärten am westlichen Nilarm; Ramses II. sicherte es mit Festungen gegen die Libyer.",
+      "weight": 1.3
+    },
+    {
+      "id": "dachla",
+      "name": "Charga und Dachla",
+      "lon": 29.8,
+      "lat": 25.3,
+      "group": "libyen",
+      "holder": "irem",
+      "strength": 1,
+      "note": "Oasen auf dem Wüstenweg nach Süden, der das Niltal umgeht."
+    },
+    {
+      "id": "bahrija",
+      "name": "Bahrija",
+      "lon": 28.7,
+      "lat": 28.2,
+      "group": "libyen",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Oase mit ägyptischem Statthalter; von hier führen Wege nach Siwa und ins Niltal.",
+      "points": [
+        [
+          29.2,
+          28.4
+        ]
+      ]
+    },
+    {
+      "id": "marmarika",
+      "name": "Marmarika (Umm el-Racham)",
+      "lon": 27.4,
+      "lat": 30.9,
+      "group": "libyen",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Westlichste Festung Ramses' II., mit Keramik aus Kreta, Zypern und Kanaan.",
+      "points": [
+        [
+          26.0,
+          31.3
+        ]
+      ]
+    },
+    {
+      "id": "siwa",
+      "name": "Siwa",
+      "lon": 25.6,
+      "lat": 30.0,
+      "group": "libyen",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Oase in der Libyschen Wüste; dass Ägypten sie um 1274 beherrschte, ist nicht belegt.",
+      "points": [
+        [
+          25.0,
+          30.4
+        ]
+      ]
+    },
+    {
+      "id": "libu",
+      "name": "Libu und Meschwesch",
+      "lon": 24.2,
+      "lat": 31.6,
+      "group": "libyen",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Libysche Stämme westlich von Ägypten; Ramses' Vater Sethos I. hatte gegen sie gekämpft.",
+      "points": [
+        [
+          22.9,
+          32.3
+        ],
+        [
+          24.8,
+          31.2
+        ]
+      ]
+    },
+    {
+      "id": "horusweg",
+      "name": "Horusweg",
+      "lon": 33.4,
+      "lat": 30.7,
+      "group": "kanaan",
+      "holder": "aegypten",
+      "strength": 1,
+      "note": "Heerstraße von der Festung Sile durch den Nordsinai, mit Brunnen und Kastellen."
+    },
+    {
+      "id": "sinai",
+      "name": "Sinai (Türkisminen)",
+      "lon": 33.6,
+      "lat": 29.2,
+      "group": "kanaan",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Türkisminen von Serabit el-Chadim mit einem Tempel der Hathor."
+    },
+    {
+      "id": "timna",
+      "name": "Timna und Edom",
+      "lon": 35.2,
+      "lat": 29.9,
+      "group": "kanaan",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Kupferland der Schasu-Nomaden; der ägyptische Tempel in Timna ist für Sethos I. und Ramses II. belegt."
+    },
+    {
+      "id": "gaza",
+      "name": "Gaza",
+      "lon": 34.65,
+      "lat": 31.25,
+      "group": "gaza",
+      "holder": "aegypten",
+      "strength": 3,
+      "note": "Sitz des ägyptischen Statthalters in Kanaan und Ende des Horuswegs.",
+      "city": "orient",
+      "cityRadius": 3.6
+    },
+    {
+      "id": "jerusalem",
+      "name": "Urusalim und Lachisch",
+      "lon": 35.3,
+      "lat": 32.0,
+      "group": "kanaan",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Bergland und Hügelland der kanaanäischen Kleinfürsten, die Ägypten Tribut schuldeten.",
+      "weight": 1.1,
+      "points": [
+        [
+          35.5,
+          31.5
+        ]
+      ]
+    },
+    {
+      "id": "megiddo",
+      "name": "Megiddo",
+      "lon": 35.2,
+      "lat": 32.75,
+      "group": "kanaan",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Festung am Pass zur Jesreel-Ebene; hier siegte Thutmosis III. zwei Jahrhunderte zuvor.",
+      "weight": 2.2,
+      "points": [
+        [
+          35.0,
+          32.5
+        ],
+        [
+          35.3,
+          32.6
+        ]
+      ]
+    },
+    {
+      "id": "bethschean",
+      "name": "Beth-Schean und Pella",
+      "lon": 36.0,
+      "lat": 32.3,
+      "group": "kanaan",
+      "holder": "aegypten",
+      "strength": 2,
+      "note": "Ägyptische Garnison am Jordan mit Stelen Sethos' I. und Ramses' II."
+    },
+    {
+      "id": "moab",
+      "name": "Moab",
+      "lon": 36.0,
+      "lat": 31.0,
+      "group": "kanaan",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Land der Schasu östlich des Toten Meeres; Ramses II. zog erst einige Jahre nach Kadesch dorthin."
+    },
+    {
+      "id": "tyros",
+      "name": "Tyros und Sidon",
+      "lon": 35.45,
+      "lat": 33.25,
+      "group": "syrien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Hafenstädte unter ägyptischer Oberhoheit.",
+      "weight": 2.2,
+      "points": [
+        [
+          35.6,
+          33.4
+        ]
+      ]
+    },
+    {
+      "id": "byblos",
+      "name": "Byblos",
+      "lon": 35.85,
+      "lat": 34.1,
+      "group": "syrien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Alter Handelspartner Ägyptens; Hafen für Zedernholz.",
+      "weight": 2.4,
+      "points": [
+        [
+          36.2,
+          34.2
+        ],
+        [
+          35.8,
+          33.95
+        ]
+      ]
+    },
+    {
+      "id": "upi",
+      "name": "Upi (Damaskus)",
+      "lon": 36.6,
+      "lat": 33.2,
+      "group": "syrien",
+      "holder": "aegypten",
+      "strength": 3,
+      "note": "Nördlichste ägyptische Provinz im Binnenland; nach der Schlacht besetzten sie die Hethiter vorübergehend."
+    },
+    {
+      "id": "amurru",
+      "name": "Amurru (Sumur)",
+      "lon": 36.05,
+      "lat": 34.75,
+      "group": "syrien",
+      "holder": "aegypten",
+      "strength": 4,
+      "note": "König Bentescchina lief 1275 zu Ägypten über; das war der Anlass des Feldzugs. Von hier kamen die Nearin, die Ramses retteten.",
+      "weight": 2.4,
+      "points": [
+        [
+          36.35,
+          34.95
+        ]
+      ]
+    },
+    {
+      "id": "kadesch",
+      "name": "Kadesch",
+      "lon": 37.4,
+      "lat": 34.35,
+      "group": "kadesch",
+      "holder": "hatti",
+      "strength": 13,
+      "note": "Festung am Orontes; hier stießen im Mai 1274 beide Heere zusammen, die Stadt blieb bei Hatti.",
+      "city": "orient",
+      "cityRadius": 3.6
+    },
+    {
+      "id": "nuchasche",
+      "name": "Nuchasche und Qatna",
+      "lon": 37.4,
+      "lat": 35.5,
+      "group": "syrien",
+      "holder": "hatti",
+      "strength": 4,
+      "note": "Kleinkönige zwischen Orontes und Steppe, in Ramses' Liste der Verbündeten Hattis genannt."
+    },
+    {
+      "id": "tadmor",
+      "name": "Tadmor",
+      "lon": 38.6,
+      "lat": 34.5,
+      "group": "syrien",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Oase in der Syrischen Wüste auf dem kurzen Weg zum Euphrat; Land der Achlamu-Nomaden."
+    },
+    {
+      "id": "ugarit",
+      "name": "Ugarit",
+      "lon": 36.2,
+      "lat": 35.8,
+      "group": "ugarit",
+      "holder": "hatti",
+      "strength": 6,
+      "note": "Handelsstadt mit dem Hafen Mahadu und Archiven in mehreren Sprachen; schickte Truppen nach Kadesch.",
+      "city": "orient",
+      "cityRadius": 3.6
+    },
+    {
+      "id": "alalach",
+      "name": "Alalach (Mukisch)",
+      "lon": 36.4,
+      "lat": 36.5,
+      "group": "syrien",
+      "holder": "hatti",
+      "strength": 2,
+      "note": "Ebene am unteren Orontes unter hethitischer Verwaltung.",
+      "weight": 1.2
+    },
+    {
+      "id": "halab",
+      "name": "Halab (Aleppo)",
+      "lon": 37.3,
+      "lat": 36.3,
+      "group": "syrien",
+      "holder": "hatti",
+      "strength": 4,
+      "note": "König Talmi-Scharruma, ein Vetter Muwatallis; die ägyptischen Bilder zeigen den Fürsten von Halab, wie man ihm das Wasser des Orontes aus dem Leib schüttelt."
+    },
+    {
+      "id": "karkemisch",
+      "name": "Karkemisch",
+      "lon": 38.35,
+      "lat": 36.85,
+      "group": "karkemisch",
+      "holder": "hatti",
+      "strength": 9,
+      "note": "Sitz des hethitischen Vizekönigs für Syrien am wichtigsten Übergang des Euphrat.",
+      "city": "hatti"
+    },
+    {
+      "id": "emar",
+      "name": "Emar (Aschtata)",
+      "lon": 38.5,
+      "lat": 35.75,
+      "group": "syrien",
+      "holder": "hatti",
+      "strength": 1,
+      "note": "Umschlagplatz am Euphratknie, dem Vizekönig von Karkemisch unterstellt."
+    },
+    {
+      "id": "harran",
+      "name": "Harran",
+      "lon": 39.7,
+      "lat": 36.9,
+      "group": "obermeso",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Stadt des Mondgottes im Westen des alten Mittani."
+    },
+    {
+      "id": "hanigalbat",
+      "name": "Hanigalbat (Waschukanni)",
+      "lon": 40.9,
+      "lat": 36.8,
+      "group": "obermeso",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Rest des Reiches Mittani unter König Schattuara, zwischen Hatti und Assyrien."
+    },
+    {
+      "id": "schubria",
+      "name": "Schubaru",
+      "lon": 41.0,
+      "lat": 38.0,
+      "group": "obermeso",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Hurritisches Bergland am oberen Tigris."
+    },
+    {
+      "id": "terqa",
+      "name": "Terqa",
+      "lon": 40.3,
+      "lat": 35.1,
+      "group": "obermeso",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Mittlerer Euphrat unterhalb des Habur; wer hier um 1274 herrschte, ist unsicher."
+    },
+    {
+      "id": "suchu",
+      "name": "Suchu",
+      "lon": 41.9,
+      "lat": 34.2,
+      "group": "obermeso",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Uferland am Euphrat zwischen Assyrien und Babylonien."
+    },
+    {
+      "id": "assur",
+      "name": "Assur",
+      "lon": 43.0,
+      "lat": 35.4,
+      "group": "assur",
+      "holder": "assyrien",
+      "strength": 27,
+      "note": "Stadt des Gottes Assur am Tigris; Adad-nirari I. baute hier Tempel und Mauern aus.",
+      "city": "orient"
+    },
+    {
+      "id": "ninive",
+      "name": "Ninive",
+      "lon": 43.1,
+      "lat": 36.6,
+      "group": "assyrien",
+      "holder": "assyrien",
+      "strength": 15,
+      "note": "Stadt der Ischtar von Ninive am oberen Tigris."
+    },
+    {
+      "id": "apku",
+      "name": "Apku und Singara",
+      "lon": 42.0,
+      "lat": 36.2,
+      "group": "assyrien",
+      "holder": "assyrien",
+      "strength": 15,
+      "note": "Kornland westlich des Tigris, das Vorfeld gegen Hanigalbat."
+    },
+    {
+      "id": "arbela",
+      "name": "Arbela",
+      "lon": 44.3,
+      "lat": 36.3,
+      "group": "assyrien",
+      "holder": "assyrien",
+      "strength": 15,
+      "note": "Stadt der Ischtar von Arbela an den Straßen ins Zagrosgebirge."
+    },
+    {
+      "id": "arrapcha",
+      "name": "Arrapcha",
+      "lon": 44.4,
+      "lat": 35.3,
+      "group": "assyrien",
+      "holder": "assyrien",
+      "strength": 15,
+      "note": "Altes Fürstentum bei Nuzi, seit dem 14. Jahrhundert zwischen Assyrien und Babylonien umkämpft."
+    },
+    {
+      "id": "lullubi",
+      "name": "Lullubäer",
+      "lon": 45.6,
+      "lat": 35.4,
+      "group": "assyrien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Bergstämme im Zagros, gegen die Adad-nirari I. nach seinen Inschriften kämpfte."
+    },
+    {
+      "id": "uruatri",
+      "name": "Uruatri",
+      "lon": 43.4,
+      "lat": 37.9,
+      "group": "assyrien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Bergland am Vansee; Salmanassar I. nennt es als Erster und zog bald nach seiner Thronbesteigung dorthin."
+    },
+    {
+      "id": "rapiqum",
+      "name": "Rapiqum",
+      "lon": 43.0,
+      "lat": 33.3,
+      "group": "babylonien",
+      "holder": "babylonien",
+      "strength": 6,
+      "note": "Grenzstadt am Euphrat; Adad-nirari I. rühmt sich eines Zuges bis hierher."
+    },
+    {
+      "id": "durkurigalzu",
+      "name": "Dur-Kurigalzu",
+      "lon": 44.2,
+      "lat": 33.7,
+      "group": "babylonien",
+      "holder": "babylonien",
+      "strength": 6,
+      "note": "Residenz der Kassitenkönige mit einer Zikkurat, westlich des späteren Bagdad."
+    },
+    {
+      "id": "dijala",
+      "name": "Dijala (Eschnunna)",
+      "lon": 45.2,
+      "lat": 34.1,
+      "group": "babylonien",
+      "holder": "babylonien",
+      "strength": 6,
+      "note": "Straße vom Tigris ins Zagrosgebirge."
+    },
+    {
+      "id": "babylon",
+      "name": "Babylon",
+      "lon": 44.4,
+      "lat": 32.5,
+      "group": "babylon",
+      "holder": "babylonien",
+      "strength": 18,
+      "note": "Hauptstadt der Kassiten und angesehenste Stadt des Zweistromlands.",
+      "city": "orient"
+    },
+    {
+      "id": "nippur",
+      "name": "Nippur",
+      "lon": 45.5,
+      "lat": 32.2,
+      "group": "babylonien",
+      "holder": "babylonien",
+      "strength": 5,
+      "note": "Stadt des Enlil; von hier stammen die meisten Verwaltungstexte der Kassitenzeit."
+    },
+    {
+      "id": "der",
+      "name": "Der (Badra)",
+      "lon": 46.3,
+      "lat": 33.1,
+      "group": "babylonien",
+      "holder": "babylonien",
+      "strength": 5,
+      "note": "Grenzstadt gegen Elam am Fuß des Zagros."
+    },
+    {
+      "id": "uruk",
+      "name": "Uruk",
+      "lon": 45.2,
+      "lat": 31.2,
+      "group": "babylonien",
+      "holder": "babylonien",
+      "strength": 3,
+      "note": "Alte Stadt der Ischtar im Süden, von den Kassiten erneuert."
+    },
+    {
+      "id": "ur",
+      "name": "Ur (Meerland)",
+      "lon": 46.5,
+      "lat": 31.0,
+      "group": "babylonien",
+      "holder": "babylonien",
+      "strength": 3,
+      "note": "Marschen am Unterlauf der Ströme mit dem Mondtempel von Ur."
+    },
+    {
+      "id": "hattuscha_unter",
+      "name": "Hattuscha-Unterstadt",
+      "lon": 34.45,
+      "lat": 40.35,
+      "group": "hattuscha",
+      "holder": "hatti",
+      "strength": 6,
+      "note": "Nördlicher Teil der Hauptstadt mit dem Großen Tempel; Muwatallis Bruder Hattusili verwaltet den Norden.",
+      "city": "hatti"
+    },
+    {
+      "id": "hattuscha_ober",
+      "name": "Hattuscha-Oberstadt",
+      "lon": 34.45,
+      "lat": 39.7,
+      "group": "hattuscha",
+      "holder": "hatti",
+      "strength": 6,
+      "note": "Südlicher Teil mit Löwentor, Königstor und vielen Tempeln; den Hof hatte Muwatalli verlegt.",
+      "city": "hatti"
+    },
+    {
+      "id": "pala",
+      "name": "Pala und Tummana",
+      "lon": 33.2,
+      "lat": 41.3,
+      "group": "oberland",
+      "holder": "hatti",
+      "strength": 1,
+      "note": "Waldland im Nordwesten am Rand der Kaskäer."
+    },
+    {
+      "id": "kaska_west",
+      "name": "Kaskäer von Nerik",
+      "lon": 35.3,
+      "lat": 41.4,
+      "group": "oberland",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Stämme ohne König am unteren Halys um die verlorene Kultstadt Nerik; vor Suppiluliuma I. hatten Kaskäer Hattuscha niedergebrannt."
+    },
+    {
+      "id": "kaska_ost",
+      "name": "Östliche Kaskäer",
+      "lon": 37.0,
+      "lat": 40.8,
+      "group": "oberland",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Bergland zwischen dem Schwarzen Meer und Azzi-Hajasa; die Liste von Kadesch nennt auch Kaskäer auf Hattis Seite."
+    },
+    {
+      "id": "samucha",
+      "name": "Samucha (Oberes Land)",
+      "lon": 37.0,
+      "lat": 39.6,
+      "group": "oberland",
+      "holder": "hatti",
+      "strength": 3,
+      "note": "Provinz am oberen Halys, die Hattusili für seinen Bruder verwaltete."
+    },
+    {
+      "id": "hajasa",
+      "name": "Azzi-Hajasa",
+      "lon": 39.3,
+      "lat": 40.0,
+      "group": "oberland",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Bergland im Nordosten, das schon Muwatallis Vater Mursili II. bekämpfte."
+    },
+    {
+      "id": "kassija",
+      "name": "Kassija",
+      "lon": 32.4,
+      "lat": 39.6,
+      "group": "unterland",
+      "holder": "hatti",
+      "strength": 1,
+      "note": "Land im Nordwesten, das Hattusili für seinen Bruder verwaltete; die genaue Lage ist unsicher."
+    },
+    {
+      "id": "kanesch",
+      "name": "Kanesch",
+      "lon": 35.6,
+      "lat": 38.8,
+      "group": "unterland",
+      "holder": "hatti",
+      "strength": 2,
+      "note": "Alte Handelsstadt bei Kayseri, Nesa, nach der die Hethiter ihre Sprache nannten."
+    },
+    {
+      "id": "tegarama",
+      "name": "Tegarama",
+      "lon": 37.2,
+      "lat": 38.5,
+      "group": "unterland",
+      "holder": "hatti",
+      "strength": 2,
+      "note": "Straße von Kappadokien zum Euphrat."
+    },
+    {
+      "id": "isuwa",
+      "name": "Isuwa",
+      "lon": 38.9,
+      "lat": 38.6,
+      "group": "unterland",
+      "holder": "hatti",
+      "strength": 3,
+      "note": "Kupferland am oberen Euphrat, Vasall Hattis gegen Assyrien."
+    },
+    {
+      "id": "tuwanuwa",
+      "name": "Tuwanuwa (Unteres Land)",
+      "lon": 34.4,
+      "lat": 38.0,
+      "group": "unterland",
+      "holder": "hatti",
+      "strength": 1,
+      "note": "Provinz nördlich des Taurus; hier beginnt die Kilikische Pforte."
+    },
+    {
+      "id": "kummanni",
+      "name": "Kummanni",
+      "lon": 36.2,
+      "lat": 37.9,
+      "group": "unterland",
+      "holder": "hatti",
+      "strength": 1,
+      "note": "Kultstadt im Osten von Kizzuwatna; Hattusilis Frau Puducheba kam aus Lawazantija im selben Land."
+    },
+    {
+      "id": "adanija",
+      "name": "Adanija und Tarsa",
+      "lon": 35.2,
+      "lat": 37.0,
+      "group": "unterland",
+      "holder": "hatti",
+      "strength": 2,
+      "note": "Ebene von Kizzuwatna; bei Sirkeli ließ Muwatalli sein Bild in den Fels schlagen."
+    },
+    {
+      "id": "ura",
+      "name": "Ura",
+      "lon": 33.6,
+      "lat": 36.5,
+      "group": "unterland",
+      "holder": "hatti",
+      "strength": 2,
+      "note": "Hafen, über den Getreide aus Syrien nach Hatti kam; seine Kaufleute saßen in Ugarit."
+    },
+    {
+      "id": "alaschija",
+      "name": "Alaschija",
+      "lon": 33.2,
+      "lat": 35.05,
+      "group": "unterland",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Zypern, die Kupferinsel; Hatti beanspruchte sie, ob es sie um 1274 beherrschte, ist unsicher.",
+      "points": [
+        [
+          33.7,
+          35.2
+        ]
+      ]
+    },
+    {
+      "id": "tarhuntascha",
+      "name": "Tarhuntascha",
+      "lon": 32.8,
+      "lat": 37.6,
+      "group": "tarhuntascha",
+      "holder": "hatti",
+      "strength": 7,
+      "note": "Muwatallis neue Hauptstadt; die Lage ist ungeklärt, die Karte folgt dem Vorschlag Türkmen-Karahöyük.",
+      "city": "hatti"
+    },
+    {
+      "id": "wilusa",
+      "name": "Wilusa",
+      "lon": 27.0,
+      "lat": 39.8,
+      "group": "arzawa",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Land des Alaksandu, der mit Muwatalli einen erhaltenen Vertrag schloss; meist mit Troja gleichgesetzt."
+    },
+    {
+      "id": "seha",
+      "name": "Seha-Flussland",
+      "lon": 27.7,
+      "lat": 38.9,
+      "group": "arzawa",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Vasall Hattis zwischen Wilusa und Mira."
+    },
+    {
+      "id": "masa",
+      "name": "Masa",
+      "lon": 29.6,
+      "lat": 39.8,
+      "group": "arzawa",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Land im Nordwesten; Krieger aus Masa standen bei Kadesch auf Hattis Seite."
+    },
+    {
+      "id": "mira",
+      "name": "Mira (Apasa)",
+      "lon": 28.0,
+      "lat": 38.0,
+      "group": "arzawa",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Größter Nachfolger des Königreichs Arzawa; Apasa ist das spätere Ephesos."
+    },
+    {
+      "id": "hapalla",
+      "name": "Hapalla",
+      "lon": 30.6,
+      "lat": 38.7,
+      "group": "arzawa",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Arzawa-Staat im Binnenland zwischen Mira und dem Unteren Land."
+    },
+    {
+      "id": "pitassa",
+      "name": "Pitassa",
+      "lon": 31.0,
+      "lat": 37.8,
+      "group": "arzawa",
+      "holder": "hatti",
+      "strength": 1,
+      "note": "Grenzland zwischen Hatti und den Arzawa-Ländern."
+    },
+    {
+      "id": "lukka",
+      "name": "Lukka",
+      "lon": 29.6,
+      "lat": 36.9,
+      "group": "arzawa",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Bergküste im Südwesten ohne eigenen König; Leute aus Lukka kämpften bei Kadesch für Hatti."
+    },
+    {
+      "id": "millawanda",
+      "name": "Millawanda und Rhodos",
+      "lon": 27.6,
+      "lat": 37.2,
+      "group": "achijawa",
+      "holder": "achijawa",
+      "strength": 6,
+      "note": "Milet, der Stützpunkt Achijawas in Kleinasien, dazu Rhodos mit vielen mykenischen Gräbern.",
+      "weight": 1.1,
+      "points": [
+        [
+          28.0,
+          36.25
+        ],
+        [
+          27.2,
+          36.85
+        ]
+      ]
+    },
+    {
+      "id": "kreta",
+      "name": "Kreta",
+      "lon": 24.9,
+      "lat": 35.25,
+      "group": "achijawa",
+      "holder": "achijawa",
+      "strength": 6,
+      "note": "Knossos und Kydonia; der Hafen Kommos empfing Ware aus Ägypten, Zypern und Kanaan."
+    },
+    {
+      "id": "mykene",
+      "name": "Mykene",
+      "lon": 22.6,
+      "lat": 37.7,
+      "group": "mykene",
+      "holder": "achijawa",
+      "strength": 14,
+      "note": "Burg der Argolis mit Kuppelgräbern; oft für den Sitz des Königs von Achijawa gehalten.",
+      "city": "hellas",
+      "cityRadius": 3.6
+    },
+    {
+      "id": "pylos",
+      "name": "Pylos",
+      "lon": 21.8,
+      "lat": 37.2,
+      "group": "achijawa",
+      "holder": "achijawa",
+      "strength": 6,
+      "note": "Palast in Messenien mit einem Archiv in Linear B.",
+      "weight": 1.3
+    },
+    {
+      "id": "boeotien",
+      "name": "Theben in Böotien",
+      "lon": 23.0,
+      "lat": 38.6,
+      "group": "achijawa",
+      "holder": "achijawa",
+      "strength": 8,
+      "note": "Zweiter möglicher Sitz des Königs von Achijawa; im Palast lagen Rollsiegel aus Babylonien und Zypern.",
+      "points": [
+        [
+          23.9,
+          38.1
+        ]
+      ]
+    },
+    {
+      "id": "iolkos",
+      "name": "Iolkos",
+      "lon": 22.4,
+      "lat": 39.6,
+      "group": "achijawa",
+      "holder": "achijawa",
+      "strength": 6,
+      "note": "Nördlichster Palast der mykenischen Welt in Thessalien."
+    }
+  ],
+  "borders": [
+    {
+      "a": "napata",
+      "b": "kerma"
+    },
+    {
+      "a": "kerma",
+      "b": "amara"
+    },
+    {
+      "a": "amara",
+      "b": "buhen"
+    },
+    {
+      "a": "buhen",
+      "b": "aniba"
+    },
+    {
+      "a": "aniba",
+      "b": "elephantine"
+    },
+    {
+      "a": "elephantine",
+      "b": "edfu"
+    },
+    {
+      "a": "edfu",
+      "b": "theben_ost"
+    },
+    {
+      "a": "edfu",
+      "b": "theben_west"
+    },
+    {
+      "a": "theben_ost",
+      "b": "theben_west"
+    },
+    {
+      "a": "theben_ost",
+      "b": "koptos"
+    },
+    {
+      "a": "theben_west",
+      "b": "abydos"
+    },
+    {
+      "a": "koptos",
+      "b": "abydos"
+    },
+    {
+      "a": "abydos",
+      "b": "hermopolis"
+    },
+    {
+      "a": "abydos",
+      "b": "dachla"
+    },
+    {
+      "a": "hermopolis",
+      "b": "fajum"
+    },
+    {
+      "a": "hermopolis",
+      "b": "bahrija"
+    },
+    {
+      "a": "fajum",
+      "b": "memphis"
+    },
+    {
+      "a": "fajum",
+      "b": "bahrija"
+    },
+    {
+      "a": "memphis",
+      "b": "westdelta"
+    },
+    {
+      "a": "ramsesstadt",
+      "b": "westdelta"
+    },
+    {
+      "a": "ramsesstadt",
+      "b": "horusweg"
+    },
+    {
+      "a": "marmarika",
+      "b": "siwa"
+    },
+    {
+      "a": "marmarika",
+      "b": "libu"
+    },
+    {
+      "a": "siwa",
+      "b": "libu"
+    },
+    {
+      "a": "horusweg",
+      "b": "sinai"
+    },
+    {
+      "a": "horusweg",
+      "b": "timna"
+    },
+    {
+      "a": "horusweg",
+      "b": "gaza"
+    },
+    {
+      "a": "sinai",
+      "b": "timna"
+    },
+    {
+      "a": "timna",
+      "b": "gaza"
+    },
+    {
+      "a": "timna",
+      "b": "jerusalem"
+    },
+    {
+      "a": "timna",
+      "b": "moab"
+    },
+    {
+      "a": "gaza",
+      "b": "jerusalem"
+    },
+    {
+      "a": "gaza",
+      "b": "megiddo"
+    },
+    {
+      "a": "jerusalem",
+      "b": "megiddo"
+    },
+    {
+      "a": "jerusalem",
+      "b": "bethschean"
+    },
+    {
+      "a": "jerusalem",
+      "b": "moab"
+    },
+    {
+      "a": "megiddo",
+      "b": "bethschean"
+    },
+    {
+      "a": "megiddo",
+      "b": "tyros"
+    },
+    {
+      "a": "bethschean",
+      "b": "moab"
+    },
+    {
+      "a": "bethschean",
+      "b": "tyros"
+    },
+    {
+      "a": "bethschean",
+      "b": "upi"
+    },
+    {
+      "a": "tyros",
+      "b": "byblos"
+    },
+    {
+      "a": "tyros",
+      "b": "upi"
+    },
+    {
+      "a": "byblos",
+      "b": "amurru"
+    },
+    {
+      "a": "upi",
+      "b": "kadesch"
+    },
+    {
+      "a": "amurru",
+      "b": "kadesch"
+    },
+    {
+      "a": "amurru",
+      "b": "ugarit"
+    },
+    {
+      "a": "kadesch",
+      "b": "nuchasche"
+    },
+    {
+      "a": "kadesch",
+      "b": "tadmor"
+    },
+    {
+      "a": "nuchasche",
+      "b": "tadmor"
+    },
+    {
+      "a": "nuchasche",
+      "b": "halab"
+    },
+    {
+      "a": "nuchasche",
+      "b": "emar"
+    },
+    {
+      "a": "tadmor",
+      "b": "emar"
+    },
+    {
+      "a": "tadmor",
+      "b": "terqa"
+    },
+    {
+      "a": "ugarit",
+      "b": "alalach"
+    },
+    {
+      "a": "alalach",
+      "b": "halab"
+    },
+    {
+      "a": "alalach",
+      "b": "adanija"
+    },
+    {
+      "a": "halab",
+      "b": "karkemisch"
+    },
+    {
+      "a": "halab",
+      "b": "emar"
+    },
+    {
+      "a": "halab",
+      "b": "tegarama"
+    },
+    {
+      "a": "karkemisch",
+      "b": "emar"
+    },
+    {
+      "a": "karkemisch",
+      "b": "harran"
+    },
+    {
+      "a": "karkemisch",
+      "b": "tegarama"
+    },
+    {
+      "a": "emar",
+      "b": "terqa"
+    },
+    {
+      "a": "harran",
+      "b": "hanigalbat"
+    },
+    {
+      "a": "harran",
+      "b": "schubria"
+    },
+    {
+      "a": "harran",
+      "b": "terqa"
+    },
+    {
+      "a": "harran",
+      "b": "isuwa"
+    },
+    {
+      "a": "hanigalbat",
+      "b": "terqa"
+    },
+    {
+      "a": "hanigalbat",
+      "b": "apku"
+    },
+    {
+      "a": "schubria",
+      "b": "uruatri"
+    },
+    {
+      "a": "schubria",
+      "b": "isuwa"
+    },
+    {
+      "a": "terqa",
+      "b": "suchu"
+    },
+    {
+      "a": "terqa",
+      "b": "apku"
+    },
+    {
+      "a": "suchu",
+      "b": "apku"
+    },
+    {
+      "a": "suchu",
+      "b": "rapiqum"
+    },
+    {
+      "a": "assur",
+      "b": "ninive"
+    },
+    {
+      "a": "assur",
+      "b": "apku"
+    },
+    {
+      "a": "assur",
+      "b": "arrapcha"
+    },
+    {
+      "a": "ninive",
+      "b": "apku"
+    },
+    {
+      "a": "ninive",
+      "b": "arbela"
+    },
+    {
+      "a": "ninive",
+      "b": "uruatri"
+    },
+    {
+      "a": "apku",
+      "b": "uruatri"
+    },
+    {
+      "a": "arbela",
+      "b": "arrapcha"
+    },
+    {
+      "a": "arbela",
+      "b": "lullubi"
+    },
+    {
+      "a": "arrapcha",
+      "b": "lullubi"
+    },
+    {
+      "a": "arrapcha",
+      "b": "durkurigalzu"
+    },
+    {
+      "a": "arrapcha",
+      "b": "dijala"
+    },
+    {
+      "a": "rapiqum",
+      "b": "durkurigalzu"
+    },
+    {
+      "a": "rapiqum",
+      "b": "babylon"
+    },
+    {
+      "a": "durkurigalzu",
+      "b": "dijala"
+    },
+    {
+      "a": "durkurigalzu",
+      "b": "babylon"
+    },
+    {
+      "a": "dijala",
+      "b": "nippur"
+    },
+    {
+      "a": "dijala",
+      "b": "der"
+    },
+    {
+      "a": "babylon",
+      "b": "nippur"
+    },
+    {
+      "a": "babylon",
+      "b": "uruk"
+    },
+    {
+      "a": "nippur",
+      "b": "der"
+    },
+    {
+      "a": "nippur",
+      "b": "uruk"
+    },
+    {
+      "a": "nippur",
+      "b": "ur"
+    },
+    {
+      "a": "uruk",
+      "b": "ur"
+    },
+    {
+      "a": "hattuscha_unter",
+      "b": "hattuscha_ober"
+    },
+    {
+      "a": "hattuscha_unter",
+      "b": "pala"
+    },
+    {
+      "a": "hattuscha_unter",
+      "b": "kaska_west"
+    },
+    {
+      "a": "hattuscha_unter",
+      "b": "kassija"
+    },
+    {
+      "a": "hattuscha_ober",
+      "b": "samucha"
+    },
+    {
+      "a": "hattuscha_ober",
+      "b": "kassija"
+    },
+    {
+      "a": "hattuscha_ober",
+      "b": "kanesch"
+    },
+    {
+      "a": "hattuscha_ober",
+      "b": "tuwanuwa"
+    },
+    {
+      "a": "pala",
+      "b": "kaska_west"
+    },
+    {
+      "a": "pala",
+      "b": "kassija"
+    },
+    {
+      "a": "kaska_west",
+      "b": "kaska_ost"
+    },
+    {
+      "a": "kaska_west",
+      "b": "samucha"
+    },
+    {
+      "a": "kaska_ost",
+      "b": "samucha"
+    },
+    {
+      "a": "kaska_ost",
+      "b": "hajasa"
+    },
+    {
+      "a": "samucha",
+      "b": "hajasa"
+    },
+    {
+      "a": "samucha",
+      "b": "kanesch"
+    },
+    {
+      "a": "samucha",
+      "b": "tegarama"
+    },
+    {
+      "a": "hajasa",
+      "b": "tegarama"
+    },
+    {
+      "a": "hajasa",
+      "b": "isuwa"
+    },
+    {
+      "a": "kassija",
+      "b": "tuwanuwa"
+    },
+    {
+      "a": "kassija",
+      "b": "tarhuntascha"
+    },
+    {
+      "a": "kassija",
+      "b": "hapalla"
+    },
+    {
+      "a": "kassija",
+      "b": "pitassa"
+    },
+    {
+      "a": "kanesch",
+      "b": "tegarama"
+    },
+    {
+      "a": "kanesch",
+      "b": "tuwanuwa"
+    },
+    {
+      "a": "kanesch",
+      "b": "kummanni"
+    },
+    {
+      "a": "tegarama",
+      "b": "isuwa"
+    },
+    {
+      "a": "tegarama",
+      "b": "kummanni"
+    },
+    {
+      "a": "tuwanuwa",
+      "b": "adanija"
+    },
+    {
+      "a": "tuwanuwa",
+      "b": "tarhuntascha"
+    },
+    {
+      "a": "kummanni",
+      "b": "adanija"
+    },
+    {
+      "a": "adanija",
+      "b": "ura"
+    },
+    {
+      "a": "ura",
+      "b": "tarhuntascha"
+    },
+    {
+      "a": "tarhuntascha",
+      "b": "pitassa"
+    },
+    {
+      "a": "wilusa",
+      "b": "seha"
+    },
+    {
+      "a": "wilusa",
+      "b": "masa"
+    },
+    {
+      "a": "seha",
+      "b": "masa"
+    },
+    {
+      "a": "seha",
+      "b": "mira"
+    },
+    {
+      "a": "masa",
+      "b": "hapalla"
+    },
+    {
+      "a": "mira",
+      "b": "hapalla"
+    },
+    {
+      "a": "mira",
+      "b": "lukka"
+    },
+    {
+      "a": "mira",
+      "b": "millawanda"
+    },
+    {
+      "a": "hapalla",
+      "b": "pitassa"
+    },
+    {
+      "a": "pitassa",
+      "b": "lukka"
+    },
+    {
+      "a": "lukka",
+      "b": "millawanda"
+    },
+    {
+      "a": "mykene",
+      "b": "pylos"
+    },
+    {
+      "a": "mykene",
+      "b": "boeotien"
+    },
+    {
+      "a": "boeotien",
+      "b": "iolkos"
+    },
+    {
+      "a": "mykene",
+      "b": "kreta",
+      "sea": true,
+      "note": "Schiffe zwischen der Argolis und Kreta"
+    },
+    {
+      "a": "pylos",
+      "b": "kreta",
+      "sea": true,
+      "note": "Küstenfahrt über Kythera"
+    },
+    {
+      "a": "kreta",
+      "b": "millawanda",
+      "sea": true,
+      "note": "Inselweg nach Osten über Rhodos"
+    },
+    {
+      "a": "iolkos",
+      "b": "wilusa",
+      "sea": true,
+      "note": "Überfahrt über Lemnos zur Troas"
+    },
+    {
+      "a": "boeotien",
+      "b": "millawanda",
+      "sea": true,
+      "note": "Inselweg durch die Kykladen"
+    },
+    {
+      "a": "alaschija",
+      "b": "lukka",
+      "sea": true,
+      "note": "Westfahrt an der Küste, am Kap Uluburun sank ein Schiff voller Kupfer"
+    },
+    {
+      "a": "alaschija",
+      "b": "ura",
+      "sea": true,
+      "note": "Überfahrt nach Kilikien"
+    },
+    {
+      "a": "alaschija",
+      "b": "ugarit",
+      "sea": true,
+      "note": "Kupfer von Alaschija nach Ugarit"
+    },
+    {
+      "a": "kreta",
+      "b": "ugarit",
+      "sea": true,
+      "note": "Fernweg: Der Kaufmann Sinaranu aus Ugarit schickte Schiffe nach Kreta"
+    },
+    {
+      "a": "napata",
+      "b": "aniba",
+      "sea": true,
+      "note": "Wüstenweg, der den großen Nilbogen abschneidet"
+    },
+    {
+      "a": "siwa",
+      "b": "bahrija",
+      "sea": true,
+      "note": "Karawanenweg durch die Libysche Wüste"
+    },
+    {
+      "a": "kreta",
+      "b": "marmarika",
+      "sea": true,
+      "note": "Fernweg: Kommos und die Küste bei Marsa Matruch"
+    },
+    {
+      "a": "byblos",
+      "b": "ramsesstadt",
+      "sea": true,
+      "note": "Fernweg: Zedern aus Byblos nach Ägypten"
+    },
+    {
+      "a": "ugarit",
+      "b": "ura",
+      "sea": true,
+      "note": "Fernweg: Getreide aus Ugarit über den Hafen Ura nach Hatti"
+    },
+    {
+      "a": "babylon",
+      "b": "karkemisch",
+      "sea": true,
+      "note": "Fernweg: Straße am Euphrat, von Babylonien nach Syrien"
+    },
+    {
+      "a": "assur",
+      "b": "karkemisch",
+      "sea": true,
+      "note": "Fernweg: Kaufleute zwischen Assur und dem Euphrat"
+    },
+    {
+      "a": "dachla",
+      "b": "kerma",
+      "sea": true,
+      "note": "Fernweg: Oasenweg, der das Niltal umgeht"
+    },
+    {
+      "a": "koptos",
+      "b": "sinai",
+      "sea": true,
+      "note": "Fernweg: Schiffe über das Rote Meer zu den Türkisminen"
+    },
+    {
+      "a": "hattuscha_ober",
+      "b": "karkemisch",
+      "sea": true,
+      "note": "Fernweg: Heerstraße Hattis nach Syrien"
+    },
+    {
+      "a": "theben_ost",
+      "b": "abydos",
+      "blocked": true,
+      "note": "Nil"
+    },
+    {
+      "a": "hermopolis",
+      "b": "koptos",
+      "blocked": true,
+      "note": "Arabische Wüste"
+    },
+    {
+      "a": "fajum",
+      "b": "sinai",
+      "blocked": true,
+      "note": "Golf von Suez"
+    },
+    {
+      "a": "westdelta",
+      "b": "sinai",
+      "blocked": true,
+      "note": "Sümpfe am Bittersee"
+    },
+    {
+      "a": "westdelta",
+      "b": "horusweg",
+      "blocked": true,
+      "note": "Östlicher Nilarm und Grenzkanal von Sile"
+    },
+    {
+      "a": "tuwanuwa",
+      "b": "ura",
+      "blocked": true,
+      "note": "Taurus"
+    },
+    {
+      "a": "tuwanuwa",
+      "b": "kummanni",
+      "blocked": true,
+      "note": "Taurus"
+    },
+    {
+      "a": "pitassa",
+      "b": "ura",
+      "blocked": true,
+      "note": "Taurus"
+    },
+    {
+      "a": "hapalla",
+      "b": "lukka",
+      "blocked": true,
+      "note": "Westlicher Taurus"
+    },
+    {
+      "a": "alalach",
+      "b": "kummanni",
+      "blocked": true,
+      "note": "Amanos"
+    },
+    {
+      "a": "alalach",
+      "b": "tegarama",
+      "blocked": true,
+      "note": "Antitaurus"
+    },
+    {
+      "a": "byblos",
+      "b": "upi",
+      "blocked": true,
+      "note": "Libanon"
+    },
+    {
+      "a": "byblos",
+      "b": "kadesch",
+      "blocked": true,
+      "note": "Libanon"
+    },
+    {
+      "a": "amurru",
+      "b": "nuchasche",
+      "blocked": true,
+      "note": "Küstengebirge"
+    },
+    {
+      "a": "ugarit",
+      "b": "nuchasche",
+      "blocked": true,
+      "note": "Küstengebirge"
+    },
+    {
+      "a": "ugarit",
+      "b": "halab",
+      "blocked": true,
+      "note": "Küstengebirge"
+    },
+    {
+      "a": "schubria",
+      "b": "apku",
+      "blocked": true,
+      "note": "Tur Abdin"
+    },
+    {
+      "a": "schubria",
+      "b": "hanigalbat",
+      "blocked": true,
+      "note": "Tur Abdin"
+    },
+    {
+      "a": "dijala",
+      "b": "lullubi",
+      "blocked": true,
+      "note": "Zagros"
+    },
+    {
+      "a": "emar",
+      "b": "harran",
+      "blocked": true,
+      "note": "Euphrat"
+    },
+    {
+      "a": "suchu",
+      "b": "arrapcha",
+      "blocked": true,
+      "note": "Tigris"
+    },
+    {
+      "a": "assur",
+      "b": "suchu",
+      "blocked": true,
+      "note": "Steppe der Dschazira"
+    }
+  ],
+  "features": [
+    {
+      "type": "river",
+      "name": "Nil",
+      "ne": [
+        "Nile"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Euphrat",
+      "ne": [
+        "Euphrates"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Tigris",
+      "ne": [
+        "Tigris"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Halys (Marassanta)",
+      "points": [
+        [
+          38.2,
+          39.8
+        ],
+        [
+          37.3,
+          39.75
+        ],
+        [
+          36.4,
+          39.35
+        ],
+        [
+          35.6,
+          38.95
+        ],
+        [
+          34.7,
+          38.75
+        ],
+        [
+          34.0,
+          39.0
+        ],
+        [
+          33.5,
+          39.4
+        ],
+        [
+          33.45,
+          39.9
+        ],
+        [
+          33.9,
+          40.4
+        ],
+        [
+          34.3,
+          40.75
+        ],
+        [
+          34.9,
+          41.1
+        ],
+        [
+          35.5,
+          41.45
+        ],
+        [
+          35.95,
+          41.7
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Orontes",
+      "points": [
+        [
+          36.1,
+          34.0
+        ],
+        [
+          36.45,
+          34.45
+        ],
+        [
+          36.7,
+          34.8
+        ],
+        [
+          36.75,
+          35.15
+        ],
+        [
+          36.35,
+          35.5
+        ],
+        [
+          36.35,
+          35.95
+        ],
+        [
+          36.3,
+          36.25
+        ],
+        [
+          36.0,
+          36.1
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Taurus",
+      "points": [
+        [
+          30.6,
+          37.0
+        ],
+        [
+          31.8,
+          36.9
+        ],
+        [
+          32.7,
+          36.95
+        ],
+        [
+          33.9,
+          37.2
+        ],
+        [
+          34.6,
+          37.45
+        ],
+        [
+          35.1,
+          37.8
+        ],
+        [
+          35.6,
+          38.2
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Antitaurus",
+      "points": [
+        [
+          36.4,
+          38.3
+        ],
+        [
+          36.8,
+          37.9
+        ],
+        [
+          37.4,
+          37.75
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Amanos",
+      "points": [
+        [
+          36.2,
+          36.4
+        ],
+        [
+          36.4,
+          36.9
+        ],
+        [
+          36.7,
+          37.3
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Antilibanon",
+      "points": [
+        [
+          36.0,
+          33.45
+        ],
+        [
+          36.3,
+          33.8
+        ],
+        [
+          36.6,
+          34.05
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Zagros",
+      "points": [
+        [
+          44.6,
+          36.9
+        ],
+        [
+          45.4,
+          36.0
+        ],
+        [
+          46.0,
+          35.2
+        ],
+        [
+          46.7,
+          34.3
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Tur Abdin",
+      "points": [
+        [
+          40.4,
+          37.5
+        ],
+        [
+          41.3,
+          37.45
+        ],
+        [
+          42.2,
+          37.35
+        ]
+      ]
+    },
+    {
+      "type": "city",
+      "name": "Theben",
+      "lon": 32.65,
+      "lat": 25.72
+    },
+    {
+      "type": "city",
+      "name": "Memphis",
+      "lon": 31.25,
+      "lat": 29.85
+    },
+    {
+      "type": "city",
+      "name": "Ramsesstadt",
+      "lon": 31.82,
+      "lat": 30.8
+    },
+    {
+      "type": "city",
+      "name": "Gaza",
+      "lon": 34.47,
+      "lat": 31.5
+    },
+    {
+      "type": "city",
+      "name": "Kadesch",
+      "lon": 36.52,
+      "lat": 34.56
+    },
+    {
+      "type": "city",
+      "name": "Ugarit",
+      "lon": 35.78,
+      "lat": 35.6
+    },
+    {
+      "type": "city",
+      "name": "Karkemisch",
+      "lon": 38.02,
+      "lat": 36.83
+    },
+    {
+      "type": "city",
+      "name": "Assur",
+      "lon": 43.26,
+      "lat": 35.46
+    },
+    {
+      "type": "city",
+      "name": "Babylon",
+      "lon": 44.42,
+      "lat": 32.54
+    },
+    {
+      "type": "city",
+      "name": "Hattuscha",
+      "lon": 34.62,
+      "lat": 40.02
+    },
+    {
+      "type": "city",
+      "name": "Tarhuntascha",
+      "lon": 32.93,
+      "lat": 37.63
+    },
+    {
+      "type": "city",
+      "name": "Mykene",
+      "lon": 22.76,
+      "lat": 37.73
+    },
+    {
+      "type": "city",
+      "name": "Ninive",
+      "lon": 43.15,
+      "lat": 36.36
+    },
+    {
+      "type": "city",
+      "name": "Megiddo",
+      "lon": 35.18,
+      "lat": 32.58
+    },
+    {
+      "type": "city",
+      "name": "Knossos",
+      "lon": 25.16,
+      "lat": 35.3
+    },
+    {
+      "type": "city",
+      "name": "Kerma",
+      "lon": 30.41,
+      "lat": 19.6
+    },
+    {
+      "type": "city",
+      "name": "Buhen",
+      "lon": 31.28,
+      "lat": 21.92
+    },
+    {
+      "type": "city",
+      "name": "Millawanda",
+      "lon": 27.28,
+      "lat": 37.53
+    },
+    {
+      "type": "battle",
+      "name": "Schlacht von Kadesch",
+      "lon": 36.45,
+      "lat": 34.5,
+      "date": "Mai 1274 v. Chr."
+    },
+    {
+      "type": "river",
+      "name": "Euphrat",
+      "points": [
+        [
+          39.4,
+          39.65
+        ],
+        [
+          38.8,
+          39.2
+        ],
+        [
+          38.4,
+          38.6
+        ],
+        [
+          38.8,
+          38.1
+        ],
+        [
+          38.4,
+          37.5
+        ],
+        [
+          38.05,
+          37.1
+        ],
+        [
+          38.0,
+          36.7
+        ],
+        [
+          38.1,
+          36.2
+        ],
+        [
+          38.8,
+          35.9
+        ],
+        [
+          39.5,
+          35.85
+        ],
+        [
+          40.15,
+          35.3
+        ],
+        [
+          40.5,
+          34.8
+        ],
+        [
+          41.0,
+          34.45
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Nil",
+      "points": [
+        [
+          31.2,
+          30.1
+        ],
+        [
+          30.9,
+          30.6
+        ],
+        [
+          30.6,
+          31.0
+        ],
+        [
+          30.4,
+          31.4
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Nil",
+      "points": [
+        [
+          31.2,
+          30.1
+        ],
+        [
+          31.35,
+          30.6
+        ],
+        [
+          31.55,
+          31.0
+        ],
+        [
+          31.8,
+          31.4
+        ]
+      ]
+    }
+  ]
+}

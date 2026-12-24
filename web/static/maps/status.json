@@ -147,6 +147,40 @@
    ]
   },
   {
+   "id": "alexander",
+   "title": "Alexanders Zug",
+   "war": "Der Zug gegen Persien",
+   "dates": "334 v. Chr. – 323 v. Chr.",
+   "grid": [
+    122,
+    63
+   ],
+   "landCells": 3570,
+   "inertCells": 2792,
+   "regions": 83,
+   "groups": 24,
+   "borders": 153,
+   "landBorders": 144,
+   "seaBorders": 9,
+   "sides": 7,
+   "built": "2026-12-24T00:32:09Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": [
+    "region Sittakene: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Euphratmündung: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Ostbaktrien: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Athen: topped up from 11 to 15 cells",
+    "region Halikarnassos: topped up from 12 to 15 cells",
+    "region Tyros: topped up from 12 to 15 cells",
+    "region Thessalien: topped up from 12 to 15 cells",
+    "region Peloponnes (Sparta): topped up from 12 to 15 cells",
+    "region Zypern: topped up from 7 to 15 cells",
+    "region Lykien: topped up from 14 to 15 cells"
+   ]
+  },
+  {
    "id": "bauernkrieg",
    "title": "Der Bauernkrieg",
    "war": "Deutscher Bauernkrieg",
@@ -197,6 +231,61 @@
    ]
   },
   {
+   "id": "hammurabi",
+   "title": "Hammurabi",
+   "war": "Der Krieg gegen Elam",
+   "dates": "1764 v. Chr. – 1761 v. Chr.",
+   "grid": [
+    106,
+    75
+   ],
+   "landCells": 3131,
+   "inertCells": 3554,
+   "regions": 88,
+   "groups": 25,
+   "borders": 173,
+   "landBorders": 164,
+   "seaBorders": 9,
+   "sides": 7,
+   "built": "2026-12-24T00:32:10Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": [
+    "region Meerland: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Adamdun: its point's cell is taken or water, seeded 1.0 cells away"
+   ]
+  },
+  {
+   "id": "heraclius",
+   "title": "Der letzte Krieg der Antike",
+   "war": "Römisch-Persischer Krieg",
+   "dates": "622 n. Chr. – 628 n. Chr.",
+   "grid": [
+    85,
+    70
+   ],
+   "landCells": 3421,
+   "inertCells": 1083,
+   "regions": 90,
+   "groups": 26,
+   "borders": 187,
+   "landBorders": 170,
+   "seaBorders": 17,
+   "sides": 6,
+   "built": "2026-12-24T00:32:11Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "group Thrakien und Griechenland is not in one piece: Hellas, Korinth und Kreta, Epirus apart",
+    "group Östliches Kleinasien is not in one piece: Trapezunt apart",
+    "group Mesopotamien is not in one piece: Hira, Maischan apart"
+   ],
+   "notes": [
+    "region Caesarea: its point's cell is taken or water, seeded 1.0 cells away"
+   ]
+  },
+  {
    "id": "imjin",
    "title": "Der Imjin-Krieg",
    "war": "Imjin-Krieg (Ostasiatischer Krieg 1592–1598)",
@@ -228,6 +317,35 @@
    ]
   },
   {
+   "id": "kadesch",
+   "title": "Kadesch",
+   "war": "Krieg um Syrien",
+   "dates": "1274 v. Chr. – 1259 v. Chr.",
+   "grid": [
+    96,
+    116
+   ],
+   "landCells": 3302,
+   "inertCells": 5769,
+   "regions": 91,
+   "groups": 25,
+   "borders": 167,
+   "landBorders": 148,
+   "seaBorders": 19,
+   "sides": 7,
+   "built": "2026-12-24T00:32:12Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "group Ober- und Mittelägypten is not in one piece: Koptos und Wadi Hammamat, Abydos, Hermopolis, Fajum (Gurob) apart",
+    "group Libyen und die Oasen is not in one piece: Charga und Dachla, Bahrija, Marmarika (Umm el-Racham), Siwa, Libu und Meschwesch apart",
+    "group Syrien is not in one piece: Nuchasche und Qatna, Tadmor, Alalach (Mukisch), Halab (Aleppo), Emar (Aschtata) apart"
+   ],
+   "notes": [
+    "region Millawanda und Rhodos: its point is land the grid missed: one cell forced"
+   ]
+  },
+  {
    "id": "kosovo",
    "title": "Der Kosovokrieg",
    "war": "Kosovokrieg",
@@ -254,6 +372,76 @@
     "region Prizren und Đakovica: topped up from 5 to 7 cells",
     "blocked border Nordmontenegro (Berane und Rožaje)–Tropoja und Kukës: the regions do not touch anyway"
    ]
+  },
+  {
+   "id": "kreuzzug",
+   "title": "Der Dritte Kreuzzug",
+   "war": "Dritter Kreuzzug",
+   "dates": "1189 – 1192",
+   "grid": [
+    91,
+    81
+   ],
+   "landCells": 3021,
+   "inertCells": 1842,
+   "regions": 69,
+   "groups": 24,
+   "borders": 138,
+   "landBorders": 118,
+   "seaBorders": 20,
+   "sides": 7,
+   "built": "2026-12-24T01:04:23Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Kykladen is small: 7 cells (median 43)",
+    "region Rhodos is small: 7 cells (median 43)"
+   ],
+   "notes": [
+    "region Kykladen: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Kykladen: its point's cell is taken or water, seeded 2.6 cells away",
+    "region Kykladen: its point's cell is taken or water, seeded 1.7 cells away",
+    "region Tyrus: its point is land the grid missed: one cell forced",
+    "region Lager vor Akkon: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Lager vor Akkon: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Tiberias: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Tiberias: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Jaffa und Askalon: its point's cell is taken or water, seeded 1.7 cells away",
+    "region Jaffa und Askalon: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Kykladen: topped up from 3 to 7 cells",
+    "region Rhodos: topped up from 4 to 7 cells",
+    "region Latakia und Dschabala: topped up from 6 to 7 cells",
+    "region Tripolis: topped up from 5 to 7 cells",
+    "region Tyrus: topped up from 4 to 7 cells",
+    "border Amid (Diyar Bakr)–Mossul: listed as a land border but the cells do not touch: kept, shown as a crossing",
+    "border Tyrus–Tiberias: listed as a land border but the cells do not touch: kept, shown as a crossing",
+    "border Damaskus–Kerak und Montréal: listed as a land border but the cells do not touch: kept, shown as a crossing"
+   ]
+  },
+  {
+   "id": "maurya",
+   "title": "Chandragupta",
+   "war": "Krieg am Indus",
+   "dates": "305 v. Chr. – 303 v. Chr.",
+   "grid": [
+    87,
+    105
+   ],
+   "landCells": 3413,
+   "inertCells": 2145,
+   "regions": 80,
+   "groups": 24,
+   "borders": 172,
+   "landBorders": 160,
+   "seaBorders": 12,
+   "sides": 6,
+   "built": "2026-12-24T00:33:39Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "region Drangiana is large: 175 cells (median 36)"
+   ],
+   "notes": []
   },
   {
    "id": "mongolen",
@@ -379,6 +567,39 @@
    ]
   },
   {
+   "id": "reichskrise",
+   "title": "Drei Kaiser, ein Reich",
+   "war": "Reichskrise",
+   "dates": "271 n. Chr. – 274 n. Chr.",
+   "grid": [
+    110,
+    88
+   ],
+   "landCells": 3548,
+   "inertCells": 3758,
+   "regions": 94,
+   "groups": 29,
+   "borders": 169,
+   "landBorders": 147,
+   "seaBorders": 22,
+   "sides": 7,
+   "built": "2026-12-24T00:32:17Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "group Italien is not in one piece: Kampanien, Apulien, Sizilien und Bruttium, Sardinien und Korsika apart",
+    "group Syrien und Arabien is not in one piece: Edessa apart",
+    "group Ägypten und Kyrene is not in one piece: Kyrene apart",
+    "group Länder jenseits der Donau is not in one piece: Jazygen apart"
+   ],
+   "notes": [
+    "region Placentia und Etrurien: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Kampanien: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Athen und Korinth: its point's cell is taken or water, seeded 1.0 cells away",
+    "region Caesarea: its point is land the grid missed: one cell forced"
+   ]
+  },
+  {
    "id": "sezession",
    "title": "Der Sezessionskrieg",
    "war": "Amerikanischer Bürgerkrieg (Sezessionskrieg)",
@@ -403,6 +624,32 @@
     "region Bahamas: its point is land the grid missed: one cell forced",
     "region Bahamas: topped up from 1 to 7 cells",
     "blocked border Kanawha und Nordwest-Virginia–Ost-Virginia und Richmond: the regions do not touch anyway"
+   ]
+  },
+  {
+   "id": "streitende",
+   "title": "Die Streitenden Reiche",
+   "war": "Der Kampf um China",
+   "dates": "260 v. Chr. – 221 v. Chr.",
+   "grid": [
+    69,
+    67
+   ],
+   "landCells": 3523,
+   "inertCells": 477,
+   "regions": 86,
+   "groups": 25,
+   "borders": 183,
+   "landBorders": 174,
+   "seaBorders": 9,
+   "sides": 7,
+   "built": "2026-12-24T00:32:19Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [],
+   "notes": [
+    "region Jimo: topped up from 10 to 16 cells",
+    "region Langya: topped up from 15 to 16 cells"
    ]
   },
   {

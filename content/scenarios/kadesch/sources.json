@@ -1,0 +1,462 @@
+{
+  "claims": [
+    {
+      "id": "kadesch-01",
+      "claim": "Ramses II camped south of Kadesh in year 5, third month of the third season, day 9.",
+      "used_in": "spec.json (war); dossier.md (Stichtag)",
+      "sources": [
+        {
+          "title": "Ancient Records of Egypt III: The Battle of Kadesh",
+          "publisher": "James Henry Breasted (trans.), Fordham University",
+          "kind": "primary",
+          "url": "https://sourcebooks.web.fordham.edu/ancient/1294BC-egypt-kadesh.asp",
+          "says": "Opens the Bulletin with this date and place."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Converted to May 1274 BC on the low chronology."
+    },
+    {
+      "id": "kadesch-02",
+      "claim": "The Poem lists as allies of Hatti Naharin, Arvad, Mesa, Keshkesh, Kelekesh, Luka, Kezweden, Carchemish, Ekereth, Kode, Nuges, Mesheneth and Kadesh.",
+      "used_in": "spec.json (regions.masa, lukka, nuchasche, kaska_ost, ugarit)",
+      "sources": [
+        {
+          "title": "Ancient Records of Egypt III: The Battle of Kadesh",
+          "publisher": "James Henry Breasted (trans.), Fordham University",
+          "kind": "primary",
+          "url": "https://sourcebooks.web.fordham.edu/ancient/1294BC-egypt-kadesh.asp",
+          "says": "Gives the list of lands."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The equations with Hittite place names are the usual ones."
+    },
+    {
+      "id": "kadesch-03",
+      "claim": "Two Shasu told Ramses that the Hittite king was near Aleppo; they had been sent by him.",
+      "used_in": "dossier.md (Verlauf)",
+      "sources": [
+        {
+          "title": "The Battle of Kadesh",
+          "publisher": "pharaoh.se",
+          "kind": "primary",
+          "url": "https://pharaoh.se/library/battle-of-kadesh/",
+          "says": "Translates the Bulletin passage."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-04",
+      "claim": "Amurru had gone over to Egypt before the battle and returned to Hatti after it.",
+      "used_in": "spec.json (regions.amurru)",
+      "sources": [
+        {
+          "title": "Battle of Kadesh and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+          "says": "Articles on the battle and on Amurru."
+        },
+        {
+          "title": "The 'Eternal Treaty' from the Hittite Perspective",
+          "publisher": "Trevor Bryce, BMSAES 6",
+          "kind": "scholarly",
+          "url": "https://e-edu.nbu.bg/pluginfile.php/1152534/mod_resource/content/1/Bryce_The%20Eternal%20Treaty.pdf",
+          "says": "Describes the Hittite gains after Qadesh."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The exact status of Amurru before 1275 is disputed."
+    },
+    {
+      "id": "kadesch-05",
+      "claim": "Muwatalli moved the court and the gods from Hattusa to Tarhuntassa.",
+      "used_in": "spec.json (regions.tarhuntascha, hattuscha_ober)",
+      "sources": [
+        {
+          "title": "Die Apologie Hattusilis III. (StBoT 24)",
+          "publisher": "Heinrich Otten, Hethitologie-Portal Mainz",
+          "kind": "primary",
+          "url": "https://www.hethport.adwmainz.de/stbot/baende/StBoT24.pdf",
+          "says": "Paragraphs 6 and 8."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-06",
+      "claim": "Hattusili governed Pala, Tumanna, Gassiya and other northern lands for his brother.",
+      "used_in": "spec.json (regions.pala, kassija, samucha)",
+      "sources": [
+        {
+          "title": "Die Apologie Hattusilis III. (StBoT 24)",
+          "publisher": "Heinrich Otten, Hethitologie-Portal Mainz",
+          "kind": "primary",
+          "url": "https://www.hethport.adwmainz.de/stbot/baende/StBoT24.pdf",
+          "says": "Paragraph 8 lists the lands."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-07",
+      "claim": "The site of Tarhuntassa is unknown; Türkmen-Karahöyük has been proposed.",
+      "used_in": "spec.json (design_notes, regions.tarhuntascha)",
+      "sources": [
+        {
+          "title": "Battle of Kadesh and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+          "says": "Lists the proposals."
+        },
+        {
+          "title": "The city of Hartapu: results of the Türkmen-Karahöyük Intensive Survey Project",
+          "publisher": "James F. Osborne et al., Anatolian Studies 70",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/s0066154620000046",
+          "says": "Survey of the site; bibliographic check only."
+        }
+      ],
+      "status": "disputed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-08",
+      "claim": "After Qadesh Muwatalli put the land of Aba near Damascus under Hattusili.",
+      "used_in": "spec.json (regions.upi)",
+      "sources": [
+        {
+          "title": "The 'Eternal Treaty' from the Hittite Perspective",
+          "publisher": "Trevor Bryce, BMSAES 6",
+          "kind": "scholarly",
+          "url": "https://e-edu.nbu.bg/pluginfile.php/1152534/mod_resource/content/1/Bryce_The%20Eternal%20Treaty.pdf",
+          "says": "States it with reference to the Apology."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-09",
+      "claim": "Adad-nirari I claims victories over Kassites, Gutians, Lullume and Shubareans and conquests from Lubdu and Rapiqu to Eluhat, and as far as Carchemish.",
+      "used_in": "spec.json (regions.lullubi, rapiqum, schubria, hanigalbat)",
+      "sources": [
+        {
+          "title": "Adad-narari I 01 (Q005738)",
+          "publisher": "RIAo, Open Richly Annotated Cuneiform Corpus",
+          "kind": "primary",
+          "url": "https://oracc.museum.upenn.edu/riao/Q005738",
+          "says": "Opening titles of the inscription."
+        }
+      ],
+      "status": "confirmed",
+      "note": "A royal boast; the dates within the reign are open."
+    },
+    {
+      "id": "kadesch-10",
+      "claim": "Shalmaneser I tells of defeating the lands of Uruatri.",
+      "used_in": "spec.json (regions.uruatri)",
+      "sources": [
+        {
+          "title": "The Building Activities of Shalmaneser I in Northern Mesopotamia",
+          "publisher": "ARRIM 1, ORACC",
+          "kind": "scholarly",
+          "url": "https://oracc.museum.upenn.edu/arrim/downloads/arrim1/arrim1-4.pdf",
+          "says": "Eight lands and fifty-one cities in mountainous Uruatri; reign 1273 to 1244 in this chronology."
+        }
+      ],
+      "status": "confirmed",
+      "note": "His accession falls in 1273 or 1263 depending on the chronology."
+    },
+    {
+      "id": "kadesch-11",
+      "claim": "Seti I put down a rebellion of Irem, probably in year 8; more than 420 people were carried off.",
+      "used_in": "spec.json (sides.irem, regions.kerma); dossier.md",
+      "sources": [
+        {
+          "title": "The Road to Kadesh (SAOC 42)",
+          "publisher": "William J. Murnane, Oriental Institute Chicago",
+          "kind": "scholarly",
+          "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-42-road-kadesh-historical-interpretation-battle-reliefs-king-sety-i",
+          "says": "Appendix 4 with the stelae from Amara West and Sai."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Year and location are uncertain."
+    },
+    {
+      "id": "kadesch-12",
+      "claim": "Irem as a power holding five regions in 1274.",
+      "used_in": "spec.json (sides.irem)",
+      "sources": [
+        {
+          "title": "The Road to Kadesh (SAOC 42)",
+          "publisher": "William J. Murnane, Oriental Institute Chicago",
+          "kind": "scholarly",
+          "url": "https://isac.uchicago.edu/research/publications/saoc/saoc-42-road-kadesh-historical-interpretation-battle-reliefs-king-sety-i",
+          "says": "Shows only the earlier revolt."
+        }
+      ],
+      "status": "corrected",
+      "note": "An assumption of the map, named as such in design_notes and dossier."
+    },
+    {
+      "id": "kadesch-13",
+      "claim": "Muwatalli II made a treaty with Alaksandu of Wilusa.",
+      "used_in": "spec.json (regions.wilusa)",
+      "sources": [
+        {
+          "title": "A Hittite Treaty with Wilusa",
+          "publisher": "Anistoriton",
+          "kind": "primary",
+          "url": "http://www.anistor.gr/english/enback/s013.htm",
+          "says": "Extracts of the treaty."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-14",
+      "claim": "Hapalla, Mira, the Seha River Land and Wilusa were the four Arzawa states of the time.",
+      "used_in": "spec.json (regions.hapalla, mira, seha)",
+      "sources": [
+        {
+          "title": "Battle of Kadesh and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+          "says": "Article Hapalla, citing the Alaksandu treaty."
+        },
+        {
+          "title": "Western Anatolia in the Thirteenth Century B.C.",
+          "publisher": "Itamar Singer, Anatolian Studies 33",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.2307/3642710",
+          "says": "Bibliographic check only."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-15",
+      "claim": "Millawanda was under Ahhiyawan control in the 13th century BC.",
+      "used_in": "spec.json (regions.millawanda)",
+      "sources": [
+        {
+          "title": "Battle of Kadesh and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+          "says": "Cites the Tawagalawa letter."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The letter is usually dated somewhat later than 1274."
+    },
+    {
+      "id": "kadesch-16",
+      "claim": "The seat of the king of Ahhiyawa may have been Thebes or Mycenae.",
+      "used_in": "spec.json (regions.mykene, boeotien)",
+      "sources": [
+        {
+          "title": "Battle of Kadesh and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+          "says": "Names both and Rhodes."
+        }
+      ],
+      "status": "disputed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-17",
+      "claim": "Merchants of Ura traded in Ugarit; Hattusili III forbade them to stay in winter and to acquire land.",
+      "used_in": "spec.json (borders ugarit-ura, regions.ura)",
+      "sources": [
+        {
+          "title": "Hittite Diplomatic Texts",
+          "publisher": "Gary Beckman, Society of Biblical Literature",
+          "kind": "primary",
+          "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/9780788505515_txt.pdf",
+          "says": "No. 32 with introduction."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Edict slightly later than 1274."
+    },
+    {
+      "id": "kadesch-18",
+      "claim": "Babylonian merchants were killed in Amurru and Ugarit.",
+      "used_in": "spec.json (borders babylon-karkemisch)",
+      "sources": [
+        {
+          "title": "Hittite Diplomatic Texts",
+          "publisher": "Gary Beckman, Society of Biblical Literature",
+          "kind": "primary",
+          "url": "https://www.sbl-site.org/wp-content/uploads/2024/11/9780788505515_txt.pdf",
+          "says": "Letter of Hattusili III to Kadashman-Enlil II."
+        },
+        {
+          "title": "Of Kings, Princesses, and Messengers",
+          "publisher": "Elena Devecchi, De Gruyter",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1515/9781501503566-004",
+          "says": "Discusses the letter and the trade."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Shows the trade with Syria, not the exact route."
+    },
+    {
+      "id": "kadesch-19",
+      "claim": "Sinaranu of Ugarit was exempted from dues for his ship coming from Crete.",
+      "used_in": "spec.json (borders kreta-ugarit)",
+      "sources": [
+        {
+          "title": "The development of maritime exchange in the Bronze Age",
+          "publisher": "Caroline Sauvage",
+          "kind": "scholarly",
+          "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Sauvage2017-LBAports.pdf",
+          "says": "Translates the text."
+        }
+      ],
+      "status": "confirmed",
+      "note": "From the reign of Ammistamru II."
+    },
+    {
+      "id": "kadesch-20",
+      "claim": "Kommos on Crete yielded imports from Egypt, Cyprus and Canaan.",
+      "used_in": "spec.json (regions.kreta, borders kreta-marmarika)",
+      "sources": [
+        {
+          "title": "Battle of Kadesh and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+          "says": "Article Kommos."
+        },
+        {
+          "title": "Coastal Sites of Northeast Africa",
+          "publisher": "Donald White, JARCE 33",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.2307/40000602",
+          "says": "Discusses the African side; bibliographic check only."
+        }
+      ],
+      "status": "disputed",
+      "note": "Whether the African coast had harbours is debated."
+    },
+    {
+      "id": "kadesch-21",
+      "claim": "Zawiyet Umm el-Rakham was a fortress of Ramses II and the western limit of Egyptian control.",
+      "used_in": "spec.json (regions.marmarika)",
+      "sources": [
+        {
+          "title": "Battle of Kadesh and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+          "says": "Article on the site."
+        },
+        {
+          "title": "The Fortress at the End of the World",
+          "publisher": "Bloomsbury",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.5040/9781350327405.ch-001",
+          "says": "Bibliographic check only."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Built during the reign, perhaps after 1274."
+    },
+    {
+      "id": "kadesch-22",
+      "claim": "Amara West was founded by Seti I as an administrative centre.",
+      "used_in": "spec.json (regions.amara)",
+      "sources": [
+        {
+          "title": "Battle of Kadesh and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+          "says": "Article Amara, Nubia."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-23",
+      "claim": "Pi-Ramesses in the eastern delta was the new residence and starting point of the campaign.",
+      "used_in": "spec.json (regions.ramsesstadt)",
+      "sources": [
+        {
+          "title": "Battle of Kadesh and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+          "says": "Articles on the battle and on the city."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-24",
+      "claim": "Egypt and Hatti concluded a treaty about fifteen years after the battle.",
+      "used_in": "spec.json (war.to); dossier.md",
+      "sources": [
+        {
+          "title": "The 'Eternal Treaty' from the Hittite Perspective",
+          "publisher": "Trevor Bryce, BMSAES 6",
+          "kind": "scholarly",
+          "url": "https://e-edu.nbu.bg/pluginfile.php/1152534/mod_resource/content/1/Bryce_The%20Eternal%20Treaty.pdf",
+          "says": "Says fifteen years after the great showdown."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kadesch-25",
+      "claim": "Nerik was probably at Oymaağaç Höyük near Vezirköprü, by the lower Halys.",
+      "used_in": "spec.json (regions.kaska_west)",
+      "sources": [
+        {
+          "title": "Nerik",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Nerik",
+          "says": "Places it east of the Kızılırmak, 7 km northwest of Vezirköprü."
+        }
+      ],
+      "status": "corrected",
+      "note": "The map had put Nerik in the eastern Kaska region."
+    },
+    {
+      "id": "kadesch-26",
+      "claim": "Puduhepa came from Lawazantiya in Kizzuwatna, where her father was a priest.",
+      "used_in": "spec.json (regions.kummanni)",
+      "sources": [
+        {
+          "title": "Puduhepa",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Puduhepa",
+          "says": "Names the city and her father."
+        }
+      ],
+      "status": "corrected",
+      "note": "The map had named Kummanni."
+    }
+  ]
+}

@@ -143,5 +143,7 @@ for (const info of MAPS) {
 }
 const py = readFileSync(new URL('../server/referee.py', import.meta.url), 'utf8');
 check(Number(/^EDITION = (\d+)/m.exec(py)?.[1]) === EDITION && JSON.stringify([.../^MOVED = \[([^]*?)^\]/m.exec(py)[1].matchAll(/^ +\((\d+), '([^']*)', '([^']*)', '([^']*)'\)/gm)].map(m => [+m[1], m[2], m[3], m[4]])) === JSON.stringify(MOVED.map(m => m.slice(0, 4))), 'server/referee.py has the same editions');
+const real = /^const REAL = \[(.*?)\]/m.exec(readFileSync(new URL('../web/static/gfx/terrain.js', import.meta.url), 'utf8'))[1];
+for (const d of readdirSync(new URL('../content/scenarios/', import.meta.url))) if (existsSync(new URL(`../content/scenarios/${d}/spec.json`, import.meta.url))) check(real.includes(`'${d}'`), d + ': its real ground is shown (REAL in gfx/terrain.js), or it lies alone in the sea');
 if (failed) { console.log(failed + ' checks failed'); process.exit(1); }
 console.log('all maps ok');

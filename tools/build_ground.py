@@ -30,17 +30,17 @@ HERE = pathlib.Path(__file__).resolve().parent
 SCENARIOS = HERE.parent / "content" / "scenarios"      # <id>/map.js in, <id>/ground.webp, ground-nah.webp, ground-fern.webp out
 R, M, AROUND, SQ3 = 4, 14, 110, math.sqrt(3)
 FAR = 6                              # texels per unit of the world around; 2 looked like blocks from close by
-NEAR = {"welt": 12, "weltkrieg": 16, "mittelmeer": 16, "mesopotamien": 16, "nordamerika": 16, "kosovo": 16, "europa1939": 16, "vietnam": 16, "odyssee": 16, "polo": 16, "zhenghe": 16, "bauernkrieg": 16, "napoleon": 16, "dreissig": 16, "ibnbattuta": 16, "xuanzang": 16, "sezession": 16, "imjin": 16, "peloponnes": 16, "mongolen": 16, "emukrieg": 16}
+NEAR = {"welt": 12, "weltkrieg": 16, "mittelmeer": 16, "mesopotamien": 16, "nordamerika": 16, "kosovo": 16, "europa1939": 16, "vietnam": 16, "odyssee": 16, "polo": 16, "zhenghe": 16, "bauernkrieg": 16, "napoleon": 16, "dreissig": 16, "ibnbattuta": 16, "xuanzang": 16, "sezession": 16, "imjin": 16, "peloponnes": 16, "mongolen": 16, "emukrieg": 16, "kreuzzug": 16, "hammurabi": 16, "alexander": 16, "kadesch": 16, "streitende": 16, "reichskrise": 16, "maurya": 16, "heraclius": 16}
 
 # whose cut-out of the heights a newer map reads (erde: the whole earth, coarser)
-FROM = {"kosovo": "weltkrieg", "europa1939": "weltkrieg", "bauernkrieg": "weltkrieg", "dreissig": "weltkrieg", "napoleon": "weltkrieg", "odyssee": "mittelmeer", "peloponnes": "mittelmeer", "polo": "erde", "zhenghe": "erde", "ibnbattuta": "erde", "xuanzang": "erde", "sezession": "erde", "imjin": "erde", "mongolen": "erde", "emukrieg": "erde"}
+FROM = {"kosovo": "weltkrieg", "europa1939": "weltkrieg", "bauernkrieg": "weltkrieg", "dreissig": "weltkrieg", "napoleon": "weltkrieg", "odyssee": "mittelmeer", "peloponnes": "mittelmeer", "polo": "erde", "zhenghe": "erde", "ibnbattuta": "erde", "xuanzang": "erde", "sezession": "erde", "imjin": "erde", "mongolen": "erde", "emukrieg": "erde", "kreuzzug": "mesopotamien", "hammurabi": "mesopotamien", "alexander": "erde", "kadesch": "mesopotamien", "streitende": "erde", "reichskrise": "weltkrieg", "maurya": "erde", "heraclius": "erde"}
 
 # === heights ===  https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.nc?altitude[(south):step:(north)][(west):step:(east)]
 #   erde-west.nc -75 90 -180 0 step 3 · erde-ost.nc -75 90 0 180 step 3 · mittelmeer.nc 24 53 -18 34 step 1 ·
 #   mesopotamien.nc 18 47 20 66 step 1 · nordamerika.nc 10 60 -104 -40 step 2 ·
 #   weltkrieg.nc 22 68 -18 58 step 1
 # the height that fills the scale (what is higher is cut), the smallest lake in square degrees
-TOP = {"welt": 4600, "weltkrieg": 2600, "mittelmeer": 2600, "mesopotamien": 3000, "nordamerika": 1200, "kosovo": 2600, "europa1939": 2600, "vietnam": 2000, "odyssee": 2200, "polo": 4600, "zhenghe": 3000, "bauernkrieg": 2200, "napoleon": 2600, "dreissig": 2200, "ibnbattuta": 3600, "xuanzang": 5200, "sezession": 2600, "imjin": 2200, "peloponnes": 2200, "mongolen": 4600, "emukrieg": 700}
+TOP = {"welt": 4600, "weltkrieg": 2600, "mittelmeer": 2600, "mesopotamien": 3000, "nordamerika": 1200, "kosovo": 2600, "europa1939": 2600, "vietnam": 2000, "odyssee": 2200, "polo": 4600, "zhenghe": 3000, "bauernkrieg": 2200, "napoleon": 2600, "dreissig": 2200, "ibnbattuta": 3600, "xuanzang": 5200, "sezession": 2600, "imjin": 2200, "peloponnes": 2200, "mongolen": 4600, "emukrieg": 700, "kreuzzug": 2600, "hammurabi": 3000, "alexander": 4600, "kadesch": 2600, "streitende": 3000, "reichskrise": 2600, "maurya": 4600, "heraclius": 4600}
 LAKE = {"welt": 5, "weltkrieg": .3, "mittelmeer": .25, "mesopotamien": .25, "nordamerika": .4}
 DAMMED = {"Lake Tharthar", "Razzaza Lake"}        # lakes of the 20th century that Natural Earth does not call reservoirs
 

@@ -31,8 +31,9 @@ fi
 $RUN sh -c '
   set -e
   CARGO_TARGET_DIR=/game/core/target/play cargo test --release -j1 --offline --lib -- --nocapture 2>&1 | grep -E "replayed|saved|test result|^warning|^error|panicked|-->|FAILED|failed"
-  CARGO_TARGET_DIR=/game/core/target/referee RUSTFLAGS="-C target-feature=+crt-static" cargo build --release -j1 --offline --target x86_64-unknown-linux-gnu --bin bollwerk-referee 2>&1 | grep -E "^warning|^error|-->|Finished"'
+  CARGO_TARGET_DIR=/game/core/target/referee RUSTFLAGS="-C target-feature=+crt-static" cargo build --release -j1 --offline --target x86_64-unknown-linux-gnu --bin bollwerk-referee --bin bollwerk-cup 2>&1 | grep -E "^warning|^error|-->|Finished"'
 mkdir -p core/target/release
-cp core/target/referee/x86_64-unknown-linux-gnu/release/bollwerk-referee core/target/release/bollwerk-referee.new
-mv core/target/release/bollwerk-referee.new core/target/release/bollwerk-referee
-ls -l core/target/release/bollwerk-referee
+for b in bollwerk-referee bollwerk-cup; do          # the cup (tools/cup.sh) reads the same maps: an old one stops at a line it does not know
+  cp core/target/referee/x86_64-unknown-linux-gnu/release/$b core/target/release/$b.new; mv core/target/release/$b.new core/target/release/$b
+done
+ls -l core/target/release/bollwerk-referee core/target/release/bollwerk-cup

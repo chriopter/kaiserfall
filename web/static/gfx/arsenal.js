@@ -2302,7 +2302,10 @@ export const HERD = { soldier: 'emu', soldier2: 'emu2', gun: 'emu5', tank: 'emu1
 /** the epoch of a map (an unknown map: the world's) */
 /** maps without pieces of their own borrow those of the nearest time */
 const LIKE = {
-  odyssee: 'mittelmeer', peloponnes: 'mittelmeer',
+  streitende: 'xuanzang',
+  alexander: 'mittelmeer', kreuzzug: 'mittelalter',
+  hammurabi: 'mesopotamien',
+  odyssee: 'mittelmeer', peloponnes: 'mittelmeer', heraclius: 'mongolen', maurya: 'mittelmeer', reichskrise: 'mittelmeer', kadesch: 'mesopotamien',
   mongolen: 'mittelalter', bauernkrieg: 'mittelalter', polo: 'mittelalter', ibnbattuta: 'mittelalter',
   imjin: 'ostasien', zhenghe: 'ostasien', xuanzang: 'ostasien',
   napoleon: 'nordamerika', sezession: 'nordamerika', dreissig: 'nordamerika', magellan: 'nordamerika',

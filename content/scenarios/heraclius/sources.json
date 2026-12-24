@@ -1,0 +1,435 @@
+{
+  "claims": [
+    {
+      "id": "heraclius-01",
+      "claim": "Heraclius left Constantinople after Easter 622, with Sergius and Bonus as regents, and trained his army in Bithynia.",
+      "used_in": "spec.json (war, regions.konst_ost, bithynien)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Articles on the war and the campaign."
+        },
+        {
+          "title": "Khosrow II",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/khosrow-ii",
+          "says": "Mentions the exercises in Bithynia."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-02",
+      "claim": "Alexandria fell in 619 and all Egypt by the end of 620.",
+      "used_in": "spec.json (regions.alexandria, babylon_aeg)",
+      "sources": [
+        {
+          "title": "Khosrow II",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/khosrow-ii",
+          "says": "Gives both dates."
+        },
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Siege of about a year."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Other accounts end the conquest in 621."
+    },
+    {
+      "id": "heraclius-03",
+      "claim": "The loss of Egypt cut off the grain supply of Constantinople.",
+      "used_in": "spec.json (borders konst_ost-alexandria)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article on the war."
+        },
+        {
+          "title": "The Grain Supply of the Byzantine Empire",
+          "publisher": "John L. Teall, Dumbarton Oaks Papers 13",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.2307/1291130",
+          "says": "Bibliographic check only."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-04",
+      "claim": "Ancyra was captured by the Persians.",
+      "used_in": "spec.json (regions.ankyra)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "620 or 622."
+        },
+        {
+          "title": "Khosrow II",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/khosrow-ii",
+          "says": "In the operations of 622-623."
+        }
+      ],
+      "status": "disputed",
+      "note": "The year is uncertain."
+    },
+    {
+      "id": "heraclius-05",
+      "claim": "Persian forces took Caesarea in Cappadocia in 611 and left it in 612.",
+      "used_in": "spec.json (regions.kaisareia)",
+      "sources": [
+        {
+          "title": "Khosrow II",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/khosrow-ii",
+          "says": "Dates the capture."
+        },
+        {
+          "title": "Sebeos' History",
+          "publisher": "attalus.org",
+          "kind": "primary",
+          "url": "https://www.attalus.org/armenian/seb8.htm",
+          "says": "Tells of a siege of one year."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-06",
+      "claim": "Jerusalem was taken in 614 and the True Cross carried off.",
+      "used_in": "spec.json (regions.jerusalem, ktes_ost)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Siege of Jerusalem."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The death tolls differ widely."
+    },
+    {
+      "id": "heraclius-07",
+      "claim": "The Avars broke the peace in 622 and besieged Thessalonica.",
+      "used_in": "spec.json (sides.awaren, regions.thessalonike)",
+      "sources": [
+        {
+          "title": "Khosrow II",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/khosrow-ii",
+          "says": "Cites the Miracles of St Demetrius."
+        }
+      ],
+      "status": "disputed",
+      "note": "Others date the siege to 617 or 618."
+    },
+    {
+      "id": "heraclius-08",
+      "claim": "Heraclius burned Dvin and Nakhchivan and destroyed the fire of Vshnasp near Gandzak.",
+      "used_in": "spec.json (regions.dwin, ganzak)",
+      "sources": [
+        {
+          "title": "Sebeos' History",
+          "publisher": "attalus.org",
+          "kind": "primary",
+          "url": "https://www.attalus.org/armenian/seb8.htm",
+          "says": "Tells the march by way of Karin."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Dated 622, 623 or 624; 624 follows the Iranica."
+    },
+    {
+      "id": "heraclius-09",
+      "claim": "Avars and Persians besieged Constantinople together in 626.",
+      "used_in": "spec.json (sides ally 2); dossier.md",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article on the siege."
+        },
+        {
+          "title": "Khosrow II",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/khosrow-ii",
+          "says": "Joint operation."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Four years after the start of the map."
+    },
+    {
+      "id": "heraclius-10",
+      "claim": "Heraclius won the Western Turks as allies from 625; in 627 they stormed Derbent and besieged Tiflis.",
+      "used_in": "spec.json (sides ally 1, regions.derbent, tiflis)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Third Perso-Turkic War."
+        },
+        {
+          "title": "Khosrow II",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/khosrow-ii",
+          "says": "Turkish attacks of 626 and 627."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-11",
+      "claim": "Tong Yabghu was the Ziebel of the Byzantine sources.",
+      "used_in": "spec.json (sides.tuerken)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Tong Yabghu Qaghan lists the objections."
+        },
+        {
+          "title": "The Khazars and Byzantium: The First Encounter",
+          "publisher": "Constantin Zuckerman, Brill",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1163/ej.9789004160422.i-460.70",
+          "says": "Bibliographic check only."
+        }
+      ],
+      "status": "disputed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-12",
+      "claim": "Stephen of Iberia sided with Persia.",
+      "used_in": "spec.json (regions.tiflis)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Stephen I of Iberia."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-13",
+      "claim": "Khosrow II removed the last Lakhmid king around 602; a chief of the Tayy ruled Hira until 617 or 618, then the Persian governor Azadbeh.",
+      "used_in": "spec.json (regions.hira)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Articles Lakhmids and Tayy."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-14",
+      "claim": "Arab tribes led by the Bakr beat a Persian force at Dhu Qar between 604 and 611.",
+      "used_in": "spec.json (regions.bakr)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Battle of Dhi Qar."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-15",
+      "claim": "Duma was a market town disputed between clients of Byzantium and Persia.",
+      "used_in": "spec.json (regions.duma, borders damaskus-duma, duma-hira)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Dumat al-Jandal."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-16",
+      "claim": "A road led from Singidunum by Naissus, Serdica and Adrianople to Constantinople.",
+      "used_in": "spec.json (borders konst_west-singidunum)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Via Militaris."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-17",
+      "claim": "Pilgrims travelled by land from Constantinople through Syria to Jerusalem.",
+      "used_in": "spec.json (borders antiochia-jerusalem)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Itinerarium Burdigalense, AD 333."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-18",
+      "claim": "The silk route ran through northern Persia to Mesopotamia, with customs posts such as Nisibis.",
+      "used_in": "spec.json (borders ktes_west-edessa)",
+      "sources": [
+        {
+          "title": "Byzantine-Iranian Relations",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/byzantine-iranian-relations",
+          "says": "Describes the artery and the customs posts."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-19",
+      "claim": "Turks and Byzantium exchanged embassies from 568 to trade past Persia.",
+      "used_in": "spec.json (borders balandschar-trapezunt)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Western Turkic Khaganate."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The exact route is a simplification; the envoy Zemarchus returned by way of Trebizond."
+    },
+    {
+      "id": "heraclius-20",
+      "claim": "Large parts of Ephesus were destroyed in 614/615.",
+      "used_in": "spec.json (regions.ephesos)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Ephesus, excavations of 2022."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The Persian cause is likely, not proven."
+    },
+    {
+      "id": "heraclius-21",
+      "claim": "Balanjar was a Khazar city in 622.",
+      "used_in": "spec.json (regions.balandschar)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Balanjar: Khazar from about 650."
+        }
+      ],
+      "status": "corrected",
+      "note": "The note now says later."
+    },
+    {
+      "id": "heraclius-22",
+      "claim": "Heraclius won the battle of Nineveh on 12 December 627.",
+      "used_in": "spec.json (features, regions.ninive)",
+      "sources": [
+        {
+          "title": "Byzantine–Sasanian War of 602–628 and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Byzantine%E2%80%93Sasanian_War_of_602%E2%80%93628",
+          "says": "Article Battle of Nineveh."
+        },
+        {
+          "title": "Khosrow II",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/khosrow-ii",
+          "says": "Campaign of 627."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "heraclius-23",
+      "claim": "Persia took direct control of Palestine and its desert frontage in 616.",
+      "used_in": "spec.json (design_notes, regions.petra)",
+      "sources": [
+        {
+          "title": "Khosrow II",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/khosrow-ii",
+          "says": "Says so with reference to Flusin."
+        }
+      ],
+      "status": "confirmed",
+      "note": "No garrison at Aila or Petra is named; the map leaves both independent."
+    }
+  ]
+}

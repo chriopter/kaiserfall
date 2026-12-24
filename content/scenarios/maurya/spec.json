@@ -1,0 +1,2371 @@
+{
+  "id": "maurya",
+  "version": 1,
+  "title": "Chandragupta",
+  "war": {
+    "name": "Krieg am Indus",
+    "from": "305 v. Chr.",
+    "to": "303 v. Chr.",
+    "start_situation": "305 v. Chr.: Seleukos I. führt sein Heer aus Baktrien an den Indus, um Alexanders indische Provinzen zurückzuholen; Chandragupta Maurya herrscht vom Punjab bis zum Ganges"
+  },
+  "window": {
+    "west": 56.5,
+    "east": 93.8,
+    "south": 5.6,
+    "north": 41.2
+  },
+  "design_notes": [
+    "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und Fernwege mit sea: true); was dort nicht steht, ist nicht benachbart.",
+    "Ausgangslage ist 305 v. Chr., der Beginn des Feldzugs Seleukos' I. am Indus. Die Quellen erlauben nur die Spanne 305 bis 303; vom Verlauf ist nichts bekannt.",
+    "Wie weit Chandraguptas Reich reichte, ist nicht sicher. Gujarat ist durch eine spätere Inschrift belegt. Vanga, Pundra, Trigarta, Anarta, Kaschmir, Vidarbha und der untere Indus beginnen unabhängig, weil dort kein Beleg für 305 vorliegt oder erst der Vertrag von etwa 303 die Zugehörigkeit nennt. Unsicher ist auch Pushkalavati westlich des Indus: Gandhara gehörte vielleicht zu den erst um 303 abgetretenen Gebieten.",
+    "Vereinfachung: Kalinga und Andhra kennt für diese Zeit nur Megasthenes, überliefert bei Plinius; ihre Könige sind namenlos, ihre Grenzen geschätzt. Tosali und Dhanyakataka als Hauptorte sind Annahmen der Karte.",
+    "Vereinfachung: Pandya, Chola, Chera und Satiyaputra waren eigene Fürstentümer. Die Karte fasst sie zu einer Macht zusammen, weil Ashokas Edikte sie nebeneinander als freie Nachbarn nennen.",
+    "Taprobane (Lanka) beginnt unabhängig: Für eine eigene Macht mit fünf Gebieten ist die Insel in diesem Maßstab zu klein.",
+    "Pratishthana, Ashmaka und der übrige Dekkan beginnen unabhängig; wann sie zu Maurya kamen, ist nicht bekannt.",
+    "Bündnisse gibt es nicht: Der Vertrag zwischen Seleukos und Chandragupta beendete den Krieg erst um 303.",
+    "Städte mit eigenem Bonus sind runde Gebiete. Pataliputra (Stadt und Königspalast) und Taxila (Bhir-Hügel und Hathial) sind Großstädte aus zwei Hälften.",
+    "Städte sind viel größer gezeichnet als in Wirklichkeit. Einige Punkte sind leicht verschoben, damit die Kreise an Land liegen: Bharukaccha, Tosali und Dhanyakataka ins Binnenland, Tamralipti nach Norden, Taxila nach Süden, Anuradhapura nach Süden.",
+    "Namen folgen je nach Quelle der indischen oder der griechischen Form. Einige Namen sind erst später bezeugt (Mulasthana, Dhanyakataka, Tondai, Pragjyotisha) und dienen nur der Orientierung.",
+    "Die Truppenstärken und Boni sind nach Probepartien der Computer angepasst und keine Heereszahlen.",
+    "'points', 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Es sind Spielflächen und keine vermessenen Grenzen."
+  ],
+  "options": {
+    "landCells": 3480,
+    "reachKm": 212,
+    "mountainCost": 4,
+    "island": 1.5,
+    "tight": true
+  },
+  "sides": [
+    {
+      "id": "maurya",
+      "name": "Maurya",
+      "colour": "#e3862e",
+      "leader": "Chandragupta Maurya, nach der Überlieferung mit seinem Berater Chanakya",
+      "human": true
+    },
+    {
+      "id": "seleukos",
+      "name": "Reich des Seleukos",
+      "colour": "#2b62b8",
+      "leader": "König Seleukos I. Nikator",
+      "human": false
+    },
+    {
+      "id": "kalinga",
+      "name": "Kalinga",
+      "colour": "#b03a2e",
+      "leader": "Der König der Kalinga, sein Name ist nicht überliefert",
+      "human": false
+    },
+    {
+      "id": "andhra",
+      "name": "Andhra",
+      "colour": "#2f8f4e",
+      "leader": "Der König der Andhra, sein Name ist nicht überliefert",
+      "human": false
+    },
+    {
+      "id": "tamil",
+      "name": "Pandya, Chola und Chera",
+      "colour": "#8e4bb0",
+      "leader": "Die Pandya in Madurai; Megasthenes erzählt von einer Königin Pandaia",
+      "human": false
+    },
+    {
+      "id": "neutral",
+      "name": "Unabhängige",
+      "colour": "#8a8478",
+      "leader": "",
+      "human": false,
+      "neutral": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "pataliputra",
+      "name": "Pataliputra",
+      "bonus": 5
+    },
+    {
+      "id": "taxila",
+      "name": "Taxila",
+      "bonus": 5
+    },
+    {
+      "id": "ujjayini",
+      "name": "Ujjayini",
+      "bonus": 2
+    },
+    {
+      "id": "kaushambi",
+      "name": "Kaushambi",
+      "bonus": 1
+    },
+    {
+      "id": "bharukaccha",
+      "name": "Bharukaccha",
+      "bonus": 1
+    },
+    {
+      "id": "tamralipti",
+      "name": "Tamralipti",
+      "bonus": 1
+    },
+    {
+      "id": "tosali",
+      "name": "Tosali",
+      "bonus": 2
+    },
+    {
+      "id": "dhanyakataka",
+      "name": "Dhanyakataka",
+      "bonus": 2
+    },
+    {
+      "id": "pratishthana",
+      "name": "Pratishthana",
+      "bonus": 2
+    },
+    {
+      "id": "madurai",
+      "name": "Madurai",
+      "bonus": 2
+    },
+    {
+      "id": "anuradhapura",
+      "name": "Anuradhapura",
+      "bonus": 1
+    },
+    {
+      "id": "baktra",
+      "name": "Baktra",
+      "bonus": 2
+    },
+    {
+      "id": "arachosien",
+      "name": "Alexandria in Arachosien",
+      "bonus": 2
+    },
+    {
+      "id": "punjab",
+      "name": "Punjab und Kaschmir",
+      "bonus": 3
+    },
+    {
+      "id": "indus",
+      "name": "Unterer Indus und Gujarat",
+      "bonus": 2
+    },
+    {
+      "id": "madhyadesha",
+      "name": "Madhyadesha",
+      "bonus": 3
+    },
+    {
+      "id": "osten",
+      "name": "Magadha und Bengalen",
+      "bonus": 3
+    },
+    {
+      "id": "malwa",
+      "name": "Malwa und Vindhya",
+      "bonus": 2
+    },
+    {
+      "id": "kalinga",
+      "name": "Kalinga und Waldländer",
+      "bonus": 2
+    },
+    {
+      "id": "dekkan",
+      "name": "Dekkan",
+      "bonus": 2
+    },
+    {
+      "id": "andhra",
+      "name": "Andhra",
+      "bonus": 2
+    },
+    {
+      "id": "tamil",
+      "name": "Tamilisches Land und Taprobane",
+      "bonus": 2
+    },
+    {
+      "id": "ariana",
+      "name": "Ariana",
+      "bonus": 3
+    },
+    {
+      "id": "baktrien",
+      "name": "Baktrien und Sogdien",
+      "bonus": 2
+    }
+  ],
+  "regions": [
+    {
+      "id": "pat_stadt",
+      "name": "Pataliputra (Stadt am Ganges)",
+      "lon": 84.6,
+      "lat": 25.3,
+      "group": "pataliputra",
+      "holder": "maurya",
+      "strength": 2,
+      "note": "Lange Holzmauer mit Türmen und Toren am Zusammenfluss von Ganges und Son, beschrieben von Megasthenes.",
+      "city": "indien",
+      "cityRadius": 5.8
+    },
+    {
+      "id": "pat_palast",
+      "name": "Pataliputra (Königspalast)",
+      "lon": 86.0,
+      "lat": 25.3,
+      "group": "pataliputra",
+      "holder": "maurya",
+      "strength": 2,
+      "note": "Säulenhallen und Gärten des Palastes, ausgegraben in Kumhrar.",
+      "city": "indien",
+      "cityRadius": 5.8
+    },
+    {
+      "id": "tax_bhir",
+      "name": "Taxila (Bhir-Hügel)",
+      "lon": 72.4,
+      "lat": 33.2,
+      "group": "taxila",
+      "holder": "maurya",
+      "strength": 3,
+      "note": "Die Stadt des 4. Jahrhunderts mit krummen Gassen; ihr König Ambhi hatte sie Alexander geöffnet.",
+      "city": "indien",
+      "cityRadius": 5.8
+    },
+    {
+      "id": "tax_hathial",
+      "name": "Taxila (Hathial)",
+      "lon": 73.8,
+      "lat": 33.2,
+      "group": "taxila",
+      "holder": "maurya",
+      "strength": 3,
+      "note": "Ältere Siedlung auf dem Höhenzug neben der Stadt.",
+      "city": "indien",
+      "cityRadius": 5.8
+    },
+    {
+      "id": "ujjayini",
+      "name": "Ujjayini",
+      "lon": 75.9,
+      "lat": 23.2,
+      "group": "ujjayini",
+      "holder": "maurya",
+      "strength": 2,
+      "note": "Hauptort von Avanti, Kreuzung der Wege von Norden zum Meer und in den Dekkan.",
+      "city": "indien"
+    },
+    {
+      "id": "kaushambi",
+      "name": "Kaushambi",
+      "lon": 81.0,
+      "lat": 25.4,
+      "group": "kaushambi",
+      "holder": "maurya",
+      "strength": 2,
+      "note": "Handelsstadt an der Yamuna mit hohen Wällen, einst Hauptstadt von Vatsa.",
+      "city": "indien",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "bharukaccha",
+      "name": "Bharukaccha",
+      "lon": 73.7,
+      "lat": 21.7,
+      "group": "bharukaccha",
+      "holder": "maurya",
+      "strength": 2,
+      "note": "Bharuch an der Narmada, Hafen für den Westen.",
+      "city": "indien",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "anarta",
+      "name": "Anarta",
+      "lon": 72.9,
+      "lat": 23.9,
+      "group": "indus",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Nordgujarat, der Weg vom Dekkan zum Indus."
+    },
+    {
+      "id": "tamralipti",
+      "name": "Tamralipti",
+      "lon": 87.6,
+      "lat": 22.7,
+      "group": "tamralipti",
+      "holder": "maurya",
+      "strength": 2,
+      "note": "Tamluk, Hafen des Gangeslands am Golf von Bengalen.",
+      "city": "indien",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "tosali",
+      "name": "Tosali",
+      "lon": 85.2,
+      "lat": 20.5,
+      "group": "tosali",
+      "holder": "kalinga",
+      "strength": 23,
+      "note": "Hauptort Kalingas bei Dhauli; hier ließ Ashoka später seine Edikte in den Fels schlagen.",
+      "city": "indien",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "dhanyakataka",
+      "name": "Dhanyakataka",
+      "lon": 79.9,
+      "lat": 16.6,
+      "group": "dhanyakataka",
+      "holder": "andhra",
+      "strength": 20,
+      "note": "Stadt an der Krishna, das spätere Amaravati; Vorort der Andhra nach Annahme der Karte.",
+      "city": "indien",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "pratishthana",
+      "name": "Pratishthana",
+      "lon": 75.4,
+      "lat": 19.4,
+      "group": "pratishthana",
+      "holder": "neutral",
+      "strength": 5,
+      "note": "Paithan an der Godavari, Ziel der Südstraße Dakshinapatha.",
+      "city": "indien",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "madurai",
+      "name": "Madurai",
+      "lon": 78.3,
+      "lat": 10.3,
+      "group": "madurai",
+      "holder": "tamil",
+      "strength": 16,
+      "note": "Stadt der Pandya im Süden, bekannt für Baumwolle und Perlen.",
+      "city": "indien",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "anuradhapura",
+      "name": "Anuradhapura",
+      "lon": 80.6,
+      "lat": 8.2,
+      "group": "anuradhapura",
+      "holder": "neutral",
+      "strength": 5,
+      "note": "Hauptstadt auf Lanka, das die Griechen Taprobane nannten.",
+      "city": "indien",
+      "cityRadius": 3.7
+    },
+    {
+      "id": "baktra",
+      "name": "Baktra",
+      "lon": 66.9,
+      "lat": 36.7,
+      "group": "baktra",
+      "holder": "seleukos",
+      "strength": 3,
+      "note": "Balch, Sitz des Satrapen von Baktrien und Sammelplatz griechischer Siedler.",
+      "city": "persien"
+    },
+    {
+      "id": "alexandria_a",
+      "name": "Alexandria in Arachosien",
+      "lon": 65.6,
+      "lat": 31.6,
+      "group": "arachosien",
+      "holder": "seleukos",
+      "strength": 3,
+      "note": "Kandahar, Alexanders Gründung neben der persischen Festung.",
+      "city": "hellas"
+    },
+    {
+      "id": "pushkalavati",
+      "name": "Pushkalavati",
+      "lon": 70.8,
+      "lat": 34.6,
+      "group": "punjab",
+      "holder": "maurya",
+      "strength": 3,
+      "note": "Charsadda am Ausgang des Chaiberpasses, die zweite Hauptstadt Gandharas."
+    },
+    {
+      "id": "kaschmir",
+      "name": "Kaschmir",
+      "lon": 75.0,
+      "lat": 34.8,
+      "group": "punjab",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Hochtal im Himalaja; ob Chandragupta es beherrschte, ist nicht belegt.",
+      "points": [
+        [
+          76.0,
+          34.0
+        ]
+      ]
+    },
+    {
+      "id": "kekaya",
+      "name": "Kekaya",
+      "lon": 72.6,
+      "lat": 31.5,
+      "group": "punjab",
+      "holder": "maurya",
+      "strength": 2,
+      "note": "Land am Hydaspes, wo Poros 326 gegen Alexander kämpfte."
+    },
+    {
+      "id": "sagala",
+      "name": "Sagala",
+      "lon": 74.8,
+      "lat": 31.6,
+      "group": "punjab",
+      "holder": "maurya",
+      "strength": 2,
+      "note": "Sialkot, Hauptort der Madra zwischen Chenab und Ravi."
+    },
+    {
+      "id": "malava",
+      "name": "Mulasthana",
+      "lon": 71.3,
+      "lat": 29.8,
+      "group": "punjab",
+      "holder": "maurya",
+      "strength": 2,
+      "note": "Multan, das Land der Maller, die Alexander schwer verwundeten."
+    },
+    {
+      "id": "trigarta",
+      "name": "Trigarta",
+      "lon": 76.8,
+      "lat": 31.2,
+      "group": "punjab",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Vorberge des Himalaja am Satluj."
+    },
+    {
+      "id": "alor",
+      "name": "Alor",
+      "lon": 68.9,
+      "lat": 27.7,
+      "group": "indus",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Reich des Musikanos am mittleren Indus, 325 von Alexander unterworfen."
+    },
+    {
+      "id": "patala",
+      "name": "Patala",
+      "lon": 68.4,
+      "lat": 25.2,
+      "group": "indus",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Stadt an der Spitze des Indusdeltas mit Alexanders Hafen."
+    },
+    {
+      "id": "kaccha",
+      "name": "Kaccha",
+      "lon": 70.0,
+      "lat": 23.5,
+      "group": "indus",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Salzmarsch und Weideland am Golf von Kutch."
+    },
+    {
+      "id": "surashtra",
+      "name": "Surashtra",
+      "lon": 71.0,
+      "lat": 21.9,
+      "group": "indus",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Girnar; Chandraguptas Statthalter Pushyagupta legte hier einen Stausee an."
+    },
+    {
+      "id": "maru",
+      "name": "Maru",
+      "lon": 72.5,
+      "lat": 26.7,
+      "group": "indus",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Wüste Thar, von Hirten und Karawanen durchzogen."
+    },
+    {
+      "id": "kuru",
+      "name": "Indraprastha",
+      "lon": 77.2,
+      "lat": 28.9,
+      "group": "madhyadesha",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Altes Land der Kuru am Übergang vom Indus zum Ganges."
+    },
+    {
+      "id": "mathura",
+      "name": "Mathura",
+      "lon": 77.6,
+      "lat": 27.2,
+      "group": "madhyadesha",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Methora der Griechen, Stadt der Shurasena an der Yamuna."
+    },
+    {
+      "id": "matsya",
+      "name": "Matsya",
+      "lon": 75.6,
+      "lat": 26.7,
+      "group": "madhyadesha",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Viratanagara am Rand der Wüste."
+    },
+    {
+      "id": "panchala",
+      "name": "Panchala",
+      "lon": 79.6,
+      "lat": 28.3,
+      "group": "madhyadesha",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Ahichchhatra zwischen Ganges und Himalaja."
+    },
+    {
+      "id": "koshala",
+      "name": "Koshala",
+      "lon": 82.0,
+      "lat": 27.4,
+      "group": "madhyadesha",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Shravasti, Anfang der Südstraße."
+    },
+    {
+      "id": "kashi",
+      "name": "Kashi",
+      "lon": 83.0,
+      "lat": 25.5,
+      "group": "madhyadesha",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Varanasi am Ganges, bekannt für feine Stoffe.",
+      "weight": 1.3
+    },
+    {
+      "id": "videha",
+      "name": "Vaishali",
+      "lon": 85.6,
+      "lat": 26.9,
+      "group": "osten",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Altes Land der Vrijji nördlich des Ganges."
+    },
+    {
+      "id": "rajagriha",
+      "name": "Rajagriha",
+      "lon": 85.0,
+      "lat": 23.8,
+      "group": "osten",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Alte Hauptstadt von Magadha mit steinernen Wällen; im Süden das Eisen von Chota Nagpur."
+    },
+    {
+      "id": "anga",
+      "name": "Champa",
+      "lon": 87.7,
+      "lat": 25.0,
+      "group": "osten",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Hafen am Ganges im Land Anga."
+    },
+    {
+      "id": "pundra",
+      "name": "Pundranagara",
+      "lon": 89.0,
+      "lat": 25.0,
+      "group": "osten",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Mahasthan; eine Inschrift in Maurya-Schrift nennt die Stadt."
+    },
+    {
+      "id": "vanga",
+      "name": "Vanga",
+      "lon": 89.6,
+      "lat": 23.0,
+      "group": "osten",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Mündungsland von Ganges und Brahmaputra, bei den Griechen Gangaridai."
+    },
+    {
+      "id": "nepala",
+      "name": "Himalajaländer",
+      "lon": 84.3,
+      "lat": 28.2,
+      "group": "osten",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Vorberge und Täler, dazu das Land der Shakya mit Lumbini.",
+      "points": [
+        [
+          82.0,
+          29.0
+        ]
+      ]
+    },
+    {
+      "id": "pragjyotisha",
+      "name": "Pragjyotisha",
+      "lon": 91.6,
+      "lat": 26.2,
+      "group": "osten",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Land am Brahmaputra, außerhalb des Maurya-Reichs.",
+      "points": [
+        [
+          90.6,
+          25.0
+        ]
+      ]
+    },
+    {
+      "id": "vidisha",
+      "name": "Vidisha",
+      "lon": 77.8,
+      "lat": 23.7,
+      "group": "malwa",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Handelsstadt bei Sanchi."
+    },
+    {
+      "id": "dasharna",
+      "name": "Bundelkhand",
+      "lon": 79.2,
+      "lat": 25.0,
+      "group": "malwa",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Hügelland um Eran zwischen Yamuna und Vindhya."
+    },
+    {
+      "id": "chedi",
+      "name": "Tripuri",
+      "lon": 80.4,
+      "lat": 23.2,
+      "group": "malwa",
+      "holder": "maurya",
+      "strength": 1,
+      "note": "Stadt an der oberen Narmada im Land Chedi."
+    },
+    {
+      "id": "vidarbha",
+      "name": "Vidarbha",
+      "lon": 78.3,
+      "lat": 20.9,
+      "group": "malwa",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Baumwollland um Bhojakata; wann es zu Maurya kam, ist nicht bekannt."
+    },
+    {
+      "id": "atavi",
+      "name": "Atavi",
+      "lon": 82.6,
+      "lat": 22.9,
+      "group": "malwa",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Waldvölker, denen noch Ashoka drohte."
+    },
+    {
+      "id": "utkala",
+      "name": "Utkala",
+      "lon": 86.3,
+      "lat": 21.6,
+      "group": "kalinga",
+      "holder": "kalinga",
+      "strength": 14,
+      "note": "Küste im Norden Kalingas.",
+      "weight": 1.4
+    },
+    {
+      "id": "mahanadi",
+      "name": "Mahanadi",
+      "lon": 83.6,
+      "lat": 20.6,
+      "group": "kalinga",
+      "holder": "kalinga",
+      "strength": 14,
+      "note": "Flusstal im Hinterland Kalingas."
+    },
+    {
+      "id": "mahendra",
+      "name": "Mahendragiri",
+      "lon": 84.3,
+      "lat": 19.3,
+      "group": "kalinga",
+      "holder": "kalinga",
+      "strength": 14,
+      "note": "Heiliger Berg an der Küste bei Ganjam.",
+      "weight": 1.2
+    },
+    {
+      "id": "dantapura",
+      "name": "Dantapura",
+      "lon": 83.0,
+      "lat": 18.0,
+      "group": "kalinga",
+      "holder": "kalinga",
+      "strength": 14,
+      "note": "Südliche Stadt Kalingas; ihre genaue Lage ist umstritten.",
+      "weight": 1.5
+    },
+    {
+      "id": "koshala_sued",
+      "name": "Dakshina Koshala",
+      "lon": 81.6,
+      "lat": 21.1,
+      "group": "kalinga",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Reisebenen von Chhattisgarh."
+    },
+    {
+      "id": "bastar",
+      "name": "Dandakaranya",
+      "lon": 81.2,
+      "lat": 19.2,
+      "group": "kalinga",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Großer Wald zwischen Godavari und Mahanadi."
+    },
+    {
+      "id": "ashmaka",
+      "name": "Ashmaka",
+      "lon": 77.4,
+      "lat": 18.9,
+      "group": "dekkan",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Altes Königreich an der Godavari mit der Stadt Paudanya."
+    },
+    {
+      "id": "aparanta",
+      "name": "Aparanta",
+      "lon": 73.4,
+      "lat": 19.4,
+      "group": "dekkan",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Küste mit dem Hafen Shurparaka, heute Sopara.",
+      "points": [
+        [
+          73.2,
+          18.3
+        ]
+      ]
+    },
+    {
+      "id": "rathika",
+      "name": "Rathika",
+      "lon": 74.7,
+      "lat": 17.6,
+      "group": "dekkan",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Hochland im westlichen Dekkan."
+    },
+    {
+      "id": "kuntala",
+      "name": "Kuntala",
+      "lon": 76.0,
+      "lat": 15.6,
+      "group": "dekkan",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Goldland um Maski und Suvarnagiri."
+    },
+    {
+      "id": "vanavasi",
+      "name": "Vanavasi",
+      "lon": 74.8,
+      "lat": 14.2,
+      "group": "dekkan",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Bergwald und Küste der Westghats."
+    },
+    {
+      "id": "mahishaka",
+      "name": "Mahishaka",
+      "lon": 76.8,
+      "lat": 13.2,
+      "group": "dekkan",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Hochland von Mysore; Jaina-Legenden lassen Chandragupta hier in Shravanabelagola sterben."
+    },
+    {
+      "id": "vengi",
+      "name": "Vengi",
+      "lon": 81.4,
+      "lat": 16.9,
+      "group": "andhra",
+      "holder": "andhra",
+      "strength": 13,
+      "note": "Küstenebene zwischen Godavari und Krishna."
+    },
+    {
+      "id": "kotilingala",
+      "name": "Kotilingala",
+      "lon": 79.4,
+      "lat": 18.5,
+      "group": "andhra",
+      "holder": "andhra",
+      "strength": 13,
+      "note": "Handelsplatz an der Godavari mit sehr frühen Münzen."
+    },
+    {
+      "id": "telingana",
+      "name": "Telangana",
+      "lon": 78.2,
+      "lat": 17.2,
+      "group": "andhra",
+      "holder": "andhra",
+      "strength": 13,
+      "note": "Hochland nördlich der Krishna."
+    },
+    {
+      "id": "nallamala",
+      "name": "Nallamala",
+      "lon": 78.3,
+      "lat": 15.4,
+      "group": "andhra",
+      "holder": "andhra",
+      "strength": 13,
+      "note": "Bewaldetes Bergland südlich der Krishna."
+    },
+    {
+      "id": "pennar",
+      "name": "Pennar",
+      "lon": 79.7,
+      "lat": 14.6,
+      "group": "andhra",
+      "holder": "andhra",
+      "strength": 13,
+      "note": "Küste um Nellore am Fluss Pennar."
+    },
+    {
+      "id": "tondai",
+      "name": "Tondai",
+      "lon": 79.6,
+      "lat": 12.8,
+      "group": "tamil",
+      "holder": "tamil",
+      "strength": 10,
+      "note": "Land um Kanchi am Nordrand Tamilakams."
+    },
+    {
+      "id": "chola",
+      "name": "Uraiyur",
+      "lon": 78.9,
+      "lat": 11.0,
+      "group": "tamil",
+      "holder": "tamil",
+      "strength": 10,
+      "note": "Chola-Land an der Kaveri mit dem Hafen Puhar.",
+      "points": [
+        [
+          79.6,
+          11.0
+        ]
+      ],
+      "weight": 1.7
+    },
+    {
+      "id": "korkai",
+      "name": "Korkai",
+      "lon": 77.8,
+      "lat": 8.8,
+      "group": "tamil",
+      "holder": "tamil",
+      "strength": 10,
+      "note": "Hafen der Pandya mit den Perlenbänken.",
+      "weight": 1.8
+    },
+    {
+      "id": "chera",
+      "name": "Muziris",
+      "lon": 76.5,
+      "lat": 10.4,
+      "group": "tamil",
+      "holder": "tamil",
+      "strength": 10,
+      "note": "Chera-Küste mit Pfeffer und dem späteren Hafen Muziris.",
+      "weight": 2.0
+    },
+    {
+      "id": "satiyaputra",
+      "name": "Satiyaputra",
+      "lon": 77.7,
+      "lat": 11.7,
+      "group": "tamil",
+      "holder": "tamil",
+      "strength": 10,
+      "note": "Bergland um Tagadur; eine frühe Inschrift bei Jambai nennt den Namen.",
+      "weight": 0.9
+    },
+    {
+      "id": "rohana",
+      "name": "Rohana",
+      "lon": 81.0,
+      "lat": 6.9,
+      "group": "tamil",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Süden Lankas.",
+      "weight": 1.3
+    },
+    {
+      "id": "areia",
+      "name": "Areia",
+      "lon": 62.3,
+      "lat": 34.5,
+      "group": "ariana",
+      "holder": "seleukos",
+      "strength": 1,
+      "note": "Herat mit Alexandria in Areia."
+    },
+    {
+      "id": "drangiana",
+      "name": "Drangiana",
+      "lon": 62.0,
+      "lat": 31.4,
+      "group": "ariana",
+      "holder": "seleukos",
+      "strength": 1,
+      "note": "Seistan am Helmand und seinen Seen.",
+      "points": [
+        [
+          63.6,
+          31.0
+        ],
+        [
+          61.4,
+          29.7
+        ]
+      ]
+    },
+    {
+      "id": "karmania",
+      "name": "Karmania",
+      "lon": 57.8,
+      "lat": 28.6,
+      "group": "ariana",
+      "holder": "seleukos",
+      "strength": 1,
+      "note": "Weideland und Minen; an seiner Küste landete Nearchos.",
+      "weight": 0.8
+    },
+    {
+      "id": "pura",
+      "name": "Pura",
+      "lon": 60.7,
+      "lat": 27.4,
+      "group": "ariana",
+      "holder": "seleukos",
+      "strength": 1,
+      "note": "Hauptort Gedrosiens, wo Alexanders Heer nach dem Wüstenmarsch rastete."
+    },
+    {
+      "id": "gedrosia",
+      "name": "Gedrosia",
+      "lon": 63.7,
+      "lat": 26.9,
+      "group": "ariana",
+      "holder": "seleukos",
+      "strength": 1,
+      "note": "Wüstenküste der Ichthyophagen, der Fischesser."
+    },
+    {
+      "id": "oreiten",
+      "name": "Oreiten",
+      "lon": 66.3,
+      "lat": 26.6,
+      "group": "ariana",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Stamm am Rand des Industals."
+    },
+    {
+      "id": "margiana",
+      "name": "Margiana",
+      "lon": 61.8,
+      "lat": 37.7,
+      "group": "baktrien",
+      "holder": "seleukos",
+      "strength": 1,
+      "note": "Oase Merw."
+    },
+    {
+      "id": "sogdiana",
+      "name": "Sogdiana",
+      "lon": 66.6,
+      "lat": 39.6,
+      "group": "baktrien",
+      "holder": "seleukos",
+      "strength": 1,
+      "note": "Marakanda, das heutige Samarkand.",
+      "points": [
+        [
+          66.0,
+          38.6
+        ]
+      ]
+    },
+    {
+      "id": "westbaktrien",
+      "name": "Westliches Baktrien",
+      "lon": 64.7,
+      "lat": 36.2,
+      "group": "baktrien",
+      "holder": "seleukos",
+      "strength": 1,
+      "note": "Steppe und Vorberge zwischen Baktra und Areia."
+    },
+    {
+      "id": "sattagydien",
+      "name": "Sattagydien",
+      "lon": 68.6,
+      "lat": 32.4,
+      "group": "ariana",
+      "holder": "seleukos",
+      "strength": 1,
+      "note": "Bergland zwischen Arachosien und Indus, Weg durch das Gomaltal.",
+      "weight": 0.8,
+      "points": [
+        [
+          67.2,
+          32.4
+        ]
+      ]
+    },
+    {
+      "id": "oxus",
+      "name": "Oberer Oxus",
+      "lon": 69.6,
+      "lat": 37.3,
+      "group": "baktrien",
+      "holder": "seleukos",
+      "strength": 1,
+      "note": "Ostbaktrien; hier entstand wenig später die Stadt Ai-Khanoum.",
+      "points": [
+        [
+          68.6,
+          36.9
+        ]
+      ]
+    },
+    {
+      "id": "kapisa",
+      "name": "Paropamisaden",
+      "lon": 68.6,
+      "lat": 34.7,
+      "group": "baktrien",
+      "holder": "seleukos",
+      "strength": 2,
+      "note": "Kabul und Alexandria am Kaukasus, südlich des Hindukusch.",
+      "points": [
+        [
+          67.6,
+          35.3
+        ]
+      ]
+    }
+  ],
+  "borders": [
+    {
+      "a": "pat_stadt",
+      "b": "pat_palast"
+    },
+    {
+      "a": "pat_stadt",
+      "b": "kashi"
+    },
+    {
+      "a": "pat_stadt",
+      "b": "videha"
+    },
+    {
+      "a": "pat_stadt",
+      "b": "rajagriha"
+    },
+    {
+      "a": "pat_palast",
+      "b": "rajagriha"
+    },
+    {
+      "a": "pat_palast",
+      "b": "anga"
+    },
+    {
+      "a": "tax_bhir",
+      "b": "tax_hathial"
+    },
+    {
+      "a": "tax_bhir",
+      "b": "pushkalavati"
+    },
+    {
+      "a": "tax_bhir",
+      "b": "kekaya"
+    },
+    {
+      "a": "tax_hathial",
+      "b": "kaschmir"
+    },
+    {
+      "a": "tax_hathial",
+      "b": "kekaya"
+    },
+    {
+      "a": "tax_hathial",
+      "b": "sagala"
+    },
+    {
+      "a": "ujjayini",
+      "b": "anarta"
+    },
+    {
+      "a": "ujjayini",
+      "b": "vidisha"
+    },
+    {
+      "a": "ujjayini",
+      "b": "vidarbha"
+    },
+    {
+      "a": "kaushambi",
+      "b": "koshala"
+    },
+    {
+      "a": "kaushambi",
+      "b": "kashi"
+    },
+    {
+      "a": "kaushambi",
+      "b": "dasharna"
+    },
+    {
+      "a": "bharukaccha",
+      "b": "anarta"
+    },
+    {
+      "a": "bharukaccha",
+      "b": "aparanta"
+    },
+    {
+      "a": "anarta",
+      "b": "kaccha"
+    },
+    {
+      "a": "anarta",
+      "b": "surashtra"
+    },
+    {
+      "a": "anarta",
+      "b": "maru"
+    },
+    {
+      "a": "anarta",
+      "b": "matsya"
+    },
+    {
+      "a": "anarta",
+      "b": "aparanta"
+    },
+    {
+      "a": "tamralipti",
+      "b": "anga"
+    },
+    {
+      "a": "tamralipti",
+      "b": "vanga"
+    },
+    {
+      "a": "tamralipti",
+      "b": "utkala"
+    },
+    {
+      "a": "tosali",
+      "b": "utkala"
+    },
+    {
+      "a": "tosali",
+      "b": "mahanadi"
+    },
+    {
+      "a": "tosali",
+      "b": "mahendra"
+    },
+    {
+      "a": "dhanyakataka",
+      "b": "vengi"
+    },
+    {
+      "a": "dhanyakataka",
+      "b": "kotilingala"
+    },
+    {
+      "a": "dhanyakataka",
+      "b": "telingana"
+    },
+    {
+      "a": "dhanyakataka",
+      "b": "nallamala"
+    },
+    {
+      "a": "dhanyakataka",
+      "b": "pennar"
+    },
+    {
+      "a": "pratishthana",
+      "b": "ashmaka"
+    },
+    {
+      "a": "pratishthana",
+      "b": "aparanta"
+    },
+    {
+      "a": "pratishthana",
+      "b": "rathika"
+    },
+    {
+      "a": "madurai",
+      "b": "chola"
+    },
+    {
+      "a": "madurai",
+      "b": "korkai"
+    },
+    {
+      "a": "madurai",
+      "b": "satiyaputra"
+    },
+    {
+      "a": "anuradhapura",
+      "b": "rohana"
+    },
+    {
+      "a": "baktra",
+      "b": "sogdiana"
+    },
+    {
+      "a": "baktra",
+      "b": "westbaktrien"
+    },
+    {
+      "a": "baktra",
+      "b": "oxus"
+    },
+    {
+      "a": "baktra",
+      "b": "kapisa"
+    },
+    {
+      "a": "alexandria_a",
+      "b": "drangiana"
+    },
+    {
+      "a": "alexandria_a",
+      "b": "sattagydien"
+    },
+    {
+      "a": "pushkalavati",
+      "b": "kaschmir"
+    },
+    {
+      "a": "pushkalavati",
+      "b": "kekaya"
+    },
+    {
+      "a": "pushkalavati",
+      "b": "sattagydien"
+    },
+    {
+      "a": "pushkalavati",
+      "b": "kapisa"
+    },
+    {
+      "a": "kaschmir",
+      "b": "sagala"
+    },
+    {
+      "a": "kaschmir",
+      "b": "trigarta"
+    },
+    {
+      "a": "kekaya",
+      "b": "sagala"
+    },
+    {
+      "a": "kekaya",
+      "b": "malava"
+    },
+    {
+      "a": "sagala",
+      "b": "malava"
+    },
+    {
+      "a": "sagala",
+      "b": "trigarta"
+    },
+    {
+      "a": "sagala",
+      "b": "kuru"
+    },
+    {
+      "a": "sagala",
+      "b": "matsya"
+    },
+    {
+      "a": "malava",
+      "b": "alor"
+    },
+    {
+      "a": "malava",
+      "b": "sattagydien"
+    },
+    {
+      "a": "trigarta",
+      "b": "kuru"
+    },
+    {
+      "a": "alor",
+      "b": "patala"
+    },
+    {
+      "a": "alor",
+      "b": "maru"
+    },
+    {
+      "a": "alor",
+      "b": "sattagydien"
+    },
+    {
+      "a": "patala",
+      "b": "kaccha"
+    },
+    {
+      "a": "patala",
+      "b": "maru"
+    },
+    {
+      "a": "patala",
+      "b": "oreiten"
+    },
+    {
+      "a": "kaccha",
+      "b": "surashtra"
+    },
+    {
+      "a": "kaccha",
+      "b": "maru"
+    },
+    {
+      "a": "kuru",
+      "b": "mathura"
+    },
+    {
+      "a": "kuru",
+      "b": "matsya"
+    },
+    {
+      "a": "kuru",
+      "b": "panchala"
+    },
+    {
+      "a": "mathura",
+      "b": "matsya"
+    },
+    {
+      "a": "mathura",
+      "b": "panchala"
+    },
+    {
+      "a": "mathura",
+      "b": "vidisha"
+    },
+    {
+      "a": "mathura",
+      "b": "dasharna"
+    },
+    {
+      "a": "matsya",
+      "b": "vidisha"
+    },
+    {
+      "a": "panchala",
+      "b": "koshala"
+    },
+    {
+      "a": "panchala",
+      "b": "nepala"
+    },
+    {
+      "a": "koshala",
+      "b": "kashi"
+    },
+    {
+      "a": "koshala",
+      "b": "nepala"
+    },
+    {
+      "a": "kashi",
+      "b": "videha"
+    },
+    {
+      "a": "kashi",
+      "b": "rajagriha"
+    },
+    {
+      "a": "kashi",
+      "b": "chedi"
+    },
+    {
+      "a": "kashi",
+      "b": "atavi"
+    },
+    {
+      "a": "videha",
+      "b": "anga"
+    },
+    {
+      "a": "videha",
+      "b": "nepala"
+    },
+    {
+      "a": "rajagriha",
+      "b": "anga"
+    },
+    {
+      "a": "anga",
+      "b": "pundra"
+    },
+    {
+      "a": "anga",
+      "b": "vanga"
+    },
+    {
+      "a": "pundra",
+      "b": "vanga"
+    },
+    {
+      "a": "pundra",
+      "b": "pragjyotisha"
+    },
+    {
+      "a": "vanga",
+      "b": "pragjyotisha"
+    },
+    {
+      "a": "vidisha",
+      "b": "dasharna"
+    },
+    {
+      "a": "vidisha",
+      "b": "chedi"
+    },
+    {
+      "a": "dasharna",
+      "b": "chedi"
+    },
+    {
+      "a": "chedi",
+      "b": "vidarbha"
+    },
+    {
+      "a": "chedi",
+      "b": "atavi"
+    },
+    {
+      "a": "chedi",
+      "b": "koshala_sued"
+    },
+    {
+      "a": "vidarbha",
+      "b": "koshala_sued"
+    },
+    {
+      "a": "vidarbha",
+      "b": "bastar"
+    },
+    {
+      "a": "vidarbha",
+      "b": "ashmaka"
+    },
+    {
+      "a": "vidarbha",
+      "b": "kotilingala"
+    },
+    {
+      "a": "atavi",
+      "b": "mahanadi"
+    },
+    {
+      "a": "atavi",
+      "b": "koshala_sued"
+    },
+    {
+      "a": "utkala",
+      "b": "mahanadi"
+    },
+    {
+      "a": "mahanadi",
+      "b": "mahendra"
+    },
+    {
+      "a": "mahanadi",
+      "b": "koshala_sued"
+    },
+    {
+      "a": "mahanadi",
+      "b": "bastar"
+    },
+    {
+      "a": "mahendra",
+      "b": "dantapura"
+    },
+    {
+      "a": "dantapura",
+      "b": "bastar"
+    },
+    {
+      "a": "dantapura",
+      "b": "vengi"
+    },
+    {
+      "a": "koshala_sued",
+      "b": "bastar"
+    },
+    {
+      "a": "bastar",
+      "b": "vengi"
+    },
+    {
+      "a": "bastar",
+      "b": "kotilingala"
+    },
+    {
+      "a": "ashmaka",
+      "b": "aparanta"
+    },
+    {
+      "a": "ashmaka",
+      "b": "rathika"
+    },
+    {
+      "a": "ashmaka",
+      "b": "kotilingala"
+    },
+    {
+      "a": "ashmaka",
+      "b": "telingana"
+    },
+    {
+      "a": "aparanta",
+      "b": "vanavasi"
+    },
+    {
+      "a": "rathika",
+      "b": "kuntala"
+    },
+    {
+      "a": "rathika",
+      "b": "vanavasi"
+    },
+    {
+      "a": "rathika",
+      "b": "telingana"
+    },
+    {
+      "a": "kuntala",
+      "b": "mahishaka"
+    },
+    {
+      "a": "vanavasi",
+      "b": "mahishaka"
+    },
+    {
+      "a": "vanavasi",
+      "b": "chera"
+    },
+    {
+      "a": "mahishaka",
+      "b": "nallamala"
+    },
+    {
+      "a": "mahishaka",
+      "b": "tondai"
+    },
+    {
+      "a": "mahishaka",
+      "b": "chola"
+    },
+    {
+      "a": "mahishaka",
+      "b": "chera"
+    },
+    {
+      "a": "mahishaka",
+      "b": "satiyaputra"
+    },
+    {
+      "a": "vengi",
+      "b": "kotilingala"
+    },
+    {
+      "a": "kotilingala",
+      "b": "telingana"
+    },
+    {
+      "a": "telingana",
+      "b": "nallamala"
+    },
+    {
+      "a": "nallamala",
+      "b": "pennar"
+    },
+    {
+      "a": "nallamala",
+      "b": "tondai"
+    },
+    {
+      "a": "pennar",
+      "b": "tondai"
+    },
+    {
+      "a": "tondai",
+      "b": "chola"
+    },
+    {
+      "a": "chola",
+      "b": "satiyaputra"
+    },
+    {
+      "a": "korkai",
+      "b": "chera"
+    },
+    {
+      "a": "korkai",
+      "b": "satiyaputra"
+    },
+    {
+      "a": "chera",
+      "b": "satiyaputra"
+    },
+    {
+      "a": "areia",
+      "b": "drangiana"
+    },
+    {
+      "a": "areia",
+      "b": "margiana"
+    },
+    {
+      "a": "areia",
+      "b": "westbaktrien"
+    },
+    {
+      "a": "drangiana",
+      "b": "karmania"
+    },
+    {
+      "a": "drangiana",
+      "b": "pura"
+    },
+    {
+      "a": "drangiana",
+      "b": "gedrosia"
+    },
+    {
+      "a": "karmania",
+      "b": "pura"
+    },
+    {
+      "a": "pura",
+      "b": "gedrosia"
+    },
+    {
+      "a": "gedrosia",
+      "b": "oreiten"
+    },
+    {
+      "a": "oreiten",
+      "b": "sattagydien"
+    },
+    {
+      "a": "margiana",
+      "b": "westbaktrien"
+    },
+    {
+      "a": "sogdiana",
+      "b": "westbaktrien"
+    },
+    {
+      "a": "sogdiana",
+      "b": "oxus"
+    },
+    {
+      "a": "westbaktrien",
+      "b": "kapisa"
+    },
+    {
+      "a": "sattagydien",
+      "b": "kapisa"
+    },
+    {
+      "a": "tax_bhir",
+      "b": "pat_stadt",
+      "sea": true,
+      "note": "Fernweg: Uttarapatha, die Königsstraße vom Indus nach Pataliputra"
+    },
+    {
+      "a": "tax_bhir",
+      "b": "baktra",
+      "sea": true,
+      "note": "Fernweg: Uttarapatha über den Hindukusch nach Baktrien"
+    },
+    {
+      "a": "pat_palast",
+      "b": "tamralipti",
+      "sea": true,
+      "note": "Fernweg: Flussschiffe auf dem Ganges zum Meer"
+    },
+    {
+      "a": "kaushambi",
+      "b": "ujjayini",
+      "sea": true,
+      "note": "Fernweg: Dakshinapatha, die Südstraße, erster Abschnitt"
+    },
+    {
+      "a": "pratishthana",
+      "b": "madurai",
+      "sea": true,
+      "note": "Fernweg: Südstraße zu Perlen, Gold und Edelsteinen, wie sie das Arthashastra lobt"
+    },
+    {
+      "a": "tamralipti",
+      "b": "anuradhapura",
+      "sea": true,
+      "note": "Fernweg: Schiffe vom Ganges nach Taprobane"
+    },
+    {
+      "a": "tosali",
+      "b": "dhanyakataka",
+      "sea": true,
+      "note": "Fernweg: Küstenfahrt am Golf von Bengalen"
+    },
+    {
+      "a": "bharukaccha",
+      "b": "karmania",
+      "sea": true,
+      "note": "Fernweg: Küstenfahrt nach Westen, von der Indusmündung an der Weg des Nearchos 325"
+    },
+    {
+      "a": "alexandria_a",
+      "b": "alor",
+      "sea": true,
+      "note": "Fernweg: Straße durch Arachosien, auf der Krateros 325 mit den Elefanten heimkehrte"
+    },
+    {
+      "a": "korkai",
+      "b": "rohana",
+      "sea": true,
+      "note": "Überfahrt nach Taprobane"
+    },
+    {
+      "a": "madurai",
+      "b": "anuradhapura",
+      "sea": true,
+      "note": "Überfahrt über die Palkstraße"
+    },
+    {
+      "a": "patala",
+      "b": "surashtra",
+      "sea": true,
+      "note": "Küstenfahrt vor dem Indusdelta"
+    },
+    {
+      "a": "utkala",
+      "b": "rajagriha",
+      "blocked": true,
+      "note": "Wald von Chota Nagpur"
+    },
+    {
+      "a": "anarta",
+      "b": "vidarbha",
+      "blocked": true,
+      "note": "Vindhya"
+    },
+    {
+      "a": "drangiana",
+      "b": "oreiten",
+      "blocked": true,
+      "note": "Wüste"
+    },
+    {
+      "a": "sattagydien",
+      "b": "drangiana",
+      "blocked": true,
+      "note": "Wüste am Helmand"
+    },
+    {
+      "a": "sattagydien",
+      "b": "areia",
+      "blocked": true,
+      "note": "Bergland der Ghor"
+    },
+    {
+      "a": "sattagydien",
+      "b": "westbaktrien",
+      "blocked": true,
+      "note": "Hindukusch"
+    },
+    {
+      "a": "sattagydien",
+      "b": "kekaya",
+      "blocked": true,
+      "note": "Indus"
+    },
+    {
+      "a": "nallamala",
+      "b": "kuntala",
+      "blocked": true,
+      "note": "Tungabhadra"
+    },
+    {
+      "a": "kuntala",
+      "b": "telingana",
+      "blocked": true,
+      "note": "Krishna"
+    },
+    {
+      "a": "koshala",
+      "b": "dasharna",
+      "blocked": true,
+      "note": "Yamuna"
+    },
+    {
+      "a": "panchala",
+      "b": "dasharna",
+      "blocked": true,
+      "note": "Yamuna"
+    },
+    {
+      "a": "nepala",
+      "b": "kashi",
+      "blocked": true,
+      "note": "Vorbergsumpf Tarai"
+    },
+    {
+      "a": "videha",
+      "b": "pat_palast",
+      "blocked": true,
+      "note": "Ganges"
+    },
+    {
+      "a": "atavi",
+      "b": "rajagriha",
+      "blocked": true,
+      "note": "Wald von Chota Nagpur"
+    },
+    {
+      "a": "mahendra",
+      "b": "bastar",
+      "blocked": true,
+      "note": "Ostghats"
+    },
+    {
+      "a": "alor",
+      "b": "oreiten",
+      "blocked": true,
+      "note": "Sulaimangebirge"
+    },
+    {
+      "a": "kuntala",
+      "b": "vanavasi",
+      "blocked": true,
+      "note": "Westghats"
+    },
+    {
+      "a": "aparanta",
+      "b": "vidarbha",
+      "blocked": true,
+      "note": "Westghats"
+    },
+    {
+      "a": "aparanta",
+      "b": "rathika",
+      "blocked": true,
+      "note": "Westghats"
+    },
+    {
+      "a": "vidisha",
+      "b": "vidarbha",
+      "blocked": true,
+      "note": "Vindhya"
+    },
+    {
+      "a": "maru",
+      "b": "malava",
+      "blocked": true,
+      "note": "Wüste Thar"
+    },
+    {
+      "a": "maru",
+      "b": "matsya",
+      "blocked": true,
+      "note": "Wüste Thar"
+    },
+    {
+      "a": "oxus",
+      "b": "kapisa",
+      "blocked": true,
+      "note": "Hindukusch"
+    },
+    {
+      "a": "oxus",
+      "b": "pushkalavati",
+      "blocked": true,
+      "note": "Hindukusch"
+    }
+  ],
+  "features": [
+    {
+      "type": "river",
+      "name": "Indus",
+      "ne": [
+        "Indus"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Ganges",
+      "ne": [
+        "Ganges"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Yamuna",
+      "ne": [
+        "Yamuna"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Narmada",
+      "ne": [
+        "Narmada"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Krishna",
+      "ne": [
+        "Krishna"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Helmand",
+      "ne": [
+        "Helmand"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Brahmaputra",
+      "ne": [
+        "Brahmaputra"
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Hindukusch",
+      "points": [
+        [
+          64.5,
+          34.9
+        ],
+        [
+          66.5,
+          34.9
+        ],
+        [
+          68.5,
+          35.5
+        ],
+        [
+          70.2,
+          35.9
+        ],
+        [
+          72.0,
+          36.5
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Himalaja",
+      "points": [
+        [
+          74.0,
+          35.2
+        ],
+        [
+          76.5,
+          32.6
+        ],
+        [
+          78.8,
+          31.0
+        ],
+        [
+          81.0,
+          29.9
+        ],
+        [
+          84.0,
+          28.8
+        ],
+        [
+          87.0,
+          28.0
+        ],
+        [
+          90.0,
+          28.0
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Sulaimangebirge",
+      "points": [
+        [
+          67.4,
+          26.8
+        ],
+        [
+          67.7,
+          28.6
+        ],
+        [
+          69.0,
+          30.2
+        ],
+        [
+          69.9,
+          32.0
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Vindhya",
+      "points": [
+        [
+          75.2,
+          22.6
+        ],
+        [
+          77.4,
+          22.9
+        ],
+        [
+          79.4,
+          23.7
+        ],
+        [
+          81.5,
+          24.4
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Westghats",
+      "points": [
+        [
+          73.8,
+          20.3
+        ],
+        [
+          73.7,
+          18.3
+        ],
+        [
+          74.4,
+          16.0
+        ],
+        [
+          75.0,
+          13.7
+        ],
+        [
+          76.1,
+          11.6
+        ],
+        [
+          77.2,
+          9.5
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Ostghats",
+      "points": [
+        [
+          84.0,
+          19.4
+        ],
+        [
+          82.7,
+          18.3
+        ],
+        [
+          81.6,
+          17.8
+        ]
+      ]
+    },
+    {
+      "type": "city",
+      "name": "Pataliputra",
+      "lon": 85.14,
+      "lat": 25.6
+    },
+    {
+      "type": "city",
+      "name": "Taxila",
+      "lon": 72.83,
+      "lat": 33.74
+    },
+    {
+      "type": "city",
+      "name": "Ujjayini",
+      "lon": 75.77,
+      "lat": 23.18
+    },
+    {
+      "type": "city",
+      "name": "Kaushambi",
+      "lon": 81.39,
+      "lat": 25.34
+    },
+    {
+      "type": "city",
+      "name": "Bharukaccha",
+      "lon": 73.0,
+      "lat": 21.7
+    },
+    {
+      "type": "city",
+      "name": "Tamralipti",
+      "lon": 87.92,
+      "lat": 22.3
+    },
+    {
+      "type": "city",
+      "name": "Tosali",
+      "lon": 85.83,
+      "lat": 20.2
+    },
+    {
+      "type": "city",
+      "name": "Dhanyakataka",
+      "lon": 80.35,
+      "lat": 16.57
+    },
+    {
+      "type": "city",
+      "name": "Pratishthana",
+      "lon": 75.38,
+      "lat": 19.48
+    },
+    {
+      "type": "city",
+      "name": "Madurai",
+      "lon": 78.12,
+      "lat": 9.92
+    },
+    {
+      "type": "city",
+      "name": "Anuradhapura",
+      "lon": 80.4,
+      "lat": 8.35
+    },
+    {
+      "type": "city",
+      "name": "Baktra",
+      "lon": 66.9,
+      "lat": 36.76
+    },
+    {
+      "type": "city",
+      "name": "Alexandria in Arachosien",
+      "lon": 65.7,
+      "lat": 31.6
+    },
+    {
+      "type": "city",
+      "name": "Mathura",
+      "lon": 77.67,
+      "lat": 27.5
+    },
+    {
+      "type": "city",
+      "name": "Shravasti",
+      "lon": 82.05,
+      "lat": 27.52
+    },
+    {
+      "type": "city",
+      "name": "Marakanda",
+      "lon": 66.98,
+      "lat": 39.67
+    },
+    {
+      "type": "city",
+      "name": "Patala",
+      "lon": 68.4,
+      "lat": 25.4
+    },
+    {
+      "type": "city",
+      "name": "Korkai",
+      "lon": 78.06,
+      "lat": 8.63
+    },
+    {
+      "type": "river",
+      "name": "Godavari",
+      "points": [
+        [
+          73.6,
+          19.95
+        ],
+        [
+          74.9,
+          19.6
+        ],
+        [
+          76.2,
+          19.15
+        ],
+        [
+          77.6,
+          18.9
+        ],
+        [
+          78.9,
+          18.85
+        ],
+        [
+          79.9,
+          18.75
+        ],
+        [
+          80.5,
+          18.0
+        ],
+        [
+          81.3,
+          17.45
+        ],
+        [
+          81.8,
+          16.95
+        ],
+        [
+          81.75,
+          16.4
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Oxus",
+      "points": [
+        [
+          71.5,
+          37.9
+        ],
+        [
+          70.2,
+          37.5
+        ],
+        [
+          69.3,
+          37.15
+        ],
+        [
+          68.0,
+          36.95
+        ],
+        [
+          66.8,
+          37.35
+        ],
+        [
+          65.6,
+          37.7
+        ],
+        [
+          64.4,
+          38.4
+        ],
+        [
+          63.3,
+          39.2
+        ],
+        [
+          62.0,
+          40.4
+        ],
+        [
+          61.2,
+          41.1
+        ]
+      ]
+    }
+  ]
+}

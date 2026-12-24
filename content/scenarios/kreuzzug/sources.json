@@ -1,0 +1,867 @@
+{
+  "claims": [
+    {
+      "id": "kreuzzug-01",
+      "claim": "Barbarossa occupied Adrianople, found abandoned, on 22 November 1189; Didymoteichon was stormed on 24 November 1189.",
+      "used_in": "spec.json (war, regions.adrianopel, regions.didymoteichon); dossier.md (Stichtag)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "The History of the Expedition dates both events."
+        }
+      ],
+      "status": "confirmed",
+      "note": "One participant account; the letters of the crusade confirm the stay in Thrace, not each day."
+    },
+    {
+      "id": "kreuzzug-02",
+      "claim": "At Didymoteichon all who were found except women and small children were killed, reckoned at more than 1,500.",
+      "used_in": "spec.json (regions.didymoteichon); dossier.md (Gewalt)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Gives the number and the exception for women and small children."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Number from the crusaders themselves; no independent count."
+    },
+    {
+      "id": "kreuzzug-03",
+      "claim": "The army occupied Philippopolis in late August 1189 and left a garrison there when the main army moved on on 5 November.",
+      "used_in": "spec.json (regions.philippopolis)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Describes the occupation, the departure on 5 November and the bishops who stayed."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-04",
+      "claim": "Beroe was taken by the Duke of Swabia and Berthold of Merania and burned in early 1190.",
+      "used_in": "spec.json (regions.beroe)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Reports the capture and the later burning."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-05",
+      "claim": "Isaac II detained the envoys of Barbarossa; they returned at the end of October 1189.",
+      "used_in": "spec.json (regions.konstantinopel); dossier.md (Vorgeschichte)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "The envoys told of their captivity on 29 October."
+        },
+        {
+          "title": "Letters on the crusade of Frederick Barbarossa",
+          "publisher": "Fordham University, Internet Medieval Sourcebook",
+          "kind": "primary",
+          "url": "https://sourcebooks.fordham.edu/source/1189barbarossa-lets.asp",
+          "says": "Barbarossa's own letter complains of the captivity of his envoys."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-06",
+      "claim": "The treaty between Isaac II and Barbarossa reached Adrianople on 14 February 1190 and promised ships for the crossing between Gallipoli and the Hellespont, and hostages.",
+      "used_in": "spec.json (regions.gallipoli); dossier.md (Verlauf 2)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Lists the terms of the treaty."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-07",
+      "claim": "Peter (Kalopeter), lord of the Vlachs and most of the Bulgarians, offered Barbarossa forty thousand Vlachs and Cumans against Constantinople.",
+      "used_in": "spec.json (regions.bulgarien)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Reports the offer and the friendly but delaying answer."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The number is the offer as the chronicler tells it, not used in the game texts."
+    },
+    {
+      "id": "kreuzzug-08",
+      "claim": "Stefan Nemanja received Barbarossa in Niš in July 1189; Sofia was found empty in August.",
+      "used_in": "spec.json (regions.serdica)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Describes the meeting in Niš and the empty city of Sofia."
+        },
+        {
+          "title": "Nemanja",
+          "publisher": "Biographisches Lexikon zur Geschichte Südosteuropas, IOS Regensburg",
+          "kind": "encyclopedia",
+          "url": "https://www.biolex.ios-regensburg.de/BioLexViewview.php?ID=1445",
+          "says": "Covers Nemanja, his gains around Niš and his contact with Barbarossa."
+        }
+      ],
+      "status": "disputed",
+      "note": "Who held Sofia in December 1189 is unknown to us; the region therefore starts independent."
+    },
+    {
+      "id": "kreuzzug-09",
+      "claim": "Theodore Mangaphas had himself proclaimed emperor at Philadelphia about 1188; Isaac II besieged him in 1189 and left him in office as governor.",
+      "used_in": "spec.json (regions.philadelphia)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Mentions the siege of Philadelphia and Theodore in rebellion."
+        },
+        {
+          "title": "Theodore Mangaphas",
+          "publisher": "Wikipedia (English)",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Theodore_Mangaphas",
+          "says": "Dates the revolt to about 1188 and the siege to June 1189."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-10",
+      "claim": "The army left Philadelphia on 22 April, won near Philomelion on 7 May and took Ikonion on 18 May 1190.",
+      "used_in": "spec.json (regions.philomelion, regions.ikonion, features); dossier.md (Verlauf 2)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Gives the stages of the march."
+        },
+        {
+          "title": "Letters on the crusade of Frederick Barbarossa",
+          "publisher": "Fordham University, Internet Medieval Sourcebook",
+          "kind": "primary",
+          "url": "https://sourcebooks.fordham.edu/source/1189barbarossa-lets.asp",
+          "says": "A letter tells of the capture of Ikonion and the days spent there."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-11",
+      "claim": "Barbarossa drowned in the river at Seleukeia on 10 June 1190.",
+      "used_in": "spec.json (regions.seleukeia); dossier.md (Verlauf 2)",
+      "sources": [
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Tells of the crossing by swimming."
+        },
+        {
+          "title": "Letters on the crusade of Frederick Barbarossa",
+          "publisher": "Fordham University, Internet Medieval Sourcebook",
+          "kind": "primary",
+          "url": "https://sourcebooks.fordham.edu/source/1189barbarossa-lets.asp",
+          "says": "A letter tells that he wished to bathe."
+        }
+      ],
+      "status": "disputed",
+      "note": "Date and place agree, the circumstances (swimming, bathing, crossing) do not."
+    },
+    {
+      "id": "kreuzzug-12",
+      "claim": "Kılıç Arslan II had divided his realm among his sons: Melik Shah at Sivas, Süleyman at Tokat, Berkyaruk at Niksar, Mesud at Ankara, Kaiser Shah at Malatya and others.",
+      "used_in": "spec.json (regions of rum)",
+      "sources": [
+        {
+          "title": "Kılıçarslan II",
+          "publisher": "Konyapedia",
+          "kind": "encyclopedia",
+          "url": "https://www.konyapedia.com/makale/1853/kilicarslan-ii",
+          "says": "Lists the sons and their shares."
+        },
+        {
+          "title": "Niksar-Tokat-Gümenek ve Kayseri-Palas'ta Üç Kitabe",
+          "publisher": "Mehmet Çayırdağ, Belleten 57 (1993)",
+          "kind": "scholarly",
+          "url": "https://belleten.gov.tr/tam-metin/2242/tur",
+          "says": "Gives Tokat to Süleyman and Niksar to Berkyaruk, and dates the division most probably to 1189."
+        }
+      ],
+      "status": "disputed",
+      "note": "The year is given as 1185/86, 1188 or 1189."
+    },
+    {
+      "id": "kreuzzug-13",
+      "claim": "Kutbeddin Melik Shah controlled Ikonion against his father and fought Barbarossa in 1190.",
+      "used_in": "spec.json (regions.sebasteia); dossier.md (Seiten)",
+      "sources": [
+        {
+          "title": "Kılıçarslan II",
+          "publisher": "Konyapedia",
+          "kind": "encyclopedia",
+          "url": "https://www.konyapedia.com/makale/1853/kilicarslan-ii",
+          "says": "Tells how Melik Shah took Konya and made his father powerless."
+        },
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Reports the fight against the sultan and his son after promises of help."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-14",
+      "claim": "Kaiser Shah of Malatya sought protection with Saladin in 1191.",
+      "used_in": "spec.json (regions.melitene)",
+      "sources": [
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Describes his arrival and reception."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-15",
+      "claim": "Isaac II and Saladin exchanged embassies in 1189; Beha ed-Din saw the Byzantine envoy.",
+      "used_in": "dossier.md (Bündnisse, Umstrittenes)",
+      "sources": [
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Dates an embassy to Rajab 585 (August-September 1189) and quotes a letter of Isaac."
+        },
+        {
+          "title": "The Crusade of Frederick Barbarossa",
+          "publisher": "Graham A. Loud (trans.), Routledge",
+          "kind": "primary",
+          "url": "https://doi.org/10.4324/9781315615165",
+          "says": "Mentions Saladin's envoys in Constantinople."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-16",
+      "claim": "Whether there was an effective Byzantine alliance with Saladin against the crusade is disputed.",
+      "used_in": "spec.json (sides.byzanz.ally); dossier.md (Umstrittenes 1)",
+      "sources": [
+        {
+          "title": "The Byzantines and Saladin, 1185-1192: Opponents of the Third Crusade",
+          "publisher": "Charles M. Brand, Speculum 37 (1962)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.2307/2849946",
+          "says": "Calls the alliance the cornerstone of Byzantine policy from 1185 to 1192."
+        },
+        {
+          "title": "The Byzantines and Saladin: Opponents of the Third Crusade?",
+          "publisher": "Savvas Neocleous, Crusades 9 (2010)",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1080/28327861.2010.12220246",
+          "says": "Argues against Byzantine collaboration with Saladin; title and record checked, full text not read."
+        }
+      ],
+      "status": "disputed",
+      "note": "The team on the map is a decision of the game."
+    },
+    {
+      "id": "kreuzzug-17",
+      "claim": "Hattin was fought on 4 July 1187; Jerusalem surrendered on 2 October 1187.",
+      "used_in": "spec.json (features, regions.jerusalem); dossier.md (Vorgeschichte)",
+      "sources": [
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Describes battle and surrender."
+        },
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Describes the conquest of 1187."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-18",
+      "claim": "The siege of Acre began at the end of August 1189 from Mount Turon.",
+      "used_in": "spec.json (regions.lager); dossier.md (Verlauf 1)",
+      "sources": [
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Dates the arrival of the Franks to Rajab 585."
+        },
+        {
+          "title": "Itinerarium peregrinorum, in: Chronicles of the Crusades",
+          "publisher": "Bohn's Library",
+          "kind": "primary",
+          "url": "https://archive.org/details/chroniclesofcrus00gile",
+          "says": "Names Mount Turon as the place of the camp."
+        }
+      ],
+      "status": "corrected",
+      "note": "28 August is the usual date; a note in Archer counts from about 22 August."
+    },
+    {
+      "id": "kreuzzug-19",
+      "claim": "James of Avesnes, Robert of Dreux and the Landgrave of Thuringia were before Acre in autumn 1189.",
+      "used_in": "spec.json (regions.lager)",
+      "sources": [
+        {
+          "title": "The Crusade of Richard I, 1189-92",
+          "publisher": "T. A. Archer (ed.)",
+          "kind": "primary",
+          "url": "https://archive.org/details/CrusadeOfRichardI",
+          "says": "Gives the arrival of James of Avesnes and Robert of Dreux."
+        },
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Names the Landgrave in the battle of 4 October 1189."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-20",
+      "claim": "On 4 October 1189 the crusaders attacked and were beaten back; Gerard of Ridefort fell.",
+      "used_in": "dossier.md (Verlauf 1)",
+      "sources": [
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Describes the battle and the death of the Master of the Temple."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-21",
+      "claim": "Saladin's admiral Lulu came from Alexandria with fifty ships in the winter of 1189/90.",
+      "used_in": "spec.json (regions.alexandria, borders alexandria-akkon)",
+      "sources": [
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Gives the fifty ships and the admiral."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-22",
+      "claim": "Philip reached Acre on 20 April 1191, Richard on 8 June 1191; Acre surrendered on 12 July 1191.",
+      "used_in": "spec.json (design_notes, regions.akkon); dossier.md (Stichtag, Verlauf 3)",
+      "sources": [
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Dates correspond to 20 April, 8 June and 12 July 1191."
+        },
+        {
+          "title": "The Crusade of Richard I, 1189-92",
+          "publisher": "T. A. Archer (ed.)",
+          "kind": "primary",
+          "url": "https://archive.org/details/CrusadeOfRichardI",
+          "says": "Gives 20 April (with the variant 13 April of another chronicler), 8 June and 12 July."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-23",
+      "claim": "Philip took the side of Conrad, Richard that of Guy in the quarrel about the crown; the kings settled it at Acre in July 1191.",
+      "used_in": "spec.json (sides.richard, sides.philipp, design_notes)",
+      "sources": [
+        {
+          "title": "The Annals of Roger de Hoveden, vol. 2",
+          "publisher": "Henry T. Riley (trans.), Bohn (1853)",
+          "kind": "primary",
+          "url": "https://archive.org/details/annalsofrogerde02hove",
+          "says": "Reports the parties and the award of the kings."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-24",
+      "claim": "Conrad refused Guy entry to Tyre.",
+      "used_in": "spec.json (regions.tyros); dossier.md (Vorgeschichte)",
+      "sources": [
+        {
+          "title": "The Annals of Roger de Hoveden, vol. 2",
+          "publisher": "Henry T. Riley (trans.), Bohn (1853)",
+          "kind": "primary",
+          "url": "https://archive.org/details/annalsofrogerde02hove",
+          "says": "Guy stayed in tents outside the city."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-25",
+      "claim": "Queen Sibylla died in 1190 during the siege.",
+      "used_in": "dossier.md (Verlauf 3)",
+      "sources": [
+        {
+          "title": "The Annals of Roger de Hoveden, vol. 2",
+          "publisher": "Henry T. Riley (trans.), Bohn (1853)",
+          "kind": "primary",
+          "url": "https://archive.org/details/annalsofrogerde02hove",
+          "says": "Lists her and her two daughters among the dead at Acre."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-26",
+      "claim": "Bohemond III lost most of his principality in 1188, had a truce with Saladin and met Richard on Cyprus in 1191.",
+      "used_in": "spec.json (regions.antiochia)",
+      "sources": [
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Describes the campaign of 1188 and the truce."
+        },
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Describes the truce of 1188."
+        },
+        {
+          "title": "Bohemond III of Antioch",
+          "publisher": "Wikipedia (English)",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Bohemond_III_of_Antioch",
+          "says": "Covers his truce, his neutrality and his visit to Cyprus."
+        }
+      ],
+      "status": "corrected",
+      "note": "Beha ed-Din gives seven months, the encyclopedia 1 October 1188 to 31 May 1189. The game text gives no length."
+    },
+    {
+      "id": "kreuzzug-27",
+      "claim": "Latakia and Jabala were taken in July 1188 and given to Taqi ad-Din.",
+      "used_in": "spec.json (regions.latakia)",
+      "sources": [
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Names Taqi ad-Din as the holder."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-28",
+      "claim": "Kerak fell in autumn 1188, Safed in December 1188, Belvoir in January 1189, Montréal in spring 1189.",
+      "used_in": "spec.json (regions.kerak, regions.tiberias)",
+      "sources": [
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Gives the surrenders, that of Shobek in Rabi I 585 (April-May 1189)."
+        },
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Agrees on the order."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-29",
+      "claim": "Beaufort (Shaqif Arnun) held out until April 1190.",
+      "used_in": "spec.json (design_notes)",
+      "sources": [
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Tells the siege and the surrender."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-30",
+      "claim": "Mosul recognised Saladin in 1186 and later sent troops; Sinjar and Amid did the same but kept their own princes.",
+      "used_in": "spec.json (regions.mossul, regions.nisibis, regions.amid)",
+      "sources": [
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Names the contingents and their princes."
+        },
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Describes the peace with Mosul."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-31",
+      "claim": "Kephallonia and Zakynthos belonged to Margaritus, admiral of Sicily, since 1185.",
+      "used_in": "spec.json (regions.ionische)",
+      "sources": [
+        {
+          "title": "The Annals of Roger de Hoveden, vol. 2",
+          "publisher": "Henry T. Riley (trans.), Bohn (1853)",
+          "kind": "primary",
+          "url": "https://archive.org/details/annalsofrogerde02hove",
+          "says": "Calls islands on the way home of the kings the property of Margarite."
+        },
+        {
+          "title": "Margaritus of Brindisi",
+          "publisher": "Wikipedia (English)",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Margaritus_of_Brindisi",
+          "says": "Dates his lordship to 1185."
+        }
+      ],
+      "status": "corrected",
+      "note": "Placing Philip's fleet there is an invention of the game and is said so in the notes."
+    },
+    {
+      "id": "kreuzzug-32",
+      "claim": "Isaac Komnenos ruled Cyprus as self-made emperor from 1184 or 1185; Richard took it in May 1191.",
+      "used_in": "spec.json (regions.zypern)",
+      "sources": [
+        {
+          "title": "The Annals of Roger de Hoveden, vol. 2",
+          "publisher": "Henry T. Riley (trans.), Bohn (1853)",
+          "kind": "primary",
+          "url": "https://archive.org/details/annalsofrogerde02hove",
+          "says": "Describes the conquest."
+        },
+        {
+          "title": "Isaac Komnenos of Cyprus",
+          "publisher": "Wikipedia (English)",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Isaac_Komnenos_of_Cyprus",
+          "says": "Gives 1185 for the beginning."
+        }
+      ],
+      "status": "disputed",
+      "note": "The beginning is given as 1184 or 1185."
+    },
+    {
+      "id": "kreuzzug-33",
+      "claim": "Leo ruled Armenian Cilicia since 1187.",
+      "used_in": "spec.json (regions.sis, regions.tarsos)",
+      "sources": [
+        {
+          "title": "Leo I, King of Armenia",
+          "publisher": "Wikipedia (English)",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Leo_I,_King_of_Armenia",
+          "says": "Dates his rule from 1187 and his crown to 1198/99."
+        }
+      ],
+      "status": "confirmed",
+      "note": "He is therefore called Leo of Armenia, not king, on the map."
+    },
+    {
+      "id": "kreuzzug-34",
+      "claim": "Neokastra was set up by Manuel I between 1162 and 1173.",
+      "used_in": "spec.json (regions.neokastra)",
+      "sources": [
+        {
+          "title": "Neokastra",
+          "publisher": "Wikipedia (English)",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Neokastra",
+          "says": "Quotes Choniates for the founding."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-35",
+      "claim": "Richard's fleet sailed from Messina by Crete and Rhodes, where he stayed ten days, to Cyprus, then to Tyre and Acre.",
+      "used_in": "spec.json (sea borders)",
+      "sources": [
+        {
+          "title": "Itinerarium peregrinorum, in: Chronicles of the Crusades",
+          "publisher": "Bohn's Library",
+          "kind": "primary",
+          "url": "https://archive.org/details/chroniclesofcrus00gile",
+          "says": "Gives the stages and the ten days on Rhodes."
+        },
+        {
+          "title": "The Annals of Roger de Hoveden, vol. 2",
+          "publisher": "Henry T. Riley (trans.), Bohn (1853)",
+          "kind": "primary",
+          "url": "https://archive.org/details/annalsofrogerde02hove",
+          "says": "Gives the stages."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-36",
+      "claim": "A Byzantine fleet took part in the attack on Damietta in 1169.",
+      "used_in": "spec.json (regions.damiette, borders zypern-damiette)",
+      "sources": [
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Describes the Greek fleet at Damietta."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-37",
+      "claim": "Richard had the prisoners of Acre killed on 20 August 1191.",
+      "used_in": "dossier.md (Gewalt)",
+      "sources": [
+        {
+          "title": "The Life of Saladin (Beha ed-Din)",
+          "publisher": "Palestine Pilgrims' Text Society (1897)",
+          "kind": "primary",
+          "url": "https://archive.org/details/libraryofpalesti13paleuoft",
+          "says": "Speaks of more than three thousand."
+        },
+        {
+          "title": "Itinerarium peregrinorum, in: Chronicles of the Crusades",
+          "publisher": "Bohn's Library",
+          "kind": "primary",
+          "url": "https://archive.org/details/chroniclesofcrus00gile",
+          "says": "Gives 2,700."
+        },
+        {
+          "title": "The Annals of Roger de Hoveden, vol. 2",
+          "publisher": "Henry T. Riley (trans.), Bohn (1853)",
+          "kind": "primary",
+          "url": "https://archive.org/details/annalsofrogerde02hove",
+          "says": "Gives five thousand."
+        },
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Compares the dates and prefers 20 August."
+        }
+      ],
+      "status": "disputed",
+      "note": "Numbers differ; all three are named."
+    },
+    {
+      "id": "kreuzzug-38",
+      "claim": "The Jews of York died in March 1190; Jews were attacked in London at Richard's coronation in September 1189.",
+      "used_in": "dossier.md (Gewalt)",
+      "sources": [
+        {
+          "title": "The Annals of Roger de Hoveden, vol. 2",
+          "publisher": "Henry T. Riley (trans.), Bohn (1853)",
+          "kind": "primary",
+          "url": "https://archive.org/details/annalsofrogerde02hove",
+          "says": "Describes both events and gives five hundred men, besides women and children, for York."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Number not secured."
+    },
+    {
+      "id": "kreuzzug-39",
+      "claim": "In Jerusalem in 1187 thousands were freed without ransom and thousands enslaved.",
+      "used_in": "dossier.md (Gewalt)",
+      "sources": [
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Tells of the ransoms and quotes Imad ad-Din for about 15,000 who stayed enslaved."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-40",
+      "claim": "Richard won at Arsuf on 7 September 1191.",
+      "used_in": "spec.json (regions.askalon, features)",
+      "sources": [
+        {
+          "title": "The Crusade of Richard I, 1189-92",
+          "publisher": "T. A. Archer (ed.)",
+          "kind": "primary",
+          "url": "https://archive.org/details/CrusadeOfRichardI",
+          "says": "Dates the battle to Saturday, 7 September."
+        },
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Same date."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-41",
+      "claim": "The army turned back at Beit Nuba in January 1192 and again in summer 1192.",
+      "used_in": "spec.json (regions.jerusalem); dossier.md (Verlauf 4, 5)",
+      "sources": [
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Describes both retreats and the council of the second."
+        },
+        {
+          "title": "Itinerarium peregrinorum, in: Chronicles of the Crusades",
+          "publisher": "Bohn's Library",
+          "kind": "primary",
+          "url": "https://archive.org/details/chroniclesofcrus00gile",
+          "says": "Describes the rain and storms of the first."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "kreuzzug-42",
+      "claim": "Conrad was murdered by Assassins at the end of April 1192.",
+      "used_in": "dossier.md (Verlauf 5)",
+      "sources": [
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Gives 27 April and rejects the accusations against Richard and Saladin."
+        }
+      ],
+      "status": "disputed",
+      "note": "Who ordered it is unknown."
+    },
+    {
+      "id": "kreuzzug-43",
+      "claim": "The treaty of 2 September 1192 lasted three years, left the coast from Acre to Jaffa to the crusaders and opened Jerusalem to pilgrims.",
+      "used_in": "dossier.md (Wie er endete)",
+      "sources": [
+        {
+          "title": "Saladin and the Fall of the Kingdom of Jerusalem",
+          "publisher": "Stanley Lane-Poole",
+          "kind": "scholarly",
+          "url": "https://archive.org/details/saladinandfallk00lanegoog",
+          "says": "Gives the terms, the departure on 9 October and the death of Saladin on 4 March 1193."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    }
+  ]
+}

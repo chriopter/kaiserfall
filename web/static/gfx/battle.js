@@ -86,7 +86,7 @@ const STYLES = { welt: ['line', 'rush', 'rush'], mittelmeer: ['storm', 'storm', 
 const SHIP = { boat: { k: 0.62, l: { welt: 1.1, mittelmeer: 1.4, mesopotamien: 1.3, nordamerika: 1.15, mittelalter: 1.3, ostasien: 1.3, weltraum: 1.05, emukrieg: 1.1 }, w: 0.42, deck: 0.13 }, warship: { k: 0.52, w: 0.45 }, sub: { k: 0.52, w: 0.28 } };
 [STYLES, CHARGES, SHIP.boat.l].forEach(inherit);
 /** without gunpowder nothing bursts */
-const COLD = new Set(['mesopotamien', 'xuanzang', 'peloponnes', 'mongolen']);
+const COLD = new Set(['mesopotamien', 'hammurabi', 'kadesch', 'alexander', 'streitende', 'reichskrise', 'maurya', 'heraclius', 'kreuzzug', 'xuanzang', 'peloponnes', 'mongolen']);
 
 export class Battles {
   constructor(scene, fx) {

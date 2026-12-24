@@ -1,0 +1,2518 @@
+{
+  "id": "kreuzzug",
+  "version": 1,
+  "title": "Der Dritte Kreuzzug",
+  "war": {
+    "name": "Dritter Kreuzzug",
+    "from": "1189",
+    "to": "1192",
+    "start_situation": "Anfang Dezember 1189: Barbarossa überwintert in Adrianopel, vor Akkon liegt seit August ein Kreuzheer, die Könige von England und Frankreich sind noch im Westen"
+  },
+  "window": {
+    "west": 20.3,
+    "east": 43.7,
+    "south": 29.0,
+    "north": 43.5
+  },
+  "design_notes": [
+    "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und See mit sea: true); was dort nicht steht, ist nicht benachbart.",
+    "Ausgangslage ist Anfang Dezember 1189. Der Tag ist so gewählt, weil Barbarossa am 22. November Adrianopel und sein Sohn am 24. November Didymoteichon besetzt hat, vor Akkon seit dem 28. August ein Kreuzheer lagert und die beiden Könige noch im Westen sind (dossier.md).",
+    "Vereinfachung: Richard Löwenherz und Philipp II. waren im Dezember 1189 noch nicht im Osten; sie kamen erst im Juni und April 1191 an. Damit beide spielen können, führen sie von Anfang an die Kreuzfahrer, für die sie 1191 eintraten: Richard die Partei Guidos von Lusignan mit Tripolis, Antiochia und den Burgen der Ritterorden, Philipp die Partei Konrads von Montferrat mit Tyrus und das Lager vor Akkon mit den französischen Vorausheeren.",
+    "Vereinfachung: Das Lager vor Akkon war gemischt und stand unter König Guido, nicht unter Philipp; Guido steht hier auf Richards Seite. Bohemund III. von Antiochia hatte mit Saladin Waffenruhe geschlossen und kämpfte im Kreuzzug kaum mit.",
+    "Vereinfachung: Kephallonia und Zakynthos gehörten Margaritos, dem Admiral Siziliens. Sie sind hier Sammelplatz der Flotten Philipps, weil sein Heimweg 1191 dort vorbeiführte; er hat sie nie besessen.",
+    "Vereinfachung: Trapezunt, Kreta, die Kykladen, Epirus, Hellas und die Peloponnes waren byzantinisch. Sie beginnen unabhängig, weil sie am Krieg nicht teilnahmen und Byzanz sonst fast jede Probepartie gewann.",
+    "Unabhängig sind außerdem Isaak Komnenos auf Zypern, die Bulgaren und Walachen um Tarnowo, Serbien mit Nisch, Theodor Mangaphas in Philadelphia, Leo von Armenien, die Mengüdschekiden, die Artuqiden und die Zengiden von Mossul und Sindschar. Artuqiden und Zengiden erkannten Saladins Oberhoheit an und stellten Truppen, blieben aber eigene Fürsten.",
+    "Sofia fand das Kreuzheer im August 1189 leer vor, Nisch hielt der serbische Großžupan. Wer Sofia im Dezember 1189 beherrschte, ist unklar; das Gebiet beginnt deshalb unabhängig.",
+    "Das Reich Kılıç Arslans II. war unter seine Söhne aufgeteilt, die gegeneinander kämpften; auf der Karte ist es eine Macht.",
+    "Belagerte Burgen in fremdem Land sind nur im Text genannt: Beaufort (Schakif Arnun) hielt sich in Saladins Gebiet bis April 1190.",
+    "Städte mit eigenem Bonus sind Gruppen aus einem einzigen Gebiet. Alexandria hat keinen eigenen Wert, weil Saladin sonst zu viele Bonusstädte besäße.",
+    "Die Truppenstärken und Boni sind nach Probepartien der Computer angepasst und keine Heereszahlen.",
+    "Der Maßstab ist einheitlich: Die Küste zwischen Antiochia und Askalon ist schmal, ihre Gebiete sind deshalb kleiner als die anatolischen und auf dem Brett etwas verschoben. Das Lager vor Akkon steht östlich der Stadt und reicht weiter ins Land als das wirkliche Lager auf dem Hügel Turon. Inseln sind größer gezeichnet, als sie sind.",
+    "'points', 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Es sind Spielflächen und keine vermessenen Grenzen."
+  ],
+  "options": {
+    "landCells": 3000,
+    "reachKm": 125,
+    "mountainCost": 4,
+    "island": 1.5
+  },
+  "sides": [
+    {
+      "id": "saladin",
+      "ally": 2,
+      "name": "Saladin (Ayyubiden)",
+      "colour": "#e3b82e",
+      "leader": "Sultan Saladin; sein Bruder al-Adil, seine Söhne al-Afdal und az-Zahir, sein Neffe Taqi ad-Din",
+      "human": true
+    },
+    {
+      "id": "byzanz",
+      "ally": 2,
+      "name": "Byzantinisches Reich",
+      "colour": "#b92d25",
+      "leader": "Kaiser Isaak II. Angelos",
+      "human": false
+    },
+    {
+      "id": "rum",
+      "ally": 3,
+      "name": "Rum-Seldschuken",
+      "colour": "#2f8f4e",
+      "leader": "Sultan Kılıç Arslan II.; sein ältester Sohn Kutbeddin Melik Schah",
+      "human": false
+    },
+    {
+      "id": "barbarossa",
+      "ally": 1,
+      "name": "Barbarossas Kreuzheer",
+      "colour": "#73b7e2",
+      "leader": "Kaiser Friedrich I. Barbarossa; sein Sohn Herzog Friedrich von Schwaben",
+      "human": false
+    },
+    {
+      "id": "richard",
+      "ally": 1,
+      "name": "Richard Löwenherz",
+      "colour": "#7a4fb0",
+      "leader": "König Richard I. von England; im Osten Guido von Lusignan, Bohemund III. von Antiochia und die Ritterorden",
+      "human": false
+    },
+    {
+      "id": "philipp",
+      "ally": 1,
+      "name": "Philipp II. von Frankreich",
+      "colour": "#2b62b8",
+      "leader": "König Philipp II. August; im Osten Konrad von Montferrat in Tyrus und Robert von Dreux vor Akkon",
+      "human": false
+    },
+    {
+      "id": "neutral",
+      "name": "Unabhängige",
+      "colour": "#8a8478",
+      "leader": "",
+      "human": false,
+      "neutral": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "konstantinopel",
+      "name": "Konstantinopel",
+      "bonus": 5
+    },
+    {
+      "id": "thessaloniki",
+      "name": "Thessaloniki",
+      "bonus": 2
+    },
+    {
+      "id": "adrianopel",
+      "name": "Adrianopel",
+      "bonus": 3
+    },
+    {
+      "id": "ikonion",
+      "name": "Ikonion",
+      "bonus": 4
+    },
+    {
+      "id": "antiochia",
+      "name": "Antiochia",
+      "bonus": 3
+    },
+    {
+      "id": "aleppo",
+      "name": "Aleppo",
+      "bonus": 2
+    },
+    {
+      "id": "mossul",
+      "name": "Mossul",
+      "bonus": 2
+    },
+    {
+      "id": "tyros",
+      "name": "Tyrus",
+      "bonus": 3
+    },
+    {
+      "id": "akkon",
+      "name": "Akkon",
+      "bonus": 2
+    },
+    {
+      "id": "jerusalem",
+      "name": "Jerusalem",
+      "bonus": 3
+    },
+    {
+      "id": "damaskus",
+      "name": "Damaskus",
+      "bonus": 2
+    },
+    {
+      "id": "kairo",
+      "name": "Kairo",
+      "bonus": 3
+    },
+    {
+      "id": "thrakien",
+      "name": "Thrakien und Bulgarien",
+      "bonus": 4
+    },
+    {
+      "id": "griechenland",
+      "name": "Griechenland",
+      "bonus": 3
+    },
+    {
+      "id": "aegaeis",
+      "name": "Ägäis und Zypern",
+      "bonus": 3
+    },
+    {
+      "id": "westkleinasien",
+      "name": "Westliches Kleinasien",
+      "bonus": 5
+    },
+    {
+      "id": "pontos",
+      "name": "Pontos und Paphlagonien",
+      "bonus": 3
+    },
+    {
+      "id": "inneranatolien",
+      "name": "Inneres Anatolien",
+      "bonus": 4
+    },
+    {
+      "id": "ostanatolien",
+      "name": "Ostanatolien",
+      "bonus": 3
+    },
+    {
+      "id": "kilikien",
+      "name": "Kilikien",
+      "bonus": 2
+    },
+    {
+      "id": "dschazira",
+      "name": "Dschazira",
+      "bonus": 2
+    },
+    {
+      "id": "nordsyrien",
+      "name": "Orontes und Libanon",
+      "bonus": 3
+    },
+    {
+      "id": "palaestina",
+      "name": "Palästina und Transjordanien",
+      "bonus": 3,
+      "split": true
+    },
+    {
+      "id": "aegypten",
+      "name": "Nildelta und Sinai",
+      "bonus": 2
+    }
+  ],
+  "regions": [
+    {
+      "id": "ionische",
+      "name": "Kephallonia und Zakynthos",
+      "lon": 20.6,
+      "lat": 38.2,
+      "group": "griechenland",
+      "holder": "philipp",
+      "strength": 2,
+      "note": "Seit 1185 in der Hand Margaritos', des Admirals des sizilischen Königs; Vereinfachung: Sammelplatz der westlichen Flotten, an dem Philipp 1191 auf der Heimfahrt vorbeikam.",
+      "points": [
+        [
+          20.8,
+          37.8
+        ]
+      ]
+    },
+    {
+      "id": "epirus",
+      "name": "Nikopolis (Epirus)",
+      "lon": 21.0,
+      "lat": 39.5,
+      "group": "griechenland",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Byzantinisches Thema um Arta und Naupaktos am Ionischen Meer.",
+      "points": [
+        [
+          20.8,
+          40.3
+        ]
+      ]
+    },
+    {
+      "id": "thessalien",
+      "name": "Thessalien (Larissa)",
+      "lon": 22.3,
+      "lat": 39.5,
+      "group": "griechenland",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Kornebene zwischen Pindos und Ägäis; im Norden öffnet das Tempetal den Weg nach Thessaloniki."
+    },
+    {
+      "id": "hellas",
+      "name": "Hellas (Theben)",
+      "lon": 23.0,
+      "lat": 38.5,
+      "group": "griechenland",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Mittelgriechenland mit den Seidenwerkstätten Thebens; mit der Peloponnes zu einem Thema verbunden.",
+      "points": [
+        [
+          23.8,
+          38.3
+        ]
+      ]
+    },
+    {
+      "id": "peloponnes",
+      "name": "Peloponnes (Korinth)",
+      "lon": 22.3,
+      "lat": 37.5,
+      "group": "griechenland",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Korinth am Isthmos und die Festung Monemvasia; an Methone und Korone führte der Seeweg der Pilger vorbei."
+    },
+    {
+      "id": "thessaloniki",
+      "name": "Thessaloniki",
+      "lon": 22.9,
+      "lat": 40.7,
+      "group": "thessaloniki",
+      "holder": "byzanz",
+      "strength": 5,
+      "note": "Zweite Stadt des Reiches an der Via Egnatia; 1185 von den Normannen Siziliens geplündert, danach zurückgewonnen.",
+      "points": [
+        [
+          22.0,
+          40.9
+        ]
+      ],
+      "weight": 0.85,
+      "city": "byzanz"
+    },
+    {
+      "id": "strymon",
+      "name": "Strymon und Serres",
+      "lon": 24.1,
+      "lat": 41.2,
+      "group": "thrakien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Küstenstraße von Thessaloniki nach Thrakien unter den Rhodopen."
+    },
+    {
+      "id": "serdica",
+      "name": "Serdica und Nisch",
+      "lon": 23.2,
+      "lat": 42.7,
+      "group": "thrakien",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Heerstraße nach Konstantinopel; in Nisch empfing Stefan Nemanja von Serbien im Juli 1189 Barbarossa, Sofia fand das Heer im August leer vor.",
+      "points": [
+        [
+          22.4,
+          43.0
+        ]
+      ],
+      "weight": 0.75
+    },
+    {
+      "id": "bulgarien",
+      "name": "Bulgarien (Tarnowo)",
+      "lon": 25.6,
+      "lat": 43.2,
+      "group": "thrakien",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Land der aufständischen Brüder Peter und Asen, die Byzanz seit 1185/86 bekämpften und Barbarossa Hilfe gegen den Kaiser anboten.",
+      "points": [
+        [
+          26.6,
+          43.3
+        ]
+      ]
+    },
+    {
+      "id": "anchialos",
+      "name": "Anchialos",
+      "lon": 27.4,
+      "lat": 42.6,
+      "group": "thrakien",
+      "holder": "byzanz",
+      "strength": 3,
+      "note": "Byzantinische Häfen am Schwarzen Meer südlich des Haimos."
+    },
+    {
+      "id": "philippopolis",
+      "name": "Philippopolis",
+      "lon": 24.7,
+      "lat": 42.1,
+      "group": "thrakien",
+      "holder": "barbarossa",
+      "strength": 8,
+      "note": "Ende August 1189 vom Kreuzheer besetzt; nach dem Aufbruch vom 5. November blieb eine Besatzung mit den Bischöfen zurück."
+    },
+    {
+      "id": "beroe",
+      "name": "Beroe",
+      "lon": 25.7,
+      "lat": 42.4,
+      "group": "thrakien",
+      "holder": "barbarossa",
+      "strength": 5,
+      "note": "Vom Herzog von Schwaben und Berthold von Meranien im Spätsommer 1189 eingenommen, zu Jahresbeginn 1190 niedergebrannt."
+    },
+    {
+      "id": "adrianopel",
+      "name": "Adrianopel",
+      "lon": 26.6,
+      "lat": 41.8,
+      "group": "adrianopel",
+      "holder": "barbarossa",
+      "strength": 12,
+      "note": "Am 22. November 1189 verlassen vorgefunden und besetzt; Barbarossas Winterquartier bis März 1190.",
+      "city": "byzanz"
+    },
+    {
+      "id": "didymoteichon",
+      "name": "Didymoteichon",
+      "lon": 26.45,
+      "lat": 41.3,
+      "group": "thrakien",
+      "holder": "barbarossa",
+      "strength": 6,
+      "note": "Am 24. November 1189 von Friedrich von Schwaben erstürmt; das Heer tötete dort nach eigener Zählung mehr als 1500 Menschen.",
+      "points": [
+        [
+          25.4,
+          41.1
+        ]
+      ]
+    },
+    {
+      "id": "gallipoli",
+      "name": "Gallipoli und Rhaidestos",
+      "lon": 27.1,
+      "lat": 40.9,
+      "group": "thrakien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Übergang über den Hellespont, den das deutsche Kreuzheer nach dem Vertrag mit Isaak II. im März 1190 nahm."
+    },
+    {
+      "id": "konstantinopel",
+      "name": "Konstantinopel",
+      "lon": 28.6,
+      "lat": 41.2,
+      "group": "konstantinopel",
+      "holder": "byzanz",
+      "strength": 13,
+      "note": "Hauptstadt Isaaks II. Angelos; hier verhandelten 1189 Gesandte Saladins, während Barbarossas Gesandte bis Oktober gefangen saßen.",
+      "city": "byzanz"
+    },
+    {
+      "id": "kykladen",
+      "name": "Kykladen",
+      "lon": 25.3,
+      "lat": 37.1,
+      "group": "aegaeis",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Byzantinische Inselwelt, um 1190 von Seeräubern heimgesucht.",
+      "points": [
+        [
+          25.55,
+          36.9
+        ],
+        [
+          24.9,
+          37.6
+        ]
+      ]
+    },
+    {
+      "id": "kreta",
+      "name": "Kreta",
+      "lon": 24.9,
+      "lat": 35.25,
+      "group": "aegaeis",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Große byzantinische Insel am Seeweg nach Osten; Richards Flotte lief sie im April 1191 an."
+    },
+    {
+      "id": "rhodos",
+      "name": "Rhodos",
+      "lon": 28.0,
+      "lat": 36.25,
+      "group": "aegaeis",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Etappe zwischen Kreta und Zypern; Richard blieb hier im April 1191 zehn Tage."
+    },
+    {
+      "id": "zypern",
+      "name": "Zypern",
+      "lon": 33.2,
+      "lat": 35.05,
+      "group": "aegaeis",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Seit etwa 1184/85 Herrschaft des abtrünnigen Isaak Komnenos, der sich Kaiser nannte; Richard nahm ihm die Insel im Mai 1191."
+    },
+    {
+      "id": "optimaton",
+      "name": "Nikomedia (Optimaton)",
+      "lon": 30.4,
+      "lat": 40.75,
+      "group": "westkleinasien",
+      "holder": "byzanz",
+      "strength": 3,
+      "note": "Byzantinisches Thema am Ostufer des Bosporus, Ausgangspunkt der Straßen nach Anatolien."
+    },
+    {
+      "id": "opsikion",
+      "name": "Nikaia und Prusa (Opsikion)",
+      "lon": 29.0,
+      "lat": 40.1,
+      "group": "westkleinasien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Bithynische Städte südlich des Marmarameers; an ihrer Westküste landete Barbarossa im März 1190.",
+      "points": [
+        [
+          27.6,
+          40.2
+        ]
+      ]
+    },
+    {
+      "id": "neokastra",
+      "name": "Neokastra (Pergamon)",
+      "lon": 27.5,
+      "lat": 39.3,
+      "group": "westkleinasien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Von Manuel I. zwischen 1162 und 1173 eingerichtetes Thema mit neuen Burgen gegen türkische Streifscharen."
+    },
+    {
+      "id": "thrakesion",
+      "name": "Thrakesion (Smyrna)",
+      "lon": 27.4,
+      "lat": 38.2,
+      "group": "westkleinasien",
+      "holder": "byzanz",
+      "strength": 3,
+      "note": "Fruchtbares Küstenland um Smyrna und Ephesos."
+    },
+    {
+      "id": "philadelphia",
+      "name": "Philadelphia",
+      "lon": 28.7,
+      "lat": 38.6,
+      "group": "westkleinasien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Theodor Mangaphas ließ sich hier um 1188 zum Kaiser ausrufen; Isaak II. belagerte ihn 1189 und ließ ihn nach einem Vergleich als Statthalter im Amt."
+    },
+    {
+      "id": "mylasa",
+      "name": "Mylasa und Melanoudion",
+      "lon": 28.0,
+      "lat": 37.3,
+      "group": "westkleinasien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Byzantinisches Thema im alten Karien südlich des Mäanders."
+    },
+    {
+      "id": "laodikeia",
+      "name": "Laodikeia am Lykos",
+      "lon": 29.4,
+      "lat": 37.8,
+      "group": "westkleinasien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Letzte byzantinische Stadt an der Straße nach Ikonion; hier kam Barbarossa Ende April 1190 durch."
+    },
+    {
+      "id": "attaleia",
+      "name": "Attaleia",
+      "lon": 30.7,
+      "lat": 37.0,
+      "group": "westkleinasien",
+      "holder": "byzanz",
+      "strength": 3,
+      "note": "Byzantinischer Hafen am Golf von Attaleia; Kılıç Arslan II. belagerte ihn nach 1180 vergeblich."
+    },
+    {
+      "id": "paphlagonien",
+      "name": "Paphlagonien (Amastris)",
+      "lon": 32.6,
+      "lat": 41.6,
+      "group": "pontos",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Schmaler byzantinischer Küstenstreifen am Schwarzen Meer; das Hinterland gehörte den Seldschuken.",
+      "points": [
+        [
+          34.6,
+          41.8
+        ]
+      ]
+    },
+    {
+      "id": "kastamonu",
+      "name": "Kastamonu und Gangra",
+      "lon": 33.9,
+      "lat": 41.0,
+      "group": "pontos",
+      "holder": "rum",
+      "strength": 2,
+      "note": "Bergland im Teil des Prinzen Mesud, der in Ankyra saß."
+    },
+    {
+      "id": "amaseia",
+      "name": "Amaseia (Amasya)",
+      "lon": 35.6,
+      "lat": 40.7,
+      "group": "pontos",
+      "holder": "rum",
+      "strength": 2,
+      "note": "Teil des Prinzen Argun Schah; vormals Land der Danischmenden, das Kılıç Arslan II. bis 1178 gewann."
+    },
+    {
+      "id": "neokaisareia",
+      "name": "Neokaisareia und Tokat",
+      "lon": 36.9,
+      "lat": 40.5,
+      "group": "pontos",
+      "holder": "rum",
+      "strength": 4,
+      "note": "Teile der Prinzen Berkyaruk (Niksar) und Süleyman (Tokat); von hier führt der Weg zur Schwarzmeerküste."
+    },
+    {
+      "id": "trapezunt",
+      "name": "Trapezunt (Chaldia)",
+      "lon": 39.6,
+      "lat": 40.9,
+      "group": "pontos",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Entlegenes byzantinisches Thema hinter dem Pontischen Gebirge.",
+      "points": [
+        [
+          38.4,
+          40.85
+        ]
+      ]
+    },
+    {
+      "id": "dorylaion",
+      "name": "Dorylaion und Kotyaion",
+      "lon": 30.5,
+      "lat": 39.5,
+      "group": "inneranatolien",
+      "holder": "rum",
+      "strength": 5,
+      "note": "Weideland turkmenischer Stämme; Dorylaion und Kotyaion kamen nach Manuels Tod 1180 an die Seldschuken."
+    },
+    {
+      "id": "philomelion",
+      "name": "Philomelion und Sozopolis",
+      "lon": 31.2,
+      "lat": 38.4,
+      "group": "inneranatolien",
+      "holder": "rum",
+      "strength": 6,
+      "note": "Straße nach Ikonion; bei Philomelion schlug das deutsche Kreuzheer am 7. Mai 1190 ein türkisches Heer."
+    },
+    {
+      "id": "ankyra",
+      "name": "Ankyra",
+      "lon": 32.8,
+      "lat": 39.8,
+      "group": "inneranatolien",
+      "holder": "rum",
+      "strength": 5,
+      "note": "Sitz des Prinzen Mesud, dessen Teil bis Gangra und Dorylaion reichte."
+    },
+    {
+      "id": "ikonion",
+      "name": "Ikonion (Konya)",
+      "lon": 32.6,
+      "lat": 37.8,
+      "group": "ikonion",
+      "holder": "rum",
+      "strength": 11,
+      "note": "Residenz Kılıç Arslans II.; Barbarossas Heer erstürmte die Stadt am 18. Mai 1190 und zog nach wenigen Tagen weiter.",
+      "city": "islam"
+    },
+    {
+      "id": "herakleia",
+      "name": "Herakleia und Niğde",
+      "lon": 34.4,
+      "lat": 37.9,
+      "group": "inneranatolien",
+      "holder": "rum",
+      "strength": 4,
+      "note": "Teile der Prinzen Sandschar Schah und Arslan Schah; von hier führt die Kilikische Pforte ans Mittelmeer.",
+      "points": [
+        [
+          34.0,
+          38.4
+        ]
+      ]
+    },
+    {
+      "id": "kaisareia",
+      "name": "Kaisareia (Kayseri)",
+      "lon": 35.5,
+      "lat": 38.9,
+      "group": "inneranatolien",
+      "holder": "rum",
+      "strength": 4,
+      "note": "Teil des Prinzen Sultan Schah am Fuß des Argaios."
+    },
+    {
+      "id": "sebasteia",
+      "name": "Sebasteia (Sivas)",
+      "lon": 37.0,
+      "lat": 39.6,
+      "group": "ostanatolien",
+      "holder": "rum",
+      "strength": 5,
+      "note": "Sitz des ältesten Prinzen Kutbeddin Melik Schah, der dem Vater die Macht streitig machte und 1190 gegen Barbarossa kämpfte."
+    },
+    {
+      "id": "melitene",
+      "name": "Melitene (Malatya)",
+      "lon": 38.3,
+      "lat": 38.5,
+      "group": "ostanatolien",
+      "holder": "rum",
+      "strength": 4,
+      "note": "Teil des Prinzen Kaiser Schah, der 1191 bei Saladin Schutz vor Vater und Brüdern suchte."
+    },
+    {
+      "id": "albistan",
+      "name": "Albistan und Marasch",
+      "lon": 37.1,
+      "lat": 38.0,
+      "group": "ostanatolien",
+      "holder": "rum",
+      "strength": 2,
+      "note": "Teil des Prinzen Tughril Schah am Rand Syriens."
+    },
+    {
+      "id": "erzincan",
+      "name": "Erzincan (Mengüdschekiden)",
+      "lon": 39.4,
+      "lat": 39.6,
+      "group": "ostanatolien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Fürstentum Bahram Schahs aus dem Haus Mengüdschek, dem der Dichter Nizami ein Werk widmete."
+    },
+    {
+      "id": "seleukeia",
+      "name": "Seleukeia (Isaurien)",
+      "lon": 33.5,
+      "lat": 36.5,
+      "group": "kilikien",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Westrand des armenischen Kilikien; im Fluss Saleph ertrank Barbarossa am 10. Juni 1190."
+    },
+    {
+      "id": "tarsos",
+      "name": "Tarsos",
+      "lon": 34.8,
+      "lat": 37.0,
+      "group": "kilikien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Hafenebene Kilikiens am Südende der Kilikischen Pforte, unter Leo von Armenien."
+    },
+    {
+      "id": "sis",
+      "name": "Sis (Kleinarmenien)",
+      "lon": 35.9,
+      "lat": 37.3,
+      "group": "kilikien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Kernland Leos aus dem Haus der Rubeniden, der seit 1187 über das armenische Kilikien herrschte und 1191 zu Richard stieß."
+    },
+    {
+      "id": "edessa",
+      "name": "Edessa und Harran",
+      "lon": 38.9,
+      "lat": 36.9,
+      "group": "dschazira",
+      "holder": "saladin",
+      "strength": 2,
+      "note": "Lehen Gökböris (Muzaffar ad-Din), der mit seinen Reitern vor Akkon stand.",
+      "points": [
+        [
+          39.0,
+          36.3
+        ]
+      ],
+      "weight": 0.85
+    },
+    {
+      "id": "amid",
+      "name": "Amid (Diyar Bakr)",
+      "lon": 40.2,
+      "lat": 38.1,
+      "group": "dschazira",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Artuqide Sukman II.; Saladin hatte Amid 1183 seinem Vater überlassen, auf Sukmans Münzen steht Saladins Name."
+    },
+    {
+      "id": "nisibis",
+      "name": "Nisibis und Sindschar",
+      "lon": 41.4,
+      "lat": 36.8,
+      "group": "dschazira",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Herrschaft des Zengiden Imad ad-Din, der Saladin Truppen stellte, aber eigener Fürst blieb.",
+      "points": [
+        [
+          42.0,
+          36.4
+        ]
+      ],
+      "weight": 0.85
+    },
+    {
+      "id": "mossul",
+      "name": "Mossul",
+      "lon": 42.9,
+      "lat": 36.5,
+      "group": "mossul",
+      "holder": "neutral",
+      "strength": 5,
+      "note": "Zengide Izz ad-Din Masud; seit März 1186 erkannte er Saladins Oberhoheit an und schickte 1190 seinen Sohn mit Truppen.",
+      "points": [
+        [
+          42.6,
+          36.9
+        ]
+      ],
+      "city": "islam"
+    },
+    {
+      "id": "aleppo",
+      "name": "Aleppo",
+      "lon": 37.75,
+      "lat": 36.2,
+      "group": "aleppo",
+      "holder": "saladin",
+      "strength": 3,
+      "note": "Herrschaft von Saladins Sohn az-Zahir Ghazi, der den Vater im Oktober 1189 vor Barbarossas Heer warnte.",
+      "points": [
+        [
+          37.8,
+          36.6
+        ]
+      ],
+      "city": "islam",
+      "cityRadius": 3.7
+    },
+    {
+      "id": "antiochia",
+      "name": "Antiochia",
+      "lon": 36.0,
+      "lat": 36.35,
+      "group": "antiochia",
+      "holder": "richard",
+      "strength": 21,
+      "note": "Fürstentum Bohemunds III., 1188 bis auf Stadt und Hafen verloren und durch Waffenruhe geschützt; er stieß 1191 auf Zypern zu Richard.",
+      "weight": 1.4,
+      "city": "abendland",
+      "cityRadius": 3.7
+    },
+    {
+      "id": "latakia",
+      "name": "Latakia und Dschabala",
+      "lon": 36.0,
+      "lat": 35.55,
+      "group": "nordsyrien",
+      "holder": "saladin",
+      "strength": 1,
+      "note": "Im Juli 1188 von Saladin erobert und seinem Neffen Taqi ad-Din übergeben."
+    },
+    {
+      "id": "hama",
+      "name": "Hama und Homs",
+      "lon": 37.0,
+      "lat": 34.9,
+      "group": "nordsyrien",
+      "holder": "saladin",
+      "strength": 2,
+      "note": "Lehen Taqi ad-Dins (Hama) und des Hauses Schirkuhs (Homs) am Orontes.",
+      "points": [
+        [
+          37.2,
+          34.5
+        ]
+      ]
+    },
+    {
+      "id": "krak",
+      "name": "Tortosa und Krak",
+      "lon": 36.1,
+      "lat": 34.85,
+      "group": "nordsyrien",
+      "holder": "richard",
+      "strength": 13,
+      "note": "Burgen der Ritterorden: Krak und Margat der Johanniter, der Turm von Tortosa der Templer, 1188 von Saladin nicht genommen.",
+      "weight": 1.4
+    },
+    {
+      "id": "tripolis",
+      "name": "Tripolis",
+      "lon": 35.95,
+      "lat": 34.35,
+      "group": "nordsyrien",
+      "holder": "richard",
+      "strength": 14,
+      "note": "Grafschaft unter Bohemund, dem jüngeren Sohn des Fürsten von Antiochia; hier sammelte Guido von Lusignan 1189 sein Heer.",
+      "weight": 1.4
+    },
+    {
+      "id": "beirut",
+      "name": "Beirut und Sidon",
+      "lon": 35.65,
+      "lat": 33.85,
+      "group": "nordsyrien",
+      "holder": "saladin",
+      "strength": 1,
+      "note": "Seit August 1187 in Saladins Hand; aus Beirut kamen 1190 und 1191 Schiffe mit Nachschub für Akkon.",
+      "weight": 1.3
+    },
+    {
+      "id": "tyros",
+      "name": "Tyrus",
+      "lon": 35.25,
+      "lat": 33.3,
+      "group": "tyros",
+      "holder": "philipp",
+      "strength": 10,
+      "note": "Von Konrad von Montferrat Ende 1187 gegen Saladin gehalten; Konrad war der Mann König Philipps im Streit um die Krone Jerusalems.",
+      "weight": 1.4,
+      "points": [
+        [
+          35.6,
+          33.4
+        ]
+      ]
+    },
+    {
+      "id": "lager",
+      "name": "Lager vor Akkon",
+      "lon": 35.4,
+      "lat": 33.0,
+      "group": "palaestina",
+      "holder": "philipp",
+      "strength": 12,
+      "note": "Seit dem 28. August 1189 belagert das Kreuzheer Akkon vom Hügel Turon aus; Robert von Dreux, Jakob von Avesnes und der Landgraf von Thüringen sind schon da.",
+      "weight": 1.7,
+      "points": [
+        [
+          35.6,
+          33.1
+        ]
+      ]
+    },
+    {
+      "id": "akkon",
+      "name": "Akkon",
+      "lon": 35.07,
+      "lat": 32.92,
+      "group": "akkon",
+      "holder": "saladin",
+      "strength": 4,
+      "note": "Saladins Besatzung in der Stadt, sein Heer im Winterlager auf den Hügeln von al-Charruba; die Stadt fiel am 12. Juli 1191.",
+      "weight": 1.3,
+      "points": [
+        [
+          35.05,
+          32.6
+        ]
+      ],
+      "city": "abendland",
+      "cityRadius": 3.7
+    },
+    {
+      "id": "tiberias",
+      "name": "Tiberias",
+      "lon": 35.6,
+      "lat": 32.7,
+      "group": "palaestina",
+      "holder": "saladin",
+      "strength": 1,
+      "note": "Galiläa mit dem Schlachtfeld von Hattin; die Burgen Safed und Belvoir fielen zur Jahreswende 1188/89.",
+      "weight": 1.2,
+      "points": [
+        [
+          35.9,
+          32.4
+        ],
+        [
+          35.5,
+          32.75
+        ]
+      ]
+    },
+    {
+      "id": "damaskus",
+      "name": "Damaskus",
+      "lon": 36.5,
+      "lat": 33.4,
+      "group": "damaskus",
+      "holder": "saladin",
+      "strength": 4,
+      "note": "Hauptstadt Saladins in Syrien und Drehscheibe seines Nachschubs.",
+      "points": [
+        [
+          36.6,
+          32.7
+        ]
+      ],
+      "city": "islam"
+    },
+    {
+      "id": "jerusalem",
+      "name": "Jerusalem",
+      "lon": 35.25,
+      "lat": 31.8,
+      "group": "jerusalem",
+      "holder": "saladin",
+      "strength": 3,
+      "note": "Am 2. Oktober 1187 an Saladin übergeben; das Ziel des Kreuzzugs, das Richard 1192 zweimal nahe vor sich hatte und nicht angriff.",
+      "weight": 1.4,
+      "city": "islam"
+    },
+    {
+      "id": "askalon",
+      "name": "Jaffa und Askalon",
+      "lon": 34.7,
+      "lat": 31.75,
+      "group": "palaestina",
+      "holder": "saladin",
+      "strength": 2,
+      "note": "Küstenstraße nach Ägypten; bei Arsuf siegte Richard am 7. September 1191, Askalon ließ Saladin danach schleifen.",
+      "points": [
+        [
+          34.4,
+          31.35
+        ],
+        [
+          34.9,
+          32.15
+        ]
+      ],
+      "weight": 1.3
+    },
+    {
+      "id": "kerak",
+      "name": "Kerak und Montréal",
+      "lon": 35.7,
+      "lat": 30.9,
+      "group": "palaestina",
+      "holder": "saladin",
+      "strength": 1,
+      "note": "Kreuzfahrerburgen jenseits des Jordan: Kerak fiel im Herbst 1188, Montréal im Frühjahr 1189.",
+      "points": [
+        [
+          35.4,
+          30.0
+        ]
+      ],
+      "weight": 0.8
+    },
+    {
+      "id": "sinai",
+      "name": "Sinai (al-Arisch)",
+      "lon": 33.8,
+      "lat": 30.6,
+      "group": "aegypten",
+      "holder": "saladin",
+      "strength": 1,
+      "note": "Wüstenstraße zwischen Ägypten und Palästina, auf der Heere und Karawanen von Brunnen zu Brunnen zogen.",
+      "points": [
+        [
+          33.6,
+          29.6
+        ]
+      ],
+      "weight": 0.9
+    },
+    {
+      "id": "damiette",
+      "name": "Damiette",
+      "lon": 31.9,
+      "lat": 31.0,
+      "group": "aegypten",
+      "holder": "saladin",
+      "strength": 1,
+      "note": "Festungshafen am östlichen Nilarm, 1169 gegen Kreuzfahrer und Byzantiner behauptet."
+    },
+    {
+      "id": "alexandria",
+      "name": "Alexandria",
+      "lon": 30.2,
+      "lat": 30.9,
+      "group": "aegypten",
+      "holder": "saladin",
+      "strength": 1,
+      "note": "Kriegshafen Ägyptens; von hier brachte Admiral Lulu im Winter 1189/90 fünfzig Schiffe nach Akkon."
+    },
+    {
+      "id": "kairo",
+      "name": "Kairo",
+      "lon": 31.2,
+      "lat": 30.0,
+      "group": "kairo",
+      "holder": "saladin",
+      "strength": 4,
+      "note": "Größte Stadt und Geldquelle von Saladins Reich; sein Bruder al-Adil führte von hier im Herbst 1189 Truppen nach Akkon.",
+      "points": [
+        [
+          30.9,
+          29.4
+        ]
+      ],
+      "city": "islam"
+    }
+  ],
+  "borders": [
+    {
+      "a": "epirus",
+      "b": "thessalien",
+      "note": "Pindos-Pass bei Metsovo"
+    },
+    {
+      "a": "epirus",
+      "b": "hellas",
+      "note": "Küstenweg über Naupaktos"
+    },
+    {
+      "a": "epirus",
+      "b": "thessaloniki",
+      "note": "Via Egnatia"
+    },
+    {
+      "a": "thessalien",
+      "b": "hellas",
+      "note": "Thermopylen"
+    },
+    {
+      "a": "thessalien",
+      "b": "thessaloniki",
+      "note": "Tempetal"
+    },
+    {
+      "a": "hellas",
+      "b": "peloponnes",
+      "note": "Isthmos von Korinth"
+    },
+    {
+      "a": "thessaloniki",
+      "b": "strymon",
+      "note": "Via Egnatia"
+    },
+    {
+      "a": "thessaloniki",
+      "b": "serdica",
+      "note": "Tal des Vardar"
+    },
+    {
+      "a": "strymon",
+      "b": "serdica",
+      "note": "Tal des Strymon"
+    },
+    {
+      "a": "strymon",
+      "b": "didymoteichon",
+      "note": "Via Egnatia"
+    },
+    {
+      "a": "serdica",
+      "b": "bulgarien"
+    },
+    {
+      "a": "serdica",
+      "b": "philippopolis",
+      "note": "Trajanstor an der Heerstraße"
+    },
+    {
+      "a": "bulgarien",
+      "b": "beroe",
+      "note": "Pässe des Haimos"
+    },
+    {
+      "a": "bulgarien",
+      "b": "anchialos",
+      "note": "Küstenweg am Schwarzen Meer"
+    },
+    {
+      "a": "anchialos",
+      "b": "beroe"
+    },
+    {
+      "a": "anchialos",
+      "b": "adrianopel"
+    },
+    {
+      "a": "anchialos",
+      "b": "konstantinopel"
+    },
+    {
+      "a": "philippopolis",
+      "b": "beroe"
+    },
+    {
+      "a": "philippopolis",
+      "b": "adrianopel",
+      "note": "Heerstraße entlang des Hebros"
+    },
+    {
+      "a": "beroe",
+      "b": "adrianopel"
+    },
+    {
+      "a": "adrianopel",
+      "b": "didymoteichon"
+    },
+    {
+      "a": "adrianopel",
+      "b": "konstantinopel",
+      "note": "Heerstraße über Arkadiopolis"
+    },
+    {
+      "a": "adrianopel",
+      "b": "gallipoli"
+    },
+    {
+      "a": "didymoteichon",
+      "b": "gallipoli"
+    },
+    {
+      "a": "gallipoli",
+      "b": "konstantinopel"
+    },
+    {
+      "a": "optimaton",
+      "b": "opsikion"
+    },
+    {
+      "a": "optimaton",
+      "b": "paphlagonien"
+    },
+    {
+      "a": "optimaton",
+      "b": "dorylaion",
+      "note": "Tal des Sangarios"
+    },
+    {
+      "a": "opsikion",
+      "b": "neokastra"
+    },
+    {
+      "a": "opsikion",
+      "b": "dorylaion"
+    },
+    {
+      "a": "neokastra",
+      "b": "thrakesion"
+    },
+    {
+      "a": "neokastra",
+      "b": "philadelphia"
+    },
+    {
+      "a": "thrakesion",
+      "b": "philadelphia",
+      "note": "Tal des Hermos"
+    },
+    {
+      "a": "thrakesion",
+      "b": "mylasa"
+    },
+    {
+      "a": "philadelphia",
+      "b": "laodikeia",
+      "note": "Barbarossas Weg im April 1190"
+    },
+    {
+      "a": "philadelphia",
+      "b": "dorylaion"
+    },
+    {
+      "a": "mylasa",
+      "b": "laodikeia",
+      "note": "Tal des Mäander"
+    },
+    {
+      "a": "mylasa",
+      "b": "attaleia"
+    },
+    {
+      "a": "laodikeia",
+      "b": "attaleia"
+    },
+    {
+      "a": "laodikeia",
+      "b": "philomelion",
+      "note": "Barbarossas Weg nach Sozopolis und Philomelion"
+    },
+    {
+      "a": "attaleia",
+      "b": "philomelion"
+    },
+    {
+      "a": "attaleia",
+      "b": "seleukeia",
+      "note": "Küstenweg; Grenze am Fluss Skalendros"
+    },
+    {
+      "a": "paphlagonien",
+      "b": "kastamonu"
+    },
+    {
+      "a": "paphlagonien",
+      "b": "amaseia"
+    },
+    {
+      "a": "kastamonu",
+      "b": "ankyra"
+    },
+    {
+      "a": "kastamonu",
+      "b": "amaseia"
+    },
+    {
+      "a": "kastamonu",
+      "b": "dorylaion"
+    },
+    {
+      "a": "amaseia",
+      "b": "ankyra"
+    },
+    {
+      "a": "amaseia",
+      "b": "kaisareia"
+    },
+    {
+      "a": "amaseia",
+      "b": "neokaisareia"
+    },
+    {
+      "a": "neokaisareia",
+      "b": "sebasteia"
+    },
+    {
+      "a": "neokaisareia",
+      "b": "kaisareia"
+    },
+    {
+      "a": "neokaisareia",
+      "b": "trapezunt",
+      "note": "Küstenweg über Oinaion"
+    },
+    {
+      "a": "trapezunt",
+      "b": "erzincan",
+      "note": "Zigana-Pass"
+    },
+    {
+      "a": "dorylaion",
+      "b": "ankyra"
+    },
+    {
+      "a": "dorylaion",
+      "b": "philomelion"
+    },
+    {
+      "a": "ankyra",
+      "b": "philomelion"
+    },
+    {
+      "a": "ankyra",
+      "b": "ikonion"
+    },
+    {
+      "a": "ankyra",
+      "b": "herakleia"
+    },
+    {
+      "a": "ankyra",
+      "b": "kaisareia"
+    },
+    {
+      "a": "philomelion",
+      "b": "ikonion",
+      "note": "Barbarossas Weg im Mai 1190"
+    },
+    {
+      "a": "ikonion",
+      "b": "herakleia"
+    },
+    {
+      "a": "ikonion",
+      "b": "seleukeia",
+      "note": "Taurusübergang über Laranda, Barbarossas letzter Weg"
+    },
+    {
+      "a": "herakleia",
+      "b": "kaisareia"
+    },
+    {
+      "a": "herakleia",
+      "b": "tarsos",
+      "note": "Kilikische Pforte"
+    },
+    {
+      "a": "kaisareia",
+      "b": "sebasteia"
+    },
+    {
+      "a": "kaisareia",
+      "b": "albistan"
+    },
+    {
+      "a": "sebasteia",
+      "b": "melitene"
+    },
+    {
+      "a": "sebasteia",
+      "b": "albistan"
+    },
+    {
+      "a": "sebasteia",
+      "b": "erzincan"
+    },
+    {
+      "a": "melitene",
+      "b": "albistan"
+    },
+    {
+      "a": "melitene",
+      "b": "erzincan"
+    },
+    {
+      "a": "melitene",
+      "b": "amid"
+    },
+    {
+      "a": "melitene",
+      "b": "edessa"
+    },
+    {
+      "a": "albistan",
+      "b": "edessa"
+    },
+    {
+      "a": "albistan",
+      "b": "aleppo"
+    },
+    {
+      "a": "erzincan",
+      "b": "amid"
+    },
+    {
+      "a": "seleukeia",
+      "b": "tarsos"
+    },
+    {
+      "a": "tarsos",
+      "b": "sis"
+    },
+    {
+      "a": "sis",
+      "b": "antiochia",
+      "note": "Syrische Pforte"
+    },
+    {
+      "a": "sis",
+      "b": "aleppo"
+    },
+    {
+      "a": "edessa",
+      "b": "aleppo",
+      "note": "Übergänge über den Euphrat"
+    },
+    {
+      "a": "edessa",
+      "b": "amid"
+    },
+    {
+      "a": "edessa",
+      "b": "nisibis"
+    },
+    {
+      "a": "amid",
+      "b": "nisibis"
+    },
+    {
+      "a": "nisibis",
+      "b": "mossul"
+    },
+    {
+      "a": "amid",
+      "b": "mossul"
+    },
+    {
+      "a": "aleppo",
+      "b": "antiochia"
+    },
+    {
+      "a": "aleppo",
+      "b": "hama"
+    },
+    {
+      "a": "aleppo",
+      "b": "latakia"
+    },
+    {
+      "a": "antiochia",
+      "b": "latakia"
+    },
+    {
+      "a": "latakia",
+      "b": "krak",
+      "note": "Küstenstraße"
+    },
+    {
+      "a": "krak",
+      "b": "hama",
+      "note": "Senke von Homs"
+    },
+    {
+      "a": "krak",
+      "b": "tripolis"
+    },
+    {
+      "a": "tripolis",
+      "b": "beirut",
+      "note": "Küstenstraße"
+    },
+    {
+      "a": "hama",
+      "b": "damaskus"
+    },
+    {
+      "a": "beirut",
+      "b": "damaskus",
+      "note": "Pass über Libanon und Bekaa"
+    },
+    {
+      "a": "beirut",
+      "b": "tyros",
+      "note": "Küstenstraße"
+    },
+    {
+      "a": "tyros",
+      "b": "lager",
+      "note": "Küstenstraße, Weg des Belagerungsheeres"
+    },
+    {
+      "a": "tyros",
+      "b": "tiberias"
+    },
+    {
+      "a": "tyros",
+      "b": "damaskus",
+      "note": "Banyas am Hermon"
+    },
+    {
+      "a": "lager",
+      "b": "akkon"
+    },
+    {
+      "a": "lager",
+      "b": "tiberias"
+    },
+    {
+      "a": "akkon",
+      "b": "tiberias"
+    },
+    {
+      "a": "akkon",
+      "b": "askalon",
+      "note": "Küstenstraße, Richards Weg 1191"
+    },
+    {
+      "a": "tiberias",
+      "b": "damaskus",
+      "note": "Jordanbrücken"
+    },
+    {
+      "a": "tiberias",
+      "b": "jerusalem"
+    },
+    {
+      "a": "tiberias",
+      "b": "kerak"
+    },
+    {
+      "a": "jerusalem",
+      "b": "askalon",
+      "note": "Straße von Jaffa"
+    },
+    {
+      "a": "jerusalem",
+      "b": "kerak",
+      "note": "Übergang über den Jordan"
+    },
+    {
+      "a": "damaskus",
+      "b": "kerak",
+      "note": "Königsstraße der Pilger und Karawanen"
+    },
+    {
+      "a": "askalon",
+      "b": "sinai",
+      "note": "Küstenstraße nach Ägypten"
+    },
+    {
+      "a": "kerak",
+      "b": "sinai",
+      "note": "Karawanenweg über Aila"
+    },
+    {
+      "a": "sinai",
+      "b": "damiette"
+    },
+    {
+      "a": "sinai",
+      "b": "kairo"
+    },
+    {
+      "a": "damiette",
+      "b": "alexandria"
+    },
+    {
+      "a": "damiette",
+      "b": "kairo"
+    },
+    {
+      "a": "kairo",
+      "b": "alexandria"
+    },
+    {
+      "a": "strymon",
+      "b": "philippopolis",
+      "blocked": true,
+      "note": "Rhodopen"
+    },
+    {
+      "a": "bulgarien",
+      "b": "philippopolis",
+      "blocked": true,
+      "note": "Haimos (Balkan)"
+    },
+    {
+      "a": "philippopolis",
+      "b": "didymoteichon",
+      "blocked": true,
+      "note": "Rhodopen"
+    },
+    {
+      "a": "ikonion",
+      "b": "attaleia",
+      "blocked": true,
+      "note": "Taurus"
+    },
+    {
+      "a": "herakleia",
+      "b": "seleukeia",
+      "blocked": true,
+      "note": "Taurus"
+    },
+    {
+      "a": "kaisareia",
+      "b": "tarsos",
+      "blocked": true,
+      "note": "Taurus und Antitaurus"
+    },
+    {
+      "a": "kaisareia",
+      "b": "sis",
+      "blocked": true,
+      "note": "Antitaurus"
+    },
+    {
+      "a": "albistan",
+      "b": "sis",
+      "blocked": true,
+      "note": "Antitaurus und Amanos"
+    },
+    {
+      "a": "trapezunt",
+      "b": "sebasteia",
+      "blocked": true,
+      "note": "Pontisches Gebirge"
+    },
+    {
+      "a": "latakia",
+      "b": "hama",
+      "blocked": true,
+      "note": "Dschebel Ansarije"
+    },
+    {
+      "a": "tripolis",
+      "b": "hama",
+      "blocked": true,
+      "note": "Nördlicher Libanon"
+    },
+    {
+      "a": "tripolis",
+      "b": "damaskus",
+      "blocked": true,
+      "note": "Libanon"
+    },
+    {
+      "a": "ionische",
+      "b": "epirus",
+      "sea": true,
+      "note": "Enge zum Festland"
+    },
+    {
+      "a": "ionische",
+      "b": "peloponnes",
+      "sea": true,
+      "note": "Küstenfahrt der Pilgerschiffe"
+    },
+    {
+      "a": "ionische",
+      "b": "kreta",
+      "sea": true,
+      "note": "Seeweg vom Westen nach Osten"
+    },
+    {
+      "a": "peloponnes",
+      "b": "kreta",
+      "sea": true,
+      "note": "Küstenfahrt über Kap Malea"
+    },
+    {
+      "a": "peloponnes",
+      "b": "kykladen",
+      "sea": true
+    },
+    {
+      "a": "hellas",
+      "b": "kykladen",
+      "sea": true,
+      "note": "Fahrt durch die Ägäis"
+    },
+    {
+      "a": "kykladen",
+      "b": "thrakesion",
+      "sea": true,
+      "note": "Überfahrt nach Kleinasien"
+    },
+    {
+      "a": "kykladen",
+      "b": "kreta",
+      "sea": true
+    },
+    {
+      "a": "kykladen",
+      "b": "rhodos",
+      "sea": true
+    },
+    {
+      "a": "kreta",
+      "b": "rhodos",
+      "sea": true,
+      "note": "Richards Flotte im April 1191"
+    },
+    {
+      "a": "rhodos",
+      "b": "mylasa",
+      "sea": true
+    },
+    {
+      "a": "rhodos",
+      "b": "attaleia",
+      "sea": true,
+      "note": "Golf von Attaleia"
+    },
+    {
+      "a": "rhodos",
+      "b": "zypern",
+      "sea": true,
+      "note": "Richards Flotte im Mai 1191"
+    },
+    {
+      "a": "zypern",
+      "b": "seleukeia",
+      "sea": true,
+      "note": "Kurze Überfahrt zur Mündung des Saleph"
+    },
+    {
+      "a": "zypern",
+      "b": "tripolis",
+      "sea": true,
+      "note": "Überfahrt nach Syrien"
+    },
+    {
+      "a": "zypern",
+      "b": "tyros",
+      "sea": true,
+      "note": "Richards Überfahrt im Juni 1191"
+    },
+    {
+      "a": "konstantinopel",
+      "b": "optimaton",
+      "sea": true,
+      "note": "Bosporus"
+    },
+    {
+      "a": "gallipoli",
+      "b": "opsikion",
+      "sea": true,
+      "note": "Hellespont, Barbarossas Übergang im März 1190"
+    },
+    {
+      "a": "alexandria",
+      "b": "akkon",
+      "sea": true,
+      "note": "Ägyptens Flotte im Winter 1189/90"
+    },
+    {
+      "a": "zypern",
+      "b": "damiette",
+      "sea": true,
+      "note": "Weg der byzantinischen Flotte gegen Damiette 1169"
+    }
+  ],
+  "features": [
+    {
+      "type": "city",
+      "name": "Konstantinopel",
+      "lon": 28.95,
+      "lat": 41.01
+    },
+    {
+      "type": "city",
+      "name": "Thessaloniki",
+      "lon": 22.95,
+      "lat": 40.64
+    },
+    {
+      "type": "city",
+      "name": "Adrianopel",
+      "lon": 26.56,
+      "lat": 41.68
+    },
+    {
+      "type": "city",
+      "name": "Philippopolis",
+      "lon": 24.75,
+      "lat": 42.15
+    },
+    {
+      "type": "city",
+      "name": "Ikonion",
+      "lon": 32.49,
+      "lat": 37.87
+    },
+    {
+      "type": "city",
+      "name": "Antiochia",
+      "lon": 36.16,
+      "lat": 36.2
+    },
+    {
+      "type": "city",
+      "name": "Aleppo",
+      "lon": 37.16,
+      "lat": 36.2
+    },
+    {
+      "type": "city",
+      "name": "Mossul",
+      "lon": 43.13,
+      "lat": 36.34
+    },
+    {
+      "type": "city",
+      "name": "Tyrus",
+      "lon": 35.2,
+      "lat": 33.27
+    },
+    {
+      "type": "city",
+      "name": "Akkon",
+      "lon": 35.07,
+      "lat": 32.92
+    },
+    {
+      "type": "city",
+      "name": "Jerusalem",
+      "lon": 35.23,
+      "lat": 31.78
+    },
+    {
+      "type": "city",
+      "name": "Damaskus",
+      "lon": 36.31,
+      "lat": 33.51
+    },
+    {
+      "type": "city",
+      "name": "Kairo",
+      "lon": 31.26,
+      "lat": 30.05
+    },
+    {
+      "type": "city",
+      "name": "Alexandria",
+      "lon": 29.9,
+      "lat": 31.2
+    },
+    {
+      "type": "city",
+      "name": "Tripolis",
+      "lon": 35.84,
+      "lat": 34.44
+    },
+    {
+      "type": "city",
+      "name": "Trapezunt",
+      "lon": 39.72,
+      "lat": 41.0
+    },
+    {
+      "type": "city",
+      "name": "Smyrna",
+      "lon": 27.14,
+      "lat": 38.42
+    },
+    {
+      "type": "city",
+      "name": "Sebasteia",
+      "lon": 37.02,
+      "lat": 39.75
+    },
+    {
+      "type": "city",
+      "name": "Korinth",
+      "lon": 22.88,
+      "lat": 37.91
+    },
+    {
+      "type": "city",
+      "name": "Tarnowo",
+      "lon": 25.65,
+      "lat": 43.08
+    },
+    {
+      "type": "city",
+      "name": "Sis",
+      "lon": 35.81,
+      "lat": 37.45
+    },
+    {
+      "type": "city",
+      "name": "Edessa",
+      "lon": 38.79,
+      "lat": 37.16
+    },
+    {
+      "type": "city",
+      "name": "Limassol",
+      "lon": 33.04,
+      "lat": 34.68
+    },
+    {
+      "type": "city",
+      "name": "Attaleia",
+      "lon": 30.7,
+      "lat": 36.89
+    },
+    {
+      "type": "fort",
+      "name": "Krak des Chevaliers",
+      "lon": 36.29,
+      "lat": 34.76
+    },
+    {
+      "type": "fort",
+      "name": "Kerak",
+      "lon": 35.7,
+      "lat": 31.18
+    },
+    {
+      "type": "fort",
+      "name": "Didymoteichon",
+      "lon": 26.5,
+      "lat": 41.35
+    },
+    {
+      "type": "fort",
+      "name": "Askalon",
+      "lon": 34.55,
+      "lat": 31.66
+    },
+    {
+      "type": "fort",
+      "name": "Damiette",
+      "lon": 31.81,
+      "lat": 31.42
+    },
+    {
+      "type": "fort",
+      "name": "Philadelphia",
+      "lon": 28.52,
+      "lat": 38.35
+    },
+    {
+      "type": "battle",
+      "name": "Hattin 1187",
+      "lon": 35.46,
+      "lat": 32.8
+    },
+    {
+      "type": "battle",
+      "name": "Akkon 1189–1191",
+      "lon": 35.1,
+      "lat": 32.93
+    },
+    {
+      "type": "battle",
+      "name": "Philomelion 1190",
+      "lon": 31.42,
+      "lat": 38.36
+    },
+    {
+      "type": "battle",
+      "name": "Ikonion 1190",
+      "lon": 32.45,
+      "lat": 37.9
+    },
+    {
+      "type": "battle",
+      "name": "Arsuf 1191",
+      "lon": 34.83,
+      "lat": 32.2
+    },
+    {
+      "type": "battle",
+      "name": "Jaffa 1192",
+      "lon": 34.76,
+      "lat": 32.05
+    },
+    {
+      "type": "river",
+      "name": "Nil (Arm von Damiette)",
+      "points": [
+        [
+          31.24,
+          29.2
+        ],
+        [
+          31.23,
+          30.1
+        ],
+        [
+          31.2,
+          30.6
+        ],
+        [
+          31.45,
+          31.0
+        ],
+        [
+          31.81,
+          31.45
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Nil (Arm von Rosette)",
+      "points": [
+        [
+          31.13,
+          30.17
+        ],
+        [
+          30.8,
+          30.7
+        ],
+        [
+          30.42,
+          31.4
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Euphrat",
+      "points": [
+        [
+          39.4,
+          39.7
+        ],
+        [
+          38.8,
+          39.0
+        ],
+        [
+          38.7,
+          38.45
+        ],
+        [
+          38.5,
+          37.6
+        ],
+        [
+          37.95,
+          36.9
+        ],
+        [
+          38.2,
+          36.2
+        ],
+        [
+          38.9,
+          35.9
+        ],
+        [
+          40.1,
+          35.35
+        ],
+        [
+          40.9,
+          34.5
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Tigris",
+      "points": [
+        [
+          39.7,
+          38.4
+        ],
+        [
+          40.23,
+          37.9
+        ],
+        [
+          41.4,
+          37.7
+        ],
+        [
+          42.2,
+          37.3
+        ],
+        [
+          42.9,
+          36.6
+        ],
+        [
+          43.3,
+          35.9
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Orontes",
+      "points": [
+        [
+          36.5,
+          34.4
+        ],
+        [
+          36.75,
+          34.95
+        ],
+        [
+          36.4,
+          35.3
+        ],
+        [
+          36.35,
+          35.9
+        ],
+        [
+          36.2,
+          36.2
+        ],
+        [
+          35.98,
+          36.05
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Jordan",
+      "points": [
+        [
+          35.62,
+          33.1
+        ],
+        [
+          35.57,
+          32.7
+        ],
+        [
+          35.56,
+          32.2
+        ],
+        [
+          35.54,
+          31.8
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Hebros",
+      "points": [
+        [
+          24.3,
+          42.2
+        ],
+        [
+          25.3,
+          42.05
+        ],
+        [
+          26.5,
+          41.65
+        ],
+        [
+          26.3,
+          41.1
+        ],
+        [
+          26.05,
+          40.75
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Mäander",
+      "points": [
+        [
+          29.8,
+          38.1
+        ],
+        [
+          28.9,
+          37.9
+        ],
+        [
+          28.0,
+          37.8
+        ],
+        [
+          27.25,
+          37.5
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Halys (Kızılırmak)",
+      "points": [
+        [
+          37.0,
+          39.7
+        ],
+        [
+          35.6,
+          39.0
+        ],
+        [
+          34.3,
+          38.8
+        ],
+        [
+          33.6,
+          39.6
+        ],
+        [
+          34.3,
+          40.4
+        ],
+        [
+          35.2,
+          41.1
+        ],
+        [
+          35.95,
+          41.7
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Sangarios",
+      "points": [
+        [
+          31.2,
+          39.3
+        ],
+        [
+          31.5,
+          39.8
+        ],
+        [
+          30.4,
+          40.2
+        ],
+        [
+          30.6,
+          41.1
+        ]
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Saleph",
+      "points": [
+        [
+          32.8,
+          36.7
+        ],
+        [
+          33.4,
+          36.6
+        ],
+        [
+          34.0,
+          36.32
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Taurus",
+      "points": [
+        [
+          30.9,
+          37.6
+        ],
+        [
+          31.6,
+          37.2
+        ],
+        [
+          32.3,
+          36.9
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Taurus",
+      "points": [
+        [
+          33.6,
+          37.1
+        ],
+        [
+          34.3,
+          37.3
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Antitaurus",
+      "points": [
+        [
+          35.0,
+          37.6
+        ],
+        [
+          35.7,
+          38.0
+        ],
+        [
+          36.4,
+          38.2
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Amanos",
+      "points": [
+        [
+          36.25,
+          36.75
+        ],
+        [
+          36.6,
+          37.3
+        ],
+        [
+          36.9,
+          37.6
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Pontisches Gebirge",
+      "points": [
+        [
+          37.6,
+          40.5
+        ],
+        [
+          38.6,
+          40.5
+        ],
+        [
+          39.2,
+          40.55
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Pontisches Gebirge",
+      "points": [
+        [
+          39.8,
+          40.55
+        ],
+        [
+          40.8,
+          40.7
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Libanon",
+      "points": [
+        [
+          36.35,
+          34.45
+        ],
+        [
+          36.0,
+          34.1
+        ],
+        [
+          35.8,
+          33.95
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Dschebel Ansarije",
+      "points": [
+        [
+          36.2,
+          35.75
+        ],
+        [
+          36.25,
+          35.1
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Rhodopen",
+      "points": [
+        [
+          23.9,
+          41.75
+        ],
+        [
+          24.8,
+          41.65
+        ],
+        [
+          25.7,
+          41.55
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Haimos",
+      "points": [
+        [
+          23.6,
+          42.8
+        ],
+        [
+          24.6,
+          42.75
+        ],
+        [
+          25.2,
+          42.75
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Pindos",
+      "points": [
+        [
+          20.9,
+          40.2
+        ],
+        [
+          21.2,
+          39.85
+        ]
+      ]
+    },
+    {
+      "type": "mountains",
+      "name": "Pindos",
+      "points": [
+        [
+          21.4,
+          39.5
+        ],
+        [
+          21.7,
+          39.0
+        ]
+      ]
+    }
+  ]
+}

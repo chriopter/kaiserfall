@@ -1,0 +1,453 @@
+{
+  "claims": [
+    {
+      "id": "reichskrise-01",
+      "claim": "In early 271 the Juthungi defeated Aurelian near Placentia; he beat them at Fanum on the Metaurus and at Ticinum.",
+      "used_in": "spec.json (war, regions.etrurien)",
+      "sources": [
+        {
+          "title": "MER-RIC, the year 271",
+          "publisher": "RIC V.1/2 Online, Maison de l’Orient, Lyon",
+          "kind": "scholarly",
+          "url": "https://ric.mom.fr/en/info/hist2",
+          "says": "Places the campaign in the first months of 271."
+        },
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Articles on Aurelian and the battles."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Some place an earlier invasion in 270."
+    },
+    {
+      "id": "reichskrise-02",
+      "claim": "Zosimus calls the invaders of Italy Alamanni and their neighbours, Dexippus calls them Juthungi, the Historia Augusta Marcomanni.",
+      "used_in": "spec.json (sides.germanen, regions.markomannen)",
+      "sources": [
+        {
+          "title": "New History, Book 1",
+          "publisher": "Zosimus, trans. 1814, Tertullian Project",
+          "kind": "primary",
+          "url": "https://www.tertullian.org/fathers/zosimus01_book1.htm",
+          "says": "Speaks of the Alemanni and the neighbouring nations."
+        },
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Article Juthungi."
+        }
+      ],
+      "status": "disputed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-03",
+      "claim": "The Augsburg victory altar of 260 equates Semnones and Juthungi.",
+      "used_in": "spec.json (regions.semnonen, juthungen)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Quotes the inscription."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-04",
+      "claim": "Victorinus was murdered in Cologne in early 271 and Tetricus, governor of Aquitania, succeeded him.",
+      "used_in": "spec.json (sides.gallien, regions.koeln, burdigala)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Articles Victorinus and Tetricus I."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-05",
+      "claim": "The Hispanic provinces did not recognise Victorinus or Tetricus.",
+      "used_in": "spec.json (regions.tarraco, gallaecia, lusitania, baetica)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Articles Gallic Empire and Tetricus I."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-06",
+      "claim": "Placidianus occupied part of Gallia Narbonensis for Claudius Gothicus.",
+      "used_in": "spec.json (regions.arelate, narbo)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Article Tetricus I."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The exact line is unknown."
+    },
+    {
+      "id": "reichskrise-07",
+      "claim": "Palmyrene armies held Egypt and advanced to Ancyra but not to Chalcedon.",
+      "used_in": "spec.json (regions.ankyra, nikomedia, alex_brucheion)",
+      "sources": [
+        {
+          "title": "New History, Book 1",
+          "publisher": "Zosimus, trans. 1814, Tertullian Project",
+          "kind": "primary",
+          "url": "https://www.tertullian.org/fathers/zosimus01_book1.htm",
+          "says": "Names Egypt, Ancyra and Chalcedon."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-08",
+      "claim": "Tenagino Probus was defeated near Babylon in Egypt and died.",
+      "used_in": "spec.json (regions.pelusion)",
+      "sources": [
+        {
+          "title": "New History, Book 1",
+          "publisher": "Zosimus, trans. 1814, Tertullian Project",
+          "kind": "primary",
+          "url": "https://www.tertullian.org/fathers/zosimus01_book1.htm",
+          "says": "Tells of the mountain near Babylon and his suicide."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-09",
+      "claim": "Coins of Antioch and Alexandria named Aurelian and Vaballathus together until the breach.",
+      "used_in": "spec.json (regions.antiochia, oxyrhynchos)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Article Vaballathus."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-10",
+      "claim": "Odaenathus retook Nisibis and advanced twice to Ctesiphon.",
+      "used_in": "spec.json (regions.nisibis, ktesiphon)",
+      "sources": [
+        {
+          "title": "New History, Book 1",
+          "publisher": "Zosimus, trans. 1814, Tertullian Project",
+          "kind": "primary",
+          "url": "https://www.tertullian.org/fathers/zosimus01_book1.htm",
+          "says": "States both."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Who held Nisibis in 271 is uncertain."
+    },
+    {
+      "id": "reichskrise-11",
+      "claim": "Hormizd I ruled from May 270 to June 271.",
+      "used_in": "spec.json (sides.sassaniden)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Article Hormizd I."
+        },
+        {
+          "title": "Šāpur I",
+          "publisher": "Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/shapur-i",
+          "says": "Gives 270 as the end of Shapur I."
+        }
+      ],
+      "status": "disputed",
+      "note": "Other chronologies place it 272-273."
+    },
+    {
+      "id": "reichskrise-12",
+      "claim": "Aurelian abandoned Dacia north of the Danube and settled its people in Moesia.",
+      "used_in": "spec.json (regions.dakien, romula)",
+      "sources": [
+        {
+          "title": "Abridgment of Roman History, Book 9",
+          "publisher": "Eutropius, trans. J. S. Watson, Tertullian Project",
+          "kind": "primary",
+          "url": "https://www.tertullian.org/fathers/eutropius_breviarium_2_text.htm",
+          "says": "Book 9, chapter 15."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Dated between 271 and 275."
+    },
+    {
+      "id": "reichskrise-13",
+      "claim": "Aurelian surrounded Rome with new walls.",
+      "used_in": "spec.json (regions.rom_stadt)",
+      "sources": [
+        {
+          "title": "New History, Book 1",
+          "publisher": "Zosimus, trans. 1814, Tertullian Project",
+          "kind": "primary",
+          "url": "https://www.tertullian.org/fathers/zosimus01_book1.htm",
+          "says": "Begun under Aurelian, finished under Probus."
+        },
+        {
+          "title": "Abridgment of Roman History, Book 9",
+          "publisher": "Eutropius, trans. J. S. Watson, Tertullian Project",
+          "kind": "primary",
+          "url": "https://www.tertullian.org/fathers/eutropius_breviarium_2_text.htm",
+          "says": "Book 9, chapter 15."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-14",
+      "claim": "Cannabaudes led the Goths and fell beyond the Danube in 271.",
+      "used_in": "spec.json (sides.goten, regions.terwingen)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Article Cannabaudes."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Rests on the Historia Augusta."
+    },
+    {
+      "id": "reichskrise-15",
+      "claim": "Tyras and Olbia were destroyed around 269/270; life in Tyras resumed under Gothic dominance.",
+      "used_in": "spec.json (regions.tyras, olbia)",
+      "sources": [
+        {
+          "title": "Tyras in Late Antiquity",
+          "publisher": "Oleh Saveliev, Archaeologia Polona 62",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.23858/APa62.2024.3553",
+          "says": "States the two phases."
+        },
+        {
+          "title": "The Last Period of the History of Olbia",
+          "publisher": "Boris Magomedov, Archaeologia Polona 62",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.23858/APa62.2024.3550",
+          "says": "Olbia briefly abandoned in the 270s."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-16",
+      "claim": "Tyras as a Gothic city in 271.",
+      "used_in": "spec.json (regions.tyras)",
+      "sources": [
+        {
+          "title": "Tyras in Late Antiquity",
+          "publisher": "Oleh Saveliev, Archaeologia Polona 62",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.23858/APa62.2024.3553",
+          "says": "Shows only dominance of the area."
+        }
+      ],
+      "status": "corrected",
+      "note": "A simplification, named in design_notes and dossier."
+    },
+    {
+      "id": "reichskrise-17",
+      "claim": "The agri decumates with Sumelocenna were given up around 260 before the Alamanni.",
+      "used_in": "spec.json (regions.sumelocenna)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Article Agri Decumates."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-18",
+      "claim": "The Heruli and Goths sacked Byzantium and Athens in the 260s.",
+      "used_in": "spec.json (regions.byzantion, athen, heruler)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Article Goths."
+        },
+        {
+          "title": "Dexippus Vindobonensis (?)",
+          "publisher": "Martin and Grusková, Wiener Studien 127",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1553/wst127s101",
+          "says": "Bibliographic check only."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Dated 267 or 268."
+    },
+    {
+      "id": "reichskrise-19",
+      "claim": "Palmyrene caravans went to Vologesias and Spasinou Charax.",
+      "used_in": "spec.json (borders palmyra-ktesiphon, regions.mesene)",
+      "sources": [
+        {
+          "title": "The Caravan Families of Palmyra",
+          "publisher": "Heidelberg University",
+          "kind": "scholarly",
+          "url": "https://prop.ub.uni-heidelberg.de/journals/dco/article/download/103976/106831",
+          "says": "Lists the inscriptions."
+        },
+        {
+          "title": "Ships of the Desert and Ships of the Sea",
+          "publisher": "Eivind Heldaas Seland, Harrassowitz",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.2307/j.ctvckq4s2",
+          "says": "Bibliographic check only."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Mostly 2nd century."
+    },
+    {
+      "id": "reichskrise-20",
+      "claim": "Egyptian grain still reached Rome in 270.",
+      "used_in": "spec.json (borders ostia-alex_rhakotis)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Article Palmyrene invasion of Egypt."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-21",
+      "claim": "Merchants trading with Britain set up altars to Nehalennia at the mouth of the Scheldt.",
+      "used_in": "spec.json (borders koeln-londinium)",
+      "sources": [
+        {
+          "title": "The Cult of Nehalennia in Colijnsplaat",
+          "publisher": "De Gruyter",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1515/urbrel.23149233",
+          "says": "Bibliographic check only."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Altars of the late 2nd and early 3rd century."
+    },
+    {
+      "id": "reichskrise-22",
+      "claim": "The Via Egnatia ran from Dyrrhachium to Byzantium.",
+      "used_in": "spec.json (borders byzantion-dyrrhachion)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Article Via Egnatia."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "reichskrise-23",
+      "claim": "A Roman amber route ran from the Baltic to Aquileia by way of Carnuntum.",
+      "used_in": "spec.json (borders carnuntum-aestier)",
+      "sources": [
+        {
+          "title": "Aurelian and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Aurelian",
+          "says": "Article Amber Road."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Trade had declined by the later 3rd century."
+    },
+    {
+      "id": "reichskrise-24",
+      "claim": "Vaballathus took the title Augustus only in 272.",
+      "used_in": "dossier.md (Seiten, Bündnisse)",
+      "sources": [
+        {
+          "title": "Vaballathus",
+          "publisher": "Portable Antiquities Scheme, British Museum",
+          "kind": "encyclopedia",
+          "url": "https://finds.org.uk/romancoins/emperors/emperor/id/70",
+          "says": "Dates the title Augustus to 272."
+        }
+      ],
+      "status": "corrected",
+      "note": "The dossier had said 271."
+    },
+    {
+      "id": "reichskrise-25",
+      "claim": "Domitianus rose against Tetricus in 271 and struck coins at Trier.",
+      "used_in": "dossier.md (Hinweise)",
+      "sources": [
+        {
+          "title": "MER-RIC, the year 271",
+          "publisher": "RIC V.1/2 Online, Maison de l’Orient, Lyon",
+          "kind": "scholarly",
+          "url": "https://ric.mom.fr/en/info/hist2",
+          "says": "Names two coins of the Trier mint."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Not shown on the map."
+    }
+  ]
+}

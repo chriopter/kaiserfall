@@ -91,7 +91,7 @@ done('films: data, rights, sources');
 check(L.normalise(null) === null && L.normalise({}) === null && L.normalise({ briefing: {}, facts: [' '] }) === null, 'no content normalises to null');
 const tiny = L.normalise({ closing: 'Ende.', facts: ['F', '', 3] });
 check(tiny && tiny.closing[0] === 'Ende.' && tiny.facts.length === 1 && tiny.briefing === null, 'a sparse story is made safe');
-for (const info of MAPS.filter(m => m.sides)) {
+for (const info of FILMS.filter(m => m.sides)) {
   const s = L.normalise(json(info.id + '/story.json'));
   check(s.briefing.facts.length === 3 && s.briefing.facts.every(f => f.length <= 110) && s.briefing.situation.join(' ').length <= 330 && s.briefing.sides.every(x => x.line.length <= 50 && x.short.length <= 22), info.id + ': the briefing is short');
   { const map = await loadMap(info.id), powers = map.sides.filter(x => !x.neutral); check(s.briefing.sides.map(x => x.id).join() === powers.map(x => x.id).join() && powers.every(x => map.start.some(h => map.sides[h[1]].id === x.id)), info.id + ': the briefing’s powers are the map’s sides, in the order of the seats, and each holds land'); }

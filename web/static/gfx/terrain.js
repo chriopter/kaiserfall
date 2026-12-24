@@ -30,7 +30,7 @@ import { groundOf, layers } from '../maps/relief.js?v=1';
 
 // the maps that lie somewhere on earth; a fictional one with a `theme` has its land drawn for it (tools/build_fiction.py); any
 // other (the tutorial's) is drawn from its cells
-const REAL = ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'kosovo', 'bauernkrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'emukrieg'];
+const REAL = ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'streitende', 'alexander', 'hammurabi', 'kadesch', 'reichskrise', 'maurya', 'heraclius', 'kreuzzug', 'nordamerika', 'kosovo', 'bauernkrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'emukrieg'];
 /** the real land under a map (tools/build_ground.py): {land: how much of each texel, high: 0..1} in the size of the fields;
  *  near, far: the textures of the board's paint and of the world around it (null: the whole earth); shore(u, v): the fine
  *  coast, 0..255, 128 on the line; coast, light: the same picture as numbers, nw x nh; or null without the pictures.

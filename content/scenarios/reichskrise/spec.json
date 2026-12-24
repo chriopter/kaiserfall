@@ -1,0 +1,2607 @@
+{
+  "id": "reichskrise",
+  "version": 1,
+  "title": "Drei Kaiser, ein Reich",
+  "war": {
+    "name": "Reichskrise",
+    "from": "271 n. Chr.",
+    "to": "274 n. Chr.",
+    "start_situation": "Frühjahr 271: Aurelian kämpft in Norditalien gegen die Juthungen, in Köln wird Tetricus nach dem Mord an Victorinus Kaiser des Gallischen Sonderreichs, Palmyra hält Ägypten und rückt bis Ankyra vor"
+  },
+  "window": {
+    "west": -10.2,
+    "east": 51.5,
+    "south": 23.6,
+    "north": 56.2
+  },
+  "design_notes": [
+    "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und Fernwege mit sea: true); was dort nicht steht, ist nicht benachbart.",
+    "Ausgangslage ist das Frühjahr 271: Placentia ist verloren, Fanum noch nicht geschlagen, Tetricus gerade erhoben, Ankyra in palmyrenischer Hand. Die genaue Reihenfolge dieser Monate ist unsicher; der Fall Ankyras kann einige Wochen später liegen.",
+    "Vereinfachung: Alamannen, Juthungen, Semnonen und Markomannen sind zu einer Macht zusammengefasst. Es gab keinen gemeinsamen König; die Quellen geben den Angreifern von 271 alle drei Namen.",
+    "Vereinfachung: Terwingen, Greutungen und Heruler sind als Goten zusammengefasst; die Namen Terwingen und Greutungen sind erst ab 291 und im 4. Jahrhundert sicher bezeugt. Tyras war um 269/270 zerstört und danach unter gotischem Einfluss wieder bewohnt; als Stadt der Goten vertritt es die Dnistermündung.",
+    "Vereinfachung: Sumelocenna steht für das ganze Dekumatland. Die Römer hatten die Stadt um 260 geräumt.",
+    "Wer Nisibis und Nordmesopotamien 271 hielt, ist unsicher. Die Karte gibt sie Palmyra, weil Odaenathus sie zurückgewonnen hatte.",
+    "Lykien und Pamphylien, Pontus, Kyrene und Mauretania Tingitana beginnen unabhängig, weil für 271 kein Herr sicher belegt ist. Iberien, Kolchis und das Bosporanische Reich hatten eigene Könige.",
+    "Bündnisse gibt es nicht: Für 271 ist zwischen den Mächten keines belegt.",
+    "Städte mit eigenem Bonus sind runde Gebiete. Rom (Stadt und Häfen) und Alexandria (Königsviertel und Rhakotis) sind Großstädte aus zwei Hälften.",
+    "Städte sind viel größer gezeichnet als in Wirklichkeit. Einige Punkte sind verschoben, damit die Kreise an Land liegen: Byzantion nach Westen, Alexandria nach Süden, Tyras und Karthago ins Binnenland, Rom nach Norden. Ostia und Portus liegen auf der Karte südöstlich statt südwestlich von Rom.",
+    "Die Truppenstärken und Boni sind nach Probepartien der Computer angepasst und keine Heereszahlen.",
+    "'points', 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Es sind Spielflächen und keine vermessenen Grenzen."
+  ],
+  "options": {
+    "landCells": 3560,
+    "reachKm": 190,
+    "mountainCost": 4,
+    "island": 1.5,
+    "tight": true
+  },
+  "sides": [
+    {
+      "id": "rom",
+      "name": "Rom",
+      "colour": "#b03a2e",
+      "leader": "Kaiser Aurelian",
+      "human": true
+    },
+    {
+      "id": "gallien",
+      "name": "Gallisches Sonderreich",
+      "colour": "#2b62b8",
+      "leader": "Kaiser Tetricus, Nachfolger des ermordeten Victorinus",
+      "human": false
+    },
+    {
+      "id": "palmyra",
+      "name": "Palmyra",
+      "colour": "#8e4bb0",
+      "leader": "Zenobia für ihren Sohn Vaballathus; Feldherr Zabdas",
+      "human": false
+    },
+    {
+      "id": "sassaniden",
+      "name": "Sassaniden",
+      "colour": "#e3b82e",
+      "leader": "Großkönig Hormizd I.",
+      "human": false
+    },
+    {
+      "id": "goten",
+      "name": "Goten",
+      "colour": "#2f8f4e",
+      "leader": "Cannabaudes",
+      "human": false
+    },
+    {
+      "id": "germanen",
+      "name": "Alamannen und Juthungen",
+      "colour": "#73b7e2",
+      "leader": "Heerführer ohne überlieferte Namen",
+      "human": false
+    },
+    {
+      "id": "neutral",
+      "name": "Unabhängige",
+      "colour": "#8a8478",
+      "leader": "",
+      "human": false,
+      "neutral": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "rom",
+      "name": "Rom",
+      "bonus": 5
+    },
+    {
+      "id": "alexandria",
+      "name": "Alexandria",
+      "bonus": 5
+    },
+    {
+      "id": "koeln",
+      "name": "Köln",
+      "bonus": 2
+    },
+    {
+      "id": "lugdunum",
+      "name": "Lugdunum",
+      "bonus": 1
+    },
+    {
+      "id": "karthago",
+      "name": "Karthago",
+      "bonus": 2
+    },
+    {
+      "id": "mediolanum",
+      "name": "Mediolanum",
+      "bonus": 2
+    },
+    {
+      "id": "sirmium",
+      "name": "Sirmium",
+      "bonus": 2
+    },
+    {
+      "id": "byzantion",
+      "name": "Byzantion",
+      "bonus": 2
+    },
+    {
+      "id": "antiochia",
+      "name": "Antiochia",
+      "bonus": 2
+    },
+    {
+      "id": "palmyra",
+      "name": "Palmyra",
+      "bonus": 2
+    },
+    {
+      "id": "ktesiphon",
+      "name": "Ktesiphon",
+      "bonus": 2
+    },
+    {
+      "id": "sumelocenna",
+      "name": "Sumelocenna",
+      "bonus": 1
+    },
+    {
+      "id": "tyras",
+      "name": "Tyras",
+      "bonus": 1
+    },
+    {
+      "id": "britbelg",
+      "name": "Britannien und Belgica",
+      "bonus": 3
+    },
+    {
+      "id": "gallien",
+      "name": "Gallien",
+      "bonus": 2
+    },
+    {
+      "id": "hispanien",
+      "name": "Hispanien",
+      "bonus": 2
+    },
+    {
+      "id": "italien",
+      "name": "Italien",
+      "bonus": 3
+    },
+    {
+      "id": "afrika",
+      "name": "Afrika",
+      "bonus": 2
+    },
+    {
+      "id": "donau",
+      "name": "Alpen und Pannonien",
+      "bonus": 2
+    },
+    {
+      "id": "dakien",
+      "name": "Dakien und Mösien",
+      "bonus": 2
+    },
+    {
+      "id": "griechenland",
+      "name": "Griechenland und Thrakien",
+      "bonus": 2
+    },
+    {
+      "id": "kleinasien",
+      "name": "Kleinasien",
+      "bonus": 3
+    },
+    {
+      "id": "syrien",
+      "name": "Syrien und Arabien",
+      "bonus": 2
+    },
+    {
+      "id": "aegypten",
+      "name": "Ägypten und Kyrene",
+      "bonus": 2
+    },
+    {
+      "id": "iran",
+      "name": "Mesopotamien und Iran",
+      "bonus": 3
+    },
+    {
+      "id": "kaukasus",
+      "name": "Armenien und Kaukasus",
+      "bonus": 2
+    },
+    {
+      "id": "germanien",
+      "name": "Germanien",
+      "bonus": 2
+    },
+    {
+      "id": "vandalen",
+      "name": "Länder jenseits der Donau",
+      "bonus": 2
+    },
+    {
+      "id": "skythien",
+      "name": "Skythien",
+      "bonus": 2
+    }
+  ],
+  "regions": [
+    {
+      "id": "rom_stadt",
+      "name": "Rom (Forum und Palatin)",
+      "lon": 11.8,
+      "lat": 43.05,
+      "group": "rom",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Hauptstadt und Sitz des Senats; 271 begann Aurelian die neue Mauer.",
+      "city": "rom",
+      "cityRadius": 5.8
+    },
+    {
+      "id": "ostia",
+      "name": "Ostia und Portus",
+      "lon": 13.2,
+      "lat": 42.2,
+      "group": "rom",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Häfen Roms an der Tibermündung; hier landete das Getreide aus Afrika und Ägypten.",
+      "city": "rom",
+      "cityRadius": 5.8
+    },
+    {
+      "id": "alex_brucheion",
+      "name": "Alexandria (Brucheion)",
+      "lon": 30.7,
+      "lat": 30.3,
+      "group": "alexandria",
+      "holder": "palmyra",
+      "strength": 3,
+      "note": "Königsviertel im Osten der Stadt; in den Kämpfen dieser Jahre schwer beschädigt.",
+      "city": "hellas"
+    },
+    {
+      "id": "alex_rhakotis",
+      "name": "Alexandria (Rhakotis)",
+      "lon": 29.3,
+      "lat": 30.3,
+      "group": "alexandria",
+      "holder": "palmyra",
+      "strength": 3,
+      "note": "Ägyptisches Viertel im Westen mit dem Serapeum.",
+      "city": "hellas"
+    },
+    {
+      "id": "koeln",
+      "name": "Köln",
+      "lon": 6.9,
+      "lat": 51.0,
+      "group": "koeln",
+      "holder": "gallien",
+      "strength": 4,
+      "note": "Colonia Agrippina, Residenz der gallischen Kaiser; Anfang 271 wurde Victorinus hier ermordet.",
+      "city": "rom",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "lugdunum",
+      "name": "Lugdunum",
+      "lon": 4.7,
+      "lat": 45.8,
+      "group": "lugdunum",
+      "holder": "gallien",
+      "strength": 3,
+      "note": "Lyon, die alte Hauptstadt der gallischen Provinzen an Rhone und Saône.",
+      "city": "rom",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "karthago",
+      "name": "Karthago",
+      "lon": 9.5,
+      "lat": 36.5,
+      "group": "karthago",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Zweitgrößte Stadt des Westens; Afrika versorgte Rom mit Getreide und Öl.",
+      "city": "rom",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "mediolanum",
+      "name": "Mediolanum",
+      "lon": 9.3,
+      "lat": 45.4,
+      "group": "mediolanum",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Mailand, Standort der Reiterei, die Aurelian vor seiner Erhebung befehligte.",
+      "city": "rom",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "sirmium",
+      "name": "Sirmium",
+      "lon": 19.6,
+      "lat": 44.9,
+      "group": "sirmium",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Kaiserlicher Stützpunkt an der Save; hier starb Claudius Gothicus 270 an der Seuche, und hier riefen die Truppen Aurelian aus.",
+      "city": "rom"
+    },
+    {
+      "id": "byzantion",
+      "name": "Byzantion",
+      "lon": 27.6,
+      "lat": 41.7,
+      "group": "byzantion",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Festung am Bosporus; Goten und Heruler hatten sie wenige Jahre zuvor geplündert.",
+      "city": "hellas",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "antiochia",
+      "name": "Antiochia",
+      "lon": 36.6,
+      "lat": 36.4,
+      "group": "antiochia",
+      "holder": "palmyra",
+      "strength": 6,
+      "note": "Größte Stadt Syriens; die Münzstätte prägte für Aurelian und Vaballathus zugleich.",
+      "city": "orient"
+    },
+    {
+      "id": "palmyra",
+      "name": "Palmyra",
+      "lon": 38.7,
+      "lat": 34.4,
+      "group": "palmyra",
+      "holder": "palmyra",
+      "strength": 9,
+      "note": "Oasenstadt der Karawanen, seit dem Tod des Odaenathus von Zenobia regiert.",
+      "city": "orient"
+    },
+    {
+      "id": "ktesiphon",
+      "name": "Ktesiphon",
+      "lon": 44.5,
+      "lat": 33.1,
+      "group": "ktesiphon",
+      "holder": "sassaniden",
+      "strength": 19,
+      "note": "Residenz der Sassaniden am Tigris; Odaenathus stand zweimal vor ihren Mauern.",
+      "city": "persien"
+    },
+    {
+      "id": "sumelocenna",
+      "name": "Sumelocenna (Dekumatland)",
+      "lon": 9.0,
+      "lat": 48.6,
+      "group": "sumelocenna",
+      "holder": "germanen",
+      "strength": 17,
+      "note": "Römerstadt am Neckar im Land zwischen Rhein und Limes, um 260 geräumt und von Alamannen besetzt.",
+      "city": "rom",
+      "cityRadius": 3.7
+    },
+    {
+      "id": "tyras",
+      "name": "Tyras",
+      "lon": 29.9,
+      "lat": 46.9,
+      "group": "tyras",
+      "holder": "goten",
+      "strength": 17,
+      "note": "Griechische Hafenstadt am Dnister, zuletzt mit römischer Garnison; an der Mündung sammelte sich die Flotte der Goten.",
+      "city": "hellas",
+      "cityRadius": 3.7
+    },
+    {
+      "id": "eboracum",
+      "name": "Eboracum",
+      "lon": -1.6,
+      "lat": 54.0,
+      "group": "britbelg",
+      "holder": "gallien",
+      "strength": 2,
+      "note": "York, Legionslager und Hauptort Niederbritanniens; Britannien erkannte die gallischen Kaiser an."
+    },
+    {
+      "id": "londinium",
+      "name": "Londinium",
+      "lon": -1.3,
+      "lat": 51.8,
+      "group": "britbelg",
+      "holder": "gallien",
+      "strength": 2,
+      "note": "London, Hauptort Oberbritanniens."
+    },
+    {
+      "id": "bataver",
+      "name": "Niedergermanien",
+      "lon": 5.2,
+      "lat": 52.2,
+      "group": "britbelg",
+      "holder": "gallien",
+      "strength": 2,
+      "note": "Rheindelta der Bataver und Cananefaten; der Limes am Niederrhein war seit etwa 260 schwach besetzt."
+    },
+    {
+      "id": "belgica",
+      "name": "Belgica (Trier)",
+      "lon": 4.3,
+      "lat": 49.5,
+      "group": "britbelg",
+      "holder": "gallien",
+      "strength": 3,
+      "note": "Augusta Treverorum und Durocortorum; Tetricus verlegte den Hof nach Trier.",
+      "weight": 0.9
+    },
+    {
+      "id": "mogontiacum",
+      "name": "Mogontiacum",
+      "lon": 7.1,
+      "lat": 48.6,
+      "group": "britbelg",
+      "holder": "gallien",
+      "strength": 3,
+      "note": "Mainz, Hauptlager Obergermaniens; hier starb 269 Postumus durch die eigenen Soldaten.",
+      "points": [
+        [
+          7.0,
+          47.6
+        ]
+      ]
+    },
+    {
+      "id": "lutetia",
+      "name": "Lutetia",
+      "lon": 1.4,
+      "lat": 48.4,
+      "group": "gallien",
+      "holder": "gallien",
+      "strength": 2,
+      "note": "Paris und das Land an der Seine."
+    },
+    {
+      "id": "aremorica",
+      "name": "Aremorica",
+      "lon": -2.5,
+      "lat": 48.0,
+      "group": "gallien",
+      "holder": "gallien",
+      "strength": 2,
+      "note": "Bretagne mit den Häfen zum Kanal."
+    },
+    {
+      "id": "burdigala",
+      "name": "Burdigala",
+      "lon": 0.0,
+      "lat": 45.4,
+      "group": "gallien",
+      "holder": "gallien",
+      "strength": 3,
+      "note": "Bordeaux, Sitz des Statthalters von Aquitanien; hier nahm Tetricus den Purpur an."
+    },
+    {
+      "id": "narbo",
+      "name": "Narbo",
+      "lon": 2.2,
+      "lat": 43.6,
+      "group": "gallien",
+      "holder": "gallien",
+      "strength": 2,
+      "note": "Westlicher Teil der Narbonensis, zwischen Gallien und Rom umkämpft."
+    },
+    {
+      "id": "arelate",
+      "name": "Arelate",
+      "lon": 5.6,
+      "lat": 44.0,
+      "group": "gallien",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Arles und das Rhonetal; Placidianus besetzte das Land für Claudius Gothicus."
+    },
+    {
+      "id": "tarraco",
+      "name": "Tarraconensis",
+      "lon": -0.9,
+      "lat": 41.3,
+      "group": "hispanien",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Tarragona; Germanen hatten die Stadt um 260 verwüstet. Hispanien erkannte Victorinus und Tetricus nicht an."
+    },
+    {
+      "id": "gallaecia",
+      "name": "Gallaecia",
+      "lon": -6.6,
+      "lat": 42.3,
+      "group": "hispanien",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Nordwesten mit der Legion von León und Goldbergwerken."
+    },
+    {
+      "id": "lusitania",
+      "name": "Lusitanien",
+      "lon": -7.2,
+      "lat": 39.1,
+      "group": "hispanien",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Provinz um Augusta Emerita, das heutige Mérida."
+    },
+    {
+      "id": "baetica",
+      "name": "Baetica",
+      "lon": -4.4,
+      "lat": 37.9,
+      "group": "hispanien",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Tal des Guadalquivir mit Corduba, Hispalis und Gades; Öl für Rom."
+    },
+    {
+      "id": "venetia",
+      "name": "Aquileia",
+      "lon": 12.3,
+      "lat": 46.0,
+      "group": "italien",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Handelsstadt an der Adria und Endpunkt der Bernsteinstraße."
+    },
+    {
+      "id": "etrurien",
+      "name": "Placentia und Etrurien",
+      "lon": 10.9,
+      "lat": 44.0,
+      "group": "italien",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Bei Placentia schlugen die Juthungen Aurelian, bei Fanum am Metaurus verloren sie.",
+      "points": [
+        [
+          10.1,
+          44.5
+        ]
+      ]
+    },
+    {
+      "id": "kampanien",
+      "name": "Kampanien",
+      "lon": 14.9,
+      "lat": 41.0,
+      "group": "italien",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Neapolis, Capua und der alte Getreidehafen Puteoli.",
+      "weight": 1.6,
+      "points": [
+        [
+          15.5,
+          40.4
+        ],
+        [
+          15.2,
+          40.9
+        ]
+      ]
+    },
+    {
+      "id": "apulien",
+      "name": "Apulien",
+      "lon": 16.8,
+      "lat": 40.7,
+      "group": "italien",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Ende der Via Appia in Brundisium.",
+      "weight": 1.5,
+      "points": [
+        [
+          16.0,
+          41.4
+        ]
+      ]
+    },
+    {
+      "id": "sizilien",
+      "name": "Sizilien und Bruttium",
+      "lon": 14.4,
+      "lat": 37.6,
+      "group": "italien",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Getreideinsel mit Syrakus und die Stiefelspitze.",
+      "points": [
+        [
+          16.3,
+          39.0
+        ]
+      ]
+    },
+    {
+      "id": "sardinien",
+      "name": "Sardinien und Korsika",
+      "lon": 9.0,
+      "lat": 40.1,
+      "group": "italien",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Inselprovinz auf dem Seeweg nach Westen.",
+      "points": [
+        [
+          9.1,
+          42.2
+        ]
+      ]
+    },
+    {
+      "id": "tingitana",
+      "name": "Mauretania Tingitana",
+      "lon": -5.6,
+      "lat": 34.7,
+      "group": "afrika",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Kleine Provinz um Tingis und Volubilis; wem sie 271 folgte, ist nicht überliefert.",
+      "points": [
+        [
+          -3.2,
+          34.6
+        ]
+      ]
+    },
+    {
+      "id": "caesariensis",
+      "name": "Mauretania Caesariensis",
+      "lon": 2.0,
+      "lat": 35.9,
+      "group": "afrika",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Küstenprovinz, in der seit den 250er Jahren Bergstämme aufstanden.",
+      "points": [
+        [
+          -0.8,
+          35.2
+        ],
+        [
+          4.0,
+          36.2
+        ]
+      ]
+    },
+    {
+      "id": "numidia",
+      "name": "Numidia",
+      "lon": 6.3,
+      "lat": 35.6,
+      "group": "afrika",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Lambaesis, Lager der einzigen Legion Afrikas."
+    },
+    {
+      "id": "byzacena",
+      "name": "Hadrumetum und Thysdrus",
+      "lon": 9.6,
+      "lat": 34.4,
+      "group": "afrika",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Olivenland im heutigen Mitteltunesien.",
+      "points": [
+        [
+          10.8,
+          33.2
+        ]
+      ]
+    },
+    {
+      "id": "tripolitania",
+      "name": "Leptis Magna",
+      "lon": 13.6,
+      "lat": 32.2,
+      "group": "afrika",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Drei Städte an der Syrte, Ende der Wege durch die Sahara."
+    },
+    {
+      "id": "raetia",
+      "name": "Raetia",
+      "lon": 11.0,
+      "lat": 47.9,
+      "group": "donau",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Augusta Vindelicum; hier zogen die Juthungen nach Italien.",
+      "points": [
+        [
+          9.6,
+          46.9
+        ]
+      ]
+    },
+    {
+      "id": "noricum",
+      "name": "Noricum",
+      "lon": 14.2,
+      "lat": 47.3,
+      "group": "donau",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Virunum und Lauriacum zwischen Alpen und Donau."
+    },
+    {
+      "id": "carnuntum",
+      "name": "Carnuntum",
+      "lon": 16.7,
+      "lat": 47.6,
+      "group": "donau",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Hauptort Oberpannoniens an der Donau, Kreuzung der Bernsteinstraße."
+    },
+    {
+      "id": "aquincum",
+      "name": "Aquincum",
+      "lon": 18.9,
+      "lat": 47.0,
+      "group": "donau",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Budapest, Hauptort Niederpannoniens; 270/271 fielen hier Vandalen ein."
+    },
+    {
+      "id": "dalmatien",
+      "name": "Dalmatien",
+      "lon": 17.0,
+      "lat": 43.9,
+      "group": "donau",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Salona und die Bergwerke; Aurelian führte dalmatische Reiter."
+    },
+    {
+      "id": "dakien",
+      "name": "Dakien",
+      "lon": 23.6,
+      "lat": 46.2,
+      "group": "dakien",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Apulum und Napoca; Aurelian gab die Provinz zwischen 271 und 275 auf."
+    },
+    {
+      "id": "romula",
+      "name": "Dacia Inferior",
+      "lon": 24.2,
+      "lat": 44.7,
+      "group": "dakien",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Romula am Olt, das offene Vorland der Donau."
+    },
+    {
+      "id": "viminacium",
+      "name": "Viminacium und Naissus",
+      "lon": 21.7,
+      "lat": 43.5,
+      "group": "dakien",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Obermösien; bei Naissus siegte Claudius 269 über die Goten."
+    },
+    {
+      "id": "novae",
+      "name": "Novae",
+      "lon": 25.7,
+      "lat": 43.2,
+      "group": "dakien",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Untermösien mit dem Legionslager an der Donau."
+    },
+    {
+      "id": "tomis",
+      "name": "Tomis",
+      "lon": 28.1,
+      "lat": 44.6,
+      "group": "dakien",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Griechische Städte am Schwarzen Meer, das erste Ziel der Goten."
+    },
+    {
+      "id": "philippopolis",
+      "name": "Philippopolis",
+      "lon": 24.6,
+      "lat": 42.0,
+      "group": "griechenland",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Plovdiv, von den Goten unter Kniva 250 erobert."
+    },
+    {
+      "id": "thessalonike",
+      "name": "Thessalonike",
+      "lon": 22.6,
+      "lat": 40.9,
+      "group": "griechenland",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Hafen Makedoniens, 268/269 von den Goten vergeblich belagert."
+    },
+    {
+      "id": "dyrrhachion",
+      "name": "Dyrrhachion",
+      "lon": 20.3,
+      "lat": 40.7,
+      "group": "griechenland",
+      "holder": "rom",
+      "strength": 1,
+      "note": "Durrës, der Anfang der Via Egnatia; dazu Epirus.",
+      "points": [
+        [
+          20.7,
+          39.4
+        ]
+      ]
+    },
+    {
+      "id": "athen",
+      "name": "Athen und Korinth",
+      "lon": 22.6,
+      "lat": 38.2,
+      "group": "griechenland",
+      "holder": "rom",
+      "strength": 2,
+      "note": "267 von Herulern geplündert; der Geschichtsschreiber Dexippos führte den Widerstand."
+    },
+    {
+      "id": "ephesos",
+      "name": "Ephesos",
+      "lon": 28.0,
+      "lat": 38.4,
+      "group": "kleinasien",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Hauptstadt der Provinz Asia; Goten hatten den Artemistempel geplündert."
+    },
+    {
+      "id": "nikomedia",
+      "name": "Nikomedia",
+      "lon": 30.4,
+      "lat": 40.4,
+      "group": "kleinasien",
+      "holder": "rom",
+      "strength": 2,
+      "note": "Bithynien; Chalkedon wies die Palmyrener ab, sobald Aurelian als Kaiser bekannt war."
+    },
+    {
+      "id": "ankyra",
+      "name": "Ankyra",
+      "lon": 33.0,
+      "lat": 39.6,
+      "group": "kleinasien",
+      "holder": "palmyra",
+      "strength": 4,
+      "note": "Ankara, der äußerste Punkt des palmyrenischen Vorstoßes."
+    },
+    {
+      "id": "side",
+      "name": "Side",
+      "lon": 31.3,
+      "lat": 37.3,
+      "group": "kleinasien",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Lykien und Pamphylien; ob Palmyra hier herrschte, ist unsicher.",
+      "points": [
+        [
+          29.8,
+          37.0
+        ]
+      ]
+    },
+    {
+      "id": "tarsos",
+      "name": "Tarsos",
+      "lon": 34.2,
+      "lat": 37.2,
+      "group": "kleinasien",
+      "holder": "palmyra",
+      "strength": 4,
+      "note": "Kilikien mit der Pforte durch den Taurus; Zypern gehört dazu.",
+      "points": [
+        [
+          33.2,
+          35.1
+        ]
+      ]
+    },
+    {
+      "id": "kaisareia",
+      "name": "Kaisareia und Tyana",
+      "lon": 36.0,
+      "lat": 38.7,
+      "group": "kleinasien",
+      "holder": "palmyra",
+      "strength": 3,
+      "note": "Kappadokien; Schapur I. eroberte Kaisareia 260, Tyana fiel 272 an Aurelian."
+    },
+    {
+      "id": "trapezunt",
+      "name": "Trapezunt",
+      "lon": 37.6,
+      "lat": 40.6,
+      "group": "kleinasien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Hafen am Schwarzen Meer, in den 250er Jahren von den Boranern geplündert; 271 ist kein Herr sicher belegt.",
+      "points": [
+        [
+          35.6,
+          41.3
+        ]
+      ]
+    },
+    {
+      "id": "emesa",
+      "name": "Emesa",
+      "lon": 36.3,
+      "lat": 33.8,
+      "group": "syrien",
+      "holder": "palmyra",
+      "strength": 4,
+      "note": "Homs und Phönizien mit Berytos und Damaskus; bei Emesa verlor Zenobia 272 die Entscheidung."
+    },
+    {
+      "id": "caesarea",
+      "name": "Caesarea",
+      "lon": 35.0,
+      "lat": 31.6,
+      "group": "syrien",
+      "holder": "palmyra",
+      "strength": 4,
+      "note": "Hauptort von Syria Palaestina.",
+      "weight": 1.4,
+      "points": [
+        [
+          35.0,
+          32.4
+        ]
+      ]
+    },
+    {
+      "id": "bostra",
+      "name": "Bostra",
+      "lon": 36.8,
+      "lat": 31.6,
+      "group": "syrien",
+      "holder": "palmyra",
+      "strength": 4,
+      "note": "Hauptstadt der Provinz Arabia; Palmyra nahm sie 270 ein.",
+      "points": [
+        [
+          36.0,
+          30.2
+        ]
+      ]
+    },
+    {
+      "id": "edessa",
+      "name": "Edessa",
+      "lon": 39.0,
+      "lat": 37.2,
+      "group": "syrien",
+      "holder": "palmyra",
+      "strength": 5,
+      "note": "Osrhoene; bei Edessa geriet Kaiser Valerian 260 in Gefangenschaft."
+    },
+    {
+      "id": "pelusion",
+      "name": "Pelusion und Memphis",
+      "lon": 31.9,
+      "lat": 29.9,
+      "group": "aegypten",
+      "holder": "palmyra",
+      "strength": 3,
+      "note": "Ostdelta und Memphis; bei Babylon unterlag Tenagino Probus 270 den Palmyrenern und nahm sich das Leben.",
+      "points": [
+        [
+          33.2,
+          30.6
+        ]
+      ]
+    },
+    {
+      "id": "oxyrhynchos",
+      "name": "Oxyrhynchos",
+      "lon": 30.8,
+      "lat": 27.8,
+      "group": "aegypten",
+      "holder": "palmyra",
+      "strength": 1,
+      "note": "Mittelägypten; Papyri datieren hier nach Aurelian und Vaballathus zugleich."
+    },
+    {
+      "id": "koptos",
+      "name": "Koptos",
+      "lon": 32.6,
+      "lat": 26.0,
+      "group": "aegypten",
+      "holder": "palmyra",
+      "strength": 1,
+      "note": "Oberägypten; Wüstenstraßen zu den Häfen am Roten Meer."
+    },
+    {
+      "id": "blemmyer",
+      "name": "Blemmyer",
+      "lon": 33.6,
+      "lat": 24.3,
+      "group": "aegypten",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Nomaden südlich der Grenze, die Oberägypten mehrfach überfielen."
+    },
+    {
+      "id": "kyrene",
+      "name": "Kyrene",
+      "lon": 21.8,
+      "lat": 32.4,
+      "group": "aegypten",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Fünf griechische Städte in Libyen; Tenagino Probus kämpfte hier kurz vor 270 gegen die Marmariden."
+    },
+    {
+      "id": "nisibis",
+      "name": "Nisibis",
+      "lon": 41.6,
+      "lat": 37.0,
+      "group": "iran",
+      "holder": "palmyra",
+      "strength": 5,
+      "note": "Festung in Nordmesopotamien; Odaenathus gewann sie von Schapur I. zurück. Wer sie 271 hielt, ist unsicher."
+    },
+    {
+      "id": "adiabene",
+      "name": "Adiabene und Hatra",
+      "lon": 43.6,
+      "lat": 36.0,
+      "group": "iran",
+      "holder": "sassaniden",
+      "strength": 10,
+      "note": "Land am oberen Tigris; Hatra fiel um 240 an die Sassaniden und lag seitdem wüst.",
+      "points": [
+        [
+          43.9,
+          35.1
+        ]
+      ]
+    },
+    {
+      "id": "mesene",
+      "name": "Mesene",
+      "lon": 47.2,
+      "lat": 31.0,
+      "group": "iran",
+      "holder": "sassaniden",
+      "strength": 8,
+      "note": "Charax am Persischen Golf; über seine Häfen lief Palmyras Handel mit Indien.",
+      "points": [
+        [
+          45.7,
+          31.9
+        ]
+      ]
+    },
+    {
+      "id": "susa",
+      "name": "Chusistan",
+      "lon": 49.0,
+      "lat": 32.1,
+      "group": "iran",
+      "holder": "sassaniden",
+      "strength": 8,
+      "note": "Gundischapur, wo Schapur I. Gefangene aus Antiochia ansiedelte."
+    },
+    {
+      "id": "medien",
+      "name": "Medien",
+      "lon": 48.2,
+      "lat": 34.9,
+      "group": "iran",
+      "holder": "sassaniden",
+      "strength": 8,
+      "note": "Ekbatana an der Straße ins Hochland.",
+      "points": [
+        [
+          46.7,
+          34.3
+        ]
+      ]
+    },
+    {
+      "id": "atropatene",
+      "name": "Atropatene",
+      "lon": 46.6,
+      "lat": 37.4,
+      "group": "iran",
+      "holder": "sassaniden",
+      "strength": 8,
+      "note": "Aserbaidschan mit Ganzak."
+    },
+    {
+      "id": "armenien",
+      "name": "Armenien",
+      "lon": 43.6,
+      "lat": 39.6,
+      "group": "kaukasus",
+      "holder": "sassaniden",
+      "strength": 10,
+      "note": "Seit etwa 252 unter sassanidischen Prinzen; Hormizd war hier vor seiner Krönung König."
+    },
+    {
+      "id": "iberien",
+      "name": "Iberien",
+      "lon": 45.0,
+      "lat": 41.6,
+      "group": "kaukasus",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Königreich um Mzcheta, von Schapur I. als Teil seines Reichs genannt."
+    },
+    {
+      "id": "lasika",
+      "name": "Kolchis",
+      "lon": 42.0,
+      "lat": 42.3,
+      "group": "kaukasus",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Lasen an der Ostküste des Schwarzen Meeres mit dem Kastell Pityus."
+    },
+    {
+      "id": "franken",
+      "name": "Franken am Niederrhein",
+      "lon": 8.3,
+      "lat": 52.0,
+      "group": "germanien",
+      "holder": "neutral",
+      "strength": 4,
+      "note": "Stämme am rechten Niederrhein, die in den 250er Jahren bis Hispanien zogen.",
+      "weight": 1.1
+    },
+    {
+      "id": "alamannen",
+      "name": "Alamannen am Main",
+      "lon": 9.7,
+      "lat": 50.3,
+      "group": "germanien",
+      "holder": "germanen",
+      "strength": 11,
+      "note": "Germanische Verbände im früheren Limesgebiet."
+    },
+    {
+      "id": "juthungen",
+      "name": "Juthungen",
+      "lon": 11.9,
+      "lat": 49.4,
+      "group": "germanien",
+      "holder": "germanen",
+      "strength": 11,
+      "note": "Zwischen Altmühl und Donau; zogen 260 und 271 nach Italien."
+    },
+    {
+      "id": "semnonen",
+      "name": "Semnonen",
+      "lon": 12.7,
+      "lat": 52.2,
+      "group": "germanien",
+      "holder": "germanen",
+      "strength": 11,
+      "note": "Land an Havel und Spree; der Augsburger Siegesaltar setzt Semnonen und Juthungen gleich."
+    },
+    {
+      "id": "markomannen",
+      "name": "Markomannen",
+      "lon": 14.7,
+      "lat": 50.0,
+      "group": "germanien",
+      "holder": "germanen",
+      "strength": 11,
+      "note": "Böhmen; die Historia Augusta nennt den Einfall von 271 einen Markomannenkrieg."
+    },
+    {
+      "id": "quaden",
+      "name": "Quaden",
+      "lon": 18.0,
+      "lat": 49.0,
+      "group": "vandalen",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Nachbarn der Markomannen nördlich der pannonischen Donau."
+    },
+    {
+      "id": "vandalen",
+      "name": "Vandalen",
+      "lon": 20.8,
+      "lat": 49.7,
+      "group": "vandalen",
+      "holder": "neutral",
+      "strength": 5,
+      "note": "Fielen 270/271 in Pannonien ein und stellten nach dem Frieden Reiter für Rom.",
+      "points": [
+        [
+          17.5,
+          51.0
+        ]
+      ]
+    },
+    {
+      "id": "aestier",
+      "name": "Aestier",
+      "lon": 19.8,
+      "lat": 53.9,
+      "group": "vandalen",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Bernsteinküste an der Ostsee."
+    },
+    {
+      "id": "jazygen",
+      "name": "Jazygen",
+      "lon": 20.6,
+      "lat": 46.7,
+      "group": "vandalen",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Sarmatische Reiter in der Theißebene."
+    },
+    {
+      "id": "karpen",
+      "name": "Karpen",
+      "lon": 26.6,
+      "lat": 47.4,
+      "group": "skythien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Dakisches Volk östlich der Karpaten; Aurelian schlug es wenige Jahre später."
+    },
+    {
+      "id": "terwingen",
+      "name": "Terwingen",
+      "lon": 28.0,
+      "lat": 48.7,
+      "group": "skythien",
+      "holder": "goten",
+      "strength": 14,
+      "note": "Goten westlich des Dnister; Aurelian schlug ihren Führer Cannabaudes 271 jenseits der Donau."
+    },
+    {
+      "id": "greutungen",
+      "name": "Greutungen",
+      "lon": 32.3,
+      "lat": 48.8,
+      "group": "skythien",
+      "holder": "goten",
+      "strength": 14,
+      "note": "Goten östlich des Dnister in der Waldsteppe.",
+      "points": [
+        [
+          34.5,
+          48.6
+        ]
+      ]
+    },
+    {
+      "id": "olbia",
+      "name": "Olbia",
+      "lon": 32.8,
+      "lat": 46.9,
+      "group": "skythien",
+      "holder": "goten",
+      "strength": 14,
+      "note": "Reste einer griechischen Stadt am Bug, im 3. Jahrhundert von Goten verwüstet."
+    },
+    {
+      "id": "heruler",
+      "name": "Heruler",
+      "lon": 37.8,
+      "lat": 47.6,
+      "group": "skythien",
+      "holder": "goten",
+      "strength": 14,
+      "note": "Am Asowschen Meer; ihre Schiffe plünderten 267 Byzantion und Athen.",
+      "points": [
+        [
+          36.4,
+          48.1
+        ]
+      ]
+    },
+    {
+      "id": "bosporos",
+      "name": "Bosporanisches Reich",
+      "lon": 34.3,
+      "lat": 45.5,
+      "group": "skythien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Königreich um Pantikapaion; seine Schiffe trugen die Boraner und Goten über das Meer.",
+      "points": [
+        [
+          37.6,
+          45.3
+        ]
+      ]
+    }
+  ],
+  "borders": [
+    {
+      "a": "rom_stadt",
+      "b": "ostia"
+    },
+    {
+      "a": "rom_stadt",
+      "b": "etrurien"
+    },
+    {
+      "a": "ostia",
+      "b": "kampanien"
+    },
+    {
+      "a": "alex_brucheion",
+      "b": "alex_rhakotis"
+    },
+    {
+      "a": "alex_brucheion",
+      "b": "pelusion"
+    },
+    {
+      "a": "alex_brucheion",
+      "b": "oxyrhynchos"
+    },
+    {
+      "a": "alex_rhakotis",
+      "b": "oxyrhynchos"
+    },
+    {
+      "a": "koeln",
+      "b": "bataver"
+    },
+    {
+      "a": "koeln",
+      "b": "belgica"
+    },
+    {
+      "a": "koeln",
+      "b": "mogontiacum"
+    },
+    {
+      "a": "koeln",
+      "b": "franken"
+    },
+    {
+      "a": "lugdunum",
+      "b": "mogontiacum"
+    },
+    {
+      "a": "lugdunum",
+      "b": "lutetia"
+    },
+    {
+      "a": "lugdunum",
+      "b": "narbo"
+    },
+    {
+      "a": "lugdunum",
+      "b": "arelate"
+    },
+    {
+      "a": "karthago",
+      "b": "numidia"
+    },
+    {
+      "a": "karthago",
+      "b": "byzacena"
+    },
+    {
+      "a": "mediolanum",
+      "b": "venetia"
+    },
+    {
+      "a": "mediolanum",
+      "b": "etrurien"
+    },
+    {
+      "a": "sirmium",
+      "b": "aquincum"
+    },
+    {
+      "a": "sirmium",
+      "b": "dalmatien"
+    },
+    {
+      "a": "sirmium",
+      "b": "viminacium"
+    },
+    {
+      "a": "sirmium",
+      "b": "jazygen"
+    },
+    {
+      "a": "byzantion",
+      "b": "novae"
+    },
+    {
+      "a": "byzantion",
+      "b": "philippopolis"
+    },
+    {
+      "a": "byzantion",
+      "b": "nikomedia",
+      "note": "Bosporus"
+    },
+    {
+      "a": "antiochia",
+      "b": "tarsos"
+    },
+    {
+      "a": "antiochia",
+      "b": "emesa"
+    },
+    {
+      "a": "antiochia",
+      "b": "edessa"
+    },
+    {
+      "a": "palmyra",
+      "b": "emesa"
+    },
+    {
+      "a": "ktesiphon",
+      "b": "adiabene"
+    },
+    {
+      "a": "ktesiphon",
+      "b": "mesene"
+    },
+    {
+      "a": "sumelocenna",
+      "b": "raetia"
+    },
+    {
+      "a": "sumelocenna",
+      "b": "alamannen"
+    },
+    {
+      "a": "tyras",
+      "b": "tomis"
+    },
+    {
+      "a": "tyras",
+      "b": "karpen"
+    },
+    {
+      "a": "tyras",
+      "b": "terwingen"
+    },
+    {
+      "a": "tyras",
+      "b": "olbia"
+    },
+    {
+      "a": "eboracum",
+      "b": "londinium"
+    },
+    {
+      "a": "bataver",
+      "b": "belgica"
+    },
+    {
+      "a": "belgica",
+      "b": "mogontiacum"
+    },
+    {
+      "a": "belgica",
+      "b": "lutetia"
+    },
+    {
+      "a": "mogontiacum",
+      "b": "lutetia"
+    },
+    {
+      "a": "mogontiacum",
+      "b": "arelate"
+    },
+    {
+      "a": "mogontiacum",
+      "b": "raetia"
+    },
+    {
+      "a": "mogontiacum",
+      "b": "alamannen"
+    },
+    {
+      "a": "lutetia",
+      "b": "aremorica"
+    },
+    {
+      "a": "lutetia",
+      "b": "burdigala"
+    },
+    {
+      "a": "lutetia",
+      "b": "narbo"
+    },
+    {
+      "a": "aremorica",
+      "b": "burdigala"
+    },
+    {
+      "a": "burdigala",
+      "b": "narbo"
+    },
+    {
+      "a": "narbo",
+      "b": "arelate"
+    },
+    {
+      "a": "narbo",
+      "b": "tarraco"
+    },
+    {
+      "a": "tarraco",
+      "b": "gallaecia"
+    },
+    {
+      "a": "tarraco",
+      "b": "lusitania"
+    },
+    {
+      "a": "tarraco",
+      "b": "baetica"
+    },
+    {
+      "a": "gallaecia",
+      "b": "lusitania"
+    },
+    {
+      "a": "lusitania",
+      "b": "baetica"
+    },
+    {
+      "a": "baetica",
+      "b": "tingitana"
+    },
+    {
+      "a": "venetia",
+      "b": "etrurien"
+    },
+    {
+      "a": "venetia",
+      "b": "raetia"
+    },
+    {
+      "a": "venetia",
+      "b": "noricum"
+    },
+    {
+      "a": "kampanien",
+      "b": "apulien"
+    },
+    {
+      "a": "kampanien",
+      "b": "sizilien"
+    },
+    {
+      "a": "tingitana",
+      "b": "caesariensis"
+    },
+    {
+      "a": "caesariensis",
+      "b": "numidia"
+    },
+    {
+      "a": "numidia",
+      "b": "byzacena"
+    },
+    {
+      "a": "byzacena",
+      "b": "tripolitania"
+    },
+    {
+      "a": "raetia",
+      "b": "noricum"
+    },
+    {
+      "a": "raetia",
+      "b": "juthungen"
+    },
+    {
+      "a": "noricum",
+      "b": "carnuntum"
+    },
+    {
+      "a": "noricum",
+      "b": "dalmatien"
+    },
+    {
+      "a": "noricum",
+      "b": "markomannen"
+    },
+    {
+      "a": "carnuntum",
+      "b": "aquincum"
+    },
+    {
+      "a": "carnuntum",
+      "b": "dalmatien"
+    },
+    {
+      "a": "carnuntum",
+      "b": "markomannen"
+    },
+    {
+      "a": "carnuntum",
+      "b": "quaden"
+    },
+    {
+      "a": "aquincum",
+      "b": "dalmatien"
+    },
+    {
+      "a": "aquincum",
+      "b": "quaden"
+    },
+    {
+      "a": "dalmatien",
+      "b": "dyrrhachion"
+    },
+    {
+      "a": "dakien",
+      "b": "romula"
+    },
+    {
+      "a": "dakien",
+      "b": "jazygen"
+    },
+    {
+      "a": "romula",
+      "b": "viminacium"
+    },
+    {
+      "a": "romula",
+      "b": "novae"
+    },
+    {
+      "a": "viminacium",
+      "b": "novae"
+    },
+    {
+      "a": "viminacium",
+      "b": "philippopolis"
+    },
+    {
+      "a": "viminacium",
+      "b": "thessalonike"
+    },
+    {
+      "a": "viminacium",
+      "b": "dyrrhachion"
+    },
+    {
+      "a": "novae",
+      "b": "tomis"
+    },
+    {
+      "a": "novae",
+      "b": "philippopolis"
+    },
+    {
+      "a": "tomis",
+      "b": "karpen"
+    },
+    {
+      "a": "philippopolis",
+      "b": "thessalonike"
+    },
+    {
+      "a": "philippopolis",
+      "b": "ephesos"
+    },
+    {
+      "a": "thessalonike",
+      "b": "dyrrhachion"
+    },
+    {
+      "a": "thessalonike",
+      "b": "athen"
+    },
+    {
+      "a": "dyrrhachion",
+      "b": "athen"
+    },
+    {
+      "a": "ephesos",
+      "b": "nikomedia"
+    },
+    {
+      "a": "ephesos",
+      "b": "side"
+    },
+    {
+      "a": "nikomedia",
+      "b": "ankyra"
+    },
+    {
+      "a": "nikomedia",
+      "b": "side"
+    },
+    {
+      "a": "ankyra",
+      "b": "kaisareia"
+    },
+    {
+      "a": "ankyra",
+      "b": "trapezunt"
+    },
+    {
+      "a": "side",
+      "b": "tarsos"
+    },
+    {
+      "a": "tarsos",
+      "b": "kaisareia"
+    },
+    {
+      "a": "tarsos",
+      "b": "edessa"
+    },
+    {
+      "a": "kaisareia",
+      "b": "trapezunt"
+    },
+    {
+      "a": "kaisareia",
+      "b": "edessa"
+    },
+    {
+      "a": "trapezunt",
+      "b": "nisibis"
+    },
+    {
+      "a": "trapezunt",
+      "b": "armenien"
+    },
+    {
+      "a": "trapezunt",
+      "b": "lasika"
+    },
+    {
+      "a": "emesa",
+      "b": "caesarea"
+    },
+    {
+      "a": "emesa",
+      "b": "bostra"
+    },
+    {
+      "a": "caesarea",
+      "b": "bostra"
+    },
+    {
+      "a": "caesarea",
+      "b": "pelusion"
+    },
+    {
+      "a": "bostra",
+      "b": "pelusion"
+    },
+    {
+      "a": "edessa",
+      "b": "nisibis"
+    },
+    {
+      "a": "pelusion",
+      "b": "oxyrhynchos"
+    },
+    {
+      "a": "oxyrhynchos",
+      "b": "koptos"
+    },
+    {
+      "a": "koptos",
+      "b": "blemmyer"
+    },
+    {
+      "a": "nisibis",
+      "b": "adiabene"
+    },
+    {
+      "a": "adiabene",
+      "b": "mesene"
+    },
+    {
+      "a": "adiabene",
+      "b": "medien"
+    },
+    {
+      "a": "mesene",
+      "b": "susa"
+    },
+    {
+      "a": "mesene",
+      "b": "medien"
+    },
+    {
+      "a": "susa",
+      "b": "medien"
+    },
+    {
+      "a": "medien",
+      "b": "atropatene"
+    },
+    {
+      "a": "atropatene",
+      "b": "armenien"
+    },
+    {
+      "a": "armenien",
+      "b": "iberien"
+    },
+    {
+      "a": "armenien",
+      "b": "lasika"
+    },
+    {
+      "a": "iberien",
+      "b": "lasika"
+    },
+    {
+      "a": "franken",
+      "b": "alamannen"
+    },
+    {
+      "a": "alamannen",
+      "b": "juthungen"
+    },
+    {
+      "a": "alamannen",
+      "b": "semnonen"
+    },
+    {
+      "a": "juthungen",
+      "b": "semnonen"
+    },
+    {
+      "a": "juthungen",
+      "b": "markomannen"
+    },
+    {
+      "a": "semnonen",
+      "b": "markomannen"
+    },
+    {
+      "a": "markomannen",
+      "b": "quaden"
+    },
+    {
+      "a": "markomannen",
+      "b": "vandalen"
+    },
+    {
+      "a": "quaden",
+      "b": "vandalen"
+    },
+    {
+      "a": "vandalen",
+      "b": "aestier"
+    },
+    {
+      "a": "karpen",
+      "b": "terwingen"
+    },
+    {
+      "a": "terwingen",
+      "b": "greutungen"
+    },
+    {
+      "a": "greutungen",
+      "b": "olbia"
+    },
+    {
+      "a": "greutungen",
+      "b": "heruler"
+    },
+    {
+      "a": "greutungen",
+      "b": "bosporos"
+    },
+    {
+      "a": "olbia",
+      "b": "bosporos"
+    },
+    {
+      "a": "heruler",
+      "b": "bosporos"
+    },
+    {
+      "a": "ostia",
+      "b": "alex_rhakotis",
+      "sea": true,
+      "note": "Fernweg: Getreideflotte von Ägypten nach Rom"
+    },
+    {
+      "a": "ostia",
+      "b": "karthago",
+      "sea": true,
+      "note": "Fernweg: Getreide und Öl aus Afrika nach Rom"
+    },
+    {
+      "a": "ostia",
+      "b": "baetica",
+      "sea": true,
+      "note": "Fernweg: Öl vom Guadalquivir, die Scherben liegen im Monte Testaccio"
+    },
+    {
+      "a": "palmyra",
+      "b": "ktesiphon",
+      "sea": true,
+      "note": "Fernweg: Karawanen Palmyras zum Tigris und an den Golf"
+    },
+    {
+      "a": "koeln",
+      "b": "londinium",
+      "sea": true,
+      "note": "Fernweg: Händler am Rhein und in Britannien, bezeugt durch die Altäre der Nehalennia"
+    },
+    {
+      "a": "carnuntum",
+      "b": "aestier",
+      "sea": true,
+      "note": "Fernweg: Bernsteinstraße zur Ostsee"
+    },
+    {
+      "a": "byzantion",
+      "b": "dyrrhachion",
+      "sea": true,
+      "note": "Fernweg: Via Egnatia quer durch den Balkan"
+    },
+    {
+      "a": "lugdunum",
+      "b": "koeln",
+      "sea": true,
+      "note": "Fernweg: Straße und Wasserweg von der Rhone zum Rhein"
+    },
+    {
+      "a": "mediolanum",
+      "b": "sirmium",
+      "sea": true,
+      "note": "Fernweg: Heerstraße über Aquileia und Emona an die Donau"
+    },
+    {
+      "a": "byzantion",
+      "b": "tyras",
+      "sea": true,
+      "note": "Überfahrt auf dem Schwarzen Meer, der Weg der gotischen Flotten"
+    },
+    {
+      "a": "aremorica",
+      "b": "londinium",
+      "sea": true,
+      "note": "Überfahrt über den Kanal"
+    },
+    {
+      "a": "bataver",
+      "b": "eboracum",
+      "sea": true,
+      "note": "Überfahrt über die Nordsee"
+    },
+    {
+      "a": "sardinien",
+      "b": "ostia",
+      "sea": true,
+      "note": "Überfahrt nach Sardinien"
+    },
+    {
+      "a": "sardinien",
+      "b": "karthago",
+      "sea": true,
+      "note": "Überfahrt nach Afrika"
+    },
+    {
+      "a": "sizilien",
+      "b": "karthago",
+      "sea": true,
+      "note": "Überfahrt über die Straße von Sizilien"
+    },
+    {
+      "a": "apulien",
+      "b": "dyrrhachion",
+      "sea": true,
+      "note": "Überfahrt über die Adria, Fortsetzung der Via Appia"
+    },
+    {
+      "a": "athen",
+      "b": "ephesos",
+      "sea": true,
+      "note": "Überfahrt über die Ägäis"
+    },
+    {
+      "a": "athen",
+      "b": "kyrene",
+      "sea": true,
+      "note": "Überfahrt nach Libyen"
+    },
+    {
+      "a": "antiochia",
+      "b": "alex_brucheion",
+      "sea": true,
+      "note": "Überfahrt entlang der Levanteküste"
+    },
+    {
+      "a": "tripolitania",
+      "b": "kyrene",
+      "sea": true,
+      "note": "Küstenfahrt an der Großen Syrte"
+    },
+    {
+      "a": "blemmyer",
+      "b": "oxyrhynchos",
+      "sea": true,
+      "note": "Wüstenweg der Oasen westlich des Nils"
+    },
+    {
+      "a": "trapezunt",
+      "b": "bosporos",
+      "sea": true,
+      "note": "Überfahrt über das Schwarze Meer"
+    },
+    {
+      "a": "dalmatien",
+      "b": "viminacium",
+      "blocked": true,
+      "note": "Dinarisches Gebirge"
+    },
+    {
+      "a": "adiabene",
+      "b": "atropatene",
+      "blocked": true,
+      "note": "Zagros"
+    },
+    {
+      "a": "nisibis",
+      "b": "armenien",
+      "blocked": true,
+      "note": "Armenischer Taurus"
+    },
+    {
+      "a": "trapezunt",
+      "b": "edessa",
+      "blocked": true,
+      "note": "Antitaurus"
+    },
+    {
+      "a": "side",
+      "b": "kaisareia",
+      "blocked": true,
+      "note": "Taurus"
+    },
+    {
+      "a": "side",
+      "b": "ankyra",
+      "blocked": true,
+      "note": "Taurus"
+    },
+    {
+      "a": "burdigala",
+      "b": "tarraco",
+      "blocked": true,
+      "note": "Westliche Pyrenäen"
+    },
+    {
+      "a": "dakien",
+      "b": "karpen",
+      "blocked": true,
+      "note": "Karpaten"
+    },
+    {
+      "a": "romula",
+      "b": "tomis",
+      "blocked": true,
+      "note": "Donau"
+    },
+    {
+      "a": "viminacium",
+      "b": "jazygen",
+      "blocked": true,
+      "note": "Donau"
+    },
+    {
+      "a": "juthungen",
+      "b": "noricum",
+      "blocked": true,
+      "note": "Donau"
+    },
+    {
+      "a": "aquincum",
+      "b": "jazygen",
+      "blocked": true,
+      "note": "Donau"
+    },
+    {
+      "a": "bataver",
+      "b": "franken",
+      "blocked": true,
+      "note": "Rhein"
+    },
+    {
+      "a": "koeln",
+      "b": "alamannen",
+      "blocked": true,
+      "note": "Westerwald"
+    },
+    {
+      "a": "mogontiacum",
+      "b": "sumelocenna",
+      "blocked": true,
+      "note": "Rhein und Schwarzwald"
+    },
+    {
+      "a": "arelate",
+      "b": "mediolanum",
+      "blocked": true,
+      "note": "Alpen"
+    }
+  ],
+  "features": [
+    {
+      "type": "river",
+      "name": "Nil",
+      "ne": [
+        "Nile"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Euphrat",
+      "ne": [
+        "Euphrates"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Tigris",
+      "ne": [
+        "Tigris"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Rhein",
+      "ne": [
+        "Rhine"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Donau",
+      "ne": [
+        "Danube"
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Pyrenäen",
+      "points": [
+        [
+          -1.4,
+          43.1
+        ],
+        [
+          0.2,
+          42.75
+        ],
+        [
+          1.6,
+          42.55
+        ],
+        [
+          2.8,
+          42.45
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Alpen",
+      "points": [
+        [
+          6.9,
+          44.2
+        ],
+        [
+          6.9,
+          45.6
+        ],
+        [
+          8.2,
+          46.4
+        ],
+        [
+          10.0,
+          46.7
+        ],
+        [
+          12.0,
+          47.0
+        ],
+        [
+          13.7,
+          46.9
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Karpaten",
+      "points": [
+        [
+          18.6,
+          49.3
+        ],
+        [
+          20.5,
+          49.3
+        ],
+        [
+          22.8,
+          48.8
+        ],
+        [
+          24.6,
+          47.8
+        ],
+        [
+          25.7,
+          46.8
+        ],
+        [
+          26.2,
+          45.7
+        ],
+        [
+          24.5,
+          45.5
+        ],
+        [
+          22.9,
+          45.3
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Haemus",
+      "points": [
+        [
+          23.0,
+          43.0
+        ],
+        [
+          24.8,
+          42.75
+        ],
+        [
+          27.0,
+          42.75
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Taurus",
+      "points": [
+        [
+          30.5,
+          37.3
+        ],
+        [
+          32.5,
+          37.0
+        ],
+        [
+          34.6,
+          37.6
+        ],
+        [
+          36.3,
+          38.0
+        ],
+        [
+          38.5,
+          38.1
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Zagros",
+      "points": [
+        [
+          44.6,
+          37.0
+        ],
+        [
+          45.8,
+          35.8
+        ],
+        [
+          46.8,
+          34.0
+        ],
+        [
+          48.6,
+          33.2
+        ],
+        [
+          50.2,
+          31.8
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Kaukasus",
+      "points": [
+        [
+          40.0,
+          43.6
+        ],
+        [
+          42.5,
+          43.2
+        ],
+        [
+          45.0,
+          42.7
+        ],
+        [
+          47.3,
+          41.6
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Atlas",
+      "points": [
+        [
+          -5.0,
+          33.0
+        ],
+        [
+          -2.0,
+          34.3
+        ],
+        [
+          2.0,
+          35.3
+        ],
+        [
+          5.0,
+          35.6
+        ]
+      ]
+    },
+    {
+      "type": "city",
+      "name": "Rom",
+      "lon": 12.49,
+      "lat": 41.89
+    },
+    {
+      "type": "city",
+      "name": "Alexandria",
+      "lon": 29.9,
+      "lat": 31.2
+    },
+    {
+      "type": "city",
+      "name": "Köln",
+      "lon": 6.96,
+      "lat": 50.94
+    },
+    {
+      "type": "city",
+      "name": "Lugdunum",
+      "lon": 4.83,
+      "lat": 45.76
+    },
+    {
+      "type": "city",
+      "name": "Karthago",
+      "lon": 10.32,
+      "lat": 36.85
+    },
+    {
+      "type": "city",
+      "name": "Mediolanum",
+      "lon": 9.19,
+      "lat": 45.46
+    },
+    {
+      "type": "city",
+      "name": "Sirmium",
+      "lon": 19.61,
+      "lat": 44.97
+    },
+    {
+      "type": "city",
+      "name": "Byzantion",
+      "lon": 28.95,
+      "lat": 41.01
+    },
+    {
+      "type": "city",
+      "name": "Antiochia",
+      "lon": 36.16,
+      "lat": 36.2
+    },
+    {
+      "type": "city",
+      "name": "Palmyra",
+      "lon": 38.27,
+      "lat": 34.55
+    },
+    {
+      "type": "city",
+      "name": "Ktesiphon",
+      "lon": 44.58,
+      "lat": 33.09
+    },
+    {
+      "type": "city",
+      "name": "Sumelocenna",
+      "lon": 8.93,
+      "lat": 48.48
+    },
+    {
+      "type": "city",
+      "name": "Tyras",
+      "lon": 30.35,
+      "lat": 46.2
+    },
+    {
+      "type": "city",
+      "name": "Trier",
+      "lon": 6.64,
+      "lat": 49.75
+    },
+    {
+      "type": "city",
+      "name": "Nisibis",
+      "lon": 41.22,
+      "lat": 37.07
+    },
+    {
+      "type": "city",
+      "name": "Ankyra",
+      "lon": 32.86,
+      "lat": 39.94
+    },
+    {
+      "type": "city",
+      "name": "Emesa",
+      "lon": 36.71,
+      "lat": 34.73
+    },
+    {
+      "type": "city",
+      "name": "Naissus",
+      "lon": 21.9,
+      "lat": 43.32
+    },
+    {
+      "type": "battle",
+      "name": "Schlacht bei Placentia",
+      "lon": 9.9,
+      "lat": 44.95,
+      "date": "Anfang 271"
+    },
+    {
+      "type": "battle",
+      "name": "Schlacht bei Fanum",
+      "lon": 13.0,
+      "lat": 43.8,
+      "date": "271"
+    },
+    {
+      "type": "battle",
+      "name": "Schlacht bei Emesa",
+      "lon": 36.75,
+      "lat": 34.8,
+      "date": "272"
+    },
+    {
+      "type": "river",
+      "name": "Euphrat",
+      "points": [
+        [
+          39.4,
+          39.65
+        ],
+        [
+          38.8,
+          39.2
+        ],
+        [
+          38.4,
+          38.6
+        ],
+        [
+          38.8,
+          38.1
+        ],
+        [
+          38.4,
+          37.5
+        ],
+        [
+          38.05,
+          37.1
+        ],
+        [
+          38.0,
+          36.7
+        ],
+        [
+          38.1,
+          36.2
+        ],
+        [
+          38.8,
+          35.9
+        ],
+        [
+          39.5,
+          35.85
+        ],
+        [
+          40.15,
+          35.3
+        ],
+        [
+          40.5,
+          34.8
+        ],
+        [
+          41.0,
+          34.45
+        ]
+      ]
+    }
+  ]
+}

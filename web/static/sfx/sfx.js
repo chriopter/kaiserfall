@@ -102,7 +102,7 @@ const host = {
   locateXZ: placeXZ,
   human() { const b = B(); return b && b.state ? b.state.players.findIndex(p => p.human) : -1; },
   fxLevel() { const b = B(); return b && b.fx && typeof b.fx.level === 'number' ? b.fx.level : 2; },
-  ancient() { const m = B()?.state?.mapId; return ['mittelmeer', 'mesopotamien', 'odyssee', 'bauernkrieg', 'polo', 'ibnbattuta', 'xuanzang', 'peloponnes', 'mongolen', 'burg', 'unterwelt', 'drachenwinter'].includes(m); },
+  ancient() { const m = B()?.state?.mapId; return ['mittelmeer', 'mesopotamien', 'streitende', 'alexander', 'hammurabi', 'kadesch', 'reichskrise', 'maurya', 'heraclius', 'kreuzzug', 'odyssee', 'bauernkrieg', 'polo', 'ibnbattuta', 'xuanzang', 'peloponnes', 'mongolen', 'burg', 'unterwelt', 'drachenwinter'].includes(m); },
   modern() { const m = B()?.state?.mapId; return !m || ['welt', 'weltkrieg', 'europa1939', 'vietnam', 'weltraum', 'sternenzitadelle', 'emukrieg'].includes(m); },
   /** who fights at the human's side has won: so has he */
   won(p) { const s = B()?.state, me = host.human(); return !!s && me >= 0 && s.players[me].side !== undefined && s.players[me].team === s.players[p]?.team; },

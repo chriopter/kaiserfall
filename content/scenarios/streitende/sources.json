@@ -1,0 +1,761 @@
+{
+ "claims": [
+  {
+   "id": "streitende-01",
+   "claim": "Qin took Yewang in the 45th year of King Zhaoxiang (262) and cut Shangdang off from Han.",
+   "used_in": "spec.json (regions.yewang, war)",
+   "sources": [
+    {
+     "title": "Shiji 73, Bai Qi and Wang Jian",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷073",
+     "says": "States it."
+    },
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "Gives 262."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-02",
+   "claim": "Feng Ting handed seventeen towns of Shangdang to Zhao.",
+   "used_in": "spec.json (regions.shangdang)",
+   "sources": [
+    {
+     "title": "Shiji 43, House of Zhao",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷043",
+     "says": "Seventeen towns."
+    },
+    {
+     "title": "Shiji 45, House of Han",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷045",
+     "says": "The governor surrendered the commandery to Zhao."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-03",
+   "claim": "In the fourth month of 260 Wang He attacked the army of Zhao under Lian Po at Changping; Zhao Kuo replaced Lian Po, and Bai Qi took over in secret.",
+   "used_in": "spec.json (regions.changping, sides)",
+   "sources": [
+    {
+     "title": "Shiji 73, Bai Qi and Wang Jian",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷073",
+     "says": "Fourth to seventh month of the 47th year."
+    },
+    {
+     "title": "Battle of Changping",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Changping",
+     "says": "Says the same."
+    }
+   ],
+   "status": "corrected",
+   "note": "Check B: the armies had not faced each other for months in spring."
+  },
+  {
+   "id": "streitende-04",
+   "claim": "Before the battle Qin had already taken parts of Shangdang.",
+   "used_in": "dossier.md (Streit)",
+   "sources": [
+    {
+     "title": "Shiji 73, Bai Qi and Wang Jian",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷073",
+     "says": "Wang He attacked and took Shangdang, its people fled to Zhao."
+    }
+   ],
+   "status": "disputed",
+   "note": "The map leaves the whole upland with Zhao."
+  },
+  {
+   "id": "streitende-05",
+   "claim": "About 450,000 men of Zhao are said to have died; 240 of the youngest were released.",
+   "used_in": "dossier.md (Gewalt)",
+   "sources": [
+    {
+     "title": "Shiji 73, Bai Qi and Wang Jian",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷073",
+     "says": "Gives the numbers."
+    },
+    {
+     "title": "Battle of Changping",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Changping",
+     "says": "Quotes the passage."
+    }
+   ],
+   "status": "disputed",
+   "note": "Ancient number, doubted by many."
+  },
+  {
+   "id": "streitende-06",
+   "claim": "Mass graves with wounded skeletons were dug up at Yonglu in 1995.",
+   "used_in": "dossier.md (Gewalt)",
+   "sources": [
+    {
+     "title": "Yonglu No. 1 Warring States Period Mass Grave",
+     "publisher": "Baidu Baike (English)",
+     "kind": "encyclopedia",
+     "url": "https://baike.baidu.com/en/item/Battle%20of%20Changping%20Site%20-%20Yonglu%20No.%201%20Warring%20States%20Period%20Mass%20Grave/884766",
+     "says": "Report on pit no. 1."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-07",
+   "claim": "Bai Qi took Yan in 279 and Ying in 278, burnt Yiling, and the king of Chu moved to Chen.",
+   "used_in": "spec.json (regions.ying, regions.yiling, regions.yan_deng, regions.chen)",
+   "sources": [
+    {
+     "title": "Shiji 73, Bai Qi and Wang Jian",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷073",
+     "says": "States it."
+    },
+    {
+     "title": "Shiji 5, Annals of Qin",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷005",
+     "says": "28th and 29th year."
+    }
+   ],
+   "status": "confirmed",
+   "note": "The flooding of Yan is told in later works, cited in the article on Bai Qi."
+  },
+  {
+   "id": "streitende-08",
+   "claim": "Qin occupied Wu and Qianzhong in 277; the next year the land south of the river revolted.",
+   "used_in": "spec.json (regions.wu_schluchten, regions.qianzhong, regions.e)",
+   "sources": [
+    {
+     "title": "Shiji 5, Annals of Qin",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷005",
+     "says": "30th and 31st year."
+    },
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "Fifteen towns on the river recovered by Chu in 276."
+    },
+    {
+     "title": "On the Dongting commandery of Qin (Chinese)",
+     "publisher": "Sun Wenbo, Institute of History, CASS, 2019",
+     "kind": "scholarly",
+     "url": "http://lishisuo.cssn.cn/xsyj/qhs/yjcg/201901/t20190108_4808211.shtml",
+     "says": "Liye documents: Qianling became a county of Qin only in 222."
+    }
+   ],
+   "status": "confirmed",
+   "note": "In 260 Qianzhong most likely belonged to Chu; it starts independent as a simplification."
+  },
+  {
+   "id": "streitende-09",
+   "claim": "Tao was a fief of Wei Ran, who died there; Qin then made it a commandery.",
+   "used_in": "spec.json (regions.dingtao)",
+   "sources": [
+    {
+     "title": "Shiji 72, Marquis of Rang",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷072",
+     "says": "States it."
+    },
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "Holder Qin in 260."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-10",
+   "claim": "Fan Ju advised to befriend distant states and attack near ones.",
+   "used_in": "dossier.md (Vorgeschichte)",
+   "sources": [
+    {
+     "title": "Shiji 79, Fan Ju",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷079",
+     "says": "Quotes the speech."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-11",
+   "claim": "Queen Dowager Xuan had the king of the Yiqu killed; Qin held Longxi, Beidi and Shangjun.",
+   "used_in": "spec.json (regions.beidi, regions.longxi, regions.shangjun)",
+   "sources": [
+    {
+     "title": "Shiji 110, Xiongnu",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷110",
+     "says": "States it."
+    }
+   ],
+   "status": "confirmed",
+   "note": "The year 272 comes from later works."
+  },
+  {
+   "id": "streitende-12",
+   "claim": "Zhao set up Yunzhong, Yanmen and Dai; Yan under Qin Kai pushed back the Donghu and set up five commanderies from Shanggu to Liaodong.",
+   "used_in": "spec.json (groups zhao, yan; regions.donghu)",
+   "sources": [
+    {
+     "title": "Shiji 110, Xiongnu",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷110",
+     "says": "States both."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-13",
+   "claim": "Wei ceded Anyi to Qin in 286.",
+   "used_in": "spec.json (regions.anyi)",
+   "sources": [
+    {
+     "title": "Shiji 5, Annals of Qin",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷005",
+     "says": "21st year."
+    },
+    {
+     "title": "Wei (state)",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Wei_(state)",
+     "says": "Anyi was the first capital."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-14",
+   "claim": "Qin took Lishi from Zhao in 281.",
+   "used_in": "spec.json (regions.lishi)",
+   "sources": [
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "Quotes the passages."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-15",
+   "claim": "Yiyang fell to Qin in 307.",
+   "used_in": "spec.json (regions.yiyang)",
+   "sources": [
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "Fourth year of King Wu."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-16",
+   "claim": "Wan became the seat of Nanyang commandery in 272.",
+   "used_in": "spec.json (regions.wan)",
+   "sources": [
+    {
+     "title": "Nanyang Commandery",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Nanyang_Commandery",
+     "says": "35th year of King Zhao."
+    },
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "Taken in 291."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-17",
+   "claim": "Pingyang was held by Qin in 260.",
+   "used_in": "spec.json (regions.pingyang)",
+   "sources": [
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "Inferred from the taking of Xing in 264."
+    }
+   ],
+   "status": "disputed",
+   "note": "No passage names the town itself."
+  },
+  {
+   "id": "streitende-18",
+   "claim": "The capital of Han was Xinzheng, that of Wei Daliang.",
+   "used_in": "spec.json (regions.xinzheng, regions.daliang)",
+   "sources": [
+    {
+     "title": "Han (Warring States)",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Han_(Warring_States)",
+     "says": "Xinzheng after 375."
+    },
+    {
+     "title": "Wei (state)",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Wei_(state)",
+     "says": "Daliang from 361; flooded in 225."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-19",
+   "claim": "Puyang was the last town of Wey, a dependency of Wei.",
+   "used_in": "spec.json (regions.puyang)",
+   "sources": [
+    {
+     "title": "Wey (state)",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Wey_(state)",
+     "says": "Dependency in 252."
+    },
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "Followed Wei already before."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-20",
+   "claim": "Zhao and Wei attacked Han at Huayang in 273, and Qin saved it.",
+   "used_in": "spec.json (design_notes)",
+   "sources": [
+    {
+     "title": "Shiji 45, House of Han",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷045",
+     "says": "23rd year of King Xi."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-21",
+   "claim": "Qi refused grain to Zhao during the fighting.",
+   "used_in": "dossier.md (Bündnisse)",
+   "sources": [
+    {
+     "title": "Shiji 46, House of Tian in Qi",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷046",
+     "says": "6th year of King Jian."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-22",
+   "claim": "Qi saw no war for over forty years under King Jian and surrendered without battle.",
+   "used_in": "dossier.md (Seiten, Verlauf)",
+   "sources": [
+    {
+     "title": "Shiji 46, House of Tian in Qi",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷046",
+     "says": "States it."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-23",
+   "claim": "Linzi is said to have had seventy thousand households.",
+   "used_in": "spec.json (regions.linzi_stadt)",
+   "sources": [
+    {
+     "title": "Shiji 69, Su Qin",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷069",
+     "says": "Speech of Su Qin."
+    }
+   ],
+   "status": "disputed",
+   "note": "A speech, not a count."
+  },
+  {
+   "id": "streitende-24",
+   "claim": "Handan was capital of Zhao from 386; it had a palace city and an outer city.",
+   "used_in": "spec.json (regions.handan)",
+   "sources": [
+    {
+     "title": "The old city of Handan of Zhao",
+     "publisher": "Hebei Institute of Cultural Relics and Archaeology",
+     "kind": "scholarly",
+     "url": "https://www.hbswwkg.com/2021-05/11/content_8500381.html",
+     "says": "Report on the excavations."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-25",
+   "claim": "Yan Xiadu had an eastern and a western city and was among the largest of its time.",
+   "used_in": "spec.json (regions.xiadu)",
+   "sources": [
+    {
+     "title": "Site of Yan Xiadu",
+     "publisher": "chinaculture.org",
+     "kind": "encyclopedia",
+     "url": "http://en.chinaculture.org/library/2008-02/15/content_36884.htm",
+     "says": "Describes the site."
+    },
+    {
+     "title": "Xiadu",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Xiadu",
+     "says": "Says the same."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-26",
+   "claim": "The kingdom of Zhongshan was conquered by Zhao about 296.",
+   "used_in": "spec.json (regions.zhongshan)",
+   "sources": [
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "296."
+    },
+    {
+     "title": "Zhao (state)",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Zhao_(state)",
+     "says": "Gives 295."
+    }
+   ],
+   "status": "corrected",
+   "note": "The sources differ by a year; the map says 296."
+  },
+  {
+   "id": "streitende-27",
+   "claim": "Lu was wiped out by Chu about 249.",
+   "used_in": "spec.json (regions.lu)",
+   "sources": [
+    {
+     "title": "Lu (state)",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Lu_(state)",
+     "says": "Gives 249."
+    },
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "Gives 249."
+    }
+   ],
+   "status": "confirmed",
+   "note": "Dates from 256 to 249 are given."
+  },
+  {
+   "id": "streitende-28",
+   "claim": "Chu held the land of Wu but not Kuaiji south of the Zhe river.",
+   "used_in": "spec.json (regions.wu, regions.kuaiji)",
+   "sources": [
+    {
+     "title": "Map of the Warring States, 260-221 BC",
+     "publisher": "Chinese Emperor Stats, with quoted passages for 107 cities",
+     "kind": "encyclopedia",
+     "url": "https://emperorstats.com/en/map/warring-states",
+     "says": "Quotes the passage on King Wei of Chu."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-29",
+   "claim": "Gallery roads ran through the Qinling to Shu.",
+   "used_in": "spec.json (borders xianyang_sued–chengdu)",
+   "sources": [
+    {
+     "title": "Shiji 129, The Money-makers",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷129",
+     "says": "A thousand li of plank roads."
+    },
+    {
+     "title": "Shudao",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Shudao",
+     "says": "Built since the 4th century BC."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-30",
+   "claim": "Boats could go from Shu down the Yangtze to Chu.",
+   "used_in": "spec.json (borders chengdu–ying)",
+   "sources": [
+    {
+     "title": "Shiji 70, Zhang Yi",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷070",
+     "says": "Speech of Zhang Yi."
+    }
+   ],
+   "status": "disputed",
+   "note": "A threat of war, not a report of trade."
+  },
+  {
+   "id": "streitende-31",
+   "claim": "The tallies of Lord Qi of E of 323 BC describe a land route from the Nanyang area to the Huai.",
+   "used_in": "spec.json (borders wan–shouchun)",
+   "sources": [
+    {
+     "title": "On Tan Qixiang and the tallies of Lord Qi of E",
+     "publisher": "Xu Shaohua, Historical Geography Research 2021/2",
+     "kind": "scholarly",
+     "url": "https://www.lsdlyj.com.cn/CN/Y2021/V41/I2/1",
+     "says": "Follows Tan Qixiang's reading."
+    },
+    {
+     "title": "The tallies of Lord Qi of E: thirty years of reading",
+     "publisher": "Chen Wei, Wuhan University, 2009",
+     "kind": "scholarly",
+     "url": "https://www.bsm.org.cn/?guwenzi/5336.html",
+     "says": "Places E near Nanyang."
+    }
+   ],
+   "status": "disputed",
+   "note": "Older than the map by sixty years; the place of E was long debated."
+  },
+  {
+   "id": "streitende-32",
+   "claim": "The Honggou canal joined the Yellow River with Chen and the Huai.",
+   "used_in": "spec.json (borders daliang–chen)",
+   "sources": [
+    {
+     "title": "Shiji 29, Rivers and Canals",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷029",
+     "says": "Lists the lands it joined."
+    },
+    {
+     "title": "Grand Canal",
+     "publisher": "Ulrich Theobald, ChinaKnowledge",
+     "kind": "scholarly",
+     "url": "http://chinaknowledge.de/History/Terms/yunhe.html",
+     "says": "Dates it to 361."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-33",
+   "claim": "The Han canal (486) and the He canal (484) joined Yangtze, Huai and Si with western Shandong.",
+   "used_in": "spec.json (borders dingtao–wu)",
+   "sources": [
+    {
+     "title": "Grand Canal",
+     "publisher": "Ulrich Theobald, ChinaKnowledge",
+     "kind": "scholarly",
+     "url": "http://chinaknowledge.de/History/Terms/yunhe.html",
+     "says": "Describes both."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-34",
+   "claim": "Handan was linked with Yan, Yan with Qi and Zhao, Luoyang with Qi and Lu.",
+   "used_in": "spec.json (borders handan–ji, ji–linzi_stadt, luoyang–linzi_burg)",
+   "sources": [
+    {
+     "title": "Shiji 129, The Money-makers",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷129",
+     "says": "States all three."
+    }
+   ],
+   "status": "confirmed",
+   "note": "Written about 100 BC."
+  },
+  {
+   "id": "streitende-35",
+   "claim": "Merchants from the Fen valley traded north to Dai.",
+   "used_in": "spec.json (borders jinyang–dai)",
+   "sources": [
+    {
+     "title": "Shiji 129, The Money-makers",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷129",
+     "says": "Yang and Pingyang trade with Zhong and Dai."
+    }
+   ],
+   "status": "disputed",
+   "note": "That the road ran by Jinyang is inferred from the terrain."
+  },
+  {
+   "id": "streitende-36",
+   "claim": "The Zhangtai palace stood south of the Wei.",
+   "used_in": "spec.json (regions.xianyang_sued); dossier.md (Städte)",
+   "sources": [
+    {
+     "title": "Shiji 6, Annals of the First Emperor",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷006",
+     "says": "The ancestral temples, Zhangtai and Shanglin all lie south of the Wei."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "streitende-37",
+   "claim": "The Yellow River of the late Zhou ran by Puyang, Gaotang and Dongguang to the sea near Huanghua; Puyang and Liaocheng lay on the same side.",
+   "used_in": "spec.json (features, borders puyang–liaocheng, julu–liaocheng)",
+   "sources": [
+    {
+     "title": "The lower Yellow River before the Western Han (Chinese)",
+     "publisher": "Tan Qixiang, 1981",
+     "kind": "scholarly",
+     "url": "http://iqh.ruc.edu.cn/old/zglsdlyj/lsdl_lzjj/xqzmddlyj/898e388257a846c7be95d4ba9bd9a159.htm",
+     "says": "Reconstructs the courses and the dykes of the fourth century BC."
+    }
+   ],
+   "status": "corrected",
+   "note": "Check B: the river had been set as a barrier between Puyang and Liaocheng."
+  },
+  {
+   "id": "streitende-38",
+   "claim": "Chu held Pengcheng in 260.",
+   "used_in": "spec.json (regions.pengcheng)",
+   "sources": [
+    {
+     "title": "Shiji 40, House of Chu",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷040",
+     "says": "Chu took the land north of the Huai in 284."
+    },
+    {
+     "title": "Shiji 78, Lord Chunshen",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷078",
+     "says": "Twelve counties north of the Huai given to Huang Xie in 262."
+    }
+   ],
+   "status": "disputed",
+   "note": "Well supported, though the town itself is not named."
+  },
+  {
+   "id": "streitende-39",
+   "claim": "Xue belonged to Lu in spring 260.",
+   "used_in": "spec.json (regions.xue)",
+   "sources": [
+    {
+     "title": "Shiji 33, House of Lu",
+     "publisher": "Sima Qian, Chinese text at Wikisource",
+     "kind": "primary",
+     "url": "https://zh.wikisource.org/wiki/史記/卷033",
+     "says": "Chu took Xuzhou, that is Xue, in the 19th year of the last duke."
+    }
+   ],
+   "status": "disputed",
+   "note": "By that count the year is about 261."
+  }
+ ]
+}

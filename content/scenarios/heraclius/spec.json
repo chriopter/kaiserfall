@@ -1,0 +1,2457 @@
+{
+  "id": "heraclius",
+  "version": 1,
+  "title": "Der letzte Krieg der Antike",
+  "war": {
+    "name": "Römisch-Persischer Krieg",
+    "from": "622 n. Chr.",
+    "to": "628 n. Chr.",
+    "start_situation": "Ostern 622: Heraclius verlässt Konstantinopel und sammelt sein Heer in Bithynien; Persien hält Syrien, Palästina, Ägypten und Armenien, die Awaren stehen auf dem Balkan"
+  },
+  "window": {
+    "west": 19.0,
+    "east": 57.8,
+    "south": 26.0,
+    "north": 48.0
+  },
+  "design_notes": [
+    "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land und Fernwege mit sea: true); was dort nicht steht, ist nicht benachbart.",
+    "Ausgangslage ist Ostern 622, der Aufbruch des Heraclius. Einzelne Verluste sind nicht auf das Jahr genau datiert: Ankyra fiel 620, 622 oder kurz danach.",
+    "Bündnisse: Die Teams zeigen, wer im Lauf des Krieges zusammenging. Awaren und Perser belagerten 626 gemeinsam Konstantinopel, Heraclius warb ab 625 um die Türken, die 626 und 627 angriffen. Für 622 selbst ist kein Vertrag belegt.",
+    "Vereinfachung: Die arabischen Stämme waren keine gemeinsame Macht. Kalb, Tayy, Bakr, Tamim und Taghlib handelten einzeln, standen teils in persischem oder römischem Dienst und stritten untereinander. Sie gehören deshalb zu keinem Team.",
+    "Vereinfachung: Tiflis, Waspurakan, Sjunik und Tabaristan beginnen unabhängig, obwohl sie unter persischer Oberhoheit standen. Dort regierten einheimische Fürsten; zugleich hält das die Partie im Gleichgewicht.",
+    "Vereinfachung: Zu Türken und Chasaren zählen auch die Onoguren am Kuban und das Ostufer des Kaspischen Meeres. Wie weit die Oberhoheit des Khagans 622 reichte, ist unsicher.",
+    "Die Lage auf dem Balkan ist für 622 kaum bekannt. Naissus steht für das von Awaren beherrschte Binnenland; Serdica, Epirus, Markianopolis, Dnjestr und Pontische Steppe beginnen unabhängig.",
+    "Sinai und Aila mit Petra beginnen unabhängig, weil dort keine persische Besatzung sicher bezeugt ist. Persien beanspruchte seit 616 wohl auch den Wüstenrand Palästinas.",
+    "Kreta gehört zum Gebiet Korinth, Zypern zum Gebiet Attaleia: Allein wären beide Inseln in diesem Maßstab zu klein.",
+    "Städte mit eigenem Bonus sind runde Gebiete. Konstantinopel (Landmauer und Palast) und Ktesiphon (Weh-Ardaschir und Palaststadt) sind Großstädte aus zwei Hälften.",
+    "Städte sind viel größer gezeichnet als in Wirklichkeit. Einige Punkte sind leicht verschoben, damit die Kreise an Land liegen: Konstantinopel nach Westen, Alexandria nach Südosten, Antiochia, Jerusalem und Damaskus nach Osten, Thessalonike nach Norden, Singidunum nach Südosten.",
+    "Die Lage von Balandschar und von Ganzak ist nicht gesichert; die Karte setzt Ganzak südöstlich des Urmiasees und Balandschar an den Ostrand des nördlichen Kaukasus.",
+    "Die Truppenstärken und Boni sind nach Probepartien der Computer angepasst und keine Heereszahlen.",
+    "'points', 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Es sind Spielflächen und keine vermessenen Grenzen."
+  ],
+  "options": {
+    "landCells": 3450,
+    "reachKm": 165,
+    "mountainCost": 4,
+    "island": 1.5,
+    "tight": true
+  },
+  "sides": [
+    {
+      "id": "byzanz",
+      "name": "Byzanz",
+      "colour": "#8e4bb0",
+      "leader": "Kaiser Heraclius",
+      "human": true,
+      "ally": 1
+    },
+    {
+      "id": "sassaniden",
+      "name": "Sassaniden",
+      "colour": "#e3b82e",
+      "leader": "Großkönig Chosrau II.; seine Feldherren Schahrbaras und Schahin",
+      "human": false,
+      "ally": 2
+    },
+    {
+      "id": "awaren",
+      "name": "Awaren",
+      "colour": "#b03a2e",
+      "leader": "Der Khagan der Awaren, sein Name ist nicht überliefert",
+      "human": false,
+      "ally": 2
+    },
+    {
+      "id": "tuerken",
+      "name": "Türken und Chasaren",
+      "colour": "#73b7e2",
+      "leader": "Tong Yabghu Khagan",
+      "human": false,
+      "ally": 1
+    },
+    {
+      "id": "araber",
+      "name": "Arabische Stämme",
+      "colour": "#2f8f4e",
+      "leader": "Stammesführer der Kalb, Tayy, Bakr und Tamim",
+      "human": false
+    },
+    {
+      "id": "neutral",
+      "name": "Unabhängige",
+      "colour": "#8a8478",
+      "leader": "",
+      "human": false,
+      "neutral": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "konstantinopel",
+      "name": "Konstantinopel",
+      "bonus": 6
+    },
+    {
+      "id": "ktesiphon",
+      "name": "Ktesiphon",
+      "bonus": 5
+    },
+    {
+      "id": "jerusalem",
+      "name": "Jerusalem",
+      "bonus": 2
+    },
+    {
+      "id": "alexandria",
+      "name": "Alexandria",
+      "bonus": 2
+    },
+    {
+      "id": "antiochia",
+      "name": "Antiochia",
+      "bonus": 2
+    },
+    {
+      "id": "damaskus",
+      "name": "Damaskus",
+      "bonus": 1
+    },
+    {
+      "id": "edessa",
+      "name": "Edessa",
+      "bonus": 1
+    },
+    {
+      "id": "thessalonike",
+      "name": "Thessalonike",
+      "bonus": 2
+    },
+    {
+      "id": "kaisareia",
+      "name": "Kaisareia",
+      "bonus": 2
+    },
+    {
+      "id": "ganzak",
+      "name": "Ganzak",
+      "bonus": 2
+    },
+    {
+      "id": "duma",
+      "name": "Dumat al-Dschandal",
+      "bonus": 1
+    },
+    {
+      "id": "balandschar",
+      "name": "Balandschar",
+      "bonus": 1
+    },
+    {
+      "id": "singidunum",
+      "name": "Singidunum",
+      "bonus": 1
+    },
+    {
+      "id": "illyrien",
+      "name": "Donau und Balkan",
+      "bonus": 2
+    },
+    {
+      "id": "griechenland",
+      "name": "Thrakien und Griechenland",
+      "bonus": 2
+    },
+    {
+      "id": "westanatolien",
+      "name": "Westliches Kleinasien",
+      "bonus": 3
+    },
+    {
+      "id": "ostanatolien",
+      "name": "Östliches Kleinasien",
+      "bonus": 3
+    },
+    {
+      "id": "syrien",
+      "name": "Syrien und Palästina",
+      "bonus": 2
+    },
+    {
+      "id": "aegypten",
+      "name": "Ägypten",
+      "bonus": 2
+    },
+    {
+      "id": "mesopotamien",
+      "name": "Mesopotamien",
+      "bonus": 3
+    },
+    {
+      "id": "armenien",
+      "name": "Armenien",
+      "bonus": 2
+    },
+    {
+      "id": "kaukasus",
+      "name": "Kaukasus",
+      "bonus": 2
+    },
+    {
+      "id": "westiran",
+      "name": "Medien und Chusistan",
+      "bonus": 3
+    },
+    {
+      "id": "ostiran",
+      "name": "Persis und Kaspien",
+      "bonus": 3
+    },
+    {
+      "id": "steppe",
+      "name": "Steppe",
+      "bonus": 2
+    },
+    {
+      "id": "arabien",
+      "name": "Arabien",
+      "bonus": 2
+    }
+  ],
+  "regions": [
+    {
+      "id": "konst_west",
+      "name": "Konstantinopel (Landmauer)",
+      "lon": 26.5,
+      "lat": 41.7,
+      "group": "konstantinopel",
+      "holder": "byzanz",
+      "strength": 4,
+      "note": "Westen der Stadt mit der dreifachen Mauer des Theodosius, die nie im Sturm gefallen war.",
+      "city": "byzanz",
+      "cityRadius": 5.2
+    },
+    {
+      "id": "konst_ost",
+      "name": "Konstantinopel (Palast)",
+      "lon": 27.8,
+      "lat": 41.6,
+      "group": "konstantinopel",
+      "holder": "byzanz",
+      "strength": 4,
+      "note": "Osten der Stadt mit Kaiserpalast, Hagia Sophia und Häfen; Patriarch Sergios und Bonos regieren für den Kaiser.",
+      "city": "byzanz",
+      "cityRadius": 5.2
+    },
+    {
+      "id": "ktes_west",
+      "name": "Ktesiphon (Weh-Ardaschir)",
+      "lon": 43.7,
+      "lat": 33.0,
+      "group": "ktesiphon",
+      "holder": "sassaniden",
+      "strength": 4,
+      "note": "Stadt am Westufer des Tigris, auch Neu-Seleukia genannt.",
+      "city": "persien",
+      "cityRadius": 5.4
+    },
+    {
+      "id": "ktes_ost",
+      "name": "Ktesiphon (Palaststadt)",
+      "lon": 45.0,
+      "lat": 33.0,
+      "group": "ktesiphon",
+      "holder": "sassaniden",
+      "strength": 4,
+      "note": "Ostufer mit dem großen Palastbogen; das Wahre Kreuz kam 614 als Beute nach Persien.",
+      "city": "persien",
+      "cityRadius": 5.4
+    },
+    {
+      "id": "jerusalem",
+      "name": "Jerusalem",
+      "lon": 35.7,
+      "lat": 31.6,
+      "group": "jerusalem",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "614 von Schahrbaras erobert und geplündert; das Wahre Kreuz wurde fortgeschafft.",
+      "city": "byzanz",
+      "cityRadius": 3.6
+    },
+    {
+      "id": "alexandria",
+      "name": "Alexandria",
+      "lon": 30.4,
+      "lat": 30.6,
+      "group": "alexandria",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "Fiel 619 nach langer Belagerung; damit endeten die Getreideflotten nach Konstantinopel.",
+      "city": "byzanz",
+      "cityRadius": 3.7
+    },
+    {
+      "id": "antiochia",
+      "name": "Antiochia",
+      "lon": 36.7,
+      "lat": 36.0,
+      "group": "antiochia",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "Metropole Syriens, 613 nach der Niederlage des Heraclius an Persien verloren.",
+      "city": "byzanz",
+      "cityRadius": 3.6
+    },
+    {
+      "id": "damaskus",
+      "name": "Damaskus",
+      "lon": 36.9,
+      "lat": 33.5,
+      "group": "damaskus",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "613 kampflos an Schahrbaras gefallen.",
+      "city": "byzanz",
+      "cityRadius": 3.6
+    },
+    {
+      "id": "edessa",
+      "name": "Edessa",
+      "lon": 39.1,
+      "lat": 37.0,
+      "group": "edessa",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "Stadt der syrischen Christen, um 609 von Persien genommen.",
+      "city": "orient",
+      "cityRadius": 3.6
+    },
+    {
+      "id": "thessalonike",
+      "name": "Thessalonike",
+      "lon": 22.9,
+      "lat": 41.1,
+      "group": "thessalonike",
+      "holder": "byzanz",
+      "strength": 6,
+      "note": "Zweite Stadt des Reichs in Europa, mehrfach von Awaren und Slawen belagert, zuletzt wohl 617/618 oder 622.",
+      "city": "byzanz",
+      "cityRadius": 3.7
+    },
+    {
+      "id": "kaisareia",
+      "name": "Kaisareia",
+      "lon": 35.6,
+      "lat": 38.7,
+      "group": "kaisareia",
+      "holder": "byzanz",
+      "strength": 6,
+      "note": "Kayseri, 611 von Persien besetzt und beim Abzug 612 niedergebrannt; Sammelplatz des Heeres für den Zug von 624.",
+      "city": "byzanz",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "ganzak",
+      "name": "Ganzak",
+      "lon": 46.4,
+      "lat": 36.6,
+      "group": "ganzak",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "Residenz in Atropatene nahe dem Feuertempel Adur Guschnasp, den Heraclius zerstörte, wohl 624.",
+      "city": "persien",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "duma",
+      "name": "Dumat al-Dschandal",
+      "lon": 40.0,
+      "lat": 29.8,
+      "group": "duma",
+      "holder": "araber",
+      "strength": 9,
+      "note": "Oase mit Burg und Jahrmarkt zwischen Syrien und dem Irak.",
+      "city": "orient",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "balandschar",
+      "name": "Balandschar",
+      "lon": 46.0,
+      "lat": 43.6,
+      "group": "balandschar",
+      "holder": "tuerken",
+      "strength": 10,
+      "note": "Stadt nördlich des Kaukasus, später ein Hauptort der Chasaren; die genaue Lage ist nicht gesichert.",
+      "city": "orient",
+      "cityRadius": 3.9
+    },
+    {
+      "id": "singidunum",
+      "name": "Singidunum",
+      "lon": 21.1,
+      "lat": 44.4,
+      "group": "singidunum",
+      "holder": "awaren",
+      "strength": 8,
+      "note": "Belgrad, von den Awaren mehrfach erobert und zerstört.",
+      "city": "byzanz",
+      "cityRadius": 3.7
+    },
+    {
+      "id": "theiss",
+      "name": "Theißebene",
+      "lon": 20.6,
+      "lat": 46.7,
+      "group": "illyrien",
+      "holder": "awaren",
+      "strength": 6,
+      "note": "Weideland im Kern des Khaganats."
+    },
+    {
+      "id": "siebenbuergen",
+      "name": "Siebenbürgen",
+      "lon": 24.0,
+      "lat": 46.4,
+      "group": "illyrien",
+      "holder": "awaren",
+      "strength": 5,
+      "note": "Gepiden unter awarischer Herrschaft."
+    },
+    {
+      "id": "walachei",
+      "name": "Walachei",
+      "lon": 25.6,
+      "lat": 44.6,
+      "group": "illyrien",
+      "holder": "awaren",
+      "strength": 5,
+      "note": "Slawen nördlich der Donau."
+    },
+    {
+      "id": "naissus",
+      "name": "Naissus",
+      "lon": 21.8,
+      "lat": 43.0,
+      "group": "illyrien",
+      "holder": "awaren",
+      "strength": 6,
+      "note": "Niš, von Awaren und Slawen verwüstet; das genaue Jahr ist unsicher."
+    },
+    {
+      "id": "serdica",
+      "name": "Serdica",
+      "lon": 23.6,
+      "lat": 42.6,
+      "group": "illyrien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Sofia; das Umland war von Slawen besiedelt, die Lage der Stadt um 622 ist unklar."
+    },
+    {
+      "id": "moesien",
+      "name": "Markianopolis",
+      "lon": 27.4,
+      "lat": 43.6,
+      "group": "illyrien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Untermösien mit Odessos, von Slawen durchzogen."
+    },
+    {
+      "id": "adrianopel",
+      "name": "Adrianopel",
+      "lon": 24.9,
+      "lat": 42.0,
+      "group": "griechenland",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Thrakien an der Straße nach Konstantinopel."
+    },
+    {
+      "id": "hellas",
+      "name": "Hellas",
+      "lon": 22.6,
+      "lat": 38.9,
+      "group": "griechenland",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Athen und Theben; viele Orte lagen unter dem Druck der Slawen."
+    },
+    {
+      "id": "peloponnes",
+      "name": "Korinth und Kreta",
+      "lon": 22.1,
+      "lat": 37.4,
+      "group": "griechenland",
+      "holder": "byzanz",
+      "strength": 1,
+      "note": "Korinth und die Peloponnes; wie weit das Land slawisch war, ist umstritten. Dazu Kreta.",
+      "points": [
+        [
+          24.9,
+          35.2
+        ]
+      ]
+    },
+    {
+      "id": "epirus",
+      "name": "Epirus",
+      "lon": 20.5,
+      "lat": 40.6,
+      "group": "griechenland",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Dyrrhachion und Slawen im Binnenland."
+    },
+    {
+      "id": "bithynien",
+      "name": "Nikomedia",
+      "lon": 30.2,
+      "lat": 40.3,
+      "group": "westanatolien",
+      "holder": "byzanz",
+      "strength": 4,
+      "note": "Bithynien; hier übte Heraclius 622 mit seinem Heer."
+    },
+    {
+      "id": "ephesos",
+      "name": "Ephesos",
+      "lon": 28.0,
+      "lat": 38.2,
+      "group": "westanatolien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Hafen der Provinz Asia; große Teile brannten 614 oder 615, wohl durch einen persischen Angriff.",
+      "points": [
+        [
+          27.6,
+          39.6
+        ]
+      ]
+    },
+    {
+      "id": "amorion",
+      "name": "Amorion",
+      "lon": 30.9,
+      "lat": 38.8,
+      "group": "westanatolien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Phrygien an der Heerstraße nach Osten."
+    },
+    {
+      "id": "attaleia",
+      "name": "Attaleia und Zypern",
+      "lon": 30.6,
+      "lat": 37.1,
+      "group": "westanatolien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Lykien und Pamphylien, dazu Zypern, Zuflucht vieler Flüchtlinge aus Syrien.",
+      "points": [
+        [
+          33.2,
+          35.0
+        ]
+      ]
+    },
+    {
+      "id": "ikonion",
+      "name": "Ikonion",
+      "lon": 33.0,
+      "lat": 38.0,
+      "group": "westanatolien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Lykaonien nördlich des Taurus."
+    },
+    {
+      "id": "ankyra",
+      "name": "Ankyra",
+      "lon": 32.9,
+      "lat": 39.8,
+      "group": "westanatolien",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "Von Persien erobert, wohl 622 oder kurz danach; das Jahr ist umstritten."
+    },
+    {
+      "id": "amastris",
+      "name": "Amastris",
+      "lon": 33.0,
+      "lat": 41.4,
+      "group": "ostanatolien",
+      "holder": "byzanz",
+      "strength": 2,
+      "note": "Paphlagonien am Schwarzen Meer."
+    },
+    {
+      "id": "amaseia",
+      "name": "Amaseia",
+      "lon": 35.8,
+      "lat": 40.6,
+      "group": "ostanatolien",
+      "holder": "byzanz",
+      "strength": 3,
+      "note": "Pontus, wo das Heer 622/623 überwinterte."
+    },
+    {
+      "id": "trapezunt",
+      "name": "Trapezunt",
+      "lon": 39.3,
+      "lat": 40.7,
+      "group": "ostanatolien",
+      "holder": "byzanz",
+      "strength": 3,
+      "note": "Hafen und Tor zum Kaukasus."
+    },
+    {
+      "id": "sebasteia",
+      "name": "Sebasteia",
+      "lon": 37.6,
+      "lat": 39.5,
+      "group": "ostanatolien",
+      "holder": "byzanz",
+      "strength": 3,
+      "note": "Sivas an der Straße nach Armenien."
+    },
+    {
+      "id": "melitene",
+      "name": "Melitene",
+      "lon": 38.3,
+      "lat": 38.2,
+      "group": "ostanatolien",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "Malatya am Euphrat, um 612 bis 613 von Schahin genommen."
+    },
+    {
+      "id": "kilikien",
+      "name": "Tarsos",
+      "lon": 34.7,
+      "lat": 37.0,
+      "group": "ostanatolien",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "Kilikien, 613 mit der Pforte durch den Taurus an Persien gefallen."
+    },
+    {
+      "id": "emesa",
+      "name": "Emesa",
+      "lon": 37.3,
+      "lat": 34.8,
+      "group": "syrien",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Homs am Orontes.",
+      "weight": 1.2
+    },
+    {
+      "id": "phoenike",
+      "name": "Tyros",
+      "lon": 35.6,
+      "lat": 33.4,
+      "group": "syrien",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Hafenstädte Phöniziens; Tyros hatte Unruhen und eine Belagerung erlebt.",
+      "weight": 2.4,
+      "points": [
+        [
+          36.0,
+          34.4
+        ]
+      ]
+    },
+    {
+      "id": "palaestina",
+      "name": "Caesarea",
+      "lon": 34.9,
+      "lat": 32.4,
+      "group": "syrien",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Sitz des persischen Befehlshabers in Palästina.",
+      "weight": 2.4,
+      "points": [
+        [
+          34.6,
+          31.4
+        ]
+      ]
+    },
+    {
+      "id": "bostra",
+      "name": "Bostra",
+      "lon": 37.3,
+      "lat": 32.4,
+      "group": "syrien",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Hauptort der Provinz Arabia, Land der Ghassaniden, die mit den Römern abzogen."
+    },
+    {
+      "id": "palmyra",
+      "name": "Palmyra",
+      "lon": 38.9,
+      "lat": 34.4,
+      "group": "syrien",
+      "holder": "araber",
+      "strength": 6,
+      "note": "Wüstenrand, Weideland der Kalb."
+    },
+    {
+      "id": "petra",
+      "name": "Aila und Petra",
+      "lon": 35.6,
+      "lat": 30.1,
+      "group": "syrien",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Süden Palästinas mit dem Hafen Aila; Persien beherrschte seit 616 wohl auch den Wüstenrand, eine Besatzung ist hier nicht bezeugt."
+    },
+    {
+      "id": "babylon_aeg",
+      "name": "Babylon am Nil",
+      "lon": 31.8,
+      "lat": 30.2,
+      "group": "aegypten",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Festung bei Memphis an der Spitze des Deltas, dazu Pelusion.",
+      "points": [
+        [
+          32.4,
+          30.9
+        ]
+      ]
+    },
+    {
+      "id": "arsinoe",
+      "name": "Arsinoe",
+      "lon": 30.6,
+      "lat": 28.8,
+      "group": "aegypten",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Fajum und Oxyrhynchos; Papyri in Mittelpersisch bezeugen die Besatzung."
+    },
+    {
+      "id": "antinoe",
+      "name": "Antinoe",
+      "lon": 31.6,
+      "lat": 27.2,
+      "group": "aegypten",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Tor zu Oberägypten."
+    },
+    {
+      "id": "sinai",
+      "name": "Sinai",
+      "lon": 34.0,
+      "lat": 28.9,
+      "group": "aegypten",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Katharinenkloster und Nomaden.",
+      "points": [
+        [
+          33.2,
+          29.8
+        ]
+      ]
+    },
+    {
+      "id": "nisibis",
+      "name": "Nisibis",
+      "lon": 41.4,
+      "lat": 36.9,
+      "group": "mesopotamien",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Festung und Sitz der ostsyrischen Hochschule."
+    },
+    {
+      "id": "circesium",
+      "name": "Circesium",
+      "lon": 40.2,
+      "lat": 35.3,
+      "group": "mesopotamien",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Mündung des Chabur; über den Euphrat zogen die persischen Heere."
+    },
+    {
+      "id": "ninive",
+      "name": "Ninive",
+      "lon": 43.0,
+      "lat": 36.0,
+      "group": "mesopotamien",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Nod-Ardaschir mit Arbela; hier siegte Heraclius im Dezember 627."
+    },
+    {
+      "id": "garmekan",
+      "name": "Karka de-Beth Slok",
+      "lon": 44.6,
+      "lat": 35.0,
+      "group": "mesopotamien",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Kirkuk, Hauptort von Beth Garmai."
+    },
+    {
+      "id": "hira",
+      "name": "Hira",
+      "lon": 44.2,
+      "lat": 31.6,
+      "group": "mesopotamien",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "Residenz der Lachmiden, deren letzten König Chosrau II. um 602 absetzte; danach regierte ein Fürst der Tayy für Persien, seit etwa 617 ein persischer Statthalter."
+    },
+    {
+      "id": "maischan",
+      "name": "Maischan",
+      "lon": 46.6,
+      "lat": 31.2,
+      "group": "mesopotamien",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Marschen und Häfen am Persischen Golf."
+    },
+    {
+      "id": "theodosiopolis",
+      "name": "Theodosiopolis",
+      "lon": 41.3,
+      "lat": 39.9,
+      "group": "armenien",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "Erzurum, um 609 übergeben; von hier zog Heraclius 623 oder 624 nach Persien."
+    },
+    {
+      "id": "amida",
+      "name": "Amida",
+      "lon": 40.3,
+      "lat": 38.2,
+      "group": "armenien",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Diyarbakır am oberen Tigris mit Martyropolis."
+    },
+    {
+      "id": "waspurakan",
+      "name": "Waspurakan",
+      "lon": 43.3,
+      "lat": 38.4,
+      "group": "armenien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Armenisches Fürstenland am Vansee unter persischer Oberhoheit."
+    },
+    {
+      "id": "dwin",
+      "name": "Dwin",
+      "lon": 44.4,
+      "lat": 40.0,
+      "group": "armenien",
+      "holder": "sassaniden",
+      "strength": 3,
+      "note": "Sitz des persischen Marzbans und des Katholikos von Armenien."
+    },
+    {
+      "id": "sjunik",
+      "name": "Sjunik",
+      "lon": 46.2,
+      "lat": 39.2,
+      "group": "armenien",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Bergland zwischen Araxes und Sewansee."
+    },
+    {
+      "id": "tiflis",
+      "name": "Tiflis",
+      "lon": 44.4,
+      "lat": 41.7,
+      "group": "kaukasus",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Fürst Stephan von Iberien, Vasall Persiens; 627 belagerten Byzanz und die Türken die Stadt."
+    },
+    {
+      "id": "lasika",
+      "name": "Lasika",
+      "lon": 42.0,
+      "lat": 42.2,
+      "group": "kaukasus",
+      "holder": "byzanz",
+      "strength": 3,
+      "note": "Königreich der Lasen am Schwarzen Meer, mit Byzanz verbunden."
+    },
+    {
+      "id": "alanien",
+      "name": "Alanien",
+      "lon": 43.6,
+      "lat": 43.1,
+      "group": "kaukasus",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Land am Darielpass."
+    },
+    {
+      "id": "albanien",
+      "name": "Partaw",
+      "lon": 47.6,
+      "lat": 40.3,
+      "group": "kaukasus",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Kaukasisches Albanien, wo Heraclius 624/625 überwinterte."
+    },
+    {
+      "id": "derbent",
+      "name": "Derbent",
+      "lon": 48.0,
+      "lat": 41.8,
+      "group": "kaukasus",
+      "holder": "sassaniden",
+      "strength": 4,
+      "note": "Mauer zwischen Kaukasus und Kaspischem Meer; die Türken stürmten sie 627."
+    },
+    {
+      "id": "hamadan",
+      "name": "Hamadan",
+      "lon": 48.6,
+      "lat": 34.9,
+      "group": "westiran",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Ekbatana, Knoten der Straßen ins Hochland."
+    },
+    {
+      "id": "bisutun",
+      "name": "Kirmanschah",
+      "lon": 46.9,
+      "lat": 34.2,
+      "group": "westiran",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Felsbilder von Taq-e Bostan, die meist Chosrau II. zugeschrieben werden."
+    },
+    {
+      "id": "chusistan",
+      "name": "Gundischapur",
+      "lon": 48.6,
+      "lat": 32.2,
+      "group": "westiran",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Zuckerrohr, Seidenweber und eine berühmte Schule."
+    },
+    {
+      "id": "isfahan",
+      "name": "Isfahan",
+      "lon": 51.6,
+      "lat": 32.6,
+      "group": "westiran",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Garnisonen im Herzen des Hochlands."
+    },
+    {
+      "id": "rey",
+      "name": "Rey",
+      "lon": 51.4,
+      "lat": 35.4,
+      "group": "westiran",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Stadt an der Straße nach Chorasan, Heimat des Hauses Mihran."
+    },
+    {
+      "id": "gilan",
+      "name": "Gilan und Dailam",
+      "lon": 49.6,
+      "lat": 37.0,
+      "group": "ostiran",
+      "holder": "neutral",
+      "strength": 3,
+      "note": "Bergvölker am Kaspischen Meer, die Söldner stellten und sich schwer beherrschen ließen."
+    },
+    {
+      "id": "tabaristan",
+      "name": "Tabaristan",
+      "lon": 53.0,
+      "lat": 36.3,
+      "group": "ostiran",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Regenwald zwischen Elburs und Meer; wie fest Persien das Land beherrschte, ist unklar."
+    },
+    {
+      "id": "gurgan",
+      "name": "Gurgan",
+      "lon": 55.6,
+      "lat": 37.3,
+      "group": "ostiran",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Grenzmauer gegen die Steppe."
+    },
+    {
+      "id": "kumisch",
+      "name": "Kumisch",
+      "lon": 54.6,
+      "lat": 35.4,
+      "group": "ostiran",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Damghan an der Straße nach Chorasan."
+    },
+    {
+      "id": "istachr",
+      "name": "Istachr",
+      "lon": 52.9,
+      "lat": 30.0,
+      "group": "ostiran",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Persis, Heimat der Sassaniden mit dem Feuer der Anahita."
+    },
+    {
+      "id": "kerman",
+      "name": "Kerman",
+      "lon": 56.6,
+      "lat": 30.6,
+      "group": "ostiran",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Hochland im Südosten."
+    },
+    {
+      "id": "yazd",
+      "name": "Yazd",
+      "lon": 54.3,
+      "lat": 32.2,
+      "group": "ostiran",
+      "holder": "sassaniden",
+      "strength": 1,
+      "note": "Wüstenstadt zwischen Isfahan und Kerman."
+    },
+    {
+      "id": "kuban",
+      "name": "Onoguren",
+      "lon": 39.6,
+      "lat": 45.6,
+      "group": "steppe",
+      "holder": "tuerken",
+      "strength": 7,
+      "note": "Bulgaren am Kuban unter türkischer Oberhoheit; um 632 machte Kubrat sie unabhängig."
+    },
+    {
+      "id": "manytsch",
+      "name": "Manytsch",
+      "lon": 43.0,
+      "lat": 46.0,
+      "group": "steppe",
+      "holder": "tuerken",
+      "strength": 7,
+      "note": "Weideland zwischen Don und Wolga."
+    },
+    {
+      "id": "wolga",
+      "name": "Untere Wolga",
+      "lon": 47.4,
+      "lat": 46.8,
+      "group": "steppe",
+      "holder": "tuerken",
+      "strength": 7,
+      "note": "Land der Chasaren am Kaspischen Meer.",
+      "points": [
+        [
+          46.2,
+          46.1
+        ]
+      ]
+    },
+    {
+      "id": "terek",
+      "name": "Terek",
+      "lon": 44.4,
+      "lat": 44.5,
+      "group": "steppe",
+      "holder": "tuerken",
+      "strength": 7,
+      "note": "Steppe vor dem Kaukasus."
+    },
+    {
+      "id": "cherson",
+      "name": "Cherson",
+      "lon": 34.4,
+      "lat": 45.3,
+      "group": "steppe",
+      "holder": "byzanz",
+      "strength": 3,
+      "note": "Byzantinischer Außenposten auf der Krim."
+    },
+    {
+      "id": "antensteppe",
+      "name": "Pontische Steppe",
+      "lon": 33.0,
+      "lat": 47.2,
+      "group": "steppe",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Nomaden und Slawen am Dnjepr; die Anten sind nach 602 nicht mehr bezeugt."
+    },
+    {
+      "id": "dnjestr",
+      "name": "Dnjestr",
+      "lon": 29.6,
+      "lat": 46.5,
+      "group": "steppe",
+      "holder": "neutral",
+      "strength": 2,
+      "note": "Steppe zwischen Dnjestr und Donaumündung; wer hier um 622 herrschte, ist unklar.",
+      "points": [
+        [
+          28.4,
+          46.0
+        ]
+      ]
+    },
+    {
+      "id": "mangyschlak",
+      "name": "Mangyschlak",
+      "lon": 53.6,
+      "lat": 43.9,
+      "group": "steppe",
+      "holder": "tuerken",
+      "strength": 7,
+      "note": "Halbinsel am Ostufer des Kaspischen Meeres."
+    },
+    {
+      "id": "dihistan",
+      "name": "Dihistan",
+      "lon": 55.2,
+      "lat": 39.4,
+      "group": "steppe",
+      "holder": "tuerken",
+      "strength": 7,
+      "note": "Oase nördlich der Mauer von Gurgan, Weg der Türken nach Chorasan."
+    },
+    {
+      "id": "kalb",
+      "name": "Wadi Sirhan",
+      "lon": 38.4,
+      "lat": 31.2,
+      "group": "arabien",
+      "holder": "araber",
+      "strength": 6,
+      "note": "Weidegründe der Kalb, die Straße von Syrien nach Duma."
+    },
+    {
+      "id": "tayma",
+      "name": "Tayma",
+      "lon": 38.4,
+      "lat": 27.8,
+      "group": "arabien",
+      "holder": "araber",
+      "strength": 6,
+      "note": "Oasen an der Straße in den Hidschas."
+    },
+    {
+      "id": "tayy",
+      "name": "Tayy",
+      "lon": 41.8,
+      "lat": 27.5,
+      "group": "arabien",
+      "holder": "araber",
+      "strength": 7,
+      "note": "Berge Adscha und Salma.",
+      "points": [
+        [
+          43.2,
+          27.8
+        ]
+      ]
+    },
+    {
+      "id": "bakr",
+      "name": "Bakr",
+      "lon": 44.8,
+      "lat": 29.3,
+      "group": "arabien",
+      "holder": "araber",
+      "strength": 7,
+      "note": "Stamm, der bei Dhu Qar um 604 bis 611 ein persisches Heer schlug."
+    },
+    {
+      "id": "tamim",
+      "name": "Tamim",
+      "lon": 46.6,
+      "lat": 27.2,
+      "group": "arabien",
+      "holder": "araber",
+      "strength": 6,
+      "note": "Stamm in Ostarabien.",
+      "points": [
+        [
+          45.3,
+          27.8
+        ]
+      ]
+    },
+    {
+      "id": "taghlib",
+      "name": "Taghlib",
+      "lon": 41.8,
+      "lat": 33.4,
+      "group": "arabien",
+      "holder": "araber",
+      "strength": 6,
+      "note": "Stamm am mittleren Euphrat, meist mit Persien verbündet.",
+      "points": [
+        [
+          42.0,
+          31.8
+        ]
+      ]
+    }
+  ],
+  "borders": [
+    {
+      "a": "konst_west",
+      "b": "konst_ost"
+    },
+    {
+      "a": "konst_west",
+      "b": "moesien"
+    },
+    {
+      "a": "konst_west",
+      "b": "adrianopel"
+    },
+    {
+      "a": "konst_west",
+      "b": "ephesos"
+    },
+    {
+      "a": "konst_ost",
+      "b": "moesien"
+    },
+    {
+      "a": "konst_ost",
+      "b": "ephesos"
+    },
+    {
+      "a": "ktes_west",
+      "b": "ktes_ost"
+    },
+    {
+      "a": "ktes_west",
+      "b": "garmekan"
+    },
+    {
+      "a": "ktes_west",
+      "b": "hira"
+    },
+    {
+      "a": "ktes_west",
+      "b": "taghlib"
+    },
+    {
+      "a": "ktes_ost",
+      "b": "garmekan"
+    },
+    {
+      "a": "ktes_ost",
+      "b": "hira"
+    },
+    {
+      "a": "ktes_ost",
+      "b": "maischan"
+    },
+    {
+      "a": "ktes_ost",
+      "b": "bisutun"
+    },
+    {
+      "a": "jerusalem",
+      "b": "phoenike"
+    },
+    {
+      "a": "jerusalem",
+      "b": "palaestina"
+    },
+    {
+      "a": "jerusalem",
+      "b": "bostra"
+    },
+    {
+      "a": "jerusalem",
+      "b": "petra"
+    },
+    {
+      "a": "alexandria",
+      "b": "babylon_aeg"
+    },
+    {
+      "a": "alexandria",
+      "b": "arsinoe"
+    },
+    {
+      "a": "antiochia",
+      "b": "melitene"
+    },
+    {
+      "a": "antiochia",
+      "b": "kilikien"
+    },
+    {
+      "a": "antiochia",
+      "b": "emesa"
+    },
+    {
+      "a": "antiochia",
+      "b": "phoenike"
+    },
+    {
+      "a": "damaskus",
+      "b": "emesa"
+    },
+    {
+      "a": "damaskus",
+      "b": "phoenike"
+    },
+    {
+      "a": "damaskus",
+      "b": "bostra"
+    },
+    {
+      "a": "edessa",
+      "b": "melitene"
+    },
+    {
+      "a": "edessa",
+      "b": "emesa"
+    },
+    {
+      "a": "edessa",
+      "b": "nisibis"
+    },
+    {
+      "a": "edessa",
+      "b": "circesium"
+    },
+    {
+      "a": "edessa",
+      "b": "amida"
+    },
+    {
+      "a": "thessalonike",
+      "b": "serdica"
+    },
+    {
+      "a": "thessalonike",
+      "b": "adrianopel"
+    },
+    {
+      "a": "thessalonike",
+      "b": "hellas"
+    },
+    {
+      "a": "thessalonike",
+      "b": "epirus"
+    },
+    {
+      "a": "kaisareia",
+      "b": "ikonion"
+    },
+    {
+      "a": "kaisareia",
+      "b": "amaseia"
+    },
+    {
+      "a": "kaisareia",
+      "b": "sebasteia"
+    },
+    {
+      "a": "kaisareia",
+      "b": "kilikien"
+    },
+    {
+      "a": "ganzak",
+      "b": "waspurakan"
+    },
+    {
+      "a": "ganzak",
+      "b": "sjunik"
+    },
+    {
+      "a": "ganzak",
+      "b": "hamadan"
+    },
+    {
+      "a": "ganzak",
+      "b": "gilan"
+    },
+    {
+      "a": "duma",
+      "b": "kalb"
+    },
+    {
+      "a": "duma",
+      "b": "tayma"
+    },
+    {
+      "a": "duma",
+      "b": "tayy"
+    },
+    {
+      "a": "duma",
+      "b": "taghlib"
+    },
+    {
+      "a": "balandschar",
+      "b": "alanien"
+    },
+    {
+      "a": "balandschar",
+      "b": "derbent"
+    },
+    {
+      "a": "balandschar",
+      "b": "terek"
+    },
+    {
+      "a": "singidunum",
+      "b": "theiss"
+    },
+    {
+      "a": "singidunum",
+      "b": "naissus"
+    },
+    {
+      "a": "theiss",
+      "b": "siebenbuergen"
+    },
+    {
+      "a": "siebenbuergen",
+      "b": "walachei"
+    },
+    {
+      "a": "walachei",
+      "b": "naissus"
+    },
+    {
+      "a": "walachei",
+      "b": "moesien"
+    },
+    {
+      "a": "walachei",
+      "b": "dnjestr"
+    },
+    {
+      "a": "naissus",
+      "b": "serdica"
+    },
+    {
+      "a": "naissus",
+      "b": "epirus"
+    },
+    {
+      "a": "serdica",
+      "b": "adrianopel"
+    },
+    {
+      "a": "serdica",
+      "b": "epirus"
+    },
+    {
+      "a": "moesien",
+      "b": "adrianopel"
+    },
+    {
+      "a": "moesien",
+      "b": "dnjestr"
+    },
+    {
+      "a": "hellas",
+      "b": "peloponnes"
+    },
+    {
+      "a": "hellas",
+      "b": "epirus"
+    },
+    {
+      "a": "bithynien",
+      "b": "ephesos"
+    },
+    {
+      "a": "bithynien",
+      "b": "amorion"
+    },
+    {
+      "a": "bithynien",
+      "b": "ankyra"
+    },
+    {
+      "a": "bithynien",
+      "b": "amastris"
+    },
+    {
+      "a": "ephesos",
+      "b": "amorion"
+    },
+    {
+      "a": "ephesos",
+      "b": "attaleia"
+    },
+    {
+      "a": "amorion",
+      "b": "attaleia"
+    },
+    {
+      "a": "amorion",
+      "b": "ikonion"
+    },
+    {
+      "a": "amorion",
+      "b": "ankyra"
+    },
+    {
+      "a": "attaleia",
+      "b": "ikonion"
+    },
+    {
+      "a": "attaleia",
+      "b": "kilikien"
+    },
+    {
+      "a": "ikonion",
+      "b": "ankyra"
+    },
+    {
+      "a": "ankyra",
+      "b": "amastris"
+    },
+    {
+      "a": "ankyra",
+      "b": "amaseia"
+    },
+    {
+      "a": "amastris",
+      "b": "amaseia"
+    },
+    {
+      "a": "amaseia",
+      "b": "sebasteia"
+    },
+    {
+      "a": "trapezunt",
+      "b": "theodosiopolis"
+    },
+    {
+      "a": "trapezunt",
+      "b": "lasika"
+    },
+    {
+      "a": "sebasteia",
+      "b": "melitene"
+    },
+    {
+      "a": "sebasteia",
+      "b": "theodosiopolis"
+    },
+    {
+      "a": "melitene",
+      "b": "kilikien"
+    },
+    {
+      "a": "melitene",
+      "b": "amida"
+    },
+    {
+      "a": "emesa",
+      "b": "phoenike"
+    },
+    {
+      "a": "emesa",
+      "b": "palmyra"
+    },
+    {
+      "a": "emesa",
+      "b": "circesium"
+    },
+    {
+      "a": "phoenike",
+      "b": "palaestina"
+    },
+    {
+      "a": "palaestina",
+      "b": "petra"
+    },
+    {
+      "a": "palaestina",
+      "b": "babylon_aeg"
+    },
+    {
+      "a": "palaestina",
+      "b": "sinai"
+    },
+    {
+      "a": "bostra",
+      "b": "palmyra"
+    },
+    {
+      "a": "bostra",
+      "b": "kalb"
+    },
+    {
+      "a": "palmyra",
+      "b": "circesium"
+    },
+    {
+      "a": "palmyra",
+      "b": "kalb"
+    },
+    {
+      "a": "palmyra",
+      "b": "taghlib"
+    },
+    {
+      "a": "petra",
+      "b": "sinai"
+    },
+    {
+      "a": "petra",
+      "b": "kalb"
+    },
+    {
+      "a": "babylon_aeg",
+      "b": "arsinoe"
+    },
+    {
+      "a": "babylon_aeg",
+      "b": "sinai"
+    },
+    {
+      "a": "arsinoe",
+      "b": "antinoe"
+    },
+    {
+      "a": "nisibis",
+      "b": "circesium"
+    },
+    {
+      "a": "nisibis",
+      "b": "ninive"
+    },
+    {
+      "a": "nisibis",
+      "b": "amida"
+    },
+    {
+      "a": "nisibis",
+      "b": "waspurakan"
+    },
+    {
+      "a": "circesium",
+      "b": "ninive"
+    },
+    {
+      "a": "circesium",
+      "b": "taghlib"
+    },
+    {
+      "a": "ninive",
+      "b": "garmekan"
+    },
+    {
+      "a": "garmekan",
+      "b": "bisutun"
+    },
+    {
+      "a": "hira",
+      "b": "maischan"
+    },
+    {
+      "a": "hira",
+      "b": "bakr"
+    },
+    {
+      "a": "hira",
+      "b": "taghlib"
+    },
+    {
+      "a": "maischan",
+      "b": "bisutun"
+    },
+    {
+      "a": "maischan",
+      "b": "chusistan"
+    },
+    {
+      "a": "maischan",
+      "b": "bakr"
+    },
+    {
+      "a": "theodosiopolis",
+      "b": "amida"
+    },
+    {
+      "a": "theodosiopolis",
+      "b": "waspurakan"
+    },
+    {
+      "a": "theodosiopolis",
+      "b": "dwin"
+    },
+    {
+      "a": "theodosiopolis",
+      "b": "lasika"
+    },
+    {
+      "a": "amida",
+      "b": "waspurakan"
+    },
+    {
+      "a": "waspurakan",
+      "b": "dwin"
+    },
+    {
+      "a": "waspurakan",
+      "b": "sjunik"
+    },
+    {
+      "a": "dwin",
+      "b": "sjunik"
+    },
+    {
+      "a": "dwin",
+      "b": "tiflis"
+    },
+    {
+      "a": "dwin",
+      "b": "albanien"
+    },
+    {
+      "a": "sjunik",
+      "b": "albanien"
+    },
+    {
+      "a": "sjunik",
+      "b": "gilan"
+    },
+    {
+      "a": "tiflis",
+      "b": "lasika"
+    },
+    {
+      "a": "tiflis",
+      "b": "alanien"
+    },
+    {
+      "a": "tiflis",
+      "b": "albanien"
+    },
+    {
+      "a": "tiflis",
+      "b": "derbent"
+    },
+    {
+      "a": "alanien",
+      "b": "kuban"
+    },
+    {
+      "a": "alanien",
+      "b": "manytsch"
+    },
+    {
+      "a": "alanien",
+      "b": "terek"
+    },
+    {
+      "a": "albanien",
+      "b": "derbent"
+    },
+    {
+      "a": "albanien",
+      "b": "gilan"
+    },
+    {
+      "a": "hamadan",
+      "b": "bisutun"
+    },
+    {
+      "a": "hamadan",
+      "b": "isfahan"
+    },
+    {
+      "a": "hamadan",
+      "b": "rey"
+    },
+    {
+      "a": "bisutun",
+      "b": "chusistan"
+    },
+    {
+      "a": "isfahan",
+      "b": "rey"
+    },
+    {
+      "a": "isfahan",
+      "b": "istachr"
+    },
+    {
+      "a": "isfahan",
+      "b": "yazd"
+    },
+    {
+      "a": "rey",
+      "b": "tabaristan"
+    },
+    {
+      "a": "rey",
+      "b": "kumisch"
+    },
+    {
+      "a": "gilan",
+      "b": "tabaristan"
+    },
+    {
+      "a": "tabaristan",
+      "b": "gurgan"
+    },
+    {
+      "a": "gurgan",
+      "b": "kumisch"
+    },
+    {
+      "a": "gurgan",
+      "b": "dihistan"
+    },
+    {
+      "a": "istachr",
+      "b": "kerman"
+    },
+    {
+      "a": "istachr",
+      "b": "yazd"
+    },
+    {
+      "a": "kerman",
+      "b": "yazd"
+    },
+    {
+      "a": "kuban",
+      "b": "manytsch"
+    },
+    {
+      "a": "kuban",
+      "b": "cherson",
+      "note": "Kimmerischer Bosporus"
+    },
+    {
+      "a": "manytsch",
+      "b": "wolga"
+    },
+    {
+      "a": "manytsch",
+      "b": "terek"
+    },
+    {
+      "a": "wolga",
+      "b": "terek"
+    },
+    {
+      "a": "cherson",
+      "b": "antensteppe"
+    },
+    {
+      "a": "antensteppe",
+      "b": "dnjestr"
+    },
+    {
+      "a": "kalb",
+      "b": "taghlib"
+    },
+    {
+      "a": "tayma",
+      "b": "tayy"
+    },
+    {
+      "a": "tayy",
+      "b": "bakr"
+    },
+    {
+      "a": "tayy",
+      "b": "tamim"
+    },
+    {
+      "a": "tayy",
+      "b": "taghlib"
+    },
+    {
+      "a": "bakr",
+      "b": "tamim"
+    },
+    {
+      "a": "bakr",
+      "b": "taghlib"
+    },
+    {
+      "a": "konst_ost",
+      "b": "alexandria",
+      "sea": true,
+      "note": "Fernweg: Getreideflotte aus Ägypten, bis Persien sie um 618 unterbrach"
+    },
+    {
+      "a": "konst_west",
+      "b": "singidunum",
+      "sea": true,
+      "note": "Fernweg: Heerstraße über Adrianopel, Serdica und Naissus zur Donau"
+    },
+    {
+      "a": "konst_west",
+      "b": "thessalonike",
+      "sea": true,
+      "note": "Fernweg: Via Egnatia"
+    },
+    {
+      "a": "damaskus",
+      "b": "duma",
+      "sea": true,
+      "note": "Fernweg: Karawanen durch das Wadi Sirhan"
+    },
+    {
+      "a": "duma",
+      "b": "hira",
+      "sea": true,
+      "note": "Fernweg: Karawanen zwischen Syrien und dem Irak"
+    },
+    {
+      "a": "antiochia",
+      "b": "jerusalem",
+      "sea": true,
+      "note": "Fernweg: Pilgerstraße von Konstantinopel ins Heilige Land"
+    },
+    {
+      "a": "ktes_ost",
+      "b": "ganzak",
+      "sea": true,
+      "note": "Fernweg: Weg der Großkönige zum Feuertempel Adur Guschnasp"
+    },
+    {
+      "a": "balandschar",
+      "b": "trapezunt",
+      "sea": true,
+      "note": "Fernweg: Weg der Gesandtschaften zwischen Türken und Byzanz über den Kaukasus"
+    },
+    {
+      "a": "ktes_west",
+      "b": "edessa",
+      "sea": true,
+      "note": "Fernweg: Seidenhandel über Nisibis"
+    },
+    {
+      "a": "cherson",
+      "b": "amastris",
+      "sea": true,
+      "note": "Überfahrt über das Schwarze Meer"
+    },
+    {
+      "a": "konst_ost",
+      "b": "bithynien",
+      "sea": true,
+      "note": "Bosporus"
+    },
+    {
+      "a": "peloponnes",
+      "b": "ephesos",
+      "sea": true,
+      "note": "Überfahrt durch die Ägäis über Kreta"
+    },
+    {
+      "a": "attaleia",
+      "b": "phoenike",
+      "sea": true,
+      "note": "Überfahrt über Zypern nach Phönizien"
+    },
+    {
+      "a": "antinoe",
+      "b": "sinai",
+      "sea": true,
+      "note": "Wüstenweg und Überfahrt über das Rote Meer"
+    },
+    {
+      "a": "mangyschlak",
+      "b": "wolga",
+      "sea": true,
+      "note": "Weg um das Nordufer des Kaspischen Meeres"
+    },
+    {
+      "a": "dihistan",
+      "b": "mangyschlak",
+      "sea": true,
+      "note": "Steppenweg am Ostufer des Kaspischen Meeres"
+    },
+    {
+      "a": "kumisch",
+      "b": "yazd",
+      "sea": true,
+      "note": "Karawanenweg am Rand der Großen Salzwüste"
+    },
+    {
+      "a": "taghlib",
+      "b": "ninive",
+      "blocked": true,
+      "note": "Steppe der Dschazira"
+    },
+    {
+      "a": "phoenike",
+      "b": "bostra",
+      "blocked": true,
+      "note": "Hermon"
+    },
+    {
+      "a": "walachei",
+      "b": "adrianopel",
+      "blocked": true,
+      "note": "Haemus"
+    },
+    {
+      "a": "walachei",
+      "b": "serdica",
+      "blocked": true,
+      "note": "Haemus"
+    },
+    {
+      "a": "siebenbuergen",
+      "b": "naissus",
+      "blocked": true,
+      "note": "Eisernes Tor"
+    },
+    {
+      "a": "taghlib",
+      "b": "garmekan",
+      "blocked": true,
+      "note": "Tigris"
+    },
+    {
+      "a": "tabaristan",
+      "b": "kumisch",
+      "blocked": true,
+      "note": "Elburs"
+    },
+    {
+      "a": "gilan",
+      "b": "rey",
+      "blocked": true,
+      "note": "Elburs"
+    },
+    {
+      "a": "gilan",
+      "b": "hamadan",
+      "blocked": true,
+      "note": "Elburs"
+    },
+    {
+      "a": "chusistan",
+      "b": "isfahan",
+      "blocked": true,
+      "note": "Zagros"
+    },
+    {
+      "a": "hamadan",
+      "b": "chusistan",
+      "blocked": true,
+      "note": "Zagros"
+    },
+    {
+      "a": "hamadan",
+      "b": "garmekan",
+      "blocked": true,
+      "note": "Zagros"
+    },
+    {
+      "a": "ganzak",
+      "b": "garmekan",
+      "blocked": true,
+      "note": "Zagros"
+    },
+    {
+      "a": "waspurakan",
+      "b": "ninive",
+      "blocked": true,
+      "note": "Armenischer Taurus"
+    },
+    {
+      "a": "waspurakan",
+      "b": "garmekan",
+      "blocked": true,
+      "note": "Zagros"
+    },
+    {
+      "a": "alanien",
+      "b": "derbent",
+      "blocked": true,
+      "note": "Kaukasus"
+    },
+    {
+      "a": "lasika",
+      "b": "kuban",
+      "blocked": true,
+      "note": "Kaukasus"
+    },
+    {
+      "a": "lasika",
+      "b": "alanien",
+      "blocked": true,
+      "note": "Kaukasus"
+    },
+    {
+      "a": "lasika",
+      "b": "dwin",
+      "blocked": true,
+      "note": "Kleiner Kaukasus"
+    },
+    {
+      "a": "sebasteia",
+      "b": "trapezunt",
+      "blocked": true,
+      "note": "Pontisches Gebirge"
+    },
+    {
+      "a": "ikonion",
+      "b": "kilikien",
+      "blocked": true,
+      "note": "Taurus"
+    }
+  ],
+  "features": [
+    {
+      "type": "river",
+      "name": "Nil",
+      "ne": [
+        "Nile"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Euphrat",
+      "ne": [
+        "Euphrates"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Tigris",
+      "ne": [
+        "Tigris"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Donau",
+      "ne": [
+        "Danube"
+      ]
+    },
+    {
+      "type": "river",
+      "name": "Wolga",
+      "ne": [
+        "Volga"
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Taurus",
+      "points": [
+        [
+          30.6,
+          37.3
+        ],
+        [
+          32.5,
+          37.0
+        ],
+        [
+          34.6,
+          37.6
+        ],
+        [
+          36.3,
+          38.0
+        ],
+        [
+          38.5,
+          37.9
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Pontisches Gebirge",
+      "points": [
+        [
+          36.5,
+          40.9
+        ],
+        [
+          38.5,
+          40.5
+        ],
+        [
+          40.5,
+          40.6
+        ],
+        [
+          41.8,
+          41.0
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Kaukasus",
+      "points": [
+        [
+          40.0,
+          43.6
+        ],
+        [
+          42.5,
+          43.0
+        ],
+        [
+          45.0,
+          42.5
+        ],
+        [
+          47.3,
+          41.4
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Zagros",
+      "points": [
+        [
+          44.6,
+          37.0
+        ],
+        [
+          45.8,
+          35.8
+        ],
+        [
+          46.8,
+          34.6
+        ],
+        [
+          48.6,
+          33.4
+        ],
+        [
+          50.2,
+          31.8
+        ],
+        [
+          51.8,
+          30.4
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Elburs",
+      "points": [
+        [
+          49.0,
+          36.5
+        ],
+        [
+          51.0,
+          36.1
+        ],
+        [
+          53.0,
+          35.9
+        ],
+        [
+          55.0,
+          36.6
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Balkan",
+      "points": [
+        [
+          23.0,
+          43.1
+        ],
+        [
+          24.8,
+          42.75
+        ],
+        [
+          27.0,
+          42.75
+        ]
+      ]
+    },
+    {
+      "type": "mountain",
+      "name": "Karpaten",
+      "points": [
+        [
+          24.6,
+          47.8
+        ],
+        [
+          25.7,
+          46.8
+        ],
+        [
+          26.2,
+          45.7
+        ],
+        [
+          24.5,
+          45.5
+        ],
+        [
+          22.9,
+          45.3
+        ]
+      ]
+    },
+    {
+      "type": "city",
+      "name": "Konstantinopel",
+      "lon": 28.95,
+      "lat": 41.01
+    },
+    {
+      "type": "city",
+      "name": "Ktesiphon",
+      "lon": 44.58,
+      "lat": 33.09
+    },
+    {
+      "type": "city",
+      "name": "Jerusalem",
+      "lon": 35.23,
+      "lat": 31.78
+    },
+    {
+      "type": "city",
+      "name": "Alexandria",
+      "lon": 29.9,
+      "lat": 31.2
+    },
+    {
+      "type": "city",
+      "name": "Antiochia",
+      "lon": 36.16,
+      "lat": 36.2
+    },
+    {
+      "type": "city",
+      "name": "Damaskus",
+      "lon": 36.3,
+      "lat": 33.51
+    },
+    {
+      "type": "city",
+      "name": "Edessa",
+      "lon": 38.8,
+      "lat": 37.16
+    },
+    {
+      "type": "city",
+      "name": "Thessalonike",
+      "lon": 22.95,
+      "lat": 40.64
+    },
+    {
+      "type": "city",
+      "name": "Kaisareia",
+      "lon": 35.49,
+      "lat": 38.73
+    },
+    {
+      "type": "city",
+      "name": "Ganzak",
+      "lon": 46.2,
+      "lat": 36.9
+    },
+    {
+      "type": "city",
+      "name": "Dumat al-Dschandal",
+      "lon": 39.87,
+      "lat": 29.81
+    },
+    {
+      "type": "city",
+      "name": "Singidunum",
+      "lon": 20.46,
+      "lat": 44.82
+    },
+    {
+      "type": "city",
+      "name": "Trapezunt",
+      "lon": 39.72,
+      "lat": 41.0
+    },
+    {
+      "type": "city",
+      "name": "Tiflis",
+      "lon": 44.8,
+      "lat": 41.7
+    },
+    {
+      "type": "city",
+      "name": "Dwin",
+      "lon": 44.58,
+      "lat": 40.0
+    },
+    {
+      "type": "city",
+      "name": "Ninive",
+      "lon": 43.15,
+      "lat": 36.36
+    },
+    {
+      "type": "city",
+      "name": "Derbent",
+      "lon": 48.29,
+      "lat": 42.06
+    },
+    {
+      "type": "city",
+      "name": "Hamadan",
+      "lon": 48.52,
+      "lat": 34.8
+    },
+    {
+      "type": "battle",
+      "name": "Schlacht bei Ninive",
+      "lon": 43.3,
+      "lat": 36.3,
+      "date": "12. Dezember 627"
+    }
+  ]
+}

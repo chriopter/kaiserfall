@@ -1,0 +1,724 @@
+{
+ "claims": [
+  {
+   "id": "alexander-01",
+   "claim": "After the Granicus Mithrines handed over the citadel of Sardis and its money without a fight.",
+   "used_in": "spec.json (war, regions.sardes)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book I 17."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-02",
+   "claim": "Darius appointed Memnon commander of the whole fleet and the entire coast; he took Chios and most of Lesbos and died before Mytilene.",
+   "used_in": "spec.json (sides.flotte); dossier.md (Teilung)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book II 1."
+    },
+    {
+     "title": "Memnon of Rhodes",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Memnon_of_Rhodes",
+     "says": "Says the same."
+    }
+   ],
+   "status": "confirmed",
+   "note": "Arrian gives the wider command after the first siege of Halicarnassus; an earlier command in lower Asia is mentioned in Book I."
+  },
+  {
+   "id": "alexander-03",
+   "claim": "Memnon and Orontobates defended Halicarnassus in 334 and set fire to it when they left.",
+   "used_in": "spec.json (regions.halikarnassos)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book I 20 to 23."
+    },
+    {
+     "title": "Siege of Halicarnassus",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Halicarnassus",
+     "says": "Says the same."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-04",
+   "claim": "King Agis III of Sparta got thirty talents and ten triremes from the Persian fleet at Siphnos about the time of Issus.",
+   "used_in": "spec.json (regions.sparta)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book II 13."
+    },
+    {
+     "title": "Agis III",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Agis_III",
+     "says": "Says the same."
+    }
+   ],
+   "status": "confirmed",
+   "note": "This is 333; on the map Sparta stands with Memnon already in 334."
+  },
+  {
+   "id": "alexander-05",
+   "claim": "Sparta alone stayed out of the League of Corinth.",
+   "used_in": "spec.json (regions.sparta, regions.athen)",
+   "sources": [
+    {
+     "title": "League of Corinth",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/League_of_Corinth",
+     "says": "States it."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-06",
+   "claim": "Sabaces, satrap of Egypt, fell at Issus; Mazaces surrendered Egypt without an army.",
+   "used_in": "spec.json (sides.aegypten); dossier.md (Teilung)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Books II 11 and III 1."
+    },
+    {
+     "title": "Sabaces",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Sabaces",
+     "says": "Says the same."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-07",
+   "claim": "A rebel pharaoh Khabash held Egypt for two or three years from about 338.",
+   "used_in": "dossier.md (Teilung)",
+   "sources": [
+    {
+     "title": "Khabash",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Khabash",
+     "says": "Gives the dates about 338 to 335."
+    }
+   ],
+   "status": "disputed",
+   "note": "The dates of Khabash are not certain."
+  },
+  {
+   "id": "alexander-08",
+   "claim": "Bessus commanded Bactrians, Sogdians and the Indians next to Bactria at Gaugamela; the Sacae came as allies.",
+   "used_in": "spec.json (sides.bessos, regions.saken)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book III 8."
+    },
+    {
+     "title": "Bessos",
+     "publisher": "Encyclopaedia Iranica",
+     "kind": "encyclopedia",
+     "url": "https://www.iranicaonline.org/articles/bessos-satrap-of-bactria/",
+     "says": "Says the same."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-09",
+   "claim": "Bessus, Barsaentes and Nabarzanes arrested Darius; Bessus then took the royal dress and the name Artaxerxes at Bactra.",
+   "used_in": "spec.json (regions.baktra_stadt, regions.arachosien, regions.parthien)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book III 21 and 25."
+    },
+    {
+     "title": "Bessos",
+     "publisher": "Encyclopaedia Iranica",
+     "kind": "encyclopedia",
+     "url": "https://www.iranicaonline.org/articles/bessos-satrap-of-bactria/",
+     "says": "Autumn 330, Artaxerxes V."
+    },
+    {
+     "title": "Barsaentes",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Barsaentes",
+     "says": "Barsaentes among the conspirators."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-10",
+   "claim": "Sogdia and Margiana belonged to the great satrapy of Bactria; whether Areia did is open.",
+   "used_in": "spec.json (holders in the east); dossier.md (Streit)",
+   "sources": [
+    {
+     "title": "Achaemenid Satrapies",
+     "publisher": "Bruno Jacobs, Encyclopaedia Iranica",
+     "kind": "encyclopedia",
+     "url": "https://www.iranicaonline.org/articles/achaemenid-satrapies/",
+     "says": "Sections 7 to 7.2."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-11",
+   "claim": "Satibarzanes submitted, revolted, and was killed in battle after coming back with horsemen from Bessus.",
+   "used_in": "spec.json (regions.areia)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book III 25 and 28."
+    },
+    {
+     "title": "Satibarzanes",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Satibarzanes",
+     "says": "Says the same."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-12",
+   "claim": "Achaemenid layers are found on the Bala Hissar and at Tepe Zargaran in Balkh.",
+   "used_in": "spec.json (regions.baktra_burg, regions.baktra_stadt)",
+   "sources": [
+    {
+     "title": "Balkh",
+     "publisher": "Délégation archéologique française en Afghanistan",
+     "kind": "scholarly",
+     "url": "https://www.dafa-afgh.org/recherche/les-operations-de-terrain-depuis-2003/balkh/",
+     "says": "Report on the excavations since 2004."
+    },
+    {
+     "title": "Ancient Bactra: new elements on the Iron Age occupation",
+     "publisher": "Lhuillier, Bendezú-Sarmiento, Marquis, 2021",
+     "kind": "scholarly",
+     "url": "https://doi.org/10.1553/978oeaw84492",
+     "says": "Settlement of both in the Achaemenid period."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-13",
+   "claim": "The road from Sardis to Susa had 111 stations and 450 parasangs; its exact course is disputed.",
+   "used_in": "spec.json (borders sardes–susa)",
+   "sources": [
+    {
+     "title": "The Royal Road",
+     "publisher": "Achaemenica",
+     "kind": "scholarly",
+     "url": "https://achaemenica.org/articles/the-royal-road",
+     "says": "Quotes Herodotus 5.52 to 54."
+    },
+    {
+     "title": "Achaemenid Dynasty ii. The empire",
+     "publisher": "Encyclopaedia Iranica",
+     "kind": "encyclopedia",
+     "url": "https://www.iranicaonline.org/articles/achaemenid-dynasty/achaemenid-dynasty-ii-the-empire/",
+     "says": "Describes the road and its branches."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-14",
+   "claim": "A road led from Babylon by Ecbatana to Bactria and India.",
+   "used_in": "spec.json (borders ekbatana–baktra_burg, baktra_stadt–taxila)",
+   "sources": [
+    {
+     "title": "Achaemenid Dynasty ii. The empire",
+     "publisher": "Encyclopaedia Iranica",
+     "kind": "encyclopedia",
+     "url": "https://www.iranicaonline.org/articles/achaemenid-dynasty/achaemenid-dynasty-ii-the-empire/",
+     "says": "Lists it among the great roads."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-15",
+   "claim": "Nearchus sailed from Pattala to the Euphrates in 325/324.",
+   "used_in": "spec.json (borders babylon_ost–pattala, regions.harmozia, regions.persischekueste)",
+   "sources": [
+    {
+     "title": "Nearchus",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Nearchus",
+     "says": "Follows the voyage."
+    }
+   ],
+   "status": "confirmed",
+   "note": "One voyage of a fleet, not a regular line."
+  },
+  {
+   "id": "alexander-16",
+   "claim": "Grain went from Egypt to Athens under Cleomenes of Naucratis.",
+   "used_in": "spec.json (borders athen–memphis)",
+   "sources": [
+    {
+     "title": "Demosthenes 56, Against Dionysodorus",
+     "publisher": "trans. A. T. Murray, ToposText",
+     "kind": "primary",
+     "url": "https://topostext.org/work/456",
+     "says": "A loan for a voyage from Athens to Egypt and back."
+    },
+    {
+     "title": "Cléomène de Naucratis",
+     "publisher": "Georges Le Rider, BCH 121 (1997)",
+     "kind": "scholarly",
+     "url": "https://www.persee.fr/doc/bch_0007-4217_1997_num_121_1_1627",
+     "says": "Discusses the trade."
+    }
+   ],
+   "status": "confirmed",
+   "note": "The case is some years later than 334."
+  },
+  {
+   "id": "alexander-17",
+   "claim": "In 333/2 Athens allowed the merchants of Kition to found a sanctuary of Aphrodite.",
+   "used_in": "spec.json (borders athen–zypern)",
+   "sources": [
+    {
+     "title": "IG II3 1, 337",
+     "publisher": "Attic Inscriptions Online",
+     "kind": "primary",
+     "url": "https://www.atticinscriptions.com/inscription/IGII31/337",
+     "says": "Text of the decree."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-18",
+   "claim": "The kings of Cyprus joined Alexander at Sidon with about 120 ships after Issus.",
+   "used_in": "spec.json (regions.zypern)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book II 20."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-19",
+   "claim": "Tyre held out for about seven months in 332; at least 13,000 people were enslaved.",
+   "used_in": "spec.json (regions.tyros); dossier.md (Gewalt)",
+   "sources": [
+    {
+     "title": "Siege of Tyre (332 BC)",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Tyre_(332_BC)",
+     "says": "January to July 332; 13,000 to 30,000 enslaved."
+    },
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "The translator's note gives seven months."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-20",
+   "claim": "Batis held Gaza with Arab mercenaries; after the fall the men were killed, the women and children sold.",
+   "used_in": "spec.json (regions.gaza); dossier.md (Gewalt)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book II 25 to 27."
+    },
+    {
+     "title": "Siege of Gaza (332 BC)",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Siege_of_Gaza_(332_BC)",
+     "says": "Says the same."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-21",
+   "claim": "Thebes was destroyed in 335; about 6,000 died and 30,000 were sold.",
+   "used_in": "dossier.md (Gewalt)",
+   "sources": [
+    {
+     "title": "Battle of Thebes",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Battle_of_Thebes",
+     "says": "Gives both numbers."
+    }
+   ],
+   "status": "confirmed",
+   "note": "Ancient numbers."
+  },
+  {
+   "id": "alexander-22",
+   "claim": "Alexander found 50,000 talents at Susa.",
+   "used_in": "spec.json (regions.susa)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book III 16."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-23",
+   "claim": "Alexander burnt the palace at Persepolis against Parmenio's advice.",
+   "used_in": "spec.json (regions.persepolis)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book III 18."
+    }
+   ],
+   "status": "confirmed",
+   "note": "Other authors tell of a drinking party."
+  },
+  {
+   "id": "alexander-24",
+   "claim": "The mountain Uxians took a toll even from the Great King.",
+   "used_in": "spec.json (regions.uxier)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book III 17."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-25",
+   "claim": "In 329 Alexander took seven towns near the Jaxartes, Cyropolis the largest; the men were killed, women and children carried off.",
+   "used_in": "spec.json (regions.kyropolis); dossier.md (Gewalt)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book IV 2 and 3."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-26",
+   "claim": "Spitamenes besieged the garrison in Maracanda and was later killed by the Massagetae.",
+   "used_in": "spec.json (regions.marakanda, regions.massageten)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book IV 5 and 17."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-27",
+   "claim": "Pharasmanes, king of the Chorasmians, made an alliance with Alexander.",
+   "used_in": "spec.json (regions.choresmien)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book IV 15."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-28",
+   "claim": "Porus ruled between the Hydaspes and the Acesines; Abisares meant to join him.",
+   "used_in": "spec.json (sides.poros, regions.poros, regions.abisares)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book V 20."
+    },
+    {
+     "title": "Porus",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Porus",
+     "says": "Names the land and Strabo's three hundred cities."
+    }
+   ],
+   "status": "confirmed",
+   "note": "The name of his capital is not recorded."
+  },
+  {
+   "id": "alexander-29",
+   "claim": "Porus and Abisares had marched against the Cathaeans before Alexander came; the Oxydracians and Mallians were of one mind with the Cathaeans.",
+   "used_in": "dossier.md (Hinweise)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book V 22."
+    }
+   ],
+   "status": "confirmed",
+   "note": "The map puts them under one side all the same."
+  },
+  {
+   "id": "alexander-30",
+   "claim": "Sangala of the Cathaeans was razed in 326.",
+   "used_in": "spec.json (regions.kathaier)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book V 22 to 24."
+    },
+    {
+     "title": "Sagala",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Sagala",
+     "says": "Says the same."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-31",
+   "claim": "Alexander was badly wounded in a town of the Mallians.",
+   "used_in": "spec.json (regions.maller)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book VI 9 to 11."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-32",
+   "claim": "Musicanus submitted, revolted and was executed; Alexander fortified Pattala and had a harbour built.",
+   "used_in": "spec.json (regions.musikanos, regions.pattala)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book VI 15 to 18."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-33",
+   "claim": "Alexander of Epirus crossed to Italy in 334.",
+   "used_in": "spec.json (regions.epirus)",
+   "sources": [
+    {
+     "title": "Alexander I of Epirus",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Alexander_I_of_Epirus",
+     "says": "States it."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-34",
+   "claim": "Bas of Bithynia beat Alexander's general Calas and stayed independent.",
+   "used_in": "spec.json (regions.bithynien)",
+   "sources": [
+    {
+     "title": "Bas of Bithynia",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Bas_of_Bithynia",
+     "says": "States it."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-35",
+   "claim": "Atropates led the Medes at Gaugamela; northern Media was later named after him.",
+   "used_in": "spec.json (regions.atropatene)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book III 8."
+    },
+    {
+     "title": "Atropates",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Atropates",
+     "says": "Says the same."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-36",
+   "claim": "Ariarathes held out in Cappadocia after 333.",
+   "used_in": "spec.json (regions.kappadokien)",
+   "sources": [
+    {
+     "title": "Ariarathes I of Cappadocia",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Ariarathes_I_of_Cappadocia",
+     "says": "Follows his rule until 322."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-37",
+   "claim": "The Triballian king Syrmus fled to an island in the Danube; Alexander crossed the river and destroyed the city of the Getae.",
+   "used_in": "spec.json (regions.triballer, regions.geten)",
+   "sources": [
+    {
+     "title": "The Anabasis of Alexander",
+     "publisher": "Arrian, trans. E. J. Chinnock, 1884 (Project Gutenberg)",
+     "kind": "primary",
+     "url": "https://www.gutenberg.org/ebooks/46976",
+     "says": "Book I 2 to 4."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "alexander-38",
+   "claim": "In the reign of Alexander Macedonia supplied ship timber cheaply to all who wanted it, while Athens fetched it with trouble from far away.",
+   "used_in": "spec.json (borders pella–athen); dossier.md (Handelswege)",
+   "sources": [
+    {
+     "title": "On the Treaty with Alexander (17.28)",
+     "publisher": "Pseudo-Demosthenes, Perseus Digital Library",
+     "kind": "primary",
+     "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0072%3Aspeech%3D17%3Asection%3D28",
+     "says": "Timber from Macedonia, offered to everyone."
+    }
+   ],
+   "status": "confirmed",
+   "note": "A speech with a purpose; the date (about 331) and the author are disputed."
+  }
+ ]
+}

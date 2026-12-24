@@ -39,7 +39,7 @@ const sent = s => s.room.id && !s.room.pending && !s.room.sending;
 async function games() {
   const t0 = Date.now();
   let n = 0, sided = 0;
-  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'kaiserstadt', 'erben', 'sternenzitadelle', 'haefen', 'moor', 'sturmfels', 'zufall', 'zufall']) {
+  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'kreuzzug', 'hammurabi', 'alexander', 'heraclius', 'maurya', 'reichskrise', 'kadesch', 'streitende', 'kaiserstadt', 'erben', 'sternenzitadelle', 'haefen', 'moor', 'sturmfels', 'zufall', 'zufall']) {
     const map = await world(name, BASE, fetcher);
     const G = await layer(map);
     for (const [growth, cards] of [...[0, 3, 10, 20].flatMap(g => [1, 2, 3, 4].map(c => [g, c])), [101, 103], [102, 110], [103, 120], [103, 1], [3, 120], [0, 110]]) {
@@ -69,9 +69,9 @@ async function games() {
 async function behaviour() {
   const G = await layer('welt', 'a'), H = await layer('welt', 'b');
   // a table of six, then one of three in the same page: the first leaves nothing in the second
-  const six = await G.newGame({ ai: 5, seed: 1, transport: client(), start: 'normal', fresh: true });
+  const six = await G.newGame({ lot: 0, ai: 5, seed: 1, transport: client(), start: 'normal', fresh: true });
   await until(() => sent(six), 'the six are in their room');
-  let s = await G.newGame({ ai: 2, seed: 2, opponents: ['nova', 'zero'], transport: client(), start: 'normal', fresh: true });
+  let s = await G.newGame({ lot: 0, ai: 2, seed: 2, opponents: ['nova', 'zero'], transport: client(), start: 'normal', fresh: true });
   await G.place(s, G.owned(s, 0)[0].id, Infinity);
   await until(() => sent(s), 'sent');
   ok(!seen.refused.length && !s.room.stopped, 'a smaller game after a larger one is judged right: ' + seen.refused);
@@ -144,14 +144,14 @@ async function behaviour() {
   G.leaveRoom(a);
 
   // the server says no and stays with it (a number too large for it, a log that is full): not asked for ever
-  { const z = await G.newGame({ ai: 2, seed: 3, opponents: ['nova', 'juno'], transport: client(), start: 'normal', fresh: true }); await until(() => sent(z), 'sent');
+  { const z = await G.newGame({ lot: 0, ai: 2, seed: 3, opponents: ['nova', 'juno'], transport: client(), start: 'normal', fresh: true }); await until(() => sent(z), 'sent');
     let asked = 0; z.room.T.send = async () => { asked++; const e = new Error('send: bad list: a'); e.status = 400; throw e; };
     await G.place(z, G.owned(z, 0)[0].id, Infinity); await until(() => z.room.local, 'alone with the computer: the game goes on here'); await G.endTurn(z);
     for (let i = 0; i < 6; i++) if (!z.myTurn) await G.aiTurn(z);
     await sleep(300); ok(asked === 1 && z.room.note.includes('nicht weiter') && z.turnNo > 1 && !z.room.stopped, 'asked once, told, and on: ' + JSON.stringify([asked, z.room.note, z.turnNo])); G.leaveRoom(z); }
 
   // a game that begins late: the opening, the seat, then the player
-  const l = await G.newGame({ ai: 3, seed: 90, opponents: ['juno', 'rook', 'atlas'], start: 'late', transport: client(), fresh: true });
+  const l = await G.newGame({ lot: 0, ai: 3, seed: 90, opponents: ['juno', 'rook', 'atlas'], start: 'late', transport: client(), fresh: true });
   await until(() => sent(l), 'the opening is in the room', 60000);
   for (let i = 0; i < 30 && l.winner === null && l.turnNo < l.config.late.opening + 6; i++) if (l.myTurn) await step(G, l); else await G.aiTurn(l);
   await until(() => sent(l), 'sent');

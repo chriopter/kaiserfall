@@ -1,0 +1,768 @@
+{
+ "claims": [
+  {
+   "id": "hammurabi-01",
+   "claim": "In spring 1765 BC (Zimri-Lim 10 = 9') Eshnunna fell to a joint siege by Elamites, Babylonians and Mariotes.",
+   "used_in": "spec.json (regions.eschnunna); dossier.md (Phase 1)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Chronological table, year ZL 10."
+    },
+    {
+     "title": "Siwe-Palar-Khuppak",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Siwe-Palar-Khuppak",
+     "says": "Tells of the coalition against Eshnunna, about 1767."
+    }
+   ],
+   "status": "confirmed",
+   "note": "Wikipedia gives a slightly earlier year; the later study is followed."
+  },
+  {
+   "id": "hammurabi-02",
+   "claim": "After Eshnunna the Elamites besieged Mankisum, sent Hammurabi an ultimatum and took Upi.",
+   "used_in": "spec.json (regions.mankisum, regions.upi)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Table, year ZL 10, with the letters A.3618 and ARM XXVI/2 369."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-03",
+   "claim": "An Elamite named Kunnam installed himself at Shubat-Enlil.",
+   "used_in": "spec.json (regions.schubat_enlil, sides.elam)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.4 on the Elamites in the Habur triangle."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-04",
+   "claim": "Atamrum came from Eshnunna, took the throne of Andarig and besieged Razama; Zimri-Lim marched to relieve it.",
+   "used_in": "spec.json (regions.andarig, regions.razama); dossier.md (Phase 2)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Sections 3.4.1 and following."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-05",
+   "claim": "Mari and Babylon swore not to make a separate peace with the Elamite ruler; Yarim-Lim of Aleppo was part of the alliance.",
+   "used_in": "spec.json (ally 1); dossier.md (Bündnisse als Teams)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.4.4 and note 475."
+    },
+    {
+     "title": "Yamhad",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Yamhad",
+     "says": "Hammurabi I of Yamhad sent troops to help Babylon against Elam and Larsa."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-06",
+   "claim": "Yarim-Lim of Aleppo died in the course of Zimri-Lim's year 10 and was followed by his son Hammurabi.",
+   "used_in": "spec.json (sides.jamchad)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Note 475 sets the death before 15/viii of ZL 10."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-07",
+   "claim": "Only the king of Qatna took the side of the Elamites; he invited the Elamite ruler to his city.",
+   "used_in": "spec.json (ally 2, regions.qatna)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.4.4 and the passage on letter A.266."
+    }
+   ],
+   "status": "confirmed",
+   "note": "No troops of Qatna beside the Elamites are attested."
+  },
+  {
+   "id": "hammurabi-08",
+   "claim": "Rim-Sin of Larsa refused to take part in the coalition.",
+   "used_in": "spec.json (ally 3)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Sections 3.4.6 and 3.5.1."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-09",
+   "claim": "The Elamites left Hiritum, which they had besieged in vain, at about the beginning of the fourth month of Zimri-Lim 11 (1764).",
+   "used_in": "spec.json (war, features); dossier.md (Phase 4)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.4.8 with note 506."
+    }
+   ],
+   "status": "confirmed",
+   "note": "Hiritum lay north of Sippar, not south."
+  },
+  {
+   "id": "hammurabi-10",
+   "claim": "On the way home the Elamites destroyed Kakkulatum, attacked Situllum, plundered Eshnunna and laid waste districts of its kingdom.",
+   "used_in": "spec.json (regions.situllum, regions.eschnunna); dossier.md (Gewalt)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.4.8."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-11",
+   "claim": "Atamrum swore loyalty to Zimri-Lim at the time of the Elamite defeat.",
+   "used_in": "spec.json (regions.andarig)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.4.8, note 509."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-12",
+   "claim": "King Sammetar of Ashnakkum was handed over to the Elamites and replaced for a short time by Ishme-Addu.",
+   "used_in": "spec.json (regions.aschnakkum)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.4.5."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-13",
+   "claim": "Ishme-Dagan of Ekallatum fled to Babylon in 1765 and came back to his kingdom before the end of the year.",
+   "used_in": "spec.json (regions.ekallatum)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Table, year ZL 10."
+    },
+    {
+     "title": "Ekallatum",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Ekallatum",
+     "says": "Refuge with Hammurabi, who helped him regain the throne."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-14",
+   "claim": "Hammurabi took Larsa in 1763 after a siege of several months; Rim-Sin was brought to Babylon.",
+   "used_in": "spec.json (regions.larsa, features); dossier.md (Phase 5)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.5.1."
+    },
+    {
+     "title": "Larsa",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Larsa",
+     "says": "Rim-Sin's reign ends in 1763."
+    }
+   ],
+   "status": "confirmed",
+   "note": "Another scholar once argued for a very short siege and withdrew it."
+  },
+  {
+   "id": "hammurabi-15",
+   "claim": "The people of Mutiabal in Kazallu rose against Hammurabi at Elam's instigation; the beaten fled to Larsa.",
+   "used_in": "spec.json (regions.kazallu)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Note 561."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-16",
+   "claim": "Mari's palace archives end late in Zimri-Lim's year 13; how the city fell is unknown.",
+   "used_in": "dossier.md (Phase 6, Streit)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.5.6."
+    },
+    {
+     "title": "Hammurabi",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Hammurabi",
+     "says": "Mari destroyed by Hammurabi in 1761."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-17",
+   "claim": "Hammurabi later had the walls of Mari and of Malgium torn down.",
+   "used_in": "spec.json (regions.malgium); dossier.md (Gewalt)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Quotes the year name."
+    },
+    {
+     "title": "Malgium",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Malgium",
+     "says": "The city destroyed by Hammurabi."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-18",
+   "claim": "A letter to Zimri-Lim's vassals counts ten to fifteen kings behind Hammurabi, Rim-Sin, Ibal-pi-El and Amut-pi-El, and twenty behind Yarim-Lim.",
+   "used_in": "spec.json (regions.aleppo); dossier.md (Vorgeschichte)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.3.1 quotes the letter in full."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-19",
+   "claim": "Zimri-Lim travelled to Ugarit with his army in 1765; Ugarit stood in the orbit of Aleppo.",
+   "used_in": "spec.json (regions.ugarit)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.3.7 and table."
+    },
+    {
+     "title": "Yamhad",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Yamhad",
+     "says": "Counts Ugarit among the vassals of Yamhad."
+    },
+    {
+     "title": "«Année où Zimri-Lim est allé en renfort du Yamhad»",
+     "publisher": "Dominique Charpin, Ougarit, un anniversaire (2021)",
+     "kind": "scholarly",
+     "url": "https://doi.org/10.2307/j.ctv27vt4z3.27",
+     "says": "Reads Zimri-Lim's stay as the siege of Ugarit beside the king of Aleppo."
+    }
+   ],
+   "status": "disputed",
+   "note": "The dependence is an inference; no treaty survives."
+  },
+  {
+   "id": "hammurabi-20",
+   "claim": "A tin list from Mari names the king of Hazor, the king of Qatna, recipients at Aleppo and a Cretan.",
+   "used_in": "spec.json (borders mari–hazor, regions.hazor)",
+   "sources": [
+    {
+     "title": "Beyond Babylon: Art, Trade, and Diplomacy in the Second Millennium B.C.",
+     "publisher": "Metropolitan Museum of Art 2008",
+     "kind": "scholarly",
+     "url": "https://archive.org/details/BeyondBabylonArtTradeandDiplomacyintheSecondMilleniumBC",
+     "says": "Translates the list."
+    },
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Note 421 on the Cretan interpreter."
+    }
+   ],
+   "status": "confirmed",
+   "note": "Hazor received its tin at Hazazar, probably near Ugarit."
+  },
+  {
+   "id": "hammurabi-21",
+   "claim": "Direct relations and trade between Susa and Mari are attested from the year 1767 on.",
+   "used_in": "spec.json (borders susa_akropolis–mari)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.4 beginning and notes 387 to 389."
+    },
+    {
+     "title": "Beyond Babylon: Art, Trade, and Diplomacy in the Second Millennium B.C.",
+     "publisher": "Metropolitan Museum of Art 2008",
+     "kind": "scholarly",
+     "url": "https://archive.org/details/BeyondBabylonArtTradeandDiplomacyintheSecondMilleniumBC",
+     "says": "Tin acquired from the ally in Elam."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-22",
+   "claim": "Assyrian merchants carried tin and textiles by donkey from Ashur to Kanesh; level Ib of the lower town falls in the time of Hammurabi.",
+   "used_in": "spec.json (borders assur–kanesch, regions.kanesch)",
+   "sources": [
+    {
+     "title": "Beyond Babylon: Art, Trade, and Diplomacy in the Second Millennium B.C.",
+     "publisher": "Metropolitan Museum of Art 2008",
+     "kind": "scholarly",
+     "url": "https://archive.org/details/BeyondBabylonArtTradeandDiplomacyintheSecondMilleniumBC",
+     "says": "Chapter on the Old Assyrian trade."
+    },
+    {
+     "title": "Kültepe",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Kültepe",
+     "says": "Level Ib, 1798 to 1740 BC."
+    }
+   ],
+   "status": "confirmed",
+   "note": "The datings of the end of level Ib differ."
+  },
+  {
+   "id": "hammurabi-23",
+   "claim": "An itinerary of the time leads from Larsa by Babylon and Sippar up the Tigris to Shubat-Enlil and on to the Euphrates.",
+   "used_in": "dossier.md (Handelswege)",
+   "sources": [
+    {
+     "title": "An Old Babylonian Itinerary",
+     "publisher": "Albrecht Goetze, Journal of Cuneiform Studies 7 (1953)",
+     "kind": "scholarly",
+     "url": "https://urkesh.org/attach/Goetze1953a.pdf",
+     "says": "Edition with map."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-24",
+   "claim": "Emar was the Euphrates port of the kingdom of Aleppo; the road by Palmyra to Mari competed with it.",
+   "used_in": "spec.json (borders babylon_west–aleppo, qatna–mari; regions.emar)",
+   "sources": [
+    {
+     "title": "Emar",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Emar",
+     "says": "Trade by Emar rose while Qatna and the Palmyra road declined."
+    },
+    {
+     "title": "Yamhad",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Yamhad",
+     "says": "Emar in the kingdom."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-25",
+   "claim": "Copper came from Alashiya; a Mari letter mentions it.",
+   "used_in": "spec.json (borders ugarit–alaschija)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Note 422 with Charpin's edition."
+    },
+    {
+     "title": "Alashiya",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Alashiya",
+     "says": "Identified with Cyprus or a part of it."
+    }
+   ],
+   "status": "disputed",
+   "note": "The identification with Cyprus is the common view, not certain."
+  },
+  {
+   "id": "hammurabi-26",
+   "claim": "Dilmun traded with Ur; Failaka had a settlement of Dilmun people.",
+   "used_in": "spec.json (borders larsa–tilmun, regions.tilmun)",
+   "sources": [
+    {
+     "title": "Dilmun",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Dilmun",
+     "says": "Texts on trade between Ur and Dilmun."
+    },
+    {
+     "title": "Failaka Island",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Failaka_Island",
+     "says": "Failaka in the Dilmun period."
+    },
+    {
+     "title": "Trade or diplomacy? Assyria and Dilmun in the eighteenth century BC",
+     "publisher": "Jesper Eidem, Flemming Højlund, World Archaeology 24/3 (1993)",
+     "kind": "scholarly",
+     "url": "https://doi.org/10.1080/00438243.1993.9980218",
+     "says": "Dilmun in the trade of the 18th century."
+    }
+   ],
+   "status": "confirmed",
+   "note": "The trade was in decline after 1800 BC. Dilmun passed the copper on; it was mined in Oman."
+  },
+  {
+   "id": "hammurabi-27",
+   "claim": "Ships sailed between Byblos and the Nile delta since the third millennium.",
+   "used_in": "spec.json (borders memphis–byblos)",
+   "sources": [
+    {
+     "title": "Beyond Babylon: Art, Trade, and Diplomacy in the Second Millennium B.C.",
+     "publisher": "Metropolitan Museum of Art 2008",
+     "kind": "scholarly",
+     "url": "https://archive.org/details/BeyondBabylonArtTradeandDiplomacyintheSecondMilleniumBC",
+     "says": "Mentions the Byblos ships and the Byblos–delta route."
+    },
+    {
+     "title": "Byblos and the Mediterranean in the Middle Bronze Age I as seen from the Mari archives",
+     "publisher": "Nele Ziegler, Byblos, A Legacy Unearthed (2024)",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-03929082",
+     "says": "Yantin-Hammu of Byblos, and the prince Yantin on a relief with the name of Neferhotep I."
+    }
+   ],
+   "status": "disputed",
+   "note": "No text for the year 1764 itself."
+  },
+  {
+   "id": "hammurabi-28",
+   "claim": "King Yantin-Hammu of Byblos gave a present to Zimri-Lim.",
+   "used_in": "spec.json (regions.byblos)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "List of kings, Gubla, with ARM XXV 48."
+    },
+    {
+     "title": "The Cambridge Ancient History II/1, 3rd ed.",
+     "publisher": "Cambridge University Press 1973",
+     "kind": "scholarly",
+     "url": "https://archive.org/details/the-cambridge-ancient-history-vol.-2-part-1",
+     "says": "Knows a prince Yantin of Byblos."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-29",
+   "claim": "Aplahanda of Carchemish died on 14/vii of Zimri-Lim 10' (autumn 1764) and was followed by his son Yatar-Ami.",
+   "used_in": "spec.json (regions.karkemisch)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.4.9 and list of kings."
+    },
+    {
+     "title": "A Palace Revolution in Carchemish about 1763 BC (Russian)",
+     "publisher": "I. S. Arkhipov, Vestnik drevnej istorii 2005/3",
+     "kind": "scholarly",
+     "url": "https://elib.gsu.by/handle/123456789/22421",
+     "says": "Gives the letter ARM XXVI 281 and the date."
+    }
+   ],
+   "status": "corrected",
+   "note": "Check B: the map had Yatar-Ami on the throne already in spring 1764."
+  },
+  {
+   "id": "hammurabi-30",
+   "claim": "Babylon lay on both sides of a Euphrates arm; Old Babylonian levels lie below the water table and are hardly explored.",
+   "used_in": "spec.json (regions.babylon_west, regions.babylon_ost)",
+   "sources": [
+    {
+     "title": "The Ancient City of Babylon",
+     "publisher": "Olof Pedersén, Wasit University",
+     "kind": "scholarly",
+     "url": "https://eduj.uowasit.edu.iq/index.php/eduj/article/download/1631/1210/3067",
+     "says": "Parts 1 and 1.2."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-31",
+   "claim": "Susa's Acropolis and Ville Royale are separate parts of the site; the second was dug down to bare earth.",
+   "used_in": "spec.json (regions.susa_akropolis, regions.susa_stadt)",
+   "sources": [
+    {
+     "title": "Susa",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Susa",
+     "says": "History of excavation."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-32",
+   "claim": "Isin and Uruk had been annexed by Rim-Sin before Hammurabi came to power.",
+   "used_in": "spec.json (regions.isin, regions.uruk)",
+   "sources": [
+    {
+     "title": "Hammurabi",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Hammurabi",
+     "says": "Names the annexation of Isin and Uruk."
+    },
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Mentions the annexation of Uruk."
+    }
+   ],
+   "status": "confirmed",
+   "note": "The year 1794 for Isin is the usual one."
+  },
+  {
+   "id": "hammurabi-33",
+   "claim": "Ashkelon had an earthen rampart and a mud-brick gate in the Middle Bronze Age.",
+   "used_in": "spec.json (regions.aschkelon)",
+   "sources": [
+    {
+     "title": "Ashkelon 6",
+     "publisher": "Harvard Museum of the Ancient Near East 2018",
+     "kind": "scholarly",
+     "url": "https://hmane.harvard.edu/publications/ashkelon-6-middle-bronze-age-ramparts-and-gates-north-slope-and-later",
+     "says": "Report on ramparts and gates."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-34",
+   "claim": "Purushanda is not located; Acemhöyük is often proposed.",
+   "used_in": "spec.json (regions.puruschhanda)",
+   "sources": [
+    {
+     "title": "Purushanda",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Purushanda",
+     "says": "States both."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-35",
+   "claim": "The location of Ekallatum is disputed.",
+   "used_in": "spec.json (regions.ekallatum)",
+   "sources": [
+    {
+     "title": "Ekallatum",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Ekallatum",
+     "says": "Lists several proposals on both banks of the Tigris."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-36",
+   "claim": "The sukkalmah was called king of Anshan in Mari texts, and Kudu-zulush king or sukkal of Susa.",
+   "used_in": "spec.json (regions.anschan, sides.elam)",
+   "sources": [
+    {
+     "title": "Mari et le Proche-Orient à l’époque amorrite (Florilegium marianum V)",
+     "publisher": "Dominique Charpin, Nele Ziegler, SÉPOA 2003",
+     "kind": "scholarly",
+     "url": "https://hal.science/hal-04383982",
+     "says": "Section 3.4 with note 387."
+    },
+    {
+     "title": "Anshan (Persia)",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Anshan_(Persia)",
+     "says": "Anshan as a seat of Elam."
+    }
+   ],
+   "status": "confirmed",
+   "note": ""
+  },
+  {
+   "id": "hammurabi-37",
+   "claim": "Liyan near modern Bushehr was an Elamite port.",
+   "used_in": "spec.json (regions.lijan)",
+   "sources": [
+    {
+     "title": "Liyan",
+     "publisher": "Wikipedia (English)",
+     "kind": "encyclopedia",
+     "url": "https://en.wikipedia.org/wiki/Liyan",
+     "says": "Brick inscriptions and a temple."
+    }
+   ],
+   "status": "confirmed",
+   "note": "The inscriptions are centuries later than this war."
+  },
+  {
+   "id": "hammurabi-38",
+   "claim": "Malgium stood on Elam's side in the war of 1764 and turned to Babylon after the Elamite retreat.",
+   "used_in": "spec.json (regions.malgium, design_notes); dossier.md (Hinweise zur Karte)",
+   "sources": [
+    {
+     "title": "Year names of Hammurabi",
+     "publisher": "Cuneiform Digital Library Initiative",
+     "kind": "scholarly",
+     "url": "https://cdli.ucla.edu/tools/yearnames/HTML/T12K6.htm",
+     "says": "Year 30 lists Malgium, Gutium, Subartu and Eshnunna with the army of Elam; year 33 the victory over Mari and Malgium; year 35 their walls."
+    }
+   ],
+   "status": "disputed",
+   "note": "On the map Malgium starts independent; this is a simplification."
+  },
+  {
+   "id": "hammurabi-39",
+   "claim": "Adamdun is sought near Shushtar, Huhnur near Ramhormoz.",
+   "used_in": "spec.json (regions.adamdun, regions.huchnur)",
+   "sources": [
+    {
+     "title": "Eine Steininschrift des Amar-Suena aus Tappeh Bormi (Iran)",
+     "publisher": "Behzad Mofidi-Nasrabadi, Zeitschrift für Assyriologie 95 (2005)",
+     "kind": "scholarly",
+     "url": "https://doi.org/10.1515/zava.2005.95.2.161",
+     "says": "Inscription that speaks for Huhnur at Tappeh Bormi."
+    }
+   ],
+   "status": "disputed",
+   "note": "Neither place is certain."
+  }
+ ]
+}

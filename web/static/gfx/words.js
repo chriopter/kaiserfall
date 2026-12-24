@@ -48,11 +48,27 @@ export const CODE = { alt: 'de', grc: 'grc' }, RTL = new Set(['ar', 'fa', 'he'])
 // === who ===
 /** the powers of a war, in the order of maps/<id>.js sides */
 export const SIDES = {
+  kreuzzug: 'ar grc tr alt en fr',
+  streitende: 'zh zh zh zh zh zh',
+  alexander: 'grc grc fa ar fa hi',
+  hammurabi: 'ar ar ar fa ar ar',
+  heraclius: 'grc fa alt alt ar',
+  maurya: 'hi grc hi hi hi',
+  reichskrise: 'la la ar fa alt alt',
+  kadesch: 'ar fa ar ar grc ar',
   bauernkrieg: 'alt alt alt alt alt alt', dreissig: 'alt sv fr es alt nl', europa1939: 'en de fr pl it ru', imjin: 'ko ja ja zh', kosovo: 'en sr sq sq', mesopotamien: 'ar ar fa ar he fa', mittelmeer: 'he la grc grc la la',
   emukrieg: 'en en en en', mongolen: 'mn fa zh zh ru tr', napoleon: 'fr en de ru de es', nordamerika: 'en fr en fr en es', peloponnes: 'grc grc grc grc grc grc', sezession: 'en en en en en', vietnam: 'vi vi vi en vi fr', weltkrieg: 'fr en tr de de ru',
 };
 /** the groups of lands, in the order of maps/<id>.js continents and then maps/edition.js; several: land by land. No entry: a place that never was */
 export const LANDS = {
+  kreuzzug: ['grc', 'grc', 'grc', 'tr', 'fr', 'ar', 'ar', 'fr', 'ar', 'ar', 'ar', 'ar', 'grc', 'grc', 'grc', 'grc', 'grc', 'tr', 'tr', 'grc', 'ar', 'ar', 'ar', 'ar'],
+  streitende: ['zh'],
+  alexander: ['ar', 'fa', 'grc', 'grc', 'grc', 'grc', 'he', 'ar', 'fa', 'fa', 'fa', 'hi', 'hi', 'grc', 'grc', 'grc fa', 'fa', 'ar', 'ar', 'fa', 'fa', 'fa', 'fa', 'hi'],
+  hammurabi: ['ar'],
+  heraclius: ['grc', 'fa', 'grc', 'grc', 'grc', 'ar', 'ar', 'grc', 'grc', 'fa', 'ar', 'alt', 'alt', 'alt', 'grc', 'grc', 'grc', 'grc', 'grc', 'fa', 'fa', 'grc', 'fa', 'fa', 'alt', 'ar'],
+  maurya: ['hi', 'hi', 'hi', 'hi', 'hi', 'hi', 'hi', 'hi', 'hi', 'hi', 'hi', 'fa', 'grc', 'hi', 'hi', 'hi', 'hi', 'hi', 'hi', 'hi', 'hi', 'hi', 'fa', 'fa'],
+  reichskrise: ['la', 'grc', 'la', 'la', 'la', 'la', 'la', 'grc', 'grc', 'ar', 'fa', 'alt', 'grc', 'la', 'la', 'la', 'la', 'la', 'la', 'la', 'grc', 'grc', 'ar', 'grc', 'fa', 'fa', 'alt', 'alt', 'alt'],
+  kadesch: ['ar', 'ar', 'ar', 'ar', 'ar', 'ar', 'ar', 'ar', 'ar', 'fa', 'fa', 'grc', 'ar', 'ar', 'ar', 'ar', 'he', 'he ar', 'ar', 'ar', 'ar', 'fa', 'fa', 'fa', 'grc'],
   bauernkrieg: ['alt'], dreissig: ['sv', 'alt', 'alt', 'nl', 'fr', 'alt', 'alt', 'it', 'pl', 'alt'], europa1939: ['en', 'sv', 'fr', 'de', 'pl', 'sr', 'es it', 'ar', 'ru', 'de'], ibnbattuta: ['ar', 'ar', 'ar fa', 'tr', 'fa hi', 'hi', 'zh', 'ar es'],
   imjin: ['zh', 'zh', 'zh', 'ko', 'ko', 'ja', 'ja', 'ja'], kosovo: ['sq', 'sr', 'sr', 'sr', 'sr', 'sq', 'sr', 'en', 'it'], mesopotamien: ['ar', 'ar', 'ar', 'fa', 'fa', 'he', 'ar'], mittelmeer: ['la', 'la', 'la', 'grc', 'he', 'grc'],
   emukrieg: ['en'], mongolen: ['mn', 'zh', 'zh', 'fa', 'fa', 'tr', 'tr', 'ru', 'tr'], napoleon: ['en', 'es', 'fr', 'it', 'de', 'sv', 'de', 'tr', 'pl'], nordamerika: ['fr', 'en', 'en', 'en', 'fr', 'fr', 'es'], odyssee: ['grc'], peloponnes: ['grc'],

@@ -1,0 +1,3106 @@
+{
+ "id": "streitende",
+ "version": 1,
+ "title": "Die Streitenden Reiche",
+ "war": {
+  "name": "Der Kampf um China",
+  "from": "260 v. Chr.",
+  "to": "221 v. Chr.",
+  "start_situation": "Frühjahr 260 v. Chr.: Zhao hat das Bergland Shangdang übernommen, das Han an Qin verlieren sollte; bei Changping treffen die Heere von Qin und Zhao aufeinander, und die übrigen Reiche warten ab"
+ },
+ "window": {
+  "west": 103.0,
+  "east": 124.0,
+  "south": 27.9,
+  "north": 42.2
+ },
+ "design_notes": [
+  "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land, Sperren mit blocked: true, Fernwege mit sea: true); was dort nicht steht, ist nicht benachbart.",
+  "Ausgangslage ist das Frühjahr 260 v. Chr., vor der Schlacht von Changping: Zhao hält Shangdang und Changping, Qin hält Yewang südlich davon.",
+  "Vereinfachung: Wei und Han sind eine Macht. Es waren zwei Reiche, die sich auch bekämpften, zuletzt 273 v. Chr. bei Huayang. Beide lagen zwischen Qin und dem Osten und waren 260 v. Chr. zu klein für eine eigene Spielmacht.",
+  "Vereinfachung: Puyang, der Rest des Fürstentums Wey, steht bei Wei, von dem es abhing.",
+  "Es gibt keine hinterlegten Bündnisse: Im Jahr 260 v. Chr. half niemand Zhao. Das Dossier begründet das.",
+  "Dingtao gehört Qin, obwohl es weit entfernt liegt: Es war das Lehen des Kanzlers Wei Ran und wurde nach seinem Tod eine Kommandantur von Qin.",
+  "Luoyang (Zhou), Lu mit Xue, die Yue, Qianzhong und die Völker am Rand beginnen unabhängig. Qianzhong war 277 v. Chr. von Qin besetzt worden; 276 v. Chr. fiel das Land südlich des Jangtse ab. Wahrscheinlich gehörte es 260 v. Chr. zu Chu; Qins Verwaltung ist dort erst ab 222 v. Chr. belegt. Unabhängig ist es hier nur als Vereinfachung.",
+  "Handelswege sind Grenzen mit sea: true, auch über Land. Belege und Zweifel je Weg stehen im Dossier.",
+  "Runde Städte sind Spielflächen und viel größer als die Städte selbst. Xianyang ist am Wei geteilt, Linzi in Palaststadt und Große Stadt.",
+  "Punkte sind verschoben, damit die Kreise sich nicht überlappen: Dingtao rund 45 km nach Osten, Chen rund 40 km nach Süden, Luoyang, Daliang, Handan, Linzi und Wu um bis zu 25 km.",
+  "Der Gelbe Fluss ist in seinem damaligen Lauf gezeichnet, der nördlich des heutigen bei Cangzhou ins Meer ging. Der genaue Verlauf ist unsicher; die Küstenlinie ist die heutige.",
+  "Der Maßstab ist überall gleich. Die Mittlere Ebene ist deshalb eng, der Süden, Shu und Liaodong sind weit. Gebirge und Steppe ohne Rolle in den Kriegen bleiben leer.",
+  "Truppenstärken und Boni sind nach Probepartien der Computer angepasst und keine Heereszahlen. Qin beginnt trotz seiner Größe mit schwachen Besatzungen, sonst gewönne es fast immer.",
+  "'points', 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Es sind Spielflächen und keine vermessenen Grenzen."
+ ],
+ "options": {
+  "landCells": 3500,
+  "reachKm": 170,
+  "tight": true,
+  "mountainCost": 4,
+  "riverCost": 2,
+  "island": 4,
+  "minCells": 16
+ },
+ "sides": [
+  {
+   "id": "qin",
+   "name": "Qin",
+   "colour": "#e3b82e",
+   "leader": "König Zhaoxiang; Kanzler Fan Ju; die Feldherren Wang He und Bai Qi",
+   "human": true
+  },
+  {
+   "id": "zhao",
+   "name": "Zhao",
+   "colour": "#2f62b8",
+   "leader": "König Xiaocheng; Lian Po, nach ihm Zhao Kuo",
+   "human": false
+  },
+  {
+   "id": "chu",
+   "name": "Chu",
+   "colour": "#a8322b",
+   "leader": "König Kaolie; Kanzler Huang Xie, Fürst Chunshen",
+   "human": false
+  },
+  {
+   "id": "wei",
+   "name": "Wei und Han",
+   "colour": "#d9793a",
+   "leader": "König Anxi von Wei und sein Bruder Wuji, Fürst Xinling; König Huanhui von Han",
+   "human": false
+  },
+  {
+   "id": "qi",
+   "name": "Qi",
+   "colour": "#7b4fae",
+   "leader": "König Jian und seine Mutter, die Königinwitwe",
+   "human": false
+  },
+  {
+   "id": "yan",
+   "name": "Yan",
+   "colour": "#2f8f5b",
+   "leader": "König Wucheng",
+   "human": false
+  },
+  {
+   "id": "neutral",
+   "name": "Unabhängige",
+   "colour": "#8a8478",
+   "leader": "",
+   "human": false,
+   "neutral": true
+  }
+ ],
+ "groups": [
+  {
+   "id": "xianyang",
+   "name": "Xianyang",
+   "bonus": 5
+  },
+  {
+   "id": "linzi",
+   "name": "Linzi",
+   "bonus": 5
+  },
+  {
+   "id": "handan",
+   "name": "Handan",
+   "bonus": 3
+  },
+  {
+   "id": "daliang",
+   "name": "Daliang",
+   "bonus": 2
+  },
+  {
+   "id": "luoyang",
+   "name": "Luoyang",
+   "bonus": 1
+  },
+  {
+   "id": "dingtao",
+   "name": "Dingtao",
+   "bonus": 2
+  },
+  {
+   "id": "chen",
+   "name": "Chen",
+   "bonus": 2
+  },
+  {
+   "id": "ying",
+   "name": "Ying",
+   "bonus": 1
+  },
+  {
+   "id": "wan",
+   "name": "Wan",
+   "bonus": 1
+  },
+  {
+   "id": "chengdu",
+   "name": "Chengdu",
+   "bonus": 1
+  },
+  {
+   "id": "ji",
+   "name": "Ji",
+   "bonus": 1
+  },
+  {
+   "id": "jinyang",
+   "name": "Jinyang",
+   "bonus": 1
+  },
+  {
+   "id": "wu",
+   "name": "Wu",
+   "bonus": 1
+  },
+  {
+   "id": "guanzhong",
+   "name": "Land in den Pässen",
+   "bonus": 3
+  },
+  {
+   "id": "bashu",
+   "name": "Ba und Shu",
+   "bonus": 2
+  },
+  {
+   "id": "jing",
+   "name": "Mittlerer Jangtse",
+   "bonus": 4
+  },
+  {
+   "id": "huai",
+   "name": "Am Huai",
+   "bonus": 3
+  },
+  {
+   "id": "wuyue",
+   "name": "Wu und Yue",
+   "bonus": 2
+  },
+  {
+   "id": "jin",
+   "name": "Hedong und Shangdang",
+   "bonus": 3
+  },
+  {
+   "id": "zhongyuan",
+   "name": "Mittlere Ebene",
+   "bonus": 3
+  },
+  {
+   "id": "zhao",
+   "name": "Land Zhao",
+   "bonus": 3
+  },
+  {
+   "id": "steppe",
+   "name": "Nördliche Steppe",
+   "bonus": 2,
+   "split": true
+  },
+  {
+   "id": "yan",
+   "name": "Land Yan",
+   "bonus": 3
+  },
+  {
+   "id": "qi",
+   "name": "Land Qi",
+   "bonus": 3
+  },
+  {
+   "id": "si",
+   "name": "Lu und das Land am Si",
+   "bonus": 2
+  }
+ ],
+ "regions": [
+  {
+   "id": "xianyang_nord",
+   "name": "Xianyang, Nordufer",
+   "lon": 108.75,
+   "lat": 34.6,
+   "group": "xianyang",
+   "holder": "qin",
+   "strength": 2,
+   "note": "Hauptstadt von Qin seit 350 v. Chr.; auf dem Nordufer des Wei liegen die Paläste und Werkstätten.",
+   "city": "china"
+  },
+  {
+   "id": "xianyang_sued",
+   "name": "Xianyang, Südufer",
+   "lon": 108.75,
+   "lat": 34.1,
+   "group": "xianyang",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Der Palast Zhangtai und die königlichen Gärten jenseits des Wei.",
+   "city": "china"
+  },
+  {
+   "id": "linzi_burg",
+   "name": "Linzi, Palaststadt",
+   "lon": 118.2,
+   "lat": 36.9,
+   "group": "linzi",
+   "holder": "qi",
+   "strength": 7,
+   "note": "Die ummauerte Palaststadt der Könige von Qi an der Südwestecke.",
+   "city": "china"
+  },
+  {
+   "id": "linzi_stadt",
+   "name": "Linzi, Große Stadt",
+   "lon": 118.6,
+   "lat": 37.0,
+   "group": "linzi",
+   "holder": "qi",
+   "strength": 11,
+   "note": "Die Große Stadt mit Märkten und Werkstätten; siebzigtausend Haushalte nennt eine alte Rede.",
+   "city": "china"
+  },
+  {
+   "id": "handan",
+   "name": "Handan",
+   "lon": 114.6,
+   "lat": 36.7,
+   "group": "handan",
+   "holder": "zhao",
+   "strength": 14,
+   "note": "Hauptstadt von Zhao seit 386 v. Chr. und Mittelpunkt der Eisenverarbeitung; Qin belagerte sie von 259 bis 257 v. Chr.",
+   "city": "china",
+   "cityRadius": 4.0
+  },
+  {
+   "id": "daliang",
+   "name": "Daliang",
+   "lon": 114.5,
+   "lat": 34.9,
+   "group": "daliang",
+   "holder": "wei",
+   "strength": 23,
+   "note": "Hauptstadt von Wei am Honggou-Kanal; 225 v. Chr. leitete Qin den Fluss in die Stadt.",
+   "city": "china",
+   "cityRadius": 3.8
+  },
+  {
+   "id": "luoyang",
+   "name": "Luoyang",
+   "lon": 112.3,
+   "lat": 34.85,
+   "group": "luoyang",
+   "holder": "neutral",
+   "strength": 9,
+   "note": "Stadt der Zhou-Könige, die nur noch dem Namen nach über alle Reiche herrschten.",
+   "city": "china",
+   "cityRadius": 3.8
+  },
+  {
+   "id": "dingtao",
+   "name": "Dingtao",
+   "lon": 116.05,
+   "lat": 35.3,
+   "group": "dingtao",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Handelsstadt mitten in der Ebene; Lehen des Qin-Kanzlers Wei Ran und weit von Qin entfernt.",
+   "city": "china",
+   "cityRadius": 3.8
+  },
+  {
+   "id": "chen",
+   "name": "Chen",
+   "lon": 114.95,
+   "lat": 33.35,
+   "group": "chen",
+   "holder": "chu",
+   "strength": 10,
+   "note": "Hauptstadt von Chu, seit Qin 278 v. Chr. Ying erobert hatte.",
+   "city": "china",
+   "cityRadius": 3.8
+  },
+  {
+   "id": "ying",
+   "name": "Ying",
+   "lon": 112.2,
+   "lat": 30.45,
+   "group": "ying",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Die alte Hauptstadt von Chu; seit 278 v. Chr. Sitz der Kommandantur Nan.",
+   "city": "china",
+   "cityRadius": 4.0
+  },
+  {
+   "id": "wan",
+   "name": "Wan",
+   "lon": 112.5,
+   "lat": 33.0,
+   "group": "wan",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Stadt der Eisenschmelzer; seit 272 v. Chr. Sitz der Kommandantur Nanyang.",
+   "city": "china",
+   "cityRadius": 4.0
+  },
+  {
+   "id": "chengdu",
+   "name": "Chengdu",
+   "lon": 104.2,
+   "lat": 30.65,
+   "group": "chengdu",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Hauptort von Shu, das Qin 316 v. Chr. eroberte.",
+   "city": "china"
+  },
+  {
+   "id": "ji",
+   "name": "Ji",
+   "lon": 116.4,
+   "lat": 39.9,
+   "group": "ji",
+   "holder": "yan",
+   "strength": 18,
+   "note": "Hauptstadt von Yan; heute Peking.",
+   "city": "china",
+   "cityRadius": 4.0
+  },
+  {
+   "id": "jinyang",
+   "name": "Jinyang",
+   "lon": 112.5,
+   "lat": 37.75,
+   "group": "jinyang",
+   "holder": "zhao",
+   "strength": 9,
+   "note": "Die alte Festung der Familie Zhao am Fen.",
+   "city": "china",
+   "cityRadius": 4.0
+  },
+  {
+   "id": "wu",
+   "name": "Wu",
+   "lon": 120.4,
+   "lat": 31.35,
+   "group": "wu",
+   "holder": "chu",
+   "strength": 6,
+   "note": "Hauptstadt des untergegangenen Reiches Wu; heute Suzhou.",
+   "city": "china",
+   "cityRadius": 4.0
+  },
+  {
+   "id": "yong",
+   "name": "Yong",
+   "lon": 107.2,
+   "lat": 34.6,
+   "group": "guanzhong",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Frühere Hauptstadt; hier opferten die Könige von Qin."
+  },
+  {
+   "id": "longxi",
+   "name": "Longxi",
+   "lon": 104.6,
+   "lat": 35.0,
+   "group": "guanzhong",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Westliche Grenzkommandantur mit Pferdeweiden.",
+   "weight": 0.8
+  },
+  {
+   "id": "beidi",
+   "name": "Beidi",
+   "lon": 107.6,
+   "lat": 36.0,
+   "group": "guanzhong",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Land der Yiqu, deren letzten König Qin um 272 v. Chr. töten ließ."
+  },
+  {
+   "id": "shangjun",
+   "name": "Shangjun",
+   "lon": 109.5,
+   "lat": 37.4,
+   "group": "guanzhong",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Kommandantur im Löss; Wei hatte das Land 328 v. Chr. abgetreten."
+  },
+  {
+   "id": "hexi",
+   "name": "Hexi",
+   "lon": 109.9,
+   "lat": 35.5,
+   "group": "guanzhong",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Das Land westlich des Gelben Flusses, um das Wei und Qin lange kämpften."
+  },
+  {
+   "id": "hangu",
+   "name": "Hangu-Pass",
+   "lon": 110.7,
+   "lat": 34.45,
+   "group": "guanzhong",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Der enge Hohlweg zwischen Fluss und Bergen, das Osttor von Qin.",
+   "weight": 1.3
+  },
+  {
+   "id": "shangluo",
+   "name": "Wu-Pass",
+   "lon": 110.2,
+   "lat": 33.55,
+   "group": "guanzhong",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Das Tal des Dan und der Weg von Qin nach Süden."
+  },
+  {
+   "id": "hanzhong",
+   "name": "Hanzhong",
+   "lon": 107.4,
+   "lat": 33.1,
+   "group": "bashu",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Das Tal des oberen Han, 312 v. Chr. von Chu erobert."
+  },
+  {
+   "id": "jiameng",
+   "name": "Jiameng",
+   "lon": 105.6,
+   "lat": 32.3,
+   "group": "bashu",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Beginn der Straße nach Shu zwischen Bergen und Schluchten."
+  },
+  {
+   "id": "langzhong",
+   "name": "Langzhong",
+   "lon": 106.6,
+   "lat": 31.3,
+   "group": "bashu",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Eine der Städte des alten Reiches Ba."
+  },
+  {
+   "id": "ba",
+   "name": "Ba",
+   "lon": 106.7,
+   "lat": 29.7,
+   "group": "bashu",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Jiangzhou, die Burgstadt über dem Jangtse; heute Chongqing."
+  },
+  {
+   "id": "nanan",
+   "name": "Süd-Shu",
+   "lon": 104.3,
+   "lat": 29.2,
+   "group": "bashu",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Das Land südlich von Chengdu bis an den Jangtse.",
+   "weight": 0.8
+  },
+  {
+   "id": "di",
+   "name": "Di und Qiang",
+   "lon": 104.0,
+   "lat": 32.7,
+   "group": "bashu",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Bergvölker am oberen Min."
+  },
+  {
+   "id": "wu_schluchten",
+   "name": "Wu und die Schluchten",
+   "lon": 109.2,
+   "lat": 30.9,
+   "group": "jing",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Die Schluchten des Jangtse; 277 v. Chr. von Qin besetzt."
+  },
+  {
+   "id": "yiling",
+   "name": "Yiling",
+   "lon": 111.0,
+   "lat": 30.9,
+   "group": "jing",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Hier verbrannte Bai Qi 278 v. Chr. die Gräber der Könige von Chu."
+  },
+  {
+   "id": "yan_deng",
+   "name": "Yan am Han",
+   "lon": 111.9,
+   "lat": 31.8,
+   "group": "jing",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Zweite Hauptstadt von Chu; Bai Qi setzte sie 279 v. Chr. unter Wasser."
+  },
+  {
+   "id": "qianzhong",
+   "name": "Qianzhong",
+   "lon": 109.7,
+   "lat": 28.8,
+   "group": "jing",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Waldland am Yuan; 277 v. Chr. von Qin besetzt, ein Jahr später fiel das Land südlich des Stroms wieder ab.",
+   "weight": 0.8
+  },
+  {
+   "id": "anlu",
+   "name": "Anlu",
+   "lon": 113.4,
+   "lat": 31.1,
+   "group": "jing",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Der östliche Rand der Kommandantur Nan."
+  },
+  {
+   "id": "e",
+   "name": "E",
+   "lon": 114.8,
+   "lat": 30.3,
+   "group": "jing",
+   "holder": "chu",
+   "strength": 6,
+   "note": "Stadt am Südufer; 276 v. Chr. holte Chu hier fünfzehn Orte am Strom zurück."
+  },
+  {
+   "id": "changsha",
+   "name": "Changsha",
+   "lon": 112.9,
+   "lat": 28.4,
+   "group": "jing",
+   "holder": "chu",
+   "strength": 4,
+   "note": "Reisland am Xiang, eine Kornkammer von Chu.",
+   "weight": 0.8
+  },
+  {
+   "id": "minge",
+   "name": "Ming’e-Pässe",
+   "lon": 114.3,
+   "lat": 32.0,
+   "group": "jing",
+   "holder": "chu",
+   "strength": 4,
+   "note": "Drei Pässe zwischen dem Huai und dem Han."
+  },
+  {
+   "id": "shangcai",
+   "name": "Shangcai",
+   "lon": 114.1,
+   "lat": 32.9,
+   "group": "huai",
+   "holder": "chu",
+   "strength": 4,
+   "note": "Heimat des Li Si, der später Kanzler von Qin wurde."
+  },
+  {
+   "id": "shouchun",
+   "name": "Shouchun",
+   "lon": 116.4,
+   "lat": 32.4,
+   "group": "huai",
+   "holder": "chu",
+   "strength": 10,
+   "note": "Stadt am Huai; von 241 v. Chr. an letzte Hauptstadt von Chu."
+  },
+  {
+   "id": "juchao",
+   "name": "Juchao",
+   "lon": 117.6,
+   "lat": 31.6,
+   "group": "huai",
+   "holder": "chu",
+   "strength": 3,
+   "note": "Zollstation am Weg vom Huai zum Jangtse."
+  },
+  {
+   "id": "qi_huai",
+   "name": "Qi am Huai",
+   "lon": 116.7,
+   "lat": 33.4,
+   "group": "huai",
+   "holder": "chu",
+   "strength": 4,
+   "note": "Südlich der Stadt fiel später Xiang Yan, der letzte große Feldherr von Chu."
+  },
+  {
+   "id": "pengcheng",
+   "name": "Pengcheng",
+   "lon": 117.3,
+   "lat": 34.2,
+   "group": "huai",
+   "holder": "chu",
+   "strength": 6,
+   "note": "Stadt am Si; Chu nahm das Land nördlich des Huai nach 284 v. Chr."
+  },
+  {
+   "id": "huaiyin",
+   "name": "Huaiyin",
+   "lon": 119.1,
+   "lat": 33.6,
+   "group": "huai",
+   "holder": "chu",
+   "strength": 3,
+   "note": "Hier mündet der Han-Kanal in den Huai."
+  },
+  {
+   "id": "guangling",
+   "name": "Guangling",
+   "lon": 119.7,
+   "lat": 32.6,
+   "group": "huai",
+   "holder": "chu",
+   "strength": 3,
+   "note": "Anfang des Han-Kanals, den Wu 486 v. Chr. graben ließ."
+  },
+  {
+   "id": "kuaiji",
+   "name": "Kuaiji",
+   "lon": 120.4,
+   "lat": 30.0,
+   "group": "wuyue",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Rest von Yue; nach der Niederlage gegen Chu lebten seine Fürsten zerstreut an der Küste."
+  },
+  {
+   "id": "ouyue",
+   "name": "Ouyue",
+   "lon": 120.3,
+   "lat": 28.5,
+   "group": "wuyue",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Yue-Stämme an der Küste, später das Reich Dong’ou.",
+   "weight": 0.8
+  },
+  {
+   "id": "yuanling",
+   "name": "Yuanling",
+   "lon": 118.6,
+   "lat": 30.8,
+   "group": "wuyue",
+   "holder": "chu",
+   "strength": 3,
+   "note": "Zollstation von Chu am Qingyi."
+  },
+  {
+   "id": "po",
+   "name": "Po",
+   "lon": 116.7,
+   "lat": 29.3,
+   "group": "wuyue",
+   "holder": "chu",
+   "strength": 3,
+   "note": "Stadt am großen See, heute Poyang.",
+   "weight": 0.8
+  },
+  {
+   "id": "anyi",
+   "name": "Anyi",
+   "lon": 111.1,
+   "lat": 35.2,
+   "group": "jin",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Erste Hauptstadt von Wei am Salzsee; 286 v. Chr. an Qin abgetreten.",
+   "weight": 1.2
+  },
+  {
+   "id": "pingyang",
+   "name": "Pingyang",
+   "lon": 111.5,
+   "lat": 36.2,
+   "group": "jin",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Alte Hauptstadt von Han am Fen."
+  },
+  {
+   "id": "lishi",
+   "name": "Lishi",
+   "lon": 111.0,
+   "lat": 37.5,
+   "group": "jin",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Westlich der Lüliang-Berge; 281 v. Chr. nahm Bai Qi die Stadt Zhao ab."
+  },
+  {
+   "id": "yewang",
+   "name": "Yewang",
+   "lon": 112.8,
+   "lat": 35.3,
+   "group": "jin",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Qin nahm die Stadt 262 v. Chr. und schnitt Shangdang damit von Han ab.",
+   "points": [
+    [
+     113.1,
+     35.45
+    ]
+   ],
+   "weight": 2.9
+  },
+  {
+   "id": "changping",
+   "name": "Changping",
+   "lon": 112.7,
+   "lat": 35.95,
+   "group": "jin",
+   "holder": "zhao",
+   "strength": 13,
+   "note": "Hier verschanzte sich Lian Po; im Herbst 260 v. Chr. ging das Heer von Zhao unter.",
+   "points": [
+    [
+     113.2,
+     35.95
+    ]
+   ],
+   "weight": 1.9
+  },
+  {
+   "id": "shangdang",
+   "name": "Shangdang",
+   "lon": 113.0,
+   "lat": 36.75,
+   "group": "jin",
+   "holder": "zhao",
+   "strength": 7,
+   "note": "Siebzehn Städte, die ihr Statthalter Feng Ting 262 v. Chr. Zhao übergab.",
+   "weight": 1.1
+  },
+  {
+   "id": "xinzheng",
+   "name": "Xinzheng",
+   "lon": 113.45,
+   "lat": 34.35,
+   "group": "zhongyuan",
+   "holder": "wei",
+   "strength": 19,
+   "note": "Hauptstadt von Han seit 375 v. Chr.; im Norden zweigt bei Xingyang der Honggou-Kanal ab.",
+   "points": [
+    [
+     113.45,
+     34.95
+    ]
+   ],
+   "weight": 1.7
+  },
+  {
+   "id": "yangdi",
+   "name": "Yangdi",
+   "lon": 113.3,
+   "lat": 33.75,
+   "group": "zhongyuan",
+   "holder": "wei",
+   "strength": 12,
+   "note": "Händlerstadt von Han; hier machte Lü Buwei sein Vermögen.",
+   "weight": 1.4
+  },
+  {
+   "id": "ye",
+   "name": "Ye",
+   "lon": 114.4,
+   "lat": 35.95,
+   "group": "zhongyuan",
+   "holder": "wei",
+   "strength": 12,
+   "note": "Grenzfestung von Wei gegen Zhao; 258 v. Chr. hielt hier das Entsatzheer für Handan.",
+   "points": [
+    [
+     113.9,
+     35.55
+    ]
+   ],
+   "weight": 2.0
+  },
+  {
+   "id": "puyang",
+   "name": "Puyang",
+   "lon": 115.15,
+   "lat": 35.95,
+   "group": "zhongyuan",
+   "holder": "wei",
+   "strength": 8,
+   "note": "Der letzte Rest des alten Fürstentums Wey, abhängig von Wei.",
+   "points": [
+    [
+     115.1,
+     35.6
+    ]
+   ],
+   "weight": 2.6
+  },
+  {
+   "id": "suiyang",
+   "name": "Suiyang",
+   "lon": 115.7,
+   "lat": 34.3,
+   "group": "zhongyuan",
+   "holder": "wei",
+   "strength": 10,
+   "note": "Alte Hauptstadt von Song, das 286 v. Chr. unterging.",
+   "points": [
+    [
+     114.7,
+     34.13
+    ]
+   ],
+   "weight": 1.4
+  },
+  {
+   "id": "yiyang",
+   "name": "Yiyang",
+   "lon": 111.8,
+   "lat": 34.0,
+   "group": "zhongyuan",
+   "holder": "qin",
+   "strength": 1,
+   "note": "Eisenstadt und Festung von Han; 307 v. Chr. fiel sie an Qin.",
+   "points": [
+    [
+     111.4,
+     34.2
+    ]
+   ],
+   "weight": 1.7
+  },
+  {
+   "id": "zhongshan",
+   "name": "Zhongshan",
+   "lon": 114.8,
+   "lat": 38.3,
+   "group": "zhao",
+   "holder": "zhao",
+   "strength": 6,
+   "note": "Kleines Reich der Di, 296 v. Chr. von Zhao erobert."
+  },
+  {
+   "id": "julu",
+   "name": "Julu",
+   "lon": 115.3,
+   "lat": 37.4,
+   "group": "zhao",
+   "holder": "zhao",
+   "strength": 4,
+   "note": "Die östliche Ebene von Zhao bis an den Gelben Fluss.",
+   "weight": 1.1
+  },
+  {
+   "id": "hejian",
+   "name": "Hejian",
+   "lon": 116.2,
+   "lat": 38.4,
+   "group": "zhao",
+   "holder": "zhao",
+   "strength": 4,
+   "note": "Land zwischen den Flüssen an der Grenze zu Yan und Qi."
+  },
+  {
+   "id": "yanmen",
+   "name": "Yanmen",
+   "lon": 112.8,
+   "lat": 39.4,
+   "group": "zhao",
+   "holder": "zhao",
+   "strength": 6,
+   "note": "Grenzkommandantur; hier hielt Li Mu später die Xiongnu ab."
+  },
+  {
+   "id": "dai",
+   "name": "Dai",
+   "lon": 114.4,
+   "lat": 40.0,
+   "group": "zhao",
+   "holder": "zhao",
+   "strength": 4,
+   "note": "Früher ein eigenes Reich; letzte Zuflucht von Zhao bis 222 v. Chr."
+  },
+  {
+   "id": "yunzhong",
+   "name": "Yunzhong",
+   "lon": 111.3,
+   "lat": 40.4,
+   "group": "zhao",
+   "holder": "zhao",
+   "strength": 4,
+   "note": "Kommandantur an der Nordbiegung des Gelben Flusses, um 300 v. Chr. gegründet."
+  },
+  {
+   "id": "jiuyuan",
+   "name": "Jiuyuan",
+   "lon": 109.3,
+   "lat": 40.6,
+   "group": "zhao",
+   "holder": "zhao",
+   "strength": 3,
+   "note": "Der äußerste Nordwesten von Zhao vor dem Yin-Gebirge."
+  },
+  {
+   "id": "linhu",
+   "name": "Linhu",
+   "lon": 108.8,
+   "lat": 39.2,
+   "group": "steppe",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Reitervolk in der Schleife des Gelben Flusses.",
+   "weight": 0.8
+  },
+  {
+   "id": "xiongnu",
+   "name": "Xiongnu",
+   "lon": 112.5,
+   "lat": 41.7,
+   "group": "steppe",
+   "holder": "neutral",
+   "strength": 5,
+   "note": "Reitervolk nördlich von Zhao; bald die stärkste Macht der Steppe."
+  },
+  {
+   "id": "donghu",
+   "name": "Donghu",
+   "lon": 118.8,
+   "lat": 41.8,
+   "group": "steppe",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Reitervolk, das Qin Kai von Yan weit nach Norden trieb."
+  },
+  {
+   "id": "xiadu",
+   "name": "Yan-Xiadu",
+   "lon": 115.5,
+   "lat": 39.1,
+   "group": "yan",
+   "holder": "yan",
+   "strength": 9,
+   "note": "Zweite Hauptstadt am Yi, eine der größten Städte ihrer Zeit."
+  },
+  {
+   "id": "shanggu",
+   "name": "Shanggu",
+   "lon": 115.7,
+   "lat": 40.7,
+   "group": "yan",
+   "holder": "yan",
+   "strength": 6,
+   "note": "Westlichste der Kommandanturen hinter der Mauer von Yan."
+  },
+  {
+   "id": "yuyang",
+   "name": "Yuyang",
+   "lon": 117.2,
+   "lat": 40.7,
+   "group": "yan",
+   "holder": "yan",
+   "strength": 6,
+   "note": "Kommandantur nördlich der Hauptstadt.",
+   "weight": 1.2
+  },
+  {
+   "id": "youbeiping",
+   "name": "Youbeiping",
+   "lon": 117.7,
+   "lat": 39.8,
+   "group": "yan",
+   "holder": "yan",
+   "strength": 6,
+   "note": "Kommandantur an der Bucht von Bohai."
+  },
+  {
+   "id": "liaoxi",
+   "name": "Liaoxi",
+   "lon": 119.6,
+   "lat": 40.4,
+   "group": "yan",
+   "holder": "yan",
+   "strength": 6,
+   "note": "Der schmale Weg zwischen Bergen und Meer."
+  },
+  {
+   "id": "liaodong",
+   "name": "Liaodong",
+   "lon": 122.6,
+   "lat": 41.2,
+   "group": "yan",
+   "holder": "yan",
+   "strength": 5,
+   "note": "Xiangping am Ende der Mauer von Yan; letzte Zuflucht des Königs von Yan.",
+   "weight": 0.8
+  },
+  {
+   "id": "pingyuan",
+   "name": "Pingyuan",
+   "lon": 116.6,
+   "lat": 37.4,
+   "group": "qi",
+   "holder": "qi",
+   "strength": 6,
+   "note": "Übergang über den Gelben Fluss an der Grenze zu Zhao.",
+   "weight": 1.4
+  },
+  {
+   "id": "liaocheng",
+   "name": "Liaocheng",
+   "lon": 116.0,
+   "lat": 36.45,
+   "group": "qi",
+   "holder": "qi",
+   "strength": 7,
+   "note": "Westliche Festung von Qi.",
+   "weight": 2.0
+  },
+  {
+   "id": "jibei",
+   "name": "Taishan",
+   "lon": 116.9,
+   "lat": 36.65,
+   "group": "qi",
+   "holder": "qi",
+   "strength": 6,
+   "note": "Die Städte Lixia und Bo rings um den heiligen Berg.",
+   "points": [
+    [
+     117.5,
+     36.2
+    ],
+    [
+     118.1,
+     36.1
+    ]
+   ],
+   "weight": 1.6
+  },
+  {
+   "id": "raoan",
+   "name": "Bohai-Küste",
+   "lon": 117.6,
+   "lat": 37.9,
+   "group": "qi",
+   "holder": "qi",
+   "strength": 4,
+   "note": "Salzküste zwischen den Mündungen der Flüsse."
+  },
+  {
+   "id": "donglai",
+   "name": "Donglai",
+   "lon": 121.0,
+   "lat": 37.2,
+   "group": "qi",
+   "holder": "qi",
+   "strength": 4,
+   "note": "Die Spitze der Halbinsel Shandong.",
+   "points": [
+    [
+     119.9,
+     37.1
+    ]
+   ],
+   "weight": 1.2
+  },
+  {
+   "id": "jimo",
+   "name": "Jimo",
+   "lon": 120.2,
+   "lat": 36.4,
+   "group": "qi",
+   "holder": "qi",
+   "strength": 7,
+   "note": "Von hier vertrieb Tian Dan 279 v. Chr. das Heer von Yan."
+  },
+  {
+   "id": "langya",
+   "name": "Langya",
+   "lon": 119.3,
+   "lat": 35.9,
+   "group": "qi",
+   "holder": "qi",
+   "strength": 4,
+   "note": "Hafen von Qi am Gelben Meer.",
+   "weight": 1.3
+  },
+  {
+   "id": "ju",
+   "name": "Ju",
+   "lon": 118.7,
+   "lat": 35.5,
+   "group": "qi",
+   "holder": "qi",
+   "strength": 6,
+   "note": "Hier überlebte der Königshof von Qi die Besetzung durch Yan.",
+   "weight": 1.6
+  },
+  {
+   "id": "lu",
+   "name": "Lu",
+   "lon": 116.9,
+   "lat": 35.7,
+   "group": "si",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Heimat des Konfuzius; um 249 v. Chr. löschte Chu das kleine Reich aus.",
+   "weight": 1.8
+  },
+  {
+   "id": "xue",
+   "name": "Xue",
+   "lon": 117.2,
+   "lat": 34.95,
+   "group": "si",
+   "holder": "neutral",
+   "strength": 2,
+   "note": "Früher Lehen des Fürsten Mengchang von Qi; wem es 260 v. Chr. gehörte, ist unklar.",
+   "weight": 1.5
+  },
+  {
+   "id": "tan",
+   "name": "Tan",
+   "lon": 118.4,
+   "lat": 34.6,
+   "group": "si",
+   "holder": "chu",
+   "strength": 3,
+   "note": "Kleines altes Reich; mit dem Land am Huai zu Chu gekommen."
+  }
+ ],
+ "borders": [
+  {
+   "a": "xianyang_nord",
+   "b": "xianyang_sued"
+  },
+  {
+   "a": "xianyang_nord",
+   "b": "yong"
+  },
+  {
+   "a": "xianyang_nord",
+   "b": "beidi"
+  },
+  {
+   "a": "xianyang_nord",
+   "b": "hexi"
+  },
+  {
+   "a": "xianyang_nord",
+   "b": "hangu",
+   "note": "Straße nach Osten"
+  },
+  {
+   "a": "xianyang_sued",
+   "b": "yong"
+  },
+  {
+   "a": "xianyang_sued",
+   "b": "hangu"
+  },
+  {
+   "a": "xianyang_sued",
+   "b": "shangluo"
+  },
+  {
+   "a": "linzi_burg",
+   "b": "linzi_stadt"
+  },
+  {
+   "a": "linzi_burg",
+   "b": "pingyuan"
+  },
+  {
+   "a": "linzi_burg",
+   "b": "jibei"
+  },
+  {
+   "a": "linzi_burg",
+   "b": "raoan"
+  },
+  {
+   "a": "linzi_stadt",
+   "b": "raoan"
+  },
+  {
+   "a": "linzi_stadt",
+   "b": "donglai"
+  },
+  {
+   "a": "linzi_stadt",
+   "b": "langya"
+  },
+  {
+   "a": "handan",
+   "b": "shangdang"
+  },
+  {
+   "a": "handan",
+   "b": "ye"
+  },
+  {
+   "a": "handan",
+   "b": "puyang"
+  },
+  {
+   "a": "handan",
+   "b": "julu"
+  },
+  {
+   "a": "daliang",
+   "b": "xinzheng"
+  },
+  {
+   "a": "daliang",
+   "b": "ye"
+  },
+  {
+   "a": "daliang",
+   "b": "puyang"
+  },
+  {
+   "a": "daliang",
+   "b": "suiyang"
+  },
+  {
+   "a": "luoyang",
+   "b": "yewang",
+   "note": "Furt von Mengjin"
+  },
+  {
+   "a": "luoyang",
+   "b": "xinzheng"
+  },
+  {
+   "a": "luoyang",
+   "b": "yiyang"
+  },
+  {
+   "a": "dingtao",
+   "b": "puyang"
+  },
+  {
+   "a": "dingtao",
+   "b": "suiyang"
+  },
+  {
+   "a": "dingtao",
+   "b": "lu"
+  },
+  {
+   "a": "dingtao",
+   "b": "xue"
+  },
+  {
+   "a": "chen",
+   "b": "shangcai"
+  },
+  {
+   "a": "chen",
+   "b": "shouchun"
+  },
+  {
+   "a": "chen",
+   "b": "qi_huai"
+  },
+  {
+   "a": "chen",
+   "b": "xinzheng"
+  },
+  {
+   "a": "chen",
+   "b": "suiyang"
+  },
+  {
+   "a": "ying",
+   "b": "yiling"
+  },
+  {
+   "a": "ying",
+   "b": "yan_deng"
+  },
+  {
+   "a": "ying",
+   "b": "anlu"
+  },
+  {
+   "a": "ying",
+   "b": "changsha",
+   "note": "Jangtse-Übergang"
+  },
+  {
+   "a": "wan",
+   "b": "shangluo",
+   "note": "Tal des Dan"
+  },
+  {
+   "a": "wan",
+   "b": "yan_deng"
+  },
+  {
+   "a": "wan",
+   "b": "yangdi",
+   "note": "Fangcheng, das Tor in der Mauer von Chu"
+  },
+  {
+   "a": "wan",
+   "b": "yiyang"
+  },
+  {
+   "a": "chengdu",
+   "b": "jiameng"
+  },
+  {
+   "a": "chengdu",
+   "b": "langzhong"
+  },
+  {
+   "a": "chengdu",
+   "b": "nanan"
+  },
+  {
+   "a": "chengdu",
+   "b": "di"
+  },
+  {
+   "a": "ji",
+   "b": "xiadu"
+  },
+  {
+   "a": "ji",
+   "b": "shanggu"
+  },
+  {
+   "a": "ji",
+   "b": "yuyang"
+  },
+  {
+   "a": "ji",
+   "b": "youbeiping"
+  },
+  {
+   "a": "jinyang",
+   "b": "pingyang"
+  },
+  {
+   "a": "jinyang",
+   "b": "lishi"
+  },
+  {
+   "a": "jinyang",
+   "b": "yanmen"
+  },
+  {
+   "a": "wu",
+   "b": "guangling",
+   "note": "Mündung des Han-Kanals"
+  },
+  {
+   "a": "wu",
+   "b": "kuaiji"
+  },
+  {
+   "a": "wu",
+   "b": "yuanling"
+  },
+  {
+   "a": "yong",
+   "b": "longxi"
+  },
+  {
+   "a": "yong",
+   "b": "beidi"
+  },
+  {
+   "a": "longxi",
+   "b": "beidi"
+  },
+  {
+   "a": "longxi",
+   "b": "jiameng"
+  },
+  {
+   "a": "beidi",
+   "b": "shangjun"
+  },
+  {
+   "a": "beidi",
+   "b": "hexi"
+  },
+  {
+   "a": "shangjun",
+   "b": "hexi"
+  },
+  {
+   "a": "shangjun",
+   "b": "lishi"
+  },
+  {
+   "a": "shangjun",
+   "b": "yunzhong"
+  },
+  {
+   "a": "shangjun",
+   "b": "linhu"
+  },
+  {
+   "a": "hexi",
+   "b": "hangu"
+  },
+  {
+   "a": "hexi",
+   "b": "anyi",
+   "note": "Furt von Pujin"
+  },
+  {
+   "a": "hangu",
+   "b": "shangluo"
+  },
+  {
+   "a": "hangu",
+   "b": "anyi",
+   "note": "Fähre bei Shaanzhou"
+  },
+  {
+   "a": "hangu",
+   "b": "yiyang"
+  },
+  {
+   "a": "shangluo",
+   "b": "yan_deng"
+  },
+  {
+   "a": "hanzhong",
+   "b": "jiameng"
+  },
+  {
+   "a": "hanzhong",
+   "b": "langzhong"
+  },
+  {
+   "a": "jiameng",
+   "b": "langzhong",
+   "note": "Weg am Jialing"
+  },
+  {
+   "a": "jiameng",
+   "b": "di"
+  },
+  {
+   "a": "langzhong",
+   "b": "ba"
+  },
+  {
+   "a": "langzhong",
+   "b": "wu_schluchten"
+  },
+  {
+   "a": "ba",
+   "b": "nanan"
+  },
+  {
+   "a": "ba",
+   "b": "wu_schluchten"
+  },
+  {
+   "a": "nanan",
+   "b": "di"
+  },
+  {
+   "a": "wu_schluchten",
+   "b": "yiling",
+   "note": "Drei Schluchten"
+  },
+  {
+   "a": "yiling",
+   "b": "yan_deng"
+  },
+  {
+   "a": "yiling",
+   "b": "qianzhong"
+  },
+  {
+   "a": "yan_deng",
+   "b": "anlu"
+  },
+  {
+   "a": "qianzhong",
+   "b": "changsha"
+  },
+  {
+   "a": "anlu",
+   "b": "e",
+   "note": "Han-Mündung"
+  },
+  {
+   "a": "anlu",
+   "b": "minge",
+   "note": "Pässe durch die Dabie-Berge"
+  },
+  {
+   "a": "e",
+   "b": "changsha"
+  },
+  {
+   "a": "e",
+   "b": "minge"
+  },
+  {
+   "a": "e",
+   "b": "po"
+  },
+  {
+   "a": "minge",
+   "b": "shangcai"
+  },
+  {
+   "a": "minge",
+   "b": "yangdi"
+  },
+  {
+   "a": "shangcai",
+   "b": "shouchun"
+  },
+  {
+   "a": "shangcai",
+   "b": "yangdi"
+  },
+  {
+   "a": "shouchun",
+   "b": "juchao"
+  },
+  {
+   "a": "juchao",
+   "b": "guangling"
+  },
+  {
+   "a": "juchao",
+   "b": "yuanling",
+   "note": "Jangtse-Übergang"
+  },
+  {
+   "a": "qi_huai",
+   "b": "pengcheng"
+  },
+  {
+   "a": "qi_huai",
+   "b": "suiyang"
+  },
+  {
+   "a": "pengcheng",
+   "b": "huaiyin"
+  },
+  {
+   "a": "pengcheng",
+   "b": "suiyang"
+  },
+  {
+   "a": "pengcheng",
+   "b": "xue"
+  },
+  {
+   "a": "pengcheng",
+   "b": "tan"
+  },
+  {
+   "a": "huaiyin",
+   "b": "guangling"
+  },
+  {
+   "a": "huaiyin",
+   "b": "ju"
+  },
+  {
+   "a": "huaiyin",
+   "b": "tan"
+  },
+  {
+   "a": "kuaiji",
+   "b": "ouyue"
+  },
+  {
+   "a": "kuaiji",
+   "b": "yuanling"
+  },
+  {
+   "a": "ouyue",
+   "b": "po"
+  },
+  {
+   "a": "yuanling",
+   "b": "po"
+  },
+  {
+   "a": "anyi",
+   "b": "pingyang"
+  },
+  {
+   "a": "pingyang",
+   "b": "lishi"
+  },
+  {
+   "a": "pingyang",
+   "b": "yewang"
+  },
+  {
+   "a": "pingyang",
+   "b": "shangdang"
+  },
+  {
+   "a": "lishi",
+   "b": "yanmen"
+  },
+  {
+   "a": "yewang",
+   "b": "changping",
+   "note": "Taihang-Pass"
+  },
+  {
+   "a": "yewang",
+   "b": "xinzheng"
+  },
+  {
+   "a": "yewang",
+   "b": "ye"
+  },
+  {
+   "a": "changping",
+   "b": "shangdang"
+  },
+  {
+   "a": "shangdang",
+   "b": "ye",
+   "note": "Fukou-Pass"
+  },
+  {
+   "a": "xinzheng",
+   "b": "yangdi"
+  },
+  {
+   "a": "xinzheng",
+   "b": "ye"
+  },
+  {
+   "a": "xinzheng",
+   "b": "suiyang"
+  },
+  {
+   "a": "xinzheng",
+   "b": "yiyang"
+  },
+  {
+   "a": "yangdi",
+   "b": "yiyang"
+  },
+  {
+   "a": "ye",
+   "b": "puyang",
+   "note": "Furt von Baima"
+  },
+  {
+   "a": "puyang",
+   "b": "suiyang"
+  },
+  {
+   "a": "puyang",
+   "b": "julu"
+  },
+  {
+   "a": "suiyang",
+   "b": "xue"
+  },
+  {
+   "a": "zhongshan",
+   "b": "julu"
+  },
+  {
+   "a": "zhongshan",
+   "b": "hejian"
+  },
+  {
+   "a": "zhongshan",
+   "b": "dai",
+   "note": "Feihu-Pass"
+  },
+  {
+   "a": "zhongshan",
+   "b": "xiadu"
+  },
+  {
+   "a": "julu",
+   "b": "hejian"
+  },
+  {
+   "a": "julu",
+   "b": "pingyuan",
+   "note": "Furt von Pingyuan"
+  },
+  {
+   "a": "puyang",
+   "b": "liaocheng"
+  },
+  {
+   "a": "hejian",
+   "b": "xiadu"
+  },
+  {
+   "a": "hejian",
+   "b": "youbeiping"
+  },
+  {
+   "a": "hejian",
+   "b": "raoan"
+  },
+  {
+   "a": "yanmen",
+   "b": "dai",
+   "note": "Straße hinter der Mauer von Zhao"
+  },
+  {
+   "a": "yanmen",
+   "b": "yunzhong"
+  },
+  {
+   "a": "yanmen",
+   "b": "xiongnu"
+  },
+  {
+   "a": "dai",
+   "b": "xiongnu"
+  },
+  {
+   "a": "dai",
+   "b": "shanggu"
+  },
+  {
+   "a": "yunzhong",
+   "b": "jiuyuan"
+  },
+  {
+   "a": "yunzhong",
+   "b": "xiongnu"
+  },
+  {
+   "a": "jiuyuan",
+   "b": "linhu"
+  },
+  {
+   "a": "xiongnu",
+   "b": "shanggu"
+  },
+  {
+   "a": "donghu",
+   "b": "shanggu"
+  },
+  {
+   "a": "donghu",
+   "b": "liaodong"
+  },
+  {
+   "a": "xiadu",
+   "b": "shanggu"
+  },
+  {
+   "a": "shanggu",
+   "b": "yuyang"
+  },
+  {
+   "a": "yuyang",
+   "b": "youbeiping"
+  },
+  {
+   "a": "yuyang",
+   "b": "liaoxi"
+  },
+  {
+   "a": "youbeiping",
+   "b": "liaoxi"
+  },
+  {
+   "a": "liaoxi",
+   "b": "liaodong",
+   "note": "Weg am Meer"
+  },
+  {
+   "a": "pingyuan",
+   "b": "liaocheng"
+  },
+  {
+   "a": "pingyuan",
+   "b": "jibei"
+  },
+  {
+   "a": "pingyuan",
+   "b": "raoan"
+  },
+  {
+   "a": "liaocheng",
+   "b": "jibei"
+  },
+  {
+   "a": "liaocheng",
+   "b": "lu"
+  },
+  {
+   "a": "jibei",
+   "b": "ju"
+  },
+  {
+   "a": "jibei",
+   "b": "lu"
+  },
+  {
+   "a": "donglai",
+   "b": "jimo"
+  },
+  {
+   "a": "donglai",
+   "b": "langya"
+  },
+  {
+   "a": "jimo",
+   "b": "langya"
+  },
+  {
+   "a": "langya",
+   "b": "ju"
+  },
+  {
+   "a": "ju",
+   "b": "lu"
+  },
+  {
+   "a": "ju",
+   "b": "xue"
+  },
+  {
+   "a": "ju",
+   "b": "tan"
+  },
+  {
+   "a": "lu",
+   "b": "xue"
+  },
+  {
+   "a": "xue",
+   "b": "tan"
+  },
+  {
+   "a": "jinyang",
+   "b": "shangdang",
+   "blocked": true
+  },
+  {
+   "a": "yanmen",
+   "b": "shangdang",
+   "blocked": true
+  },
+  {
+   "a": "pingyang",
+   "b": "changping",
+   "blocked": true,
+   "note": "Taihang"
+  },
+  {
+   "a": "hexi",
+   "b": "pingyang",
+   "blocked": true,
+   "note": "Gelber Fluss"
+  },
+  {
+   "a": "shangjun",
+   "b": "pingyang",
+   "blocked": true,
+   "note": "Gelber Fluss"
+  },
+  {
+   "a": "yunzhong",
+   "b": "linhu",
+   "blocked": true,
+   "note": "Gelber Fluss"
+  },
+  {
+   "a": "xianyang_sued",
+   "b": "hanzhong",
+   "blocked": true,
+   "note": "Qinling"
+  },
+  {
+   "a": "shangluo",
+   "b": "hanzhong",
+   "blocked": true,
+   "note": "Qinling"
+  },
+  {
+   "a": "shangluo",
+   "b": "yiling",
+   "blocked": true,
+   "note": "Daba Shan"
+  },
+  {
+   "a": "hanzhong",
+   "b": "wu_schluchten",
+   "blocked": true,
+   "note": "Daba Shan"
+  },
+  {
+   "a": "hanzhong",
+   "b": "yiling",
+   "blocked": true,
+   "note": "Daba Shan"
+  },
+  {
+   "a": "longxi",
+   "b": "di",
+   "blocked": true,
+   "note": "Min Shan"
+  },
+  {
+   "a": "yiling",
+   "b": "changsha",
+   "blocked": true,
+   "note": "Jangtse"
+  },
+  {
+   "a": "anlu",
+   "b": "changsha",
+   "blocked": true,
+   "note": "Jangtse"
+  },
+  {
+   "a": "e",
+   "b": "juchao",
+   "blocked": true,
+   "note": "Dabie Shan"
+  },
+  {
+   "a": "e",
+   "b": "shouchun",
+   "blocked": true,
+   "note": "Dabie Shan"
+  },
+  {
+   "a": "minge",
+   "b": "shouchun",
+   "blocked": true,
+   "note": "Dabie Shan"
+  },
+  {
+   "a": "juchao",
+   "b": "po",
+   "blocked": true,
+   "note": "Jangtse"
+  },
+  {
+   "a": "guangling",
+   "b": "yuanling",
+   "blocked": true,
+   "note": "Jangtse"
+  },
+  {
+   "a": "guangling",
+   "b": "kuaiji",
+   "blocked": true,
+   "note": "Jangtse"
+  },
+  {
+   "a": "ouyue",
+   "b": "yuanling",
+   "blocked": true,
+   "note": "Huang Shan"
+  },
+  {
+   "a": "luoyang",
+   "b": "anyi",
+   "blocked": true,
+   "note": "Gelber Fluss"
+  },
+  {
+   "a": "yiyang",
+   "b": "anyi",
+   "blocked": true,
+   "note": "Gelber Fluss"
+  },
+  {
+   "a": "changping",
+   "b": "ye",
+   "blocked": true,
+   "note": "Taihang"
+  },
+  {
+   "a": "shangdang",
+   "b": "zhongshan",
+   "blocked": true,
+   "note": "Taihang"
+  },
+  {
+   "a": "shangdang",
+   "b": "julu",
+   "blocked": true,
+   "note": "Taihang"
+  },
+  {
+   "a": "yanmen",
+   "b": "zhongshan",
+   "blocked": true,
+   "note": "Taihang"
+  },
+  {
+   "a": "hejian",
+   "b": "pingyuan",
+   "blocked": true,
+   "note": "Gelber Fluss"
+  },
+  {
+   "a": "julu",
+   "b": "liaocheng",
+   "blocked": true,
+   "note": "Gelber Fluss"
+  },
+  {
+   "a": "liaoxi",
+   "b": "donghu",
+   "blocked": true,
+   "note": "Yan Shan"
+  },
+  {
+   "a": "yuyang",
+   "b": "donghu",
+   "blocked": true,
+   "note": "Yan Shan"
+  },
+  {
+   "a": "qi_huai",
+   "b": "shouchun",
+   "blocked": true,
+   "note": "Huai"
+  },
+  {
+   "a": "juchao",
+   "b": "huaiyin",
+   "blocked": true,
+   "note": "Huai"
+  },
+  {
+   "a": "yong",
+   "b": "hanzhong",
+   "blocked": true,
+   "note": "Qinling"
+  },
+  {
+   "a": "yangdi",
+   "b": "yan_deng",
+   "blocked": true,
+   "note": "Große Mauer von Chu"
+  },
+  {
+   "a": "yangdi",
+   "b": "anlu",
+   "blocked": true,
+   "note": "Große Mauer von Chu"
+  },
+  {
+   "a": "chen",
+   "b": "yangdi",
+   "blocked": true,
+   "note": "Ying"
+  },
+  {
+   "a": "anyi",
+   "b": "yewang",
+   "blocked": true,
+   "note": "Wangwu-Berge"
+  },
+  {
+   "a": "xiadu",
+   "b": "dai",
+   "blocked": true,
+   "note": "Taihang"
+  },
+  {
+   "a": "wan",
+   "b": "hangu",
+   "blocked": true,
+   "note": "Funiu Shan"
+  },
+  {
+   "a": "xianyang_sued",
+   "b": "chengdu",
+   "sea": true,
+   "note": "Balkenstraßen durch das Qinling nach Shu"
+  },
+  {
+   "a": "chengdu",
+   "b": "ying",
+   "sea": true,
+   "note": "Boote aus Shu den Jangtse hinab"
+  },
+  {
+   "a": "wan",
+   "b": "shouchun",
+   "sea": true,
+   "note": "Handelsstraße des Fürsten von E"
+  },
+  {
+   "a": "dingtao",
+   "b": "wu",
+   "sea": true,
+   "note": "Wasserweg über Si, Huai und Han-Kanal"
+  },
+  {
+   "a": "daliang",
+   "b": "chen",
+   "sea": true,
+   "note": "Honggou-Kanal"
+  },
+  {
+   "a": "handan",
+   "b": "ji",
+   "sea": true,
+   "note": "Nordstraße am Fuß des Taihang"
+  },
+  {
+   "a": "ji",
+   "b": "linzi_stadt",
+   "sea": true,
+   "note": "Straße von Yan nach Qi"
+  },
+  {
+   "a": "luoyang",
+   "b": "linzi_burg",
+   "sea": true,
+   "note": "Kaufleute aus Luoyang in Qi"
+  },
+  {
+   "a": "jinyang",
+   "b": "dai",
+   "sea": true,
+   "note": "Straße über Yanmen nach Dai"
+  }
+ ],
+ "features": [
+  {
+   "type": "city",
+   "name": "Xianyang",
+   "lon": 108.72,
+   "lat": 34.35
+  },
+  {
+   "type": "city",
+   "name": "Yong",
+   "lon": 107.4,
+   "lat": 34.5
+  },
+  {
+   "type": "city",
+   "name": "Chengdu",
+   "lon": 104.07,
+   "lat": 30.67
+  },
+  {
+   "type": "city",
+   "name": "Nanzheng",
+   "lon": 107.0,
+   "lat": 33.1
+  },
+  {
+   "type": "city",
+   "name": "Ying",
+   "lon": 112.2,
+   "lat": 30.4
+  },
+  {
+   "type": "city",
+   "name": "Wan",
+   "lon": 112.53,
+   "lat": 33.0
+  },
+  {
+   "type": "city",
+   "name": "Luoyang",
+   "lon": 112.45,
+   "lat": 34.67
+  },
+  {
+   "type": "city",
+   "name": "Anyi",
+   "lon": 111.2,
+   "lat": 35.13
+  },
+  {
+   "type": "city",
+   "name": "Jinyang",
+   "lon": 112.5,
+   "lat": 37.75
+  },
+  {
+   "type": "city",
+   "name": "Handan",
+   "lon": 114.48,
+   "lat": 36.6
+  },
+  {
+   "type": "city",
+   "name": "Ye",
+   "lon": 114.6,
+   "lat": 36.3
+  },
+  {
+   "type": "city",
+   "name": "Daliang",
+   "lon": 114.33,
+   "lat": 34.78
+  },
+  {
+   "type": "city",
+   "name": "Xinzheng",
+   "lon": 113.72,
+   "lat": 34.4
+  },
+  {
+   "type": "city",
+   "name": "Puyang",
+   "lon": 115.0,
+   "lat": 35.75
+  },
+  {
+   "type": "city",
+   "name": "Dingtao",
+   "lon": 115.57,
+   "lat": 35.1
+  },
+  {
+   "type": "city",
+   "name": "Chen",
+   "lon": 114.88,
+   "lat": 33.73
+  },
+  {
+   "type": "city",
+   "name": "Shouchun",
+   "lon": 116.78,
+   "lat": 32.58
+  },
+  {
+   "type": "city",
+   "name": "Wu",
+   "lon": 120.62,
+   "lat": 31.3
+  },
+  {
+   "type": "city",
+   "name": "Kuaiji",
+   "lon": 120.58,
+   "lat": 30.0
+  },
+  {
+   "type": "city",
+   "name": "Pengcheng",
+   "lon": 117.2,
+   "lat": 34.27
+  },
+  {
+   "type": "city",
+   "name": "Qufu",
+   "lon": 116.98,
+   "lat": 35.6
+  },
+  {
+   "type": "city",
+   "name": "Linzi",
+   "lon": 118.35,
+   "lat": 36.88
+  },
+  {
+   "type": "city",
+   "name": "Jimo",
+   "lon": 120.0,
+   "lat": 36.65
+  },
+  {
+   "type": "city",
+   "name": "Ju",
+   "lon": 118.83,
+   "lat": 35.58
+  },
+  {
+   "type": "city",
+   "name": "Ji",
+   "lon": 116.38,
+   "lat": 39.9
+  },
+  {
+   "type": "city",
+   "name": "Xiangping",
+   "lon": 123.17,
+   "lat": 41.27
+  },
+  {
+   "type": "city",
+   "name": "Dai",
+   "lon": 114.6,
+   "lat": 39.85
+  },
+  {
+   "type": "city",
+   "name": "Changsha",
+   "lon": 112.95,
+   "lat": 28.2
+  },
+  {
+   "type": "fort",
+   "name": "Hangu-Pass",
+   "lon": 110.9,
+   "lat": 34.63
+  },
+  {
+   "type": "fort",
+   "name": "Wu-Pass",
+   "lon": 110.75,
+   "lat": 33.55
+  },
+  {
+   "type": "fort",
+   "name": "Fangcheng",
+   "lon": 113.0,
+   "lat": 33.25
+  },
+  {
+   "type": "fort",
+   "name": "Yewang",
+   "lon": 112.93,
+   "lat": 35.1
+  },
+  {
+   "type": "fort",
+   "name": "Jingxing",
+   "lon": 114.15,
+   "lat": 38.05
+  },
+  {
+   "type": "fort",
+   "name": "Yan-Xiadu",
+   "lon": 115.5,
+   "lat": 39.3
+  },
+  {
+   "type": "battle",
+   "name": "Changping 260 v. Chr.",
+   "lon": 112.92,
+   "lat": 35.8
+  },
+  {
+   "type": "battle",
+   "name": "Yique 293 v. Chr.",
+   "lon": 112.47,
+   "lat": 34.45
+  },
+  {
+   "type": "battle",
+   "name": "Jimo 279 v. Chr.",
+   "lon": 120.2,
+   "lat": 36.8
+  },
+  {
+   "type": "battle",
+   "name": "Ying 278 v. Chr.",
+   "lon": 112.0,
+   "lat": 30.6
+  },
+  {
+   "type": "river",
+   "name": "Gelber Fluss",
+   "points": [
+    [
+     103.0,
+     35.9
+    ],
+    [
+     103.9,
+     36.2
+    ],
+    [
+     104.6,
+     37.2
+    ],
+    [
+     105.7,
+     37.9
+    ],
+    [
+     106.4,
+     38.9
+    ],
+    [
+     107.0,
+     40.2
+    ],
+    [
+     108.3,
+     40.8
+    ],
+    [
+     110.0,
+     40.45
+    ],
+    [
+     111.1,
+     40.1
+    ],
+    [
+     111.2,
+     39.3
+    ],
+    [
+     110.6,
+     38.2
+    ],
+    [
+     110.5,
+     37.0
+    ],
+    [
+     110.45,
+     36.0
+    ],
+    [
+     110.4,
+     35.2
+    ],
+    [
+     110.3,
+     34.62
+    ],
+    [
+     111.3,
+     34.82
+    ],
+    [
+     112.4,
+     34.85
+    ],
+    [
+     113.5,
+     34.98
+    ],
+    [
+     114.3,
+     35.4
+    ],
+    [
+     114.9,
+     35.85
+    ],
+    [
+     115.3,
+     36.5
+    ],
+    [
+     115.8,
+     37.2
+    ],
+    [
+     116.4,
+     37.8
+    ],
+    [
+     117.0,
+     38.3
+    ],
+    [
+     117.6,
+     38.6
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Wei",
+   "points": [
+    [
+     104.6,
+     35.0
+    ],
+    [
+     105.8,
+     34.65
+    ],
+    [
+     107.2,
+     34.35
+    ],
+    [
+     108.7,
+     34.35
+    ],
+    [
+     109.6,
+     34.6
+    ],
+    [
+     110.3,
+     34.62
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Fen",
+   "points": [
+    [
+     112.2,
+     38.5
+    ],
+    [
+     112.45,
+     37.6
+    ],
+    [
+     111.8,
+     36.8
+    ],
+    [
+     111.5,
+     36.0
+    ],
+    [
+     111.0,
+     35.6
+    ],
+    [
+     110.5,
+     35.4
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Jangtse",
+   "points": [
+    [
+     104.6,
+     28.8
+    ],
+    [
+     105.6,
+     28.9
+    ],
+    [
+     106.6,
+     29.6
+    ],
+    [
+     107.7,
+     30.0
+    ],
+    [
+     109.0,
+     30.9
+    ],
+    [
+     110.4,
+     31.0
+    ],
+    [
+     111.3,
+     30.65
+    ],
+    [
+     112.2,
+     30.25
+    ],
+    [
+     112.9,
+     29.6
+    ],
+    [
+     113.6,
+     30.0
+    ],
+    [
+     114.3,
+     30.6
+    ],
+    [
+     115.1,
+     30.2
+    ],
+    [
+     116.2,
+     29.8
+    ],
+    [
+     117.0,
+     30.5
+    ],
+    [
+     117.9,
+     31.1
+    ],
+    [
+     118.5,
+     31.9
+    ],
+    [
+     119.4,
+     32.2
+    ],
+    [
+     120.5,
+     31.95
+    ],
+    [
+     121.5,
+     31.6
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Han",
+   "points": [
+    [
+     106.5,
+     33.1
+    ],
+    [
+     108.0,
+     33.0
+    ],
+    [
+     109.2,
+     32.8
+    ],
+    [
+     110.6,
+     32.7
+    ],
+    [
+     111.6,
+     32.3
+    ],
+    [
+     112.2,
+     32.0
+    ],
+    [
+     112.4,
+     31.2
+    ],
+    [
+     112.9,
+     30.6
+    ],
+    [
+     114.2,
+     30.55
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Huai",
+   "points": [
+    [
+     113.4,
+     32.4
+    ],
+    [
+     114.6,
+     32.3
+    ],
+    [
+     115.7,
+     32.5
+    ],
+    [
+     116.6,
+     32.65
+    ],
+    [
+     117.4,
+     33.0
+    ],
+    [
+     118.4,
+     33.15
+    ],
+    [
+     119.1,
+     33.6
+    ],
+    [
+     120.1,
+     34.2
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Ji",
+   "points": [
+    [
+     113.5,
+     34.98
+    ],
+    [
+     114.8,
+     35.05
+    ],
+    [
+     115.6,
+     35.25
+    ],
+    [
+     116.2,
+     36.0
+    ],
+    [
+     116.9,
+     36.7
+    ],
+    [
+     117.9,
+     37.2
+    ],
+    [
+     118.8,
+     37.5
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Honggou",
+   "points": [
+    [
+     113.6,
+     34.95
+    ],
+    [
+     114.3,
+     34.8
+    ],
+    [
+     114.7,
+     34.1
+    ],
+    [
+     115.2,
+     33.6
+    ],
+    [
+     115.9,
+     32.9
+    ],
+    [
+     116.5,
+     32.6
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Han-Kanal",
+   "points": [
+    [
+     119.4,
+     32.3
+    ],
+    [
+     119.6,
+     32.9
+    ],
+    [
+     119.1,
+     33.5
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Qinling",
+   "points": [
+    [
+     105.4,
+     33.9
+    ],
+    [
+     106.9,
+     33.85
+    ],
+    [
+     108.5,
+     33.8
+    ],
+    [
+     109.8,
+     33.95
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Daba Shan",
+   "points": [
+    [
+     106.6,
+     32.4
+    ],
+    [
+     108.2,
+     32.1
+    ],
+    [
+     109.6,
+     31.8
+    ],
+    [
+     110.8,
+     31.6
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Taihang",
+   "points": [
+    [
+     113.0,
+     35.45
+    ],
+    [
+     113.6,
+     35.9
+    ],
+    [
+     113.7,
+     36.7
+    ],
+    [
+     113.8,
+     37.6
+    ],
+    [
+     114.1,
+     38.6
+    ],
+    [
+     114.9,
+     39.5
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Lüliang",
+   "points": [
+    [
+     111.3,
+     36.5
+    ],
+    [
+     111.4,
+     37.4
+    ],
+    [
+     111.8,
+     38.3
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Yan Shan",
+   "points": [
+    [
+     116.3,
+     40.6
+    ],
+    [
+     117.8,
+     40.7
+    ],
+    [
+     119.3,
+     40.7
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Yin Shan",
+   "points": [
+    [
+     108.0,
+     41.2
+    ],
+    [
+     110.0,
+     41.1
+    ],
+    [
+     112.0,
+     41.2
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Taishan",
+   "points": [
+    [
+     116.8,
+     36.3
+    ],
+    [
+     117.8,
+     36.3
+    ],
+    [
+     118.4,
+     36.1
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Dabie Shan",
+   "points": [
+    [
+     114.0,
+     31.75
+    ],
+    [
+     115.2,
+     31.35
+    ],
+    [
+     116.2,
+     31.2
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Funiu Shan",
+   "points": [
+    [
+     111.0,
+     34.1
+    ],
+    [
+     112.0,
+     33.7
+    ],
+    [
+     112.9,
+     33.5
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Wuling Shan",
+   "points": [
+    [
+     108.6,
+     28.6
+    ],
+    [
+     109.4,
+     29.5
+    ],
+    [
+     110.4,
+     30.1
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Min Shan",
+   "points": [
+    [
+     103.5,
+     33.0
+    ],
+    [
+     103.3,
+     32.0
+    ],
+    [
+     103.0,
+     30.6
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Liupan Shan",
+   "points": [
+    [
+     106.0,
+     36.4
+    ],
+    [
+     106.4,
+     35.3
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Mufu Shan",
+   "points": [
+    [
+     113.8,
+     28.6
+    ],
+    [
+     114.6,
+     29.3
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Huang Shan",
+   "points": [
+    [
+     117.6,
+     29.9
+    ],
+    [
+     118.6,
+     30.2
+    ]
+   ]
+  }
+ ]
+}

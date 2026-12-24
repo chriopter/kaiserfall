@@ -125,7 +125,7 @@ class Spec:
                 pts.append((float(p["lon"]), float(p["lat"])) if isinstance(p, dict) else (float(p[0]), float(p[1])))
             self.regions.append({"key": str(r["id"]), "name": first(r, "name", default=str(r["id"])), "pts": pts, "cont": gid[g],
                                  "holder": first(r, "holder", "owner", "side"), "strength": first(r, "strength", "armies"),
-                                 "weight": float(t.get("weight") or first(r, "weight", "size", default=1.0) or 1.0), "outline": first(r, "outline")})
+                                 "weight": float(t.get("weight") or first(r, "weight", "size", default=1.0) or 1.0), "outline": first(r, "outline"), "city": first(r, "city"), "cityRadius": first(r, "cityRadius")})
         # the states' borders of the time, painted over each other in this order: {id, countries: [Natural Earth's codes], points:
         # [[lon, lat]]} (or a ready `scan`). A region with an `outline` grows inside it only; land of an outline without a region stays inert
         self.outlines = [(o["id"], o["scan"] if "scan" in o else Scan(rings_in([f for f in geo("ne_110m_countries") if f["properties"]["ADM0_A3"] in o.get("countries", [])], (-180, -90, 180, 90))
@@ -396,13 +396,39 @@ def outlined(spec, grid, land):
     return of
 
 
+CITY, TWIN = 4.4, 6.1                 # how far a round city reaches (world units): one region, and one of two halves
+def rounds(spec, grid, land):
+    """the regions with a `city` (its style: tools/city.py) as circles. A group of two such regions is one great city, cut in
+    halves. -> {cell: its region's outline}; spec.rounds = [{at, r, style, terr, dir}] for the walls and houses"""
+    of, spec.rounds, seen = {}, [], set()
+    for i, reg in enumerate(spec.regions):
+        if not reg["city"] or i in seen: continue
+        twin = [j for j, o in enumerate(spec.regions) if o["cont"] == reg["cont"] and o["city"]] if sum(o["cont"] == reg["cont"] for o in spec.regions) == 2 else [i]
+        seen.update(twin); r = float(reg["cityRadius"] or (TWIN if len(twin) == 2 else CITY))
+        home = [spec.regions[j].setdefault("home", spec.regions[j]["pts"][0]) for j in twin]
+        x, z = grid.pos(*grid.cell_at(sum(h[0] for h in home) / len(home), sum(h[1] for h in home) / len(home)))
+        dx, dz = (home[-1][0] - home[0][0]) * grid.k, home[0][1] - home[-1][1]; d = math.hypot(dx, dz) or 1; dx, dz = (dx / d, dz / d) if len(twin) == 2 else (1, 0)
+        for o in spec.rounds:
+            if math.dist(o["at"], (x, z)) < o["r"] + r: spec.notes.append(f"cities {spec.regions[o['terr'][0]]['name']} and {reg['name']} overlap: move them apart")
+        own = [c for c in land if math.dist(grid.pos(*c), (x, z)) <= r and c not in of]
+        for c in own: px, pz = grid.pos(*c); of[c] = "@" + spec.regions[twin[(px - x) * dx + (pz - z) * dz > 0 if len(twin) == 2 else 0]]["key"]
+        for k, j in enumerate(twin):
+            s = (2 * k - 1) * r * 0.46 if len(twin) == 2 else 0; mine = [c for c in own if of[c] == "@" + spec.regions[j]["key"]]
+            spec.regions[j]["outline"] = "@" + spec.regions[j]["key"]
+            if mine: spec.regions[j]["pts"] = [grid.lonlat(*min(mine, key=lambda c: (math.dist(grid.pos(*c), (x + dx * s, z + dz * s)), c)))]
+        spec.rounds.append({"at": (x, z), "r": r, "style": reg["city"], "terr": twin, "dir": (dx, dz)})
+    return of
+
+
 def assign(spec, grid, land, on_land):
     """-> {cell: region}, the regions' seed cells and the inert land (in no region)"""
     owner, seeds, taken = {}, [], set()
     snap = float(spec.options.get("snap", 1.5)) * SQ3          # a seed in the water takes land this near (world units)
     forced = set()
-    state = spec.state = outlined(spec, grid, land) if spec.outlines else {}
-    mine_too = lambda cell, i: not spec.outlines or state.get(cell, spec.regions[i]["outline"]) == spec.regions[i]["outline"]
+    state = spec.state = {**(outlined(spec, grid, land) if spec.outlines else {}), **rounds(spec, grid, land)}
+    if spec.rounds: snap = max(snap, 5 * SQ3)                 # a neighbour whose point the city took steps aside
+    # `tight`: a round city ends at its wall, the open land around it is its neighbours'
+    tight = spec.options.get("tight"); mine_too = lambda cell, i: not state or state.get(cell, None if tight and spec.regions[i]["city"] else spec.regions[i]["outline"]) == spec.regions[i]["outline"]
     for i, reg in enumerate(spec.regions):
         mine = []
         for lon, lat in reg["pts"]:
@@ -479,17 +505,18 @@ def assign(spec, grid, land, on_land):
             inert.update(comp)
     # a region left too small is topped up: by the water around it when that touches no other region (an island
     # drawn a little larger than life, so it can be seen and clicked), else by cells of its bigger neighbours
+    least = int(spec.options.get("minCells", MIN_CELLS))
     for i, mine in enumerate(seeds):
         have = [c for c, o in owner.items() if o == i]
         before = len(have)
-        while len(have) < MIN_CELLS:
+        while len(have) < least:
             sizes = {}
             for o in owner.values(): sizes[o] = sizes.get(o, 0) + 1
             ring = {nb for c in have for nb in grid.neighbours(*c) if nb not in have}
             water = [q for q in ring if q not in owner and q not in inert
                      and all(owner.get(n, i) == i for n in grid.neighbours(*q))]
             cand = [q for q in ring if q in inert] or water or \
-                   [q for q in ring if q in owner and sizes[owner[q]] > 3 * MIN_CELLS and q not in taken]
+                   [q for q in ring if q in owner and sizes[owner[q]] > 3 * least and q not in taken]
             if not cand: break
             pick = min(cand, key=lambda q: (grid.dist(q, mine[0]), q))
             inert.discard(pick); land.add(pick); owner[pick] = i; have.append(pick)
@@ -554,7 +581,7 @@ def fit(spec, grid, owner, seeds):
             a = owner[cell]
             if cell in fixed or len(cells[a]) <= floor[a]: continue
             others = sorted({owner[nb] for nb in grid.neighbours(*cell) if nb in owner and owner[nb] != a})
-            if spec.outlines: others = [b for b in others if spec.regions[b]["outline"] == spec.regions[a]["outline"]]
+            if spec.outlines or spec.rounds: others = [b for b in others if spec.regions[b]["outline"] == spec.regions[a]["outline"]]
             best = None
             for b in others:
                 gain = closed_edges(cell, a) - closed_edges(cell, b)
@@ -637,7 +664,8 @@ def check(spec, grid, owner, adj, touching, land_count):
     for i, s in enumerate(sizes):
         if s == 0: errors.append(f"region {spec.regions[i]['name']} has no cells")
     if len(reachable(n, adj)) != n: errors.append("the border graph is not connected")
-    if not LAND_MIN <= land_count <= LAND_MAX: warnings.append(f"{land_count} land cells: outside {LAND_MIN}–{LAND_MAX}")
+    most = 3600 if len(spec.regions) > 60 else LAND_MAX                 # a great map needs more ground
+    if not LAND_MIN <= land_count <= most: warnings.append(f"{land_count} land cells: outside {LAND_MIN}–{most}")
     med = sorted(sizes)[n // 2]
     for i, s in enumerate(sizes):
         if 0 < s < max(MIN_CELLS, med / 6): warnings.append(f"region {spec.regions[i]['name']} is small: {s} cells (median {med})")
@@ -866,6 +894,7 @@ def build(spec_path, out=None, quiet=False, drawn=None):
         "player": next((i for i, s in enumerate(spec.sides) if s["human"]), 0),
         "features": features(spec, grid, owner),
     }
+    if spec.rounds: import city; data["features"]["scenery"] = city.standing(spec, grid, owner, adj)
     js = None
     if drawn: data.update(drawn["more"](grid, data))
     if not errors:

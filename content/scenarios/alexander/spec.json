@@ -1,0 +1,2985 @@
+{
+ "id": "alexander",
+ "version": 1,
+ "title": "Alexanders Zug",
+ "war": {
+  "name": "Der Zug gegen Persien",
+  "from": "334 v. Chr.",
+  "to": "323 v. Chr.",
+  "start_situation": "Sommer 334 v. Chr.: Alexander hat am Granikos gesiegt, Sardes hat sich ergeben; Memnon sammelt Schiffe und Söldner an der Küste, und Dareios III. ruft sein Heer erst noch zusammen"
+ },
+ "window": {
+  "west": 19.3,
+  "east": 77.4,
+  "south": 23.2,
+  "north": 44.6
+ },
+ "design_notes": [
+  "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land, Sperren mit blocked: true, Fernwege mit sea: true); was dort nicht steht, ist nicht benachbart.",
+  "Ausgangslage ist der Sommer 334 v. Chr., kurz nach der Schlacht am Granikos und der Übergabe von Sardes, vor den Belagerungen von Milet und Halikarnassos.",
+  "Vereinfachung: Das Perserreich war ein Staat. Im Spiel ist es in vier Mächte geteilt (Dareios, Memnon, Ägypten, Bessos), weil seine Teile Alexander nacheinander und unter eigenen Befehlshabern gegenüberstanden: Memnon befehligte Küste und Flotte, Ägypten verlor seinen Satrapen schon bei Issos, Bessos führte nach Dareios' Tod den Osten weiter.",
+  "Deshalb gibt es keine hinterlegten Bündnisse: Ein Lager aller Perser stünde zu viert gegen Makedonien. Das Dossier begründet das.",
+  "Vereinfachung: Sparta steht von Anfang an bei Memnon. Belegt ist erst 333 v. Chr., dass König Agis von der persischen Flotte Geld und Schiffe bekam.",
+  "Vereinfachung: Poros führt auch Abisares, Kathaier, Oxydraker und Maller. Mit Abisares war er verbündet; gegen Kathaier und Maller war er selbst gezogen. Gemeinsam ist ihnen, dass sie Alexander Widerstand leisteten oder leisten wollten.",
+  "Vereinfachung: Barsaentes (Arachosien, Drangiane) und Satibarzanes (Areia) stehen bei Bessos, mit dem sie sich erst 330 v. Chr. verbanden.",
+  "Vereinfachung: Athen, Thessalien, Paionien und die thrakische Küste zählen zu Makedonien, obwohl Athen und Thessalien dem Namen nach Verbündete waren. Gaza und der Sinai zählen zur Satrapie Ägypten.",
+  "Ein Teil der Völker am Rand (Uxier, Kadusier, Gedrosier, Oreiten, Saken) beginnt unabhängig, weil der Großkönig sie nur lose oder gar nicht beherrschte.",
+  "Handelswege sind Grenzen mit sea: true, auch über Land. Belege und Zweifel je Weg stehen im Dossier.",
+  "Runde Städte sind Spielflächen und viel größer als die Städte selbst. Babylon ist am Euphrat geteilt, Baktra in Zitadelle (Bala Hissar) und Unterstadt (Tepe Zargaran).",
+  "Punkte sind verschoben, damit die Kreise sich nicht überlappen und an Land liegen: Sardes rund 80 km nach Nordosten, Halikarnassos nach Osten, Athen nach Norden, der Königssitz des Poros rund 50 km nach Südosten, Taxila, Memphis, Tyros und Susa leicht.",
+  "Der Name von Poros' Hauptstadt ist nicht überliefert; die Stadt steht deshalb als Königssitz auf der Karte.",
+  "Der Maßstab ist überall gleich. Griechenland, Zypern und die kleinasiatische Küste sind deshalb eng und leicht vergrößert, Ostiran sehr weit. Wüsten und Steppen ohne Rolle im Feldzug bleiben leer.",
+  "Thapsakos ist nicht sicher lokalisiert. Die Küstenlinie ist die heutige; der Persische Golf reichte weiter nach Norden, das Indusdelta lag anders.",
+  "Truppenstärken und Boni sind nach Probepartien der Computer angepasst und keine Heereszahlen.",
+  "'points', 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Es sind Spielflächen und keine vermessenen Grenzen."
+ ],
+ "options": {
+  "landCells": 3600,
+  "reachKm": 155,
+  "tight": true,
+  "mountainCost": 4,
+  "riverCost": 2,
+  "island": 4,
+  "minCells": 15
+ },
+ "sides": [
+  {
+   "id": "makedonien",
+   "name": "Makedonien",
+   "colour": "#2f62b8",
+   "leader": "König Alexander III.; Antipater in Pella; Parmenion",
+   "human": true
+  },
+  {
+   "id": "flotte",
+   "name": "Memnon und Sparta",
+   "colour": "#2f8f8b",
+   "leader": "Memnon von Rhodos; König Agis III. von Sparta",
+   "human": false
+  },
+  {
+   "id": "dareios",
+   "name": "Dareios III.",
+   "colour": "#7b4fae",
+   "leader": "Großkönig Dareios III.",
+   "human": false
+  },
+  {
+   "id": "aegypten",
+   "name": "Satrapie Ägypten",
+   "colour": "#d9a52c",
+   "leader": "Satrap Sabakes; nach ihm Mazakes; Batis in Gaza",
+   "human": false
+  },
+  {
+   "id": "bessos",
+   "name": "Bessos und der Osten",
+   "colour": "#a8322b",
+   "leader": "Bessos, Satrap von Baktrien; Barsaentes; Satibarzanes; Spitamenes",
+   "human": false
+  },
+  {
+   "id": "poros",
+   "name": "Poros und der Pandschab",
+   "colour": "#d9793a",
+   "leader": "König Poros; Abisares",
+   "human": false
+  },
+  {
+   "id": "neutral",
+   "name": "Unabhängige",
+   "colour": "#8a8478",
+   "leader": "",
+   "human": false,
+   "neutral": true
+  }
+ ],
+ "groups": [
+  {
+   "id": "babylon",
+   "name": "Babylon",
+   "bonus": 5
+  },
+  {
+   "id": "baktra",
+   "name": "Baktra",
+   "bonus": 5
+  },
+  {
+   "id": "pella",
+   "name": "Pella",
+   "bonus": 2
+  },
+  {
+   "id": "athen",
+   "name": "Athen",
+   "bonus": 1
+  },
+  {
+   "id": "sardes",
+   "name": "Sardes",
+   "bonus": 2
+  },
+  {
+   "id": "halikarnassos",
+   "name": "Halikarnassos",
+   "bonus": 2
+  },
+  {
+   "id": "tyros",
+   "name": "Tyros",
+   "bonus": 1
+  },
+  {
+   "id": "memphis",
+   "name": "Memphis",
+   "bonus": 2
+  },
+  {
+   "id": "susa",
+   "name": "Susa",
+   "bonus": 2
+  },
+  {
+   "id": "persepolis",
+   "name": "Persepolis",
+   "bonus": 2
+  },
+  {
+   "id": "ekbatana",
+   "name": "Ekbatana",
+   "bonus": 2
+  },
+  {
+   "id": "taxila",
+   "name": "Taxila",
+   "bonus": 2
+  },
+  {
+   "id": "poros",
+   "name": "Königssitz des Poros",
+   "bonus": 2
+  },
+  {
+   "id": "hellas",
+   "name": "Griechenland und Epirus",
+   "bonus": 2
+  },
+  {
+   "id": "thrakien",
+   "name": "Thrakien und Donau",
+   "bonus": 2
+  },
+  {
+   "id": "westasien",
+   "name": "Westliches Kleinasien und Zypern",
+   "bonus": 3,
+   "split": true
+  },
+  {
+   "id": "ostanatolien",
+   "name": "Armenien und Pontos",
+   "bonus": 2
+  },
+  {
+   "id": "levante",
+   "name": "Syrien und Mesopotamien",
+   "bonus": 3
+  },
+  {
+   "id": "aegypten",
+   "name": "Ägypten",
+   "bonus": 3
+  },
+  {
+   "id": "medien",
+   "name": "Medien",
+   "bonus": 2
+  },
+  {
+   "id": "persis",
+   "name": "Persis und der Golf",
+   "bonus": 2,
+   "split": true
+  },
+  {
+   "id": "ariana",
+   "name": "Ariana",
+   "bonus": 3
+  },
+  {
+   "id": "sogdien",
+   "name": "Baktrien und Sogdien",
+   "bonus": 3
+  },
+  {
+   "id": "indien",
+   "name": "Am Indus",
+   "bonus": 3
+  }
+ ],
+ "regions": [
+  {
+   "id": "babylon_west",
+   "name": "Babylon, Weststadt",
+   "lon": 44.3,
+   "lat": 32.5,
+   "group": "babylon",
+   "holder": "dareios",
+   "strength": 3,
+   "note": "Die Neustadt am rechten Ufer des Euphrat.",
+   "city": "orient"
+  },
+  {
+   "id": "babylon_ost",
+   "name": "Babylon, Oststadt",
+   "lon": 44.6,
+   "lat": 32.5,
+   "group": "babylon",
+   "holder": "dareios",
+   "strength": 5,
+   "note": "Die Altstadt mit Esagila und den Palästen; hier starb Alexander im Juni 323 v. Chr.",
+   "city": "orient"
+  },
+  {
+   "id": "baktra_burg",
+   "name": "Baktra, Zitadelle",
+   "lon": 66.75,
+   "lat": 36.75,
+   "group": "baktra",
+   "holder": "bessos",
+   "strength": 11,
+   "note": "Die Burg der Hauptstadt von Baktrien; Satrap war Bessos, ein Verwandter des Großkönigs.",
+   "city": "persien"
+  },
+  {
+   "id": "baktra_stadt",
+   "name": "Baktra, Unterstadt",
+   "lon": 67.05,
+   "lat": 36.75,
+   "group": "baktra",
+   "holder": "bessos",
+   "strength": 8,
+   "note": "Die Stadt am Balchfluss; in Baktra nahm Bessos 330 v. Chr. die Tracht des Großkönigs an.",
+   "city": "persien"
+  },
+  {
+   "id": "pella",
+   "name": "Pella",
+   "lon": 22.5,
+   "lat": 40.75,
+   "group": "pella",
+   "holder": "makedonien",
+   "strength": 11,
+   "note": "Residenz der makedonischen Könige; Antipater blieb als Statthalter zurück.",
+   "city": "hellas"
+  },
+  {
+   "id": "athen",
+   "name": "Athen",
+   "lon": 23.6,
+   "lat": 38.35,
+   "group": "athen",
+   "holder": "makedonien",
+   "strength": 5,
+   "note": "Mitglied des Korinthischen Bundes, dem Alexander vorstand; zwanzig Schiffe aus Athen fuhren mit seiner Flotte.",
+   "city": "hellas",
+   "cityRadius": 3.8
+  },
+  {
+   "id": "sardes",
+   "name": "Sardes",
+   "lon": 28.8,
+   "lat": 38.95,
+   "group": "sardes",
+   "holder": "makedonien",
+   "strength": 10,
+   "note": "Satrapensitz Lydiens und Anfang der Königsstraße; der Befehlshaber Mithrenes übergab Burg und Schatz kampflos.",
+   "city": "persien",
+   "cityRadius": 3.8
+  },
+  {
+   "id": "halikarnassos",
+   "name": "Halikarnassos",
+   "lon": 28.05,
+   "lat": 37.05,
+   "group": "halikarnassos",
+   "holder": "flotte",
+   "strength": 20,
+   "note": "Hauptstadt Kariens; Memnon verteidigte sie im Herbst 334 v. Chr. und zündete sie beim Abzug an.",
+   "city": "hellas",
+   "cityRadius": 3.8
+  },
+  {
+   "id": "tyros",
+   "name": "Tyros",
+   "lon": 35.5,
+   "lat": 33.3,
+   "group": "tyros",
+   "holder": "dareios",
+   "strength": 5,
+   "note": "Phönizische Inselstadt; Alexander belagerte sie 332 v. Chr. sieben Monate lang.",
+   "city": "orient",
+   "cityRadius": 4.0
+  },
+  {
+   "id": "memphis",
+   "name": "Memphis",
+   "lon": 31.1,
+   "lat": 29.6,
+   "group": "memphis",
+   "holder": "aegypten",
+   "strength": 7,
+   "note": "Sitz des persischen Satrapen; Alexander opferte hier dem Apis.",
+   "city": "aegypten"
+  },
+  {
+   "id": "susa",
+   "name": "Susa",
+   "lon": 48.2,
+   "lat": 32.1,
+   "group": "susa",
+   "holder": "dareios",
+   "strength": 5,
+   "note": "Residenz der Großkönige und Ziel der Königsstraße; hier lagen fünfzigtausend Talente Silber.",
+   "city": "persien"
+  },
+  {
+   "id": "persepolis",
+   "name": "Persepolis",
+   "lon": 53.0,
+   "lat": 30.0,
+   "group": "persepolis",
+   "holder": "dareios",
+   "strength": 4,
+   "note": "Palaststadt der Perserkönige; Alexander ließ den Palast 330 v. Chr. niederbrennen.",
+   "city": "persien"
+  },
+  {
+   "id": "ekbatana",
+   "name": "Ekbatana",
+   "lon": 48.6,
+   "lat": 34.9,
+   "group": "ekbatana",
+   "holder": "dareios",
+   "strength": 4,
+   "note": "Hauptstadt Mediens; hierhin floh Dareios nach Gaugamela.",
+   "city": "persien"
+  },
+  {
+   "id": "taxila",
+   "name": "Taxila",
+   "lon": 72.7,
+   "lat": 33.8,
+   "group": "taxila",
+   "holder": "neutral",
+   "strength": 6,
+   "note": "Große Stadt zwischen Indus und Hydaspes; ihr Fürst kam Alexander mit Geschenken und Elefanten entgegen.",
+   "city": "indien",
+   "cityRadius": 4.2
+  },
+  {
+   "id": "poros",
+   "name": "Königssitz des Poros",
+   "lon": 74.1,
+   "lat": 32.3,
+   "group": "poros",
+   "holder": "poros",
+   "strength": 12,
+   "note": "Land zwischen Hydaspes und Akesines; der Name der Hauptstadt ist nicht überliefert.",
+   "city": "indien",
+   "cityRadius": 4.2
+  },
+  {
+   "id": "epirus",
+   "name": "Epirus",
+   "lon": 20.7,
+   "lat": 39.9,
+   "group": "hellas",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Reich des Alexander von Epirus, der 334 v. Chr. nach Italien übersetzte.",
+   "weight": 1.3
+  },
+  {
+   "id": "thessalien",
+   "name": "Thessalien",
+   "lon": 22.3,
+   "lat": 39.5,
+   "group": "hellas",
+   "holder": "makedonien",
+   "strength": 5,
+   "note": "Thessaliens Reiter kämpften auf Alexanders linkem Flügel.",
+   "weight": 1.7
+  },
+  {
+   "id": "aetolien",
+   "name": "Ätolien",
+   "lon": 21.5,
+   "lat": 38.6,
+   "group": "hellas",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Bergland im Westen; seine Bewohner waren mit Makedonien uneins.",
+   "weight": 2.0
+  },
+  {
+   "id": "sparta",
+   "name": "Peloponnes (Sparta)",
+   "lon": 22.2,
+   "lat": 37.3,
+   "group": "hellas",
+   "holder": "flotte",
+   "strength": 20,
+   "note": "Sparta blieb dem Korinthischen Bund fern; König Agis III. nahm persisches Geld.",
+   "weight": 2.0
+  },
+  {
+   "id": "illyrien",
+   "name": "Illyrien",
+   "lon": 20.6,
+   "lat": 41.9,
+   "group": "thrakien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Alexander schlug die Illyrer unter Kleitos und Glaukias 335 v. Chr."
+  },
+  {
+   "id": "paionien",
+   "name": "Paionien",
+   "lon": 22.4,
+   "lat": 41.9,
+   "group": "thrakien",
+   "holder": "makedonien",
+   "strength": 4,
+   "note": "Leichte Reiter aus Paionien ritten Alexanders Heer voraus."
+  },
+  {
+   "id": "triballer",
+   "name": "Triballer",
+   "lon": 23.4,
+   "lat": 43.5,
+   "group": "thrakien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "König Syrmos floh 335 v. Chr. vor Alexander auf eine Donauinsel."
+  },
+  {
+   "id": "odrysen",
+   "name": "Odrysen",
+   "lon": 26.0,
+   "lat": 42.5,
+   "group": "thrakien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Thrakisches Königtum im Hebrostal, seit Philipp II. unter makedonischer Oberhoheit."
+  },
+  {
+   "id": "geten",
+   "name": "Geten",
+   "lon": 27.3,
+   "lat": 43.9,
+   "group": "thrakien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Volk an der unteren Donau; Alexander überquerte den Strom 335 v. Chr. und zerstörte ihre Stadt.",
+   "points": [
+    [
+     26.1,
+     44.0
+    ]
+   ]
+  },
+  {
+   "id": "thrakien",
+   "name": "Thrakische Küste",
+   "lon": 25.4,
+   "lat": 41.2,
+   "group": "thrakien",
+   "holder": "makedonien",
+   "strength": 5,
+   "note": "Küstenland mit den Goldgruben am Pangaion; der Weg des Heeres zum Hellespont."
+  },
+  {
+   "id": "zypern",
+   "name": "Zypern",
+   "lon": 33.1,
+   "lat": 35.0,
+   "group": "westasien",
+   "holder": "flotte",
+   "strength": 9,
+   "note": "Stadtkönigtümer, die dem Großkönig Schiffe stellten und 332 v. Chr. zu Alexander übergingen.",
+   "points": [
+    [
+     33.6,
+     35.2
+    ],
+    [
+     32.7,
+     34.9
+    ]
+   ],
+   "weight": 2.0
+  },
+  {
+   "id": "troas",
+   "name": "Troas und Ionien",
+   "lon": 27.4,
+   "lat": 40.1,
+   "group": "westasien",
+   "holder": "makedonien",
+   "strength": 9,
+   "note": "Hier landete Alexander 334 v. Chr. und siegte am Granikos.",
+   "points": [
+    [
+     27.2,
+     38.35
+    ]
+   ]
+  },
+  {
+   "id": "lykien",
+   "name": "Lykien",
+   "lon": 29.7,
+   "lat": 36.7,
+   "group": "westasien",
+   "holder": "flotte",
+   "strength": 11,
+   "note": "Küstenstädte und Burgen; Alexander zog im Winter 334/333 v. Chr. hindurch.",
+   "weight": 2.0
+  },
+  {
+   "id": "pamphylien",
+   "name": "Pamphylien",
+   "lon": 31.4,
+   "lat": 37.1,
+   "group": "westasien",
+   "holder": "flotte",
+   "strength": 9,
+   "note": "Küstenebene mit Side und Aspendos.",
+   "weight": 1.6
+  },
+  {
+   "id": "kelainai",
+   "name": "Kelainai",
+   "lon": 30.4,
+   "lat": 38.3,
+   "group": "westasien",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Burg im Süden Phrygiens, von Karern und griechischen Söldnern gehalten.",
+   "weight": 1.3
+  },
+  {
+   "id": "gordion",
+   "name": "Gordion",
+   "lon": 31.8,
+   "lat": 39.6,
+   "group": "westasien",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Alte Hauptstadt Phrygiens mit dem berühmten Knoten."
+  },
+  {
+   "id": "bithynien",
+   "name": "Bithynien",
+   "lon": 30.6,
+   "lat": 40.8,
+   "group": "westasien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Unter dem Fürsten Bas blieb es selbständig."
+  },
+  {
+   "id": "paphlagonien",
+   "name": "Paphlagonien",
+   "lon": 33.7,
+   "lat": 41.2,
+   "group": "westasien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Bergland am Schwarzen Meer, das nur lose zum Perserreich gehörte."
+  },
+  {
+   "id": "kappadokien",
+   "name": "Kappadokien",
+   "lon": 35.2,
+   "lat": 39.1,
+   "group": "ostanatolien",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Satrapie, durch die die Königsstraße führte; nach 333 hielt sich dort Ariarathes."
+  },
+  {
+   "id": "sinope",
+   "name": "Sinope und Pontos",
+   "lon": 36.8,
+   "lat": 40.9,
+   "group": "ostanatolien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Griechische Hafenstädte an der Südküste des Schwarzen Meers."
+  },
+  {
+   "id": "kilikien",
+   "name": "Kilikien",
+   "lon": 34.4,
+   "lat": 36.9,
+   "group": "ostanatolien",
+   "holder": "dareios",
+   "strength": 3,
+   "note": "Ebene hinter der Kilikischen Pforte; hier lag Alexander 333 v. Chr. krank.",
+   "weight": 1.4
+  },
+  {
+   "id": "kleinarmenien",
+   "name": "Westarmenien",
+   "lon": 39.9,
+   "lat": 39.6,
+   "group": "ostanatolien",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Hochland am oberen Euphrat.",
+   "points": [
+    [
+     38.0,
+     39.0
+    ]
+   ]
+  },
+  {
+   "id": "armenien",
+   "name": "Armenien",
+   "lon": 43.0,
+   "lat": 39.3,
+   "group": "ostanatolien",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Satrapie des Orontes, der bei Gaugamela die Armenier führte.",
+   "points": [
+    [
+     44.8,
+     39.0
+    ]
+   ]
+  },
+  {
+   "id": "kolchis",
+   "name": "Kolchis",
+   "lon": 42.0,
+   "lat": 42.0,
+   "group": "ostanatolien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Land am Phasis, dem Großkönig nur lose verbunden."
+  },
+  {
+   "id": "syrien",
+   "name": "Nordsyrien",
+   "lon": 36.9,
+   "lat": 36.0,
+   "group": "levante",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Land zwischen Amanos und Euphrat; bei Issos verlor Dareios seine erste Schlacht."
+  },
+  {
+   "id": "damaskus",
+   "name": "Damaskus",
+   "lon": 37.0,
+   "lat": 33.8,
+   "group": "levante",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Hierhin schickte Dareios vor Issos Schatz und Gefolge.",
+   "points": [
+    [
+     36.0,
+     32.3
+    ]
+   ]
+  },
+  {
+   "id": "thapsakos",
+   "name": "Thapsakos",
+   "lon": 39.6,
+   "lat": 36.2,
+   "group": "levante",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Euphratübergang; die genaue Lage ist unbekannt."
+  },
+  {
+   "id": "nisibis",
+   "name": "Nisibis",
+   "lon": 41.6,
+   "lat": 37.2,
+   "group": "levante",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Nordmesopotamien; Alexander wählte 331 v. Chr. diesen kühleren Weg."
+  },
+  {
+   "id": "arbela",
+   "name": "Arbela",
+   "lon": 44.0,
+   "lat": 36.0,
+   "group": "levante",
+   "holder": "dareios",
+   "strength": 3,
+   "note": "Bei Gaugamela, westlich der Stadt, fiel 331 v. Chr. die Entscheidung."
+  },
+  {
+   "id": "sittakene",
+   "name": "Sittakene",
+   "lon": 44.5,
+   "lat": 34.0,
+   "group": "levante",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Land am Tigris zwischen Babylon und Medien.",
+   "points": [
+    [
+     46.3,
+     34.2
+    ]
+   ]
+  },
+  {
+   "id": "gaza",
+   "name": "Gaza",
+   "lon": 34.8,
+   "lat": 31.1,
+   "group": "aegypten",
+   "holder": "aegypten",
+   "strength": 4,
+   "note": "Der Kommandant Batis hielt die Stadt 332 v. Chr. mit arabischen Söldnern gegen Alexander und starb dabei."
+  },
+  {
+   "id": "sinai",
+   "name": "Sinai",
+   "lon": 33.7,
+   "lat": 29.8,
+   "group": "aegypten",
+   "holder": "aegypten",
+   "strength": 1,
+   "note": "Wüste zwischen Gaza und der Grenzfestung Pelusion."
+  },
+  {
+   "id": "delta",
+   "name": "Nildelta",
+   "lon": 31.2,
+   "lat": 31.0,
+   "group": "aegypten",
+   "holder": "aegypten",
+   "strength": 3,
+   "note": "Fruchtland mit der griechischen Handelsstadt Naukratis.",
+   "weight": 1.3
+  },
+  {
+   "id": "thebais",
+   "name": "Oberägypten",
+   "lon": 32.0,
+   "lat": 26.8,
+   "group": "aegypten",
+   "holder": "aegypten",
+   "strength": 3,
+   "note": "Das Land um Theben am oberen Nil.",
+   "points": [
+    [
+     31.0,
+     28.5
+    ],
+    [
+     29.3,
+     28.3
+    ]
+   ]
+  },
+  {
+   "id": "siwa",
+   "name": "Siwa",
+   "lon": 26.6,
+   "lat": 29.9,
+   "group": "aegypten",
+   "holder": "aegypten",
+   "strength": 1,
+   "note": "Oase mit dem Orakel des Ammon, das Alexander 331 v. Chr. befragte.",
+   "points": [
+    [
+     28.9,
+     30.4
+    ]
+   ]
+  },
+  {
+   "id": "atropatene",
+   "name": "Nordmedien",
+   "lon": 46.7,
+   "lat": 37.6,
+   "group": "medien",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Atropates führte die Meder bei Gaugamela; später trug das Land seinen Namen."
+  },
+  {
+   "id": "kadusier",
+   "name": "Kadusier",
+   "lon": 49.2,
+   "lat": 37.3,
+   "group": "medien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Bergvolk am Südwestufer des Kaspischen Meers."
+  },
+  {
+   "id": "rhagai",
+   "name": "Rhagai",
+   "lon": 51.6,
+   "lat": 35.3,
+   "group": "medien",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Letzte Station vor den Kaspischen Toren."
+  },
+  {
+   "id": "hyrkanien",
+   "name": "Hyrkanien",
+   "lon": 54.2,
+   "lat": 37.0,
+   "group": "medien",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Waldland am Kaspischen Meer unter dem Satrapen Phrataphernes."
+  },
+  {
+   "id": "parthien",
+   "name": "Parthien",
+   "lon": 56.5,
+   "lat": 35.9,
+   "group": "medien",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Hier wurde Dareios im Sommer 330 v. Chr. von Bessos und seinen Helfern ermordet.",
+   "points": [
+    [
+     58.4,
+     36.0
+    ]
+   ],
+   "weight": 0.65
+  },
+  {
+   "id": "meerland",
+   "name": "Euphratmündung",
+   "lon": 46.6,
+   "lat": 31.0,
+   "group": "persis",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Marschland am Persischen Golf.",
+   "points": [
+    [
+     45.2,
+     31.3
+    ],
+    [
+     47.4,
+     31.2
+    ]
+   ]
+  },
+  {
+   "id": "uxier",
+   "name": "Uxier",
+   "lon": 49.9,
+   "lat": 31.6,
+   "group": "persis",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Bergvolk, das sogar vom Großkönig Wegegeld nahm."
+  },
+  {
+   "id": "paraitakene",
+   "name": "Paraitakene",
+   "lon": 51.9,
+   "lat": 32.7,
+   "group": "persis",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Hochland zwischen Persis und Medien."
+  },
+  {
+   "id": "persischekueste",
+   "name": "Persische Küste",
+   "lon": 51.6,
+   "lat": 28.8,
+   "group": "persis",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Heiße Küste, an der Nearchos 325/324 v. Chr. entlangfuhr."
+  },
+  {
+   "id": "karmanien",
+   "name": "Karmanien",
+   "lon": 56.8,
+   "lat": 30.4,
+   "group": "persis",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Hier traf Alexander nach dem Marsch durch Gedrosien wieder auf Nearchos.",
+   "points": [
+    [
+     55.2,
+     29.5
+    ]
+   ],
+   "weight": 0.65
+  },
+  {
+   "id": "harmozia",
+   "name": "Harmozia",
+   "lon": 57.2,
+   "lat": 27.4,
+   "group": "persis",
+   "holder": "dareios",
+   "strength": 2,
+   "note": "Landeplatz der Flotte an der Meerenge des Persischen Golfs.",
+   "points": [
+    [
+     57.5,
+     28.5
+    ]
+   ],
+   "weight": 0.8
+  },
+  {
+   "id": "areia",
+   "name": "Areia",
+   "lon": 62.2,
+   "lat": 34.4,
+   "group": "ariana",
+   "holder": "bessos",
+   "strength": 6,
+   "note": "Satrap Satibarzanes ergab sich, fiel ab und starb im Kampf.",
+   "points": [
+    [
+     61.2,
+     35.4
+    ],
+    [
+     64.0,
+     34.4
+    ]
+   ],
+   "weight": 0.65
+  },
+  {
+   "id": "drangiane",
+   "name": "Drangiane",
+   "lon": 61.6,
+   "lat": 31.4,
+   "group": "ariana",
+   "holder": "bessos",
+   "strength": 5,
+   "note": "Land am Hamunsee; hier ließ Alexander Philotas hinrichten.",
+   "points": [
+    [
+     60.4,
+     30.8
+    ]
+   ],
+   "weight": 0.6
+  },
+  {
+   "id": "arachosien",
+   "name": "Arachosien",
+   "lon": 65.7,
+   "lat": 31.6,
+   "group": "ariana",
+   "holder": "bessos",
+   "strength": 6,
+   "note": "Satrapie des Barsaentes, der an Dareios' Ermordung beteiligt war.",
+   "points": [
+    [
+     67.3,
+     32.6
+    ],
+    [
+     67.3,
+     30.6
+    ]
+   ],
+   "weight": 0.65
+  },
+  {
+   "id": "paropamisaden",
+   "name": "Paropamisaden",
+   "lon": 69.0,
+   "lat": 34.5,
+   "group": "ariana",
+   "holder": "bessos",
+   "strength": 5,
+   "note": "Täler am Südfuß des Hindukusch.",
+   "points": [
+    [
+     67.3,
+     34.3
+    ]
+   ]
+  },
+  {
+   "id": "gedrosien",
+   "name": "Gedrosien",
+   "lon": 62.5,
+   "lat": 26.8,
+   "group": "ariana",
+   "holder": "neutral",
+   "strength": 2,
+   "note": "Wüste am Ozean, in der Alexanders Heer 325 v. Chr. schwere Verluste erlitt.",
+   "points": [
+    [
+     64.0,
+     26.6
+    ]
+   ],
+   "weight": 0.65
+  },
+  {
+   "id": "oreiten",
+   "name": "Oreiten",
+   "lon": 66.0,
+   "lat": 26.3,
+   "group": "ariana",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Küstenvolk westlich des Indus."
+  },
+  {
+   "id": "margiana",
+   "name": "Margiana",
+   "lon": 62.0,
+   "lat": 37.6,
+   "group": "sogdien",
+   "holder": "bessos",
+   "strength": 5,
+   "note": "Oase am Margos, dem heutigen Murgab.",
+   "points": [
+    [
+     60.4,
+     37.3
+    ]
+   ],
+   "weight": 0.8
+  },
+  {
+   "id": "ostbaktrien",
+   "name": "Ostbaktrien",
+   "lon": 69.7,
+   "lat": 37.3,
+   "group": "sogdien",
+   "holder": "bessos",
+   "strength": 5,
+   "note": "Bergland am oberen Oxos.",
+   "points": [
+    [
+     70.8,
+     38.1
+    ],
+    [
+     68.4,
+     37.5
+    ]
+   ]
+  },
+  {
+   "id": "marakanda",
+   "name": "Marakanda",
+   "lon": 66.8,
+   "lat": 39.4,
+   "group": "sogdien",
+   "holder": "bessos",
+   "strength": 8,
+   "note": "Hauptort Sogdiens, heute Samarkand; Spitamenes belagerte hier 329 v. Chr. die makedonische Besatzung.",
+   "points": [
+    [
+     66.8,
+     38.5
+    ]
+   ]
+  },
+  {
+   "id": "nautaka",
+   "name": "Westsogdien",
+   "lon": 64.3,
+   "lat": 39.6,
+   "group": "sogdien",
+   "holder": "bessos",
+   "strength": 5,
+   "note": "Oasen zwischen Oxos und Wüste; 329 v. Chr. wich Bessos über den Oxos nach Sogdien aus."
+  },
+  {
+   "id": "kyropolis",
+   "name": "Kyropolis",
+   "lon": 69.4,
+   "lat": 40.3,
+   "group": "sogdien",
+   "holder": "bessos",
+   "strength": 6,
+   "note": "Größte der sieben Festungen am Iaxartes, die 329 v. Chr. fielen.",
+   "points": [
+    [
+     68.4,
+     39.9
+    ]
+   ]
+  },
+  {
+   "id": "choresmien",
+   "name": "Choresmien",
+   "lon": 60.4,
+   "lat": 42.0,
+   "group": "sogdien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Eigenes Königtum am unteren Oxos; Pharasmanes bot Alexander ein Bündnis an.",
+   "points": [
+    [
+     61.5,
+     40.6
+    ]
+   ]
+  },
+  {
+   "id": "massageten",
+   "name": "Massageten",
+   "lon": 64.6,
+   "lat": 42.0,
+   "group": "sogdien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Nomaden, zu denen Spitamenes floh und die ihn töteten.",
+   "points": [
+    [
+     66.4,
+     41.4
+    ]
+   ]
+  },
+  {
+   "id": "saken",
+   "name": "Saken",
+   "lon": 72.6,
+   "lat": 40.3,
+   "group": "sogdien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Berittene Bogenschützen jenseits des Iaxartes, mit Dareios verbündet.",
+   "points": [
+    [
+     71.5,
+     39.8
+    ]
+   ]
+  },
+  {
+   "id": "gandhara",
+   "name": "Gandhara",
+   "lon": 71.0,
+   "lat": 34.0,
+   "group": "indien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Land um Peukelaotis am Kabulfluss."
+  },
+  {
+   "id": "assakener",
+   "name": "Assakener",
+   "lon": 72.3,
+   "lat": 35.2,
+   "group": "indien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Bergvolk im Swattal mit den Burgen Massaga und Aornos."
+  },
+  {
+   "id": "abisares",
+   "name": "Reich des Abisares",
+   "lon": 74.3,
+   "lat": 34.2,
+   "group": "indien",
+   "holder": "poros",
+   "strength": 5,
+   "note": "Fürst im Bergland von Kaschmir; er wollte Poros Hilfe schicken.",
+   "points": [
+    [
+     74.2,
+     33.2
+    ]
+   ]
+  },
+  {
+   "id": "kathaier",
+   "name": "Kathaier",
+   "lon": 75.9,
+   "lat": 31.2,
+   "group": "indien",
+   "holder": "poros",
+   "strength": 5,
+   "note": "Freies Volk; seine Stadt Sangala wurde 326 v. Chr. dem Erdboden gleichgemacht."
+  },
+  {
+   "id": "oxydraker",
+   "name": "Oxydraker",
+   "lon": 73.7,
+   "lat": 30.1,
+   "group": "indien",
+   "holder": "poros",
+   "strength": 4,
+   "note": "Volk zwischen den Strömen, mit den Mallern gegen Alexander verabredet.",
+   "points": [
+    [
+     73.0,
+     30.9
+    ]
+   ]
+  },
+  {
+   "id": "maller",
+   "name": "Maller",
+   "lon": 71.6,
+   "lat": 30.3,
+   "group": "indien",
+   "holder": "poros",
+   "strength": 6,
+   "note": "Bei ihrer Stadt wurde Alexander 326/325 v. Chr. lebensgefährlich verwundet.",
+   "points": [
+    [
+     72.7,
+     31.6
+    ]
+   ]
+  },
+  {
+   "id": "musikanos",
+   "name": "Musikanos",
+   "lon": 69.0,
+   "lat": 27.9,
+   "group": "indien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Reicher Fürst am unteren Indus, der sich unterwarf, abfiel und hingerichtet wurde.",
+   "points": [
+    [
+     68.4,
+     29.1
+    ]
+   ]
+  },
+  {
+   "id": "pattala",
+   "name": "Pattala",
+   "lon": 68.6,
+   "lat": 25.2,
+   "group": "indien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Stadt an der Spitze des Indusdeltas; Alexander ließ hier Burg und Hafen bauen."
+  }
+ ],
+ "borders": [
+  {
+   "a": "babylon_west",
+   "b": "babylon_ost"
+  },
+  {
+   "a": "babylon_west",
+   "b": "sittakene"
+  },
+  {
+   "a": "babylon_west",
+   "b": "meerland"
+  },
+  {
+   "a": "babylon_ost",
+   "b": "sittakene"
+  },
+  {
+   "a": "babylon_ost",
+   "b": "meerland"
+  },
+  {
+   "a": "baktra_burg",
+   "b": "baktra_stadt"
+  },
+  {
+   "a": "baktra_burg",
+   "b": "paropamisaden",
+   "note": "Pässe bei Bamijan"
+  },
+  {
+   "a": "baktra_burg",
+   "b": "marakanda",
+   "note": "Oxosfähre"
+  },
+  {
+   "a": "baktra_stadt",
+   "b": "paropamisaden",
+   "note": "Chawak-Pass über den Hindukusch"
+  },
+  {
+   "a": "baktra_stadt",
+   "b": "ostbaktrien"
+  },
+  {
+   "a": "baktra_stadt",
+   "b": "marakanda",
+   "note": "Oxosfähre"
+  },
+  {
+   "a": "pella",
+   "b": "epirus"
+  },
+  {
+   "a": "pella",
+   "b": "thessalien"
+  },
+  {
+   "a": "pella",
+   "b": "paionien"
+  },
+  {
+   "a": "athen",
+   "b": "thessalien",
+   "note": "Thermopylen"
+  },
+  {
+   "a": "athen",
+   "b": "aetolien"
+  },
+  {
+   "a": "athen",
+   "b": "sparta",
+   "note": "Isthmos von Korinth"
+  },
+  {
+   "a": "sardes",
+   "b": "troas"
+  },
+  {
+   "a": "sardes",
+   "b": "lykien"
+  },
+  {
+   "a": "sardes",
+   "b": "kelainai"
+  },
+  {
+   "a": "sardes",
+   "b": "bithynien"
+  },
+  {
+   "a": "halikarnassos",
+   "b": "troas"
+  },
+  {
+   "a": "halikarnassos",
+   "b": "lykien"
+  },
+  {
+   "a": "tyros",
+   "b": "damaskus",
+   "note": "Weg durch den Libanon"
+  },
+  {
+   "a": "memphis",
+   "b": "sinai"
+  },
+  {
+   "a": "memphis",
+   "b": "delta"
+  },
+  {
+   "a": "memphis",
+   "b": "thebais"
+  },
+  {
+   "a": "memphis",
+   "b": "siwa"
+  },
+  {
+   "a": "susa",
+   "b": "sittakene"
+  },
+  {
+   "a": "susa",
+   "b": "meerland"
+  },
+  {
+   "a": "susa",
+   "b": "uxier"
+  },
+  {
+   "a": "persepolis",
+   "b": "uxier",
+   "note": "Persische Tore"
+  },
+  {
+   "a": "persepolis",
+   "b": "paraitakene",
+   "note": "Straße nach Ekbatana"
+  },
+  {
+   "a": "persepolis",
+   "b": "persischekueste"
+  },
+  {
+   "a": "persepolis",
+   "b": "karmanien"
+  },
+  {
+   "a": "ekbatana",
+   "b": "sittakene",
+   "note": "Zagrosstraße bei Bisutun"
+  },
+  {
+   "a": "ekbatana",
+   "b": "kadusier"
+  },
+  {
+   "a": "ekbatana",
+   "b": "rhagai"
+  },
+  {
+   "a": "taxila",
+   "b": "gandhara",
+   "note": "Indusbrücke bei Ohind"
+  },
+  {
+   "a": "taxila",
+   "b": "assakener"
+  },
+  {
+   "a": "taxila",
+   "b": "abisares"
+  },
+  {
+   "a": "taxila",
+   "b": "maller"
+  },
+  {
+   "a": "taxila",
+   "b": "poros",
+   "note": "Hydaspes, wo Poros wartete"
+  },
+  {
+   "a": "poros",
+   "b": "abisares"
+  },
+  {
+   "a": "poros",
+   "b": "kathaier"
+  },
+  {
+   "a": "poros",
+   "b": "oxydraker"
+  },
+  {
+   "a": "epirus",
+   "b": "aetolien"
+  },
+  {
+   "a": "epirus",
+   "b": "illyrien"
+  },
+  {
+   "a": "thessalien",
+   "b": "aetolien"
+  },
+  {
+   "a": "aetolien",
+   "b": "sparta"
+  },
+  {
+   "a": "illyrien",
+   "b": "paionien"
+  },
+  {
+   "a": "paionien",
+   "b": "thrakien"
+  },
+  {
+   "a": "triballer",
+   "b": "odrysen"
+  },
+  {
+   "a": "triballer",
+   "b": "geten",
+   "note": "Donauufer"
+  },
+  {
+   "a": "odrysen",
+   "b": "geten"
+  },
+  {
+   "a": "odrysen",
+   "b": "thrakien"
+  },
+  {
+   "a": "odrysen",
+   "b": "troas",
+   "note": "Bosporus"
+  },
+  {
+   "a": "thrakien",
+   "b": "troas",
+   "note": "Hellespont zwischen Sestos und Abydos"
+  },
+  {
+   "a": "troas",
+   "b": "bithynien"
+  },
+  {
+   "a": "lykien",
+   "b": "pamphylien"
+  },
+  {
+   "a": "pamphylien",
+   "b": "kelainai",
+   "note": "Alexanders Weg über Sagalassos"
+  },
+  {
+   "a": "pamphylien",
+   "b": "kilikien",
+   "note": "Küstenpfad des Rauen Kilikien"
+  },
+  {
+   "a": "kelainai",
+   "b": "gordion"
+  },
+  {
+   "a": "kelainai",
+   "b": "bithynien"
+  },
+  {
+   "a": "gordion",
+   "b": "bithynien"
+  },
+  {
+   "a": "gordion",
+   "b": "paphlagonien"
+  },
+  {
+   "a": "gordion",
+   "b": "kappadokien"
+  },
+  {
+   "a": "gordion",
+   "b": "kilikien"
+  },
+  {
+   "a": "bithynien",
+   "b": "paphlagonien"
+  },
+  {
+   "a": "paphlagonien",
+   "b": "sinope"
+  },
+  {
+   "a": "kappadokien",
+   "b": "sinope"
+  },
+  {
+   "a": "kappadokien",
+   "b": "kilikien",
+   "note": "Kilikische Pforte"
+  },
+  {
+   "a": "kappadokien",
+   "b": "kleinarmenien"
+  },
+  {
+   "a": "kilikien",
+   "b": "syrien",
+   "note": "Syrische Pforte und Issos"
+  },
+  {
+   "a": "kleinarmenien",
+   "b": "armenien"
+  },
+  {
+   "a": "kleinarmenien",
+   "b": "kolchis"
+  },
+  {
+   "a": "kleinarmenien",
+   "b": "nisibis"
+  },
+  {
+   "a": "armenien",
+   "b": "kolchis"
+  },
+  {
+   "a": "armenien",
+   "b": "arbela"
+  },
+  {
+   "a": "armenien",
+   "b": "atropatene"
+  },
+  {
+   "a": "syrien",
+   "b": "damaskus"
+  },
+  {
+   "a": "syrien",
+   "b": "thapsakos"
+  },
+  {
+   "a": "damaskus",
+   "b": "gaza"
+  },
+  {
+   "a": "thapsakos",
+   "b": "nisibis"
+  },
+  {
+   "a": "nisibis",
+   "b": "arbela"
+  },
+  {
+   "a": "arbela",
+   "b": "sittakene"
+  },
+  {
+   "a": "sittakene",
+   "b": "atropatene"
+  },
+  {
+   "a": "sittakene",
+   "b": "meerland"
+  },
+  {
+   "a": "sittakene",
+   "b": "uxier"
+  },
+  {
+   "a": "gaza",
+   "b": "sinai"
+  },
+  {
+   "a": "sinai",
+   "b": "delta",
+   "note": "Pelusion"
+  },
+  {
+   "a": "sinai",
+   "b": "thebais"
+  },
+  {
+   "a": "delta",
+   "b": "siwa"
+  },
+  {
+   "a": "thebais",
+   "b": "siwa"
+  },
+  {
+   "a": "atropatene",
+   "b": "kadusier"
+  },
+  {
+   "a": "kadusier",
+   "b": "rhagai"
+  },
+  {
+   "a": "kadusier",
+   "b": "hyrkanien"
+  },
+  {
+   "a": "rhagai",
+   "b": "hyrkanien"
+  },
+  {
+   "a": "rhagai",
+   "b": "parthien",
+   "note": "Kaspische Tore"
+  },
+  {
+   "a": "rhagai",
+   "b": "uxier"
+  },
+  {
+   "a": "rhagai",
+   "b": "paraitakene"
+  },
+  {
+   "a": "hyrkanien",
+   "b": "parthien"
+  },
+  {
+   "a": "parthien",
+   "b": "paraitakene"
+  },
+  {
+   "a": "parthien",
+   "b": "areia"
+  },
+  {
+   "a": "parthien",
+   "b": "margiana"
+  },
+  {
+   "a": "uxier",
+   "b": "persischekueste"
+  },
+  {
+   "a": "persischekueste",
+   "b": "karmanien"
+  },
+  {
+   "a": "persischekueste",
+   "b": "harmozia"
+  },
+  {
+   "a": "karmanien",
+   "b": "harmozia"
+  },
+  {
+   "a": "karmanien",
+   "b": "drangiane",
+   "note": "Weg des Krateros durch die Wüste"
+  },
+  {
+   "a": "harmozia",
+   "b": "drangiane"
+  },
+  {
+   "a": "harmozia",
+   "b": "gedrosien"
+  },
+  {
+   "a": "areia",
+   "b": "drangiane"
+  },
+  {
+   "a": "areia",
+   "b": "paropamisaden"
+  },
+  {
+   "a": "areia",
+   "b": "margiana"
+  },
+  {
+   "a": "drangiane",
+   "b": "arachosien",
+   "note": "Tal des Etymandros"
+  },
+  {
+   "a": "drangiane",
+   "b": "gedrosien"
+  },
+  {
+   "a": "drangiane",
+   "b": "oreiten"
+  },
+  {
+   "a": "arachosien",
+   "b": "paropamisaden"
+  },
+  {
+   "a": "arachosien",
+   "b": "musikanos",
+   "note": "Bolanpass"
+  },
+  {
+   "a": "paropamisaden",
+   "b": "gandhara",
+   "note": "Chaiberpass"
+  },
+  {
+   "a": "gedrosien",
+   "b": "oreiten"
+  },
+  {
+   "a": "oreiten",
+   "b": "musikanos"
+  },
+  {
+   "a": "oreiten",
+   "b": "pattala"
+  },
+  {
+   "a": "margiana",
+   "b": "marakanda"
+  },
+  {
+   "a": "margiana",
+   "b": "nautaka"
+  },
+  {
+   "a": "ostbaktrien",
+   "b": "marakanda"
+  },
+  {
+   "a": "ostbaktrien",
+   "b": "kyropolis"
+  },
+  {
+   "a": "ostbaktrien",
+   "b": "saken"
+  },
+  {
+   "a": "marakanda",
+   "b": "nautaka"
+  },
+  {
+   "a": "marakanda",
+   "b": "kyropolis"
+  },
+  {
+   "a": "marakanda",
+   "b": "massageten"
+  },
+  {
+   "a": "nautaka",
+   "b": "choresmien"
+  },
+  {
+   "a": "nautaka",
+   "b": "massageten"
+  },
+  {
+   "a": "kyropolis",
+   "b": "massageten"
+  },
+  {
+   "a": "kyropolis",
+   "b": "saken"
+  },
+  {
+   "a": "choresmien",
+   "b": "massageten"
+  },
+  {
+   "a": "gandhara",
+   "b": "assakener"
+  },
+  {
+   "a": "gandhara",
+   "b": "maller"
+  },
+  {
+   "a": "assakener",
+   "b": "abisares"
+  },
+  {
+   "a": "kathaier",
+   "b": "oxydraker"
+  },
+  {
+   "a": "oxydraker",
+   "b": "maller"
+  },
+  {
+   "a": "maller",
+   "b": "musikanos"
+  },
+  {
+   "a": "musikanos",
+   "b": "pattala"
+  },
+  {
+   "a": "epirus",
+   "b": "thessalien",
+   "blocked": true,
+   "note": "Pindos"
+  },
+  {
+   "a": "epirus",
+   "b": "paionien",
+   "blocked": true,
+   "note": "Pindos"
+  },
+  {
+   "a": "triballer",
+   "b": "paionien",
+   "blocked": true,
+   "note": "Haimos"
+  },
+  {
+   "a": "thrakien",
+   "b": "triballer",
+   "blocked": true,
+   "note": "Haimos"
+  },
+  {
+   "a": "pamphylien",
+   "b": "gordion",
+   "blocked": true,
+   "note": "Taurus"
+  },
+  {
+   "a": "lykien",
+   "b": "kelainai",
+   "blocked": true,
+   "note": "Taurus"
+  },
+  {
+   "a": "kilikien",
+   "b": "kleinarmenien",
+   "blocked": true,
+   "note": "Taurus"
+  },
+  {
+   "a": "syrien",
+   "b": "kleinarmenien",
+   "blocked": true,
+   "note": "Taurus"
+  },
+  {
+   "a": "thapsakos",
+   "b": "kleinarmenien",
+   "blocked": true,
+   "note": "Taurus"
+  },
+  {
+   "a": "sinope",
+   "b": "kleinarmenien",
+   "blocked": true,
+   "note": "Pontisches Gebirge"
+  },
+  {
+   "a": "kappadokien",
+   "b": "paphlagonien",
+   "blocked": true,
+   "note": "Halys"
+  },
+  {
+   "a": "arbela",
+   "b": "atropatene",
+   "blocked": true,
+   "note": "Zagros"
+  },
+  {
+   "a": "armenien",
+   "b": "nisibis",
+   "blocked": true,
+   "note": "Taurus"
+  },
+  {
+   "a": "paraitakene",
+   "b": "uxier",
+   "blocked": true,
+   "note": "Zagros"
+  },
+  {
+   "a": "karmanien",
+   "b": "paraitakene",
+   "blocked": true,
+   "note": "Wüste Lut"
+  },
+  {
+   "a": "karmanien",
+   "b": "parthien",
+   "blocked": true,
+   "note": "Wüste Lut"
+  },
+  {
+   "a": "areia",
+   "b": "baktra_burg",
+   "blocked": true,
+   "note": "Hindukusch"
+  },
+  {
+   "a": "arachosien",
+   "b": "oreiten",
+   "blocked": true,
+   "note": "Kirthargebirge"
+  },
+  {
+   "a": "arachosien",
+   "b": "gandhara",
+   "blocked": true,
+   "note": "Sulaimangebirge"
+  },
+  {
+   "a": "poros",
+   "b": "maller",
+   "blocked": true,
+   "note": "Akesines"
+  },
+  {
+   "a": "sardes",
+   "b": "susa",
+   "sea": true,
+   "note": "Königsstraße"
+  },
+  {
+   "a": "ekbatana",
+   "b": "baktra_burg",
+   "sea": true,
+   "note": "Straße über die Kaspischen Tore nach Baktrien"
+  },
+  {
+   "a": "baktra_stadt",
+   "b": "taxila",
+   "sea": true,
+   "note": "Weg über den Hindukusch nach Indien"
+  },
+  {
+   "a": "babylon_ost",
+   "b": "pattala",
+   "sea": true,
+   "note": "Seeweg vom Indus zum Euphrat"
+  },
+  {
+   "a": "persepolis",
+   "b": "susa",
+   "sea": true,
+   "note": "Straße von Susa nach Persepolis"
+  },
+  {
+   "a": "athen",
+   "b": "memphis",
+   "sea": true,
+   "note": "Getreide aus Naukratis nach Athen"
+  },
+  {
+   "a": "athen",
+   "b": "zypern",
+   "sea": true,
+   "note": "Kaufleute aus Kition auf Zypern in Athen"
+  },
+  {
+   "a": "zypern",
+   "b": "tyros",
+   "sea": true,
+   "note": "Überfahrt nach Phönizien"
+  },
+  {
+   "a": "pella",
+   "b": "athen",
+   "sea": true,
+   "note": "Schiffsholz aus Makedonien"
+  }
+ ],
+ "features": [
+  {
+   "type": "city",
+   "name": "Pella",
+   "lon": 22.52,
+   "lat": 40.76
+  },
+  {
+   "type": "city",
+   "name": "Athen",
+   "lon": 23.73,
+   "lat": 37.97
+  },
+  {
+   "type": "city",
+   "name": "Sparta",
+   "lon": 22.42,
+   "lat": 37.08
+  },
+  {
+   "type": "city",
+   "name": "Sardes",
+   "lon": 28.04,
+   "lat": 38.49
+  },
+  {
+   "type": "city",
+   "name": "Halikarnassos",
+   "lon": 27.42,
+   "lat": 37.04
+  },
+  {
+   "type": "city",
+   "name": "Gordion",
+   "lon": 31.99,
+   "lat": 39.65
+  },
+  {
+   "type": "city",
+   "name": "Tarsos",
+   "lon": 34.9,
+   "lat": 36.92
+  },
+  {
+   "type": "city",
+   "name": "Tyros",
+   "lon": 35.2,
+   "lat": 33.27
+  },
+  {
+   "type": "city",
+   "name": "Damaskus",
+   "lon": 36.3,
+   "lat": 33.51
+  },
+  {
+   "type": "city",
+   "name": "Gaza",
+   "lon": 34.46,
+   "lat": 31.5
+  },
+  {
+   "type": "city",
+   "name": "Memphis",
+   "lon": 31.25,
+   "lat": 29.85
+  },
+  {
+   "type": "city",
+   "name": "Theben",
+   "lon": 32.64,
+   "lat": 25.72
+  },
+  {
+   "type": "city",
+   "name": "Babylon",
+   "lon": 44.42,
+   "lat": 32.54
+  },
+  {
+   "type": "city",
+   "name": "Susa",
+   "lon": 48.25,
+   "lat": 32.19
+  },
+  {
+   "type": "city",
+   "name": "Persepolis",
+   "lon": 52.89,
+   "lat": 29.93
+  },
+  {
+   "type": "city",
+   "name": "Ekbatana",
+   "lon": 48.52,
+   "lat": 34.8
+  },
+  {
+   "type": "city",
+   "name": "Rhagai",
+   "lon": 51.45,
+   "lat": 35.59
+  },
+  {
+   "type": "city",
+   "name": "Baktra",
+   "lon": 66.9,
+   "lat": 36.77
+  },
+  {
+   "type": "city",
+   "name": "Marakanda",
+   "lon": 66.99,
+   "lat": 39.67
+  },
+  {
+   "type": "city",
+   "name": "Kyropolis",
+   "lon": 68.98,
+   "lat": 39.9
+  },
+  {
+   "type": "city",
+   "name": "Artakoana",
+   "lon": 62.2,
+   "lat": 34.35
+  },
+  {
+   "type": "city",
+   "name": "Taxila",
+   "lon": 72.82,
+   "lat": 33.75
+  },
+  {
+   "type": "city",
+   "name": "Pattala",
+   "lon": 68.36,
+   "lat": 25.0
+  },
+  {
+   "type": "fort",
+   "name": "Kelainai",
+   "lon": 30.17,
+   "lat": 38.07
+  },
+  {
+   "type": "fort",
+   "name": "Pelusion",
+   "lon": 32.55,
+   "lat": 31.04
+  },
+  {
+   "type": "fort",
+   "name": "Siwa",
+   "lon": 25.52,
+   "lat": 29.2
+  },
+  {
+   "type": "fort",
+   "name": "Arbela",
+   "lon": 44.01,
+   "lat": 36.19
+  },
+  {
+   "type": "fort",
+   "name": "Aornos",
+   "lon": 72.7,
+   "lat": 34.75
+  },
+  {
+   "type": "fort",
+   "name": "Sangala",
+   "lon": 74.9,
+   "lat": 31.4
+  },
+  {
+   "type": "battle",
+   "name": "Granikos 334 v. Chr.",
+   "lon": 27.3,
+   "lat": 40.25
+  },
+  {
+   "type": "battle",
+   "name": "Issos 333 v. Chr.",
+   "lon": 36.2,
+   "lat": 36.85
+  },
+  {
+   "type": "battle",
+   "name": "Gaugamela 331 v. Chr.",
+   "lon": 43.44,
+   "lat": 36.36
+  },
+  {
+   "type": "battle",
+   "name": "Persische Tore 330 v. Chr.",
+   "lon": 51.9,
+   "lat": 30.75
+  },
+  {
+   "type": "battle",
+   "name": "Hydaspes 326 v. Chr.",
+   "lon": 73.6,
+   "lat": 32.8
+  },
+  {
+   "type": "river",
+   "name": "Donau",
+   "points": [
+    [
+     20.6,
+     44.8
+    ],
+    [
+     21.5,
+     44.8
+    ],
+    [
+     22.6,
+     44.3
+    ],
+    [
+     24.5,
+     43.7
+    ],
+    [
+     26.5,
+     44.0
+    ],
+    [
+     27.9,
+     44.3
+    ],
+    [
+     28.3,
+     44.6
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Halys",
+   "points": [
+    [
+     37.5,
+     39.7
+    ],
+    [
+     35.6,
+     38.8
+    ],
+    [
+     34.3,
+     38.9
+    ],
+    [
+     33.6,
+     39.8
+    ],
+    [
+     34.6,
+     40.8
+    ],
+    [
+     36.0,
+     41.6
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Euphrat",
+   "points": [
+    [
+     41.0,
+     39.8
+    ],
+    [
+     38.8,
+     38.8
+    ],
+    [
+     38.1,
+     37.0
+    ],
+    [
+     38.3,
+     36.0
+    ],
+    [
+     40.1,
+     35.2
+    ],
+    [
+     41.2,
+     34.3
+    ],
+    [
+     43.0,
+     33.5
+    ],
+    [
+     44.42,
+     32.4
+    ],
+    [
+     45.6,
+     31.2
+    ],
+    [
+     47.4,
+     31.0
+    ],
+    [
+     48.3,
+     30.1
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Tigris",
+   "points": [
+    [
+     39.6,
+     38.4
+    ],
+    [
+     41.2,
+     37.7
+    ],
+    [
+     42.8,
+     36.7
+    ],
+    [
+     43.4,
+     35.4
+    ],
+    [
+     44.3,
+     33.6
+    ],
+    [
+     46.0,
+     32.5
+    ],
+    [
+     47.1,
+     31.5
+    ],
+    [
+     47.4,
+     31.0
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Nil",
+   "points": [
+    [
+     32.9,
+     24.1
+    ],
+    [
+     32.7,
+     25.7
+    ],
+    [
+     31.2,
+     27.2
+    ],
+    [
+     30.9,
+     28.7
+    ],
+    [
+     31.2,
+     30.1
+    ],
+    [
+     31.0,
+     31.4
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Oxos (Amudarja)",
+   "points": [
+    [
+     71.5,
+     37.9
+    ],
+    [
+     69.4,
+     37.2
+    ],
+    [
+     67.2,
+     37.3
+    ],
+    [
+     65.3,
+     37.7
+    ],
+    [
+     63.0,
+     39.2
+    ],
+    [
+     61.2,
+     40.9
+    ],
+    [
+     59.5,
+     42.6
+    ],
+    [
+     59.0,
+     43.9
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Iaxartes (Syrdarja)",
+   "points": [
+    [
+     72.9,
+     41.0
+    ],
+    [
+     70.8,
+     40.7
+    ],
+    [
+     69.2,
+     40.2
+    ],
+    [
+     68.2,
+     41.2
+    ],
+    [
+     67.0,
+     43.0
+    ],
+    [
+     64.5,
+     44.7
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Etymandros (Helmand)",
+   "points": [
+    [
+     67.6,
+     34.3
+    ],
+    [
+     65.4,
+     32.4
+    ],
+    [
+     64.2,
+     31.3
+    ],
+    [
+     62.1,
+     30.2
+    ],
+    [
+     61.6,
+     31.0
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Indus",
+   "points": [
+    [
+     75.5,
+     35.2
+    ],
+    [
+     73.8,
+     35.6
+    ],
+    [
+     72.6,
+     34.4
+    ],
+    [
+     72.1,
+     33.6
+    ],
+    [
+     71.2,
+     32.4
+    ],
+    [
+     70.7,
+     30.5
+    ],
+    [
+     69.5,
+     28.5
+    ],
+    [
+     68.0,
+     27.2
+    ],
+    [
+     68.3,
+     25.4
+    ],
+    [
+     67.7,
+     24.0
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Hydaspes",
+   "points": [
+    [
+     75.0,
+     34.0
+    ],
+    [
+     73.7,
+     33.1
+    ],
+    [
+     72.4,
+     32.2
+    ],
+    [
+     72.1,
+     31.2
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Akesines",
+   "points": [
+    [
+     76.0,
+     33.1
+    ],
+    [
+     74.5,
+     32.4
+    ],
+    [
+     73.0,
+     31.7
+    ],
+    [
+     72.0,
+     31.0
+    ],
+    [
+     71.2,
+     29.9
+    ],
+    [
+     70.5,
+     29.0
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Hyphasis",
+   "points": [
+    [
+     77.0,
+     32.0
+    ],
+    [
+     75.8,
+     31.6
+    ],
+    [
+     74.8,
+     31.0
+    ],
+    [
+     73.6,
+     30.2
+    ],
+    [
+     72.0,
+     29.4
+    ],
+    [
+     71.0,
+     29.2
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Pindos",
+   "points": [
+    [
+     20.9,
+     40.5
+    ],
+    [
+     21.3,
+     39.4
+    ],
+    [
+     21.7,
+     38.7
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Haimos",
+   "points": [
+    [
+     23.2,
+     43.0
+    ],
+    [
+     25.0,
+     42.75
+    ],
+    [
+     27.0,
+     42.8
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Taurus",
+   "points": [
+    [
+     29.6,
+     37.2
+    ],
+    [
+     30.9,
+     37.5
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Taurus",
+   "points": [
+    [
+     32.0,
+     36.9
+    ],
+    [
+     33.5,
+     37.1
+    ],
+    [
+     34.4,
+     37.4
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Taurus",
+   "points": [
+    [
+     35.3,
+     37.7
+    ],
+    [
+     37.0,
+     38.1
+    ],
+    [
+     39.0,
+     38.2
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Pontisches Gebirge",
+   "points": [
+    [
+     36.5,
+     40.7
+    ],
+    [
+     39.0,
+     40.6
+    ],
+    [
+     41.5,
+     41.0
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Kaukasus",
+   "points": [
+    [
+     41.0,
+     43.2
+    ],
+    [
+     44.0,
+     42.7
+    ],
+    [
+     47.0,
+     41.6
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Zagros",
+   "points": [
+    [
+     45.0,
+     36.5
+    ],
+    [
+     46.3,
+     35.0
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Zagros",
+   "points": [
+    [
+     47.0,
+     34.0
+    ],
+    [
+     48.6,
+     33.0
+    ],
+    [
+     49.8,
+     32.2
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Zagros",
+   "points": [
+    [
+     50.8,
+     31.0
+    ],
+    [
+     52.0,
+     30.2
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Elburs",
+   "points": [
+    [
+     49.5,
+     36.8
+    ],
+    [
+     51.0,
+     36.2
+    ],
+    [
+     53.0,
+     36.1
+    ],
+    [
+     55.0,
+     36.8
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Kopet-Dag",
+   "points": [
+    [
+     56.0,
+     38.4
+    ],
+    [
+     58.5,
+     37.6
+    ],
+    [
+     60.5,
+     36.4
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Hindukusch",
+   "points": [
+    [
+     65.0,
+     34.8
+    ],
+    [
+     67.5,
+     35.0
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Hindukusch",
+   "points": [
+    [
+     68.6,
+     35.4
+    ],
+    [
+     70.5,
+     35.9
+    ],
+    [
+     72.3,
+     36.4
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Sulaimangebirge",
+   "points": [
+    [
+     69.9,
+     32.5
+    ],
+    [
+     69.8,
+     30.5
+    ],
+    [
+     67.3,
+     29.3
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Kirthargebirge",
+   "points": [
+    [
+     67.0,
+     28.0
+    ],
+    [
+     66.9,
+     26.0
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Himalaja",
+   "points": [
+    [
+     74.2,
+     35.3
+    ],
+    [
+     76.0,
+     34.2
+    ],
+    [
+     77.2,
+     32.8
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Hissargebirge",
+   "points": [
+    [
+     67.3,
+     39.0
+    ],
+    [
+     69.5,
+     39.1
+    ],
+    [
+     71.5,
+     39.2
+    ]
+   ]
+  }
+ ]
+}

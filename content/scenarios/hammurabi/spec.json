@@ -1,0 +1,2975 @@
+{
+ "id": "hammurabi",
+ "version": 1,
+ "title": "Hammurabi",
+ "war": {
+  "name": "Der Krieg gegen Elam",
+  "from": "1764 v. Chr.",
+  "to": "1761 v. Chr.",
+  "start_situation": "Frühjahr 1764 v. Chr. (mittlere Chronologie): Elams Heer steht nach dem Fall von Eschnunna und Upi in Nordbabylonien; Babylon, Mari und Aleppo haben sich gegen Elam verbündet"
+ },
+ "window": {
+  "west": 30.2,
+  "east": 52.6,
+  "south": 28.3,
+  "north": 39.6
+ },
+ "design_notes": [
+  "Alle Grenzen sind in 'borders' vollständig aufgeführt (Land, Sperren mit blocked: true, Fernwege mit sea: true); was dort nicht steht, ist nicht benachbart.",
+  "Alle Jahre folgen der mittleren Chronologie (Hammurabi 1792–1750 v. Chr.). Kurze und lange Chronologie verschieben dieselben Ereignisse um Jahrzehnte.",
+  "Ausgangslage ist das Frühjahr 1764 v. Chr., das 10. volle Jahr Zimri-Lims: Eschnunna und Upi sind elamisch, Kunnam sitzt für Elam in Schubat-Enlil, Atamrum von Andarig steht noch auf Elams Seite, Ischme-Dagan ist nach Ekallatum zurückgekehrt.",
+  "Die Karte 'mesopotamien' spielt 616 v. Chr. mit Assyrien als Weltmacht; hier ist Assur eine kleine Handelsstadt, und die Mächte sind andere.",
+  "Handelswege sind Grenzen mit sea: true, auch über Land. Sie verbinden zwei Orte, zwischen denen Waren oder Karawanen belegt sind, nicht eine vermessene Straße. Belege und Zweifel je Weg stehen im Dossier.",
+  "Runde Städte sind Spielflächen und viel größer als die Städte selbst. Babylon ist in Ost- und Weststadt am Euphrat geteilt, Susa in Akropolis und Königsstadt.",
+  "Punkte sind verschoben, damit sich die Kreise nicht überlappen und an Land liegen: Eschnunna etwa 50 km nach Nordosten, Susa leicht nach Osten, Ugarit und Memphis leicht ins Land. Sippar, Kisch, Marad, Uruk, Ur und Isin rücken dafür vom Kreis der Nachbarstadt ab. Anschan liegt rund 95 km zu weit nordwestlich, Adamdun rund 60 km zu weit südlich.",
+  "Vereinfachung: Malgium beginnt unabhängig. Hammurabis Jahresname 30 nennt es unter den Truppenstellern Elams; erst nach dessen Rückzug verbündete sich sein König mit Babylon.",
+  "Vereinfachung: Yarim-Lim und nach ihm Hammurabi von Aleppo beginnen mit Ugarit, Emar, Alalach und Ebla. Ugarits Abhängigkeit ist wahrscheinlich, aber nicht durch einen Vertrag belegt.",
+  "Vereinfachung: Qatna ist eine eigene Macht auf Elams Seite. König Amut-pi-El lud den Großregenten zu sich ein; Truppen Qatnas an Elams Seite sind nicht belegt.",
+  "Vereinfachung: Rim-Sin von Larsa blieb dem Krieg gegen Elam fern und wurde erst 1763 von Hammurabi besiegt. Er spielt von Anfang an für sich.",
+  "Die kleinen Könige Obermesopotamiens wechselten im Krieg mehrmals die Seite. Mari hält nur Karana, Kahat und Razama, das Zimri-Lim entsetzt hatte.",
+  "Unklare Lagen: Ekallatum, Awan, Schimaschki, Malgium, Haschschum und Puruschhanda sind nur ungefähr bekannt oder umstritten; die Karte setzt sie nach den üblichen Vorschlägen.",
+  "Alaschija ist auf Zypern gesetzt, wie es die meisten Forscher tun. Tilmun ist durch die Küste bei Failaka vertreten; seine Hauptstadt auf Bahrain liegt südlich des Ausschnitts.",
+  "Die Küstenlinie ist die heutige. Um 1764 v. Chr. reichte der Persische Golf weiter nach Norden, die Flüsse liefen in Babylonien anders; Euphrat und Tigris sind vereinfacht gezeichnet.",
+  "Ägypten unter der 13. Dynastie und Kanaan nahmen am Krieg nicht teil und beginnen unabhängig.",
+  "Truppenstärken und Boni sind nach Probepartien der Computer angepasst und keine Heereszahlen.",
+  "'points', 'weight' und 'options' steuern nur, wie die Gebiete auf dem Brett wachsen: Es sind Spielflächen und keine vermessenen Grenzen."
+ ],
+ "options": {
+  "landCells": 3200,
+  "reachKm": 100,
+  "tight": true,
+  "mountainCost": 4,
+  "riverCost": 2,
+  "island": 1.5,
+  "skipLakes": [
+   "Lake Tharthar"
+  ]
+ },
+ "sides": [
+  {
+   "id": "babylon",
+   "ally": 1,
+   "name": "Babylon",
+   "colour": "#2f62b8",
+   "leader": "König Hammurabi",
+   "human": true
+  },
+  {
+   "id": "mari",
+   "ally": 1,
+   "name": "Mari",
+   "colour": "#d9a52c",
+   "leader": "König Zimri-Lim; Königin Schibtu; der Feldherr Ibal-pi-El",
+   "human": false
+  },
+  {
+   "id": "jamchad",
+   "ally": 1,
+   "name": "Jamchad (Aleppo)",
+   "colour": "#2f8f5b",
+   "leader": "König Hammurabi von Aleppo, Sohn und Nachfolger Yarim-Lims",
+   "human": false
+  },
+  {
+   "id": "elam",
+   "ally": 2,
+   "name": "Elam",
+   "colour": "#a8322b",
+   "leader": "Großregent Siwe-palar-huppak; Kudu-zulusch in Susa; Kunnam in Schubat-Enlil",
+   "human": false
+  },
+  {
+   "id": "qatna",
+   "ally": 2,
+   "name": "Qatna",
+   "colour": "#d9793a",
+   "leader": "König Amut-pi-El II.",
+   "human": false
+  },
+  {
+   "id": "larsa",
+   "ally": 3,
+   "name": "Larsa",
+   "colour": "#7b4fae",
+   "leader": "König Rim-Sin",
+   "human": false
+  },
+  {
+   "id": "neutral",
+   "name": "Unabhängige",
+   "colour": "#8a8478",
+   "leader": "",
+   "human": false,
+   "neutral": true
+  }
+ ],
+ "groups": [
+  {
+   "id": "babylon",
+   "name": "Babylon",
+   "bonus": 5
+  },
+  {
+   "id": "susa",
+   "name": "Susa",
+   "bonus": 5
+  },
+  {
+   "id": "mari",
+   "name": "Mari",
+   "bonus": 3
+  },
+  {
+   "id": "aleppo",
+   "name": "Aleppo",
+   "bonus": 3
+  },
+  {
+   "id": "qatna",
+   "name": "Qatna",
+   "bonus": 2
+  },
+  {
+   "id": "larsa",
+   "name": "Larsa",
+   "bonus": 3
+  },
+  {
+   "id": "eschnunna",
+   "name": "Eschnunna",
+   "bonus": 2
+  },
+  {
+   "id": "assur",
+   "name": "Assur",
+   "bonus": 1
+  },
+  {
+   "id": "schubat_enlil",
+   "name": "Schubat-Enlil",
+   "bonus": 1
+  },
+  {
+   "id": "kanesch",
+   "name": "Kanesch",
+   "bonus": 2
+  },
+  {
+   "id": "ugarit",
+   "name": "Ugarit",
+   "bonus": 1
+  },
+  {
+   "id": "hazor",
+   "name": "Hazor",
+   "bonus": 1
+  },
+  {
+   "id": "memphis",
+   "name": "Memphis",
+   "bonus": 2
+  },
+  {
+   "id": "akkad",
+   "name": "Akkad",
+   "bonus": 3
+  },
+  {
+   "id": "sumer",
+   "name": "Sumer",
+   "bonus": 3
+  },
+  {
+   "id": "elam",
+   "name": "Elam",
+   "bonus": 3,
+   "split": true
+  },
+  {
+   "id": "zagros",
+   "name": "Zagros und Dijala",
+   "bonus": 3
+  },
+  {
+   "id": "tigris",
+   "name": "Oberes Tigrisland",
+   "bonus": 2
+  },
+  {
+   "id": "subartu",
+   "name": "Subartu",
+   "bonus": 3
+  },
+  {
+   "id": "euphrat",
+   "name": "Ufer des Euphrat",
+   "bonus": 3
+  },
+  {
+   "id": "syrien",
+   "name": "Nordsyrien",
+   "bonus": 2
+  },
+  {
+   "id": "anatolien",
+   "name": "Anatolien",
+   "bonus": 2
+  },
+  {
+   "id": "kueste",
+   "name": "Phönizische Küste und Alaschija",
+   "bonus": 2,
+   "split": true
+  },
+  {
+   "id": "amurru",
+   "name": "Amurru und Damaskus",
+   "bonus": 2
+  },
+  {
+   "id": "kanaan",
+   "name": "Kanaan und Ägypten",
+   "bonus": 2
+  }
+ ],
+ "regions": [
+  {
+   "id": "babylon_west",
+   "name": "Babylon, Weststadt",
+   "lon": 44.36,
+   "lat": 32.42,
+   "group": "babylon",
+   "holder": "babylon",
+   "strength": 11,
+   "note": "Die Stadthälfte am rechten Ufer des Euphrat; Schichten aus Hammurabis Zeit liegen unter dem Grundwasser und sind kaum erforscht.",
+   "city": "orient"
+  },
+  {
+   "id": "babylon_ost",
+   "name": "Babylon, Oststadt",
+   "lon": 44.48,
+   "lat": 32.42,
+   "group": "babylon",
+   "holder": "babylon",
+   "strength": 15,
+   "note": "Der alte Kern mit dem Tempel des Marduk am linken Ufer; hier regierte Hammurabi seit 1792 v. Chr.",
+   "city": "orient"
+  },
+  {
+   "id": "susa_akropolis",
+   "name": "Susa, Akropolis",
+   "lon": 48.25,
+   "lat": 32.2,
+   "group": "susa",
+   "holder": "elam",
+   "strength": 5,
+   "note": "Tempelhügel des Gottes Inschuschinak; in Susa regierte Kudu-zulusch unter dem Großregenten.",
+   "city": "orient"
+  },
+  {
+   "id": "susa_stadt",
+   "name": "Susa, Königsstadt",
+   "lon": 48.4,
+   "lat": 32.2,
+   "group": "susa",
+   "holder": "elam",
+   "strength": 3,
+   "note": "Der große Stadthügel östlich der Akropolis; hier wurde bis auf den gewachsenen Boden gegraben.",
+   "city": "orient"
+  },
+  {
+   "id": "mari",
+   "name": "Mari",
+   "lon": 40.89,
+   "lat": 34.55,
+   "group": "mari",
+   "holder": "mari",
+   "strength": 13,
+   "note": "Zimri-Lims Hauptstadt mit dem großen Palast, aus dessen Archiven fast alles bekannt ist, was diese Karte zeigt; 1761 v. Chr. von Hammurabi eingenommen.",
+   "city": "orient"
+  },
+  {
+   "id": "aleppo",
+   "name": "Aleppo (Halab)",
+   "lon": 37.2,
+   "lat": 36.2,
+   "group": "aleppo",
+   "holder": "jamchad",
+   "strength": 14,
+   "note": "Hauptstadt von Jamchad, dem laut einem Brief aus Mari zwanzig Könige folgten, mehr als jedem anderen.",
+   "city": "orient"
+  },
+  {
+   "id": "qatna",
+   "name": "Qatna",
+   "lon": 37.05,
+   "lat": 34.84,
+   "group": "qatna",
+   "holder": "qatna",
+   "strength": 8,
+   "note": "Amut-pi-Els Stadt am Knoten der Straßen vom Euphrat zum Mittelmeer; er stellte sich im Krieg auf Elams Seite.",
+   "city": "orient"
+  },
+  {
+   "id": "larsa",
+   "name": "Larsa",
+   "lon": 45.86,
+   "lat": 31.29,
+   "group": "larsa",
+   "holder": "larsa",
+   "strength": 9,
+   "note": "Rim-Sins Hauptstadt; Hammurabi nahm sie 1763 v. Chr. nach langer Belagerung.",
+   "city": "orient"
+  },
+  {
+   "id": "eschnunna",
+   "name": "Eschnunna",
+   "lon": 45.05,
+   "lat": 33.85,
+   "group": "eschnunna",
+   "holder": "elam",
+   "strength": 5,
+   "note": "Im Jahr 1765 v. Chr. von Elam mit Hilfe Babylons und Maris erobert; der Großregent hielt hier Hof, bis er 1764 abzog und die Stadt plünderte.",
+   "city": "orient"
+  },
+  {
+   "id": "assur",
+   "name": "Assur",
+   "lon": 43.26,
+   "lat": 35.46,
+   "group": "assur",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Handelsstadt am Tigris; ihre Kaufleute brachten Zinn und Stoffe nach Anatolien.",
+   "city": "orient"
+  },
+  {
+   "id": "schubat_enlil",
+   "name": "Schubat-Enlil",
+   "lon": 41.96,
+   "lat": 36.96,
+   "group": "schubat_enlil",
+   "holder": "elam",
+   "strength": 3,
+   "note": "Einst Hauptstadt Schamschi-Adads; 1765 zog der Elamer Kunnam ein.",
+   "city": "orient"
+  },
+  {
+   "id": "kanesch",
+   "name": "Kanesch",
+   "lon": 35.63,
+   "lat": 38.8,
+   "group": "kanesch",
+   "holder": "neutral",
+   "strength": 5,
+   "note": "Anatolische Königsstadt, in deren Unterstadt assyrische Kaufleute wohnten; ihre Tontafeln reichen bis in Hammurabis Zeit.",
+   "city": "orient"
+  },
+  {
+   "id": "ugarit",
+   "name": "Ugarit",
+   "lon": 35.98,
+   "lat": 35.6,
+   "group": "ugarit",
+   "holder": "jamchad",
+   "strength": 5,
+   "note": "Hafen am Mittelmeer; Zimri-Lim blieb hier 1765 v. Chr. über einen Monat.",
+   "city": "orient"
+  },
+  {
+   "id": "hazor",
+   "name": "Hazor",
+   "lon": 35.6,
+   "lat": 33.02,
+   "group": "hazor",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Größte Stadt Kanaans; sie steht in den Briefen und Zinnlisten von Mari.",
+   "city": "orient"
+  },
+  {
+   "id": "memphis",
+   "name": "Memphis",
+   "lon": 31.2,
+   "lat": 29.75,
+   "group": "memphis",
+   "holder": "neutral",
+   "strength": 5,
+   "note": "Stadt am Eingang des Nildeltas; die Residenz der 13. Dynastie, Itj-taui, lag weiter südlich.",
+   "city": "aegypten"
+  },
+  {
+   "id": "sippar",
+   "name": "Sippar",
+   "lon": 43.95,
+   "lat": 33.3,
+   "group": "akkad",
+   "holder": "babylon",
+   "strength": 9,
+   "note": "Stadt des Sonnengottes Schamasch; gleich nördlich lag Hiritum, wo Elams Vormarsch 1764 scheiterte."
+  },
+  {
+   "id": "rapiqum",
+   "name": "Rapiqum",
+   "lon": 43.0,
+   "lat": 33.2,
+   "group": "akkad",
+   "holder": "babylon",
+   "strength": 6,
+   "note": "Festung am Euphrat, um die Babylon, Mari und Eschnunna stritten."
+  },
+  {
+   "id": "upi",
+   "name": "Upi",
+   "lon": 44.75,
+   "lat": 33.15,
+   "group": "akkad",
+   "holder": "elam",
+   "strength": 3,
+   "note": "Tigrisfestung, 1765 von Elamern und Eschnunnäern genommen; eine Besatzung blieb zurück.",
+   "weight": 1.35
+  },
+  {
+   "id": "kisch",
+   "name": "Kisch",
+   "lon": 45.4,
+   "lat": 32.5,
+   "group": "akkad",
+   "holder": "babylon",
+   "strength": 6,
+   "note": "Alte Königsstadt östlich von Babylon, Heiligtum des Kriegsgottes Zababa.",
+   "points": [
+    [
+     45.35,
+     32.75
+    ]
+   ],
+   "weight": 2.0
+  },
+  {
+   "id": "marad",
+   "name": "Marad",
+   "lon": 44.7,
+   "lat": 31.7,
+   "group": "akkad",
+   "holder": "babylon",
+   "strength": 6,
+   "note": "Babylons Südgrenze gegen Larsa.",
+   "weight": 1.2
+  },
+  {
+   "id": "kazallu",
+   "name": "Kazallu",
+   "lon": 43.75,
+   "lat": 32.2,
+   "group": "akkad",
+   "holder": "babylon",
+   "strength": 6,
+   "note": "Land der Mutiabal, die sich auf Elams Betreiben erhoben und von Hammurabi niedergeworfen wurden."
+  },
+  {
+   "id": "nippur",
+   "name": "Nippur",
+   "lon": 45.65,
+   "lat": 32.15,
+   "group": "sumer",
+   "holder": "larsa",
+   "strength": 3,
+   "note": "Heilige Stadt des Gottes Enlil in Rim-Sins Reich.",
+   "points": [
+    [
+     45.95,
+     32.05
+    ]
+   ],
+   "weight": 1.8
+  },
+  {
+   "id": "isin",
+   "name": "Isin",
+   "lon": 45.1,
+   "lat": 31.45,
+   "group": "sumer",
+   "holder": "larsa",
+   "strength": 4,
+   "note": "Bis 1794 v. Chr. eigenes Königreich, dann von Rim-Sin erobert.",
+   "weight": 1.6
+  },
+  {
+   "id": "uruk",
+   "name": "Uruk",
+   "lon": 45.1,
+   "lat": 30.95,
+   "group": "sumer",
+   "holder": "larsa",
+   "strength": 3,
+   "note": "Stadt des Gilgamesch, von Rim-Sin seinem Reich einverleibt."
+  },
+  {
+   "id": "ur",
+   "name": "Ur",
+   "lon": 46.15,
+   "lat": 30.6,
+   "group": "sumer",
+   "holder": "larsa",
+   "strength": 4,
+   "note": "Stadt des Mondgottes, von der aus Kaufleute nach Tilmun fuhren."
+  },
+  {
+   "id": "lagasch",
+   "name": "Lagasch und Umma",
+   "lon": 46.6,
+   "lat": 31.6,
+   "group": "sumer",
+   "holder": "larsa",
+   "strength": 3,
+   "note": "Kanalland zwischen Tigris und Euphrat."
+  },
+  {
+   "id": "meerland",
+   "name": "Meerland",
+   "lon": 47.3,
+   "lat": 30.7,
+   "group": "sumer",
+   "holder": "neutral",
+   "strength": 2,
+   "note": "Marschen an der Mündung der beiden Ströme."
+  },
+  {
+   "id": "tilmun",
+   "name": "Tilmuns Nordküste",
+   "lon": 47.7,
+   "lat": 29.4,
+   "group": "sumer",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Die Insel Failaka mit einer Siedlung der Händler von Tilmun; der Hauptort lag weiter südlich auf Bahrain."
+  },
+  {
+   "id": "awan",
+   "name": "Awan",
+   "lon": 47.3,
+   "lat": 33.4,
+   "group": "elam",
+   "holder": "elam",
+   "strength": 2,
+   "note": "Altes elamisches Bergland; die genaue Lage ist ungeklärt."
+  },
+  {
+   "id": "schimaschki",
+   "name": "Schimaschki",
+   "lon": 48.9,
+   "lat": 33.3,
+   "group": "elam",
+   "holder": "elam",
+   "strength": 2,
+   "note": "Hochland, aus dem eine frühere Dynastie Elams kam; die Ausdehnung ist umstritten.",
+   "points": [
+    [
+     48.4,
+     32.95
+    ]
+   ]
+  },
+  {
+   "id": "paschime",
+   "name": "Paschime",
+   "lon": 47.5,
+   "lat": 32.3,
+   "group": "elam",
+   "holder": "elam",
+   "strength": 2,
+   "note": "Uferland zwischen Tigris und Susiana."
+  },
+  {
+   "id": "adamdun",
+   "name": "Adamdun",
+   "lon": 48.7,
+   "lat": 31.45,
+   "group": "elam",
+   "holder": "elam",
+   "strength": 2,
+   "note": "Ebene am Karun südöstlich von Susa; oft bei Schuschtar gesucht.",
+   "points": [
+    [
+     48.2,
+     31.55
+    ]
+   ]
+  },
+  {
+   "id": "huchnur",
+   "name": "Huchnur",
+   "lon": 49.8,
+   "lat": 31.2,
+   "group": "elam",
+   "holder": "elam",
+   "strength": 2,
+   "note": "Als Riegel des Landes Elam bezeichnet, am Weg von Susa nach Anschan."
+  },
+  {
+   "id": "anschan",
+   "name": "Anschan",
+   "lon": 51.6,
+   "lat": 30.5,
+   "group": "elam",
+   "holder": "elam",
+   "strength": 2,
+   "note": "Elams Hochland; Mari nannte den Großregenten auch König von Anschan.",
+   "points": [
+    [
+     50.8,
+     30.9
+    ]
+   ]
+  },
+  {
+   "id": "lijan",
+   "name": "Lijan",
+   "lon": 50.8,
+   "lat": 29.3,
+   "group": "elam",
+   "holder": "elam",
+   "strength": 1,
+   "note": "Hafen am Golf beim heutigen Buschehr mit elamischen Bauinschriften.",
+   "points": [
+    [
+     50.4,
+     30.2
+    ]
+   ]
+  },
+  {
+   "id": "malgium",
+   "name": "Malgium",
+   "lon": 46.05,
+   "lat": 32.8,
+   "group": "zagros",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Kleines Königreich am Tigris, das im Krieg Elam folgen musste; Hammurabi unterwarf es 1761 und ließ später seine Mauern schleifen."
+  },
+  {
+   "id": "der",
+   "name": "Der",
+   "lon": 46.0,
+   "lat": 33.4,
+   "group": "zagros",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Grenzstadt am Weg nach Elam; Yarim-Lim von Aleppo drohte ihrem König einst mit Krieg."
+  },
+  {
+   "id": "mankisum",
+   "name": "Mankisum",
+   "lon": 44.2,
+   "lat": 34.0,
+   "group": "zagros",
+   "holder": "elam",
+   "strength": 3,
+   "note": "Tigrisübergang, den Elam 1765 nach einem Ultimatum an Hammurabi belagerte und nahm."
+  },
+  {
+   "id": "meturan",
+   "name": "Me-Turan",
+   "lon": 45.0,
+   "lat": 34.45,
+   "group": "zagros",
+   "holder": "elam",
+   "strength": 2,
+   "note": "Stadt an der Dijala im Reich von Eschnunna; Verträge nennen hier den elamischen Großregenten."
+  },
+  {
+   "id": "gutium",
+   "name": "Gutium",
+   "lon": 46.2,
+   "lat": 34.2,
+   "group": "zagros",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Bergland der Gutäer, gegen die Elam noch kurz zuvor ein Heer geführt hatte."
+  },
+  {
+   "id": "simurrum",
+   "name": "Simurrum",
+   "lon": 45.5,
+   "lat": 35.1,
+   "group": "zagros",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Königreich am Durchbruch der Dijala."
+  },
+  {
+   "id": "lullubum",
+   "name": "Lullubum",
+   "lon": 45.5,
+   "lat": 35.7,
+   "group": "zagros",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Bergvölker um die Ebene von Schahrizor."
+  },
+  {
+   "id": "turukku",
+   "name": "Turukku",
+   "lon": 44.9,
+   "lat": 36.5,
+   "group": "zagros",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Bergvolk unter Zazija, das die Ebene am Tigris bedrohte."
+  },
+  {
+   "id": "ekallatum",
+   "name": "Ekallatum",
+   "lon": 43.0,
+   "lat": 35.95,
+   "group": "tigris",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Sitz Ischme-Dagans, der 1765 vor Elam nach Babylon floh und mit babylonischer Hilfe zurückkehrte; die Lage der Stadt ist umstritten.",
+   "weight": 1.3
+  },
+  {
+   "id": "situllum",
+   "name": "Situllum",
+   "lon": 43.5,
+   "lat": 34.75,
+   "group": "tigris",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Ort am Tigris, den Elamer und Eschnunnäer auf ihrem Rückzug 1764 angriffen."
+  },
+  {
+   "id": "ninive",
+   "name": "Ninive",
+   "lon": 43.1,
+   "lat": 36.6,
+   "group": "tigris",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Stadt der Ischtar im Land Nurrugum."
+  },
+  {
+   "id": "qabra",
+   "name": "Qabra und Urbilum",
+   "lon": 44.0,
+   "lat": 36.2,
+   "group": "tigris",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Fruchtbare Ebene zwischen den beiden Zab; Ischme-Dagan machte sie dem Herrn von Qabra streitig."
+  },
+  {
+   "id": "arrapcha",
+   "name": "Arrapcha",
+   "lon": 44.3,
+   "lat": 35.3,
+   "group": "tigris",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Heute Kirkuk, am Fuß der Berge."
+  },
+  {
+   "id": "andarig",
+   "name": "Andarig",
+   "lon": 41.65,
+   "lat": 36.0,
+   "group": "subartu",
+   "holder": "elam",
+   "strength": 3,
+   "note": "Atamrum nahm den Thron 1765 mit Elams Rückhalt und lief 1764 zu Zimri-Lim über."
+  },
+  {
+   "id": "karana",
+   "name": "Karana und Qattara",
+   "lon": 42.4,
+   "lat": 36.2,
+   "group": "subartu",
+   "holder": "mari",
+   "strength": 3,
+   "note": "Reich Aschqur-Addus, den Zimri-Lim eingesetzt hatte.",
+   "weight": 1.4
+  },
+  {
+   "id": "razama",
+   "name": "Razama",
+   "lon": 42.65,
+   "lat": 36.75,
+   "group": "subartu",
+   "holder": "mari",
+   "strength": 5,
+   "note": "1765 von Atamrum belagert und von Zimri-Lim entsetzt.",
+   "weight": 1.6
+  },
+  {
+   "id": "kahat",
+   "name": "Kahat und Nagar",
+   "lon": 41.1,
+   "lat": 36.6,
+   "group": "subartu",
+   "holder": "mari",
+   "strength": 5,
+   "note": "Städte am Oberlauf des Chabur, deren Könige in diesem Krieg rasch wechselten."
+  },
+  {
+   "id": "aschnakkum",
+   "name": "Aschnakkum",
+   "lon": 40.6,
+   "lat": 37.05,
+   "group": "subartu",
+   "holder": "elam",
+   "strength": 2,
+   "note": "König Sammetar wurde den Elamern ausgeliefert; an seine Stelle trat ihr Gefolgsmann Ischme-Addu."
+  },
+  {
+   "id": "eluhut",
+   "name": "Eluhut",
+   "lon": 40.7,
+   "lat": 37.7,
+   "group": "subartu",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Hurritisches Fürstentum am oberen Tigris."
+  },
+  {
+   "id": "nihrija",
+   "name": "Nihrija",
+   "lon": 39.5,
+   "lat": 37.5,
+   "group": "subartu",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Eine der Städte des Bundes Zalmaqum."
+  },
+  {
+   "id": "harran",
+   "name": "Harran",
+   "lon": 39.1,
+   "lat": 36.8,
+   "group": "subartu",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Mondheiligtum und Hauptort der Könige von Zalmaqum, die sich um Hilfe lange bitten ließen."
+  },
+  {
+   "id": "hanat",
+   "name": "Hanat",
+   "lon": 41.9,
+   "lat": 34.6,
+   "group": "euphrat",
+   "holder": "mari",
+   "strength": 5,
+   "note": "Festung im Land Suhum, das Mari und Eschnunna einander streitig machten."
+  },
+  {
+   "id": "jablija",
+   "name": "Jablija und Harbe",
+   "lon": 42.7,
+   "lat": 34.05,
+   "group": "euphrat",
+   "holder": "mari",
+   "strength": 5,
+   "note": "Unteres Suhum an der Grenze zu Babylon."
+  },
+  {
+   "id": "terqa",
+   "name": "Terqa",
+   "lon": 40.2,
+   "lat": 34.95,
+   "group": "euphrat",
+   "holder": "mari",
+   "strength": 3,
+   "note": "Stadt des Gottes Dagan, Sitz des Statthalters Kibri-Dagan."
+  },
+  {
+   "id": "qattunan",
+   "name": "Qattunan und Saggaratum",
+   "lon": 40.8,
+   "lat": 35.6,
+   "group": "euphrat",
+   "holder": "mari",
+   "strength": 3,
+   "note": "Maris Bezirke am Chabur."
+  },
+  {
+   "id": "halabit",
+   "name": "Halabit",
+   "lon": 39.7,
+   "lat": 35.4,
+   "group": "euphrat",
+   "holder": "mari",
+   "strength": 3,
+   "note": "Euphratenge zwischen Mari und Tuttul."
+  },
+  {
+   "id": "tuttul",
+   "name": "Tuttul",
+   "lon": 39.0,
+   "lat": 36.05,
+   "group": "euphrat",
+   "holder": "mari",
+   "strength": 5,
+   "note": "Dagan-Stadt an der Mündung des Balich, Maris Außenposten im Westen."
+  },
+  {
+   "id": "emar",
+   "name": "Emar",
+   "lon": 38.25,
+   "lat": 35.95,
+   "group": "syrien",
+   "holder": "jamchad",
+   "strength": 7,
+   "note": "Aleppos Hafen am Euphrat; hier wurden Waren von Booten auf Esel umgeladen."
+  },
+  {
+   "id": "karkemisch",
+   "name": "Karkemisch",
+   "lon": 38.1,
+   "lat": 36.9,
+   "group": "syrien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Handelskönigtum am Euphratübergang; König Aplahanda starb im Herbst 1764 v. Chr., ihm folgte sein Sohn Yatar-Ami."
+  },
+  {
+   "id": "urschum",
+   "name": "Urschum",
+   "lon": 37.4,
+   "lat": 37.2,
+   "group": "syrien",
+   "holder": "jamchad",
+   "strength": 5,
+   "note": "Fürstentum nördlich von Aleppo, früher Verbündeter Schamschi-Adads."
+  },
+  {
+   "id": "alalach",
+   "name": "Alalach",
+   "lon": 36.35,
+   "lat": 36.45,
+   "group": "syrien",
+   "holder": "jamchad",
+   "strength": 5,
+   "note": "Stadt in der Amuq-Ebene, die zu Jamchad gehörte."
+  },
+  {
+   "id": "ebla",
+   "name": "Ebla",
+   "lon": 36.6,
+   "lat": 35.6,
+   "group": "syrien",
+   "holder": "jamchad",
+   "strength": 5,
+   "note": "Einst Großmacht, nun Vasall Aleppos.",
+   "weight": 1.3
+  },
+  {
+   "id": "puruschhanda",
+   "name": "Puruschhanda",
+   "lon": 34.3,
+   "lat": 38.55,
+   "group": "anatolien",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Mächtiges Königtum mit assyrischer Handelsniederlassung; oft bei Acemhöyük gesucht."
+  },
+  {
+   "id": "tuwanuwa",
+   "name": "Tuwanuwa",
+   "lon": 34.7,
+   "lat": 37.8,
+   "group": "anatolien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Hochland nördlich der Kilikischen Pforte; der Name ist erst aus späterer Zeit belegt."
+  },
+  {
+   "id": "adanija",
+   "name": "Adanija",
+   "lon": 35.3,
+   "lat": 37.0,
+   "group": "anatolien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Ebene Kilikiens zwischen Taurus und Meer."
+  },
+  {
+   "id": "mamma",
+   "name": "Mamma",
+   "lon": 36.9,
+   "lat": 37.8,
+   "group": "anatolien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Fürstentum beim heutigen Maraş; sein König schrieb an den von Kanesch."
+  },
+  {
+   "id": "hurama",
+   "name": "Hurama",
+   "lon": 37.0,
+   "lat": 38.5,
+   "group": "anatolien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Station der assyrischen Karawanen vor Kanesch."
+  },
+  {
+   "id": "hahhum",
+   "name": "Hahhum",
+   "lon": 38.6,
+   "lat": 38.4,
+   "group": "anatolien",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Euphratübergang der Karawanen auf dem Weg nach Kanesch."
+  },
+  {
+   "id": "alaschija",
+   "name": "Alaschija",
+   "lon": 33.2,
+   "lat": 35.05,
+   "group": "kueste",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Kupferland, meist mit Zypern gleichgesetzt; Mari kannte sein Kupfer."
+  },
+  {
+   "id": "arwad",
+   "name": "Arwad und Sumur",
+   "lon": 36.0,
+   "lat": 34.8,
+   "group": "kueste",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Küste am Ausgang der Senke von Homs.",
+   "weight": 2.0
+  },
+  {
+   "id": "byblos",
+   "name": "Byblos",
+   "lon": 35.75,
+   "lat": 34.15,
+   "group": "kueste",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Holzhafen mit alten Beziehungen zu Ägypten; König Yantin-Hammu beschenkte Zimri-Lim.",
+   "points": [
+    [
+     35.45,
+     33.55
+    ]
+   ],
+   "weight": 1.3
+  },
+  {
+   "id": "qadesch",
+   "name": "Qadesch",
+   "lon": 36.45,
+   "lat": 34.35,
+   "group": "amurru",
+   "holder": "qatna",
+   "strength": 4,
+   "note": "Stadt am oberen Orontes unter Qatnas Einfluss.",
+   "weight": 1.2
+  },
+  {
+   "id": "nazala",
+   "name": "Nazala",
+   "lon": 37.5,
+   "lat": 34.25,
+   "group": "amurru",
+   "holder": "qatna",
+   "strength": 2,
+   "note": "Oase Qaryatein am Wüstenweg, Außenposten Qatnas."
+  },
+  {
+   "id": "tadmer",
+   "name": "Tadmer",
+   "lon": 38.4,
+   "lat": 34.6,
+   "group": "amurru",
+   "holder": "qatna",
+   "strength": 2,
+   "note": "Palmyra, Brunnenstation zwischen Mari und Qatna."
+  },
+  {
+   "id": "apum",
+   "name": "Apum (Damaskus)",
+   "lon": 36.4,
+   "lat": 33.4,
+   "group": "amurru",
+   "holder": "qatna",
+   "strength": 3,
+   "note": "Oase von Damaskus; Briefe aus Mari nennen das Land Apum."
+  },
+  {
+   "id": "megiddo",
+   "name": "Megiddo",
+   "lon": 35.05,
+   "lat": 32.45,
+   "group": "kanaan",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Befestigte Stadt am Rand der Jesreel-Ebene.",
+   "weight": 1.3
+  },
+  {
+   "id": "sichem",
+   "name": "Sichem",
+   "lon": 35.3,
+   "lat": 31.9,
+   "group": "kanaan",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Bergland mit einer großen Stadtmauer dieser Zeit."
+  },
+  {
+   "id": "aschkelon",
+   "name": "Aschkelon",
+   "lon": 34.6,
+   "lat": 31.4,
+   "group": "kanaan",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Hafenstadt mit gewaltigem Erdwall und Tor aus Lehmziegeln."
+  },
+  {
+   "id": "baschan",
+   "name": "Baschan",
+   "lon": 36.3,
+   "lat": 32.7,
+   "group": "kanaan",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Hochebene östlich des Sees Genezareth."
+  },
+  {
+   "id": "moab",
+   "name": "Moab",
+   "lon": 35.9,
+   "lat": 31.4,
+   "group": "kanaan",
+   "holder": "neutral",
+   "strength": 2,
+   "note": "Hochland östlich des Toten Meeres; der Name ist erst später belegt."
+  },
+  {
+   "id": "sinai",
+   "name": "Sinai",
+   "lon": 33.7,
+   "lat": 30.6,
+   "group": "kanaan",
+   "holder": "neutral",
+   "strength": 2,
+   "note": "Wüstenweg zwischen Kanaan und Ägypten."
+  },
+  {
+   "id": "avaris",
+   "name": "Avaris",
+   "lon": 31.9,
+   "lat": 30.75,
+   "group": "kanaan",
+   "holder": "neutral",
+   "strength": 4,
+   "note": "Stadt im Ostdelta mit vielen Zuwanderern aus Kanaan."
+  },
+  {
+   "id": "xois",
+   "name": "Westdelta",
+   "lon": 30.7,
+   "lat": 30.8,
+   "group": "kanaan",
+   "holder": "neutral",
+   "strength": 3,
+   "note": "Marschen und Weiden am westlichen Nilarm."
+  }
+ ],
+ "borders": [
+  {
+   "a": "babylon_west",
+   "b": "babylon_ost",
+   "note": "Euphratbrücke oder Fähre; der Fluss teilte die Stadt"
+  },
+  {
+   "a": "babylon_west",
+   "b": "sippar",
+   "note": "Uferstraße am Euphrat"
+  },
+  {
+   "a": "babylon_west",
+   "b": "marad"
+  },
+  {
+   "a": "babylon_west",
+   "b": "kazallu"
+  },
+  {
+   "a": "babylon_ost",
+   "b": "upi"
+  },
+  {
+   "a": "babylon_ost",
+   "b": "kisch"
+  },
+  {
+   "a": "babylon_ost",
+   "b": "marad"
+  },
+  {
+   "a": "babylon_ost",
+   "b": "nippur"
+  },
+  {
+   "a": "susa_akropolis",
+   "b": "susa_stadt"
+  },
+  {
+   "a": "susa_akropolis",
+   "b": "paschime",
+   "note": "Weg über die Kercha"
+  },
+  {
+   "a": "susa_akropolis",
+   "b": "adamdun"
+  },
+  {
+   "a": "susa_stadt",
+   "b": "schimaschki",
+   "note": "Aufstieg ins Hochland"
+  },
+  {
+   "a": "susa_stadt",
+   "b": "adamdun"
+  },
+  {
+   "a": "mari",
+   "b": "hanat"
+  },
+  {
+   "a": "mari",
+   "b": "terqa"
+  },
+  {
+   "a": "mari",
+   "b": "qattunan"
+  },
+  {
+   "a": "aleppo",
+   "b": "emar",
+   "note": "Karawanenweg vom Euphrat nach Aleppo"
+  },
+  {
+   "a": "aleppo",
+   "b": "urschum"
+  },
+  {
+   "a": "aleppo",
+   "b": "alalach"
+  },
+  {
+   "a": "aleppo",
+   "b": "ebla"
+  },
+  {
+   "a": "qatna",
+   "b": "ebla"
+  },
+  {
+   "a": "qatna",
+   "b": "arwad"
+  },
+  {
+   "a": "qatna",
+   "b": "qadesch"
+  },
+  {
+   "a": "qatna",
+   "b": "nazala"
+  },
+  {
+   "a": "qatna",
+   "b": "tadmer"
+  },
+  {
+   "a": "larsa",
+   "b": "nippur"
+  },
+  {
+   "a": "larsa",
+   "b": "isin"
+  },
+  {
+   "a": "larsa",
+   "b": "uruk"
+  },
+  {
+   "a": "larsa",
+   "b": "ur"
+  },
+  {
+   "a": "larsa",
+   "b": "lagasch"
+  },
+  {
+   "a": "eschnunna",
+   "b": "upi",
+   "note": "Dijalamündung"
+  },
+  {
+   "a": "eschnunna",
+   "b": "der"
+  },
+  {
+   "a": "eschnunna",
+   "b": "mankisum"
+  },
+  {
+   "a": "eschnunna",
+   "b": "meturan"
+  },
+  {
+   "a": "eschnunna",
+   "b": "gutium"
+  },
+  {
+   "a": "assur",
+   "b": "ekallatum"
+  },
+  {
+   "a": "assur",
+   "b": "situllum"
+  },
+  {
+   "a": "assur",
+   "b": "qabra"
+  },
+  {
+   "a": "assur",
+   "b": "arrapcha"
+  },
+  {
+   "a": "schubat_enlil",
+   "b": "karana"
+  },
+  {
+   "a": "schubat_enlil",
+   "b": "razama"
+  },
+  {
+   "a": "schubat_enlil",
+   "b": "kahat"
+  },
+  {
+   "a": "kanesch",
+   "b": "puruschhanda"
+  },
+  {
+   "a": "kanesch",
+   "b": "tuwanuwa"
+  },
+  {
+   "a": "kanesch",
+   "b": "hurama"
+  },
+  {
+   "a": "ugarit",
+   "b": "alalach"
+  },
+  {
+   "a": "ugarit",
+   "b": "ebla"
+  },
+  {
+   "a": "ugarit",
+   "b": "arwad"
+  },
+  {
+   "a": "hazor",
+   "b": "byblos",
+   "note": "Küstenstraße"
+  },
+  {
+   "a": "hazor",
+   "b": "apum"
+  },
+  {
+   "a": "hazor",
+   "b": "megiddo"
+  },
+  {
+   "a": "hazor",
+   "b": "baschan"
+  },
+  {
+   "a": "memphis",
+   "b": "avaris"
+  },
+  {
+   "a": "memphis",
+   "b": "xois"
+  },
+  {
+   "a": "sippar",
+   "b": "rapiqum"
+  },
+  {
+   "a": "sippar",
+   "b": "upi",
+   "note": "Kanalland zwischen Euphrat und Tigris, Elams Weg nach Hiritum"
+  },
+  {
+   "a": "sippar",
+   "b": "kazallu"
+  },
+  {
+   "a": "sippar",
+   "b": "mankisum"
+  },
+  {
+   "a": "sippar",
+   "b": "situllum"
+  },
+  {
+   "a": "sippar",
+   "b": "jablija"
+  },
+  {
+   "a": "rapiqum",
+   "b": "kazallu"
+  },
+  {
+   "a": "rapiqum",
+   "b": "jablija"
+  },
+  {
+   "a": "upi",
+   "b": "kisch"
+  },
+  {
+   "a": "upi",
+   "b": "der"
+  },
+  {
+   "a": "kisch",
+   "b": "nippur"
+  },
+  {
+   "a": "marad",
+   "b": "kazallu"
+  },
+  {
+   "a": "marad",
+   "b": "isin",
+   "note": "Grenze zwischen Babylon und Larsa"
+  },
+  {
+   "a": "nippur",
+   "b": "isin"
+  },
+  {
+   "a": "nippur",
+   "b": "lagasch",
+   "note": "Kanäle Sumers"
+  },
+  {
+   "a": "nippur",
+   "b": "paschime"
+  },
+  {
+   "a": "nippur",
+   "b": "malgium"
+  },
+  {
+   "a": "isin",
+   "b": "uruk"
+  },
+  {
+   "a": "uruk",
+   "b": "ur"
+  },
+  {
+   "a": "ur",
+   "b": "lagasch"
+  },
+  {
+   "a": "ur",
+   "b": "meerland"
+  },
+  {
+   "a": "ur",
+   "b": "tilmun"
+  },
+  {
+   "a": "lagasch",
+   "b": "meerland"
+  },
+  {
+   "a": "meerland",
+   "b": "tilmun"
+  },
+  {
+   "a": "meerland",
+   "b": "paschime"
+  },
+  {
+   "a": "meerland",
+   "b": "adamdun"
+  },
+  {
+   "a": "meerland",
+   "b": "huchnur"
+  },
+  {
+   "a": "awan",
+   "b": "schimaschki"
+  },
+  {
+   "a": "awan",
+   "b": "paschime"
+  },
+  {
+   "a": "awan",
+   "b": "der",
+   "note": "Straße nach Elam am Fuß des Zagros"
+  },
+  {
+   "a": "awan",
+   "b": "gutium"
+  },
+  {
+   "a": "paschime",
+   "b": "malgium"
+  },
+  {
+   "a": "adamdun",
+   "b": "huchnur"
+  },
+  {
+   "a": "huchnur",
+   "b": "anschan",
+   "note": "Weg von Susa nach Anschan"
+  },
+  {
+   "a": "huchnur",
+   "b": "lijan"
+  },
+  {
+   "a": "anschan",
+   "b": "lijan"
+  },
+  {
+   "a": "malgium",
+   "b": "der"
+  },
+  {
+   "a": "der",
+   "b": "gutium"
+  },
+  {
+   "a": "mankisum",
+   "b": "meturan"
+  },
+  {
+   "a": "mankisum",
+   "b": "situllum"
+  },
+  {
+   "a": "meturan",
+   "b": "simurrum",
+   "note": "Durchbruch der Dijala"
+  },
+  {
+   "a": "gutium",
+   "b": "simurrum"
+  },
+  {
+   "a": "simurrum",
+   "b": "lullubum"
+  },
+  {
+   "a": "simurrum",
+   "b": "arrapcha"
+  },
+  {
+   "a": "lullubum",
+   "b": "turukku"
+  },
+  {
+   "a": "turukku",
+   "b": "qabra"
+  },
+  {
+   "a": "ekallatum",
+   "b": "situllum"
+  },
+  {
+   "a": "ekallatum",
+   "b": "ninive"
+  },
+  {
+   "a": "ekallatum",
+   "b": "qabra"
+  },
+  {
+   "a": "ekallatum",
+   "b": "karana"
+  },
+  {
+   "a": "situllum",
+   "b": "arrapcha"
+  },
+  {
+   "a": "situllum",
+   "b": "hanat"
+  },
+  {
+   "a": "situllum",
+   "b": "jablija"
+  },
+  {
+   "a": "ninive",
+   "b": "qabra"
+  },
+  {
+   "a": "ninive",
+   "b": "karana"
+  },
+  {
+   "a": "ninive",
+   "b": "razama",
+   "note": "Tigrisfurt bei Ninive"
+  },
+  {
+   "a": "qabra",
+   "b": "arrapcha"
+  },
+  {
+   "a": "andarig",
+   "b": "karana"
+  },
+  {
+   "a": "andarig",
+   "b": "qattunan"
+  },
+  {
+   "a": "karana",
+   "b": "razama"
+  },
+  {
+   "a": "karana",
+   "b": "kahat"
+  },
+  {
+   "a": "karana",
+   "b": "hanat"
+  },
+  {
+   "a": "kahat",
+   "b": "aschnakkum"
+  },
+  {
+   "a": "kahat",
+   "b": "qattunan"
+  },
+  {
+   "a": "aschnakkum",
+   "b": "eluhut"
+  },
+  {
+   "a": "aschnakkum",
+   "b": "harran"
+  },
+  {
+   "a": "eluhut",
+   "b": "nihrija"
+  },
+  {
+   "a": "nihrija",
+   "b": "harran"
+  },
+  {
+   "a": "nihrija",
+   "b": "hahhum",
+   "note": "Euphratfurt der Karawanen"
+  },
+  {
+   "a": "harran",
+   "b": "qattunan"
+  },
+  {
+   "a": "harran",
+   "b": "tuttul"
+  },
+  {
+   "a": "harran",
+   "b": "karkemisch"
+  },
+  {
+   "a": "hanat",
+   "b": "jablija"
+  },
+  {
+   "a": "hanat",
+   "b": "qattunan"
+  },
+  {
+   "a": "terqa",
+   "b": "qattunan"
+  },
+  {
+   "a": "terqa",
+   "b": "halabit"
+  },
+  {
+   "a": "terqa",
+   "b": "tadmer",
+   "note": "Wüstenpiste nach Palmyra"
+  },
+  {
+   "a": "qattunan",
+   "b": "tuttul"
+  },
+  {
+   "a": "halabit",
+   "b": "tuttul"
+  },
+  {
+   "a": "tuttul",
+   "b": "emar"
+  },
+  {
+   "a": "emar",
+   "b": "karkemisch"
+  },
+  {
+   "a": "emar",
+   "b": "urschum"
+  },
+  {
+   "a": "emar",
+   "b": "ebla"
+  },
+  {
+   "a": "karkemisch",
+   "b": "urschum"
+  },
+  {
+   "a": "urschum",
+   "b": "alalach"
+  },
+  {
+   "a": "urschum",
+   "b": "adanija"
+  },
+  {
+   "a": "urschum",
+   "b": "mamma"
+  },
+  {
+   "a": "alalach",
+   "b": "ebla"
+  },
+  {
+   "a": "alalach",
+   "b": "adanija",
+   "note": "Syrische Pforte"
+  },
+  {
+   "a": "puruschhanda",
+   "b": "tuwanuwa"
+  },
+  {
+   "a": "tuwanuwa",
+   "b": "adanija",
+   "note": "Kilikische Pforte"
+  },
+  {
+   "a": "tuwanuwa",
+   "b": "hurama"
+  },
+  {
+   "a": "mamma",
+   "b": "hurama"
+  },
+  {
+   "a": "mamma",
+   "b": "hahhum"
+  },
+  {
+   "a": "hurama",
+   "b": "hahhum"
+  },
+  {
+   "a": "arwad",
+   "b": "byblos"
+  },
+  {
+   "a": "arwad",
+   "b": "qadesch",
+   "note": "Senke von Homs"
+  },
+  {
+   "a": "qadesch",
+   "b": "nazala"
+  },
+  {
+   "a": "qadesch",
+   "b": "apum"
+  },
+  {
+   "a": "nazala",
+   "b": "tadmer"
+  },
+  {
+   "a": "nazala",
+   "b": "apum"
+  },
+  {
+   "a": "apum",
+   "b": "baschan"
+  },
+  {
+   "a": "megiddo",
+   "b": "sichem"
+  },
+  {
+   "a": "sichem",
+   "b": "aschkelon"
+  },
+  {
+   "a": "sichem",
+   "b": "moab",
+   "note": "Jordanfurt bei Jericho"
+  },
+  {
+   "a": "aschkelon",
+   "b": "moab"
+  },
+  {
+   "a": "aschkelon",
+   "b": "sinai",
+   "note": "Horusweg"
+  },
+  {
+   "a": "baschan",
+   "b": "moab"
+  },
+  {
+   "a": "sinai",
+   "b": "avaris",
+   "note": "Horusweg"
+  },
+  {
+   "a": "avaris",
+   "b": "xois"
+  },
+  {
+   "a": "susa_akropolis",
+   "b": "schimaschki",
+   "blocked": true,
+   "note": "Zagros"
+  },
+  {
+   "a": "paschime",
+   "b": "schimaschki",
+   "blocked": true,
+   "note": "Zagros"
+  },
+  {
+   "a": "awan",
+   "b": "malgium",
+   "blocked": true,
+   "note": "Tigris"
+  },
+  {
+   "a": "paschime",
+   "b": "lagasch",
+   "blocked": true,
+   "note": "Tigris"
+  },
+  {
+   "a": "kisch",
+   "b": "malgium",
+   "blocked": true,
+   "note": "Tigris"
+  },
+  {
+   "a": "upi",
+   "b": "babylon_west",
+   "blocked": true,
+   "note": "Euphrat"
+  },
+  {
+   "a": "meturan",
+   "b": "gutium",
+   "blocked": true,
+   "note": "Dschebel Hamrin"
+  },
+  {
+   "a": "meturan",
+   "b": "arrapcha",
+   "blocked": true,
+   "note": "Dschebel Hamrin"
+  },
+  {
+   "a": "mankisum",
+   "b": "arrapcha",
+   "blocked": true,
+   "note": "Dschebel Hamrin"
+  },
+  {
+   "a": "lullubum",
+   "b": "arrapcha",
+   "blocked": true,
+   "note": "Zagros"
+  },
+  {
+   "a": "turukku",
+   "b": "arrapcha",
+   "blocked": true,
+   "note": "Zagros"
+  },
+  {
+   "a": "turukku",
+   "b": "ninive",
+   "blocked": true,
+   "note": "Kurdische Berge"
+  },
+  {
+   "a": "ekallatum",
+   "b": "hanat",
+   "blocked": true,
+   "note": "Wasserlose Steppe"
+  },
+  {
+   "a": "andarig",
+   "b": "kahat",
+   "blocked": true,
+   "note": "Dschebel Sindschar"
+  },
+  {
+   "a": "eluhut",
+   "b": "kahat",
+   "blocked": true,
+   "note": "Bergland des Tur Abdin"
+  },
+  {
+   "a": "aschnakkum",
+   "b": "nihrija",
+   "blocked": true,
+   "note": "Bergland des Tur Abdin"
+  },
+  {
+   "a": "tuttul",
+   "b": "karkemisch",
+   "blocked": true,
+   "note": "Euphrat"
+  },
+  {
+   "a": "nihrija",
+   "b": "karkemisch",
+   "blocked": true,
+   "note": "Euphrat"
+  },
+  {
+   "a": "karkemisch",
+   "b": "hahhum",
+   "blocked": true,
+   "note": "Taurus"
+  },
+  {
+   "a": "urschum",
+   "b": "hahhum",
+   "blocked": true,
+   "note": "Taurus"
+  },
+  {
+   "a": "mamma",
+   "b": "adanija",
+   "blocked": true,
+   "note": "Taurus"
+  },
+  {
+   "a": "tuwanuwa",
+   "b": "mamma",
+   "blocked": true,
+   "note": "Taurus"
+  },
+  {
+   "a": "ebla",
+   "b": "tadmer",
+   "blocked": true,
+   "note": "Syrische Wüste"
+  },
+  {
+   "a": "emar",
+   "b": "tadmer",
+   "blocked": true,
+   "note": "Syrische Wüste"
+  },
+  {
+   "a": "halabit",
+   "b": "tadmer",
+   "blocked": true,
+   "note": "Syrische Wüste"
+  },
+  {
+   "a": "halabit",
+   "b": "qattunan",
+   "blocked": true,
+   "note": "Euphrat"
+  },
+  {
+   "a": "halabit",
+   "b": "emar",
+   "blocked": true,
+   "note": "Euphrat"
+  },
+  {
+   "a": "ebla",
+   "b": "arwad",
+   "blocked": true,
+   "note": "Dschebel Ansarije"
+  },
+  {
+   "a": "byblos",
+   "b": "qadesch",
+   "blocked": true,
+   "note": "Libanon"
+  },
+  {
+   "a": "byblos",
+   "b": "apum",
+   "blocked": true,
+   "note": "Libanon"
+  },
+  {
+   "a": "baschan",
+   "b": "sichem",
+   "blocked": true,
+   "note": "Jordan"
+  },
+  {
+   "a": "baschan",
+   "b": "megiddo",
+   "blocked": true,
+   "note": "Jordan"
+  },
+  {
+   "a": "uruk",
+   "b": "marad",
+   "blocked": true,
+   "note": "Euphrat"
+  },
+  {
+   "a": "susa_akropolis",
+   "b": "mari",
+   "sea": true,
+   "note": "Zinnweg: Direkter Handel zwischen Susa und Mari ist seit 1767 v. Chr. belegt"
+  },
+  {
+   "a": "assur",
+   "b": "kanesch",
+   "sea": true,
+   "note": "Eselkarawanen mit Zinn und Stoffen, zurück mit Silber und Gold"
+  },
+  {
+   "a": "ugarit",
+   "b": "alaschija",
+   "sea": true,
+   "note": "Kupferschiffe von Alaschija zur syrischen Küste"
+  },
+  {
+   "a": "mari",
+   "b": "hazor",
+   "sea": true,
+   "note": "Zinnlieferungen von Mari nach Hazor"
+  },
+  {
+   "a": "qatna",
+   "b": "mari",
+   "sea": true,
+   "note": "Wüstenstraße über Tadmer"
+  },
+  {
+   "a": "larsa",
+   "b": "tilmun",
+   "sea": true,
+   "note": "Golfhandel: Kupfer kam über Tilmun nach Ur"
+  },
+  {
+   "a": "memphis",
+   "b": "byblos",
+   "sea": true,
+   "note": "Byblosschiffe mit Zedernholz"
+  },
+  {
+   "a": "babylon_west",
+   "b": "aleppo",
+   "sea": true,
+   "note": "Euphratfahrt über Emar nach Aleppo"
+  },
+  {
+   "a": "alaschija",
+   "b": "arwad",
+   "sea": true,
+   "note": "Überfahrt nach Zypern"
+  }
+ ],
+ "features": [
+  {
+   "type": "city",
+   "name": "Babylon",
+   "lon": 44.42,
+   "lat": 32.54
+  },
+  {
+   "type": "city",
+   "name": "Susa",
+   "lon": 48.25,
+   "lat": 32.19
+  },
+  {
+   "type": "city",
+   "name": "Mari",
+   "lon": 40.89,
+   "lat": 34.55
+  },
+  {
+   "type": "city",
+   "name": "Aleppo",
+   "lon": 37.16,
+   "lat": 36.2
+  },
+  {
+   "type": "city",
+   "name": "Qatna",
+   "lon": 36.87,
+   "lat": 34.84
+  },
+  {
+   "type": "city",
+   "name": "Larsa",
+   "lon": 45.86,
+   "lat": 31.29
+  },
+  {
+   "type": "city",
+   "name": "Assur",
+   "lon": 43.26,
+   "lat": 35.46
+  },
+  {
+   "type": "city",
+   "name": "Schubat-Enlil",
+   "lon": 41.96,
+   "lat": 36.96
+  },
+  {
+   "type": "city",
+   "name": "Kanesch",
+   "lon": 35.63,
+   "lat": 38.85
+  },
+  {
+   "type": "city",
+   "name": "Ugarit",
+   "lon": 35.78,
+   "lat": 35.6
+  },
+  {
+   "type": "city",
+   "name": "Hazor",
+   "lon": 35.57,
+   "lat": 33.02
+  },
+  {
+   "type": "city",
+   "name": "Memphis",
+   "lon": 31.25,
+   "lat": 29.85
+  },
+  {
+   "type": "city",
+   "name": "Ninive",
+   "lon": 43.15,
+   "lat": 36.36
+  },
+  {
+   "type": "city",
+   "name": "Der",
+   "lon": 45.98,
+   "lat": 33.1
+  },
+  {
+   "type": "city",
+   "name": "Nippur",
+   "lon": 45.23,
+   "lat": 32.13
+  },
+  {
+   "type": "city",
+   "name": "Uruk",
+   "lon": 45.64,
+   "lat": 31.32
+  },
+  {
+   "type": "city",
+   "name": "Terqa",
+   "lon": 40.57,
+   "lat": 34.92
+  },
+  {
+   "type": "city",
+   "name": "Tuttul",
+   "lon": 39.05,
+   "lat": 35.95
+  },
+  {
+   "type": "city",
+   "name": "Harran",
+   "lon": 39.03,
+   "lat": 36.86
+  },
+  {
+   "type": "city",
+   "name": "Karkemisch",
+   "lon": 38.02,
+   "lat": 36.83
+  },
+  {
+   "type": "city",
+   "name": "Emar",
+   "lon": 38.08,
+   "lat": 36.01
+  },
+  {
+   "type": "city",
+   "name": "Alalach",
+   "lon": 36.38,
+   "lat": 36.24
+  },
+  {
+   "type": "city",
+   "name": "Byblos",
+   "lon": 35.65,
+   "lat": 34.12
+  },
+  {
+   "type": "city",
+   "name": "Damaskus",
+   "lon": 36.31,
+   "lat": 33.51
+  },
+  {
+   "type": "city",
+   "name": "Avaris",
+   "lon": 31.83,
+   "lat": 30.79
+  },
+  {
+   "type": "city",
+   "name": "Anschan",
+   "lon": 52.4,
+   "lat": 30.0
+  },
+  {
+   "type": "city",
+   "name": "Puruschhanda",
+   "lon": 33.83,
+   "lat": 38.41
+  },
+  {
+   "type": "fort",
+   "name": "Sippar",
+   "lon": 44.25,
+   "lat": 33.06
+  },
+  {
+   "type": "fort",
+   "name": "Rapiqum",
+   "lon": 43.2,
+   "lat": 33.42
+  },
+  {
+   "type": "fort",
+   "name": "Hanat",
+   "lon": 41.95,
+   "lat": 34.37
+  },
+  {
+   "type": "fort",
+   "name": "Andarig",
+   "lon": 41.6,
+   "lat": 36.1
+  },
+  {
+   "type": "fort",
+   "name": "Tadmer",
+   "lon": 38.27,
+   "lat": 34.55
+  },
+  {
+   "type": "fort",
+   "name": "Megiddo",
+   "lon": 35.18,
+   "lat": 32.58
+  },
+  {
+   "type": "fort",
+   "name": "Aschkelon",
+   "lon": 34.55,
+   "lat": 31.66
+  },
+  {
+   "type": "battle",
+   "name": "Upi 1765 v. Chr.",
+   "lon": 44.55,
+   "lat": 33.18
+  },
+  {
+   "type": "battle",
+   "name": "Hiritum 1764 v. Chr.",
+   "lon": 44.1,
+   "lat": 33.2
+  },
+  {
+   "type": "battle",
+   "name": "Razama 1765 v. Chr.",
+   "lon": 42.4,
+   "lat": 36.7
+  },
+  {
+   "type": "battle",
+   "name": "Larsa 1763 v. Chr.",
+   "lon": 45.86,
+   "lat": 31.29
+  },
+  {
+   "type": "river",
+   "name": "Euphrat",
+   "points": [
+    [
+     39.4,
+     39.7
+    ],
+    [
+     38.8,
+     39.0
+    ],
+    [
+     38.7,
+     38.45
+    ],
+    [
+     38.4,
+     37.6
+    ],
+    [
+     37.95,
+     36.9
+    ],
+    [
+     38.15,
+     36.1
+    ],
+    [
+     38.9,
+     35.9
+    ],
+    [
+     39.7,
+     35.7
+    ],
+    [
+     40.15,
+     35.3
+    ],
+    [
+     40.6,
+     34.85
+    ],
+    [
+     41.1,
+     34.4
+    ],
+    [
+     42.0,
+     34.35
+    ],
+    [
+     42.8,
+     33.9
+    ],
+    [
+     43.3,
+     33.4
+    ],
+    [
+     44.0,
+     33.05
+    ],
+    [
+     44.42,
+     32.5
+    ],
+    [
+     44.75,
+     31.95
+    ],
+    [
+     45.3,
+     31.55
+    ],
+    [
+     46.0,
+     31.0
+    ],
+    [
+     47.0,
+     31.0
+    ],
+    [
+     47.9,
+     30.4
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Tigris",
+   "points": [
+    [
+     39.9,
+     38.4
+    ],
+    [
+     40.23,
+     37.9
+    ],
+    [
+     41.4,
+     37.7
+    ],
+    [
+     42.2,
+     37.3
+    ],
+    [
+     43.1,
+     36.4
+    ],
+    [
+     43.3,
+     35.5
+    ],
+    [
+     43.65,
+     34.7
+    ],
+    [
+     44.3,
+     33.9
+    ],
+    [
+     44.6,
+     33.1
+    ],
+    [
+     45.4,
+     32.75
+    ],
+    [
+     46.2,
+     32.4
+    ],
+    [
+     46.7,
+     31.9
+    ],
+    [
+     47.2,
+     31.3
+    ],
+    [
+     47.45,
+     31.0
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Chabur",
+   "points": [
+    [
+     40.1,
+     36.85
+    ],
+    [
+     40.75,
+     36.45
+    ],
+    [
+     40.8,
+     35.9
+    ],
+    [
+     40.55,
+     35.4
+    ],
+    [
+     40.43,
+     35.12
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Balich",
+   "points": [
+    [
+     38.95,
+     36.7
+    ],
+    [
+     39.05,
+     36.3
+    ],
+    [
+     39.08,
+     35.95
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Dijala",
+   "points": [
+    [
+     45.9,
+     35.0
+    ],
+    [
+     45.2,
+     34.4
+    ],
+    [
+     44.95,
+     33.8
+    ],
+    [
+     44.6,
+     33.25
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Unterer Zab",
+   "points": [
+    [
+     45.3,
+     36.1
+    ],
+    [
+     44.5,
+     35.7
+    ],
+    [
+     43.5,
+     35.3
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Oberer Zab",
+   "points": [
+    [
+     44.4,
+     36.9
+    ],
+    [
+     43.9,
+     36.3
+    ],
+    [
+     43.4,
+     35.95
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Orontes",
+   "points": [
+    [
+     36.45,
+     34.2
+    ],
+    [
+     36.6,
+     34.8
+    ],
+    [
+     36.4,
+     35.3
+    ],
+    [
+     36.35,
+     35.9
+    ],
+    [
+     36.2,
+     36.2
+    ],
+    [
+     35.98,
+     36.05
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Jordan",
+   "points": [
+    [
+     35.62,
+     33.2
+    ],
+    [
+     35.57,
+     32.7
+    ],
+    [
+     35.56,
+     32.2
+    ],
+    [
+     35.54,
+     31.8
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Karun",
+   "points": [
+    [
+     49.6,
+     32.1
+    ],
+    [
+     48.9,
+     31.9
+    ],
+    [
+     48.7,
+     31.3
+    ],
+    [
+     48.3,
+     30.6
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Kercha",
+   "points": [
+    [
+     47.2,
+     33.9
+    ],
+    [
+     47.7,
+     33.2
+    ],
+    [
+     48.1,
+     32.5
+    ],
+    [
+     47.9,
+     31.8
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Nil",
+   "points": [
+    [
+     31.24,
+     28.6
+    ],
+    [
+     31.23,
+     30.1
+    ],
+    [
+     31.2,
+     30.6
+    ],
+    [
+     31.45,
+     31.0
+    ],
+    [
+     31.81,
+     31.45
+    ]
+   ]
+  },
+  {
+   "type": "river",
+   "name": "Halys (Kızılırmak)",
+   "points": [
+    [
+     37.0,
+     39.55
+    ],
+    [
+     35.9,
+     39.1
+    ],
+    [
+     35.0,
+     38.75
+    ],
+    [
+     34.3,
+     38.8
+    ],
+    [
+     33.6,
+     39.5
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Zagros",
+   "points": [
+    [
+     45.4,
+     36.9
+    ],
+    [
+     46.0,
+     35.9
+    ],
+    [
+     46.3,
+     35.2
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Zagros",
+   "points": [
+    [
+     46.6,
+     34.7
+    ],
+    [
+     47.3,
+     34.0
+    ],
+    [
+     47.0,
+     33.4
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Zagros",
+   "points": [
+    [
+     48.3,
+     33.0
+    ],
+    [
+     49.2,
+     32.6
+    ],
+    [
+     50.0,
+     31.9
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Zagros",
+   "points": [
+    [
+     50.5,
+     31.3
+    ],
+    [
+     51.2,
+     30.4
+    ],
+    [
+     51.8,
+     29.7
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Taurus",
+   "points": [
+    [
+     33.2,
+     36.9
+    ],
+    [
+     34.3,
+     37.35
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Taurus",
+   "points": [
+    [
+     35.0,
+     37.55
+    ],
+    [
+     35.8,
+     37.95
+    ],
+    [
+     36.4,
+     38.15
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Taurus",
+   "points": [
+    [
+     37.2,
+     38.05
+    ],
+    [
+     38.0,
+     38.0
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Taurus",
+   "points": [
+    [
+     38.9,
+     38.15
+    ],
+    [
+     40.0,
+     38.2
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Amanos",
+   "points": [
+    [
+     36.2,
+     36.6
+    ],
+    [
+     36.5,
+     37.15
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Libanon",
+   "points": [
+    [
+     36.3,
+     34.45
+    ],
+    [
+     35.95,
+     34.0
+    ],
+    [
+     35.65,
+     33.6
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Dschebel Ansarije",
+   "points": [
+    [
+     36.2,
+     35.75
+    ],
+    [
+     36.2,
+     35.0
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Dschebel Sindschar",
+   "points": [
+    [
+     41.2,
+     36.35
+    ],
+    [
+     42.1,
+     36.35
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Dschebel Hamrin",
+   "points": [
+    [
+     43.5,
+     35.0
+    ],
+    [
+     44.4,
+     34.4
+    ],
+    [
+     45.2,
+     34.05
+    ]
+   ]
+  },
+  {
+   "type": "mountains",
+   "name": "Antilibanon",
+   "points": [
+    [
+     36.6,
+     34.15
+    ],
+    [
+     36.1,
+     33.7
+    ]
+   ]
+  }
+ ]
+}

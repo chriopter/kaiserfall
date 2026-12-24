@@ -1,0 +1,391 @@
+{
+  "claims": [
+    {
+      "id": "maurya-01",
+      "claim": "Seleucus crossed the Indus and confronted Chandragupta between 305 and 303 BC.",
+      "used_in": "spec.json (war)",
+      "sources": [
+        {
+          "title": "Seleucid–Mauryan war and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Article on the war, citing Appian."
+        },
+        {
+          "title": "The Extent of the Cession of Ariana by Seleukos Nikator",
+          "publisher": "Vincent A. Smith, The Early History of India (1924)",
+          "kind": "scholarly",
+          "url": "https://akshara.ink/books/early-history-of-india-1924/chapters/14-appendix-f-the-extent-of-the-cession-of-ariana-by-seleukos-ni",
+          "says": "Collects the ancient passages."
+        }
+      ],
+      "status": "confirmed",
+      "note": "No details of the fighting survive."
+    },
+    {
+      "id": "maurya-02",
+      "claim": "The peace gave Chandragupta lands west of the Indus and Seleucus 500 elephants, with a marriage tie.",
+      "used_in": "dossier.md (Verlauf)",
+      "sources": [
+        {
+          "title": "The Extent of the Cession of Ariana by Seleukos Nikator",
+          "publisher": "Vincent A. Smith, The Early History of India (1924)",
+          "kind": "scholarly",
+          "url": "https://akshara.ink/books/early-history-of-india-1924/chapters/14-appendix-f-the-extent-of-the-cession-of-ariana-by-seleukos-ni",
+          "says": "Quotes Strabo, Appian, Plutarch, Justin and Pliny."
+        },
+        {
+          "title": "Seleucid–Mauryan war and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Summarises the terms."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "maurya-03",
+      "claim": "Which satrapies were ceded, in particular Aria, is disputed.",
+      "used_in": "spec.json (regions.areia, alexandria_a, kapisa, gedrosia)",
+      "sources": [
+        {
+          "title": "The Extent of the Cession of Ariana by Seleukos Nikator",
+          "publisher": "Vincent A. Smith, The Early History of India (1924)",
+          "kind": "scholarly",
+          "url": "https://akshara.ink/books/early-history-of-india-1924/chapters/14-appendix-f-the-extent-of-the-cession-of-ariana-by-seleukos-ni",
+          "says": "Includes Aria."
+        },
+        {
+          "title": "Seleucid–Mauryan war and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Quotes Kosmin, who calls Aria and Arachosia only possible."
+        }
+      ],
+      "status": "disputed",
+      "note": ""
+    },
+    {
+      "id": "maurya-04",
+      "claim": "The king of the Calingae had 60,000 foot, 1,000 horse and 700 elephants.",
+      "used_in": "spec.json (sides.kalinga)",
+      "sources": [
+        {
+          "title": "Natural History, Book 6",
+          "publisher": "Pliny the Elder, trans., attalus.org",
+          "kind": "primary",
+          "url": "https://www.attalus.org/pliny/hn6a.html",
+          "says": "Section 66."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Goes back to Megasthenes."
+    },
+    {
+      "id": "maurya-05",
+      "claim": "The Andarae had thirty walled towns, 100,000 foot, 2,000 horse and 1,000 elephants.",
+      "used_in": "spec.json (sides.andhra)",
+      "sources": [
+        {
+          "title": "Natural History, Book 6",
+          "publisher": "Pliny the Elder, trans., attalus.org",
+          "kind": "primary",
+          "url": "https://www.attalus.org/pliny/hn6a.html",
+          "says": "Section 67."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Goes back to Megasthenes."
+    },
+    {
+      "id": "maurya-06",
+      "claim": "Tosali and Dhanyakataka as chief towns in 305 BC.",
+      "used_in": "spec.json (regions.tosali, dhanyakataka)",
+      "sources": [
+        {
+          "title": "The Edicts of King Asoka",
+          "publisher": "trans. S. Dhammika, Colorado State University",
+          "kind": "primary",
+          "url": "https://www.cs.colostate.edu/~malaiya/ashoka.html",
+          "says": "Shows Tosali as an administrative seat under Ashoka."
+        }
+      ],
+      "status": "corrected",
+      "note": "An assumption of the map, named in design_notes."
+    },
+    {
+      "id": "maurya-07",
+      "claim": "Ashoka names Cholas, Pandyas, Satiyaputras and Keralaputras as peoples beyond his borders.",
+      "used_in": "spec.json (sides.tamil, regions.satiyaputra)",
+      "sources": [
+        {
+          "title": "The Edicts of King Asoka",
+          "publisher": "trans. S. Dhammika, Colorado State University",
+          "kind": "primary",
+          "url": "https://www.cs.colostate.edu/~malaiya/ashoka.html",
+          "says": "Rock edicts 2 and 13."
+        }
+      ],
+      "status": "confirmed",
+      "note": "About fifty years later."
+    },
+    {
+      "id": "maurya-08",
+      "claim": "Megasthenes knew a Pandya queen whose realm reached the sea.",
+      "used_in": "spec.json (sides.tamil)",
+      "sources": [
+        {
+          "title": "Seleucid–Mauryan war and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Article Pandya dynasty."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Told as legend."
+    },
+    {
+      "id": "maurya-09",
+      "claim": "Ashoka's conquest of Kalinga left 150,000 deported and 100,000 killed.",
+      "used_in": "dossier.md (Gewalt)",
+      "sources": [
+        {
+          "title": "The Edicts of King Asoka",
+          "publisher": "trans. S. Dhammika, Colorado State University",
+          "kind": "primary",
+          "url": "https://www.cs.colostate.edu/~malaiya/ashoka.html",
+          "says": "Rock edict 13."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Two generations after the map."
+    },
+    {
+      "id": "maurya-10",
+      "claim": "Ashoka warns the forest people of his realm.",
+      "used_in": "spec.json (regions.atavi)",
+      "sources": [
+        {
+          "title": "The Edicts of King Asoka",
+          "publisher": "trans. S. Dhammika, Colorado State University",
+          "kind": "primary",
+          "url": "https://www.cs.colostate.edu/~malaiya/ashoka.html",
+          "says": "Rock edict 13."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "maurya-11",
+      "claim": "Chandragupta's governor Pushyagupta built a reservoir near Girnar.",
+      "used_in": "spec.json (regions.surashtra)",
+      "sources": [
+        {
+          "title": "Seleucid–Mauryan war and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Cites the inscription of Rudradaman."
+        }
+      ],
+      "status": "confirmed",
+      "note": "Inscription of the 2nd century AD."
+    },
+    {
+      "id": "maurya-12",
+      "claim": "Seleucus had the distances from the Hyphasis to Palibothra and the mouth of the Ganges surveyed.",
+      "used_in": "spec.json (borders tax_bhir-pat_stadt, pat_palast-tamralipti)",
+      "sources": [
+        {
+          "title": "Natural History, Book 6",
+          "publisher": "Pliny the Elder, trans., attalus.org",
+          "kind": "primary",
+          "url": "https://www.attalus.org/pliny/hn6a.html",
+          "says": "Section 63."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "maurya-13",
+      "claim": "Kautilya prefers the southern road for conch-shells, diamonds, precious stones, pearls and gold.",
+      "used_in": "spec.json (borders pratishthana-madurai)",
+      "sources": [
+        {
+          "title": "Arthashastra, Book VII, chapter 12",
+          "publisher": "Kautilya, trans. R. Shamasastry, Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/Arthashastra/Book_VII",
+          "says": "Book VII, chapter 12."
+        }
+      ],
+      "status": "confirmed",
+      "note": "The text took its present form later."
+    },
+    {
+      "id": "maurya-14",
+      "claim": "The Uttarapatha ran from the Ganges through the Punjab to Taxila and on to Bactria.",
+      "used_in": "spec.json (borders tax_bhir-baktra)",
+      "sources": [
+        {
+          "title": "Seleucid–Mauryan war and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Article Uttarapatha."
+        },
+        {
+          "title": "Trade Networks in Ancient South Asia",
+          "publisher": "Jason Neelis, Brill",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1163/ej.9789004181595.i-372.22",
+          "says": "Bibliographic check only."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "maurya-15",
+      "claim": "Craterus led the elephants home through Arachosia in 325 BC.",
+      "used_in": "spec.json (borders alexandria_a-alor)",
+      "sources": [
+        {
+          "title": "The Anabasis of Alexander, VI 17",
+          "publisher": "Arrian, trans. E. J. Chinnock, Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_VI/Chapter_XVII",
+          "says": "Book 6, chapter 17."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "maurya-16",
+      "claim": "Musicanus revolted in Sindh and was hanged; his cities were destroyed or garrisoned.",
+      "used_in": "spec.json (regions.alor); dossier.md",
+      "sources": [
+        {
+          "title": "The Anabasis of Alexander, VI 17",
+          "publisher": "Arrian, trans. E. J. Chinnock, Wikisource",
+          "kind": "primary",
+          "url": "https://en.wikisource.org/wiki/The_Anabasis_of_Alexander/Book_VI/Chapter_XVII",
+          "says": "Book 6, chapter 17."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "maurya-17",
+      "claim": "Tamralipti was the harbour of the Ganges basin with ships to Ceylon.",
+      "used_in": "spec.json (borders tamralipti-anuradhapura)",
+      "sources": [
+        {
+          "title": "Seleucid–Mauryan war and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Article Tamralipta."
+        },
+        {
+          "title": "Passage to India?",
+          "publisher": "Coningham et al., Cambridge Archaeological Journal 6",
+          "kind": "scholarly",
+          "url": "https://doi.org/10.1017/s0959774300001608",
+          "says": "Early writing at Anuradhapura; bibliographic check only."
+        }
+      ],
+      "status": "disputed",
+      "note": "Direct evidence begins with Ashoka."
+    },
+    {
+      "id": "maurya-18",
+      "claim": "Pataliputra had a wooden wall with towers and gates.",
+      "used_in": "spec.json (regions.pat_stadt)",
+      "sources": [
+        {
+          "title": "Seleucid–Mauryan war and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Articles Pataliputra and Megasthenes."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "maurya-19",
+      "claim": "Ai-Khanoum was founded after 300 BC.",
+      "used_in": "spec.json (regions.oxus)",
+      "sources": [
+        {
+          "title": "Seleucid–Mauryan war and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Article Ai-Khanoum: between 300 and 285 BC."
+        }
+      ],
+      "status": "confirmed",
+      "note": ""
+    },
+    {
+      "id": "maurya-20",
+      "claim": "Jaina tradition lets Chandragupta die at Shravanabelagola.",
+      "used_in": "spec.json (regions.mahishaka)",
+      "sources": [
+        {
+          "title": "Seleucid–Mauryan war and related articles",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Article Chandragupta Maurya."
+        }
+      ],
+      "status": "disputed",
+      "note": "Attested only many centuries later."
+    },
+    {
+      "id": "maurya-21",
+      "claim": "Rüdiger Schmitt calls the cession of eastern Arachosia refuted, though Ashoka later ruled there.",
+      "used_in": "dossier.md (Umstritten)",
+      "sources": [
+        {
+          "title": "Arachosia",
+          "publisher": "Rüdiger Schmitt, Encyclopaedia Iranica",
+          "kind": "encyclopedia",
+          "url": "https://www.iranicaonline.org/articles/arachosia/",
+          "says": "Rejects the cession of 304 or 303 BC."
+        }
+      ],
+      "status": "disputed",
+      "note": "Others count Arachosia among the ceded lands."
+    },
+    {
+      "id": "maurya-22",
+      "claim": "Gandhara west of the Indus may have been ceded only about 303 BC.",
+      "used_in": "spec.json (design_notes, regions.pushkalavati)",
+      "sources": [
+        {
+          "title": "Seleucid–Mauryan war",
+          "publisher": "Wikipedia",
+          "kind": "encyclopedia",
+          "url": "https://en.wikipedia.org/wiki/Seleucid%E2%80%93Mauryan_war",
+          "says": "Quotes Kosmin, who counts Gandhara as certainly ceded."
+        }
+      ],
+      "status": "disputed",
+      "note": "The map gives Pushkalavati to Maurya in 305."
+    }
+  ]
+}
