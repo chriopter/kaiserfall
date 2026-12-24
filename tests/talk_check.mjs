@@ -5,7 +5,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 const ROOT = new URL('../web/static/', import.meta.url), { SAID, LINES, SIDES, LANDS, tongue, line } = await import(new URL('gfx/words.js', ROOT)), { LIST } = await import(new URL('maps/list.js', ROOT)), { EDITION, inEdition } = await import(new URL('maps/edition.js', ROOT));
 let letters = 0; for (const [t, said] of Object.entries(SAID)) { assert.equal(said.length, LINES.length, t); for (const x of said) { assert(x && x.length <= 48 && x === x.trim(), `${t}: ${x}`); letters += x.length; } assert.equal(new Set(said).size, said.length, t + ' says something twice'); }
 assert(letters <= 5000, letters + ' letters');
-const OWN = new Set(['burg', 'drachenwinter', 'piraten', 'unterwelt', 'weltraum', 'zufall']), used = new Set(['en', 'ja', 'de']);
+const OWN = new Set(['burg', 'kaiserstadt', 'erben', 'sternenzitadelle', 'haefen', 'moor', 'sturmfels', 'drachenwinter', 'piraten', 'unterwelt', 'weltraum', 'zufall']), used = new Set(['en', 'ja', 'de']);
 for (const { id } of LIST) {
   const MAP = inEdition((await import(new URL(`maps/${id}.js`, ROOT))).MAP, EDITION), lands = LANDS[id], powers = (MAP.sides || []).filter(s => !s.neutral); if (OWN.has(id)) { assert(!lands && !SIDES[id], id); continue; }
   assert(lands, id + ' has no tongues'); assert(lands.length === 1 || lands.length === MAP.continents.length, `${id}: ${lands.length} tongues, ${MAP.continents.length} groups: ${MAP.continents.map(c => c.name)}`); assert.equal(SIDES[id]?.split(' ').length || 0, powers.length, id + ' powers');

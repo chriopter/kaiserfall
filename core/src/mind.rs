@@ -68,6 +68,7 @@ impl<'a> Game<'a> {
             if !self.alive[p] { continue; }
             let mut n = self.levied(s.lands[p] as u32);
             for (c, lands) in self.map.cont_terr.iter().enumerate().take(32) { if s.of[p][c] as usize == lands.len() { n += self.share(p as u8, c); } }
+            n = self.taxed(p as u8, n);
             s.income[p] = n; s.incomes += n;
             if !self.foe(me, p as u8) { continue; }
             s.foes += 1;

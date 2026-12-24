@@ -1,0 +1,1 @@
+../../../content/scenarios/sternenzitadelle/map.js

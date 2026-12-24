@@ -50,7 +50,8 @@ for (const info of MAPS) {
   });
   check(bad === 0, `${bad} cells outside the grid`);
   check(twice === 0, `${twice} cells in two territories`);
-  check(owner.size >= 1200 && owner.size <= 2200, `land cells ${owner.size} within 1200–2200`);
+  const most = n > 60 ? 3600 : 2200;                     // a great map has more lands, and needs more ground for them
+  check(owner.size >= 1200 && owner.size <= most, `land cells ${owner.size} within 1200–${most}`);
   for (const name of ['inert', 'lakes']) {
     let clash = 0;
     for (let k = 0; k < m[name].length; k += 2) if (owner.has(key(m[name][k], m[name][k + 1]))) clash++;

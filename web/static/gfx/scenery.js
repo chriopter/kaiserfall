@@ -5,6 +5,8 @@
 //
 //   {kind: 'wall', points: [[x, z], …], high, thick}     battlements on both edges, it follows the ground
 //   {kind: 'tower', x, z, r, high, roof: colour | none}  {kind: 'gate', x, z, yaw, wide, high}   the road runs along yaw
+//   {kind: 'house', x, z, yaw, roof}                    {kind: 'church', x, z, yaw, high}   its spire at one end
+//   {kind: 'mill', x, z}   a windmill                    {kind: 'catapult', x, z, yaw}   it shoots along yaw
 //   {kind: 'tent', x, z, r, color}                       {kind: 'crystal', x, z, high, color}
 //   {kind: 'glow', x, z, r, lift, color}  a lying disc    {kind: 'ring', x, z, r0, r1, tilt, color}
 import * as THREE from '../vendor/three.module.min.js';
@@ -54,7 +56,36 @@ const tent = ({ x, z, r = 0.8, color = '#d8cdb4' }, ground) => { const y = groun
 const crystal = ({ x, z, high = 1.4 }, ground) => [0, 1, 2].map(k => { const a = k * 2.1 + hash2(x, z) * 6, h = high * (1 - k * 0.24), o = k ? 0.34 : 0;
   return [new THREE.ConeGeometry(0.2 * h, h, 5), [x + Math.sin(a) * o, ground(x, z) + h * 0.42, z + Math.cos(a) * o], [k * 0.35 * Math.cos(a), a, -k * 0.35 * Math.sin(a)]]; });
 
-const SOLID = { wall, tower, gate, tent };
+/** a roof with two gables over w by d, its ridge along the depth */
+function gable(w, h, d) {
+  const s = new THREE.Shape([[-w / 2, 0], [w / 2, 0], [0, h]].map(([x, y]) => new THREE.Vector2(x, y)));
+  return new THREE.ExtrudeGeometry(s, { depth: d, bevelEnabled: false }).translate(0, 0, -d / 2);
+}
+const PLASTER = ['#d9cdb4', '#cdbd9c', '#e0d6c2', '#c4b596'];
+/** a point near (x, z): s across, `along` the way that yaw looks */
+const beside = (x, z, yaw, s, along) => [x + Math.cos(yaw) * s + Math.sin(yaw) * along, z - Math.sin(yaw) * s + Math.cos(yaw) * along];
+function house({ x, z, yaw = 0, roof = '#9a4f3a' }, ground) {
+  const y = ground(x, z), k = hash2(x, z), w = 0.78 + 0.2 * k, d = 1.05 + 0.4 * hash2(z, x), h = 0.55 + 0.35 * k, [cx, cz] = beside(x, z, yaw, w * 0.22, d * 0.2);
+  return [block(w, h + 0.4, d, PLASTER[Math.floor(k * 3.99)], [x, y + h / 2 - 0.2, z], yaw), part(gable(w + 0.18, w * 0.62, d + 0.16), roof, [x, y + h, z], [0, yaw, 0], ONE, false, TILE.roof), block(0.13, 0.4, 0.13, DARK, [cx, y + h + w * 0.52, cz], yaw)];
+}
+function church({ x, z, yaw = 0, high = 3 }, ground) {
+  const y = ground(x, z), [tx, tz] = beside(x, z, yaw, 0, -1.35), h = high * 0.36, t = high * 0.62;
+  return [block(1.25, h + 0.4, 2.3, STONE, [x, y + h / 2 - 0.2, z], yaw), part(gable(1.45, 0.95, 2.4), SLATE, [x, y + h, z], [0, yaw, 0], ONE, false, TILE.roof),
+    block(0.85, t + 0.4, 0.85, STONE, [tx, y + t / 2 - 0.2, tz], yaw), part(new THREE.ConeGeometry(0.68, high * 0.5, 4).rotateY(Math.PI / 4), SLATE, [tx, y + t + high * 0.25, tz], [0, yaw, 0], ONE, false, TILE.roof)];
+}
+function mill({ x, z }, ground) {
+  const y = ground(x, z), out = [part(new THREE.CylinderGeometry(0.42, 0.62, 1.7, 10), PLASTER[0], [x, y + 0.75, z], I, ONE, false, TILE.masonry), part(new THREE.ConeGeometry(0.55, 0.5, 10), '#7d4438', [x, y + 1.82, z], I, ONE, false, TILE.roof)];
+  for (let k = 0; k < 4; k++) { const a = 0.5 + k * Math.PI / 2; out.push(part(new THREE.BoxGeometry(0.2, 1.05, 0.04), '#e6dcc4', [x - Math.sin(a) * 0.62, y + 1.55 + Math.cos(a) * 0.62, z + 0.62], [0, 0, a], ONE, false, TILE.cloth)); }
+  return out;
+}
+function catapult({ x, z, yaw = 0 }, ground) {
+  const y = ground(x, z), turn = yaw + Math.PI / 2;
+  const beam = (w, h, d, s, up, along, tilt = 0) => { const [px, pz] = beside(x, z, turn, s, along); return part(new THREE.BoxGeometry(w, h, d).rotateX(tilt), WOOD, [px, y + up, pz], [0, turn, 0], ONE, false, TILE.planks); };
+  return [beam(0.16, 0.18, 2, -0.5, 0.22, 0), beam(0.16, 0.18, 2, 0.5, 0.22, 0), beam(1.1, 0.14, 0.16, 0, 0.24, 0.8), beam(1.1, 0.14, 0.16, 0, 0.24, -0.8), beam(0.14, 1.2, 0.16, -0.5, 0.85, 0.2), beam(0.14, 1.2, 0.16, 0.5, 0.85, 0.2), beam(1.16, 0.16, 0.18, 0, 1.45, 0.2),
+    beam(0.13, 0.13, 2.4, 0, 1.3, -0.35, -0.75), beam(0.5, 0.42, 0.42, 0, 0.72, 0.62)];
+}
+
+const SOLID = { wall, tower, gate, tent, house, church, mill, catapult };
 /** what shines by itself: [geometry, place, turn] */
 const BRIGHT = {
   crystal,

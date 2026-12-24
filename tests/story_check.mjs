@@ -27,12 +27,13 @@ const until = async (cond, ms = 3000) => { const t0 = Date.now(); while (!cond()
 
 // === data ===
 const SCENARIOS = new URL('../content/scenarios/', import.meta.url), scenario = (p) => new URL(p, SCENARIOS);       // a scenario's folder: content/scenarios/README.md
-const FILMS = MAPS, ids = FILMS.map(m => m.id).sort().join(), FICTION = MAPS.filter(m => !existsSync(scenario(m.id + '/spec.json'))).map(m => m.id);       // a fictional war's film says so (a journey has no sides either, but it was one)
+const FILMS = MAPS.filter(m => existsSync(scenario(m.id + '/film/film.json'))), ids = FILMS.map(m => m.id).sort().join(), FICTION = MAPS.filter(m => !existsSync(scenario(m.id + '/spec.json'))).map(m => m.id);       // a fictional war's film says so (a journey has no sides either, but it was one)
 check(Object.keys(STORIES).sort().join() === ids, 'one map, one story: index.js lists exactly the maps');
 check(readdirSync(SCENARIOS, { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(scenario(d.name + '/film/film.json'))).map(d => d.name).sort().join() === ids, 'one map, one story: the folders are exactly those maps');
 check(FILMS.every(({ id }) => existsSync(file(id + '/film.json'))), 'every film is at its address (story/<id>/: tools/content.py)');
 const lobby = readFileSync(new URL('../web/static/lobby/stories.js', import.meta.url), 'utf8');
-for (const m of MAPS) check(new RegExp(`\\n  ${m.id}: \\{ picture: `).test(lobby), m.id + ': has its panel on the main page');
+check(FILMS.length === MAPS.length || MAPS.filter(m => !FILMS.includes(m)).every(m => lobby.includes(`\n  ${m.id}: { focus: `)), 'a map whose film is still to come shows itself on the main page');
+for (const m of FILMS) check(new RegExp(`\\n  ${m.id}: \\{ picture: `).test(lobby), m.id + ': has its panel on the main page');
 const pictures = json('pictures.json'), shown = new Set();
 for (const [name, p] of Object.entries(pictures)) {
   check(existsSync(file(p.file)) && p.w > 600 && p.h > 400, name + ': the file exists, its size is written down');
@@ -81,7 +82,7 @@ for (const { id } of FILMS) {
 for (const [, id, name] of lobby.matchAll(/\n  (\w+): \{ picture: '(\w+)'/g)) { const k = Object.keys(pictures).find(k => pictures[k].file === `${id}/img/${name}.webp`); check(k, `${id}: its picture on the main page has its proof of rights`); shown.add(k); }
 check(Object.keys(pictures).every(k => shown.has(k)), 'no picture that nothing shows');
 const files = new Set(Object.values(pictures).map(p => p.file));
-for (const { id } of MAPS) for (const f of readdirSync(file(id + '/img'))) check(files.has(`${id}/img/${f}`), `${id}/img/${f}: has its proof of rights`);
+for (const { id } of FILMS) for (const f of readdirSync(file(id + '/img'))) check(files.has(`${id}/img/${f}`), `${id}/img/${f}: has its proof of rights`);
 const credits = readFileSync(file('CREDITS.md'), 'utf8');
 check(Object.values(pictures).every(p => (p.licence === 'own' || credits.includes(p.page)) && credits.includes(p.file)), 'CREDITS.md names every picture');
 done('films: data, rights, sources');

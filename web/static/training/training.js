@@ -9,7 +9,7 @@
 // === the parts === the live game === the cup === the brain ===
 import { $t, num, locale } from '/lang/t.js';
 import { $, el, clear, api } from '/site/site.js?v=15';
-import { BOTS, bot, face, level } from '/site/bots.js?v=6';
+import { BOTS, bot, face, level } from '/site/bots.js?v=7';
 import { holdings, shareBar, balance } from '/lobby/share.js?v=6';
 import { LIST } from '/maps/list.js';
 import { loadMap } from '/maps/index.js';

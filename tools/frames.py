@@ -15,6 +15,12 @@ LOOK = {
     'weltraum':      dict(rails=['#05070c', '#c4dcec', '#4f6f8c', '#86a9c4', '#04060a'], plate=['#d9e8f2', '#6f8ea6', '#25323e'], slate=['#2b2a5c', '#171738', '#080817'], gold='#a9dcf2'),
     'unterwelt':     dict(rails=['#100705', '#f0a468', '#7c3a1c', '#b9632f', '#0c0504'], plate=['#f2b47e', '#8e4a26', '#3a1a0d'], slate=['#4f2219', '#2a120e', '#100706'], gold='#f6b678'),
     'piraten':       dict(rails=['#0b0d0c', '#e6c07a', '#7d5a2a', '#b98a45', '#080a0a'], plate=['#eecb8e', '#94703a', '#3d2a12'], slate=['#17525a', '#0c2f36', '#051418'], gold='#efcb86'),
+    'kaiserstadt':   dict(rails=['#0f0c0a', '#e8c98a', '#8a6236', '#c0935a', '#0c0a08'], plate=['#eed6a4', '#9c7644', '#40291a'], slate=['#5a2f2a', '#331a19', '#160c0c'], gold='#f0d08e'),
+    'erben':         dict(rails=['#0b0e0c', '#cfd0b6', '#6c7258', '#9a9d80', '#090b0a'], plate=['#dcdcc2', '#848766', '#33361f'], slate=['#35503a', '#1b2d20', '#0a120d'], gold='#e6d79c'),
+    'sternenzitadelle': dict(rails=['#05070d', '#cfe0f2', '#5a6b8c', '#94a9c9', '#04060b'], plate=['#dfe9f6', '#7a8fb0', '#28334a'], slate=['#28406a', '#14223f', '#070d1b'], gold='#bfe0f8'),
+    'haefen':        dict(rails=['#080d10', '#f0d49a', '#8d6d3e', '#c79d5e', '#070b0d'], plate=['#f4dcae', '#a37f4a', '#3f2c15'], slate=['#1c5068', '#0d2c3e', '#06131c'], gold='#f2d596'),
+    'moor':          dict(rails=['#0a0d0a', '#b6bd92', '#565f43', '#828b66', '#080a08'], plate=['#c6cca2', '#6d7550', '#282d19'], slate=['#38473a', '#1c271f', '#0a100c'], gold='#d7d99a'),
+    'sturmfels':     dict(rails=['#0c0d11', '#cdc6c4', '#6d6770', '#9b949c', '#0a0b0e'], plate=['#dcd4cf', '#857c80', '#35303a'], slate=['#474158', '#262337', '#0f0e17'], gold='#e4cda6'),
     'drachenwinter': dict(rails=['#0a0d12', '#dbe6ee', '#62788c', '#9db2c3', '#080b10'], plate=['#e6eef4', '#7f94a6', '#2c3945'], slate=['#3a5570', '#1f3247', '#0b131c'], gold='#d5e2ec'),
     # an atlas not written yet: verdigris and brass
     'zufall':        dict(rails=['#0a0e0c', '#d9d3a0', '#5f7a5a', '#9fae78', '#080b09'], plate=['#e6dfae', '#7f9468', '#2c3a26'], slate=['#27503f', '#143026', '#07140f'], gold='#e6dc9c'),

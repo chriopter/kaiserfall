@@ -101,7 +101,7 @@ function recorded(s, what) {
 const fixture = (name) => readFileSync(here('./fixtures/' + name), 'utf8').trim().split('\n').map(l => l.split(' '));
 async function botGame(seed, players, opponents, M = G, mode = 'random') {
   actions = [];
-  const s = await M.newGame({ ai: players, human: false, seed, opponents: opponents || ['builtin'], mode, growth: 0, spoils: 0, even: 0, cards: 1 });      // as the native games are played: no growth, sets of 4 6 8, the old make-up
+  const s = await M.newGame({ ai: players, human: false, seed, opponents: opponents || ['builtin'], mode, growth: 0, spoils: 0, even: 0, lot: 0, cards: 1 });      // as the native games are played: no growth, sets of 4 6 8, the old make-up
   let n = 0;
   while (s.winner === null && n < 6000) {
     const cur = s.cur, touched = await M.aiTurn(s);
@@ -148,7 +148,7 @@ async function botGame(seed, players, opponents, M = G, mode = 'random') {
 // === human ===
 {
   actions = [];
-  const s = await G.newGame({ ai: 3, seed: 20261002, growth: 0, opponents: ['A', 'builtin', 'B'] });
+  const s = await G.newGame({ lot: 0, ai: 3, seed: 20261002, growth: 0, opponents: ['A', 'builtin', 'B'] });
   const me = 0, mine = () => G.owned(s, me);
   eq([s.cur, s.phase, s.left, s.turnNo, s.winner, s.hand.length], [0, 'reinforce', G.reinforcements(s, 0), 1, null, 0], 'the human starts');
   eq(s.players.map(p => p.label), ['Mensch · Gast', 'Netz A', 'Rechner', 'Netz B'], 'the seats, as the player list names them');
@@ -271,7 +271,7 @@ async function botGame(seed, players, opponents, M = G, mode = 'random') {
     '| hand', s.hand.map(c => c.name + ':' + c.kind).join(' '), '| card counts', s.players.map(p => p.cards).join(' '), '| next set', s.setValue);
 
   // a stale state: a new game makes the old one dead
-  const old = s, fresh = await G.newGame({ ai: 2, seed: 7 });
+  const old = s, fresh = await G.newGame({ lot: 0, ai: 2, seed: 7 });
   check(await G.place(old, 0, 1) === 0 && (await G.aiTurn(old)).size === 0 && fresh.players.length === 3, 'an old game is refused');
 }
 
@@ -286,7 +286,7 @@ async function botGame(seed, players, opponents, M = G, mode = 'random') {
     M.onAction(record);
     const mm = M.buildMap(), reach = new Set([0]), todo = [0];
     for (let i = 0; i < todo.length; i++) for (const o of mm.terr[todo[i]].adj) if (!reach.has(o)) { reach.add(o); todo.push(o); }
-    check(M.MAP === info.id && mm.terr.length === info.regions && reach.size === mm.terr.length && mm.terr.every(t => t.cells.length >= 1 && t.adj.every(o => mm.terr[o].adj.includes(t.id))),
+    check(M.MAP === info.id && mm.terr.length === info.regions && reach.size === mm.terr.length && mm.terr.every(t => t.cells.length >= 1 && t.adj.every(o => mm.terr[o].adj.includes(t.id) || (M.MAP_DATA.oneway || []).some(([a, b]) => a === t.id && b === o))),
       info.id + ': the map');
     check(M.NETS.length === SLOTS.length && M.SIDES.filter(x => !x.neutral).length === info.sides && M.MODES.includes('scenario') === info.sides > 0, info.id + ': sides, the nets');
     const wins = { random: {}, scenario: {} }, turns = { random: 0, scenario: 0 };
@@ -300,7 +300,7 @@ async function botGame(seed, players, opponents, M = G, mode = 'random') {
     if (!info.sides) { console.log('map', info.id + ':', mm.terr.length, 'territories,', M.CONTINENTS.length, 'groups; 40 games of the deal', turns.random, 'turns, wins', JSON.stringify(Object.values(wins.random))); continue; }
     // the start position: the sides hold what the map says, the human's side moves through the commands
     actions = [];
-    const s = await M.newGame({ seed: 3 });
+    const s = await M.newGame({ lot: 0, seed: 3 });
     const start = M.MAP_DATA.start, me = s.players.find(p => p.human);
     eq([s.mode, me.id, me.name, actions[0].mode, actions[0].map, actions[0].sides.length], ['scenario', M.MAP_DATA.player, M.SIDES[M.MAP_DATA.player].name, 'scenario', info.id, M.SIDES.length], info.id + ': the scenario');
     eq(s.terr.map(t => [t.id, t.owner, t.armies]), start, info.id + ': the start position');
@@ -379,7 +379,7 @@ async function playTurn(X, s) {
   const [A, B, C, W] = [await page('a'), await page('b'), await page('c'), await page('w')];
 
   // A opens a room: two humans (A and an open seat), a net and the built-in player
-  const a = await A.newGame({ seed: 4242, humans: 2, ai: 2, opponents: ['A', 'builtin'], name: 'Anna' });
+  const a = await A.newGame({ lot: 0, seed: 4242, humans: 2, ai: 2, opponents: ['A', 'builtin'], name: 'Anna' });
   eq([a.me, a.myTurn, a.players.map(p => p.kind), a.config.seats[1].open], [0, true, ['human', 'human', 'net', 'builtin'], true], 'the room\'s seats');
   await until(() => a.room.id && a.room.pending === 0, 'the room is made and has the first events');
   const room = hub.rooms.get(a.room.id);
@@ -472,7 +472,7 @@ async function playTurn(X, s) {
   // what must not be followed: a command against the rules, and a state that differs
   const [E, F] = [await page('e'), await page('f')];
   for (const bad of ['illegal', 'hash']) {
-    const e = await E.newGame({ seed: 99, humans: 2, ai: 1, fresh: true });
+    const e = await E.newGame({ lot: 0, seed: 99, humans: 2, ai: 1, fresh: true });
     await until(() => e.room.id && e.room.pending === 0, 'the second room');
     const r2 = hub.rooms.get(e.room.id), f = await F.joinGame(e.room.id, r2.codes[1]);
     const own = e.terr.find(t => t.owner === 0), foreign = e.terr.find(t => t.owner !== 0);
@@ -503,7 +503,7 @@ async function playTurn(X, s) {
     eq([Old.BUILD, o.hash, o.turnNo], ['another-build', a.hash, a.turnNo], 'another build goes on with the room');
     Old.leaveRoom(o);
     // a game left in its first turn: the server has no snapshot of it yet, and keeps no word about the build
-    const e = await E.newGame({ seed: 4242, ai: 2, fresh: true, growth: 102, cards: 1, even: 0, bond: 0 });      // (as tables began then: site/bots.js FORMER, the old make-up, no bond)
+    const e = await E.newGame({ seed: 4242, ai: 2, fresh: true, growth: 102, cards: 1, even: 0, lot: 0, bond: 0 });      // (as tables began then: site/bots.js FORMER, the old make-up, no bond)
     await until(() => e.room.id && e.room.pending === 0, 'a room');
     check(await E.place(e, e.terr.find(t => t.owner === 0).id, 1) === 1, 'one army placed');
     await until(() => e.room.pending === 0 && !e.room.sending, 'it is in the room');
@@ -523,7 +523,7 @@ async function playTurn(X, s) {
 
   // a correspondence game: A plays and goes; B plays and goes without waiting for the computer players; A comes back,
   // its page plays the pending computer turns at once and says what happened meanwhile
-  const t1 = await E.newGame({ seed: 77, humans: 2, ai: 2, kind: 'turn', fresh: true });
+  const t1 = await E.newGame({ lot: 0, seed: 77, humans: 2, ai: 2, kind: 'turn', fresh: true });
   await until(() => t1.room.id && t1.room.pending === 0, 'the turn room');
   const r3 = hub.rooms.get(t1.room.id);
   await playTurn(E, t1);
@@ -550,7 +550,7 @@ async function playTurn(X, s) {
   const hub = new Hub();
   const P = await import(GAME + '?client=p'), Q = await import(GAME + '?client=q');
   P.useTransport(() => hub.client()); Q.useTransport(() => hub.client());
-  const s = await P.newGame({ seed: 31, ai: 3, fresh: true, opponents: ['A', 'builtin', 'B'] });
+  const s = await P.newGame({ lot: 0, seed: 31, ai: 3, fresh: true, opponents: ['A', 'builtin', 'B'] });
   await until(() => s.room.id, 'the room');
   const front = () => P.owned(s, 0).filter(t => t.adj.some(o => s.terr[o].owner !== 0)).sort((x, y) => y.armies - x.armies)[0];
   // the hint: the computer player's next action, legal, and asking changes nothing
@@ -600,7 +600,7 @@ async function playTurn(X, s) {
   // five cards too, and need not; a game from before: as many as rolled, and no trade in the middle of an attack that is not forced
   const spoiled = [0, 0], least = [0, 0];
   for (let seed = 1; seed <= 60 && !(spoiled[1] && seed > 12); seed++) for (const spoils of [0, 1]) {
-    const s = await P.newGame({ seed, ai: 3, opponents: ['builtin'], spoils, room: false, fresh: true, growth: 102, cards: 1 }), strong = () => P.owned(s, 0).filter(t => t.adj.some(o => s.terr[o].owner !== 0)).sort((x, y) => y.armies - x.armies)[0];
+    const s = await P.newGame({ lot: 0, seed, ai: 3, opponents: ['builtin'], spoils, room: false, fresh: true, growth: 102, cards: 1 }), strong = () => P.owned(s, 0).filter(t => t.adj.some(o => s.terr[o].owner !== 0)).sort((x, y) => y.armies - x.armies)[0];
     P.setMoveIn(s, 'min');
     for (let n = 0; n < 400 && s.winner === null && s.players[0].alive; n++) {
       if (!s.myTurn) { await P.aiTurn(s); continue; }
@@ -629,13 +629,18 @@ async function playTurn(X, s) {
   const START = [0, 0, 40, 35, 30, 25, 20], OLD = [[], [], [0, 8], [0, 0, 1], [0, 0, 1, 2], [0, 0, 1, 2, 3], [0, 0, 1, 2, 3, 4]], EVEN = [[], [], [0, 8], [0, 3, 5], [0, 1, 3, 4], [0, 0, 1, 2, 3], [0, 0, 1, 2, 3, 4]];
   for (let players = 2; players <= 6; players++) for (const even of [0, 1]) for (const seed of [3, 4]) {
     const s = await P.newGame({ seed, ai: players - 1, opponents: ['builtin'], even, room: false, fresh: true });
-    const got = s.players.map(p => P.owned(s, p.id).reduce((n, t) => n + t.armies, 0)), want = s.players.map(p => Math.max(START[players] + (even ? EVEN : OLD)[players][p.id], P.owned(s, p.id).length));
+    const got = s.players.map(p => P.owned(s, p.id).reduce((n, t) => n + t.armies, 0)), want = s.players.map(p => Math.max(START[players] + (even ? EVEN : OLD)[players][(p.id - s.cur + players) % players], P.owned(s, p.id).length));
     must(s.config.even === even && s.turnNo <= 1 && JSON.stringify(got) === JSON.stringify(want), `the start armies, ${players} players, even ${even}: ${got} not ${want}`);
   }
+  // who has the first turn is drawn; `lot: 0` as it was
+  const opens = [0, 0, 0, 0];
+  for (let seed = 1; seed <= 80; seed++) opens[(await P.newGame({ seed, ai: 3, opponents: ['builtin'], room: false, fresh: true })).cur]++;
+  must(opens.every(n => n > 8) && (await P.newGame({ seed: 7, ai: 3, opponents: ['builtin'], lot: 0, room: false, fresh: true })).cur === 0, 'who begins is drawn: ' + opens);
+  console.log('who begins, 80 games of four:', opens.join(', '));
   console.log('the make-up for late seats: as before in old games, the stronger one in new ones');
 
   // the late start
-  const l1 = await P.newGame({ seed: 500, ai: 3, start: 'late', opponents: ['A', 'builtin', 'B'], fresh: true });
+  const l1 = await P.newGame({ lot: 0, seed: 500, ai: 3, start: 'late', opponents: ['A', 'builtin', 'B'], fresh: true });
   await until(() => l1.room.id && l1.room.pending === 0, 'the late room');
   const L = l1.config.late, r1 = hub.rooms.get(l1.room.id), position = l1.terr.map(t => t.owner + ':' + t.armies).join();
   check(l1.config.start === 'late' && l1.me === L.picked && l1.players[l1.me].human && l1.winner === null && l1.turnNo === L.opening + 1 && l1.players[l1.me].label.includes('Spätphase'), 'a late start: ' + JSON.stringify(L));
@@ -648,7 +653,7 @@ async function playTurn(X, s) {
   const l2 = await Q.joinGame(l1.room.id, null);
   eq([l2.hash, l2.turnNo, l2.players[L.picked].kind, l2.terr.map(t => t.armies).join()], [l1.hash, l1.turnNo, 'human', l1.terr.map(t => t.armies).join()], 'a second page reaches the same position from the log');
   P.leaveRoom(l1); Q.leaveRoom(l2);
-  const again = await P.newGame({ seed: 500, ai: 3, start: 'late', opponents: ['A', 'builtin', 'B'], fresh: true, room: false });
+  const again = await P.newGame({ lot: 0, seed: 500, ai: 3, start: 'late', opponents: ['A', 'builtin', 'B'], fresh: true, room: false });
   eq([again.config.late, again.terr.map(t => t.owner + ':' + t.armies).join()], [L, position], 'the same seed, the same late position');
   // what it produces, over many seeds and the three choices; really large armies; a start position
   const stats = { normal: [], big: [] };
@@ -715,7 +720,7 @@ async function playTurn(X, s) {
     const t = performance.now();
     let same = 0;
     for (const want of fixture('nets-1-60.txt').slice(0, 20)) {
-      const s = await X.newGame({ ai: 4, human: false, seed: Number(want[0]), opponents: ['builtin', 'A', 'builtin', 'B'], fresh: true, growth: 0, cards: 1, spoils: 0, even: 0 });
+      const s = await X.newGame({ ai: 4, human: false, seed: Number(want[0]), opponents: ['builtin', 'A', 'builtin', 'B'], fresh: true, growth: 0, cards: 1, spoils: 0, even: 0, lot: 0 });
       let n = 0;
       while (s.winner === null && n < 6000) { await X.aiTurn(s); n++; }
       if ([String(s.winner), String(n), String(s.trades), await X.stateHash(s)].join() === want.slice(2).join()) same++;

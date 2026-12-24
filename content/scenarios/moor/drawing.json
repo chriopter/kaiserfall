@@ -1,0 +1,1853 @@
+{
+ "title": "Der Turm im Moor",
+ "war": "Ein erfundener Krieg um einen Turm, in dem niemand wohnen will",
+ "size": [
+  128,
+  102
+ ],
+ "theme": {
+  "sky": [
+   "#8d9a94",
+   "#5b7378"
+  ],
+  "outland": "vec3(0.060, 0.082, 0.045)"
+ },
+ "shapes": [
+  {
+   "ring": [
+    [
+     -300,
+     -300
+    ],
+    [
+     400,
+     -300
+    ],
+    [
+     400,
+     400
+    ],
+    [
+     -300,
+     400
+    ]
+   ],
+   "country": true,
+   "sharp": true
+  },
+  {
+   "ring": [
+    [
+     121.6,
+     51.0
+    ],
+    [
+     119.7,
+     62.6
+    ],
+    [
+     113.9,
+     73.4
+    ],
+    [
+     104.8,
+     82.7
+    ],
+    [
+     92.8,
+     89.9
+    ],
+    [
+     78.9,
+     94.4
+    ],
+    [
+     64.0,
+     95.9
+    ],
+    [
+     49.1,
+     94.4
+    ],
+    [
+     35.2,
+     89.9
+    ],
+    [
+     23.2,
+     82.7
+    ],
+    [
+     14.1,
+     73.4
+    ],
+    [
+     8.3,
+     62.6
+    ],
+    [
+     6.4,
+     51.0
+    ],
+    [
+     8.3,
+     39.4
+    ],
+    [
+     14.1,
+     28.6
+    ],
+    [
+     23.2,
+     19.3
+    ],
+    [
+     35.2,
+     12.1
+    ],
+    [
+     49.1,
+     7.6
+    ],
+    [
+     64.0,
+     6.1
+    ],
+    [
+     78.9,
+     7.6
+    ],
+    [
+     92.8,
+     12.1
+    ],
+    [
+     104.8,
+     19.3
+    ],
+    [
+     113.9,
+     28.6
+    ],
+    [
+     119.7,
+     39.4
+    ]
+   ],
+   "rough": 1.4
+  },
+  {
+   "disc": [
+    66.9,
+    47.0,
+    1.1
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    66.9,
+    55.0,
+    1.1
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    58.1,
+    51.0,
+    1.1
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    72.1,
+    40.0,
+    1.5
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    80.3,
+    51.0,
+    1.5
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    72.1,
+    62.0,
+    1.5
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    55.9,
+    62.0,
+    1.5
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    47.7,
+    51.0,
+    1.5
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    55.9,
+    40.0,
+    1.5
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    50.0,
+    77.9,
+    2.3
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    55.8,
+    87.4,
+    2.4
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    32.2,
+    78.5,
+    2.6
+   ],
+   "water": true,
+   "rough": 0.5
+  },
+  {
+   "disc": [
+    35.4,
+    69.7,
+    2
+   ],
+   "water": true,
+   "rough": 0.5
+  }
+ ],
+ "hills": 0.2,
+ "heights": [
+  {
+   "cone": [
+    64.0,
+    51.0,
+    5.4
+   ],
+   "high": 0.9,
+   "mouth": 0.01
+  },
+  {
+   "ridge": [
+    [
+     19.4,
+     63.6
+    ],
+    [
+     16.9,
+     55.3
+    ],
+    [
+     16.9,
+     46.7
+    ],
+    [
+     19.4,
+     38.4
+    ]
+   ],
+   "high": 1.1,
+   "wide": 3
+  },
+  {
+   "ridge": [
+    [
+     -0.5,
+     42.1
+    ],
+    [
+     4.0,
+     30.4
+    ],
+    [
+     12.0,
+     19.9
+    ],
+    [
+     23.0,
+     11.2
+    ],
+    [
+     36.3,
+     4.7
+    ],
+    [
+     51.2,
+     0.9
+    ],
+    [
+     66.9,
+     0.0
+    ],
+    [
+     82.3,
+     2.0
+    ],
+    [
+     96.8,
+     6.8
+    ]
+   ],
+   "high": 1.3,
+   "wide": 6
+  }
+ ],
+ "groups": [
+  {
+   "name": "Schwarzes Moor",
+   "bonus": 9,
+   "ground": "jungle",
+   "lands": {
+    "Hexenturm": [
+     64.0,
+     51.0,
+     {
+      "ground": "basalt"
+     }
+    ],
+    "Irrlichtsenke": [
+     64.0,
+     42.2
+    ],
+    "Krötenpfuhl": [
+     73.8,
+     46.6
+    ],
+    "Versunkene Straße": [
+     73.8,
+     55.4
+    ],
+    "Nebelgrund": [
+     64.0,
+     59.8
+    ],
+    "Knochensumpf": [
+     54.2,
+     55.4
+    ],
+    "Erlenbruch": [
+     54.2,
+     46.6
+    ]
+   }
+  },
+  {
+   "name": "Nebelmoor",
+   "bonus": 5,
+   "ground": "jungle",
+   "lands": {
+    "Moorauge": [
+     53.3,
+     36.5
+    ],
+    "Schwankweg": [
+     64.0,
+     34.3
+    ],
+    "Binseninsel": [
+     74.7,
+     36.5
+    ],
+    "Totholz": [
+     82.6,
+     42.6
+    ]
+   }
+  },
+  {
+   "name": "Krähenmoor",
+   "bonus": 5,
+   "ground": "jungle",
+   "lands": {
+    "Krähenbaum": [
+     85.5,
+     51.0
+    ],
+    "Blutegelteich": [
+     82.6,
+     59.4
+    ],
+    "Grauschlick": [
+     74.7,
+     65.5
+    ],
+    "Moorkahn": [
+     64.0,
+     67.7
+    ]
+   }
+  },
+  {
+   "name": "Hexenmoor",
+   "bonus": 5,
+   "ground": "jungle",
+   "lands": {
+    "Hexentanz": [
+     53.3,
+     65.5
+    ],
+    "Kesselgrund": [
+     45.4,
+     59.4
+    ],
+    "Wurzelsteg": [
+     42.5,
+     51.0
+    ],
+    "Schlangensumpf": [
+     45.4,
+     42.6
+    ]
+   }
+  },
+  {
+   "name": "Heideland",
+   "bonus": 4,
+   "ground": "steppe",
+   "lands": {
+    "Bienenheide": [
+     69.7,
+     26.6
+    ],
+    "Lerchenhof": [
+     79.8,
+     29.3
+    ],
+    "Torfstich": [
+     88.0,
+     35.2
+    ],
+    "Ginsterweg": [
+     69.8,
+     18.6
+    ],
+    "Schäferstein": [
+     80.3,
+     20.5
+    ],
+    "Kranichwiese": [
+     89.9,
+     24.9
+    ],
+    "Wacholderhügel": [
+     97.2,
+     31.1
+    ],
+    "Steingrab": [
+     70.0,
+     10.7
+    ],
+    "Sandgrube": [
+     80.5,
+     12.6
+    ],
+    "Heidekrug": [
+     90.2,
+     16.0
+    ],
+    "Schnuckenstall": [
+     98.9,
+     20.7
+    ],
+    "Birkenheide": [
+     106.3,
+     26.5
+    ]
+   }
+  },
+  {
+   "name": "Mühlental",
+   "bonus": 4,
+   "ground": "grass",
+   "lands": {
+    "Weidenbach": [
+     93.7,
+     42.9
+    ],
+    "Honigdorf": [
+     95.9,
+     50.8
+    ],
+    "Wassermühle": [
+     94.2,
+     59.9
+    ],
+    "Brotfeld": [
+     102.7,
+     38.5
+    ],
+    "Mehlsteig": [
+     105.5,
+     46.6
+    ],
+    "Rapsfeld": [
+     106.1,
+     55.0
+    ],
+    "Kornblumenfeld": [
+     103.4,
+     63.3
+    ],
+    "Dreschplatz": [
+     111.8,
+     34.8
+    ],
+    "Drei Mühlen": [
+     115.2,
+     42.4
+    ],
+    "Müllerhof": [
+     116.5,
+     51.0
+    ],
+    "Backhaus": [
+     115.3,
+     59.0
+    ],
+    "Gänseweide": [
+     111.8,
+     68.1
+    ]
+   }
+  },
+  {
+   "name": "Tannenmark",
+   "bonus": 4,
+   "ground": "wood",
+   "lands": {
+    "Pilzgrund": [
+     88.7,
+     67.2
+    ],
+    "Holzfällerdorf": [
+     80.0,
+     72.4
+    ],
+    "Harzhütte": [
+     69.4,
+     75.6
+    ],
+    "Sägewerk": [
+     97.4,
+     70.7
+    ],
+    "Bärengrund": [
+     89.6,
+     77.0
+    ],
+    "Tannenkapelle": [
+     80.3,
+     81.6
+    ],
+    "Wildwechsel": [
+     69.1,
+     83.3
+    ],
+    "Köhlerlichtung": [
+     106.4,
+     75.0
+    ],
+    "Fichtenkamm": [
+     99.0,
+     81.2
+    ],
+    "Försterhaus": [
+     89.9,
+     86.4
+    ],
+    "Rindenhütte": [
+     80.0,
+     89.6
+    ],
+    "Auerhahnbalz": [
+     69.2,
+     91.4
+    ]
+   }
+  },
+  {
+   "name": "Seenland",
+   "bonus": 4,
+   "ground": "grass",
+   "lands": {
+    "Schilfufer": [
+     58.7,
+     75.1
+    ],
+    "Fischerdorf": [
+     48.0,
+     72.4
+    ],
+    "Aalreuse": [
+     39.9,
+     66.8
+    ],
+    "Reiherstein": [
+     58.7,
+     83.4
+    ],
+    "Seerosenteich": [
+     47.4,
+     81.2
+    ],
+    "Bootshaus": [
+     37.9,
+     76.9
+    ],
+    "Entenbucht": [
+     30.4,
+     70.6
+    ],
+    "Kahnlände": [
+     58.9,
+     91.5
+    ],
+    "Weidendamm": [
+     47.2,
+     89.9
+    ],
+    "Fährhaus": [
+     38.3,
+     86.2
+    ],
+    "Hechtgrund": [
+     28.9,
+     81.6
+    ],
+    "Libellenried": [
+     22.1,
+     75.3
+    ]
+   }
+  },
+  {
+   "name": "Steinrücken",
+   "bonus": 4,
+   "ground": "rock",
+   "lands": {
+    "Kieselsteig": [
+     34.4,
+     59.3
+    ],
+    "Bergdorf": [
+     31.7,
+     50.7
+    ],
+    "Ziegenpfad": [
+     33.9,
+     42.8
+    ],
+    "Alte Warte": [
+     25.0,
+     63.3
+    ],
+    "Schieferbruch": [
+     21.8,
+     55.2
+    ],
+    "Geröllhang": [
+     22.3,
+     46.7
+    ],
+    "Echowand": [
+     25.0,
+     38.3
+    ],
+    "Murmelhang": [
+     16.1,
+     67.1
+    ],
+    "Steinkreis": [
+     12.5,
+     59.9
+    ],
+    "Silberstollen": [
+     11.8,
+     50.6
+    ],
+    "Passhütte": [
+     13.0,
+     42.1
+    ],
+    "Kristallhöhle": [
+     16.2,
+     34.2
+    ]
+   }
+  },
+  {
+   "name": "Apfelland",
+   "bonus": 4,
+   "ground": "grass",
+   "lands": {
+    "Sonnenwiese": [
+     39.3,
+     35.1
+    ],
+    "Apfeldorf": [
+     48.0,
+     29.7
+    ],
+    "Vogelhecke": [
+     58.6,
+     26.4
+    ],
+    "Kelterhof": [
+     31.0,
+     30.9
+    ],
+    "Birnenallee": [
+     38.1,
+     25.1
+    ],
+    "Bienenkorb": [
+     48.3,
+     20.5
+    ],
+    "Grenzeiche": [
+     58.6,
+     18.3
+    ],
+    "Mostkeller": [
+     21.6,
+     26.5
+    ],
+    "Kirschhang": [
+     28.7,
+     20.6
+    ],
+    "Pflaumenhof": [
+     38.2,
+     15.4
+    ],
+    "Igelhecke": [
+     47.8,
+     11.9
+    ],
+    "Gartenhaus": [
+     58.4,
+     10.5
+    ]
+   }
+  }
+ ],
+ "towns": {
+  "Hexenturm": 9,
+  "Lerchenhof": 3,
+  "Heidekrug": 2,
+  "Honigdorf": 3,
+  "Müllerhof": 2,
+  "Holzfällerdorf": 3,
+  "Försterhaus": 2,
+  "Fischerdorf": 3,
+  "Fährhaus": 2,
+  "Bergdorf": 3,
+  "Silberstollen": 2,
+  "Apfeldorf": 3,
+  "Pflaumenhof": 2
+ },
+ "toll": {
+  "Irrlichtsenke": 1,
+  "Krötenpfuhl": 2,
+  "Versunkene Straße": 1,
+  "Nebelgrund": 2,
+  "Knochensumpf": 1,
+  "Erlenbruch": 2,
+  "Moorauge": 1,
+  "Schwankweg": 1,
+  "Binseninsel": 1,
+  "Totholz": 1,
+  "Krähenbaum": 1,
+  "Blutegelteich": 1,
+  "Grauschlick": 1,
+  "Moorkahn": 1,
+  "Hexentanz": 1,
+  "Kesselgrund": 1,
+  "Wurzelsteg": 1,
+  "Schlangensumpf": 1
+ },
+ "big": [
+  70,
+  100
+ ],
+ "scenery": [
+  {
+   "kind": "tower",
+   "x": 60.9,
+   "y": 49.8,
+   "r": 0.9,
+   "high": 5,
+   "roof": "#3a3148"
+  },
+  {
+   "kind": "tower",
+   "x": 60.1,
+   "y": 52.0,
+   "r": 0.55,
+   "high": 2.6,
+   "roof": "#3a3148"
+  },
+  {
+   "kind": "glow",
+   "x": 63.7,
+   "y": 39.5,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 67.6,
+   "y": 42.5,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 76.8,
+   "y": 44.9,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 76.8,
+   "y": 44.8,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 70.2,
+   "y": 54.8,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 71.7,
+   "y": 57.0,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 62.1,
+   "y": 61.8,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 67.3,
+   "y": 58.6,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 50.8,
+   "y": 54.7,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 56.6,
+   "y": 57.3,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 53.2,
+   "y": 44.1,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 54.3,
+   "y": 49.2,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 51.7,
+   "y": 39.0,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 55.1,
+   "y": 38.3,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 62.6,
+   "y": 36.9,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 64.2,
+   "y": 31.5,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 77.6,
+   "y": 35.5,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 78.0,
+   "y": 37.0,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 79.8,
+   "y": 43.4,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 81.0,
+   "y": 40.4,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 85.7,
+   "y": 53.5,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 88.1,
+   "y": 50.2,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 80.6,
+   "y": 61.3,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 83.6,
+   "y": 61.9,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 75.4,
+   "y": 68.5,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 71.1,
+   "y": 65.5,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 65.7,
+   "y": 70.0,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 61.1,
+   "y": 65.9,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 53.3,
+   "y": 68.1,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 55.6,
+   "y": 63.1,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 45.9,
+   "y": 62.1,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 45.6,
+   "y": 56.8,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 40.9,
+   "y": 48.5,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 45.9,
+   "y": 50.5,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 44.1,
+   "y": 40.3,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "glow",
+   "x": 45.0,
+   "y": 40.1,
+   "r": 0.33,
+   "lift": 0.5,
+   "color": "#b8ffb0"
+  },
+  {
+   "kind": "house",
+   "x": 77.8,
+   "y": 31.7,
+   "yaw": 0.42,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 80.7,
+   "y": 26.6,
+   "yaw": 1.53,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 82.9,
+   "y": 28.0,
+   "yaw": 1.21,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 81.6,
+   "y": 31.7,
+   "yaw": 0.1,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 79.5,
+   "y": 32.5,
+   "yaw": 1.18,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 81.2,
+   "y": 16.9,
+   "yaw": 0.34,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 77.6,
+   "y": 20.1,
+   "yaw": 2.59,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 88.8,
+   "y": 19.5,
+   "yaw": 2.32,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 87.6,
+   "y": 15.1,
+   "yaw": 2.51,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 92.0,
+   "y": 19.0,
+   "yaw": 0.92,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 93.8,
+   "y": 15.6,
+   "yaw": 1.69,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 88.9,
+   "y": 12.9,
+   "yaw": 1.39,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 93.7,
+   "y": 48.4,
+   "yaw": 1.97,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 98.2,
+   "y": 47.8,
+   "yaw": 0.09,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 98.8,
+   "y": 51.2,
+   "yaw": 2.35,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 93.1,
+   "y": 52.7,
+   "yaw": 2.34,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 95.4,
+   "y": 47.4,
+   "yaw": 2.62,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 109.6,
+   "y": 31.8,
+   "yaw": 2.48,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 114.7,
+   "y": 36.6,
+   "yaw": 2.95,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 117.6,
+   "y": 44.7,
+   "yaw": 0.42,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 118.2,
+   "y": 42.6,
+   "yaw": 1.5,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 118.1,
+   "y": 47.8,
+   "yaw": 1.05,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 114.5,
+   "y": 49.1,
+   "yaw": 1.06,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 112.8,
+   "y": 50.0,
+   "yaw": 2.31,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 114.3,
+   "y": 54.2,
+   "yaw": 0.37,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 118.1,
+   "y": 54.0,
+   "yaw": 1.85,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 114.2,
+   "y": 61.9,
+   "yaw": 3.09,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 118.5,
+   "y": 57.8,
+   "yaw": 0.22,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 77.5,
+   "y": 70.0,
+   "yaw": 2.66,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 79.1,
+   "y": 75.4,
+   "yaw": 2.04,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 83.0,
+   "y": 73.2,
+   "yaw": 1.67,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 81.9,
+   "y": 70.2,
+   "yaw": 1.51,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 77.2,
+   "y": 73.6,
+   "yaw": 2.61,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 69.0,
+   "y": 78.4,
+   "yaw": 0.66,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 65.6,
+   "y": 76.1,
+   "yaw": 1.42,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 94.3,
+   "y": 71.4,
+   "yaw": 2.22,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 97.6,
+   "y": 74.0,
+   "yaw": 2.25,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 88.7,
+   "y": 79.6,
+   "yaw": 2.76,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 86.6,
+   "y": 79.5,
+   "yaw": 2.8,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 95.7,
+   "y": 82.9,
+   "yaw": 0.44,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 101.3,
+   "y": 83.3,
+   "yaw": 0.49,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 90.5,
+   "y": 83.1,
+   "yaw": 1.59,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 86.8,
+   "y": 84.1,
+   "yaw": 0.45,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 87.5,
+   "y": 88.7,
+   "yaw": 0.79,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 90.9,
+   "y": 90.0,
+   "yaw": 0.34,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 92.3,
+   "y": 84.8,
+   "yaw": 1.91,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 50.9,
+   "y": 73.5,
+   "yaw": 3.07,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 46.0,
+   "y": 74.9,
+   "yaw": 0.24,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 44.6,
+   "y": 71.0,
+   "yaw": 2.78,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 47.9,
+   "y": 69.1,
+   "yaw": 2.41,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 50.4,
+   "y": 69.8,
+   "yaw": 1.13,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 37.8,
+   "y": 63.8,
+   "yaw": 0.36,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 42.6,
+   "y": 67.9,
+   "yaw": 2.44,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 60.4,
+   "y": 80.1,
+   "yaw": 3.03,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 60.7,
+   "y": 86.0,
+   "yaw": 1.41,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 59.0,
+   "y": 88.3,
+   "yaw": 0.53,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 61.7,
+   "y": 90.2,
+   "yaw": 0.91,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 45.5,
+   "y": 92.1,
+   "yaw": 0.94,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 50.1,
+   "y": 91.0,
+   "yaw": 2.89,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 40.4,
+   "y": 84.3,
+   "yaw": 2.97,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 38.1,
+   "y": 82.3,
+   "yaw": 3.06,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 41.9,
+   "y": 86.2,
+   "yaw": 1.36,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 37.2,
+   "y": 88.7,
+   "yaw": 2.97,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 36.5,
+   "y": 83.4,
+   "yaw": 0.63,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 28.0,
+   "y": 50.9,
+   "yaw": 0.51,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 30.2,
+   "y": 47.8,
+   "yaw": 2.41,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 35.4,
+   "y": 50.3,
+   "yaw": 2.1,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 31.6,
+   "y": 53.5,
+   "yaw": 1.46,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 29.4,
+   "y": 52.6,
+   "yaw": 2.98,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 22.2,
+   "y": 62.6,
+   "yaw": 1.01,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 28.1,
+   "y": 64.2,
+   "yaw": 2.64,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 25.1,
+   "y": 57.2,
+   "yaw": 1.89,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 18.0,
+   "y": 55.3,
+   "yaw": 0.45,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 11.8,
+   "y": 53.8,
+   "yaw": 1.7,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 9.3,
+   "y": 51.8,
+   "yaw": 2.58,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 15.2,
+   "y": 49.8,
+   "yaw": 2.38,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 10.1,
+   "y": 47.5,
+   "yaw": 0.06,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 13.6,
+   "y": 47.8,
+   "yaw": 0.27,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 17.8,
+   "y": 36.9,
+   "yaw": 2.61,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 15.8,
+   "y": 37.9,
+   "yaw": 0.82,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 37.7,
+   "y": 32.7,
+   "yaw": 1.84,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 41.6,
+   "y": 32.9,
+   "yaw": 3.05,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 45.9,
+   "y": 31.9,
+   "yaw": 1.12,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 50.4,
+   "y": 31.6,
+   "yaw": 2.16,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 48.6,
+   "y": 26.5,
+   "yaw": 1.06,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 48.5,
+   "y": 33.5,
+   "yaw": 2.11,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 50.7,
+   "y": 27.3,
+   "yaw": 1.2,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 60.8,
+   "y": 24.5,
+   "yaw": 1.38,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 57.4,
+   "y": 29.2,
+   "yaw": 2.26,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 32.1,
+   "y": 34.0,
+   "yaw": 1.74,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 34.2,
+   "y": 29.2,
+   "yaw": 1.28,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 55.6,
+   "y": 19.0,
+   "yaw": 0.96,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 61.7,
+   "y": 18.7,
+   "yaw": 0.73,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 24.1,
+   "y": 29.4,
+   "yaw": 2.23,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 21.4,
+   "y": 23.5,
+   "yaw": 0.34,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 26.2,
+   "y": 23.3,
+   "yaw": 1.14,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 32.1,
+   "y": 19.9,
+   "yaw": 0.28,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 41.2,
+   "y": 13.8,
+   "yaw": 2.6,
+   "roof": "#8c4634"
+  },
+  {
+   "kind": "house",
+   "x": 40.1,
+   "y": 17.6,
+   "yaw": 1.54,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "house",
+   "x": 37.0,
+   "y": 18.8,
+   "yaw": 2.85,
+   "roof": "#9a4f3a"
+  },
+  {
+   "kind": "house",
+   "x": 35.5,
+   "y": 15.9,
+   "yaw": 2.28,
+   "roof": "#a65f42"
+  },
+  {
+   "kind": "house",
+   "x": 37.1,
+   "y": 11.7,
+   "yaw": 0.51,
+   "roof": "#7d4438"
+  },
+  {
+   "kind": "mill",
+   "x": 111.8,
+   "y": 43.8
+  },
+  {
+   "kind": "mill",
+   "x": 118.5,
+   "y": 40.7
+  },
+  {
+   "kind": "mill",
+   "x": 116.6,
+   "y": 45.6
+  },
+  {
+   "kind": "church",
+   "x": 77.1,
+   "y": 81.6,
+   "yaw": 1.57,
+   "high": 2.6
+  }
+ ]
+}

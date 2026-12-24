@@ -6,7 +6,7 @@
 import { $t } from '/lang/t.js';
 import { el, icon, versus } from '/site/site.js?v=15';
 import { LIST } from '/maps/list.js';
-import { aim, breadth } from '/maps/photo.js?v=8';
+import { aim, breadth, photo } from '/maps/photo.js?v=9';
 
 export const SCENE = {
   mittelmeer: { picture: 'rhone', focus: '61% 40%', line: $t`Mit Elefanten über die Alpen, gegen Rom.`,
@@ -61,9 +61,29 @@ export const SCENE = {
     alt: $t`Segelschiffe vor einer Insel mit rauchendem Vulkan`, credit: 'Kaiserfall' },
   drachenwinter: { picture: 'pass', focus: '53% 45%', fiction: true, years: $t`Fiktiv`, line: $t`Der Thron ist leer, und der Schnee fällt.`,
     alt: $t`Reiter und Fußvolk ziehen durch einen verschneiten Pass`, credit: 'Kaiserfall' },
+  kaiserstadt: { focus: '50% 45%', fiction: true, years: $t`Fiktiv`, line: $t`Wer den Markt hat, bezahlt das Heer.`,
+    alt: $t`Eine Stadt mit zwei Mauerringen am Hafen, in ihrer Mitte die Pfalz`, credit: 'Kaiserfall',
+    lage: $t`Die Viertel der Kaiserstadt sind verlost. Mauern trennen, nur Tore verbinden. Orte mit einer goldenen Zahl bringen jede Runde Truppen, die Pfalz am meisten.` },
+  erben: { focus: '50% 48%', fiction: true, years: $t`Fiktiv`, line: $t`Sechs Erben, vier Brücken, eine leere Krone.`,
+    alt: $t`Sechs Burgen in einem weiten Land aus Flüssen und Wäldern`, credit: 'Kaiserfall',
+    lage: $t`Burgen und Dörfer sind verlost. Wer eine ganze Burg hält, bekommt jede Runde Truppen. Über die Flüsse führen nur vier Brücken, und jede kostet Zoll.` },
+  sternenzitadelle: { focus: '50% 50%', fiction: true, years: $t`Fiktiv`, line: $t`Sechs Tore führen hinein, und an jedem steht schon jemand.`,
+    alt: $t`Sechs Raumstationen rings um eine Zitadelle im All`, credit: 'Kaiserfall',
+    lage: $t`Stationen und Wälle sind verlost. Zur Zitadelle führen nur sechs Tore. Jedes Tor bringt jede Runde Truppen, die Zitadelle am meisten.` },
+  haefen: { focus: '50% 48%', fiction: true, years: $t`Fiktiv`, line: $t`Das Geld liegt am Wasser, der Ärger auch.`,
+    alt: $t`Hafenstädte rund um ein warmes Meer mit vielen Inseln`, credit: 'Kaiserfall',
+    lage: $t`Städte und Hinterland sind verlost. Jeder Hafen bringt jede Runde Truppen. Übers Meer führen nur die gestrichelten Wege, und die meisten laufen über den Freihafen.` },
+  moor: { focus: '50% 48%', fiction: true, years: $t`Fiktiv`, line: $t`Der Turm bringt neun, das Moor nimmt sie wieder.`,
+    alt: $t`Ein dunkler Turm im Moor, ringsum Dörfer`, credit: 'Kaiserfall',
+    lage: $t`Dörfer und Sümpfe sind verlost. Dörfer bringen Truppen, Sümpfe kosten welche. Der Hexenturm in der Mitte bringt am meisten.` },
+  sturmfels: { focus: '50% 48%', fiction: true, years: $t`Fiktiv`, line: $t`Die Schleuder kommt hinein, aber nicht zurück.`,
+    alt: $t`Eine Felsenburg über einer Schlucht, davor die Lager der Belagerer`, credit: 'Kaiserfall',
+    lage: $t`Burg und Lager sind verlost. Pfeile zeigen Wege in nur eine Richtung: zwei Schleudern über die Mauer, ein Geheimgang aus dem Keller.` },
   zufall: { picture: 'aufbruch', focus: '50% 45%', fiction: true, years: $t`Fiktiv`, line: $t`Jede Partie eine Welt, die es noch nie gab.`,
     alt: $t`Ein Heer blickt von einer Anhöhe auf ein unbekanntes Land im ersten Licht`, credit: 'Kaiserfall' },
 };
+/** a war's painting; one whose film is still to come shows its map */
+export const painting = id => SCENE[id].picture ? `/story/${id}/img/${SCENE[id].picture}.webp` : photo(id);
 /** "218 v. Chr. – 201 v. Chr." -> "218 – 201 v. Chr." (the translations are short already) */
 export const years = text => text.replace(/ v\. Chr\.(?= – .* v\. Chr\.)/,'');
 
@@ -83,15 +103,15 @@ export function renderStories(host,play,begin,tools) {
   for (const map of LIST.filter(m => SCENE[m.id])) {
     const scene = SCENE[map.id], title = scene.title || $t(map.title), picture = el('img','poster-art');
     picture.loading = 'lazy'; picture.decoding = 'async';
-    picture.alt = scene.alt; picture.title = scene.credit; picture.style.objectPosition = scene.focus; picture.src = `/story/${map.id}/img/${scene.picture}.webp`;
+    picture.alt = scene.alt; picture.title = scene.credit; picture.style.objectPosition = scene.focus; picture.src = painting(map.id);
     // the whole poster is the button: one press and its film plays, with the way to the table under it
-    const start = el('button','story-play'); start.type = 'button'; start.setAttribute('aria-label',$t`${title} ansehen`); start.onclick = () => play(map.id);
+    const start = el('button','story-play'); start.type = 'button'; start.setAttribute('aria-label',scene.picture ? $t`${title} ansehen` : title); start.onclick = () => play(map.id);
     // how many can play: the war's powers; the world, dealt by chance, takes up to six
     const n = map.sides || 6, many = el('span','poster-many',null,[icon('person'),String(n)]);
     many.title = $t`${n} Spieler`; many.setAttribute('role','img'); many.setAttribute('aria-label',many.title);
     const facts = el('div','poster-facts',null,[many]);
     if (map.allies) { const allies = el('span',null,versus(map.allies)); allies.title = $t`mit den Bündnissen der Zeit spielbar`; facts.append(allies); }
-    const go = el('span','poster-go',null,[el('i',null,null,[icon('play')]),$t`Film ansehen`]); go.setAttribute('aria-hidden','true');
+    const go = el('span','poster-go',null,[el('i',null,null,[icon('play')]),scene.picture ? $t`Film ansehen` : $t`Spielen`]); go.setAttribute('aria-hidden','true');
     const now = el('button','poster-now',$t`Dieses Szenario spielen`); now.type = 'button'; now.setAttribute('aria-label',$t`${title}: Dieses Szenario spielen`); now.onclick = () => begin(map.id);
     const card = el('article','story',null,[picture,el('div','poster-words',null,[el('span','poster-years',scene.years || years($t(map.dates))),el('h3',null,title),el('p',null,scene.line),facts]),go,start,now]);
     turn(card,map.id); card.dataset.theme = map.id; cards.push([card,!!scene.fiction]);

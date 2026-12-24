@@ -67,6 +67,7 @@ without a room.
           seed: [c, r]}],            // the cell of the region's place: a good spot for the label and the army
   adj: [[a, b], …],                  // every border, a < b: land borders and sea crossings
   sea: [[a, b], …],                  // the borders of adj whose cells do not touch (drawn as crossings; game.js finds them itself too)
+  oneway: [[a, b], …],               // a border from a to b only (a catapult, a leap); toll: [[t, n], …]: land t costs its owner n armies a turn
   blocked: [[a, b], …],              // cells touch, no border: the spec names the obstacle (a mountain range)
   closed: [[a, b], …],               // cells touch, no border: the spec lists none (mostly corner contacts of one cell edge)
   inert: [c, r, …],                  // land in no territory: the hinterland beyond the theatre (draw it as land, not playable)
@@ -150,6 +151,8 @@ a crossing. A new group's name needs its words in `lang/maps.json` and its tongu
 C <id> <bonus> <name>              a group
 T <id> <continent> <name>          a territory, ids in order
 A <a> <b>                          a border
+O <a> <b>                          a border from a to b only
+V <t> <n>                          land t costs its owner n armies a turn (three stay at least)
 S <side> <name>                    a side of the start position, ids in order (optional)
 H <territory> <side> <armies>      who holds a territory at the start (optional; every territory once, armies >= 1)
 ```

@@ -190,9 +190,9 @@ pub extern "C" fn bw_team(seat: i32, team: i32) -> i32 {
     world().teams[seat as usize] = team as u8; 0
 }
 
-/// the next games' bonuses: the continents' growth (Game::growth; 0: none) | the cards' row << 8 (core/src/lib.rs set_worth) | the relief << 16 | the counted rounds << 17 | the spoils << 18 | the stronger make-up for late seats << 19 (lib.rs EVEN) | the allies' bond << 20 | the lands' growth (Game::levy) << 21
+/// the next games' bonuses: the continents' growth (Game::growth; 0: none) | the cards' row << 8 (core/src/lib.rs set_worth) | the relief << 16 | the counted rounds << 17 | the spoils << 18 | the stronger make-up for late seats << 19 (lib.rs EVEN) | the allies' bond << 20 | the lands' growth (Game::levy) << 21 | who begins is drawn << 28 (lib.rs starter)
 #[no_mangle]
-pub extern "C" fn bw_growth(bonus: i32) -> i32 { let (growth, series) = chosen(bonus as u32); world().growth = growth | series << 8 | (bonus as u32 >> 16 & 31) << 16 | levy(bonus as u32) << 21; 0 }
+pub extern "C" fn bw_growth(bonus: i32) -> i32 { let (growth, series) = chosen(bonus as u32); world().growth = growth | series << 8 | (bonus as u32 >> 16 & 31) << 16 | levy(bonus as u32) << 21 | (bonus as u32 >> 28 & 1) << 28; 0 }
 
 /// a new game. scenario 0: the random deal for `seats` players; 1: the map's start position (its sides are the
 /// seats) -> the seats including a neutral garrison, or -1 (bw_text: why)
@@ -207,8 +207,8 @@ pub extern "C" fn bw_new(seed_hi: u32, seed_lo: u32, seats: i32, scenario: i32) 
     let garrison: Vec<bool> = (0..seats).map(|s| w.seats[s] == -2).collect();
     w.session = None;
     let session = if scenario != 0 {
-        match Session::scenario(map, seed, human, vec![None; seats], garrison) { Ok(s) => s, Err(e) => { say(w, &e); return -1; } }
-    } else { Session::dealt(map, seed, human, vec![None; seats], w.growth >> 19 & 1 == 1) };
+        match Session::placed(map, seed, human, vec![None; seats], garrison, w.growth >> 28 & 1 == 1) { Ok(s) => s, Err(e) => { say(w, &e); return -1; } }
+    } else { Session::dealt(map, seed, human, vec![None; seats], w.growth >> 19 & 1 == 1, w.growth >> 28 & 1 == 1) };
     let players = session.game.players as i32;
     let mut session = session;
     let (nets, council) = match brains(w, &w.seats[..seats]) { Ok(x) => x, Err(e) => { say(w, &e); return -1; } };

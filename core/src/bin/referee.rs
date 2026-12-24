@@ -77,7 +77,7 @@ fn begin<'a>(map: &'a Map, seats: &[i32; 8], line: &str) -> Result<Session<'a>, 
     let count = if scenario { map.sides.len() } else { team.len() };
     if !(2..=if scenario { 8 } else { 6 }).contains(&count) || team.len() != count { return Err("2 to 6 seats (a start position: its sides)".into()); }
     let human = seats[..count].iter().map(|&k| k == -1).collect();
-    let mut s = if scenario { Session::scenario(map, seed, human, vec![None; count], seats[..count].iter().map(|&k| k == -2).collect())? } else { Session::dealt(map, seed, human, vec![None; count], bonus >> 19 & 1 == 1) };
+    let mut s = if scenario { Session::placed(map, seed, human, vec![None; count], seats[..count].iter().map(|&k| k == -2).collect(), bonus >> 28 & 1 == 1)? } else { Session::dealt(map, seed, human, vec![None; count], bonus >> 19 & 1 == 1, bonus >> 28 & 1 == 1) };
     (s.game.growth, s.game.series) = chosen(bonus); s.game.levy = levy(bonus); s.game.relief = bonus >> 16 & 1 == 1; s.game.rounds = bonus >> 17 & 1 == 1; s.game.spoils = bonus >> 18 & 1 == 1; s.game.bond = bonus >> 20 & 1 == 1;
     let players = s.game.players as u64;
     for (p, t) in s.game.team.iter_mut().enumerate() { if p < count && team[p] < players { *t = team[p] as u8; } }
@@ -258,7 +258,8 @@ fn lead<'a>(nets: &Nets<'a>, s: &mut Session<'a>, seats: &[i32; 8], lines: std::
         let a: Vec<i32> = numbers(&w[4..].join(" "))?;
         s.game.rng = Rng(w[3].parse().map_err(|_| "bad chance".to_string())?);
         let before = save(s, seats);
-        let done = if w[2].parse() == Ok(s.game.cur) { wish(s, nets, w[1], &a) } else { Err(Reject::NotThisSeat) };
+        // the deal is nobody's wish: whoever is drawn has the first turn after it
+        let done = if w[1] == "begin" || w[2].parse() == Ok(s.game.cur) { wish(s, nets, w[1], &a) } else { Err(Reject::NotThisSeat) };
         let fight = match done { Ok(f) => f, Err(r) => { bad = Some((r, before)); break; } };
         ran += 1;
         tell(out, s, i as i32);

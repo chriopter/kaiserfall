@@ -2,7 +2,7 @@
 //
 //   every value from the server reaches the page through el(…, text) / textContent: no innerHTML with data anywhere
 import { $t, $name, num, date, ago, lasts, unit, lang, locale } from '/lang/t.js';
-import { bot } from '/site/bots.js?v=6';
+import { bot } from '/site/bots.js?v=7';
 import { kindred } from '/maps/index.js?v=10';
 export const $ = id => document.getElementById(id);
 /** where the game itself lives (one place to change when it moves to its own address) */
@@ -105,7 +105,7 @@ export const roomLabel = r => $t`Raum ${r.id} · #${String(r.num)}`;
 export const replayUrl = (id, seq) => '/' + id + '/replay' + (seq === undefined ? '' : '?t=' + seq);
 export { $t, $name, num, date, ago, lasts, unit, lang, locale };
 export const MAPS = { welt: $t`Schlacht um die Kontinente`, weltkrieg: $t`Der Erste Weltkrieg`, mittelmeer: $t`Mittelmeer`, mesopotamien: $t`Mesopotamien`, nordamerika: $t`Nordamerika`, bauernkrieg: $t`Der Bauernkrieg`, kosovo: $t`Der Kosovokrieg`, emukrieg: $t`Der Emu-Krieg`, odyssee: $t`Die Odyssee`, polo: $t`Die Reise des Marco Polo`, zhenghe: $t`Die Fahrten des Zheng He`, dreissig: $t`Der Dreißigjährige Krieg`, europa1939: $t`Der Zweite Weltkrieg in Europa`, vietnam: $t`Der Vietnamkrieg`, ibnbattuta: $t`Die Reisen des Ibn Battuta`, napoleon: $t`Die Napoleonischen Kriege`, mongolen: $t`Die Eroberungen der Mongolen`, peloponnes: $t`Der Peloponnesische Krieg`, imjin: $t`Der Imjin-Krieg`, sezession: $t`Der Sezessionskrieg`, xuanzang: $t`Xuanzangs Pilgerfahrt`,
-    burg: $t`Der Sturm auf Grauwacht`, weltraum: $t`Krieg der Trabanten`, unterwelt: $t`Das Reich unter dem Berg`, piraten: $t`Die Kaperinseln`, drachenwinter: $t`Drachenwinter`, zufall: $t`Zufallswelt` };
+    burg: $t`Der Sturm auf Grauwacht`, weltraum: $t`Krieg der Trabanten`, unterwelt: $t`Das Reich unter dem Berg`, piraten: $t`Die Kaperinseln`, drachenwinter: $t`Drachenwinter`, kaiserstadt: $t`Die Kaiserstadt`, erben: $t`Die sechs Erben`, sternenzitadelle: $t`Die Sternenzitadelle`, haefen: $t`Die zwölf Häfen`, moor: $t`Der Turm im Moor`, sturmfels: $t`Sturmfels`, zufall: $t`Zufallswelt` };
 export const mapName = id => MAPS[kindred(id)] || id;
 export function kindName(k) { return k === 'human' ? $t`Mensch` : k === 'builtin' ? $t`Eingebauter Gegner` : k === 'net' ? $t`Netz` : k.startsWith('net:') ? bot(k.slice(4))?.name || $t`Netz ${k.slice(4).toUpperCase()}` : k; }
 

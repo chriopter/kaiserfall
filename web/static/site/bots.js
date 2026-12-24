@@ -35,6 +35,8 @@ export const ROUNDS = 1;
 export const SPOILS = 1;
 /** allies share the bonus of a continent that is all theirs, and one land of an ally's may be crossed (Game::bond) */
 export const BOND = 1;
+/** who has the first turn is drawn (Game::first; games begun since 2026-12-24) */
+export const LOT = 1;
 /** the computer player of an id, or of a net, an older one of his too (a seat keeps the net it plays with) */
 export const bot = id => BOTS.find(b => b.id === id || b.net === id) || BOTS.find(b => b.id === String(id).replace(/-\d+$/, ''));
 /** a computer player's seat as a room and the game keep it */

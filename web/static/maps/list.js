@@ -23,7 +23,13 @@ export const LIST = [
   {"id": "odyssee", "title": "Die Odyssee", "war": "Heimfahrt des Odysseus von Troja nach Ithaka (Sage)", "dates": "Griechische Sage (Epos um 700 v. Chr.)", "regions": 33, "sides": 0, "v": "877ac224"},
   {"id": "burg", "title": "Der Sturm auf Grauwacht", "war": "Eine erfundene Belagerung", "dates": "", "regions": 37, "sides": 0, "v": "0afd4db0"},
   {"id": "drachenwinter", "title": "Drachenwinter", "war": "Ein erfundener Krieg um ein Reich ohne König", "dates": "", "regions": 37, "sides": 0, "v": "144736a5"},
+  {"id": "erben", "title": "Die sechs Erben", "war": "Ein erfundener Bruderkrieg um ein verwaistes Reich", "dates": "", "regions": 126, "sides": 0, "v": "aebd5531"},
+  {"id": "haefen", "title": "Die zwölf Häfen", "war": "Ein erfundener Handelskrieg um ein warmes Meer", "dates": "", "regions": 75, "sides": 0, "v": "780c0230"},
+  {"id": "kaiserstadt", "title": "Die Kaiserstadt", "war": "Ein erfundener Aufstand in einer großen Stadt", "dates": "", "regions": 76, "sides": 0, "v": "88f5e1eb"},
+  {"id": "moor", "title": "Der Turm im Moor", "war": "Ein erfundener Krieg um einen Turm, in dem niemand wohnen will", "dates": "", "regions": 91, "sides": 0, "v": "525f6c08"},
   {"id": "piraten", "title": "Die Kaperinseln", "war": "Ein erfundener Seekrieg um die letzten freien Häfen", "dates": "", "regions": 28, "sides": 0, "v": "adad07a1"},
+  {"id": "sternenzitadelle", "title": "Die Sternenzitadelle", "war": "Ein erfundener Kampf um sechs Tore im All", "dates": "", "regions": 157, "sides": 0, "v": "4d30a455"},
+  {"id": "sturmfels", "title": "Sturmfels", "war": "Eine erfundene Belagerung mit zwei Schleudern und einem Geheimgang", "dates": "", "regions": 83, "sides": 0, "v": "dabdebc0"},
   {"id": "unterwelt", "title": "Das Reich unter dem Berg", "war": "Ein erfundener Krieg in der Tiefe", "dates": "", "regions": 30, "sides": 0, "v": "b92544d2"},
   {"id": "weltraum", "title": "Krieg der Trabanten", "war": "Ein erfundener Krieg zwischen den Sternen", "dates": "", "regions": 29, "sides": 0, "v": "7b178576"},
   {"id": "zufall", "title": "Zufallswelt", "war": "Eine erfundene Welt, jedes Mal eine andere", "dates": "", "regions": 40, "sides": 0, "v": "0ee338d9"}

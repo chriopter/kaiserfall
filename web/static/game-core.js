@@ -33,7 +33,7 @@ import * as MAPS from './maps/index.js?v=10';
 import { EDITION as NEWEST, inEdition } from './maps/edition.js?v=1';
 import { allianceOf } from './maps/alliances.js?v=1';
 import { grown, levied } from './site/bonus.js?v=2';
-import { bot, BOND, BONUS, EVEN, FORMER, GROWTH, RELIEF, ROUNDS, SLOTS, SPOILS } from './site/bots.js?v=6';
+import { bot, BOND, BONUS, EVEN, FORMER, GROWTH, LOT, RELIEF, ROUNDS, SLOTS, SPOILS } from './site/bots.js?v=7';
 
 const NODE = typeof window === 'undefined' && typeof process !== 'undefined' && !!process.versions?.node;
 const HERE = new URLSearchParams(new URL(import.meta.url).search);
@@ -76,9 +76,15 @@ function rulesText(d) {
   if (typeof d.rules === 'string') return d.rules;
   const one = (v) => String(v).replace(/\s+/g, ' ').trim();
   return [...d.continents.map((c, i) => `C ${i} ${d.bonus[i]} ${one(c.name ?? c)}`), ...d.terr.map((t, i) => `T ${i} ${t.cont} ${one(t.name)}`),
-    ...d.adj.map(([a, b]) => `A ${a} ${b}`), ...(d.sides || []).map((x, i) => `S ${i} ${one(x.name)}`),
+    ...d.adj.map(([a, b]) => `A ${a} ${b}`), ...(d.oneway || []).map(([a, b]) => `O ${a} ${b}`), ...(d.toll || []).map(([t, n]) => `V ${t} ${n}`), ...(d.sides || []).map((x, i) => `S ${i} ${one(x.name)}`),
     ...(d.start || []).map(([t, side, n]) => `H ${t} ${side} ${n}`)].join('\n') + '\n';
 }
+
+/** what a territory costs its owner every turn, on most maps nothing (the core's Map::toll) */
+const TOLL = new Map(DATA.toll || []);
+export const tollOf = t => TOLL.get(t) || 0;
+/** a group of a single land, a town or a castle: what it brings stands at its sign */
+export const alone = cont => DATA.terr.filter(t => t.cont === cont).length === 1;
 
 export const SQ3 = Math.sqrt(3);
 export const COLS = DATA.cols, ROWS = DATA.rows;
@@ -196,16 +202,16 @@ export function buildMap() {
   const touches = (a, b) => a.cells.some(([c, r]) => cellNeighbors(c, r).some(([nc, nr]) => cellTerr.get(key(nc, nr)) === b.id));
   const links = [];
   for (const a of terr) for (const ib of a.adj) {
-    if (ib < a.id) continue;
-    const b = terr[ib], ia = a.id;
-    if (touches(a, b)) continue;
-    const land = !!DATA.ways?.some(w => w[0] === ia && w[1] === ib);      // a way over land (maps/edition.js): a caravan's, no ship's
+    const b = terr[ib], ia = a.id, one = !b.adj.includes(ia);           // one: this way only (the core's O), an arrow shows it
+    if (ib < ia && !one) continue;
+    if (touches(a, b)) { if (one) links.push({ a: ia, b: ib, from: { x: a.x, z: a.z }, to: { x: b.x, z: b.z }, wrap: false, land: true, one }); continue; }
+    const land = one ? !(DATA.sea || []).some(w => w.includes(ia) && w.includes(ib)) : !!DATA.ways?.some(w => w[0] === ia && w[1] === ib);      // a way over land (maps/edition.js): a caravan's, no ship's
     // a border across the sea: the nearest pair of coasts; the one across the map's edge (Alaska–Kamtschatka) wraps
     const pa = a.cells.map(([c, r]) => cellPos(c, r)), pb = b.cells.map(([c, r]) => cellPos(c, r));
     let best = null;
     for (const p of pa) for (const q of pb) {
       const d = (p.x - q.x) ** 2 + (p.z - q.z) ** 2;
-      if (!best || d < best.d) best = { d, a: ia, b: ib, from: p, to: q, wrap: false, land };
+      if (!best || d < best.d) best = { d, a: ia, b: ib, from: p, to: q, wrap: false, land, one };
     }
     if (Math.sqrt(best.d) > SQ3 * COLS / 2) {
       const left = (ps) => ps.reduce((m, p) => (p.x < m.x ? p : m)), right = (ps) => ps.reduce((m, p) => (p.x > m.x ? p : m));
@@ -252,7 +258,7 @@ export function setStart(o) { Object.assign(START, o); try { localStorage.setIte
  *  (stack > 0 instead: when the largest stack has that many), never before minTurns, at the latest after `turns` */
 const LATE = { alive: 3, armies: 300, stack: 0, minTurns: 12, turns: 120, seat: 'mid' };
 
-function makeConfig({ ai = 3, human = true, humans, seed, opponents, mode, side, kind, name, start, late, growth = BONUS.growth, levy = 0, cards = BONUS.cards, relief = RELIEF, rounds = ROUNDS, spoils = SPOILS, even = EVEN, bond = BOND, teams } = {}) {
+function makeConfig({ ai = 3, human = true, humans, seed, opponents, mode, side, kind, name, start, late, growth = BONUS.growth, levy = 0, cards = BONUS.cards, relief = RELIEF, rounds = ROUNDS, spoils = SPOILS, even = EVEN, bond = BOND, lot = LESSON ? 0 : LOT, teams } = {}) {
   mode = MODES.includes(mode) ? mode : MODES.includes(query('mode')) ? query('mode') : MODES[0];
   if (seed === undefined || seed === null || !Number.isFinite(Number(seed))) seed = Math.floor(Math.random() * 2 ** 32);
   seed = Math.abs(Math.trunc(Number(seed)));
@@ -288,7 +294,7 @@ function makeConfig({ ai = 3, human = true, humans, seed, opponents, mode, side,
     seats.push(seat);
   }
   kind = ['live', 'turn'].includes(kind) ? kind : query('kind') === 'turn' ? 'turn' : 'live';
-  return { kind, map: MAP, mode, rules: RULES, build: BUILD, growth, levy, cards, relief, rounds, spoils, even, bond, edition: EDITION, seed, name: DATA.title || MAP, seats, start, ...(teams ? { teams } : {}), ...(start === 'late' ? { late } : {}) };
+  return { kind, map: MAP, mode, rules: RULES, build: BUILD, growth, levy, cards, relief, rounds, spoils, even, bond, lot, edition: EDITION, seed, name: DATA.title || MAP, seats, start, ...(teams ? { teams } : {}), ...(start === 'late' ? { late } : {}) };
 }
 
 /** the late start's human: the seat the opening left to him */
@@ -357,7 +363,7 @@ export async function newGame(opts = {}) {
     if (made) opts = { ...opts, made }; else opts = { ...opts, room: false };
   }
   let me = opts.human === false ? -1 : config.seats.findIndex(x => x.kind === 'human' && !x.open);
-  const reply = await call({ op: 'new', seed: config.seed, seats: seatKinds(config), growth: config.growth || 0, levy: config.levy || 0, cards: config.cards || 0, relief: config.relief, rounds: config.rounds, spoils: config.spoils, even: config.even, bond: config.bond, teams: config.teams, scenario: config.mode === 'scenario', view: me, late: config.late });
+  const reply = await call({ op: 'new', seed: config.seed, seats: seatKinds(config), growth: config.growth || 0, levy: config.levy || 0, cards: config.cards || 0, relief: config.relief, rounds: config.rounds, spoils: config.spoils, even: config.even, bond: config.bond, lot: config.lot, teams: config.teams, scenario: config.mode === 'scenario', view: me, late: config.late });
   const opening = reply.wire || [];
   if (reply.late) { takeSeat(config, reply.late, opts.name); me = reply.late.seat; opening.forEach((c, i) => { c.n = i; }); }
   const saved = await call({ op: 'save' });
@@ -442,7 +448,7 @@ function tell(s, d) {
 /** continents and card sets grow by the round in games begun since then */
 const GROWS_SINCE = 1797328000;
 /** a room's bonuses: what its table chose; a room from before that choice: the one growth there was, or none */
-const bonusOf = (room) => Number.isInteger(room.config?.growth) ? { growth: room.config.growth, levy: room.config.levy || 0, cards: room.config.cards || 0, relief: room.config.relief || 0, rounds: room.config.rounds || 0, spoils: room.config.spoils || 0, even: room.config.even || 0, bond: room.config.bond || 0 } : { growth: (room.started || room.created) >= GROWS_SINCE ? GROWTH : 0, cards: 0 };
+const bonusOf = (room) => Number.isInteger(room.config?.growth) ? { growth: room.config.growth, levy: room.config.levy || 0, cards: room.config.cards || 0, relief: room.config.relief || 0, rounds: room.config.rounds || 0, spoils: room.config.spoils || 0, even: room.config.even || 0, bond: room.config.bond || 0, lot: room.config.lot || 0 } : { growth: (room.started || room.created) >= GROWS_SINCE ? GROWTH : 0, cards: 0 };
 
 /** a room's recording as a game to watch: the state follows the recorded events, turn by turn, no rule is run (so it
  *  plays whatever build the room was played with). state.tape: {turns, at: the turn shown, playing, pace, next() -> the ids of the
@@ -473,7 +479,7 @@ async function openTape(id) {
   let raw = null, pos = 0;
   // the rounds played before an event: the turn has come back to the front of the table (the core's Game::round)
   const laps = [];
-  { let n = 0, was = -1; for (const e of rp.events) { if (e.k === 'turn') { if (was >= 0 && e.p <= was) n++; was = e.p; } laps.push(n); } }
+  { let n = 0, was = -1, first = -1; const many = s.players.length; for (const e of rp.events) { if (e.k === 'turn') { if (first < 0) first = e.p; const at = (e.p - first + many) % many; if (was >= 0 && at <= was) n++; was = at; } laps.push(n); } }
   const touched = new Set();
   function show() {
     s.terr.forEach((t, i) => { if (t.owner !== raw.o[i] || t.armies !== raw.a[i]) touched.add(i); t.owner = raw.o[i]; t.armies = raw.a[i]; t.movable = 0; });
@@ -481,7 +487,7 @@ async function openTape(id) {
     s.players.forEach((p, i) => {
       const own = s.terr.filter(t => t.owner === i).length;
       p.alive = own > 0; p.present = true; p.cards = raw.c ? raw.c[i] : 0;
-      p.plus = p.neutral || !own ? 0 : levied(own, s.config.levy || 0, s.round || 0) + CONTINENTS.reduce((n, c, ci) => n + bonusShare(s, i, ci), 0);
+      p.plus = p.neutral || !own ? 0 : taxed(s, i, levied(own, s.config.levy || 0, s.round || 0) + CONTINENTS.reduce((n, c, ci) => n + bonusShare(s, i, ci), 0));
     });
     label(s); s.rev++;
   }
@@ -546,6 +552,8 @@ export function holderOf(s, ci) {
   const id = [...n.keys()].sort((p, q) => n.get(q) - n.get(p) || p - q)[0];
   return id !== undefined && s.players[id].alive && ownsContinent(s, id, ci) ? { id, shared: n.size > 1 } : null;
 }
+/** what is left of so many new armies after the tolls of his lands: three at least */
+const taxed = (s, p, n) => { if (!TOLL.size) return n; const toll = s.terr.reduce((k, t) => k + (t.owner === p ? tollOf(t.id) : 0), 0); return toll ? Math.max(3, n - toll) : n; };
 /** what a continent brings one of its holders (the core's Game::share(), the same whole-number sum) */
 export function bonusShare(s, p, ci) {
   if (!ownsContinent(s, p, ci)) return 0;
@@ -1263,11 +1271,11 @@ export async function joinGame(id, code, T0, name) {
     // no snapshot yet: the game is made anew. Which of its descriptions it was begun with, the first command's hash tells
     const first = j.entries.find(e => e.kind === 'cmd' && e.data?.h)?.data;
     for (const c of first ? [config, byFacts, { ...byFacts, growth: GROWTH, cards: 0, relief: 0, rounds: 0 }, { ...byFacts, growth: 0, cards: 0, relief: 0, rounds: 0 }, { ...byFacts, ...FORMER, relief: RELIEF, rounds: 0 }, { ...byFacts, ...FORMER, relief: RELIEF, rounds: ROUNDS, spoils: 0 }, { ...byFacts, ...FORMER, relief: RELIEF, rounds: ROUNDS, spoils: SPOILS }] : []) {
-      await call({ op: 'new', seed: c.seed, seats: seatKinds(c), growth: c.growth || 0, levy: c.levy || 0, cards: c.cards || 0, relief: c.relief, rounds: c.rounds, spoils: c.spoils, even: c.even, bond: c.bond, teams: c.teams, scenario: c.mode === 'scenario', view: me });
+      await call({ op: 'new', seed: c.seed, seats: seatKinds(c), growth: c.growth || 0, levy: c.levy || 0, cards: c.cards || 0, relief: c.relief, rounds: c.rounds, spoils: c.spoils, even: c.even, bond: c.bond, lot: c.lot, teams: c.teams, scenario: c.mode === 'scenario', view: me });
       if (!(await call({ op: 'apply', cmds: [first] })).bad) { config = c; break; }
     }
   }
-  if (!snap) reply = await call({ op: 'new', seed: config.seed, seats: seatKinds(config), growth: config.growth || 0, levy: config.levy || 0, cards: config.cards || 0, relief: config.relief, rounds: config.rounds, spoils: config.spoils, even: config.even, bond: config.bond, teams: config.teams, scenario: config.mode === 'scenario', view: me });
+  if (!snap) reply = await call({ op: 'new', seed: config.seed, seats: seatKinds(config), growth: config.growth || 0, levy: config.levy || 0, cards: config.cards || 0, relief: config.relief, rounds: config.rounds, spoils: config.spoils, even: config.even, bond: config.bond, lot: config.lot, teams: config.teams, scenario: config.mode === 'scenario', view: me });
   const s = makeState(config, me, reply.total);
   s.kinds = reply.kinds;
   current = s;
@@ -1339,7 +1347,7 @@ async function joinLed(id, T, j, heard) {
   const opening = me >= 0 && all[0].data.n === 1 && all.length <= 16 && !all.some(e => e.seat === me);
   const first = all[opening ? 0 : all.length - 1].data, fresh = first.n === 1;
   if (current?.room) leaveRoom(current);
-  const config = { kind: facts.kind, map: MAP, mode: MODES.includes(facts.mode) ? facts.mode : MODES[0], rules: RULES, build: BUILD, growth: c.growth || 0, levy: c.levy || 0, cards: c.cards || 0, relief: c.relief || 0, rounds: c.rounds || 0, spoils: c.spoils || 0, even: c.even || 0, bond: c.bond || 0, edition: EDITION, seed: 0, name: c.name || DATA.title || MAP, start: 'normal', ...(c.teams ? { teams: c.teams } : {}),
+  const config = { kind: facts.kind, map: MAP, mode: MODES.includes(facts.mode) ? facts.mode : MODES[0], rules: RULES, build: BUILD, growth: c.growth || 0, levy: c.levy || 0, cards: c.cards || 0, relief: c.relief || 0, rounds: c.rounds || 0, spoils: c.spoils || 0, even: c.even || 0, bond: c.bond || 0, lot: c.lot || 0, edition: EDITION, seed: 0, name: c.name || DATA.title || MAP, start: 'normal', ...(c.teams ? { teams: c.teams } : {}),
     seats: c.seats.map((x, i) => ({ kind: x.kind, name: facts.mode === 'scenario' && SIDES[i] ? SIDES[i].name : facts.seats[i]?.name || x.name, color: facts.seats[i]?.color || x.color, ...(x.net ? { net: x.net } : {}), ...(bot(x.bot) ? { bot: x.bot } : {}),
       ...(x.kind === 'human' ? { person: facts.seats[i]?.name || '', open: facts.seats[i]?.open } : {}) })) };
   const reply = await call({ op: 'load', blob: withHand(first.core, me, first.hand), view: me });

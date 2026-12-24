@@ -251,13 +251,16 @@ pub struct Session<'a> {
 pub const NEUTRAL_ARMIES: u32 = 2;
 
 impl<'a> Session<'a> {
-    pub fn new(map: &'a Map, seed: u64, human: Vec<bool>, nets: Vec<Option<&'a Net>>) -> Session<'a> { Session::dealt(map, seed, human, nets, false) }
+    pub fn new(map: &'a Map, seed: u64, human: Vec<bool>, nets: Vec<Option<&'a Net>>) -> Session<'a> { Session::dealt(map, seed, human, nets, false, false) }
 
-    /// the random deal; `even`: the stronger make-up for late seats (lib.rs EVEN)
-    pub fn dealt(map: &'a Map, seed: u64, human: Vec<bool>, nets: Vec<Option<&'a Net>>, even: bool) -> Session<'a> {
+    /// the random deal; `even`: the stronger make-up for late seats (lib.rs EVEN); `lot`: who begins is drawn, the others are late by their
+    /// distance from him
+    pub fn dealt(map: &'a Map, seed: u64, human: Vec<bool>, nets: Vec<Option<&'a Net>>, even: bool, lot: bool) -> Session<'a> {
         let players = human.len();
+        let first = if lot { crate::starter(seed, &(0..players).collect::<Vec<_>>()) } else { 0 };
         let n = map.names.len();
-        let mut game = Game::deal(map, seed, players, &(0..players).map(|p| crate::late_armies(p, players, n, even)).collect::<Vec<_>>());
+        let mut game = Game::deal(map, seed, players, &(0..players).map(|p| crate::late_armies((p + players - first) % players, players, n, even)).collect::<Vec<_>>());
+        (game.cur, game.first) = (first, first);
         for (seat, net) in nets.into_iter().enumerate().take(players) { game.nets[seat] = net; }
         Session::start(game, human, vec![false; players])
     }
@@ -267,7 +270,10 @@ impl<'a> Session<'a> {
     /// from the start (it never moves, draws no card and cannot win), its territories are conquered like any
     /// other. Territories without a holder go to one more such seat with NEUTRAL_ARMIES each. No seat bonus; the
     /// cards as in every game.
-    pub fn scenario(map: &'a Map, seed: u64, mut human: Vec<bool>, nets: Vec<Option<&'a Net>>, garrison: Vec<bool>) -> Result<Session<'a>, String> {
+    pub fn scenario(map: &'a Map, seed: u64, human: Vec<bool>, nets: Vec<Option<&'a Net>>, garrison: Vec<bool>) -> Result<Session<'a>, String> { Session::placed(map, seed, human, nets, garrison, false) }
+
+    /// `lot`: who begins is drawn, as in `dealt`
+    pub fn placed(map: &'a Map, seed: u64, mut human: Vec<bool>, nets: Vec<Option<&'a Net>>, garrison: Vec<bool>, lot: bool) -> Result<Session<'a>, String> {
         let (sides, n) = (map.sides.len(), map.names.len());
         if sides < 2 { return Err("the map has no start position".into()); }
         if human.len() != sides || garrison.len() != sides { return Err(format!("{} sides, {} seats", sides, human.len())); }
@@ -278,15 +284,17 @@ impl<'a> Session<'a> {
         let mut game = Game {
             map, players, owner: vec![sides as u8; n], armies: vec![NEUTRAL_ARMIES; n], alive: vec![true; players], hands: vec![vec![]; players],
             deck: vec![], kinds: vec![], cards: 0, trades: 0, cur: 0, turns: 0, winner: NONE, rng: Rng(seed),
-            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, levy: 0, series: 0, relief: false, rounds: false, spoils: false, bond: false, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
+            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, levy: 0, series: 0, relief: false, rounds: false, spoils: false, bond: false, first: 0, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
         };
         for &(t, side, armies) in &map.holders { game.owner[t as usize] = side; game.armies[t as usize] = armies; }
         if let Some(side) = (0..sides).find(|&s| !garrison[s] && game.count(s as u8) == 0) { return Err(format!("side {} holds nothing", side)); }
         for (seat, net) in nets.into_iter().enumerate().take(sides) { game.nets[seat] = net; }
         for seat in 0..sides { if garrison[seat] { game.alive[seat] = false; } }
         if let Some(seat) = neutral { game.alive[seat] = false; human.push(false); }
-        // the first seat that plays begins
-        game.cur = (0..sides).find(|&s| !garrison[s]).unwrap();
+        // the first seat that plays begins, or the one that is drawn
+        let playing: Vec<usize> = (0..sides).filter(|&s| !garrison[s]).collect();
+        game.cur = playing[0];
+        if lot { game.first = crate::starter(seed, &playing); game.cur = game.first; }
         game.make_deck();
         let mut passive = garrison;
         passive.resize(players, true);
@@ -782,7 +790,7 @@ impl<'a> Game<'a> {
         Game {
             map: self.map, players: self.players, owner: self.owner.clone(), armies: self.armies.clone(), alive: self.alive.clone(),
             hands: self.hands.clone(), deck: self.deck.clone(), kinds: self.kinds.clone(), cards: self.cards, trades: self.trades,
-            cur: self.cur, turns: self.turns, winner: self.winner, rng: Rng(self.rng.0), nets: self.nets.clone(), council: vec![None; self.players], plan: None, max_turns: self.max_turns, growth: self.growth, levy: self.levy, series: self.series, relief: self.relief, rounds: self.rounds, spoils: self.spoils, bond: self.bond, round: self.round, team: self.team.clone(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
+            cur: self.cur, turns: self.turns, winner: self.winner, rng: Rng(self.rng.0), nets: self.nets.clone(), council: vec![None; self.players], plan: None, max_turns: self.max_turns, growth: self.growth, levy: self.levy, series: self.series, relief: self.relief, rounds: self.rounds, spoils: self.spoils, bond: self.bond, first: self.first, round: self.round, team: self.team.clone(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
         }
     }
 }
@@ -824,6 +832,7 @@ fn map_print(m: &Map) -> u64 {
     for &x in &m.bonus { b.extend(x.to_le_bytes()); }
     b.extend(&m.cont);
     for a in &m.adj { b.push(a.len() as u8); b.extend(a); }
+    if m.toll.iter().any(|&t| t > 0) { for &t in &m.toll { b.extend(t.to_le_bytes()); } }      // (maps without: as ever)
     fnv(&b)
 }
 
@@ -899,7 +908,7 @@ impl<'a> Session<'a> {
             None => b.push(0),
         }
         let sides = g.team.iter().enumerate().any(|(p, &t)| t != p as u8);
-        let bonus = g.growth | g.series << 8 | (g.relief as u32) << 16 | (g.rounds as u32) << 17 | (g.spoils as u32) << 18 | (g.bond as u32) << 20 | g.levy << 21;
+        let bonus = g.growth | g.series << 8 | (g.relief as u32) << 16 | (g.rounds as u32) << 17 | (g.spoils as u32) << 18 | (g.bond as u32) << 20 | g.levy << 21 | (g.first as u32) << 28;
         if bonus != 0 || sides { b.extend(bonus.to_le_bytes()); }
         if g.rounds { b.extend(g.round.to_le_bytes()); }
         if sides { b.extend(&g.team); }
@@ -948,13 +957,15 @@ impl<'a> Session<'a> {
         let bonus = if r.at < bytes.len() { r.u32()? } else { 0 };
         let (growth, series, relief, rounds, spoils, bond) = (bonus & 255, bonus >> 8 & 255, bonus >> 16 & 1 == 1, bonus >> 17 & 1 == 1, bonus >> 18 & 1 == 1, bonus >> 20 & 1 == 1);      // the cards' row in the next byte, then the relief, the counted rounds, the spoils, the bond
         let levy = crate::levy(bonus);
-        if chosen(bonus) != (growth, series) || levy != bonus >> 21 || bonus & 1 << 19 != 0 || right && !spoils { return Err("bad growth".into()); }
+        if chosen(bonus) != (growth, series) || levy != bonus >> 21 & 127 || bonus & 1 << 19 != 0 || right && !spoils { return Err("bad growth".into()); }
+        let first = (bonus >> 28) as usize;
+        if first >= players { return Err("bad first seat".into()); }
         let round = if rounds { r.u32()? } else { 0 };
         // then the sides, when there are any
         let team: Vec<u8> = if r.at < bytes.len() { (0..players).map(|_| r.u8()).collect::<Result<_, _>>()? } else { (0..players as u8).collect() };
         if team.iter().any(|&t| t as usize >= players) { return Err("bad sides".into()); }
         if r.at != bytes.len() { return Err("the saved game is too long".into()); }
-        let mut game = Game { map, players, owner, armies, alive, hands, deck, kinds, cards, trades, cur, turns, winner, rng: Rng(rng), nets: vec![None; players], council: vec![None; players], plan: None, max_turns, growth, levy, series, relief, rounds, spoils, bond, round, team, log: Some(vec![]), rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None };
+        let mut game = Game { map, players, owner, armies, alive, hands, deck, kinds, cards, trades, cur, turns, winner, rng: Rng(rng), nets: vec![None; players], council: vec![None; players], plan: None, max_turns, growth, levy, series, relief, rounds, spoils, bond, first, round, team, log: Some(vec![]), rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None };
         for (seat, net) in nets.into_iter().enumerate().take(players) { game.nets[seat] = net; }
         Ok(Session { game, human, phase, left, placed, conquered, pending, last, spoils: right, movable, relieved, neutral })
     }
@@ -970,6 +981,36 @@ mod tests {
     use crate::{net, players_for, Rng, NO_CARDS};
 
     fn map() -> Map { Map::parse(include_str!("../data/worldmap.txt")).unwrap() }
+
+    /// who begins is drawn: every seat about as often, late by the distance from him; a round ends when it is his turn again, after a load too;
+    /// without the lot everything is as it was
+    #[test]
+    fn the_first_turn_is_drawn() {
+        let map = map();
+        for players in 2..=6 {
+            let mut often = vec![0; players];
+            for seed in 0..600 {
+                let s = Session::dealt(&map, seed, vec![false; players], vec![None; players], true, true);
+                let (f, sum) = (s.game.first, |g: &Game, p: usize| (0..42).filter(|&t| g.owner[t] as usize == p).map(|t| g.armies[t]).sum::<u32>());
+                often[f] += 1;
+                assert_eq!(s.game.cur, f);
+                let old = Session::dealt(&map, seed, vec![false; players], vec![None; players], true, false);
+                assert_eq!((old.game.cur, old.game.first), (0, 0));
+                for k in 0..players { assert_eq!(sum(&s.game, (f + k) % players), sum(&old.game, k)); }
+            }
+            assert!(often.iter().all(|&n| n * players > 420 && n * players < 780), "{:?}", often);
+        }
+        let mut s = (3..).map(|seed| Session::dealt(&map, seed, vec![false; 4], vec![None; 4], true, true)).find(|s| s.game.first > 0).unwrap();
+        s.game.rounds = true;
+        let f = s.game.first;
+        for k in 1..=12 {
+            s.bot_turn().unwrap();
+            if s.game.alive.iter().any(|a| !a) || s.game.winner != NONE { break; }
+            assert_eq!((s.game.cur, s.game.round as usize), ((f + k) % 4, k / 4));
+            s = Session::load(&map, &s.save(), vec![None; 4]).unwrap();
+            assert_eq!(s.game.first, f);
+        }
+    }
 
     /// Game A: computer players, whole turns. Session B: every seat human, and each turn of A is issued to B as
     /// commands, taken from A's log (which cards, where to place, each roll with the random state it started
@@ -1673,6 +1714,22 @@ A 0 1\nA 1 2\nA 2 3\nA 3 4\nA 4 5\nA 5 6\nA 0 6\nA 1 5\nS 0 Rom\nS 1 Karthago mi
         assert_eq!(t.check_attack(from, to), Err(Reject::NotAdjacent));
         t.game.owner[by] = 1; t.game.owner[to] = 0; t.phase = Phase::Fortify; t.movable[from] = 8;
         assert_eq!(t.fortify(from, to, 3), Ok(3));
+    }
+
+    /// a border of one direction, and a land that costs its owner armies: three stay at least
+    #[test]
+    fn one_way_and_toll() {
+        let map = Map::parse("C 0 5 a\nC 1 4 b\nT 0 0 x\nT 1 0 y\nT 2 1 z\nA 0 1\nA 1 2\nO 0 2\nV 1 2\nV 2 9\n").unwrap();
+        assert_eq!((map.adj[0].clone(), map.adj[2].clone(), map.toll.clone()), (vec![1, 2], vec![1], vec![0, 2, 9]));
+        let mut s = Session::new(&map, 3, vec![true, false], vec![None; 2]);
+        s.game.owner = vec![0, 0, 1]; s.game.armies = vec![5, 5, 5];
+        assert_eq!((s.game.reinforcements(0), s.game.reinforcements(1)), (3 + 5 - 2, 3));
+        s.game.cur = 0; s.phase = Phase::Attack; s.left = 0;
+        assert_eq!(s.check_attack(0, 2), Ok(()));
+        s.game.owner = vec![1, 1, 0];
+        assert_eq!(s.check_attack(2, 0), Err(Reject::NotAdjacent));
+        let t = Session::load(&map, &s.save(), vec![None; 2]).unwrap(); assert_eq!(t.save(), s.save());
+        assert!(Map::parse("C 0 5 a\nT 0 0 x\nV 3 1\n").is_err());
     }
 
     /// the lands' own armies grow by steps of their own, whatever the continents do; saved and loaded; none: as ever

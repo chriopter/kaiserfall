@@ -4,7 +4,7 @@
 //   /rank/#zero (or /rank/?tab=squad#zero) leads straight to a profile
 import { $t, num } from '/lang/t.js';
 import { $, el, clear, api, href } from '/site/site.js?v=15';
-import { BOTS, bot, face, level } from '/site/bots.js?v=6';
+import { BOTS, bot, face, level } from '/site/bots.js?v=7';
 
 const page = $('page'), big = n => num(Math.round(n));
 /** a sentence with its number set apart, wherever the language puts it (the number's place: a line break) */

@@ -9,7 +9,7 @@ import * as THREE from '../vendor/three.module.min.js';
 import { part, merge, tube, lathe, bevelBox, modelMaterial, TILE } from './geo.js?v=15';
 
 // === which ===
-const OF = { odyssee: 'bow', mesopotamien: 'bow', mongolen: 'bow', xuanzang: 'bow', burg: 'bow', drachenwinter: 'bow', zufall: 'bow', mittelmeer: 'spear', peloponnes: 'spear', bauernkrieg: 'crossbow', polo: 'crossbow', ibnbattuta: 'crossbow', zhenghe: 'crossbow', unterwelt: 'crossbow',
+const OF = { odyssee: 'bow', mesopotamien: 'bow', mongolen: 'bow', xuanzang: 'bow', burg: 'bow', kaiserstadt: 'crossbow', erben: 'bow', sternenzitadelle: 'blaster', haefen: 'crossbow', moor: 'bow', sturmfels: 'crossbow', drachenwinter: 'bow', zufall: 'bow', mittelmeer: 'spear', peloponnes: 'spear', bauernkrieg: 'crossbow', polo: 'crossbow', ibnbattuta: 'crossbow', zhenghe: 'crossbow', unterwelt: 'crossbow',
   imjin: 'musket', dreissig: 'musket', nordamerika: 'musket', napoleon: 'musket', sezession: 'musket', piraten: 'musket', weltraum: 'blaster' };
 export const armOf = map => OF[String(map).replace(/^zufall-.*/, 'zufall')] || 'rifle';
 /** hurt: how much of him it takes, zoom: degrees the eye narrows when one aims, v: metres a second, fall: how much of gravity, load: seconds, kick: how it throws the hands up, push: how hard one is struck (metres a second), blow: what a wall takes */

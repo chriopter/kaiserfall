@@ -1,0 +1,1 @@
+../../../content/scenarios/kaiserstadt/map.js

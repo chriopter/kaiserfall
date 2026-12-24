@@ -61,6 +61,8 @@ pub struct Map {
     pub cont_names: Vec<String>,
     pub bonus: Vec<u32>,
     pub cont_terr: Vec<Vec<u8>>,
+    /// what a territory costs its owner every turn (a bridge's troll, a swamp); 0 on almost all, and on every map before December 2026
+    pub toll: Vec<u32>,
     /// a start position (play.rs, `Session::scenario`): the sides in seat order, and who holds what with how many
     /// armies as (territory, side, armies); both empty on a map without one
     pub sides: Vec<String>,
@@ -68,10 +70,11 @@ pub struct Map {
 }
 
 impl Map {
-    /// core/data/<map>.txt: `C <id> <bonus> <name>`, `T <id> <continent> <name>`, `A <a> <b>`, and for a start
+    /// core/data/<map>.txt: `C <id> <bonus> <name>`, `T <id> <continent> <name>`, `A <a> <b>`, `O <a> <b>` (a border only
+    /// from a to b: a leap down, a catapult), `V <territory> <armies>` (its toll), and for a start
     /// position `S <side> <name>`, `H <territory> <side> <armies>`
     pub fn parse(text: &str) -> Result<Map, String> {
-        let mut m = Map { names: vec![], cont: vec![], adj: vec![], cont_names: vec![], bonus: vec![], cont_terr: vec![], sides: vec![], holders: vec![] };
+        let mut m = Map { names: vec![], cont: vec![], adj: vec![], cont_names: vec![], bonus: vec![], cont_terr: vec![], toll: vec![], sides: vec![], holders: vec![] };
         for (no, line) in text.lines().enumerate() {
             if line.is_empty() || line.starts_with('#') { continue; }
             let mut it = line.splitn(4, ' ');
@@ -87,12 +90,13 @@ impl Map {
                 "C" => { m.cont_names.push(it.next().unwrap_or("").to_string()); m.bonus.push(b as u32); m.cont_terr.push(vec![]); }
                 "T" => {
                     if a != m.names.len() || b >= m.bonus.len() { return Err(format!("line {}: territory out of order", no + 1)); }
-                    m.names.push(it.next().unwrap_or("").to_string()); m.cont.push(b as u8); m.adj.push(vec![]);
+                    m.names.push(it.next().unwrap_or("").to_string()); m.cont.push(b as u8); m.adj.push(vec![]); m.toll.push(0);
                     m.cont_terr[b].push(a as u8);
                 }
-                "A" => {
+                "V" => { *m.toll.get_mut(a).ok_or(format!("line {}: unknown territory", no + 1))? = b as u32; }
+                "A" | "O" => {
                     if a >= m.names.len() || b >= m.names.len() { return Err(format!("line {}: unknown territory", no + 1)); }
-                    m.adj[a].push(b as u8); m.adj[b].push(a as u8);
+                    m.adj[a].push(b as u8); if kind == "A" { m.adj[b].push(a as u8); }
                 }
                 "H" => {
                     let armies: u32 = it.next().and_then(|s| s.trim().parse().ok()).filter(|&n| n > 0).ok_or(format!("line {}: bad armies", no + 1))?;
@@ -167,6 +171,9 @@ pub fn late_armies(seat: usize, players: usize, territories: usize, even: bool) 
     std::cmp::max(1, territories as u32 / 30) * EVEN[players][seat]
 }
 
+/// who begins, drawn by the seed from the seats that play. A random state of its own: the deal of a seed stays as it is
+pub fn starter(seed: u64, playing: &[usize]) -> usize { playing[Rng(seed ^ 0x4245_4749_4E4E_4552).below(playing.len() as u32) as usize] }
+
 // === game ===
 pub const MAX_TURNS: u32 = 5000;
 const START_ARMIES: [u32; 7] = [0, 0, 40, 35, 30, 25, 20];
@@ -216,6 +223,8 @@ pub struct Game<'a> {
     /// allies do not stand in each other's way (games begun since 2026-12-23; `share`, `around`): a continent that is all theirs
     /// brings its bonus, divided by the lands each holds, and one land of an ally's may be crossed by an attack or a march
     pub bond: bool,
+    /// who had the first turn: seat 0, or whoever was drawn (games begun since 2026-12-24; `starter`). A round begins with him
+    pub first: usize,
     /// the rounds played to the end, where they are counted
     pub round: u32,
     /// per seat the side it fights for: seats of one side do not attack each other and win together. Everybody for
@@ -248,7 +257,7 @@ impl<'a> Game<'a> {
         let mut g = Game {
             map, players, owner: vec![0; n], armies: vec![1; n], alive: vec![true; players], hands: vec![vec![]; players],
             deck: vec![], kinds: vec![], cards: 0, trades: 0, cur: 0, turns: 0, winner: NONE, rng: Rng(seed),
-            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, levy: 0, series: 0, relief: false, rounds: false, spoils: false, bond: false, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
+            nets: vec![None; players], council: vec![None; players], plan: None, max_turns: MAX_TURNS, growth: 0, levy: 0, series: 0, relief: false, rounds: false, spoils: false, bond: false, first: 0, round: 0, team: (0..players as u8).collect(), log: None, rolls: 0, #[cfg(not(target_arch = "wasm32"))] force: None, #[cfg(not(target_arch = "wasm32"))] casual: None, notes: None,
         };
         let mut order: Vec<u8> = (0..n as u8).collect();
         g.rng.shuffle(&mut order);
@@ -347,7 +356,13 @@ impl<'a> Game<'a> {
     pub fn reinforcements(&self, p: u8) -> u32 {
         let mut n = self.levied(self.count(p) as u32);
         for c in 0..self.map.bonus.len() { n += self.share(p, c); }
-        n
+        self.taxed(p, n)
+    }
+
+    /// what is left of `n` new armies after the tolls of his lands: three at least
+    pub fn taxed(&self, p: u8, n: u32) -> u32 {
+        let toll: u32 = self.map.toll.iter().zip(&self.owner).filter(|&(_, &o)| o == p).map(|(&t, _)| t).sum();
+        if toll == 0 { n } else { n.saturating_sub(toll).max(3) }
     }
 
     /// seat `o` is an enemy of seat `p`
@@ -684,7 +699,8 @@ impl<'a> Game<'a> {
         }
         let was = self.cur;
         loop { self.cur = (self.cur + 1) % self.players; if self.alive[self.cur] { break; } }
-        if self.rounds && self.cur <= was { self.round += 1; }
+        let place = |p: usize| (p + self.players - self.first) % self.players;
+        if self.rounds && place(self.cur) <= place(was) { self.round += 1; }
         self.note_turn();
     }
 

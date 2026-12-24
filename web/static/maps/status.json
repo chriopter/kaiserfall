@@ -569,6 +569,113 @@
    ]
   },
   {
+   "id": "erben",
+   "title": "Die sechs Erben",
+   "war": "Ein erfundener Bruderkrieg um ein verwaistes Reich",
+   "dates": "",
+   "grid": [
+    68,
+    58
+   ],
+   "landCells": 3230,
+   "inertCells": 507,
+   "regions": 126,
+   "groups": 30,
+   "borders": 237,
+   "landBorders": 237,
+   "seaBorders": 0,
+   "sides": 0,
+   "built": "2026-12-23T22:52:24Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "3230 land cells: outside 1200–2200",
+    "group Erbland Moosbach is not in one piece: Müllerhügel, Köhlergrund, Fuchsbach, Biberfeld, Haferfeld, Kleehügel, Distelgrund, Mönchsbach, Garbenfeld apart",
+    "group Erbland Sonnfels is not in one piece: Hirtenhügel, Müllergrund, Köhlerbach, Distelbach apart"
+   ],
+   "notes": []
+  },
+  {
+   "id": "haefen",
+   "title": "Die zwölf Häfen",
+   "war": "Ein erfundener Handelskrieg um ein warmes Meer",
+   "dates": "",
+   "grid": [
+    80,
+    67
+   ],
+   "landCells": 2537,
+   "inertCells": 1521,
+   "regions": 75,
+   "groups": 23,
+   "borders": 158,
+   "landBorders": 136,
+   "seaBorders": 22,
+   "sides": 0,
+   "built": "2026-12-23T22:53:35Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "2537 land cells: outside 1200–2200",
+    "group Innere Inseln is not in one piece: Gewürzinsel, Schildkröteninsel, Schmugglerinsel apart"
+   ],
+   "notes": []
+  },
+  {
+   "id": "kaiserstadt",
+   "title": "Die Kaiserstadt",
+   "war": "Ein erfundener Aufstand in einer großen Stadt",
+   "dates": "",
+   "grid": [
+    71,
+    73
+   ],
+   "landCells": 2701,
+   "inertCells": 1173,
+   "regions": 76,
+   "groups": 25,
+   "borders": 149,
+   "landBorders": 143,
+   "seaBorders": 6,
+   "sides": 0,
+   "built": "2026-12-23T22:53:12Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "2701 land cells: outside 1200–2200",
+    "group Altstadt is not in one piece: Burggasse, Bischofshof apart",
+    "group Westviertel is not in one piece: Westvorstadt, Holzmarkt, Gauklerplatz apart",
+    "group Ostviertel is not in one piece: Ostvorstadt, Kalkofen, Ziegelei apart",
+    "group Hafen is not in one piece: Neuer Kai, Fischerhafen apart"
+   ],
+   "notes": []
+  },
+  {
+   "id": "moor",
+   "title": "Der Turm im Moor",
+   "war": "Ein erfundener Krieg um einen Turm, in dem niemand wohnen will",
+   "dates": "",
+   "grid": [
+    73,
+    68
+   ],
+   "landCells": 3042,
+   "inertCells": 1891,
+   "regions": 91,
+   "groups": 23,
+   "borders": 229,
+   "landBorders": 229,
+   "seaBorders": 0,
+   "sides": 0,
+   "built": "2026-12-23T22:54:01Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "3042 land cells: outside 1200–2200"
+   ],
+   "notes": []
+  },
+  {
    "id": "piraten",
    "title": "Die Kaperinseln",
    "war": "Ein erfundener Seekrieg um die letzten freien Häfen",
@@ -589,6 +696,58 @@
    "checksPassed": true,
    "errors": [],
    "warnings": [],
+   "notes": []
+  },
+  {
+   "id": "sternenzitadelle",
+   "title": "Die Sternenzitadelle",
+   "war": "Ein erfundener Kampf um sechs Tore im All",
+   "dates": "",
+   "grid": [
+    86,
+    79
+   ],
+   "landCells": 2578,
+   "inertCells": 0,
+   "regions": 157,
+   "groups": 31,
+   "borders": 280,
+   "landBorders": 274,
+   "seaBorders": 6,
+   "sides": 0,
+   "built": "2026-12-23T22:52:49Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "2578 land cells: outside 1200–2200"
+   ],
+   "notes": []
+  },
+  {
+   "id": "sturmfels",
+   "title": "Sturmfels",
+   "war": "Eine erfundene Belagerung mit zwei Schleudern und einem Geheimgang",
+   "dates": "",
+   "grid": [
+    72,
+    65
+   ],
+   "landCells": 2867,
+   "inertCells": 1735,
+   "regions": 83,
+   "groups": 19,
+   "borders": 136,
+   "landBorders": 134,
+   "seaBorders": 2,
+   "sides": 0,
+   "built": "2026-12-23T22:54:26Z",
+   "checksPassed": true,
+   "errors": [],
+   "warnings": [
+    "2867 land cells: outside 1200–2200",
+    "group Ostburg is not in one piece: Vorratskeller apart",
+    "group Hauptheer is not in one piece: Kochfeuer, Fahnenhügel, Wagenburg apart"
+   ],
    "notes": []
   },
   {

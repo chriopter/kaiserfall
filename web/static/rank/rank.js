@@ -5,7 +5,7 @@
 //   The first three on a podium, then rows, then "Mehr". The visitor's own place is always among them.
 import { $t, $name } from '/lang/t.js';
 import { el, icon, clear, api, href, pct, mapFilter, playerName, nameOf } from '/site/site.js?v=15';
-import { BOTS, bot, face } from '/site/bots.js?v=6';
+import { BOTS, bot, face } from '/site/bots.js?v=7';
 import { crest } from '/site/crest.js?v=2';
 
 /** the six, as they did in games with people; what an earlier net of theirs played counts for them */

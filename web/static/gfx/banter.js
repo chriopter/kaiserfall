@@ -3,7 +3,7 @@
 //
 //   bollwerk:action (the game's own news) ─▶ the strongest thing of a turn ─▶ now and then one line ─▶ say({seat, name, text, bot})
 //   the player writes ─▶ one of them answers
-import { bot } from '../site/bots.js?v=6';
+import { bot } from '../site/bots.js?v=7';
 import { lang } from '../lang/t.js';
 
 const TONGUE = { de: 0, en: 1, ja: 2 }[lang] ?? 1;
@@ -26,7 +26,7 @@ export function banter(G, get, say) {
   function settle() {
     const s = get(), b = best; best = null; if (!s) return;
     // a continent that has come into one hand since the last time
-    G.CONTINENTS.forEach((k, ci) => { const p = s.players[G.holderOf(s, ci)?.id], was = held.get(ci); held.set(ci, p?.id); if (p && was !== p.id && who(p) && s.turnNo > s.players.length) b2 = { seat: p.id, kind: 'continent', words: { land: k.name } }; });
+    G.CONTINENTS.forEach((k, ci) => { const p = s.players[G.holderOf(s, ci)?.id], was = held.get(ci); held.set(ci, p?.id); if (p && was !== p.id && !G.alone(ci) && who(p) && s.turnNo > s.players.length) b2 = { seat: p.id, kind: 'continent', words: { land: k.name } }; });
     const pick = b2 && (!b || ORDER.indexOf(b.kind) < ORDER.indexOf('continent')) ? b2 : b; b2 = null;
     if (pick && (Date.now() > quiet || pick.kind === 'kill' || pick.kind === 'out') && Math.random() < ODDS[pick.kind]) speak(pick.seat, pick.kind, pick.words, 400 + Math.random() * 1800);
   }

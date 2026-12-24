@@ -12,7 +12,7 @@ const status = await (await fetch(new URL('./core/status.json', import.meta.url)
 const core = await import('./game-core.js?b=' + status.build + '&v=' + (new URL(import.meta.url).searchParams.get('v') || ''));
 export const {
   AWAY_MS, BUILD, COLS, ROWS, CONTINENTS, CORE, FEATURES, KIND_NAMES, MAP, MAP_DATA,
-  MODES, NETS, PLAYER_COLORS, around, bonusShare, holderOf, RULES, SIDES, SQ3, START, aiTurn, ally,
+  MODES, NETS, PLAYER_COLORS, alone, around, bonusShare, holderOf, tollOf, RULES, SIDES, SQ3, START, aiTurn, ally,
   attack, awake, bestSet, blitz, buildMap, canAttack, cellLatLon, cellNeighbors, cellPos,
   chance, chat, continentBonus, endAttack, endTurn, fortify, joinGame, leaveRoom, moveIn,
   newGame, onAction, owned, ownsContinent, place, placedSince, reachable, ready, reinforcements, setMoveIn,

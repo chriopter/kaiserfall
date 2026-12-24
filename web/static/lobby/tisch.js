@@ -7,7 +7,7 @@
 import { $t, $name } from '/lang/t.js';
 import { el, icon, clear, api, dot, victors, MAPS, KINDS, playerName, setPlayerName, versus, freeSeats } from '/site/site.js?v=15';
 import { RoomClient, fromUrl, forget } from '/site/room.js?v=15';
-import { FORMER, BOTS, bot, botSeat, face, level } from '/site/bots.js?v=6';
+import { FORMER, BOTS, bot, botSeat, face, level } from '/site/bots.js?v=7';
 import { CHOICES, NO_CARDS, grown, kindOf, levied, percent, setWorth } from '/site/bonus.js?v=2';
 import { crest as arms } from '/site/crest.js?v=2';
 import { keepTable } from '/site/newroom.js?v=22';
@@ -16,9 +16,9 @@ import { LIST } from '/maps/list.js';
 import { WILD, isWorld, kindred, loadMap } from '/maps/index.js?v=10';
 import { ALLIANCES } from '/maps/alliances.js?v=1';
 import { dress, familyOf } from '/maps/families.js?v=1';
-import { SCENE, divide, years } from './stories.js?v=50';
+import { SCENE, divide, painting, years } from './stories.js?v=51';
 import { corner } from './corner.js?v=2';
-import { aim, photo } from '/maps/photo.js?v=8';
+import { aim, photo } from '/maps/photo.js?v=9';
 import { openFilm, hasFilm, loadFilm } from '/story/film.js?v=42';
 
 const here = fromUrl(), page = document.getElementById('table');
@@ -553,11 +553,11 @@ let told = '';
 async function situation() {
   const id = kindred(room.map), scene = SCENE[id]; if (told === id || !scene) return; told = id;
   const brief = hasFilm(id) ? await loadFilm(id).then(x => x[4]).catch(() => null) : null; if (told !== id) return;
-  const img = el('img'); img.src = `/story/${id}/img/${scene.picture}.webp`; img.alt = ''; img.style.objectPosition = scene.focus;
+  const img = el('img'); img.src = painting(id); img.alt = ''; img.style.objectPosition = scene.focus;
   // the painting begins the film; it plays in the large place above
   const play = hasFilm(id) ? el('button', 'tell', null, [img, el('span', null, null, [icon('play')])]) : img;
   if (play !== img) { play.type = 'button'; play.title = $t`Geschichte ansehen`; play.setAttribute('aria-label', play.title); play.onclick = () => { tab = 'film'; showFilm(); scrollTo({ top: 0, behavior: 'smooth' }); play.blur(); }; }
-  frame.lage.replaceChildren(play, el('div', null, null, [el('h2', null, $t`Die Lage`), el('small', null, (brief?.date || scene.years || '').replace(/\s*[(（].*$/, '')), ...(brief ? brief.situation : [$t`Die Länder der Erde sind unter den Mächten verlost. Wer einen Kontinent ganz hält, bekommt jede Runde Verstärkung, und wer alle anderen vertreibt, gewinnt.`]).map(x => el('p', null, x))]));
+  frame.lage.replaceChildren(play, el('div', null, null, [el('h2', null, $t`Die Lage`), el('small', null, (brief?.date || scene.years || '').replace(/\s*[(（].*$/, '')), ...(brief ? brief.situation : [scene.lage || $t`Die Länder der Erde sind unter den Mächten verlost. Wer einen Kontinent ganz hält, bekommt jede Runde Verstärkung, und wer alle anderen vertreibt, gewinnt.`]).map(x => el('p', null, x))]));
 }
 /** who wins on this map: the last games between computer players, as the war began (its powers) or dealt (the players). A team's win counts for each of it */
 let counted = '';
@@ -652,8 +652,8 @@ let shown = '';
 function board() {
   const id = kindred(room.map), art = SCENE[id];
   if (id === shown) return;
-  shown = id; const painting = `/story/${id}/img/${art.picture}.webp`;
-  document.body.style.setProperty('--art', `url(${painting})`); frame.board.src = painting; frame.board.style.objectPosition = art.focus;
+  shown = id; const src = painting(id);
+  document.body.style.setProperty('--art', `url(${src})`); frame.board.src = src; frame.board.style.objectPosition = art.focus;
 }
 function draw() {
   if (carried?.ghost) { late = true; return; }

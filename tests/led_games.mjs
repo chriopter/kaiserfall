@@ -59,7 +59,7 @@ function witness(G, s) {
 async function games() {
   const t0 = Date.now();
   let n = 0, steps = 0;
-  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'zufall', 'zufall']) {
+  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'kaiserstadt', 'erben', 'sternenzitadelle', 'haefen', 'moor', 'sturmfels', 'zufall', 'zufall']) {
     const map = await world(name, BASE, fetcher);
     const G = await layer(map);
     for (const cards of [0, 1, 2, 3, 4, 5, 103, 110, 120]) {
@@ -88,7 +88,7 @@ async function games() {
 /** sides: as history had them on every war's map (a power without allies stands alone), and drawn on the world; nobody attacks an ally, a side wins together, the fallen of it too */
 async function sides() {
   let n = 0, worn = 0, fallen = 0, ways = 0, together = 0;
-  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'zufall', 'zufall']) {
+  for (const name of ONLY || ['welt', 'weltkrieg', 'mittelmeer', 'mesopotamien', 'nordamerika', 'bauernkrieg', 'kosovo', 'emukrieg', 'odyssee', 'polo', 'zhenghe', 'europa1939', 'vietnam', 'dreissig', 'ibnbattuta', 'napoleon', 'burg', 'weltraum', 'unterwelt', 'piraten', 'drachenwinter', 'xuanzang', 'sezession', 'imjin', 'peloponnes', 'mongolen', 'kaiserstadt', 'erben', 'sternenzitadelle', 'haefen', 'moor', 'sturmfels', 'zufall', 'zufall']) {
     const map = await world(name, BASE, fetcher);
     const G = await layer(map, 's');
     for (let k = 0; k < 3; k++) {
@@ -98,14 +98,14 @@ async function sides() {
       const side = war ? data.map((x, i) => (x.neutral ? 'n' + i : x.ally ?? 'alone' + i)) : [[0, 1, 0, 1, 0, 1], [0, 0, 1, 1, 2, 2], [0, 0, 0, 0, 1, 1]][k], teams = side.map((x, i) => (first[x] ??= i));
       const T = client(), made = await T.create({ kind: 'live', map, mode: war ? 'scenario' : 'random', rules: G.RULES, name: 'Seiten', growth: 3, levy: [0, 102, 20][k % 3], cards: k % 5, teams, seats });
       const s = await G.joinGame(made.room.id, made.codes[0].code, T), me = s.me;
-      ok(s.led && JSON.stringify(s.config.teams) === JSON.stringify(teams) && s.config.rounds === 1 && s.config.spoils === 1 && s.config.even === 1 && s.config.bond === 1, map + ': the sides are in the game');
+      ok(s.led && JSON.stringify(s.config.teams) === JSON.stringify(teams) && s.config.rounds === 1 && s.config.spoils === 1 && s.config.even === 1 && s.config.bond === 1 && s.config.lot === 1, map + ': the sides are in the game');
       let shared = 0, crossed = 0; const plus = p => levied(G.owned(s, p.id).length, s.config.levy, s.round) + G.CONTINENTS.reduce((n, c, ci) => n + G.bonusShare(s, p.id, ci), 0);
       const off = G.onAction(d => { if (d.t === 'attack' && s.players[d.p].team === s.players[d.foe].team) ok(false, `${map}: ${d.p} attacks his ally ${d.foe}`); });
       let tried = false;
       for (const t = Date.now(); s.winner === null;) {
         ok(Date.now() - t < 300000 && !s.room.stopped, `${map} ${k} goes on ${board(s).slice(-30)}`);
         // the page's sums are the core's: a continent the allies hold together, and the lands beyond an ally's
-        for (const p of s.players) if (p.alive && !p.neutral) ok(p.plus === plus(p), `${map}: ${p.plus} armies for ${p.id}, the page says ${plus(p)}`);
+        for (const p of s.players) if (p.alive && !p.neutral) { const toll = s.terr.reduce((n, t) => n + (t.owner === p.id ? G.tollOf(t.id) : 0), 0), due = toll ? Math.max(3, plus(p) - toll) : plus(p); ok(p.plus === due, `${map}: ${p.plus} armies for ${p.id}, the page says ${due}`); };
         shared += G.CONTINENTS.filter((c, ci) => G.holderOf(s, ci)?.shared).length;
         if (!s.myTurn) { await G.aiTurn(s); continue; }
         const over = s.phase === 'attack' && crossed < 5 && s.terr.filter(t => t.owner === me && t.armies > 3).flatMap(t => [...G.around(s, t.id)].filter(o => !t.adj.includes(o) && G.canAttack(s, t.id, o)).map(o => [t.id, o]))[0];

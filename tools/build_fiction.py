@@ -5,12 +5,14 @@
      shapes, lands, walls              └─▶ build_ground.py  ground.webp, ground-nah.webp, ground-fern.webp beside it: its coast, heights and light
 
 The drawing's units are the board's own (gfx/terrain.js: a hexagon is 1.73 wide and 1.5 high), x to the right, y down.
-  size      [w, h]; a territory of 45 cells is about 11 units across
+  size      [w, h]; a territory of 45 cells is about 11 units across;  big: [fewest, most] lands of a great map
   theme     the look (web/static/maps/README.md); `ground` is filled in from the groups
   shapes    painted one over the other: {ring: [[x, y], …]} | {disc: [x, y, r]} | {way: [[x, y], …], wide}; `water: true` takes
             land away, `country: true` is land nobody plays in, `islet: true` only a picture, `rough` frays the edge (units), `sharp: true` keeps the corners
   groups    [{name, bonus, ground, lands: {<name>: [x, y, {area, weight, ground}?]}}]; a land grows around its point to where the
             next one begins, or fills its `area` (a ring)
+  oneway    ["A > B"] a border of one direction: a catapult's shot, a leap from the wall;  toll  {<name>: armies its owner pays every turn}
+  towns     {<name>: bonus} lands that are a group of their own (they stand in a group's `lands` in the drawing)
   sea       ["A - B"] crossings;  closed: ["A - B"] lands that touch without a border
   walls     [{line: [[x, y], …], gates: [[x, y], …], high, thick}]: what a wall divides is no border, unless a gate is in it
   rivers    [[[x, y], …]]
@@ -74,10 +76,21 @@ def course(points, seed):
     return (pts + np.stack([-along[:, 1], along[:, 0]], 1) * swing[:, None]).tolist()
 
 
+def towns(raw):
+    """each town becomes a group of its own, after the group it is drawn in"""
+    paid, groups = dict(raw.get("towns", {})), []
+    for g in raw["groups"]:
+        inside = {n: l for n, l in g["lands"].items() if n in paid}
+        groups.append({**g, "lands": {n: l for n, l in g["lands"].items() if n not in inside}})
+        groups += [{"name": n, "bonus": paid.pop(n), "ground": g["ground"], "lands": {n: l}} for n, l in inside.items()]
+    if paid: raise SystemExit(f"no such land: {list(paid)}")
+    return {**raw, "groups": [g for g in groups if g["lands"]]}
+
+
 class Drawing:
     """the file, and its shapes in degrees as build_map.py and build_ground.py read them"""
     def __init__(self, path):
-        self.raw = json.loads(path.read_text(encoding="utf-8")); self.id = path.parent.name; self.path = path
+        self.raw = towns(json.loads(path.read_text(encoding="utf-8"))); self.id = path.parent.name; self.path = path
         self.w, self.h = self.raw["size"]; self.cols = round(self.w / SQ3 - .5); self.cache = {}
         self.rings = [ring_of(s, zlib.crc32(f"{self.id}{i}".encode())) for i, s in enumerate(self.raw["shapes"])]
         self.layers = [(self.degrees(ring), not s.get("water")) for s, ring in zip(self.raw["shapes"], self.rings)]
@@ -114,10 +127,11 @@ def spec_of(d):
             regions.append({"id": name, "name": name, "group": g["name"], "lon": lon, "lat": lat, "weight": more.get("weight", 1), "outline": name if "area" in more else None})
     pairs = lambda key, **kind: [{"a": p.split(" - ")[0], "b": p.split(" - ")[1], **kind} for p in raw.get(key, [])]
     names = {r["id"] for r in regions}; lost = [p for k in ("sea", "closed") for p in raw.get(k, []) if not set(p.split(" - ")) <= names]
+    lost += [p for p in raw.get("oneway", []) if not set(p.split(" > ")) <= names] + [t for t in raw.get("toll", {}) if t not in names]
     if lost: raise SystemExit(f"{d.id}: no such land: {lost}")
     west, north = 0, d.h / 2 * DEG
     return {"id": d.id, "title": raw["title"], "war": raw["war"], "window": [west, -north, west + (d.cols + .5) * SQ3 * DEG, north],
-            "options": {"cols": d.cols, "crop": False, "reach": 0, "fit": False, "snap": 0, "island": 0}, "outlines": outlines,
+            "options": {"cols": d.cols, "crop": False, "reach": 0, "fit": False, "snap": 0, "island": 0, "spill": not raw.get("open")}, "outlines": outlines,
             "groups": [{"id": g["name"], "name": g["name"], "bonus": g["bonus"]} for g in raw["groups"]], "regions": regions,
             "features": [{"type": "river", "name": "", "width": 2.4, "points": [d.place(*p) for p in course(line, i)]} for i, line in enumerate(raw.get("rivers", []))]
                         + [{"type": "mountain", "name": "", "points": [d.place(*p) for p in s["ridge"]]} for s in raw.get("heights", []) if "ridge" in s and s.get("range")],
@@ -225,9 +239,10 @@ def pictures(d, data):
 def judge(d, data):
     """what the rules of these maps ask for, beyond build_map.py's own checks"""
     n, wrong = len(data["terr"]), []; names = [t["name"] for t in data["terr"]]; group = [t["cont"] for t in data["terr"]]
-    near = [{b if a == i else a for a, b in data["adj"] if i in (a, b)} for i in range(n)]; sizes = [len(t["cells"]) // 2 for t in data["terr"]]
-    if not 28 <= n <= 42: wrong.append(f"{n} territories")
-    wrong += [f"{names[i]}: {len(near[i])} neighbour" for i in range(n) if len(near[i]) < 2] + [f"{names[i]}: {s} cells" for i, s in enumerate(sizes) if not 12 <= s <= 60]
+    near = [{b if a == i else a for a, b in data["adj"] if i in (a, b)} | {b for a, b in data.get("oneway", []) if a == i} for i in range(n)]; sizes = [len(t["cells"]) // 2 for t in data["terr"]]
+    few, many = d.raw.get("big", [28, 42]); small, large = (9, 60) if "big" in d.raw else (12, 60)                    # a great map: more lands, smaller ones
+    if not few <= n <= many: wrong.append(f"{n} territories")
+    wrong += [f"{names[i]}: {len(near[i])} neighbour" for i in range(n) if len(near[i]) < (1 if data.get("oneway") else 2)] + [f"{names[i]}: {s} cells" for i, s in enumerate(sizes) if not small <= s <= large]
     for c, title in enumerate(data["continents"]):
         ways = {(i, j) for i in range(n) if group[i] == c for j in near[i] if group[j] != c}; gates = {i for i, _ in ways}; doors = {j for _, j in ways}
         print(f"  {title}: {group.count(c)} lands, bonus {data['bonus'][c]}, held at {len(gates)} ({', '.join(names[i] for i in sorted(gates))}), {len(ways)} ways in")
@@ -245,8 +260,10 @@ def build(path, look=True):
         """the theme and the scenery go into the map's file; what the walls close is no border"""
         cells = [list(zip(t["cells"][::2], t["cells"][1::2])) for t in data["terr"]]; pairs = {tuple(p) for p in data["adj"]}
         shut = walled(raw.get("walls", []), cells, grid, pairs - {tuple(p) for p in data["sea"]})
+        name = [t["name"] for t in data["terr"]].index; one = [[name(x) for x in p.split(" > ")] for p in raw.get("oneway", [])]; ways = {tuple(sorted(p)) for p in one}
+        extra = {**({"oneway": one} if one else {}), **({"toll": [[name(t), n] for t, n in raw["toll"].items()]} if raw.get("toll") else {})}
         kinds = [g["ground"] if len(l) < 3 else l[2].get("ground", g["ground"]) for g in raw["groups"] for l in g["lands"].values()]
-        return {"adj": [p for p in data["adj"] if tuple(p) not in shut], "blocked": sorted(data["blocked"] + [list(p) for p in shut]),
+        return {"adj": [p for p in data["adj"] if tuple(p) not in shut and tuple(p) not in ways], "blocked": sorted(data["blocked"] + [list(p) for p in shut - ways]), **extra,
                 "theme": {**raw["theme"], "ground": kinds}, "features": {**data["features"], "scenery": standing(raw)}}
 
     result = maps.build(spec_of(d), quiet=True, drawn={"land": d, "source": f"content/scenarios/{d.id}/drawing.json (tools/build_fiction.py)", "more": more})

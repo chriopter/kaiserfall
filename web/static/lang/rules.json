@@ -62,5 +62,7 @@
  "Setzen, verlegen: halten": ["Place, move: hold", "配置・移動：押しながら"],
  "alle": ["all", "全部"],
  "½, ⅓ … ⅑ vom Anfang: 99 Truppen, 3 halten, dreimal klicken: 33, 33, 33. Nur angetippt bleibt die Zahl an, bis zum nächsten Antippen": ["½, ⅓ … ⅑ of the start: 99 troops, hold 3, click three times: 33, 33, 33. Only tapped, the number stays on until it is tapped again", "押した時点の½、⅓ … ⅑。99部隊なら3を押したまま3回クリックで33、33、33。軽く押すだけなら、もう一度押すまで有効"],
- "Boni: wo jeder Kontinent endet und was er bringt": ["Bonuses: where each continent ends and what it brings", "ボーナス：各大陸の境界と得られる部隊"]
+ "Boni: wo jeder Kontinent endet und was er bringt": ["Bonuses: where each continent ends and what it brings", "ボーナス：各大陸の境界と得られる部隊"],
+ "<b>Orte mit Zahl:</b> Eine goldene Zahl am Schild bringt jede Runde so viele Truppen, eine rote kostet so viele. Drei bekommst du immer.": ["<b>Places with a number:</b> A golden number on the sign brings that many troops every round, a red one costs that many. You always get three.", "<b>数字のある土地：</b>札の金色の数字は毎ラウンドその数の兵をもたらし、赤い数字はその数だけ減らします。最低でも3は必ずもらえます。"],
+ "<b>Pfeile:</b> Solche Wege führen nur in eine Richtung.": ["<b>Arrows:</b> These ways lead in one direction only.", "<b>矢印：</b>この道は一方向にしか通れません。"]
 }

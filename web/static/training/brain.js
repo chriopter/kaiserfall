@@ -20,7 +20,7 @@ import { $t, num } from '/lang/t.js';
 import { parseNet, lit, readGame, turnDecisions, manner as mannerOf, shyNeed } from '/training/brain-net.js?v=6';
 import { makeTree, stageTime } from '/training/brain-tree.js?v=3';
 import { TAU, STEPS, clamp, ease, curve, tableOf, drawTable, WARM, COOL, IVORY, BRASS, rgba, tone, glow, trace, spot, setSeats } from '/training/brain-draw.js?v=3';
-import { BOTS, SLOTS, BONUS, ROUNDS, RELIEF, SPOILS, EVEN, face, bot as botOf } from '/site/bots.js?v=6';
+import { BOTS, SLOTS, BONUS, ROUNDS, RELIEF, SPOILS, EVEN, face, bot as botOf } from '/site/bots.js?v=7';
 import { mapOnce } from '/site/map2d.js?v=11';
 import { loadMap } from '/maps/index.js?v=10';
 import { inEdition } from '/maps/edition.js?v=1';

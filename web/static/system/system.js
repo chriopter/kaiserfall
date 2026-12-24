@@ -4,7 +4,7 @@
 //     ─▶ the map (flow.js) and what needs attention ─ the machine ─ the games ─ the computer players ─ the database
 //   A part that fails says so in its own place. No answer: the last one stays, a line tells since when.
 import { $, el, href, fmtDur, mapName } from '/site/site.js?v=15';
-import { BOTS } from '/site/bots.js?v=6';
+import { BOTS } from '/site/bots.js?v=7';
 import { makeMap } from '/system/flow.js?v=11';
 import { num, big, size, bytes, percent, clock, span, level, light, bar, curve, card } from '/system/parts.js?v=6';
 

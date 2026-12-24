@@ -16,7 +16,7 @@ import { clamp, smooth } from './geo.js?v=15';
 import { kindred, mapInfo } from '../maps/index.js?v=10';
 import { LIGHT, Smooth } from './still.js';
 
-const NO_PLANET = new Set(['weltraum', 'burg', 'unterwelt']);
+const NO_PLANET = new Set(['weltraum', 'sternenzitadelle', 'burg', 'unterwelt']);
 const SQ3 = Math.sqrt(3), D2R = Math.PI / 180;
 const RIM_SCALE = 1.055, RIM_LIMB = Math.sqrt(1 - 1 / (RIM_SCALE * RIM_SCALE)); // cos(alpha) at the planet's horizon
 const UI_IDS = ['bar', 'hud', 'hand', 'signs', 'overlay', 'bonus-map'];

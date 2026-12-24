@@ -18,7 +18,7 @@
 import { $t, locale } from './lang/t.js';
 import * as THREE from 'three';
 import { OrbitControls } from './vendor/OrbitControls.js';
-import { bot, level as strength } from './site/bots.js?v=6';
+import { bot, level as strength } from './site/bots.js?v=7';
 import { playerCard } from './site/playercard.js';
 import { kindred } from './maps/index.js?v=10';
 import { NO_CARDS, percent, setWorth } from './site/bonus.js?v=2';
@@ -444,11 +444,12 @@ async function buildBoard() {
 // === labels ===
 // Compact owner-coloured counters. gfx/labels.js places them after the camera moves.
 function drawLabel(b, t) {
-  const k = state.players[t.owner].color + ':' + t.armies;
+  // a town's or a castle's sign says too what it brings, or what it costs
+  const pays = (G.alone(t.cont) ? worth(t.cont) : 0) - G.tollOf(t.id), extra = pays ? (pays > 0 ? '+' : '−') + Math.abs(pays) : '', k = state.players[t.owner].color + ':' + t.armies + extra;
   if (b.key === k) return;
   b.key = k; signNo++;
   // Keep the figures legible in the late game without stretching the type.
-  const wide = 128 + 34 * clamp(String(t.armies).length - 2, 0, 3), mat = b.label.material;
+  const own = 128 + 34 * clamp(String(t.armies).length - 2, 0, 3), wide = own + (extra && 34 + 26 * (extra.length - 1)), mat = b.label.material;
   if (mat.map?.image.width !== wide) {
     const made = document.createElement('canvas'); made.width = wide; made.height = 128;
     mat.map?.dispose(); mat.map = new THREE.CanvasTexture(made); mat.map.colorSpace = THREE.SRGBColorSpace; mat.needsUpdate = true;
@@ -468,7 +469,8 @@ function drawLabel(b, t) {
   shade.addColorStop(0, '#09192b50'); shade.addColorStop(1, '#031020bb');
   plate(8, 17); x.fillStyle = shade; x.fill();
   x.font = 'bold 62px Arial, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
-  x.fillStyle = '#fff'; x.fillText(t.armies, cv.width / 2, 67, cv.width - 41);
+  x.fillStyle = '#fff'; x.fillText(t.armies, own / 2, 67, own - 41);
+  if (extra) { x.font = 'bold 46px Arial, sans-serif'; x.fillStyle = pays > 0 ? '#ffd86b' : '#ffab94'; x.fillText(extra, (own + wide) / 2 - 16, 68); }
 }
 
 // === hud ===
@@ -612,7 +614,8 @@ function refresh() {
     !levy ? '' : percent.levy(levy) ? $t`Truppen für Länder wachsen jede Runde um ${levy} %.` : levy === 103 ? $t`Truppen für Länder wachsen jede Runde um 1.` : $t`Truppen für Länder wachsen alle ${levy === 101 ? 5 : 2} Runden um 1.`].filter(Boolean).join(' ');
   $('continents').innerHTML = G.CONTINENTS.map((k, ci) => {
     const all = G.holderOf(state, ci), holder = all && state.players[all.id], who = all?.shared ? holder.union : holder?.name;      // allies hold it together: their side's name
-    if (holder && holders[ci] !== holder.id && holders[ci] !== undefined) {
+    if (G.alone(ci)) { /* a town changes hands like any land: its sign says what it brings */ }
+    else if (holder && holders[ci] !== holder.id && holders[ci] !== undefined) {
       claims.add(state, ci, holder.color, performance.now());
       UI.toast({ icon: 'notice-group', text: $t`${who}: ${k.name} vollständig (+${worth(ci)})`, color: holder.color, kind: 'group', terr: state.terr.find(t => t.cont === ci)?.id });
     } else if (!holder && holders[ci] !== null && holders[ci] !== undefined)
@@ -1096,7 +1099,7 @@ function updateHover() {
     const k = G.CONTINENTS[t.cont], p = state.players[t.owner];
     tipEl.hidden = false;
     tipEl.innerHTML = `<b>${t.name}</b>
-      <div class="sym"><span title="${esc(p.name)}"><i style="background:${p.color}"></i>${human() && G.ally(state, human().id, t.owner) ? `<em>${$t`Verbündet`}</em>` : ''}</span><span title="${$t`Truppen`}">${ICON.troops}${t.armies}</span><span title="${k ? k.name : ''}">${ICON.plus}+${k ? worth(t.cont) : 0}</span></div>
+      <div class="sym"><span title="${esc(p.name)}"><i style="background:${p.color}"></i>${human() && G.ally(state, human().id, t.owner) ? `<em>${$t`Verbündet`}</em>` : ''}</span><span title="${$t`Truppen`}">${ICON.troops}${t.armies}</span><span title="${k ? k.name : ''}">${ICON.plus}+${k ? worth(t.cont) : 0}</span>${G.tollOf(t.id) ? `<span title="${$t`Unterhalt je Runde`}">−${G.tollOf(t.id)}</span>` : ''}</div>
       ${act ? `<div class="act${ok ? '' : ' no'}">${act}${pct}${bar !== null ? `<span class="bar" title="${$t`Stärke des Angriffs gegen die Besatzung`}"><i style="width:${Math.round(bar * 100)}%"></i></span>` : ''}</div>` : ''}`;
     tipW = tipEl.offsetWidth; tipH = tipEl.offsetHeight;
   }

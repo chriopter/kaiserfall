@@ -2306,7 +2306,7 @@ const LIKE = {
   mongolen: 'mittelalter', bauernkrieg: 'mittelalter', polo: 'mittelalter', ibnbattuta: 'mittelalter',
   imjin: 'ostasien', zhenghe: 'ostasien', xuanzang: 'ostasien',
   napoleon: 'nordamerika', sezession: 'nordamerika', dreissig: 'nordamerika', magellan: 'nordamerika',
-  burg: 'mittelalter', unterwelt: 'mittelalter', drachenwinter: 'mittelalter', piraten: 'nordamerika', zufall: 'mittelalter',      // the fictional ones (weltraum has its own)
+  burg: 'mittelalter', unterwelt: 'mittelalter', drachenwinter: 'mittelalter', piraten: 'nordamerika', kaiserstadt: 'mittelalter', erben: 'mittelalter', sternenzitadelle: 'weltraum', haefen: 'mittelalter', moor: 'mittelalter', sturmfels: 'mittelalter', zufall: 'mittelalter',      // the fictional ones (weltraum has its own)
 };
 const like = id => LIKE[String(id).replace(/^zufall-.*/, 'zufall')];      // (all worlds drawn by chance alike)
 export const epochOf = id => EPOCHS[id] ? id : like(id) || 'welt';

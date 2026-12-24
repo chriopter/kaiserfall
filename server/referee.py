@@ -157,6 +157,7 @@ class Site:
             one = lambda v: ' '.join(str(v).split())                                  # noqa: E731
             text = '\n'.join(['C %d %d %s' % (i, d['bonus'][i], one(c['name'] if isinstance(c, dict) else c)) for i, c in enumerate(d['continents'])]
                              + ['T %d %d %s' % (i, t['cont'], one(t['name'])) for i, t in enumerate(d['terr'])] + ['A %d %d' % tuple(p) for p in d['adj']]
+                             + ['O %d %d' % tuple(p) for p in d.get('oneway') or []] + ['V %d %d' % tuple(p) for p in d.get('toll') or []]
                              + ['S %d %s' % (i, one(x['name'])) for i, x in enumerate(d.get('sides') or [])] + ['H %d %d %d' % tuple(h) for h in d.get('start') or []]) + '\n'
         for since, where, old, new in MOVED:
             if where == map_id and edition >= since:
@@ -196,7 +197,7 @@ def describe(site, conf, room):
     if growth not in GROWTHS or levy not in GROWTHS or cards not in CARDS:
         raise ValueError('bad bonus')
     return {'map': room['map'], 'edition': whole(conf.get('edition')) or 1, 'seed': int(float(conf['seed'])) % 2 ** 64, 'scenario': conf.get('mode') == 'scenario',
-            'bonus': growth | cards << 8 | (1 << 16 if conf.get('relief') else 0) | (1 << 17 if conf.get('rounds') else 0) | (1 << 18 if conf.get('spoils') else 0) | (1 << 19 if conf.get('even') else 0) | (1 << 20 if conf.get('bond') else 0) | levy << 21, 'seats': seats, 'late': picked,
+            'bonus': growth | cards << 8 | (1 << 16 if conf.get('relief') else 0) | (1 << 17 if conf.get('rounds') else 0) | (1 << 18 if conf.get('spoils') else 0) | (1 << 19 if conf.get('even') else 0) | (1 << 20 if conf.get('bond') else 0) | (1 << 28 if conf.get('lot') else 0) | levy << 21, 'seats': seats, 'late': picked,
             'teams': [whole(teams[i]) if i < len(teams) and teams[i] is not None else i for i in range(len(seats))]}
 
 
@@ -210,7 +211,7 @@ def descriptions(site, room, seats):
     chosen = isinstance(conf.get('growth'), int) and not isinstance(conf.get('growth'), bool)
     grows = {'growth': GROWTH if (room['started'] or room['created']) >= GROWS_SINCE else 0}
     facts = {'seed': room['seed'], 'mode': room['mode'] if info.get('sides') else 'random', 'seats': kinds, 'edition': conf.get('edition'),
-             **({k: conf.get(k) for k in ('growth', 'levy', 'cards', 'relief', 'rounds', 'spoils', 'even', 'bond', 'teams')} if chosen else grows)}
+             **({k: conf.get(k) for k in ('growth', 'levy', 'cards', 'relief', 'rounds', 'spoils', 'even', 'bond', 'lot', 'teams')} if chosen else grows)}
     told = conf if conf.get('seed') is not None and conf.get('seats') else None
     tries = [told or facts] if chosen else [told, facts, {**facts, 'growth': GROWTH}, {**facts, 'growth': 0}, {**facts, **BONUS}]
     out = []

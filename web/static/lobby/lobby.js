@@ -3,9 +3,9 @@ import { icon, $, el, clear, api, GAME, STATUS, sidesOf, freeSeats } from '/site
 import { alone, load, openGames, surrender } from '/site/mygames.js?v=22';
 import { roomTitle } from './parties.js?v=20';
 import { crest, livery } from '/site/crest.js?v=2';
-import { renderStories, SCENE, years } from './stories.js?v=50';
+import { renderStories, SCENE, painting, years } from './stories.js?v=51';
 import { LIST } from '/maps/list.js';
-import { aim, photo } from '/maps/photo.js?v=8';
+import { aim, photo } from '/maps/photo.js?v=9';
 import { WILD, kindred } from '/maps/index.js?v=10';
 import { screens, frame } from './screen.js?v=13';
 import { tabbed } from './tabs.js?v=6';
@@ -138,7 +138,7 @@ const cpu = { ...pane('cpu',$t`Schnelles Spiel`,quick), show() {} }; cpu.panel.c
   cpu.panel.append(el('div','war-ways',null,[dice,custom]),world,...all.map(m => {
     const scene = SCENE[m.id], a = el('a','war-now'), board = el('img'), war = el('img','war'); a.href = go(m.id); aim(board,m.id,{ bottom: .27 });
     for (const img of [board,war]) { img.alt = ''; img.decoding = 'async'; img.loading = 'lazy'; }
-    war.style.objectPosition = scene.focus; a.onpointerenter = a.onfocus = () => { war.src ||= `/story/${m.id}/img/${scene.picture}.webp`; };
+    war.style.objectPosition = scene.focus; a.onpointerenter = a.onfocus = () => { war.src ||= painting(m.id); };
     a.append(board,war,el('span',null,null,[el('b',null,scene.title || $t(m.title)),el('small',null,scene.years || years($t(m.dates)))])); return a;
   }));
 }

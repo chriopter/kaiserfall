@@ -74,8 +74,22 @@ def until(fn, what, seconds=30):
     ok(True, what)
 
 
+OPENED = []                                                            # who was drawn for the first turn, room by room
+
+
 class Room:
-    def __init__(self, seats=('human', 'human', 'nova'), map_id='welt', mode='random', **more):
+    def __init__(self, *a, **more):
+        """who begins is the server's draw: these games are written for seat 0, so tables are dealt until it is his"""
+        for _ in range(60):
+            self.deal(*a, **more)
+            log = call('/api/rooms/%s/log?after=-1' % self.id, None, 0, self.codes[0])[1]
+            OPENED.append((len(self.conf['seats']), base64.b64decode(next(e['data']['core'] for e in log['entries'] if e['kind'] == 'cmd'))[22]))
+            if OPENED[-1][1] == 0:
+                return
+            for s in self.codes:
+                call('/api/rooms/%s/leave' % self.id, {'code': self.codes[s]}, s)
+
+    def deal(self, seats=('human', 'human', 'nova'), map_id='welt', mode='random', **more):
         conf = {'kind': 'live', 'map': map_id, 'mode': mode, 'name': 'Test', 'growth': 3, 'cards': 1, 'seed': 987654321987,
                 'seats': [{'kind': 'net', 'net': k} if k in ref.site.slots() else {'kind': k} for k in seats], **more}
         st, d = call('/api/rooms', conf, 'creator')

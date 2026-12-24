@@ -25,7 +25,7 @@
 import { $t, lang } from '../lang/t.js';
 import { told } from '../lang/story.js';
 import { isWorld, kindred, loadMap, mapInfo } from '../maps/index.js?v=10';
-import { aim } from '../maps/photo.js?v=8';
+import { aim } from '../maps/photo.js?v=9';
 import { STORIES } from './index.js?v=14';
 import { Stage } from './stage.js?v=18';
 import { Tape } from './tape.js?v=2';

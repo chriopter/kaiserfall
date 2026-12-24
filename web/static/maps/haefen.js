@@ -1,0 +1,1 @@
+../../../content/scenarios/haefen/map.js

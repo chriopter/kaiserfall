@@ -1,7 +1,7 @@
 // Only load the selected view and its polling timers.
 import { $t } from '/lang/t.js';
 import { el, withQuery } from '/site/site.js?v=15';
-import { bot } from '/site/bots.js?v=6';
+import { bot } from '/site/bots.js?v=7';
 const q = new URLSearchParams(location.search);
 const rank = location.pathname.startsWith('/rank');
 const options = rank ? [['', $t`Rangliste`], ['squad', $t`Gegner`]] : [['', $t`Jetzt`], ['history', $t`Vergangene Spiele`]];

@@ -4,7 +4,7 @@
 //   openNewRoom({map}) ─▶ POST /api/rooms {lobby: true, what was chosen last time} ─▶ /<room>
 import { $t } from '/lang/t.js';
 import { api, playerName } from '/site/site.js?v=15';
-import { BONUS } from '/site/bots.js?v=6';
+import { BONUS } from '/site/bots.js?v=7';
 import { remember } from '/site/room.js?v=15';
 import { WILD, isWorld, kindred } from '/maps/index.js?v=10';
 

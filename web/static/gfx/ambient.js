@@ -120,8 +120,15 @@ export class Ambient {
       }
       trails.push({ ax: a.x, az: a.z, ux, uz, len, off: hash2(trails.length, 3) * 2 });
     };
+    // one way only, a shot or a leap: arrowheads in a high arc from here to there, over whatever wall lies between
+    const shot = (a, b) => {
+      const dx = b.x - a.x, dz = b.z - a.z, len = Math.hypot(dx, dz), ux = dx / len, uz = dz / len, n = Math.max(3, Math.round(len / (0.62 * S))), r = 0.2 * S, g0 = high(a.x, a.z), g1 = high(b.x, b.z);
+      const at = (s, off) => [a.x + ux * s - uz * off, g0 + (g1 - g0) * s / len + 0.5 * S + Math.sin(Math.PI * Math.min(1, Math.max(0, s / len))) * 0.24 * len, a.z + uz * s + ux * off];
+      for (let i = 0; i < n; i++) { const s = (i + 0.5) / n * len, k = i === n - 1 ? 1.7 : 1, tip = at(s + r * k, 0), mid = at(s + r * 0.2 * k, 0); for (const side of [-1, 1]) pos.push(...tip, ...at(s - r * 0.7 * k, side * r * k), ...mid); }
+    };
     if (terr) { const shores = new Map(); for (const l of links) if (!l.land) harbour(land, terr, l, this.W, shores); }
     for (const l of links) {
+      if (l.one) { shot(l.from, l.to); continue; }
       if (l.land) { trail(l.from, l.to); continue; }
       if (!l.wrap) { lane(l.from, l.to); continue; }
       const [left, right] = l.from.x <= l.to.x ? [l.from, l.to] : [l.to, l.from], zm = (left.z + right.z) / 2;

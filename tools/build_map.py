@@ -388,7 +388,7 @@ def outlined(spec, grid, land):
         for name, scan in reversed(spec.outlines):
             if scan.hit(lon, lat):
                 of[cell] = name
-                if isinstance(scan, Scan): todo.append(cell)      # (a drawing's country claims nothing beside it)
+                if isinstance(scan, Scan) and spec.options.get("spill", True): todo.append(cell)      # (a drawing's country claims nothing beside it)
                 break
     for cell in todo:
         for nb in grid.neighbours(*cell):
@@ -765,6 +765,7 @@ def core_text(data):
     lines += [f"C {i} {data['bonus'][i]} {n}" for i, n in enumerate(data["continents"])]
     lines += [f"T {i} {t['cont']} {t['name']}" for i, t in enumerate(data["terr"])]
     lines += [f"A {a} {b}" for a, b in data["adj"]]
+    lines += [f"O {a} {b}" for a, b in data.get("oneway", [])] + [f"V {t} {n}" for t, n in data.get("toll", [])]
     lines += [f"S {i} {s['name']}" for i, s in enumerate(data["sides"])]
     lines += [f"H {h[0]} {h[1]} {h[2]}" for h in data["start"]]
     return "\n".join(lines) + "\n"
