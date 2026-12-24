@@ -148,7 +148,7 @@ class Room:
         return d
 
     def borders(self):
-        game = {'map': self.conf['map'], 'edition': 4}
+        game = {'map': self.conf['map'], 'edition': 5}
         return [p for ln in ref.site.rules(game['map'], 2).split('\n') if ln.startswith('A ') for p in [tuple(map(int, ln.split()[1:]))] for p in (p, p[::-1])]
 
     def turn(self, seat):

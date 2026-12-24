@@ -34,16 +34,16 @@ Den freigelassenen Guido ließ Konrad nicht nach Tyrus hinein [3]. Guido zog des
 
 ## Mächte, Länder und Truppen
 
-Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine Heereszahlen.
+Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine Heereszahlen. Die Tabelle zeigt Fassung 5 (`web/static/maps/edition.js`): Sie ist auf Partien mit Bündnissen abgestimmt; `spec.json` hat die erste.
 
 | Macht | Länder mit Truppen | Länder | Truppen |
 |---|---|---|---|
-| Saladin (Ayyubiden) | Edessa und Harran 2, Aleppo 3, Latakia und Dschabala 1, Hama und Homs 2, Beirut und Sidon 1, Akkon 4, Tiberias 1, Damaskus 4, Jerusalem 3, Jaffa und Askalon 2, Kerak und Montréal 1, Sinai (al-Arisch) 1, Damiette 1, Alexandria 1, Kairo 4 | 15 | 31 |
-| Byzantinisches Reich | Thessalien (Larissa) 1, Thessaloniki 3, Strymon und Serres 1, Anchialos 2, Gallipoli und Rhaidestos 1, Konstantinopel 8, Rhodos 1, Nikomedia (Optimaton) 2, Nikaia und Prusa (Opsikion) 1, Neokastra (Pergamon) 1, Thrakesion (Smyrna) 2, Mylasa und Melanoudion 1, Laodikeia am Lykos 1, Attaleia 2, Paphlagonien (Amastris) 1 | 15 | 28 |
-| Rum-Seldschuken | Kastamonu und Gangra 2, Amaseia (Amasya) 2, Neokaisareia und Tokat 3, Dorylaion und Kotyaion 4, Philomelion und Sozopolis 5, Ankyra 4, Ikonion (Konya) 9, Herakleia und Niğde 3, Kaisareia (Kayseri) 3, Sebasteia (Sivas) 4, Melitene (Malatya) 3, Albistan und Marasch 2 | 12 | 44 |
-| Barbarossas Kreuzheer | Philippopolis 7, Beroe 4, Adrianopel 10, Didymoteichon 5 | 4 | 26 |
-| Richard Löwenherz | Antiochia 13, Tortosa und Krak 8, Tripolis 9 | 3 | 30 |
-| Philipp II. von Frankreich | Kephallonia und Zakynthos 3, Tyrus 12, Lager vor Akkon 14 | 3 | 29 |
+| Saladin (Ayyubiden) | Edessa und Harran 4, Aleppo 6, Latakia und Dschabala 2, Hama und Homs 4, Beirut und Sidon 2, Akkon 8, Tiberias 2, Damaskus 8, Jerusalem 6, Jaffa und Askalon 4, Kerak und Montréal 2, Sinai (al-Arisch) 2, Damiette 2, Alexandria 2, Kairo 8 | 15 | 62 |
+| Byzantinisches Reich | Thessalien (Larissa) 3, Thessaloniki 9, Strymon und Serres 3, Anchialos 5, Gallipoli und Rhaidestos 3, Konstantinopel 22, Rhodos 3, Nikomedia (Optimaton) 5, Nikaia und Prusa (Opsikion) 3, Neokastra (Pergamon) 3, Thrakesion (Smyrna) 5, Mylasa und Melanoudion 3, Laodikeia am Lykos 3, Attaleia 5, Paphlagonien (Amastris) 3 | 15 | 78 |
+| Rum-Seldschuken | Kastamonu und Gangra 3, Amaseia (Amasya) 3, Neokaisareia und Tokat 6, Dorylaion und Kotyaion 7, Philomelion und Sozopolis 9, Ankyra 7, Ikonion (Konya) 16, Herakleia und Niğde 6, Kaisareia (Kayseri) 6, Sebasteia (Sivas) 7, Melitene (Malatya) 6, Albistan und Marasch 3 | 12 | 79 |
+| Barbarossas Kreuzheer | Philippopolis 9, Beroe 6, Adrianopel 14, Didymoteichon 7 | 4 | 36 |
+| Richard Löwenherz | Antiochia 22, Tortosa und Krak 14, Tripolis 15 | 3 | 51 |
+| Philipp II. von Frankreich | Kephallonia und Zakynthos 4, Tyrus 18, Lager vor Akkon 21 | 3 | 43 |
 | Unabhängige | Nikopolis (Epirus) 2, Hellas (Theben) 3, Peloponnes (Korinth) 3, Serdica und Nisch 2, Bulgarien (Tarnowo) 4, Kykladen 2, Kreta 3, Zypern 4, Philadelphia 3, Trapezunt (Chaldia) 3, Erzincan (Mengüdschekiden) 3, Seleukeia (Isaurien) 2, Tarsos 3, Sis (Kleinarmenien) 3, Amid (Diyar Bakr) 3, Nisibis und Sindschar 3, Mossul 5 | 17 | 51 |
 
 ## Verlauf in Phasen

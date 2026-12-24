@@ -28,12 +28,12 @@ Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine He
 
 | Macht | Länder mit Truppen | Länder | Truppen |
 |---|---|---|---|
-| Rom | Rom (Forum und Palatin) 2, Ostia und Portus 2, Karthago 2, Mediolanum 3, Sirmium 3, Byzantion 3, Arelate 2, Tarraconensis 1, Gallaecia 1, Lusitanien 1, Baetica 1, Aquileia 2, Placentia und Etrurien 2, Kampanien 1, Apulien 1, Sizilien und Bruttium 1, Sardinien und Korsika 1, Mauretania Caesariensis 1, Numidia 1, Hadrumetum und Thysdrus 1, Leptis Magna 1, Raetia 3, Noricum 2, Carnuntum 3, Aquincum 3, Dalmatien 1, Dakien 3, Dacia Inferior 2, Viminacium und Naissus 2, Novae 2, Tomis 2, Philippopolis 2, Thessalonike 2, Dyrrhachion 1, Athen und Korinth 2, Ephesos 2, Nikomedia 3 | 37 | 68 |
-| Gallisches Sonderreich | Köln 6, Lugdunum 5, Eboracum 3, Londinium 3, Niedergermanien 3, Belgica (Trier) 4, Mogontiacum 5, Lutetia 3, Aremorica 3, Burdigala 4, Narbo 3 | 11 | 42 |
-| Palmyra | Alexandria (Brucheion) 2, Alexandria (Rhakotis) 2, Antiochia 5, Palmyra 7, Ankyra 3, Tarsos 3, Kaisareia und Tyana 2, Emesa 3, Caesarea 3, Bostra 3, Edessa 4, Pelusion und Memphis 2, Oxyrhynchos 1, Koptos 1, Nisibis 4 | 15 | 45 |
-| Sassaniden | Ktesiphon 9, Adiabene und Hatra 5, Mesene 4, Chusistan 4, Medien 4, Atropatene 4, Armenien 5 | 7 | 35 |
-| Goten | Tyras 10, Terwingen 8, Greutungen 8, Olbia 8, Heruler 8 | 5 | 42 |
-| Alamannen und Juthungen | Sumelocenna (Dekumatland) 11, Alamannen am Main 7, Juthungen 7, Semnonen 7, Markomannen 7 | 5 | 39 |
+| Rom | Rom (Forum und Palatin) 2, Ostia und Portus 2, Karthago 2, Mediolanum 2, Sirmium 2, Byzantion 2, Arelate 2, Tarraconensis 1, Gallaecia 1, Lusitanien 1, Baetica 1, Aquileia 2, Placentia und Etrurien 2, Kampanien 1, Apulien 1, Sizilien und Bruttium 1, Sardinien und Korsika 1, Mauretania Caesariensis 1, Numidia 1, Hadrumetum und Thysdrus 1, Leptis Magna 1, Raetia 2, Noricum 2, Carnuntum 2, Aquincum 2, Dalmatien 1, Dakien 2, Dacia Inferior 2, Viminacium und Naissus 2, Novae 2, Tomis 2, Philippopolis 2, Thessalonike 2, Dyrrhachion 1, Athen und Korinth 2, Ephesos 2, Nikomedia 2 | 37 | 60 |
+| Gallisches Sonderreich | Köln 4, Lugdunum 3, Eboracum 2, Londinium 2, Niedergermanien 2, Belgica (Trier) 3, Mogontiacum 3, Lutetia 2, Aremorica 2, Burdigala 3, Narbo 2 | 11 | 28 |
+| Palmyra | Alexandria (Brucheion) 3, Alexandria (Rhakotis) 3, Antiochia 6, Palmyra 9, Ankyra 4, Tarsos 4, Kaisareia und Tyana 3, Emesa 4, Caesarea 4, Bostra 4, Edessa 5, Pelusion und Memphis 3, Oxyrhynchos 1, Koptos 1, Nisibis 5 | 15 | 59 |
+| Sassaniden | Ktesiphon 19, Adiabene und Hatra 10, Mesene 8, Chusistan 8, Medien 8, Atropatene 8, Armenien 10 | 7 | 71 |
+| Goten | Tyras 17, Terwingen 14, Greutungen 14, Olbia 14, Heruler 14 | 5 | 73 |
+| Alamannen und Juthungen | Sumelocenna (Dekumatland) 17, Alamannen am Main 11, Juthungen 11, Semnonen 11, Markomannen 11 | 5 | 61 |
 | Unabhängige | Mauretania Tingitana 2, Side 2, Trapezunt 3, Blemmyer 3, Kyrene 2, Iberien 3, Kolchis 3, Franken am Niederrhein 4, Quaden 3, Vandalen 5, Aestier 2, Jazygen 3, Karpen 3, Bosporanisches Reich 3 | 14 | 41 |
 
 ## Städte

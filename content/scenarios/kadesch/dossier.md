@@ -26,12 +26,12 @@ Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine He
 
 | Macht | Länder mit Truppen | Länder | Truppen |
 |---|---|---|---|
-| Ägypten | Aniba (Wawat) 1, Elephantine (Erster Katarakt) 1, Edfu und Elkab 1, Theben-Ost (Karnak) 2, Theben-West (Totenstadt) 2, Koptos und Wadi Hammamat 1, Abydos 1, Hermopolis 1, Fajum (Gurob) 1, Memphis 1, Ramsesstadt 2, Westliches Delta (Sais) 1, Horusweg 1, Gaza 2, Beth-Schean und Pella 1, Upi (Damaskus) 2, Amurru (Sumur) 3 | 17 | 24 |
-| Hatti | Kadesch 9, Nuchasche und Qatna 3, Ugarit 4, Alalach (Mukisch) 1, Halab (Aleppo) 3, Karkemisch 6, Emar (Aschtata) 1, Hattuscha-Unterstadt 4, Hattuscha-Oberstadt 4, Pala und Tummana 1, Samucha (Oberes Land) 2, Kassija 1, Kanesch 1, Tegarama 1, Isuwa 2, Tuwanuwa (Unteres Land) 1, Kummanni 1, Adanija und Tarsa 1, Ura 1, Tarhuntascha 5, Pitassa 1 | 21 | 53 |
-| Assyrien | Assur 13, Ninive 7, Apku und Singara 7, Arbela 7, Arrapcha 7 | 5 | 41 |
-| Babylonien | Rapiqum 4, Dur-Kurigalzu 4, Dijala (Eschnunna) 4, Babylon 12, Nippur 3, Der (Badra) 3, Uruk 2, Ur (Meerland) 2 | 8 | 34 |
-| Achijawa | Millawanda und Rhodos 3, Kreta 3, Mykene 7, Pylos 3, Theben in Böotien 4, Iolkos 3 | 6 | 23 |
-| Kusch und Irem | Napata (Karoi) 3, Kerma (Dritter Katarakt) 6, Amara (Schaat) 3, Buhen (Zweiter Katarakt) 3, Charga und Dachla 3 | 5 | 18 |
+| Ägypten | Aniba (Wawat) 1, Elephantine (Erster Katarakt) 1, Edfu und Elkab 2, Theben-Ost (Karnak) 3, Theben-West (Totenstadt) 3, Koptos und Wadi Hammamat 1, Abydos 1, Hermopolis 2, Fajum (Gurob) 2, Memphis 1, Ramsesstadt 3, Westliches Delta (Sais) 1, Horusweg 1, Gaza 3, Beth-Schean und Pella 2, Upi (Damaskus) 3, Amurru (Sumur) 4 | 17 | 34 |
+| Hatti | Kadesch 13, Nuchasche und Qatna 4, Ugarit 6, Alalach (Mukisch) 2, Halab (Aleppo) 4, Karkemisch 9, Emar (Aschtata) 1, Hattuscha-Unterstadt 6, Hattuscha-Oberstadt 6, Pala und Tummana 1, Samucha (Oberes Land) 3, Kassija 1, Kanesch 2, Tegarama 2, Isuwa 3, Tuwanuwa (Unteres Land) 1, Kummanni 1, Adanija und Tarsa 2, Ura 2, Tarhuntascha 7, Pitassa 1 | 21 | 77 |
+| Assyrien | Assur 27, Ninive 15, Apku und Singara 15, Arbela 15, Arrapcha 15 | 5 | 87 |
+| Babylonien | Rapiqum 6, Dur-Kurigalzu 6, Dijala (Eschnunna) 6, Babylon 18, Nippur 5, Der (Badra) 5, Uruk 3, Ur (Meerland) 3 | 8 | 52 |
+| Achijawa | Millawanda und Rhodos 6, Kreta 6, Mykene 14, Pylos 6, Theben in Böotien 8, Iolkos 6 | 6 | 46 |
+| Kusch und Irem | Napata (Karoi) 1, Kerma (Dritter Katarakt) 3, Amara (Schaat) 1, Buhen (Zweiter Katarakt) 1, Charga und Dachla 1 | 5 | 7 |
 | Unabhängige | Bahrija 3, Marmarika (Umm el-Racham) 3, Siwa 2, Libu und Meschwesch 4, Sinai (Türkisminen) 2, Timna und Edom 2, Urusalim und Lachisch 3, Megiddo 3, Moab 2, Tyros und Sidon 3, Byblos 3, Tadmor 2, Harran 2, Hanigalbat (Waschukanni) 4, Schubaru 2, Terqa 2, Suchu 2, Lullubäer 3, Uruatri 3, Kaskäer von Nerik 4, Östliche Kaskäer 3, Azzi-Hajasa 3, Alaschija 3, Wilusa 3, Seha-Flussland 2, Masa 2, Mira (Apasa) 3, Hapalla 2, Lukka 3 | 29 | 78 |
 
 ## Städte

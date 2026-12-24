@@ -34,12 +34,12 @@ Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine He
 
 | Macht | Länder mit Truppen | Länder | Truppen |
 |---|---|---|---|
-| Qin | Xianyang, Nordufer 4, Xianyang, Südufer 2, Dingtao 2, Ying 2, Wan 2, Chengdu 2, Yong 1, Longxi 1, Beidi 1, Shangjun 1, Hexi 1, Hangu-Pass 2, Wu-Pass 2, Hanzhong 1, Jiameng 1, Langzhong 1, Ba 1, Süd-Shu 1, Wu und die Schluchten 1, Yiling 2, Yan am Han 2, Anlu 2, Anyi 2, Pingyang 2, Lishi 2, Yewang 3, Yiyang 2 | 27 | 46 |
-| Zhao | Handan 10, Jinyang 6, Changping 9, Shangdang 5, Zhongshan 4, Julu 3, Hejian 3, Yanmen 4, Dai 3, Yunzhong 3, Jiuyuan 2 | 11 | 52 |
-| Chu | Chen 7, Wu 4, E 4, Changsha 3, Ming’e-Pässe 3, Shangcai 3, Shouchun 7, Juchao 2, Qi am Huai 3, Pengcheng 4, Huaiyin 2, Guangling 2, Yuanling 2, Po 2, Tan 2 | 15 | 50 |
-| Wei und Han | Daliang 11, Xinzheng 9, Yangdi 6, Ye 6, Puyang 4, Suiyang 5 | 6 | 41 |
-| Qi | Linzi, Palaststadt 4, Linzi, Große Stadt 6, Pingyuan 3, Liaocheng 4, Taishan 3, Bohai-Küste 2, Donglai 2, Jimo 4, Langya 2, Ju 3 | 10 | 33 |
-| Yan | Ji 12, Yan-Xiadu 6, Shanggu 4, Yuyang 4, Youbeiping 4, Liaoxi 4, Liaodong 3 | 7 | 37 |
+| Qin | Xianyang, Nordufer 2, Xianyang, Südufer 1, Dingtao 1, Ying 1, Wan 1, Chengdu 1, Yong 1, Longxi 1, Beidi 1, Shangjun 1, Hexi 1, Hangu-Pass 1, Wu-Pass 1, Hanzhong 1, Jiameng 1, Langzhong 1, Ba 1, Süd-Shu 1, Wu und die Schluchten 1, Yiling 1, Yan am Han 1, Anlu 1, Anyi 1, Pingyang 1, Lishi 1, Yewang 1, Yiyang 1 | 27 | 28 |
+| Zhao | Handan 14, Jinyang 9, Changping 13, Shangdang 7, Zhongshan 6, Julu 4, Hejian 4, Yanmen 6, Dai 4, Yunzhong 4, Jiuyuan 3 | 11 | 74 |
+| Chu | Chen 10, Wu 6, E 6, Changsha 4, Ming’e-Pässe 4, Shangcai 4, Shouchun 10, Juchao 3, Qi am Huai 4, Pengcheng 6, Huaiyin 3, Guangling 3, Yuanling 3, Po 3, Tan 3 | 15 | 72 |
+| Wei und Han | Daliang 23, Xinzheng 19, Yangdi 12, Ye 12, Puyang 8, Suiyang 10 | 6 | 84 |
+| Qi | Linzi, Palaststadt 7, Linzi, Große Stadt 11, Pingyuan 6, Liaocheng 7, Taishan 6, Bohai-Küste 4, Donglai 4, Jimo 7, Langya 4, Ju 6 | 10 | 62 |
+| Yan | Ji 18, Yan-Xiadu 9, Shanggu 6, Yuyang 6, Youbeiping 6, Liaoxi 6, Liaodong 5 | 7 | 56 |
 | Unabhängige | Luoyang 9, Di und Qiang 4, Qianzhong 4, Kuaiji 4, Ouyue 3, Linhu 3, Xiongnu 5, Donghu 4, Lu 4, Xue 2 | 10 | 42 |
 
 ## Städte

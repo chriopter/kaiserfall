@@ -40,11 +40,11 @@ Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine He
 
 | Macht | Länder mit Truppen | Länder | Truppen |
 |---|---|---|---|
-| Makedonien | Pella 9, Athen 4, Sardes 8, Thessalien 4, Paionien 3, Thrakische Küste 4, Troas und Ionien 7 | 7 | 39 |
-| Memnon und Sparta | Halikarnassos 9, Peloponnes (Sparta) 9, Zypern 4, Lykien 5, Pamphylien 4 | 5 | 31 |
-| Dareios III. | Babylon, Weststadt 4, Babylon, Oststadt 6, Tyros 6, Susa 6, Persepolis 5, Ekbatana 5, Kelainai 3, Gordion 3, Kappadokien 3, Kilikien 4, Westarmenien 3, Armenien 3, Nordsyrien 3, Damaskus 3, Thapsakos 3, Nisibis 3, Arbela 4, Sittakene 3, Nordmedien 3, Rhagai 3, Hyrkanien 3, Parthien 3, Euphratmündung 2, Paraitakene 3, Persische Küste 2, Karmanien 3, Harmozia 2 | 27 | 94 |
-| Satrapie Ägypten | Memphis 9, Gaza 5, Sinai 2, Nildelta 4, Oberägypten 4, Siwa 2 | 6 | 26 |
-| Bessos und der Osten | Baktra, Zitadelle 7, Baktra, Unterstadt 5, Areia 4, Drangiane 3, Arachosien 4, Paropamisaden 3, Margiana 3, Ostbaktrien 3, Marakanda 5, Westsogdien 3, Kyropolis 4 | 11 | 44 |
+| Makedonien | Pella 11, Athen 5, Sardes 10, Thessalien 5, Paionien 4, Thrakische Küste 5, Troas und Ionien 9 | 7 | 49 |
+| Memnon und Sparta | Halikarnassos 20, Peloponnes (Sparta) 20, Zypern 9, Lykien 11, Pamphylien 9 | 5 | 69 |
+| Dareios III. | Babylon, Weststadt 3, Babylon, Oststadt 5, Tyros 5, Susa 5, Persepolis 4, Ekbatana 4, Kelainai 2, Gordion 2, Kappadokien 2, Kilikien 3, Westarmenien 2, Armenien 2, Nordsyrien 2, Damaskus 2, Thapsakos 2, Nisibis 2, Arbela 3, Sittakene 2, Nordmedien 2, Rhagai 2, Hyrkanien 2, Parthien 2, Euphratmündung 2, Paraitakene 2, Persische Küste 2, Karmanien 2, Harmozia 2 | 27 | 70 |
+| Satrapie Ägypten | Memphis 7, Gaza 4, Sinai 1, Nildelta 3, Oberägypten 3, Siwa 1 | 6 | 19 |
+| Bessos und der Osten | Baktra, Zitadelle 11, Baktra, Unterstadt 8, Areia 6, Drangiane 5, Arachosien 6, Paropamisaden 5, Margiana 5, Ostbaktrien 5, Marakanda 8, Westsogdien 5, Kyropolis 6 | 11 | 70 |
 | Poros und der Pandschab | Königssitz des Poros 12, Reich des Abisares 5, Kathaier 5, Oxydraker 4, Maller 6 | 5 | 32 |
 | Unabhängige | Taxila 6, Epirus 4, Ätolien 3, Illyrien 4, Triballer 4, Odrysen 3, Geten 3, Bithynien 4, Paphlagonien 3, Sinope und Pontos 3, Kolchis 3, Kadusier 3, Uxier 4, Gedrosien 2, Oreiten 3, Choresmien 4, Massageten 3, Saken 4, Gandhara 4, Assakener 4, Musikanos 4, Pattala 4 | 22 | 79 |
 

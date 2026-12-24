@@ -34,16 +34,16 @@ Um 1776 zerfiel das Großreich Schamschi-Adads, und Zimri-Lim nahm Mari ein [1][
 
 ## Mächte, Länder und Truppen
 
-Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine Heereszahlen.
+Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine Heereszahlen. Die Tabelle zeigt Fassung 5 (`web/static/maps/edition.js`): Sie ist auf Partien mit Bündnissen abgestimmt; `spec.json` hat die erste.
 
 | Macht | Länder mit Truppen | Länder | Truppen |
 |---|---|---|---|
-| Babylon | Babylon, Weststadt 6, Babylon, Oststadt 8, Sippar 5, Rapiqum 3, Kisch 3, Marad 3, Kazallu 3 | 7 | 31 |
-| Mari | Mari 8, Karana und Qattara 2, Razama 3, Kahat und Nagar 3, Hanat 3, Jablija und Harbe 3, Terqa 2, Qattunan und Saggaratum 2, Halabit 2, Tuttul 3 | 10 | 31 |
-| Jamchad (Aleppo) | Aleppo (Halab) 8, Ugarit 3, Emar 4, Urschum 3, Alalach 3, Ebla 3 | 6 | 24 |
-| Elam | Susa, Akropolis 7, Susa, Königsstadt 5, Eschnunna 7, Schubat-Enlil 4, Upi 5, Awan 3, Schimaschki 3, Paschime 3, Adamdun 3, Huchnur 3, Anschan 3, Lijan 2, Mankisum 4, Me-Turan 3, Andarig 4, Aschnakkum 3 | 16 | 62 |
-| Qatna | Qatna 11, Qadesch 5, Nazala 3, Tadmer 3, Apum (Damaskus) 4 | 5 | 26 |
-| Larsa | Larsa 11, Nippur 4, Isin 5, Uruk 4, Ur 5, Lagasch und Umma 4 | 6 | 33 |
+| Babylon | Babylon, Weststadt 9, Babylon, Oststadt 12, Sippar 7, Rapiqum 5, Kisch 5, Marad 5, Kazallu 5 | 7 | 48 |
+| Mari | Mari 11, Karana und Qattara 2, Razama 4, Kahat und Nagar 4, Hanat 4, Jablija und Harbe 4, Terqa 2, Qattunan und Saggaratum 2, Halabit 2, Tuttul 4 | 10 | 39 |
+| Jamchad (Aleppo) | Aleppo (Halab) 10, Ugarit 4, Emar 5, Urschum 4, Alalach 4, Ebla 4 | 6 | 31 |
+| Elam | Susa, Akropolis 10, Susa, Königsstadt 6, Eschnunna 10, Schubat-Enlil 6, Upi 6, Awan 4, Schimaschki 4, Paschime 4, Adamdun 4, Huchnur 4, Anschan 4, Lijan 2, Mankisum 6, Me-Turan 4, Andarig 6, Aschnakkum 4 | 16 | 84 |
+| Qatna | Qatna 15, Qadesch 8, Nazala 4, Tadmer 4, Apum (Damaskus) 6 | 5 | 37 |
+| Larsa | Larsa 21, Nippur 7, Isin 10, Uruk 7, Ur 10, Lagasch und Umma 7 | 6 | 62 |
 | Unabhängige | Assur 4, Kanesch 5, Hazor 4, Memphis 5, Meerland 2, Tilmuns Nordküste 3, Malgium 4, Der 4, Gutium 3, Simurrum 3, Lullubum 3, Turukku 4, Ekallatum 4, Situllum 3, Ninive 3, Qabra und Urbilum 3, Arrapcha 3, Eluhut 3, Nihrija 3, Harran 4, Karkemisch 4, Puruschhanda 4, Tuwanuwa 3, Adanija 3, Mamma 3, Hurama 3, Hahhum 3, Alaschija 4, Arwad und Sumur 3, Byblos 4, Megiddo 3, Sichem 3, Aschkelon 3, Baschan 3, Moab 2, Sinai 2, Avaris 4, Westdelta 3 | 38 | 127 |
 
 ## Städte

@@ -28,10 +28,10 @@ Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine He
 | Macht | Länder mit Truppen | Länder | Truppen |
 |---|---|---|---|
 | Maurya | Pataliputra (Stadt am Ganges) 2, Pataliputra (Königspalast) 2, Taxila (Bhir-Hügel) 3, Taxila (Hathial) 3, Ujjayini 2, Kaushambi 2, Bharukaccha 2, Tamralipti 2, Pushkalavati 3, Kekaya 2, Sagala 2, Mulasthana 2, Surashtra 1, Indraprastha 1, Mathura 1, Matsya 1, Panchala 1, Koshala 1, Kashi 1, Vaishali 1, Rajagriha 1, Champa 1, Vidisha 1, Bundelkhand 1, Tripuri 1 | 25 | 40 |
-| Reich des Seleukos | Baktra 8, Alexandria in Arachosien 8, Areia 4, Drangiana 4, Karmania 3, Pura 3, Gedrosia 3, Margiana 4, Sogdiana 4, Westliches Baktrien 3, Sattagydien 4, Oberer Oxus 4, Paropamisaden 5 | 13 | 57 |
-| Kalinga | Tosali 13, Utkala 8, Mahanadi 8, Mahendragiri 8, Dantapura 8 | 5 | 45 |
-| Andhra | Dhanyakataka 11, Vengi 7, Kotilingala 7, Telangana 7, Nallamala 7, Pennar 7 | 6 | 46 |
-| Pandya, Chola und Chera | Madurai 10, Tondai 6, Uraiyur 6, Korkai 6, Muziris 6, Satiyaputra 6 | 6 | 40 |
+| Reich des Seleukos | Baktra 3, Alexandria in Arachosien 3, Areia 1, Drangiana 1, Karmania 1, Pura 1, Gedrosia 1, Margiana 1, Sogdiana 1, Westliches Baktrien 1, Sattagydien 1, Oberer Oxus 1, Paropamisaden 2 | 13 | 18 |
+| Kalinga | Tosali 23, Utkala 14, Mahanadi 14, Mahendragiri 14, Dantapura 14 | 5 | 79 |
+| Andhra | Dhanyakataka 20, Vengi 13, Kotilingala 13, Telangana 13, Nallamala 13, Pennar 13 | 6 | 85 |
+| Pandya, Chola und Chera | Madurai 16, Tondai 10, Uraiyur 10, Korkai 10, Muziris 10, Satiyaputra 10 | 6 | 66 |
 | Unabhängige | Anarta 2, Pratishthana 5, Anuradhapura 5, Kaschmir 3, Trigarta 2, Alor 3, Patala 3, Kaccha 2, Maru 2, Pundranagara 2, Vanga 2, Himalajaländer 2, Pragjyotisha 2, Vidarbha 2, Atavi 3, Dakshina Koshala 2, Dandakaranya 2, Ashmaka 3, Aparanta 2, Rathika 2, Kuntala 2, Vanavasi 2, Mahishaka 2, Rohana 3, Oreiten 3 | 25 | 63 |
 
 ## Städte

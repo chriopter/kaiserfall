@@ -25,10 +25,10 @@ Die Truppenstärken in `spec.json` sind für das Spiel ausgeglichen und keine He
 
 | Macht | Länder mit Truppen | Länder | Truppen |
 |---|---|---|---|
-| Byzanz | Konstantinopel (Landmauer) 4, Konstantinopel (Palast) 4, Thessalonike 5, Kaisareia 5, Adrianopel 2, Hellas 2, Korinth und Kreta 1, Nikomedia 4, Ephesos 2, Amorion 2, Attaleia und Zypern 2, Ikonion 2, Amastris 2, Amaseia 3, Trapezunt 3, Sebasteia 3, Lasika 3, Cherson 3 | 18 | 52 |
+| Byzanz | Konstantinopel (Landmauer) 4, Konstantinopel (Palast) 4, Thessalonike 6, Kaisareia 6, Adrianopel 2, Hellas 2, Korinth und Kreta 1, Nikomedia 4, Ephesos 2, Amorion 2, Attaleia und Zypern 2, Ikonion 2, Amastris 2, Amaseia 3, Trapezunt 3, Sebasteia 3, Lasika 3, Cherson 3 | 18 | 54 |
 | Sassaniden | Ktesiphon (Weh-Ardaschir) 4, Ktesiphon (Palaststadt) 4, Jerusalem 3, Alexandria 3, Antiochia 3, Damaskus 3, Edessa 3, Ganzak 3, Ankyra 3, Melitene 3, Tarsos 3, Emesa 1, Tyros 1, Caesarea 1, Bostra 1, Babylon am Nil 1, Arsinoe 1, Antinoe 1, Nisibis 1, Circesium 1, Ninive 1, Karka de-Beth Slok 1, Hira 3, Maischan 1, Theodosiopolis 3, Amida 1, Dwin 3, Partaw 1, Derbent 4, Hamadan 1, Kirmanschah 1, Gundischapur 1, Isfahan 1, Rey 1, Gurgan 1, Kumisch 1, Istachr 1, Kerman 1, Yazd 1 | 39 | 72 |
-| Awaren | Singidunum 9, Theißebene 7, Siebenbürgen 6, Walachei 6, Naissus 7 | 5 | 35 |
-| Türken und Chasaren | Balandschar 9, Onoguren 6, Manytsch 6, Untere Wolga 6, Terek 6, Mangyschlak 6, Dihistan 6 | 7 | 45 |
+| Awaren | Singidunum 8, Theißebene 6, Siebenbürgen 5, Walachei 5, Naissus 6 | 5 | 30 |
+| Türken und Chasaren | Balandschar 10, Onoguren 7, Manytsch 7, Untere Wolga 7, Terek 7, Mangyschlak 7, Dihistan 7 | 7 | 52 |
 | Arabische Stämme | Dumat al-Dschandal 9, Palmyra 6, Wadi Sirhan 6, Tayma 6, Tayy 7, Bakr 7, Tamim 6, Taghlib 6 | 8 | 53 |
 | Unabhängige | Serdica 3, Markianopolis 3, Epirus 2, Aila und Petra 2, Sinai 2, Waspurakan 3, Sjunik 3, Tiflis 3, Alanien 3, Gilan und Dailam 3, Tabaristan 2, Pontische Steppe 2, Dnjestr 2 | 13 | 33 |
 
