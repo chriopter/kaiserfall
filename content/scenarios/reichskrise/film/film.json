@@ -1,0 +1,171 @@
+{
+ "title": "Drei Kaiser, ein Reich",
+ "subtitle": "Die Krise Roms, 260 bis 275",
+ "scenes": [
+  {
+   "title": "Der gefangene Kaiser",
+   "place": "Edessa und der Rhein",
+   "date": "260",
+   "sentences": [
+    "260 gerät Kaiser Valerian bei Edessa in die Gefangenschaft des persischen Königs Schapur I.",
+    "Er kehrt nie zurück. So etwas ist noch keinem römischen Kaiser geschehen.",
+    "Am Rhein brechen Franken und Alamannen durch. Rom räumt das Land zwischen Rhein und Donau.",
+    "In Köln erheben die Soldaten den Feldherrn Postumus zum Kaiser. Gallien, Britannien und Hispanien folgen ihm."
+   ]
+  },
+  {
+   "title": "Zenobia",
+   "place": "Palmyra und Ägypten",
+   "date": "260 – 270",
+   "sentences": [
+    "Im Osten rettet Odaenathus die Lage, der Herr der Handelsstadt Palmyra. Er wirft die Perser zurück.",
+    "Um 267 wird er ermordet. Seine Witwe Zenobia regiert für ihren kleinen Sohn Vaballathus.",
+    "270 schickt sie ein Heer nach Ägypten und gewinnt Alexandria.",
+    "Von dort kommt ein großer Teil des Getreides für Rom.",
+    "Ob sie ein eigenes Reich wollte oder einen Anteil an der Macht in Rom, ist umstritten."
+   ]
+  },
+  {
+   "title": "Ein Soldat wird Kaiser",
+   "place": "Sirmium und das ganze Reich",
+   "date": "270 – 271",
+   "sentences": [
+    "Kaiser Claudius hat die Goten bei Naissus geschlagen. 270 stirbt er in Sirmium an einer Seuche.",
+    "Die Truppen an der Donau rufen den Reitergeneral Aurelian aus.",
+    "Hier beginnt die Karte, im Frühjahr 271: Aurelian in Rom, Tetricus in Gallien, Zenobia im Osten.",
+    "Die Karte vereinfacht: Goten sowie Alamannen und Juthungen sind je eine Macht.",
+    "In Wahrheit waren es viele Gruppen mit eigenen Anführern."
+   ]
+  },
+  {
+   "title": "Der Schreck von Placentia",
+   "place": "Norditalien",
+   "date": "Frühjahr 271",
+   "sentences": [
+    "Juthungen ziehen über die Alpen und plündern die Poebene.",
+    "Bei Placentia überfallen sie Aurelian am Abend aus den Wäldern. Sein Heer wird geschlagen.",
+    "Der Weg nach Rom liegt offen, und in der Stadt bricht Panik aus.",
+    "Am Metaurus bei Fanum holt der Kaiser sie ein und siegt, bei Ticinum ein zweites Mal.",
+    "Manche Quellen nennen die Angreifer Alamannen oder Markomannen. Auch die Reihenfolge der Züge ist unsicher."
+   ]
+  },
+  {
+   "title": "Eine Mauer für Rom",
+   "place": "Rom",
+   "date": "271",
+   "sentences": [
+    "In Rom erheben sich die Arbeiter der Münze. Aurelian lässt den Aufstand blutig niederschlagen.",
+    "Dann beginnt er eine neue Stadtmauer. Seit Jahrhunderten hatte Rom keine gebraucht.",
+    "Sie wird rund neunzehn Kilometer lang. Weil es eilt, bauen die Maurer fertige Gebäude mit ein, sogar ein Grabmal in Form einer Pyramide.",
+    "Fertig wird sie erst nach seinem Tod."
+   ]
+  },
+  {
+   "title": "Die Grenze an der Donau",
+   "place": "Donau und Dakien",
+   "date": "271 – 275",
+   "sentences": [
+    "Noch 271 zieht Aurelian nach Osten. An der Donau stellt er die Goten.",
+    "Ihr Anführer Cannabaudes fällt, nach römischer Angabe mit 5000 Mann.",
+    "Trotzdem gibt der Kaiser die Provinz Dakien nördlich des Flusses auf. Sie ist zu teuer zu halten.",
+    "Soldaten und Bewohner werden südlich der Donau angesiedelt.",
+    "Das genaue Jahr und wie viele Menschen blieben, ist umstritten."
+   ]
+  },
+  {
+   "title": "Der Marsch nach Osten",
+   "place": "Kleinasien und Syrien",
+   "date": "272",
+   "sentences": [
+    "Im Frühjahr 272 nennt Vaballathus sich auf den Münzen selbst Kaiser. Der Bruch mit Aurelian ist da.",
+    "Aurelian marschiert durch Kleinasien. Ankyra öffnet die Tore, Tyana fällt und wird geschont.",
+    "Bei Antiochia locken seine leichten Reiter die gepanzerte Reiterei Palmyras in eine lange Verfolgung und schlagen sie.",
+    "Bei Emesa siegt er noch einmal. Zenobia zieht sich durch die Wüste nach Palmyra zurück."
+   ]
+  },
+  {
+   "title": "Das Ende von Palmyra",
+   "place": "Palmyra und der Euphrat",
+   "date": "272 – 273",
+   "sentences": [
+    "Aurelian belagert Palmyra. Zenobia flieht auf einem Kamel, um in Persien Hilfe zu holen.",
+    "Am Euphrat holen römische Reiter sie ein. Die Stadt ergibt sich.",
+    "273 erhebt sich Palmyra ein zweites Mal und tötet die Besatzung.",
+    "Der Kaiser kehrt um und lässt die Stadt plündern und zerstören.",
+    "Ihre Rolle im Handel mit dem Osten gewinnt sie nie zurück."
+   ]
+  },
+  {
+   "title": "Wieder ein Reich",
+   "place": "Châlons, Rom, Thrakien",
+   "date": "274 – 275",
+   "sentences": [
+    "274 schlägt Aurelian bei Châlons das Heer des Tetricus. Ob Tetricus sich schon vor der Schlacht ergab, ist umstritten.",
+    "Nach vierzehn Jahren ist das Reich wieder vereint.",
+    "Im Triumphzug in Rom geht Tetricus vor dem Wagen des Kaisers. Zenobias Ende erzählen die Quellen verschieden.",
+    "275 ermorden Offiziere Aurelian auf dem Weg nach Osten. Er hat fünf Jahre regiert.",
+    "Die Einheit, die er erzwungen hat, hält noch über hundert Jahre."
+   ]
+  }
+ ],
+ "names": {
+  "edessa": "Edessa",
+  "ktesiphon": "Ktesiphon",
+  "sumelocenna": "Sumelocenna",
+  "koeln": "Köln",
+  "lugdunum": "Lugdunum",
+  "persien": "Sassaniden",
+  "alamannen": "Alamannen",
+  "franken": "Franken am Niederrhein",
+  "gallien": "Gallisches Sonderreich",
+  "palmyra": "Palmyra",
+  "nisibis": "Nisibis",
+  "alexandria": "Alexandria",
+  "rom": "Rom",
+  "aegypten": "Ägypten",
+  "naissus": "Naissus",
+  "sirmium": "Sirmium",
+  "trier": "Trier (Augusta Treverorum)",
+  "donau": "Donau (Strom)",
+  "goten": "Goten",
+  "juthungen": "Juthungen",
+  "mediolanum": "Mediolanum",
+  "placentia": "Placentia (Piacenza)",
+  "fanum": "Fanum",
+  "ticinum": "Ticinum",
+  "alpen": "Alpen",
+  "donau_schlacht": "Schlacht an der Donau (Ort unbekannt)",
+  "sarmizegetusa": "Sarmizegetusa",
+  "dakien": "Dakien",
+  "byzantion": "Byzantion",
+  "ankyra": "Ankyra",
+  "tyana": "Tyana",
+  "antiochia": "Antiochia",
+  "emesa": "Emesa",
+  "euphrat_ort": "Zenobia wird gefasst",
+  "euphrat": "Euphrat (Fluss)",
+  "chalons": "Châlons",
+  "caenophrurium": "Caenophrurium"
+ },
+ "pictures": {
+  "reichskrise-valerian": "Schapur I. über zwei römischen Kaisern, einer davon Valerian. Felsrelief von Naqsch-e Rostam",
+  "reichskrise-altar": "Siegesaltar aus Augsburg, 260: Er nennt Juthungen und schon Postumus als Kaiser",
+  "reichskrise-postumus": "Postumus auf einer Goldmünze, auf der Rückseite ein Löwe",
+  "reichskrise-dame": "Reiche Frau aus Palmyra, Grabrelief des 2. Jahrhunderts. Es ist nicht Zenobia.",
+  "reichskrise-tiepolo": "Zenobia spricht zu ihren Soldaten, wie Tiepolo sie sich um 1725 vorstellte",
+  "reichskrise-aurelian": "Aurelian mit Strahlenkrone auf einer Münze seiner Zeit",
+  "reichskrise-tetricus": "Tetricus, der letzte Kaiser des Gallischen Sonderreichs, auf einer abgegriffenen Münze",
+  "reichskrise-sarkophag": "Römer gegen Barbaren, Schlachtsarkophag aus Rom, um 250 bis 260",
+  "reichskrise-mauer": "Aurelians Mauer in Rom. Spätere Kaiser haben sie erhöht.",
+  "reichskrise-porta": "Links die Pyramide des Cestius, von der Mauer eingeschlossen. Stich von Giuseppe Vasi",
+  "reichskrise-bruecke": "Reste an Trajans Donaubrücke, dem alten Weg nach Dakien, gezeichnet 1841",
+  "reichskrise-muenze": "Vor dem Bruch: Aurelian auf der einen, Vaballathus auf der anderen Seite, Alexandria",
+  "reichskrise-emesa": "Zenobia flieht aus der Schlacht bei Emesa, Holzstich von 1877",
+  "reichskrise-zenobia": "Zenobias letzter Blick auf Palmyra, Gemälde von 1888",
+  "reichskrise-bogen": "Ruinen von Palmyra mit dem großen Bogen, Stahlstich von 1881",
+  "reichskrise-karawane": "Karawane auf dem Weg nach Palmyra, Radierung nach Louis-François Cassas, um 1799",
+  "reichskrise-schatz": "Um 274 im Elsass vergraben: Münzschatz aus der Zeit des Tetricus",
+  "reichskrise-orbis": "«Wiederhersteller des Erdkreises» nennt sich Aurelian auf dieser Münze",
+  "reichskrise-triumph": "Aurelians Triumphzug mit Zenobia in Ketten, Radierung von 1720"
+ }
+}

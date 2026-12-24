@@ -1,0 +1,96 @@
+{
+ "id": "reichskrise",
+ "title": "Drei Kaiser, ein Reich",
+ "war": "Reichskrise des 3. Jahrhunderts",
+ "dates": "271 n. Chr. – 274 n. Chr.",
+ "briefing": {
+  "headline": "Drei Kaiser, ein Reich",
+  "date": "260 bis 275 (Karte: Frühjahr 271)",
+  "place": "Von Britannien bis Mesopotamien",
+  "facts": [
+   "260 gerät Kaiser Valerian in Gefangenschaft, Gallien macht sich selbständig.",
+   "270 besetzen die Truppen Zenobias von Palmyra Ägypten.",
+   "Bis 274 besiegt Aurelian Goten, Juthungen, Palmyra und Gallien."
+  ],
+  "situation": [
+   "Frühjahr 271: Juthungen stehen in Norditalien, in Gallien ist Tetricus Kaiser, Zenobias Heere rücken nach Kleinasien vor. Goten sowie Alamannen und Juthungen fasst die Karte zu je einer Macht zusammen. Einen gemeinsamen Herrscher hatten sie nicht."
+  ],
+  "sides": [
+   {
+    "id": "rom",
+    "name": "Rom",
+    "leader": "Kaiser Aurelian",
+    "line": "will das zerfallene Reich wieder einen",
+    "human": true,
+    "minor": false,
+    "color": "#b03a2e",
+    "short": "Rom"
+   },
+   {
+    "id": "gallien",
+    "name": "Gallisches Sonderreich",
+    "leader": "Kaiser Tetricus, Nachfolger des ermordeten Victorinus",
+    "line": "eigene Kaiser für Gallien und Britannien",
+    "human": false,
+    "minor": false,
+    "color": "#2b62b8",
+    "short": "Gallien"
+   },
+   {
+    "id": "palmyra",
+    "name": "Palmyra",
+    "leader": "Zenobia für ihren Sohn Vaballathus; Feldherr Zabdas",
+    "line": "die Handelsstadt, die den Osten regiert",
+    "human": false,
+    "minor": false,
+    "color": "#8e4bb0",
+    "short": "Palmyra"
+   },
+   {
+    "id": "sassaniden",
+    "name": "Sassaniden",
+    "leader": "Großkönig Hormizd I.",
+    "line": "Persiens neue Dynastie nach Schapurs Tod",
+    "human": false,
+    "minor": false,
+    "color": "#e3b82e",
+    "short": "Sassaniden"
+   },
+   {
+    "id": "goten",
+    "name": "Goten",
+    "leader": "Cannabaudes",
+    "line": "viele Gruppen zwischen Donau und Don",
+    "human": false,
+    "minor": false,
+    "color": "#2f8f4e",
+    "short": "Goten"
+   },
+   {
+    "id": "germanen",
+    "name": "Alamannen und Juthungen",
+    "leader": "Heerführer ohne überlieferte Namen",
+    "line": "Kriegerverbände, kein gemeinsamer Staat",
+    "human": false,
+    "minor": false,
+    "color": "#73b7e2",
+    "short": "Juthungen"
+   }
+  ]
+ },
+ "closing": [
+  "Bis 274 hatte Aurelian Italien, den Osten und Gallien zurückgewonnen. Dakien gab er auf. 275 ermordeten ihn seine eigenen Offiziere. Zehn Jahre später ordnete Diokletian das Reich neu, und die Mauer in Rom steht zu großen Teilen noch heute."
+ ],
+ "facts": [
+  "Bis ins Frühjahr 272 zeigten Münzen aus Alexandria und Antiochia beide: Aurelian auf der einen Seite, Vaballathus auf der anderen.",
+  "Ein weiterer Kaiser, Domitianus, prägte 271 in Gallien kurz eigene Münzen. Die Karte lässt ihn weg.",
+  "Die «Historia Augusta» erzählt am meisten über Zenobia. Viele ihrer Geschichten und Briefe sind erfunden.",
+  "Das Getreide kam 270 noch nach Rom, als Palmyra Ägypten schon besetzte.",
+  "In Augsburg fand man 1992 einen Altar aus dem Jahr 260. Er feiert einen Sieg über Semnonen oder Juthungen.",
+  "Terwingen und Greutungen heißen die Goten erst in späteren Quellen. Die Karte benutzt die Namen schon für 271.",
+  "Tetricus wurde nicht hingerichtet. Aurelian gab ihm ein Amt in Süditalien.",
+  "274 weihte Aurelian in Rom dem Sonnengott Sol einen großen Tempel.",
+  "Dass Tyras am Schwarzen Meer 271 den Goten gehörte, ist nicht belegt. Es ist eine Vereinfachung der Karte.",
+  "Karawanen aus Palmyra zogen bis an den Persischen Golf. Ihre Führer bekamen in der Stadt Statuen."
+ ]
+}

@@ -1,0 +1,36 @@
+# Historische Bilder: Die Streitenden Reiche (`streitende`)
+
+Neunzehn Bilder, alle auf der Dateiseite bei Wikimedia Commons geprüft (Lizenz, Urheber, Datum) und vor der Auswahl angesehen, 24. Dezember 2026. Aus der Zeit der Streitenden Reiche und des Ersten Kaisers stammen nur Funde: Waffen, Münzen,
+Figuren, die Tigermarke. Bildnisse der Feldherren und Könige gibt es aus ihrer Zeit nicht. Gezeigt werden deshalb spätere Werke (Relief der Han-Zeit, Malerei der Ming- und Qing-Zeit, Holzschnitte von 1785 und Lithografien von 1890 zu einem Roman);
+die Bildunterschriften nennen die Entstehungszeit. Das Plakat zeigt den Ersten Kaiser nach einem Album des 18. Jahrhunderts.
+
+| Stelle | Datei | Was es zeigt | Urheber, Datum | Quelle | Lizenz | Original |
+|---|---|---|---|---|---|---|
+| Szene 1, Satz 2 | `koalition` | Das Heer unter Yans Feldherrn Yue Yi vor den Mauern von Qi, Romanillustration von 1890 | Unbekannter Zeichner, 1890 | <https://commons.wikimedia.org/wiki/File:NJlib-0026095-0008_%E6%9D%B1%E5%91%A8%E5%88%97%E5%9C%8B%E5%BF%97%E4%BA%8C%E5%8D%81%E4%B8%83%E5%8D%B7%E4%B8%80%E7%99%BE%E5%85%AB%E5%9B%9E%E5%9C%96%E4%BA%8C%E5%8D%B7_(%E8%AA%AA%E5%9B%9B%E5%9C%8B%E6%A8%82%E6%AF%85%E6%BB%85%E9%BD%8A).jpg> | PD (Commons: «Public domain») | 2055 × 2860 |
+| Szene 1, Satz 3 | `ochsen` | Tian Dan soll Ochsen mit brennenden Schwänzen gegen Yan getrieben haben, Romanillustration von 1890 | Unbekannter Zeichner, 1890 | <https://commons.wikimedia.org/wiki/File:NJlib-0026095-0008_%E6%9D%B1%E5%91%A8%E5%88%97%E5%9C%8B%E5%BF%97%E4%BA%8C%E5%8D%81%E4%B8%83%E5%8D%B7%E4%B8%80%E7%99%BE%E5%85%AB%E5%9B%9E%E5%9C%96%E4%BA%8C%E5%8D%B7_(%E9%A9%85%E7%81%AB%E7%89%9B%E7%94%B0%E5%96%AE%E7%A0%B4%E7%87%95).jpg> | PD (Commons: «Public domain») | 2050 × 2875 |
+| Szene 2, Satz 1 | `wehr` | Der Min bei Dujiangyan nahe Chengdu, wo ein Statthalter Qins den Fluss teilen ließ, aufgenommen 1991 | Foto: Gary Todd, 1991 | <https://commons.wikimedia.org/wiki/File:Dujiangyan_1991_(10564232506).jpg> | CC0 (Commons: «CC0») | 5184 × 3207 |
+| Szene 2, Satz 4 | `schuetze` | Kniender Schütze aus der Terrakottaarmee, um 210 v. Chr. | Foto: Gary Todd, um 210 v. Chr. | <https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Terracotta_Kneeling_Archer,_Painted_(32529437777).jpg> | CC0 (Commons: «CC0») | 4000 × 6000 |
+| Szene 3, Satz 3 | `krieger` | Kleine Bronzekrieger aus dem Reich Zhao | Foto: Gary Todd, 5. bis 3. Jahrhundert v. Chr. | <https://commons.wikimedia.org/wiki/File:Warring_States_Bronze_Warriors_(9831196065).jpg> | CC0 (Commons: «CC0») | 4700 × 2804 |
+| Szene 4, Satz 2 | `lianpo` | Der Feldherr Lian Po, Holzschnitt aus einem Roman, 1785 | Unbekannter Zeichner, 1785 | <https://commons.wikimedia.org/wiki/File:%E5%BB%89%E9%A0%97.jpg> | PD (Commons: «Public domain») | 1278 × 1588 |
+| Szene 4, Satz 3 | `messer` | Geld in Messerform aus dem Reich Qi, Bronze | Foto: AlexHe34, 5. bis 3. Jahrhundert v. Chr. | <https://commons.wikimedia.org/wiki/File:Bronze_knife-shaped_coins_of_State_of_Qi.jpg> | CC BY-SA 3.0 (Commons: «CC BY-SA 3.0») | 1800 × 1200 |
+| Szene 5, Satz 1 | `baiqi` | Bai Qi, Bildnis aus der Ming-Zeit, mehr als 1600 Jahre nach seinem Tod | Unbekannter chinesischer Maler, Ming-Zeit (1368 bis 1644) | <https://commons.wikimedia.org/wiki/File:%E7%99%BD%E8%B5%B7%E5%83%8F%EF%BC%88%E6%98%8E%E4%BA%BA%E7%BB%98%EF%BC%89.jpg> | PD (Commons: «Public domain») | 1500 × 2005 |
+| Szene 5, Satz 3 | `armbrust` | Armbrust aus Qin: Der Abzug aus Bronze ist alt, das Holz ergänzt | Foto: Gary Todd, 3. Jahrhundert v. Chr. | <https://commons.wikimedia.org/wiki/File:Qin_State_Bronze_Crossbow_Trigger_with_Replica_Bow_(9930726505).jpg> | CC0 (Commons: «CC0») | 4752 × 3168 |
+| Szene 6, Satz 2 | `pingyuan` | Der Fürst von Pingyuan holte für Zhao die Hilfe aus Chu, Romanillustration von 1890 | Unbekannter Zeichner, 1890 | <https://commons.wikimedia.org/wiki/File:NJlib-0026095-0001_%E6%9D%B1%E5%91%A8%E5%88%97%E5%9C%8B%E5%BF%97%E4%BA%8C%E5%8D%81%E4%B8%83%E5%8D%B7%E4%B8%80%E7%99%BE%E5%85%AB%E5%9B%9E%E5%9C%96%E4%BA%8C%E5%8D%B7_(%E5%B9%B3%E5%8E%9F%E5%90%9B).jpg> | PD (Commons: «Public domain») | 2044 × 2833 |
+| Szene 6, Satz 3 | `tiger` | Tigermarke aus Qin: Nur wer beide Hälften vorwies, durfte Truppen bewegen | Foto: Antolavoasio, 4. bis 3. Jahrhundert v. Chr. | <https://commons.wikimedia.org/wiki/File:%E6%9D%9C%E8%99%8E%E7%AC%A6.jpg> | CC BY-SA 4.0 (Commons: «CC BY-SA 4.0») | 2800 × 1816 |
+| Szene 6, Satz 4 | `xinling` | Wuji von Wei, der Fürst Xinling, Romanillustration von 1890 | Unbekannter Zeichner, 1890 | <https://commons.wikimedia.org/wiki/File:NJlib-0026095-0001_%E6%9D%B1%E5%91%A8%E5%88%97%E5%9C%8B%E5%BF%97%E4%BA%8C%E5%8D%81%E4%B8%83%E5%8D%B7%E4%B8%80%E7%99%BE%E5%85%AB%E5%9B%9E%E5%9C%96%E4%BA%8C%E5%8D%B7_(%E4%BF%A1%E9%99%B5%E5%90%9B).jpg> | PD (Commons: «Public domain») | 2131 × 2868 |
+| Szene 7, Satz 2 | `lack` | Lackarbeit aus dem Reich Chu, eine Figur auf einem Fabeltier | Foto: Gary Todd, 4. bis 3. Jahrhundert v. Chr. | <https://commons.wikimedia.org/wiki/File:Warring_States_Lacquered_Figure,_Chu_State_(10162601104).jpg> | CC0 (Commons: «CC0») | 2767 × 4493 |
+| Szene 7, Satz 4 | `zheng` | Ying Zheng, der spätere Erste Kaiser, Holzschnitt aus einem Roman, 1785 | Unbekannter Zeichner, 1785 | <https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E5%A7%8B%E7%9A%87_%E7%B9%A1%E5%83%8F%E6%9D%B1%E5%91%A8%E5%88%97%E5%9C%8B%E5%85%A8%E5%BF%97.jpg> | PD (Commons: «Public domain») | 1164 × 1587 |
+| Szene 8, Satz 2 | `attentat` | Der Dolch steckt in der Säule: Jing Kes Anschlag auf den König, Steinrelief der Han-Zeit | Unbekannter Steinmetz, 2. Jahrhundert | <https://commons.wikimedia.org/wiki/File:Assassination_attempt_on_Qin_Shi_Huang.jpg> | PD (Commons: «Public domain») | 2215 × 985 |
+| Szene 8, Satz 3 | `schwert` | Klinge aus Qin, Bronze, datiert 228 v. Chr. | Foto: Gary Todd, 228 v. Chr. | <https://commons.wikimedia.org/wiki/File:Qin_State_Bronze_Pike_(9930663113).jpg> | CC0 (Commons: «CC0») | 4752 × 3168 |
+| Szene 9, Satz 2 | `kaiser` | Der Erste Kaiser, wie ihn ein Maler des 18. Jahrhunderts sah | Unbekannter chinesischer Maler, zwischen 1700 und 1800 | <https://commons.wikimedia.org/wiki/File:QinShiHuang18thCentury.jpg> | PD (Commons: «Public domain») | 2560 × 3456 |
+| Szene 9, Satz 3 | `reise` | Der Erste Kaiser auf Reisen, Albumblatt des 18. Jahrhunderts | Unbekannter chinesischer Maler, zwischen 1700 und 1800 | <https://commons.wikimedia.org/wiki/File:Qin_Shi_Huang_imperial_tour.jpg> | PD (Commons: «Public domain») | 2112 × 2224 |
+| Szene 9, Satz 4 | `armee` | Die Terrakottaarmee beim Grab des Ersten Kaisers, aufgenommen 2012 | Foto: xiquinhosilva, 2012 | <https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg> | CC BY 2.0 (Commons: «CC BY 2.0») | 3000 × 1987 |
+
+## Angesehen und nicht verwendet
+
+- *NAJDA-附001-0006* (Bai Qi überfällt ein Lager, 1636): Szene eines frei erfundenen Romans über eine andere Zeit.
+- *荊軻* (1785) und der Abzug im Royal Ontario Museum: Das Relief im Film erzählt den Anschlag deutlicher.
+- *20250118 Iron Helmet* (Yan-Xiadu) und *Qin Shihuang Stone Armor Suit*: gute Funde, zu keinem Satz genau passend.
+- *Bronze tiger tally with inscription* (Chu): ein Reisepass für Poststationen, keine Truppenmarke.
+- Karten der Reiche um 260 v. Chr.: moderne Karten, keine historischen Werke.
+- Für die Gräber von Yonglu wurde kein freies Bild gefunden.

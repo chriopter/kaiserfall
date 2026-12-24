@@ -120,7 +120,7 @@ for (const [k, where] of need) {
     if (t === '=') continue;
     if (slots(t) !== slots(k)) wrong.push(`other placeholders (${i ? 'ja' : 'en'}): ${k} -> ${t}`);
     if (i && /\{\d\|/.test(t)) wrong.push(`a plural in Japanese: ${t}`);
-    if (!i && /[äöüß„]|\b(der|das|und|nicht|ein|eine|von|mit)\b/.test(t) && !/Hannibals Übergang|Königsberg|Württemberg|Allgäu|Würzburg|Rhön|Mühlhausen|Dürer|Matthäus|von Waldburg|Böcklin|Kököchin|Toghon Temür|Lützen|Nördlingen|Münster|von Wallenstein|Rolf Müller|Anton Führer|Temüjin|Hülegü|von Bethmann|von Hötzendorf/.test(t)) wrong.push(`German in the English: ${t}`);
+    if (!i && /[äöüß„]|\b(der|das|und|nicht|ein|eine|von|mit)\b/.test(t) && !/Hannibals Übergang|Königsberg|Württemberg|Allgäu|Würzburg|Rhön|Mühlhausen|Dürer|Matthäus|von Waldburg|Böcklin|Kököchin|Toghon Temür|Lützen|Nördlingen|Münster|von Wallenstein|Rolf Müller|Anton Führer|Klaus Bärwinkel|Temüjin|Hülegü|von Bethmann|von Hötzendorf/.test(t)) wrong.push(`German in the English: ${t}`);
   }
 }
 // the films are directed by their sentences, and a voice speaks each of them in one breath (story/voice.js)

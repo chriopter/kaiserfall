@@ -1,0 +1,95 @@
+{
+ "id": "streitende",
+ "title": "Die Streitenden Reiche",
+ "war": "Der Kampf um China",
+ "dates": "260 v. Chr. – 221 v. Chr.",
+ "briefing": {
+  "headline": "Die Streitenden Reiche",
+  "date": "260 bis 221 v. Chr. (Karte: Frühjahr 260 v. Chr.)",
+  "place": "China vom Becken von Chengdu bis Liaodong",
+  "facts": [
+   "260 v. Chr. vernichtet Qin bei Changping das Heer von Zhao.",
+   "257 v. Chr. retten Wei und Chu die belagerte Stadt Handan.",
+   "Zwischen 230 und 221 v. Chr. fallen alle sechs Gegner Qins."
+  ],
+  "situation": [
+   "Frühjahr 260 v. Chr.: Zhao hat das Bergland Shangdang übernommen, das Han an Qin verlieren sollte. Bei Changping treffen beide Heere aufeinander, und die übrigen Reiche warten ab. Auf der Karte sind Wei und Han eine Macht; es waren zwei Reiche."
+  ],
+  "sides": [
+   {
+    "id": "qin",
+    "name": "Qin",
+    "leader": "König Zhaoxiang; Kanzler Fan Ju; die Feldherren Wang He und Bai Qi",
+    "line": "das mächtigste Reich, im Westen",
+    "human": true,
+    "minor": false,
+    "color": "#e3b82e",
+    "short": "Qin"
+   },
+   {
+    "id": "zhao",
+    "name": "Zhao",
+    "leader": "König Xiaocheng; Lian Po, nach ihm Zhao Kuo",
+    "line": "steht Qin bei Changping gegenüber",
+    "human": false,
+    "minor": false,
+    "color": "#2f62b8",
+    "short": "Zhao"
+   },
+   {
+    "id": "chu",
+    "name": "Chu",
+    "leader": "König Kaolie; Kanzler Huang Xie, Fürst Chunshen",
+    "line": "beginnt im Osten neu",
+    "human": false,
+    "minor": false,
+    "color": "#a8322b",
+    "short": "Chu"
+   },
+   {
+    "id": "wei",
+    "name": "Wei und Han",
+    "leader": "König Anxi von Wei und sein Bruder Wuji, Fürst Xinling; König Huanhui von Han",
+    "line": "zwei Reiche zwischen Qin und dem Osten",
+    "human": false,
+    "minor": false,
+    "color": "#d9793a",
+    "short": "Wei und Han"
+   },
+   {
+    "id": "qi",
+    "name": "Qi",
+    "leader": "König Jian und seine Mutter, die Königinwitwe",
+    "line": "hält sich aus den Kriegen heraus",
+    "human": false,
+    "minor": false,
+    "color": "#7b4fae",
+    "short": "Qi"
+   },
+   {
+    "id": "yan",
+    "name": "Yan",
+    "leader": "König Wucheng",
+    "line": "lauert im Norden auf Schwächen Zhaos",
+    "human": false,
+    "minor": false,
+    "color": "#2f8f5b",
+    "short": "Yan"
+   }
+  ]
+ },
+ "closing": [
+  "Nach Changping war kein einzelnes Reich Qin mehr gewachsen. Zwischen 230 und 221 v. Chr. fielen Han, Zhao, Wei, Chu, Yan und Qi. Der König von Qin nannte sich Erster Kaiser und starb 210 v. Chr. Sein Reich zerbrach wenige Jahre später in Aufständen; 202 v. Chr. begann die Han-Dynastie, die China vier Jahrhunderte lang prägte."
+ ],
+ "facts": [
+  "Der Chronist Sima Qian schrieb um 100 v. Chr., mehr als 150 Jahre nach Changping. Fast alles über den Krieg stammt von ihm.",
+  "Eine Tigermarke bestand aus zwei Hälften: Eine behielt der König, die andere hatte der Feldherr. Erst beide zusammen galten als Befehl.",
+  "Bezahlt wurde je nach Reich mit Münzen in der Form von Messern oder Spaten. Erst der Erste Kaiser führte überall runde Münzen ein.",
+  "Dingtao gehörte Qin, obwohl es weit im Osten lag. Es war das Lehen des Kanzlers Wei Ran gewesen.",
+  "Holzstege an den Felswänden führten durch das Qinling-Gebirge nach Shu. Der Chronist rühmt tausend Li solcher Straßen.",
+  "Der Gelbe Fluss floss damals anders als heute: Er mündete weiter nördlich ins Meer. Die Karte zeigt den alten Lauf.",
+  "Qianzhong beginnt auf der Karte unabhängig. Wahrscheinlich gehörte es 260 v. Chr. zu Chu.",
+  "Linzi, die Hauptstadt von Qi, soll siebzigtausend Haushalte gezählt haben. Die Zahl steht in einer Rede und ist kaum zu prüfen.",
+  "Ob die Gefangenen von Changping lebendig begraben wurden, ist umstritten. Viele Skelette aus Yonglu zeigen Spuren von Waffen."
+ ]
+}

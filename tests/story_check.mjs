@@ -151,7 +151,7 @@ check(pick([v('Google Deutsch', 'de-DE', false), v('Microsoft Katja Online (Natu
   done('film: words');
 
   const { timeline, locate, clock, REST, TURN } = await import('../web/static/story/timeline.js');
-  for (const { id } of FILMS) for (const book of [...(existsSync(file(id + '/voice/de.json')) ? [json(id + '/voice/de.json')] : []), null]) {      // (a film not recorded yet: === the narrator === says so)
+  for (const { id } of FILMS) for (const book of [...(existsSync(file(id + '/voice/de.json')) && !json(id + '/voice/de.json').partial ? [json(id + '/voice/de.json')] : []), null]) {      // (a film not recorded yet: === the narrator === says so)
     const film = json(id + '/film.json'), plan = timeline(film.scenes, 'de', json(id + '/direction.json').say, book), at = id + (book ? ', recorded' : ', read'), lines = plan.scenes.flatMap(z => z.lines);
     check(plan.scenes.length === film.scenes.length && plan.scenes[0].at === 0 && plan.scenes.every((z, i) => z.end === (plan.scenes[i + 1]?.at ?? plan.total)), at + ': the scenes follow each other without a hole');
     check(lines.every(l => l.len > 1 && l.len < 25 && l.words[0].sec === 0 && l.words.every((w, k) => w.sec < l.len && (!k || w.sec > l.words[k - 1].sec))), at + ': the words of every sentence in their order, within it');

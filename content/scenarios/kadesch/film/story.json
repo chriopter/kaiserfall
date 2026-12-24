@@ -1,0 +1,96 @@
+{
+ "id": "kadesch",
+ "title": "Die Schlacht von Kadesch",
+ "war": "Krieg um Syrien",
+ "dates": "1274 v. Chr. – 1259 v. Chr.",
+ "briefing": {
+  "headline": "Die Schlacht von Kadesch",
+  "date": "um 1290 bis 1246 v. Chr. (Karte: Mai 1274 v. Chr.)",
+  "place": "Vom Nil über die Levante bis Anatolien und Mesopotamien",
+  "facts": [
+   "Um 1275 v. Chr. wechselt Amurru von Hatti zu Ägypten.",
+   "Im Mai 1274 v. Chr. überfallen hethitische Streitwagen das Heer Ramses' II. bei Kadesch.",
+   "Um 1259 v. Chr. schließen beide Reiche Frieden, der Vertrag ist erhalten."
+  ],
+  "situation": [
+   "Mai 1274 v. Chr.: Ramses II. steht mit vier Divisionen südlich von Kadesch, Muwatalli II. wartet verborgen mit seinen Verbündeten. „Kusch und Irem“ als Macht ist eine Freiheit der Karte, Nubien war ägyptische Provinz."
+  ],
+  "sides": [
+   {
+    "id": "aegypten",
+    "name": "Ägypten",
+    "leader": "Pharao Ramses II.",
+    "line": "will Syrien zurück, das der Vater verlor",
+    "human": true,
+    "minor": false,
+    "color": "#e3b82e",
+    "short": "Ägypten"
+   },
+   {
+    "id": "hatti",
+    "name": "Hatti",
+    "leader": "Großkönig Muwatalli II.; sein Bruder Hattusili im Norden",
+    "line": "Reich der Hethiter mit vielen Verbündeten",
+    "human": false,
+    "minor": false,
+    "color": "#b03a2e",
+    "short": "Hatti"
+   },
+   {
+    "id": "assyrien",
+    "name": "Assyrien",
+    "leader": "König Adad-nirari I.",
+    "line": "aufsteigende Macht am Tigris",
+    "human": false,
+    "minor": false,
+    "color": "#2f8f4e",
+    "short": "Assyrien"
+   },
+   {
+    "id": "babylonien",
+    "name": "Babylonien",
+    "leader": "König Kadaschman-Turgu aus dem Haus der Kassiten",
+    "line": "altes Land zwischen Assyrien und dem Golf",
+    "human": false,
+    "minor": false,
+    "color": "#2b62b8",
+    "short": "Babylonien"
+   },
+   {
+    "id": "achijawa",
+    "name": "Achijawa",
+    "leader": "Der Großkönig von Achijawa, in den Texten ohne Namen",
+    "line": "die Welt von Mykene, zu Schiff in Kleinasien",
+    "human": false,
+    "minor": false,
+    "color": "#73b7e2",
+    "short": "Achijawa"
+   },
+   {
+    "id": "irem",
+    "name": "Kusch und Irem",
+    "leader": "Aufständische Fürsten in Nubien, ihre Namen sind nicht überliefert",
+    "line": "Aufstand am oberen Nil, von der Karte vorverlegt",
+    "human": false,
+    "minor": false,
+    "color": "#7a4fb0",
+    "short": "Kusch und Irem"
+   }
+  ]
+ },
+ "closing": [
+  "Bei Kadesch siegte niemand. Ramses rettete sein Heer, Hatti behielt die Stadt und gewann Amurru zurück. Nach fünfzehn weiteren Jahren Streit schlossen beide um 1259 v. Chr. Frieden. Der Vertrag ist in Keilschrift und in Hieroglyphen erhalten."
+ ],
+ "facts": [
+  "Der Bericht über die Schlacht steht an mehreren Tempeln Ägyptens, das sogenannte Poem und das Bulletin. Kein Feldzug jener Zeit ist besser bezeugt.",
+  "Alle ausführlichen Berichte stammen von Ägypten. Hethitische Texte nennen den Ausgang nur kurz.",
+  "Die Jahreszahl 1274 v. Chr. folgt der heute üblichen Zeitrechnung für Ägypten. Andere Ansätze liegen einige Jahre früher.",
+  "Tarhuntascha war Muwatallis Hauptstadt. Wo sie lag, ist bis heute unbekannt.",
+  "Hattusili ließ aufschreiben, warum er seinen Neffen stürzte. Der Text gilt als eine der ältesten Rechtfertigungen eines Herrschers.",
+  "Hattusilis Frau Puducheba war Priesterin und führte ihren eigenen Briefwechsel mit dem Hof Ägyptens.",
+  "Vor der Küste Lykiens sank im 14. Jahrhundert v. Chr. ein Schiff mit rund zehn Tonnen Kupfer. Das Wrack von Uluburun zeigt, was damals gehandelt wurde.",
+  "Kanaans Fürsten zahlten Ägypten Tribut. Auf der Karte beginnen viele von ihnen unabhängig, das ist eine Vereinfachung.",
+  "Die Kaskäer in den Bergen am Schwarzen Meer hatten keinen gemeinsamen König. Hatti kämpfte über Jahrhunderte mit ihnen.",
+  "Die Karte rechnet auch die Oasen Charga und Dachla zu den Aufständischen. Belegt ist das nicht."
+ ]
+}

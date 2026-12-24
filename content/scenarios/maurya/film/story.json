@@ -1,0 +1,86 @@
+{
+ "id": "maurya",
+ "title": "Chandragupta und Seleukos",
+ "war": "Krieg zwischen Seleukos und Chandragupta",
+ "dates": "305 v. Chr. – 303 v. Chr.",
+ "briefing": {
+  "headline": "Chandragupta und Seleukos",
+  "date": "326 bis 261 v. Chr. (Karte: 305 v. Chr.)",
+  "place": "Indien vom Oxus bis Taprobane",
+  "facts": [
+   "326 v. Chr. zieht Alexander über den Indus, nach seinem Tod zerfällt dort seine Herrschaft.",
+   "Chandragupta stürzt die Nanda in Pataliputra und gewinnt den Punjab.",
+   "Um 303 v. Chr. tauscht Seleukos Land westlich des Indus gegen 500 Kriegselefanten."
+  ],
+  "situation": [
+   "305 v. Chr.: Seleukos hält Baktrien, Arachosien und den Osten Irans. Chandragupta herrscht über Punjab und Ganges. Im Süden stehen Kalinga, die Andhra und die Reiche der Tamilen. Wer wie viel Land westlich des Indus bekam, ist bis heute umstritten."
+  ],
+  "sides": [
+   {
+    "id": "maurya",
+    "name": "Maurya",
+    "leader": "Chandragupta Maurya, nach der Überlieferung mit seinem Berater Chanakya",
+    "line": "das erste Großreich zwischen Indus und Ganges",
+    "human": true,
+    "minor": false,
+    "color": "#e3862e",
+    "short": "Maurya"
+   },
+   {
+    "id": "seleukos",
+    "name": "Reich des Seleukos",
+    "leader": "König Seleukos I. Nikator",
+    "line": "Alexanders Erbe im Osten",
+    "human": false,
+    "minor": false,
+    "color": "#2b62b8",
+    "short": "Seleukos"
+   },
+   {
+    "id": "kalinga",
+    "name": "Kalinga",
+    "leader": "Der König der Kalinga, sein Name ist nicht überliefert",
+    "line": "Königreich am Golf von Bengalen",
+    "human": false,
+    "minor": false,
+    "color": "#b03a2e",
+    "short": "Kalinga"
+   },
+   {
+    "id": "andhra",
+    "name": "Andhra",
+    "leader": "Der König der Andhra, sein Name ist nicht überliefert",
+    "line": "dreißig befestigte Städte im Dekkan",
+    "human": false,
+    "minor": false,
+    "color": "#2f8f4e",
+    "short": "Andhra"
+   },
+   {
+    "id": "tamil",
+    "name": "Pandya, Chola und Chera",
+    "leader": "Die Pandya in Madurai; Megasthenes erzählt von einer Königin Pandaia",
+    "line": "drei Reiche im Süden, hier eine Macht",
+    "human": false,
+    "minor": false,
+    "color": "#8e4bb0",
+    "short": "Tamilen"
+   }
+  ]
+ },
+ "closing": [
+  "Um 303 v. Chr. tauschten Seleukos und Chandragupta Land gegen 500 Elefanten. Die Tiere halfen Seleukos 301 bei Ipsos zum Sieg. Das Reich der Maurya reichte unter Ashoka von Kandahar bis Kalinga und zerfiel um 185 v. Chr."
+ ],
+ "facts": [
+  "Bei den Griechen heißt Chandragupta Sandrokottos. Erst 1793 erkannte William Jones, dass beide derselbe sind.",
+  "Plutarch erzählt, der junge Chandragupta habe Alexander selbst gesehen. Prüfen lässt sich das nicht.",
+  "Chanakya, der kluge Berater, kommt nur in späteren indischen Texten vor. Das Arthashastra ist in seiner heutigen Form jünger als Chandragupta.",
+  "Seleukos ließ Münzen mit Elefanten prägen. Seine Gegner nannten ihn spöttisch Elefantenherrn.",
+  "Das Buch des Megasthenes über Indien ist verloren. Erhalten sind nur Zitate bei späteren Autoren.",
+  "Eine Inschrift bei Girnar in Gujarat nennt einen Stausee, den ein Statthalter Chandraguptas bauen ließ. Sie entstand rund 450 Jahre später.",
+  "Nach der Überlieferung der Jaina legte Chandragupta die Krone nieder und fastete sich im Süden zu Tode. Die Texte dazu sind viel jünger.",
+  "Dass Tosali und Dhanyakataka schon 305 Hauptorte waren, ist eine Annahme der Karte. Belegt sind sie erst später.",
+  "Die Königsstraße von Taxila nach Pataliputra wurde schon in der Antike vermessen. Plinius nennt die Entfernungen.",
+  "Pushkalavati westlich des Indus gehört auf der Karte schon zu Maurya. Vielleicht war es 305 noch bei Seleukos."
+ ]
+}

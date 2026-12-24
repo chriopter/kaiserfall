@@ -1,0 +1,151 @@
+{
+ "title": "Chandragupta und Seleukos",
+ "subtitle": "Der Kampf um den Indus, 326 bis 261 v. Chr.",
+ "scenes": [
+  {
+   "title": "Alexander am Indus",
+   "place": "Punjab und Sindh",
+   "date": "326 – 325 v. Chr.",
+   "sentences": [
+    "326 v. Chr. überschreitet Alexander der Große den Indus. Die Stadt Taxila öffnet ihm die Tore.",
+    "Am Hydaspes schlägt er König Poros, dessen Kriegselefanten sein Heer schwer treffen.",
+    "Am Hyphasis weigern sich die Soldaten weiterzuziehen. Alexander kehrt um.",
+    "Auf dem Weg zum Meer lässt er in Sindh Städte zerstören und ihre Bewohner versklaven."
+   ]
+  },
+  {
+   "title": "Der Aufstieg Chandraguptas",
+   "place": "Punjab und Magadha",
+   "date": "323 – um 305 v. Chr.",
+   "sentences": [
+    "323 stirbt Alexander in Babylon. Seine Statthalter am Indus werden getötet oder ziehen ab.",
+    "In diese Lücke tritt ein junger Mann, dessen Herkunft jede Quelle anders erzählt: Chandragupta Maurya.",
+    "Er stürzt die Dynastie der Nanda, die von Pataliputra aus die Ebene des Ganges beherrscht.",
+    "Auch den Punjab gewinnt er. Was zuerst kam und in welchem Jahr, ist umstritten.",
+    "Ein römischer Autor schreibt, er habe Indien befreit und die Befreiten dann selbst unterdrückt."
+   ]
+  },
+  {
+   "title": "Der König des Ostens",
+   "place": "Baktrien und Arachosien",
+   "date": "312 – 305 v. Chr.",
+   "sentences": [
+    "Alexanders Feldherren kämpfen um sein Erbe. Einer von ihnen, Seleukos, gewinnt 312 Babylon.",
+    "Von dort unterwirft er in wenigen Jahren den Iran und Baktrien.",
+    "Um 305 nimmt er den Königstitel an. Man nennt ihn Nikator, den Sieger.",
+    "Nun will er auch die indischen Provinzen Alexanders zurück."
+   ]
+  },
+  {
+   "title": "Indien im Jahr 305",
+   "place": "Vom Oxus bis Taprobane",
+   "date": "305 v. Chr.",
+   "sentences": [
+    "Hier beginnt die Karte: Seleukos kommt aus Baktrien, Chandragupta hält Punjab und Ganges.",
+    "Im Osten liegt Kalinga. Ein griechischer Bericht gibt seinem König 60 000 Mann und 700 Elefanten.",
+    "Weiter südlich liegen die Städte der Andhra und die Reiche der Pandya, Chola und Chera.",
+    "Die Karte fasst diese drei zu einer Macht zusammen. Für den Süden gibt es aus diesem Jahr kaum Belege."
+   ]
+  },
+  {
+   "title": "Der Übergang über den Indus",
+   "place": "Am Indus",
+   "date": "305 – 303 v. Chr.",
+   "sentences": [
+    "Seleukos überschreitet den Indus und führt Krieg gegen Chandragupta.",
+    "Mehr als diesen einen Satz verrät der antike Bericht kaum.",
+    "Ob es eine große Schlacht gab, ist unbekannt. Indische Quellen erwähnen den Krieg nicht.",
+    "Kein antiker Autor nennt einen klaren Sieger."
+   ]
+  },
+  {
+   "title": "Land gegen Elefanten",
+   "place": "Zwischen Indus und Hindukusch",
+   "date": "um 303 v. Chr.",
+   "sentences": [
+    "Um 303 schließen beide Könige Frieden. Seleukos gibt Land westlich des Indus ab.",
+    "Dafür bekommt er 500 Kriegselefanten.",
+    "Wie viel Land es war, ist umstritten. Gandhara und das Gebiet um Kabul gelten vielen als sicher.",
+    "Bei Arachosien um Kandahar und bei Herat gehen die Meinungen auseinander.",
+    "Auch eine Heirat wird vereinbart. Wer wen heiratete, sagt keine Quelle eindeutig."
+   ]
+  },
+  {
+   "title": "Die Elefanten von Ipsos",
+   "place": "Der Westen und Pataliputra",
+   "date": "301 – um 297 v. Chr.",
+   "sentences": [
+    "Seleukos führt die Elefanten bis nach Kleinasien, weit jenseits dieser Karte.",
+    "301 entscheiden sie bei Ipsos die größte Schlacht der Nachfolger Alexanders. Antigonos fällt, Seleukos gewinnt Syrien.",
+    "Sein Gesandter Megasthenes besucht Chandraguptas Hof und beschreibt Pataliputra.",
+    "Die Stadt schützt eine Mauer aus Holz mit 570 Türmen und 64 Toren.",
+    "Reste mächtiger Holzbalken haben Ausgräber dort wirklich gefunden."
+   ]
+  },
+  {
+   "title": "Ashoka und Kalinga",
+   "place": "Kalinga und das Reich der Maurya",
+   "date": "um 297 – 261 v. Chr.",
+   "sentences": [
+    "Auf Chandragupta folgen sein Sohn Bindusara und sein Enkel Ashoka.",
+    "Um 261 erobert Ashoka Kalinga. Nach seiner eigenen Inschrift werden 100 000 Menschen getötet und 150 000 verschleppt.",
+    "Im selben Text spricht er von Reue. Künftig will er durch Recht und Milde siegen.",
+    "Seine Edikte stehen von Kalinga bis Kandahar in Stein, dort auch auf Griechisch.",
+    "Seleukiden und Maurya blieben Nachbarn und tauschten Gesandte."
+   ]
+  }
+ ],
+ "names": {
+  "taxila": "Taxila",
+  "hydaspes": "Schlacht am Hydaspes",
+  "hyphasis": "Hyphasis (Umkehr)",
+  "alor": "Alor",
+  "patala": "Patala",
+  "indus": "Indus (Fluss)",
+  "punjab": "Punjab",
+  "pataliputra": "Pataliputra",
+  "nanda": "Reich der Nanda",
+  "magadha": "Magadha",
+  "ganges": "Ganges (Fluss)",
+  "kandahar": "Kandahar (Alexandria in Arachosien)",
+  "baktra": "Baktra",
+  "marakanda": "Marakanda",
+  "baktrien": "Baktrien",
+  "arachosien": "Arachosien",
+  "hindukusch": "Hindukusch (Gebirge)",
+  "tosali": "Tosali",
+  "dhanyakataka": "Dhanyakataka",
+  "madurai": "Madurai",
+  "anuradhapura": "Anuradhapura",
+  "seleukos": "Reich des Seleukos",
+  "maurya": "Maurya",
+  "kalinga": "Kalinga",
+  "andhra": "Andhra",
+  "tamil": "Pandya, Chola und Chera",
+  "indusuebergang": "Übergang über den Indus (Ort unbekannt)",
+  "kabul": "Kabul",
+  "herat": "Herat",
+  "gandhara": "Gandhara",
+  "girnar": "Girnar (Felsedikt)"
+ },
+ "pictures": {
+  "maurya-anhaenger": "Goldener Ohrschmuck aus Taxila, 4. Jahrhundert v. Chr.",
+  "maurya-poros": "Makedonen gegen Kriegselefanten am Hydaspes, Zeichnung von 1899",
+  "maurya-sieg": "Ein Reiter verfolgt einen Kriegselefanten, Münze wohl noch aus Alexanders Zeit",
+  "maurya-loo": "Der verwundete Poros vor Alexander, Gemälde um 1738",
+  "maurya-kapitell": "Steinernes Kapitell aus Pataliputra, 1895 ausgegraben",
+  "maurya-silber": "Gestempelte Silbermünze der Maurya, wohl unter Chandraguptas Sohn geprägt",
+  "maurya-seleukos": "Seleukos, römische Bronze nach einem älteren Bildnis",
+  "maurya-tetradrachme": "Kopf mit Helm und Pantherfell auf einer Münze des Seleukos, wohl er selbst",
+  "maurya-holzschnitt": "Indischer Kriegselefant, wie ihn sich ein Basler Buch von 1550 vorstellte",
+  "maurya-chaiber": "Eingang des Chaiberpasses zwischen Kabul und Indus, Lithografie von 1843",
+  "maurya-adam": "Kriegselefant im Kampf, Lithografie von Victor Adam, 19. Jahrhundert",
+  "maurya-kandahar": "Der Felsen Chilzina beim alten Kandahar, fotografiert um 1881",
+  "maurya-myrina": "Kriegselefant mit Turm, griechische Tonfigur aus Myrina in Kleinasien, jünger als Ipsos",
+  "maurya-rad": "Speichenrad aus der Grabung Bulandi Bagh in Pataliputra",
+  "maurya-plan": "Plan der Ruinen von Pataliputra, dem heutigen Patna, 1903",
+  "maurya-dhauli": "Der Elefant über Ashokas Inschrift in Dhauli in Kalinga",
+  "maurya-khalsi": "Ashokas Felsedikt von Khalsi mit den Namen griechischer Könige, Abschrift von 1871",
+  "maurya-loewen": "Löwenkapitell einer Säule Ashokas in Sarnath, heute Wappen Indiens"
+ }
+}

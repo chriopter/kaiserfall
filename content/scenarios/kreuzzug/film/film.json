@@ -1,0 +1,153 @@
+{
+ "title": "Der Dritte Kreuzzug",
+ "subtitle": "Saladin, Barbarossa, Richard und Philipp, 1187 bis 1193",
+ "scenes": [
+  {
+   "title": "Hattin und Jerusalem",
+   "place": "Galiläa und Jerusalem",
+   "date": "1187 – 1188",
+   "sentences": [
+    "Am 4. Juli 1187 vernichtet Sultan Saladin bei Hattin das Heer des Königreichs Jerusalem.",
+    "König Guido gerät in Gefangenschaft, und am 2. Oktober ergibt sich Jerusalem.",
+    "Wer sich nicht freikaufen kann, hofft auf Gnade: Tausende lässt Saladin ziehen, Tausende werden versklavt.",
+    "Den Kreuzfahrern bleiben nur Tyrus, Tripolis, Antiochia und einige Burgen."
+   ]
+  },
+  {
+   "title": "Drei Herrscher nehmen das Kreuz",
+   "place": "Westeuropa und Balkan",
+   "date": "1188 – 1190",
+   "sentences": [
+    "Kaiser Friedrich Barbarossa, Philipp II. von Frankreich und Richard von England wollen Jerusalem zurückerobern.",
+    "Bei Richards Krönung im September 1189 überfällt eine Menge die Juden Londons und verbrennt ihre Häuser.",
+    "In York suchen die Juden im März 1190 in der Burg Schutz: Viele töten einander, die Übrigen werden erschlagen.",
+    "Barbarossa ist da längst unterwegs. Er hat den Landweg gewählt und zieht im Sommer 1189 über den Balkan."
+   ]
+  },
+  {
+   "title": "Krieg in Thrakien",
+   "place": "Philippopolis und Adrianopel",
+   "date": "August 1189 – Februar 1190",
+   "sentences": [
+    "Der byzantinische Kaiser Isaak II. fürchtet um Konstantinopel und hält Barbarossas Gesandte fest.",
+    "Das Kreuzheer besetzt darauf Philippopolis und am 22. November Adrianopel.",
+    "Bei der Erstürmung von Didymoteichon tötet es nach eigenem Bericht mehr als 1500 Menschen.",
+    "Isaak verhandelt mit Saladin, sagt aber im Februar 1190 auch Barbarossa Schiffe für die Überfahrt zu.",
+    "Die Karte zeigt Byzanz und Saladin als Verbündete: Das ist umstritten und trägt nach Februar 1190 kaum noch."
+   ]
+  },
+  {
+   "title": "Belagerer unter Belagerung",
+   "place": "Akkon",
+   "date": "August 1189 – Frühjahr 1190",
+   "sentences": [
+    "Ende August 1189 beginnt König Guido, wieder frei, mit einem kleinen Heer die Belagerung Akkons.",
+    "Saladin zieht heran und schließt nun seinerseits die Belagerer ein.",
+    "Am 4. Oktober scheitert ihr Angriff auf sein Lager, danach verschanzen sie sich hinter einem Graben.",
+    "Im Dezember 1189 beginnt die Karte. Richard und Philipp spielen dort schon mit, obwohl beide noch im Westen sind.",
+    "Im Winter bringt eine ägyptische Flotte fünfzig Schiffe in den Hafen der Stadt."
+   ]
+  },
+  {
+   "title": "Barbarossas letzter Marsch",
+   "place": "Anatolien",
+   "date": "März 1190 – Januar 1191",
+   "sentences": [
+    "Ende März 1190 setzt Barbarossas Heer bei Gallipoli nach Asien über.",
+    "Der Sultan der Rum-Seldschuken hat freien Durchzug versprochen, doch sein Sohn und turkmenische Reiter greifen an.",
+    "Am 18. Mai erstürmt das Kreuzheer die Hauptstadt Ikonion.",
+    "Am 10. Juni 1190 ertrinkt der Kaiser im Fluss Saleph. Ob er baden oder ans andere Ufer schwimmen wollte, ist unklar.",
+    "Sein Sohn Friedrich führt nur einen Rest des Heeres nach Akkon und stirbt dort im Januar 1191."
+   ]
+  },
+  {
+   "title": "Der Fall Akkons",
+   "place": "Zypern und Akkon",
+   "date": "Winter 1190 – August 1191",
+   "sentences": [
+    "Im Winter 1190 töten Hunger und Seuchen vor Akkon auf beiden Seiten.",
+    "Im April 1191 landet Philipp. Richard erobert unterwegs Zypern und trifft am 8. Juni ein.",
+    "Am 12. Juli ergibt sich die Stadt, und bald darauf reist Philipp nach Hause.",
+    "Am 20. August lässt Richard die muslimischen Gefangenen töten, weil Saladin die Bedingungen nicht rechtzeitig erfüllt habe.",
+    "Die Quellen nennen 2700 bis 5000 Tote. Auch Saladin lässt danach christliche Gefangene hinrichten."
+   ]
+  },
+  {
+   "title": "Zweimal vor Jerusalem",
+   "place": "Arsuf, Askalon, Beit Nuba",
+   "date": "September 1191 – Sommer 1192",
+   "sentences": [
+    "Richard zieht die Küste entlang nach Süden und siegt am 7. September 1191 bei Arsuf.",
+    "Saladin lässt Askalon schleifen, damit es den Kreuzfahrern nicht als Stützpunkt gegen Ägypten dient.",
+    "Im Januar 1192 steht das Kreuzheer in Beit Nuba, kurz vor Jerusalem, und kehrt bei Regen und Sturm um.",
+    "Im April ermorden Assassinen Konrad von Montferrat, den eben gewählten König. Wer sie schickte, ist unbekannt.",
+    "Im Sommer kommt das Heer noch einmal nach Beit Nuba und verzichtet wieder auf den Angriff."
+   ]
+  },
+  {
+   "title": "Ein Vertrag ohne Sieger",
+   "place": "Jaffa, Jerusalem, Damaskus",
+   "date": "August 1192 – März 1193",
+   "sentences": [
+    "Saladin nimmt die Stadt Jaffa ein, doch Anfang August 1192 erobert Richard sie zurück.",
+    "Am 2. September schließen beide Seiten einen Vertrag auf drei Jahre.",
+    "Die Kreuzfahrer behalten die Küste von Akkon bis Jaffa. Jerusalem bleibt bei Saladin, christliche Pilger dürfen es besuchen.",
+    "Richard reist im Oktober ab, und am 4. März 1193 stirbt Saladin in Damaskus.",
+    "Der Kreuzzug hat sein Ziel verfehlt, doch an der Küste besteht das Königreich Jerusalem weiter."
+   ]
+  }
+ ],
+ "names": {
+  "hattin": "Hattin",
+  "jerusalem": "Jerusalem",
+  "akkon": "Akkon",
+  "tyrus": "Tyrus",
+  "tripolis": "Tripolis",
+  "antiochia": "Antiochia",
+  "damaskus": "Damaskus",
+  "krak": "Krak des Chevaliers",
+  "konstantinopel": "Konstantinopel",
+  "adrianopel": "Adrianopel",
+  "philippopolis": "Philippopolis",
+  "didymoteichon": "Didymoteichon",
+  "nisch": "Nisch",
+  "gallipoli": "Gallipoli",
+  "philadelphia": "Philadelphia",
+  "philomelion": "Philomelion",
+  "ikonion": "Ikonion",
+  "saleph": "Saleph",
+  "alexandria": "Alexandria",
+  "limassol": "Limassol",
+  "arsuf": "Arsuf",
+  "askalon": "Askalon",
+  "beitnuba": "Beit Nuba",
+  "jaffa": "Jaffa",
+  "kgr": "KÖNIGREICH JERUSALEM",
+  "byzanzreich": "BYZANTINISCHES REICH",
+  "rum": "RUM-SELDSCHUKEN",
+  "zypern": "Zypern",
+  "saladinreich": "SALADINS REICH"
+ },
+ "pictures": {
+  "kreuzzug-hattin": "Saladin entreißt König Guido bei Hattin das Heilige Kreuz, Zeichnung von Matthew Paris, um 1250",
+  "kreuzzug-gefangene": "Saladins Reiter treiben Gefangene und Vieh fort, Buchmalerei aus Akkon, 13. Jahrhundert",
+  "kreuzzug-krak": "Die Kreuzritterburg Krak des Chevaliers in Syrien, Aufnahme von 2010",
+  "kreuzzug-kreuznahme": "Philipp II. und Richards Vater Heinrich II. nehmen 1188 das Kreuz, Pariser Buchmalerei, um 1335",
+  "kreuzzug-kroenung": "Richards Krönung 1189, daneben ein brennender Turm in Gisors, Pariser Buchmalerei, um 1335",
+  "kreuzzug-york": "Clifford’s Tower in York: Er steht, wo 1190 der hölzerne Burgturm brannte, Aufnahme von 2014",
+  "kreuzzug-wald": "Barbarossas Leute bahnen sich in Ungarn einen Weg durch den Wald, Buchmalerei, um 1196",
+  "kreuzzug-barbarossa": "Kaiser Friedrich Barbarossa als Kreuzfahrer, Widmungsbild einer Handschrift von 1188",
+  "kreuzzug-saladin": "Sultan Saladin, wie ihn ein Florentiner Maler des 16. Jahrhunderts sah",
+  "kreuzzug-armee": "Saladins Heer, wie es ein Pariser Buchmaler 1337 malte",
+  "kreuzzug-flotte": "Seegefecht vor Akkon 1190, Holzstich nach William Heysham Overend, um 1877",
+  "kreuzzug-rum": "Thronszene auf einer Fliese aus dem Palast Kılıç Arslans II. in Konya, 12. Jahrhundert",
+  "kreuzzug-tod": "Barbarossa ertrinkt im Saleph, Sächsische Weltchronik, spätes 13. Jahrhundert",
+  "kreuzzug-zypern": "Richard auf See, Pariser Buchmalerei von 1337",
+  "kreuzzug-schluessel": "Philipp und Richard erhalten 1191 die Schlüssel Akkons, Pariser Buchmalerei, um 1378",
+  "kreuzzug-massaker": "Die Hinrichtung der Gefangenen vor Akkon, Buchmalerei von Jean Colombe, um 1474",
+  "kreuzzug-arsuf": "Éloi Firmin Féron: Die Schlacht bei Arsuf, 1843",
+  "kreuzzug-beitnuba": "Richard erreicht Beit Nuba, Pariser Buchmalerei von 1337",
+  "kreuzzug-fliesen": "Richard und Saladin im Zweikampf, den es nie gab: Fliesen aus der Abtei Chertsey, um 1255",
+  "kreuzzug-trauer": "Klagende Frauen auf einer Münze aus Mardin von 1193, wohl zur Trauer um Saladin"
+ }
+}

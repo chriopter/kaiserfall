@@ -1,0 +1,95 @@
+{
+ "id": "alexander",
+ "title": "Alexanders Zug",
+ "war": "Der Zug gegen Persien",
+ "dates": "334 v. Chr. – 323 v. Chr.",
+ "briefing": {
+  "headline": "Alexanders Zug",
+  "date": "334 bis 323 v. Chr. (Karte: Sommer 334 v. Chr.)",
+  "place": "Von Griechenland und Ägypten bis zum Pandschab",
+  "facts": [
+   "333 v. Chr. schlägt Alexander Dareios III. bei Issos, 331 v. Chr. bei Gaugamela.",
+   "330 v. Chr. tötet Bessos seinen König und nennt sich selbst Großkönig.",
+   "326 v. Chr. kehrt das Heer am Hyphasis um, 323 v. Chr. stirbt Alexander."
+  ],
+  "situation": [
+   "Sommer 334 v. Chr.: Alexander hat am Granikos gesiegt, Sardes hat sich ergeben. Memnon sammelt Schiffe und Söldner an der Küste, und Dareios III. ruft sein Heer erst zusammen. Das Perserreich ist auf der Karte in vier Mächte geteilt; in Wahrheit war es ein Staat."
+  ],
+  "sides": [
+   {
+    "id": "makedonien",
+    "name": "Makedonien",
+    "leader": "König Alexander III.; Antipater in Pella; Parmenion",
+    "line": "steht mit seinem Heer in Sardes",
+    "human": true,
+    "minor": false,
+    "color": "#2f62b8",
+    "short": "Makedonien"
+   },
+   {
+    "id": "flotte",
+    "name": "Memnon und Sparta",
+    "leader": "Memnon von Rhodos; König Agis III. von Sparta",
+    "line": "will den Krieg nach Griechenland tragen",
+    "human": false,
+    "minor": false,
+    "color": "#2f8f8b",
+    "short": "Memnon"
+   },
+   {
+    "id": "dareios",
+    "name": "Dareios III.",
+    "leader": "Großkönig Dareios III.",
+    "line": "hält Babylon, Susa und Persepolis",
+    "human": false,
+    "minor": false,
+    "color": "#7b4fae",
+    "short": "Dareios III."
+   },
+   {
+    "id": "aegypten",
+    "name": "Satrapie Ägypten",
+    "leader": "Satrap Sabakes; nach ihm Mazakes; Batis in Gaza",
+    "line": "Nil und Landbrücke nach Asien",
+    "human": false,
+    "minor": false,
+    "color": "#d9a52c",
+    "short": "Ägypten"
+   },
+   {
+    "id": "bessos",
+    "name": "Bessos und der Osten",
+    "leader": "Bessos, Satrap von Baktrien; Barsaentes; Satibarzanes; Spitamenes",
+    "line": "Baktrien und der weite Osten",
+    "human": false,
+    "minor": false,
+    "color": "#a8322b",
+    "short": "Bessos"
+   },
+   {
+    "id": "poros",
+    "name": "Poros und der Pandschab",
+    "leader": "König Poros; Abisares",
+    "line": "wartet mit Elefanten im Pandschab",
+    "human": false,
+    "minor": false,
+    "color": "#d9793a",
+    "short": "Poros"
+   }
+  ]
+ },
+ "closing": [
+  "Alexander starb im Juni 323 v. Chr. in Babylon. Seine Feldherren kämpften jahrzehntelang um das Reich. Aus ihm gingen die Ptolemäer in Ägypten, die Seleukiden in Asien und die Antigoniden in Makedonien hervor. Griechische Sprache und Städte reichten nun bis nach Baktrien. Theben, Tyros, Gaza und viele Orte in Sogdien und Indien hatten den Zug mit Tausenden Toten und Versklavten bezahlt."
+ ],
+ "facts": [
+  "Fast alle ausführlichen Berichte über Alexander schrieben Griechen und Römer Jahrhunderte später. Persische Darstellungen fehlen.",
+  "Arrian gibt Dareios bei Gaugamela eine Million Fußsoldaten. Niemand hält das heute für richtig.",
+  "Herodot zählt auf der Königsstraße von Sardes nach Susa 111 Stationen. Ein Reisender brauche dafür neunzig Tage.",
+  "Wie die Hauptstadt des Poros hieß, ist nicht überliefert. Auf der Karte steht sie deshalb als Königssitz.",
+  "Poros führt auf der Karte auch die Kathaier und die Maller an. In Wahrheit hatte er gegen beide selbst Krieg geführt.",
+  "Ägyptens Satrap Sabakes fiel schon bei Issos, weit von seinem Land entfernt. Sein Nachfolger hatte kein Heer mehr.",
+  "Während Alexander in Asien stand, erlaubte Athen Kaufleuten aus Zypern, der Aphrodite ein Heiligtum zu bauen.",
+  "Manche Forscher meinen, Memnons Seekrieg hätte Alexander zur Umkehr zwingen können. Sein früher Tod lässt das offen.",
+  "Der Norden Mediens heißt nach dem Satrapen Atropates. Er behielt sein Land auch nach Alexanders Tod."
+ ]
+}

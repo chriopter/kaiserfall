@@ -10,7 +10,7 @@ export class Tape {
   constructor(base, lang) { this.base = base; this.lang = lang; this.book = null; this.n = 0; this.kept = new Map(); this.ctx = null; this.src = null; }
   async find(id) {
     this.id = id;
-    try { const r = await fetch(`${this.base}${id}/voice/${this.lang}.json`, { cache: 'no-cache' }); if (r.ok) this.book = await r.json(); } catch { /* none */ }
+    try { const r = await fetch(`${this.base}${id}/voice/${this.lang}.json`, { cache: 'no-cache' }); if (r.ok) this.book = await r.json(); if (this.book?.partial) this.book = null; } catch { /* none */ }
     return !!this.book;
   }
   /** a scene's sound; fetched once */

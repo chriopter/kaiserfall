@@ -1,0 +1,86 @@
+{
+ "id": "heraclius",
+ "title": "Der letzte Krieg der Antike",
+ "war": "Römisch-Persischer Krieg",
+ "dates": "622 n. Chr. – 628 n. Chr.",
+ "briefing": {
+  "headline": "Der letzte Krieg der Antike",
+  "date": "602 bis 628 (Karte: Ostern 622)",
+  "place": "Naher Osten von der Donau bis Kerman",
+  "facts": [
+   "Seit 602 hat Persien Syrien, Palästina und Ägypten erobert, 614 auch Jerusalem.",
+   "Persien und Awaren belagern 626 gemeinsam Konstantinopel und scheitern.",
+   "Im Dezember 627 siegt Heraclius bei Ninive, zwei Monate später stürzt Chosrau II."
+  ],
+  "situation": [
+   "Ostern 622: Heraclius sammelt sein Heer in Bithynien. Persien hält Syrien, Ägypten und Armenien, die Awaren stehen auf dem Balkan. Die Bündnisse der Karte entstanden erst später: Persien und Awaren 626, Byzanz und Türken 625 bis 627."
+  ],
+  "sides": [
+   {
+    "id": "byzanz",
+    "name": "Byzanz",
+    "leader": "Kaiser Heraclius",
+    "line": "zieht mit dem letzten Heer ins Feld",
+    "human": true,
+    "minor": false,
+    "color": "#8e4bb0",
+    "short": "Byzanz"
+   },
+   {
+    "id": "sassaniden",
+    "name": "Sassaniden",
+    "leader": "Großkönig Chosrau II.; seine Feldherren Schahrbaras und Schahin",
+    "line": "so mächtig wie seit Jahrhunderten nicht",
+    "human": false,
+    "minor": false,
+    "color": "#e3b82e",
+    "short": "Sassaniden"
+   },
+   {
+    "id": "awaren",
+    "name": "Awaren",
+    "leader": "Der Khagan der Awaren, sein Name ist nicht überliefert",
+    "line": "Reiter von der Donau, vor Konstantinopels Mauern",
+    "human": false,
+    "minor": false,
+    "color": "#b03a2e",
+    "short": "Awaren"
+   },
+   {
+    "id": "tuerken",
+    "name": "Türken und Chasaren",
+    "leader": "Tong Yabghu Khagan",
+    "line": "Steppenmacht nördlich des Kaukasus",
+    "human": false,
+    "minor": false,
+    "color": "#73b7e2",
+    "short": "Türken"
+   },
+   {
+    "id": "araber",
+    "name": "Arabische Stämme",
+    "leader": "Stammesführer der Kalb, Tayy, Bakr und Tamim",
+    "line": "viele Stämme, noch ohne gemeinsamen Führer",
+    "human": false,
+    "minor": false,
+    "color": "#2f8f4e",
+    "short": "Araber"
+   }
+  ]
+ },
+ "closing": [
+  "Am 12. Dezember 627 siegte Heraclius bei Ninive, im Februar 628 wurde Chosrau II. gestürzt und getötet. Persien gab alle Eroberungen zurück, und das Kreuz kehrte nach Jerusalem heim. Doch beide Reiche waren erschöpft. Wenige Jahre später eroberten muslimische Heere Syrien, Ägypten und das ganze Reich der Sassaniden."
+ ],
+ "facts": [
+  "Auf seine Silbermünzen ließ Heraclius einen Hilferuf prägen: «Gott, hilf den Römern».",
+  "Konstantinopels Getreide kam vom Nil. Als Persien Ägypten eroberte, blieben die Schiffe aus.",
+  "Der Khagan der Awaren lud den Kaiser 623 zu Verhandlungen und lauerte ihm auf. Heraclius entkam knapp.",
+  "Wie der Khagan hieß, der 626 vor Konstantinopel stand, ist nicht überliefert.",
+  "In Hira am Rand der Wüste setzte Chosrau II. um 602 den letzten König der Lachmiden ab. Damit fehlte Persien ein Schutz gegen die Stämme der Wüste.",
+  "Der Stamm der Bakr schlug bei Dhu Qar ein persisches Heer. Das Jahr ist unsicher, es liegt zwischen 604 und 611.",
+  "Die Türken und Byzanz tauschten schon seit 568 Gesandte aus. Sie wollten Seide an Persien vorbei handeln.",
+  "Ob persische Angriffe die Städte Kleinasiens zerstörten oder ob sie schon vorher verfielen, ist in der Forschung umstritten.",
+  "Ob Awaren und Perser sich schon 622 abgesprochen hatten, ist nur eine Vermutung. Belegt ist ihr gemeinsamer Angriff von 626.",
+  "Ktesiphon war keine einzelne Stadt. Zu beiden Seiten des Tigris lagen mehrere ummauerte Städte nebeneinander."
+ ]
+}

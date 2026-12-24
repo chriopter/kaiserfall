@@ -90,7 +90,7 @@ async function tell(id, lang, voice) {
     writeFileSync(path.join(out, file), Buffer.from(got.audio_base64, 'base64'));
     scenes.push({ key, times });
     console.log(`recorded: ${id} ${lang}, scene ${i + 1} (${times.at(-1).at(-1).toFixed(0)} s)`);
-    writeFileSync(path.join(out, book), JSON.stringify({ voice: voice.name, by: 'ElevenLabs', scenes }));       // what is paid for is kept
+    writeFileSync(path.join(out, book), JSON.stringify({ voice: voice.name, by: 'ElevenLabs', partial: true, scenes }));       // what is paid for is kept; the film speaks once all is there (tape.js)
   }
   if (fresh && !check) writeFileSync(path.join(out, book), JSON.stringify({ voice: voice.name, by: 'ElevenLabs', scenes }) + '\n');
 }

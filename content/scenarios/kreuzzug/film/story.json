@@ -1,0 +1,95 @@
+{
+ "id": "kreuzzug",
+ "title": "Der Dritte Kreuzzug",
+ "war": "Dritter Kreuzzug",
+ "dates": "1189 – 1192",
+ "briefing": {
+  "headline": "Der Dritte Kreuzzug",
+  "date": "1189 bis 1192 (Karte: Anfang Dezember 1189)",
+  "place": "Balkan, Kleinasien, Syrien, Palästina und Ägypten",
+  "facts": [
+   "1187 siegt Saladin bei Hattin und nimmt Jerusalem ein.",
+   "Barbarossa kommt über Land und stirbt 1190, Philipp und Richard kommen 1191 über das Meer.",
+   "Der Vertrag von 1192 lässt Jerusalem bei Saladin und die Küste bei den Kreuzfahrern."
+  ],
+  "situation": [
+   "Dezember 1189: Barbarossa überwintert in Adrianopel und liegt mit Byzanz im Krieg. Vor Akkon belagern Kreuzfahrer die Stadt, während Saladin sie selbst umschließt. Richard und Philipp sind noch im Westen; auf der Karte führen sie schon die Parteien, für die sie 1191 eintreten."
+  ],
+  "sides": [
+   {
+    "id": "saladin",
+    "name": "Saladin (Ayyubiden)",
+    "leader": "Sultan Saladin; sein Bruder al-Adil, seine Söhne al-Afdal und az-Zahir, sein Neffe Taqi ad-Din",
+    "line": "hält Jerusalem, Ägypten und Syrien",
+    "human": true,
+    "minor": false,
+    "color": "#e3b82e",
+    "short": "Saladin"
+   },
+   {
+    "id": "byzanz",
+    "name": "Byzantinisches Reich",
+    "leader": "Kaiser Isaak II. Angelos",
+    "line": "Isaak II. bangt um Konstantinopel",
+    "human": false,
+    "minor": false,
+    "color": "#b92d25",
+    "short": "Byzanz"
+   },
+   {
+    "id": "rum",
+    "name": "Rum-Seldschuken",
+    "leader": "Sultan Kılıç Arslan II.; sein ältester Sohn Kutbeddin Melik Schah",
+    "line": "Reich des alten Sultans und seiner Söhne",
+    "human": false,
+    "minor": false,
+    "color": "#2f8f4e",
+    "short": "Rum-Seldschuken"
+   },
+   {
+    "id": "barbarossa",
+    "name": "Barbarossas Kreuzheer",
+    "leader": "Kaiser Friedrich I. Barbarossa; sein Sohn Herzog Friedrich von Schwaben",
+    "line": "zieht mit dem größten Heer über Land",
+    "human": false,
+    "minor": false,
+    "color": "#73b7e2",
+    "short": "Barbarossa"
+   },
+   {
+    "id": "richard",
+    "name": "Richard Löwenherz",
+    "leader": "König Richard I. von England; im Osten Guido von Lusignan, Bohemund III. von Antiochia und die Ritterorden",
+    "line": "steht für König Guido und Tripolis",
+    "human": false,
+    "minor": false,
+    "color": "#7a4fb0",
+    "short": "Richard Löwenherz"
+   },
+   {
+    "id": "philipp",
+    "name": "Philipp II. von Frankreich",
+    "leader": "König Philipp II. August; im Osten Konrad von Montferrat in Tyrus und Robert von Dreux vor Akkon",
+    "line": "steht für Konrad von Montferrat und Tyrus",
+    "human": false,
+    "minor": false,
+    "color": "#2b62b8",
+    "short": "Philipp II."
+   }
+  ]
+ },
+ "closing": [
+  "Am 2. September 1192 schlossen Richard und Saladin einen Vertrag auf drei Jahre. Die Kreuzfahrer behielten die Küste von Akkon bis Jaffa, Jerusalem blieb bei Saladin und stand christlichen Pilgern offen. Saladin starb im März 1193; sein Reich zerfiel in Teilherrschaften seiner Familie. Zypern kam an Guido von Lusignan und blieb für Byzanz verloren."
+ ],
+ "facts": [
+  "Dass Richard und Saladin sich je trafen, ist nicht belegt. Sie verhandelten über Gesandte, vor allem über Saladins Bruder al-Adil.",
+  "Vor Akkon belagerten die Kreuzfahrer fast zwei Jahre lang eine Stadt, während Saladins Heer sie selbst einschloss.",
+  "Ob Byzanz und Saladin wirklich verbündet waren, ist umstritten. Gesichert ist nur, dass sie Gesandte austauschten.",
+  "Ein Kreuzfahrerbrief gibt den Türken vor Ikonion 200 000 Reiter. Solche Zahlen gelten heute als weit übertrieben.",
+  "König Guido durfte nach seiner Freilassung nicht nach Tyrus hinein: Konrad von Montferrat ließ die Tore geschlossen.",
+  "Die Wlachen und Bulgaren boten Barbarossa Hilfe gegen Konstantinopel an. Er nahm sie nicht in Anspruch.",
+  "Das Lager vor Akkon führte in Wahrheit König Guido. Auf der Karte steht es unter Philipp, dessen Landsleute schon dort waren.",
+  "Kılıç Arslan II. hatte das Reich der Rum-Seldschuken unter seine Söhne aufgeteilt, die gegeneinander kämpften. Auf der Karte ist es eine Macht.",
+  "Saladin herrschte über einen Familienverband. Die Fürsten der Dschazira kamen nur, wenn er sie rief, und wollten im Winter nach Hause."
+ ]
+}

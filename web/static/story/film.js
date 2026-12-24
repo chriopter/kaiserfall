@@ -228,7 +228,7 @@ export class Film {
   seize() { dispatchEvent(new Event('blur')); addEventListener('keydown', this.keys, true); }
   /** from the corner into the box in the middle */
   grow() {
-    if (!this.small || this.gone) return; const b = this.board?.(); if (b && b.mapId === this.id) return this.unfold();
+    if (!this.small || this.gone || !this.el.isConnected) return; const b = this.board?.(); if (b && b.mapId === this.id) return this.unfold();
     this.small = false; this.el.classList.remove('small', 'docked'); Object.assign(this.el.style, { inset: '', left: '', top: '', width: '', height: '' }); this.at = null; this.tell(true);
     removeEventListener('pointerdown', this.heard, true); removeEventListener('keydown', this.heard, true);
     this.seize(); this.unlock(); this.el.close(); this.el.showModal(); this.el.focus?.(); this.stage?.grow(); if (this.plan) this.ending(); this.size(); this.look(); this.paint();

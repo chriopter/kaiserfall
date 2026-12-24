@@ -1,0 +1,95 @@
+{
+ "id": "hammurabi",
+ "title": "Hammurabi",
+ "war": "Der Krieg gegen Elam",
+ "dates": "1764 v. Chr. – 1761 v. Chr.",
+ "briefing": {
+  "headline": "Hammurabi",
+  "date": "1764 bis 1761 v. Chr. (Karte: Frühjahr 1764 v. Chr.)",
+  "place": "Mesopotamien, Elam, Syrien und Anatolien",
+  "facts": [
+   "1765 v. Chr. erobert Elam Eschnunna, zusammen mit Babylon und Mari.",
+   "1764 v. Chr. scheitern die Elamer vor Hiritum und ziehen ab.",
+   "Danach unterwirft Hammurabi Larsa, Eschnunna und Mari."
+  ],
+  "situation": [
+   "Frühjahr 1764 v. Chr.: Der Großregent von Elam hält Eschnunna und Upi, seine Leute sitzen in Schubat-Enlil und Andarig. Babylon, Mari und Aleppo haben sich gegen ihn verbündet. Qatna hält zu Elam, und Larsa wartet ab."
+  ],
+  "sides": [
+   {
+    "id": "babylon",
+    "name": "Babylon",
+    "leader": "König Hammurabi",
+    "line": "Hammurabi hält Elams Angriff stand",
+    "human": true,
+    "minor": false,
+    "color": "#2f62b8",
+    "short": "Babylon"
+   },
+   {
+    "id": "mari",
+    "name": "Mari",
+    "leader": "König Zimri-Lim; Königin Schibtu; der Feldherr Ibal-pi-El",
+    "line": "Zimri-Lim sucht Verbündete im Norden",
+    "human": false,
+    "minor": false,
+    "color": "#d9a52c",
+    "short": "Mari"
+   },
+   {
+    "id": "jamchad",
+    "name": "Jamchad (Aleppo)",
+    "leader": "König Hammurabi von Aleppo, Sohn und Nachfolger Yarim-Lims",
+    "line": "mächtigstes Reich Syriens",
+    "human": false,
+    "minor": false,
+    "color": "#2f8f5b",
+    "short": "Jamchad"
+   },
+   {
+    "id": "elam",
+    "name": "Elam",
+    "leader": "Großregent Siwe-palar-huppak; Kudu-zulusch in Susa; Kunnam in Schubat-Enlil",
+    "line": "steht mit seinem Heer vor Babylon",
+    "human": false,
+    "minor": false,
+    "color": "#a8322b",
+    "short": "Elam"
+   },
+   {
+    "id": "qatna",
+    "name": "Qatna",
+    "leader": "König Amut-pi-El II.",
+    "line": "hält als einziger König zu Elam",
+    "human": false,
+    "minor": false,
+    "color": "#d9793a",
+    "short": "Qatna"
+   },
+   {
+    "id": "larsa",
+    "name": "Larsa",
+    "leader": "König Rim-Sin",
+    "line": "verspricht Hilfe und wartet ab",
+    "human": false,
+    "minor": false,
+    "color": "#7b4fae",
+    "short": "Larsa"
+   }
+  ]
+ },
+ "closing": [
+  "1764 v. Chr. zog Elam ab und griff unter Hammurabi nicht noch einmal so weit nach Westen aus. 1763 fiel Larsa, dann Eschnunna, 1761 war Mari in Hammurabis Hand. Er starb um 1750 v. Chr. als Herr des Südens und des mittleren Euphrat. Unter seinen Nachfolgern zerfiel das Reich wieder, während Aleppo die führende Macht Syriens blieb."
+ ],
+ "facts": [
+  "Die Jahreszahlen folgen der mittleren Chronologie. Andere Rechnungen verschieben alle Ereignisse um Jahrzehnte.",
+  "In diesem Krieg kämpften zwei Könige namens Hammurabi auf derselben Seite: der von Babylon und der von Aleppo.",
+  "Eine Zinnliste aus Mari nennt als Empfänger die Könige von Hazor und Qatna und einen Mann aus Kreta.",
+  "Assur war damals kein Großreich, sondern eine Handelsstadt. Ihre Kaufleute lebten auch im anatolischen Kanesch.",
+  "Hammurabis Babylon ist kaum erforscht: Die Schichten aus seiner Zeit liegen unter dem Grundwasser.",
+  "Dass Malgium auf der Karte unabhängig beginnt, ist eine Vereinfachung. Ein Jahresname Hammurabis zählt es zu Elams Helfern.",
+  "Ein Brief berichtet, dass König Sammetar von Aschnakkum den Elamern ausgeliefert wurde. Ein Gefolgsmann Elams nahm seinen Platz ein.",
+  "Warum Larsa dem Bündnis fernblieb, ist unklar. Rim-Sins Vorfahren trugen elamische Namen, doch ein Beweis ist das nicht.",
+  "Der Großregent war kein König. In Elam stand er als Oberherr über einem Fürsten, der in Susa regierte."
+ ]
+}

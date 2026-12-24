@@ -22,7 +22,10 @@ TAG=".deploy.$$"
 declare -A INTO
 while IFS=$'\t' read -r address rel; do [ -z "$address" ] || INTO[$address]="$ROOT/$rel"; done < <(python3 -I "$ROOT/tools/content.py" --stage "$STAGE")
 # a film's words, a new map or language: its narrator is recorded first, only what is missing (tools/narrate.sh)
-if (cd "$STAGE" && ls story/*/film.json lang/story-*.json maps/list.js story/words.js 2>/dev/null | grep -q .); then "$ROOT/tools/narrate.sh" "$STAGE"; fi
+if (cd "$STAGE" && ls story/*/film.json lang/story-*.json maps/list.js story/words.js 2>/dev/null | grep -q .); then
+  # (nothing recorded, the service's quota is used up: the film goes live all the same, with its subtitles and the device's voice; the next deploy or tools/narrate.sh records the rest)
+  "$ROOT/tools/narrate.sh" "$STAGE" || echo "deploy: the narrator is not complete" >&2
+fi
 # the sound: the list of the music's files fits the notes, what is rendered is whole (a changed piece plays live until tools/music.sh has run)
 if [ -d "$STAGE/sfx" ]; then "$ROOT/tools/music.sh" --check "$STAGE"; fi
 mapfile -t FILES < <(cd "$STAGE" && find . -type f | sed 's|^\./||' | sort)
