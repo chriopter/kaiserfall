@@ -7,7 +7,7 @@
 // bonus and name, '' ─▶ 'C …' a group more (with its colour; it comes behind the last), 'T …' a territory goes to another
 // group, 'H …' who holds a territory at the start. A way between two lands that do not touch goes over land unless it is
 // marked 'sea'. The server has the same list (server/referee.py MOVED, tests/maps_check.mjs compares them).
-export const EDITION = 6;
+export const EDITION = 7;
 /** [since which edition, map, the old line, the new line, 'sea' or a new group's colour] */
 export const MOVED = [
   [2, 'mittelmeer', 'A 3 25', 'A 4 25', 'sea'],      // the Balearic ships land at Saguntum, not at New Carthage
@@ -173,6 +173,7 @@ export const MOVED = [
   [6, 'kreuzzug', 'H 55 4 15', 'H 55 4 14'],
   [6, 'kreuzzug', 'H 57 5 18', 'H 57 5 16'],
   [6, 'kreuzzug', 'H 58 5 21', 'H 58 5 19'],
+  [7, 'sternenzitadelle', '', 'A 14 23'],      // the third bridge to the citadel, drawn but shut
 ];
 
 const numbers = line => line.split(' ').slice(1).map(Number);

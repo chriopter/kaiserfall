@@ -1,0 +1,24 @@
+{
+ "id": "sternenzitadelle",
+ "title": "Die Sternenzitadelle",
+ "war": "Fiktives Szenario: sechs Stationen, sechs Tore und ein leerer Thron",
+ "dates": "",
+ "briefing": {
+  "headline": "Die Sternenzitadelle",
+  "date": "Fiktives Szenario",
+  "place": "Sechs Stationen und eine Zitadelle",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Stationen und Wälle sind verlost. Zur Zitadelle führen nur sechs Tore. Jedes Tor bringt jede Runde Truppen, die Zitadelle am meisten."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Jedes der sechs Tore bringt vier Truppen in jeder Runde, so viel wie ein ganzer Hafen mit sieben Feldern.",
+  "Benachbarte Stationen verbindet je eine Fähre. Wer weiter will, muss umsteigen oder durch die Tore.",
+  "Die Zitadelle hat sieben Räume. Nur der Thronsaal grenzt an alle anderen sechs."
+ ]
+}

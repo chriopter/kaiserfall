@@ -1,0 +1,90 @@
+{
+ "title": "Der Turm im Moor",
+ "subtitle": "Fiktives Szenario: drei Dörfer wollen einen Turm, in dem niemand wohnen will",
+ "scenes": [
+  {
+   "title": "Neun für einen Turm",
+   "place": "Hexenturm",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Dieses Moor hat es nie gegeben.",
+    "In seiner Mitte steht der Hexenturm. Wohnen will dort niemand.",
+    "Haben will ihn jeder, denn er bringt neun Truppen in jeder Runde.",
+    "Ringsum liegen Dörfer, und in jedem rechnet schon jemand nach."
+   ]
+  },
+  {
+   "title": "Drei Mühlen stehen still",
+   "place": "Mühlental",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Mühlental stehen drei Mühlen still. Die Müller haben heute etwas anderes vor.",
+    "Sie sammeln sich in Honigdorf. Das Dorf stellt drei Mann und reichlich Proviant.",
+    "Beim Krähenbaum fängt das Moor an. Die Krähen haben Zeit."
+   ]
+  },
+  {
+   "title": "Was das Moor kostet",
+   "place": "Krähenmoor",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Jeder Sumpf verlangt Zoll: eine oder zwei Truppen in jeder Runde.",
+    "Die Müller nehmen die Versunkene Straße. Sie heißt so, weil es stimmt.",
+    "Wer viel Moor besitzt, bekommt kaum noch Nachschub. Nur drei Truppen lässt es jedem."
+   ]
+  },
+  {
+   "title": "Nacht im Nebelgrund",
+   "place": "Nebelgrund",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Von Süden kommen die Fischer. Im Fischerdorf kennt man nasse Füße.",
+    "Sie gehen über den Hexentanz und dann den Lichtern nach.",
+    "Im Nebelgrund sitzen schon die Müller. Auch sie sind einem Licht gefolgt, und es war kein Haus.",
+    "Am Morgen gehört der Nebelgrund den Fischern."
+   ]
+  },
+  {
+   "title": "Die stillen Dritten",
+   "place": "Hexenturm",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Westen haben die Bergleute gewartet, bis es im Moor laut wird.",
+    "Dann gehen sie von Bergdorf über den Wurzelsteg in den Knochensumpf.",
+    "Noch in derselben Nacht stehen sie im Hexenturm.",
+    "Eine Hexe finden sie nicht. Sie ist wohl rechtzeitig ausgezogen."
+   ]
+  },
+  {
+   "title": "Eine einfache Rechnung",
+   "place": "Schwarzes Moor",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Rings um den Turm liegen sechs Sümpfe. Zusammen bringen sie neun Truppen, und zusammen kosten sie neun.",
+    "Zum Turm kommt man nur durch einen von ihnen. Weg kommt man auch nicht anders.",
+    "Die Müller stehen im Osten, die Fischer im Süden, die Bergleute oben am Fenster.",
+    "Ob sich das alles lohnt, entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "mueller": "DIE MÜLLER",
+  "fischer": "DIE FISCHER",
+  "berg": "DIE BERGLEUTE",
+  "turm": "Hexenturm",
+  "honig": "Honigdorf",
+  "kraehe": "Krähenbaum",
+  "strasse": "Versunkene Straße",
+  "nebel": "Nebelgrund",
+  "fdorf": "Fischerdorf",
+  "tanz": "Hexentanz",
+  "bdorf": "Bergdorf",
+  "knochen": "Knochensumpf"
+ },
+ "pictures": {
+  "moor-rand": "Das Moor und seine Dörfer",
+  "moor-dorf": "Aufbruch im Mühlental",
+  "moor-sumpf": "Der Kampf im Nebelgrund",
+  "moor-turm": "Die Bergleute am Hexenturm"
+ }
+}

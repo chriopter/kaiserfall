@@ -1,0 +1,95 @@
+{
+ "title": "Sturmfels",
+ "subtitle": "Fiktives Szenario: zwei Lager, zwei Schleudern und eine Burg mit Hinterausgang",
+ "scenes": [
+  {
+   "title": "Vier Mauern",
+   "place": "Hochfeste",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Sturmfels steht auf keinem Berg, den es gibt.",
+    "Vier Mauerringe liegen um die Hochfeste, und hinter der Burg fällt eine Schlucht ab.",
+    "Im Osten lagert der Löwe, im Westen der Bär.",
+    "Einig sind sie sich nur darin, dass die Burg dem anderen nicht zusteht."
+   ]
+  },
+  {
+   "title": "Der höfliche Weg",
+   "place": "Torhaus",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Der Bär versucht es zuerst am Torhaus. So macht man das, wenn man hereingebeten werden will.",
+    "Vom Belagerungsturm sind es nur ein paar Schritte bis zum Tor.",
+    "Die Burg macht nicht auf. Nach dem zweiten Sturm geht der Bär nachdenken."
+   ]
+  },
+  {
+   "title": "Post für die Schatzkammer",
+   "place": "Große Schleuder",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Der Löwe hat die Große Schleuder. Sie wirft keine Steine, sie wirft Soldaten.",
+    "Die erste Ladung landet auf dem Ostturm, die zweite mitten in der Schatzkammer.",
+    "Das geht schnell, aber nur in eine Richtung.",
+    "Wer nach Hause will, muss durch die Tore. Die hält noch die Burg."
+   ]
+  },
+  {
+   "title": "Der Hinterausgang",
+   "place": "Burgkeller",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Burgkeller steht ein Fass, das kein Fass ist. Dahinter beginnt ein Geheimgang.",
+    "Er endet im Fuchsbau, draußen im Wald, gleich neben den Bärenzelten.",
+    "In der Nacht kommt die Burg heraus. Der Bär hat in die andere Richtung geschaut.",
+    "Auch dieser Weg führt nur hinaus. Von außen klemmt das Fass."
+   ]
+  },
+  {
+   "title": "Unter der Mauer",
+   "place": "Minenstollen",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Der Bär hat fertig gedacht und gräbt. Sein Minenstollen führt bis zur Schmiede.",
+    "Billig ist das nicht: Der Stollen kostet ihn jede Runde eine Truppe.",
+    "Zugleich wirft die Alte Schleuder seine Leute über zwei Mauern in den Knappensaal.",
+    "Die Knappen waren auf Besuch nicht eingerichtet."
+   ]
+  },
+  {
+   "title": "Drei Fahnen",
+   "place": "Hochfeste",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Der Löwe sitzt in der Schatzkammer, der Bär im Knappensaal und die halbe Burg im Wald.",
+    "Zwischen ihnen steht die Hochfeste. Sie bringt acht Truppen in jeder Runde.",
+    "Hinein kommt man mit Schwung. Hinaus kommt, wer vorher nachgedacht hat.",
+    "Womit du anfängst, entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "loewe": "DER LÖWE",
+  "baer": "DER BÄR",
+  "burg": "STURMFELS",
+  "feste": "Hochfeste",
+  "tor": "Torhaus",
+  "turm": "Belagerungsturm",
+  "schleuder": "Große Schleuder",
+  "ost": "Ostturm",
+  "schatz": "Schatzkammer",
+  "keller": "Burgkeller",
+  "fuchs": "Fuchsbau",
+  "zelte": "Bärenzelte",
+  "stollen": "Minenstollen",
+  "schmiede": "Schmiede",
+  "alt": "Alte Schleuder",
+  "knappen": "Knappensaal"
+ },
+ "pictures": {
+  "sturmfels-burg": "Sturmfels am Abend",
+  "sturmfels-tor": "Der Sturm auf das Torhaus",
+  "sturmfels-schleuder": "Die Große Schleuder",
+  "sturmfels-fuchs": "Nachts am Fuchsbau"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "sturmfels-burg": {
+  "file": "sturmfels/img/burg.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Sturmfels am Abend",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "sturmfels-tor": {
+  "file": "sturmfels/img/tor.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Der Sturm auf das Torhaus",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "sturmfels-schleuder": {
+  "file": "sturmfels/img/schleuder.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Große Schleuder",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "sturmfels-fuchs": {
+  "file": "sturmfels/img/fuchs.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Nachts am Fuchsbau",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ }
+}

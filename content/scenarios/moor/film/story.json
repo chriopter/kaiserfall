@@ -1,0 +1,24 @@
+{
+ "id": "moor",
+ "title": "Der Turm im Moor",
+ "war": "Fiktives Szenario: drei Dörfer wollen einen Turm, in dem niemand wohnen will",
+ "dates": "",
+ "briefing": {
+  "headline": "Der Turm im Moor",
+  "date": "Fiktives Szenario",
+  "place": "Ein Turm, achtzehn Sümpfe und sechs Landstriche",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Dörfer und Sümpfe sind verlost. Dörfer bringen Truppen, Sümpfe kosten welche. Der Hexenturm in der Mitte bringt am meisten."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Der Hexenturm bringt neun Truppen in jeder Runde. Kein anderer Ort auf der Karte bringt so viel.",
+  "Alle achtzehn Sümpfe kosten Zoll. Krötenpfuhl, Nebelgrund und Erlenbruch kosten zwei Truppen, die anderen eine.",
+  "Der Zoll nimmt dir nie alles: Drei Truppen bekommst du in jeder Runde."
+ ]
+}

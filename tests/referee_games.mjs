@@ -108,7 +108,7 @@ async function behaviour() {
 
   // two people: a break, a player who leaves and the computer in his place, a snapshot for who joins
   const A = client(), B = client();
-  const made = await A.create({ kind: 'live', map: 'welt', mode: 'random', rules: G.RULES, seed: 44, name: 'Zwei', growth: 3, cards: 3, relief: 1, edition: 6, start: 'normal', seats: [{ kind: 'human', person: 'Ada' }, { kind: 'human', person: 'Bea' }, { kind: 'net', net: 'nova', bot: 'nova' }] });
+  const made = await A.create({ kind: 'live', map: 'welt', mode: 'random', rules: G.RULES, seed: 44, name: 'Zwei', growth: 3, cards: 3, relief: 1, edition: 7, start: 'normal', seats: [{ kind: 'human', person: 'Ada' }, { kind: 'human', person: 'Bea' }, { kind: 'net', net: 'nova', bot: 'nova' }] });
   const a = await G.joinGame(made.room.id, made.codes[0].code, A), b = await H.joinGame(made.room.id, made.codes[1].code, B);
   const both = async (goal, text) => {
     for (const t = Date.now(); !goal();) {

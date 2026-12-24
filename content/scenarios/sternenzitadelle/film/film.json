@@ -1,0 +1,91 @@
+{
+ "title": "Die Sternenzitadelle",
+ "subtitle": "Fiktives Szenario: sechs Stationen, sechs Tore und ein leerer Thron",
+ "scenes": [
+  {
+   "title": "Sechs Stationen",
+   "place": "Zitadelle",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Diese Zitadelle kreist um keinen bekannten Stern.",
+    "Sechs Stationen umringen sie. Jede hat drei Decks: Hafen, Ring und Kern.",
+    "In der Mitte steht ein Thron. Wer zuletzt darauf saß, hat keine Adresse hinterlassen.",
+    "Geblieben ist nur die Wache, und sie lässt niemanden hinein."
+   ]
+  },
+  {
+   "title": "Die Fähre",
+   "place": "Elektra Ring",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Zwischen den Nachbarn verkehrt je eine Fähre. Man grüßt sich, meistens.",
+    "Vom Draco Ring ist es nur ein Sprung zum Elektra Ring.",
+    "Heute hat die Fähre nur Soldaten an Bord. Rückfahrkarten hat keiner verlangt.",
+    "Beim Anlegen gehört der Ring noch Elektra, beim Ablegen nicht mehr."
+   ]
+  },
+  {
+   "title": "Das eigene Tor",
+   "place": "Tor Aurora",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Zur Zitadelle führen sechs Tore, eines hinter jeder Station.",
+    "Aurora nimmt das eigene. Zwischen den beiden Türmen wartet die Wache.",
+    "Der Kampf ist kurz und grell. Zu hören ist im All ja nichts.",
+    "Ein Tor bringt vier Truppen in jeder Runde. Aurora behält es."
+   ]
+  },
+  {
+   "title": "Links herum",
+   "place": "Wall Aurora",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Hinter dem Tor liegt der Wall. Er läuft einmal im Kreis um die Zitadelle.",
+    "Aurora biegt links ab und sucht den Eingang.",
+    "Im dritten Abschnitt liegt eine Brücke. Sie führt ins Archiv.",
+    "Dort hängen die Baupläne. Vorher wären sie nützlicher gewesen."
+   ]
+  },
+  {
+   "title": "Der Thron",
+   "place": "Thronsaal",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Elektra hat einen Ring verloren und will dafür den Thron. Dort nennt man das Ausgleich.",
+    "Ihre Leute stürmen das Tor Elektra. Die nächste Brücke liegt gleich um die Ecke.",
+    "Über die Kommandobrücke, auf der niemand kommandiert, kommen sie in den Thronsaal.",
+    "Zwischen den Kristallen ist es sehr kalt. Sitzen will vorerst keiner."
+   ]
+  },
+  {
+   "title": "Noch ist Platz",
+   "place": "Zitadelle",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Elektra hält den Thronsaal, Aurora das Archiv und Draco einen fremden Ring.",
+    "An vier Toren steht noch immer die Wache.",
+    "Die Zitadelle bringt zehn Truppen in jeder Runde, aber nur dem, der alle sieben Räume hält.",
+    "Wer am Ende sitzen bleibt, entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "aurora": "AURORA",
+  "draco": "DRACO",
+  "elektra": "ELEKTRA",
+  "wache": "DIE WACHE",
+  "dring": "Draco Ring",
+  "ering": "Elektra Ring",
+  "taurora": "Tor Aurora",
+  "telektra": "Tor Elektra",
+  "archiv": "Archiv",
+  "bruecke": "Kommandobrücke",
+  "thron": "Thronsaal"
+ },
+ "pictures": {
+  "sternenzitadelle-zitadelle": "Die Zitadelle und ihre Tore",
+  "sternenzitadelle-faehre": "Die Fähre zum Elektra Ring",
+  "sternenzitadelle-tor": "Der Kampf um das Tor Aurora",
+  "sternenzitadelle-thron": "Elektra im Thronsaal"
+ }
+}

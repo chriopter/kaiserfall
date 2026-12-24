@@ -1,0 +1,24 @@
+{
+ "id": "sturmfels",
+ "title": "Sturmfels",
+ "war": "Fiktives Szenario: zwei Lager, zwei Schleudern und eine Burg mit Hinterausgang",
+ "dates": "",
+ "briefing": {
+  "headline": "Sturmfels",
+  "date": "Fiktives Szenario",
+  "place": "Eine Felsenburg über einer Schlucht",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Burg und Lager sind verlost. Pfeile zeigen Wege in nur eine Richtung: zwei Schleudern über die Mauer, ein Geheimgang aus dem Keller."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Fünf Wege auf Sturmfels führen nur in eine Richtung: vier von den Schleudern, einer durch den Geheimgang.",
+  "Über die Schlucht hinter der Burg gibt es nur zwei Übergänge, einen zur Windbastion und einen zum Krähenturm.",
+  "Pulverkammer, Schanzgraben und Minenstollen kosten ihren Besitzer in jeder Runde eine Truppe."
+ ]
+}

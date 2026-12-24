@@ -52,7 +52,7 @@ class Refused(Exception):
 
 # === the game's description ===
 # as web/static/maps/edition.js has them: EDITION, MOVED (edition, map, the old line of the map text, the new line: a border, a group, a territory's group, a start); game-core.js: GROWS_SINCE; site/bots.js: GROWTH, BONUS, RELIEF
-EDITION = 6
+EDITION = 7
 MOVED = [
     (2, 'mittelmeer', 'A 3 25', 'A 4 25'),
     (3, 'mesopotamien', 'A 1 9', ''),
@@ -216,6 +216,7 @@ MOVED = [
     (6, 'kreuzzug', 'H 55 4 15', 'H 55 4 14'),
     (6, 'kreuzzug', 'H 57 5 18', 'H 57 5 16'),
     (6, 'kreuzzug', 'H 58 5 21', 'H 58 5 19'),
+    (7, 'sternenzitadelle', '', 'A 14 23'),
 ]
 GROWS_SINCE = 1797328000
 GROWTH = 5

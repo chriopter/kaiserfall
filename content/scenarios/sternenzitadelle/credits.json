@@ -1,0 +1,54 @@
+{
+ "sternenzitadelle-zitadelle": {
+  "file": "sternenzitadelle/img/zitadelle.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Zitadelle und ihre Tore",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "sternenzitadelle-faehre": {
+  "file": "sternenzitadelle/img/faehre.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Fähre zum Elektra Ring",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "sternenzitadelle-tor": {
+  "file": "sternenzitadelle/img/tor.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Der Kampf um das Tor Aurora",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "sternenzitadelle-thron": {
+  "file": "sternenzitadelle/img/thron.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Elektra im Thronsaal",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ }
+}

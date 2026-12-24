@@ -2391,8 +2391,8 @@ def own_since(r, seat, n):
 
 
 def api_act(rid, body, key):
-    wishes, batch, n = body.get('list'), integer(body, 'batch', 0, 2 ** 53), integer(body, 'n', 0, MAX_LOG * 4)
-    base = integer(body, 'base', 0, MAX_LOG * 4)               # a led log may be longer than another (below), and has the talk and the computers' turns behind that
+    wishes, batch, n = body.get('list'), integer(body, 'batch', 0, 2 ** 53), integer(body, 'n', 0, MAX_LOG * 8)
+    base = integer(body, 'base', 0, MAX_LOG * 8)               # a led log may be longer than another (below), and has the talk and the computers' turns behind that
     if not isinstance(wishes, list) or not 1 <= len(wishes) <= 60:
         raise Bad(400, 'wishes expected')
     asked = done = None
@@ -2437,7 +2437,7 @@ def api_act(rid, body, key):
                 if done is None:
                     raise Bad(503, 'the referee is away')      # the page sends it again; nothing has happened
                 if done.steps:
-                    if r['n_log'] > MAX_LOG * 2 or r['n_bytes'] > MAX_LOG_BYTES * 4:
+                    if r['n_log'] > MAX_LOG * 4 or r['n_bytes'] > MAX_LOG_BYTES * 12:      # every step has the board with it: over 1 KB on the largest maps
                         raise Bad(413, 'the room\'s log is full')
                     write_steps(r, case, done, s['seat'], batch, now)
                 out = answer(r, s, 409 if done.bad else 200, **({'error': 'refused', 'code': done.bad[0], 'reason': done.bad[1]} if done.bad else {}))
