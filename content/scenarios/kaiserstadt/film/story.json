@@ -1,0 +1,24 @@
+{
+ "id": "kaiserstadt",
+ "title": "Die Kaiserstadt",
+ "war": "Fiktives Szenario: ein Aufstand um den Preis des Biers",
+ "dates": "",
+ "briefing": {
+  "headline": "Die Kaiserstadt",
+  "date": "Fiktives Szenario",
+  "place": "Eine Stadt mit zwei Mauerringen",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Die Viertel der Kaiserstadt sind verlost. Mauern trennen, nur Tore verbinden. Orte mit einer goldenen Zahl bringen jede Runde Truppen, die Pfalz am meisten."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Die Kaiserpfalz ist ein einziges Gebiet und bringt sechs Truppen. Kein Viertel bringt mehr.",
+  "Zwischen Altstadt und Unterstadt gibt es nur ein Tor. Es verbindet die Hohe Schule mit dem Kornhaus.",
+  "Zur Speicherinsel, zur Möweninsel und zum Leuchtturm fahren nur Schiffe."
+ ]
+}

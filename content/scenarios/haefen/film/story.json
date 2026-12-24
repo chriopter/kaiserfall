@@ -1,0 +1,24 @@
+{
+ "id": "haefen",
+ "title": "Die zwölf Häfen",
+ "war": "Fiktives Szenario: ein Handelskrieg um ein warmes Meer",
+ "dates": "",
+ "briefing": {
+  "headline": "Die zwölf Häfen",
+  "date": "Fiktives Szenario",
+  "place": "Ein warmes Meer mit zwölf Häfen",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Städte und Hinterland sind verlost. Jeder Hafen bringt jede Runde Truppen. Übers Meer führen nur die gestrichelten Wege, und die meisten laufen über den Freihafen."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Der Freihafen bringt fünf Truppen, mehr als jeder andere Hafen. Dafür ist er von fünf Inseln aus zu erreichen.",
+  "Jeder der zwölf Häfen am Ufer ist ein einzelnes Gebiet und bringt drei oder vier Truppen.",
+  "Vom Piratennest führen nur zwei Wege weiter, nach Weinhafen und zur Vulkaninsel."
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "erben",
+ "title": "Die sechs Erben",
+ "war": "Fiktives Szenario: sechs Geschwister und eine Krone",
+ "dates": "",
+ "briefing": {
+  "headline": "Die sechs Erben",
+  "date": "Fiktives Szenario",
+  "place": "Ein Land mit sechs Burgen",
+  "facts": [
+   "Dieser Krieg ist frei erfunden."
+  ],
+  "situation": [
+   "Fiktives Szenario: Burgen und Dörfer sind verlost. Wer eine ganze Burg hält, bekommt jede Runde Truppen. Über die Flüsse führen nur vier Brücken, und jeder Brückenkopf kostet Zoll."
+  ],
+  "sides": []
+ },
+ "closing": [],
+ "facts": [
+  "Nur vier Brücken führen über die Flüsse. Jeder Brückenkopf kostet seinen Besitzer jede Runde eine Truppe.",
+  "Eine Burg besteht aus vier Mauern und einem Bergfried. Erst alle fünf zusammen bringen sieben Truppen.",
+  "Ein Dorf bringt zwei Truppen, ein Dorf mit Kirche drei."
+ ]
+}

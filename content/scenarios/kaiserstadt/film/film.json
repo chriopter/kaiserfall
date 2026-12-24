@@ -1,0 +1,91 @@
+{
+ "title": "Die Kaiserstadt",
+ "subtitle": "Fiktives Szenario: ein Aufstand um den Preis des Biers",
+ "scenes": [
+  {
+   "title": "Der Bierpfennig",
+   "place": "Kaiserpfalz",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Diese Stadt hat es nie gegeben, ihren Kaiser auch nicht.",
+    "Sie hat zwei Mauerringe, einen Hafen und seit gestern eine neue Steuer.",
+    "Die Steuer liegt auf dem Bier.",
+    "Der Kaiser ist vorsichtshalber verreist."
+   ]
+  },
+  {
+   "title": "Im Brauhof",
+   "place": "Handwerkerstadt",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Brauhof wird erst geflucht, dann gesammelt.",
+    "Die Zünfte ziehen zum Zeughaus, gleich nebenan. Die Wache dort trinkt auch Bier.",
+    "Am Mittag haben die Handwerker Helme, Spieße und eine Fahne.",
+    "Einen Plan haben sie noch nicht."
+   ]
+  },
+  {
+   "title": "Markttag",
+   "place": "Kaufmannsstadt",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Die Kaufleute mögen keinen Aufstand. Er verdirbt die Preise.",
+    "Sie besetzen den Großen Markt und werben ein eigenes Heer an.",
+    "Wer den Markt hat, bezahlt das Heer. Wer das Heer hat, behält den Markt.",
+    "Bis zum Abend sind Spieße doppelt so teuer."
+   ]
+  },
+  {
+   "title": "Boote ohne Laterne",
+   "place": "Alter Kai",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Vor der Stadtmauer liegt der Hafen. Dort fragt niemand, wer gerade regiert.",
+    "In der Nacht kommen Boote vom Leuchtturm herüber, ohne Laterne.",
+    "Am Alten Kai führt ein Tor in die Matrosengasse. Es steht offen.",
+    "Am Morgen gehört den Hafenleuten die halbe Unterstadt."
+   ]
+  },
+  {
+   "title": "Das Tor zur Altstadt",
+   "place": "Burggasse",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Die Altstadt hat ihre eigene Mauer. Man wollte schon früher nicht jeden dabeihaben.",
+    "Vom Brauhof führt ein Tor in die Burggasse. Davor stehen die Zünfte, dahinter steht die Garde.",
+    "Beim zweiten Anlauf gibt das Tor nach.",
+    "Die Garde zieht sich in die Kaiserpfalz zurück und schließt alles ab, was ein Schloss hat."
+   ]
+  },
+  {
+   "title": "Der leere Stuhl",
+   "place": "Kaiserpfalz",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Jetzt stehen drei Heere um die Kaiserpfalz: Zünfte, Kaufleute und Hafenleute.",
+    "Kein Viertel bringt mehr Truppen. Drinnen steht nur noch ein leerer Stuhl.",
+    "Der Kaiser lässt fragen, ob das Bier noch kalt ist.",
+    "Wer ihm antwortet, entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "zunft": "DIE ZÜNFTE",
+  "kauf": "DIE KAUFLEUTE",
+  "garde": "DIE GARDE",
+  "hafen": "DIE HAFENLEUTE",
+  "brau": "Brauhof",
+  "zeug": "Zeughaus",
+  "markt": "Großer Markt",
+  "turm": "Leuchtturm",
+  "kai": "Alter Kai",
+  "gasse": "Burggasse",
+  "pfalz": "Kaiserpfalz"
+ },
+ "pictures": {
+  "kaiserstadt-stadt": "Die Kaiserstadt am frühen Morgen",
+  "kaiserstadt-markt": "Das Heer der Kaufleute auf dem Großen Markt",
+  "kaiserstadt-hafen": "Boote vor dem Leuchtturm",
+  "kaiserstadt-tor": "Die Zünfte am Tor zur Altstadt"
+ }
+}

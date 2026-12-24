@@ -1,0 +1,54 @@
+{
+ "kaiserstadt-stadt": {
+  "file": "kaiserstadt/img/stadt.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Kaiserstadt am frühen Morgen",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "kaiserstadt-markt": {
+  "file": "kaiserstadt/img/markt.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Das Heer der Kaufleute auf dem Großen Markt",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "kaiserstadt-hafen": {
+  "file": "kaiserstadt/img/hafen.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Boote vor dem Leuchtturm",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "kaiserstadt-tor": {
+  "file": "kaiserstadt/img/tor.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Zünfte am Tor zur Altstadt",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ }
+}

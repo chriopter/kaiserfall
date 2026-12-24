@@ -1,0 +1,54 @@
+{
+ "erben-reich": {
+  "file": "erben/img/reich.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Sechs Burgen im ersten Licht",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "erben-bruecke": {
+  "file": "erben/img/bruecke.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Streit an der Mönchsbrücke",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "erben-burg": {
+  "file": "erben/img/burg.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Dornstein vor Burg Falkenau",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "erben-ostwall": {
+  "file": "erben/img/ostwall.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Kupferbergs Reiter vor dem Ostwall",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ }
+}

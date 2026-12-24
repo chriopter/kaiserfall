@@ -1,0 +1,54 @@
+{
+ "haefen-meer": {
+  "file": "haefen/img/meer.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Das warme Meer am Morgen",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "haefen-zoll": {
+  "file": "haefen/img/zoll.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Zollinsel am Abend",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "haefen-freihafen": {
+  "file": "haefen/img/freihafen.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Der Kampf um den Freihafen",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ },
+ "haefen-piraten": {
+  "file": "haefen/img/piraten.webp",
+  "w": 1400,
+  "h": 900,
+  "title": "Die Piraten vor Weinhafen",
+  "by": "Kaiserfall",
+  "date": "2026",
+  "where": "Kaiserfall",
+  "page": "",
+  "licence": "own",
+  "basis": "Eigenes Bild aus der Grafik dieses Spiels (tools/story_pictures.sh)",
+  "checked": "2026-12-24"
+ }
+}

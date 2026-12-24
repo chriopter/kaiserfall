@@ -1,0 +1,103 @@
+{
+ "title": "Die zwölf Häfen",
+ "subtitle": "Fiktives Szenario: ein Handelskrieg um ein warmes Meer",
+ "scenes": [
+  {
+   "title": "Zwölf erste Häfen",
+   "place": "Das ganze Meer",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Dieses warme Meer steht auf keiner Seekarte.",
+    "Zwölf Häfen liegen an seinem Ufer, und jeder nennt sich den ersten.",
+    "Gehandelt wird mit Wein, Salz, Perlen und Gerüchten.",
+    "In diesem Frühjahr sind die Gerüchte am teuersten."
+   ]
+  },
+  {
+   "title": "Ein Versehen",
+   "place": "Freihafen",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Mitten im Meer liegt der Freihafen. Er gehört niemandem, und daran verdienen alle.",
+    "Weinhafen schickt ein paar Schiffe über die Klosterinsel, angeblich mit Fässern.",
+    "Am nächsten Morgen weht über dem Freihafen die Fahne von Weinhafen.",
+    "Es soll ein Versehen sein."
+   ]
+  },
+  {
+   "title": "Gründliche Prüfung",
+   "place": "Zollinsel",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Perlenhafen hält die Zollinsel und prüft dort jedes Schiff. Sehr gründlich.",
+    "Seit Weinhafen den Freihafen hat, kommt kein Schiff mehr vorbei.",
+    "Also legt die ganze Flotte ab. Bis zum Freihafen braucht sie einen Vormittag.",
+    "Am Nachmittag wird dort wieder geprüft."
+   ]
+  },
+  {
+   "title": "Gute Bekannte",
+   "place": "Schmugglerinsel",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Salzhafen hat kaum Schiffe, aber gute Bekannte auf der Schmugglerinsel.",
+    "Was im Freihafen verschwindet, taucht dort wieder auf. Billiger ist es auch.",
+    "Eines Nachts verschwindet aus dem Freihafen die ganze Wache.",
+    "Salzhafen übernimmt den Posten, nur aus Gefälligkeit."
+   ]
+  },
+  {
+   "title": "Keine Kundschaft",
+   "place": "Piratennest",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Im Süden liegt das Piratennest, gleich neben der Vulkaninsel.",
+    "Die Piraten arbeiten sonst nur gegen Bezahlung. In diesem Krieg zahlt keiner.",
+    "Also holen sie sich Weinhafen. Die Flotte ist fort, und der Hafenmeister schläft.",
+    "Er wacht als Pirat auf."
+   ]
+  },
+  {
+   "title": "Die dritte Fahne",
+   "place": "Das ganze Meer",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Über dem Freihafen weht jetzt die dritte Fahne. Die alten hebt man dort auf.",
+    "Wer die Häfen hat, hat das Geld. Wer das Hinterland vergisst, hat sie nicht lange.",
+    "Das Meer ist warm, und das Wasser steht allen bis zum Hals.",
+    "Wem es am Ende gehört, entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "wein": "WEINHAFEN",
+  "perle": "PERLENHAFEN",
+  "salz": "SALZHAFEN",
+  "pirat": "DIE PIRATEN",
+  "h0": "Weinhafen",
+  "h1": "Sardellenbucht",
+  "h2": "Goldreede",
+  "h3": "Tuchhafen",
+  "h4": "Möwenstadt",
+  "h5": "Eisenkai",
+  "h6": "Perlenhafen",
+  "h7": "Heringshafen",
+  "h8": "Bernsteinkai",
+  "h9": "Harzhafen",
+  "h10": "Salzhafen",
+  "h11": "Korallenbucht",
+  "frei": "Freihafen",
+  "kloster": "Klosterinsel",
+  "zoll": "Zollinsel",
+  "schmug": "Schmugglerinsel",
+  "nest": "Piratennest",
+  "vulkan": "Vulkaninsel",
+  "wein_": "Weinhafen"
+ },
+ "pictures": {
+  "haefen-meer": "Das warme Meer am Morgen",
+  "haefen-zoll": "Die Zollinsel am Abend",
+  "haefen-freihafen": "Der Kampf um den Freihafen",
+  "haefen-piraten": "Die Piraten vor Weinhafen"
+ }
+}

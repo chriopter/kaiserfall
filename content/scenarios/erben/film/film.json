@@ -1,0 +1,94 @@
+{
+ "title": "Die sechs Erben",
+ "subtitle": "Fiktives Szenario: sechs Geschwister und eine Krone",
+ "scenes": [
+  {
+   "title": "Das Testament",
+   "place": "Das ganze Land",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Fiktives Szenario: Auch dieses Land und seinen König hat es nie gegeben.",
+    "Der alte König hatte sechs Kinder und baute jedem eine Burg.",
+    "Er vergaß nur aufzuschreiben, wer die Krone bekommt.",
+    "Beim Leichenschmaus sitzen alle sechs zum letzten Mal an einem Tisch."
+   ]
+  },
+  {
+   "title": "Der Zoll",
+   "place": "Mönchsbrücke",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Drei Flüsse teilen das Land, und nur vier Brücken führen hinüber.",
+    "Wer einen Brückenkopf hält, zahlt dafür jede Runde. Der alte König fand das lustig.",
+    "Falkenau besetzt die Mönchsbrücke. Von drüben kommt Weißenburg mit Reitern.",
+    "Es geht um die Rechnung."
+   ]
+  },
+  {
+   "title": "Vier Mauern",
+   "place": "Burg Falkenau",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Zwischen Falkenau und Dornstein fließt kein Fluss. Für zwei Brüder ist das zu wenig Abstand.",
+    "Falkenaus Leute stehen noch an der Brücke. Da steht Dornstein schon auf dem Südwall.",
+    "Eine ganze Burg bringt jede Runde sieben Truppen. Vier Fünftel einer Burg bringen gar nichts.",
+    "Im Bergfried rechnet Falkenau das gerade nach."
+   ]
+  },
+  {
+   "title": "Ewiger Friede",
+   "place": "Reiherhügel",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Moosbach und Sonnfels sind Zwillinge und schließen ewigen Frieden.",
+    "Er hält bis zum Reiherhügel. Das Dorf liegt genau zwischen ihren Burgen.",
+    "Beide schenken es dem anderen. Beide schicken vorsichtshalber ein Heer mit.",
+    "Am Abend gehört das Dorf Sonnfels, und der Friede ist wieder ewig."
+   ]
+  },
+  {
+   "title": "Kupferberg zählt",
+   "place": "Ostwall Weißenburg",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Kupferberg sitzt hinter seinem Gebirge und zählt die Fehler der anderen.",
+    "Weißenburg steht mit allen Leuten an der Mönchsbrücke. Das ist der vierte.",
+    "In der Nacht reitet Kupferberg durch das Haselfeld bis vor den Ostwall.",
+    "Geklopft wird nicht."
+   ]
+  },
+  {
+   "title": "Die leere Krone",
+   "place": "Das ganze Land",
+   "date": "Fiktives Szenario",
+   "sentences": [
+    "Kaum jemand schläft noch im eigenen Bett.",
+    "Die Krone liegt immer noch auf dem Tisch, zwischen den Tellern.",
+    "Drei Geschwister finden sie zu schwer, zwei zu klein. Eines sagt lieber nichts.",
+    "Wem sie passt, entscheidest du."
+   ]
+  }
+ ],
+ "names": {
+  "falke": "FALKENAU",
+  "dorn": "DORNSTEIN",
+  "weiss": "WEISSENBURG",
+  "kupfer": "KUPFERBERG",
+  "moos": "MOOSBACH",
+  "sonn": "SONNFELS",
+  "oben": "Obere Brücke",
+  "moench": "Mönchsbrücke",
+  "kauf": "Kaufmannsbrücke",
+  "unten": "Untere Brücke",
+  "sued": "Südwall Falkenau",
+  "berg": "Bergfried Falkenau",
+  "reiher": "Reiherhügel",
+  "ost": "Ostwall Weißenburg"
+ },
+ "pictures": {
+  "erben-reich": "Sechs Burgen im ersten Licht",
+  "erben-bruecke": "Streit an der Mönchsbrücke",
+  "erben-burg": "Dornstein vor Burg Falkenau",
+  "erben-ostwall": "Kupferbergs Reiter vor dem Ostwall"
+ }
+}
