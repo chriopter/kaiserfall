@@ -119,6 +119,9 @@ Kaisareia hat keinen eigenen Fernweg, liegt aber offen zwischen vier Ländern.
 
 Beide Bündnisse entstanden erst im Lauf des Krieges. Für das Frühjahr 622 sind sie nicht belegt.
 
+**Für den Film, fest:** Er sagt es ausdrücklich, in einem eigenen gesprochenen Satz: Die Karte beginnt 622, die Bündnisse kamen später,
+Persien und Awaren vor Konstantinopel 626, Byzanz und Türken nach der Gesandtschaft von 625 mit dem gemeinsamen Angriff 627.
+
 ## Quellen
 
 Recherchiert am 2026-12-23 und 2026-12-24. **Gelesen**: die benutzten Stellen lagen im Wortlaut vor. **In Auszügen gelesen**: nur die benutzten Abschnitte lagen vor. **Nachgewiesen**: Werk und Adresse sind geprüft, der Volltext lag nicht vor.
