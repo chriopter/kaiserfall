@@ -25,31 +25,33 @@ export function outline(terr, group) {
 }
 
 const trace = (path, lines) => { for (const l of lines) { l.forEach(([x, y], i) => (i ? path.lineTo(x, y) : path.moveTo(x, y))); path.closePath(); } };
-/** all groups at once: each one's border shines in its colour, inside its own land, so two neighbours stand side by side; a light goes round.
- *  The borders are painted once for where the camera stands (`at`: a number that changes with it), only the light every time */
+/** all groups at once: each one's border shines in its colour, inside its own land, so two neighbours stand side by side; once a light goes round.
+ *  Painted for where the camera stands (`at`: a number that changes with it), plainer while it moves; at rest nothing is painted again */
 export class Zones {
   constructor(canvas) { this.cv = canvas; this.still = document.createElement('canvas'); this.list = null; }
-  draw(list, now, place, at, width, height, k) {
-    const w = Math.round(width * k), h = Math.round(height * k), g = this.cv.getContext('2d');
+  draw(list, age, moving, place, at, width, height, k) {
+    const w = Math.round(width * k), h = Math.round(height * k), g = this.cv.getContext('2d'), light = !moving && age < RUN * 1.5 && list.some(e => !e.still);
     if (this.cv.width !== w || this.cv.height !== h) { this.cv.width = w; this.cv.height = h; this.list = null; }
-    if (this.list !== list || this.at !== at) { this.list = list; this.at = at; this.paint(list, place, w, h, k); }
-    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, h); g.drawImage(this.still, 0, 0); g.setTransform(k, 0, 0, k, 0, 0);
-    g.lineJoin = g.lineCap = 'round'; g.strokeStyle = '#fffbe8'; g.lineWidth = 11;
+    const stale = this.list !== list || this.at !== at || this.plain && !moving; if (!stale && !light && !this.lit) return;
+    if (moving) { if (stale) { this.paint(this.cv, list, place, k, true); this.list = list; this.at = at; this.plain = true; } this.lit = false; return; }
+    if (stale) { if (this.still.width !== w || this.still.height !== h) { this.still.width = w; this.still.height = h; } this.paint(this.still, list, place, k, false); this.list = list; this.at = at; this.plain = false; }
+    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, h); g.drawImage(this.still, 0, 0); this.lit = light; if (!light) return;
+    g.setTransform(k, 0, 0, k, 0, 0); g.lineJoin = g.lineCap = 'round'; g.strokeStyle = '#fffbe8'; g.lineWidth = 11;
     for (const { lines, inside } of this.shown) {       // a free group has no light
       if (!lines.length) continue;
       g.save(); g.clip(inside, 'evenodd');
       for (const l of lines) {
-        const n = l.length, b = Math.floor(now / RUN / 1.5 % 1 * n), on = i => l[(i % n + n) % n];
+        const n = l.length, b = Math.floor(age / RUN / 1.5 * n), on = i => l[(i % n + n) % n];
         for (let s = 1; s < 5; s++) { g.globalAlpha = .28; g.beginPath(); const p = b - Math.floor(n * TAIL * s / 5); g.moveTo(...on(p)); for (let i = p + 1; i <= b; i++) g.lineTo(...on(i)); g.stroke(); }
       }
       g.restore();
     }
   }
-  paint(list, place, w, h, k) {
-    const cv = this.still, g = cv.getContext('2d'); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
-    g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, w, h); g.setTransform(k, 0, 0, k, 0, 0); g.lineJoin = g.lineCap = 'round';
+  paint(cv, list, place, k, plain) {
+    const g = cv.getContext('2d'); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, cv.width, cv.height); g.setTransform(k, 0, 0, k, 0, 0); g.lineJoin = g.lineCap = 'round';
     this.shown = list.map(({ colour, loops, still }) => {
       const lines = loops.map(l => l.map(([x, z]) => place(x, z))).filter(l => l.every(Boolean)), inside = new Path2D(); trace(inside, lines);
+      if (plain) { g.lineWidth = still ? 1.5 : 4; g.strokeStyle = still ? '#e6e2d6' : colour; g.globalAlpha = still ? .6 : 1; g.stroke(inside); return { lines: [], inside }; }
       g.save(); g.clip(inside, 'evenodd');
       for (const [width, tint, alpha] of still ? [[5, '#0a121a', .55], [2.5, '#e6e2d6', .7]] : [[26, colour, .25], [9, colour, 1], [3, '#fffbe8', .9]]) { g.lineWidth = width; g.strokeStyle = tint; g.globalAlpha = alpha; g.stroke(inside); }
       g.restore(); return { lines: still ? [] : lines, inside };

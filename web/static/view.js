@@ -29,6 +29,7 @@ import { buildTerrain, GLOW } from './gfx/terrain.js?v=26';
 import { placeLabels, drawSigns } from './gfx/labels.js?v=3';
 import { Plan } from './gfx/plan.js';
 import { Claims, Zones, outline } from './gfx/claim.js';
+import { arrange } from './gfx/bonus.js';
 import { Battles } from './gfx/battle.js?v=19';
 import { makeWater } from './gfx/water.js?v=19';
 import { FX, PSCALE, PARTICLES, cue } from './gfx/fx.js?v=15';
@@ -1410,7 +1411,7 @@ for (const box of [prefs, rulesBox]) box.onclick = e => { if (e.target === box |
 
 // === the bonuses === over the whole map, and nothing else on it: no armies, no numbers, no players' colours. Every group of lands is one calm tone
 // (its neighbours have others), one in somebody's hand shines in his colour; on each what it brings
-let bonusOn = false, bonusSheets = [], bonusTint = [], bonusAt = [], bonusEdge = [], bonusSize = [], bonusSeen = -1, bonusFoot = 0;
+let bonusOn = false, bonusBegan = 0, bonusSheets = [], bonusTint = [], bonusAt = [], bonusEdge = [], bonusSize = [], bonusSeen = -1, bonusFoot = 0;
 const edges = new Zones($('bonus-edge')), TONES = ['#6a8db0', '#bf9f63', '#5aa394', '#a37bab', '#8fae5e', '#bd7f66', '#7f8fc0'];
 let bonusTone = [];
 /** colour means that somebody has the whole group: his own; a free one is grey */
@@ -1423,9 +1424,10 @@ function bareBoard() {
 }
 function tintBonuses() {
   const colours = G.CONTINENTS.map((_, c) => zoneColour(c));
-  bonusTint = colours.map((c, i) => new THREE.Color(c || bonusTone[i])); bonusEdge = bonusEdge.map((e, c) => ({ ...e, colour: colours[c] || bonusTone[c], still: !colours[c] })); bonusSeen = -1;
-  bareBoard();
-  bonusSize = [...$('continents').children].map(n => { const w = n.querySelector('.words'); return [w.offsetWidth, w.offsetHeight]; }); bonusFoot = document.querySelector('#bonus-map .grow').offsetHeight;
+  bonusTint = colours.map((c, i) => new THREE.Color(c || bonusTone[i])); bonusEdge = bonusEdge.map((e, c) => ({ ...e, colour: colours[c] || bonusTone[c], still: !colours[c] })); bonusLaid = -1;
+  bareBoard(); stir();
+  const box = $('continents'), words = [...box.children].map(n => { const w = n.querySelector('.words'); n.hidden = w.hidden = false; n.classList.remove('bare'); return w; }), sizes = () => words.map(w => [w.offsetWidth, w.offsetHeight]), size = sizes(); box.classList.add('names'); const name = sizes(); box.classList.remove('names');
+  box.style.opacity = 0; bonusSpots = []; bonusSize = size.map((s, i) => ({ size: s, name: name[i] })); bonusFoot = document.querySelector('#bonus-map .grow').offsetHeight;
 }
 let brief = 0, known = false;             // known: "Erneut spielen", he has just seen them
 /** the game begins: what the groups of lands bring shows for a moment, over the view as it is; whatever he does next ends it. Not while a group's
@@ -1443,6 +1445,7 @@ function showBonuses(on, short = false) {
   clearTimeout(brief); brief = 0; $('bonus-map').classList.toggle('brief', short);
   stir(); bonusOn = on; if (!on) bareBoard(); $('bonus-map').hidden = !on; $('bonuses').setAttribute('aria-expanded', String(on));
   if (on && !was) {
+    bonusBegan = performance.now(); $('continents').style.opacity = 0;                // they appear when the view has come to rest
     bonusSheets = ['overview', 'talk'].filter(id => $(id)?.getAttribute('aria-expanded') === 'true');
     if (bonusSheets.length) { for (const id of bonusSheets) $(id).setAttribute('aria-expanded', 'false'); resize(); }
   } else if (!on && bonusSheets.length) {
@@ -1462,60 +1465,41 @@ function showBonuses(on, short = false) {
 }
 /** every group's shining border, above the darkened map (gfx/claim.js) */
 function edgeBonuses(now) {
-  edges.draw(bonusEdge, now, onScreen, eyeNo, innerWidth, innerHeight, (window.devicePixelRatio || 1) > 1.5 ? 1.5 : 1);
+  edges.draw(bonusEdge, now - bonusBegan, now - movedAt < 140, onScreen, eyeNo, innerWidth, innerHeight, (window.devicePixelRatio || 1) > 1.5 ? 1.5 : 1);
 }
-/** where the bonuses stand: the disc in its own group's land, its name at it. Where the land is too narrow for one, disc and name stand outside together, as
- *  on a printed map, and a dashed line leads to the land they mean. Nothing ever lies on another group's disc or name */
-function placeBonuses() {
-  if (bonusSeen === eyeNo) return; bonusSeen = eyeNo;
-  const top = mapTop + 4, foot = innerHeight - mapBottom - 24 - bonusFoot, nodes = [...$('continents').children], FULL = innerWidth <= 720 || innerHeight <= 720 ? 38 : 54;
-  const groups = nodes.map((n, c) => {
-    const at = (bonusAt[c] || []).flatMap(({ x, z, deep, far }) => { const p = onScreen(x, z), q = p && onScreen(x + 1, z); if (!q) return []; const k = Math.hypot(q[0] - p[0], q[1] - p[1]) * .9; return [{ x: p[0], y: p[1], d: deep * k, far: far * k }]; });
-    return { n, b: n.querySelector('b'), words: n.querySelector('.words'), line: n.querySelector('i'), size: bonusSize[c] || [0, 0], at };
-  }).filter(g => g.at.length);
-  let r = FULL / 2; const order = [...groups].sort((a, b) => Math.max(...b.at.map(p => p.d)) - Math.max(...a.at.map(p => p.d)));
-  for (const k of [1, .92, .85]) {                       // a little smaller, if then all have room at home
-    r = FULL / 2 * k; const put = [];
-    for (const g of order) {
-      const free = g.at.filter(p => p.d > r * .8 && p.y > top + r && p.y < foot - r && p.x > r + 4 && p.x < innerWidth - r - 4 && put.every(o => Math.hypot(o.x - p.x, o.y - p.y) > 2 * r + 6)), worth = p => Math.min(p.d, r * 1.25) * 3 - p.far * .5;
-      g.p = free.length ? free.reduce((a, p) => (worth(p) > worth(a) ? p : a)) : null; if (g.p) put.push(g.p);
-    }
-    if (put.length === order.length) break;
+/** where the bonuses stand (gfx/bonus.js): looked for once the camera is still; while it moves they go with their lands, and nothing is looked for */
+let bonusSpots = [], bonusLaid = -1;
+function placeBonuses(now) {
+  if (bonusLaid === eyeNo) return;
+  const box = $('continents'), moving = now - movedAt < 140;
+  if (!moving || !bonusSpots.length && now - bonusBegan > 2500) {
+    box.classList.toggle('settle', bonusSpots.length > 0); layBonuses(); bonusLaid = bonusSeen = eyeNo; box.style.opacity = 1; stir(400);
+  } else if (bonusSeen !== eyeNo) { box.classList.remove('settle'); bonusSeen = eyeNo; followBonuses(); }
+}
+/** a place on the ground and how large the board is there, null: out of the picture */
+const measured = (x, z) => { const p = onScreen(x, z), q = p && onScreen(x + 1, z); return q && { x: p[0], y: p[1], k: Math.hypot(q[0] - p[0], q[1] - p[1]) }; };
+function layBonuses() {
+  const full = innerWidth <= 720 || innerHeight <= 720 ? 38 : 54, nodes = [...$('continents').children];
+  const groups = nodes.map((_, c) => ({
+    size: bonusSize[c].size, name: bonusSize[c].name,
+    at: (bonusAt[c] || []).flatMap(({ x, z, deep, far }) => { const p = measured(x, z); return p ? [{ x: p.x, y: p.y, k: p.k, d: deep * p.k * .9, far: far * p.k * .9, at: [x, z] }] : []; }),
+  }));
+  bonusSpots = arrange(groups, { width: innerWidth, height: innerHeight, top: mapTop + 4, foot: innerHeight - mapBottom - 24 - bonusFoot, full });
+  for (const [c, n] of nodes.entries()) {
+    const s = bonusSpots[c], [b, words, line] = [n.querySelector('b'), n.querySelector('.words'), n.querySelector('i')]; n.hidden = !s; if (!s) continue;
+    n.classList.toggle('bare', !!s.bare); line.hidden = !s.away;
+    b.style.transform = `translate(-50%,-50%) scale(${2 * s.r / full})`; words.hidden = !s.words; if (s.words) words.style.transform = `translate(${s.words[0]}px,${s.words[1]}px) translate(-50%,-50%) scale(${s.words[2]})`;
+    if (s.away) line.style.transform = `rotate(${Math.atan2(-s.y, -s.x)}rad) translateX(${s.r}px)`;
   }
-  const taken = groups.filter(g => g.p).map(g => ({ x: g.p.x, y: g.p.y, w: 2 * r, h: 2 * r })), lines = [];
-  const hit = (x, y, w, h) => x - w / 2 < 6 || x + w / 2 > innerWidth - 6 || y - h / 2 < top || y + h / 2 > foot || taken.some(o => Math.abs(o.x - x) < (o.w + w) / 2 + 3 && Math.abs(o.y - y) < (o.h + h) / 2 + 2);
-  const show = (g, x, y, k) => {
-    g.n.style.transform = `translate(${g.p.x}px,${g.p.y}px)`; g.b.style.transform = `translate(-50%,-50%) scale(${2 * r / FULL})`; g.words.style.transform = `translate(${x}px,${y}px) translate(-50%,-50%) scale(${k})`;
-  };
-  const out = groups.filter(g => !g.p);
-  for (const g of groups) if (g.p) {                     // at home: the name below it, always, else above
-    let best = null;
-    for (const k of [1, .84, .7]) {
-      const w = g.size[0] * k, h = g.size[1] * k, sides = [[0, r + h / 2 + 3], [0, -r - h / 2 - 3]].filter(([x, y]) => !hit(g.p.x + x, g.p.y + y, w, h));
-      if (sides.length) { const [x, y] = sides[0]; best = [x, y, k, w, h]; break; }
-    }
-    if (!best) { taken.splice(taken.findIndex(o => o.x === g.p.x && o.y === g.p.y), 1); g.p = null; out.push(g); continue; }
-    const [x, y, k, w, h] = best; taken.push({ x: g.p.x + x, y: g.p.y + y, w, h }); show(g, x, y, k); g.line.hidden = true;
-  }
-  // --- outside --- as near as there is room off every land, the dashed lines apart from each other
-  const side = (a, b, c) => Math.sign((b.x - a.x) * (c.y - a.y) - (b.y - a.y) * (c.x - a.x)), cross = (a, b, c, d) => side(a, b, c) !== side(a, b, d) && side(c, d, a) !== side(c, d, b);
-  const near = (a, b, o) => { const x = b.x - a.x, y = b.y - a.y, t = clamp(((o.x - a.x) * x + (o.y - a.y) * y) / (x * x + y * y || 1), 0, 1); return Math.hypot(a.x + x * t - o.x, a.y + y * t - o.y); };
-  const tiles = groups.flatMap(g => g.at.map(p => ({ x: p.x, y: p.y, g })));
-  for (const g of out.sort((a, b) => a.at[0].y - b.at[0].y)) {
-    const home = g.at.reduce((a, p) => (p.d * 3 - p.far > a.d * 3 - a.far ? p : a)); let best = null;
-    for (const k of [1, .84, .7]) {
-      const ww = g.size[0] * k, hh = g.size[1] * k, w = Math.max(2 * r, ww), h = 2 * r + hh + 3;
-      for (let d = r + 16; d < 620 && !(best?.cost < d); d += 15) for (let a = 0; a < 32; a++) {
-        const p = { x: home.x + Math.cos(a * .19635) * d, y: home.y + Math.sin(a * .19635) * d }, my = p.y + (hh + 3) / 2; if (hit(p.x, my, w, h)) continue;
-        if (tiles.some(q => Math.abs(q.x - p.x) < w / 2 + 4 && Math.abs(q.y - my) < h / 2 + 4)) continue;      // on no land whatever
-        const cost = d + 250 * (1 - k) + 30 * tiles.filter(q => q.g !== g && near(p, home, q) < 5).length + (near(p, home, { x: p.x, y: p.y + r + hh / 2 + 3 }) < hh / 2 + 2 ? 300 : 0) + lines.reduce((n, l) => n + (cross(p, home, l[0], l[1]) ? 400 : 0), 0) + taken.reduce((n, o) => n + (near(p, home, o) < Math.min(o.w, o.h) / 2 + 4 ? 900 : 0), 0);
-        if (!best || cost < best.cost) best = { cost, p, k, w, h, my, hh };
-      }
-    }
-    if (!best) { r = Math.min(r, FULL * .3); best = { p: home, k: .7, w: 2 * r, h: 2 * r, my: home.y, hh: g.size[1] * .7 }; }
-    g.p = best.p; taken.push({ x: best.p.x, y: best.my, w: best.w, h: best.h }); lines.push([best.p, home]); show(g, 0, r + best.hh / 2 + 3, best.k);
-    const long = Math.hypot(home.x - g.p.x, home.y - g.p.y) - r; g.line.hidden = long < 6;
-    g.line.style.width = Math.max(0, long) + 'px'; g.line.style.transform = `rotate(${Math.atan2(home.y - g.p.y, home.x - g.p.x)}rad) translateX(${r}px)`;
+  followBonuses();
+}
+function followBonuses() {
+  const nodes = $('continents').children;
+  for (const [c, s] of bonusSpots.entries()) {
+    const n = nodes[c]; if (!s || !n) continue;
+    const p = measured(...s.home.at), k = p && p.k / s.home.k; n.style.visibility = p ? '' : 'hidden'; if (!p) continue;
+    n.style.transform = `translate(${p.x + s.x * k}px,${p.y + s.y * k}px)`;
+    if (s.away) n.firstChild.style.width = Math.max(0, Math.hypot(s.x, s.y) * k - s.r) + 'px';
   }
 }
 $('bonuses').onclick = () => showBonuses(!bonusOn);
@@ -2088,7 +2072,7 @@ function watchEye() {
   if (!same) { eye.set(_eye); eyeNo++; movedAt = performance.now(); stir(300); }
 }
 /** near the ground the men move all the time */
-const resting = t => t > awake && camInfo.dist > 30 && !down && !tips.size && !glide && dive.goal === null && !keys.size && !edging() && !warming && !presentation && !parade && !bonusOn && !battles.busy && !board.army.turning && !fx.queue.length && !claims.list.length && !pace.testing(t);
+const resting = t => t > awake && camInfo.dist > 30 && !down && !tips.size && !glide && dive.goal === null && !keys.size && !edging() && !warming && !presentation && !parade && !(bonusOn && t - bonusBegan < 3000) && !battles.busy && !board.army.turning && !fx.queue.length && !claims.list.length && !pace.testing(t);
 /** does the picture's upper edge look past the sea's end? Else the sky behind it all need not be painted */
 function horizon() {
   _v.set(1, 1, .5).unproject(camera).sub(camera.position);
@@ -2134,7 +2118,7 @@ function beat(now) {
   const t0 = performance.now();
   if (!idle) moveCamera(now, dt);
   if (ptr.dirty) updateHover();
-  if (bonusOn) { placeBonuses(); edgeBonuses(performance.now()); }
+  if (bonusOn) { const t = performance.now(); placeBonuses(t); edgeBonuses(t); }
   drawOverlay(now);
   const t1 = performance.now();
   // --- the scene ---
