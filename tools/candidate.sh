@@ -13,7 +13,7 @@ root, who, stage = sys.argv[1:]; site = root + '/web/static'
 new = f"{os.environ.get('LEARNT') or root + '/data/arena/learn'}/{who}.candidate.net"
 if not os.path.isfile(new): sys.exit(f'{who} has no candidate')
 head = open(new).readline().split()
-if head[:2] != ['bollwerk-net', '2'] or len(head) not in (10, 14): sys.exit('no net of format 2')
+if head[:2] != ['bollwerk-net', '2'] or len(head) not in (10, 14, 15): sys.exit('no net of format 2')
 staged = stage + '/site/bots.js'
 text = open(staged if os.path.isfile(staged) else site + '/site/bots.js', encoding='utf-8').read()
 slots = re.search(r"export const SLOTS = \[([^\]]*)\];", text); names = re.findall(r"'([^']+)'", slots[1])
@@ -32,7 +32,7 @@ if os.path.isfile(f'{into}/{old}.net'): os.replace(f'{into}/{old}.net', f'{archi
 elif os.path.isfile(f'{home}/{old}.net'): shutil.copyfile(f'{home}/{old}.net', f'{archive}/{old}.net')
 shutil.copyfile(new, f'{into}/{name}.net'); os.chmod(f'{into}/{name}.net', 0o644)
 open(mine, 'w', encoding='utf-8').write(player); open(staged, 'w', encoding='utf-8').write(text)
-print(f'{name}: {" ".join(head[2:])} (attack net, place net, misses in 1000, bold, firm, quits, idle, first[, shy, wreck, wall, rush])')
+print(f'{name}: {" ".join(head[2:])} (attack net, place net, misses in 1000, bold, firm, quits, idle, first[, shy, wreck, wall, rush, reap])')
 print(f'live: tools/deploy_view.sh {stage} && python3 core/wasm/status.py && rm data/arena/learn/{who}.candidate.net')
 print(f'git:  the staged files, and git rm content/bots/{who}/{old}.net (it is in content/bots/archive/ now)')
 P

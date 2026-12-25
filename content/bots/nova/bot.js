@@ -1,6 +1,6 @@
 // Nova, the attacker: what the game knows of this player (content/bots/README.md). No imports: the site, the tests and the tools read it as it is.
 export const BOT = {
-  id: 'nova', net: 'nova-6', plain: 20, name: 'Nova', level: 4, icon: 'bomber',
+  id: 'nova', net: 'nova-7', plain: 26, name: 'Nova', level: 4, icon: 'bomber',
   trait: "Angriffslustig", title: "Die Angreiferin",
   about: "Bricht am liebsten fremde Kontinente auf.",
   // the words above in English and Japanese ({German: [English, Japanese]}, as lang/*.json have them)

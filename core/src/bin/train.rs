@@ -42,7 +42,7 @@ fn save(path: &Path, p: &Pupil) {
 /// the pupil at its best against one rival: duels and tables of four with three of them, over every map -> wins in %
 fn test(f: &Field, net: &Net, rival: Option<&Net>, games: u64, seats: usize, threads: usize) -> f64 {
     let wins: u64 = std::thread::scope(|s| (0..threads as u64).map(|t| s.spawn(move || (t..games).step_by(threads).filter(|&k| {
-        let mut g = Table { map: f.at((k / seats as u64) as usize), war: false, kind: "", team: (0..seats as u8).collect(), plays: vec![true; seats], growth: 102, series: 1, seed: 70_000_000 + k / seats as u64 }.open(f);
+        let mut g = Table { map: f.at((k / seats as u64) as usize), war: false, kind: "", team: (0..seats as u8).collect(), plays: vec![true; seats], growth: 102, series: 1, levy: 0, seed: 70_000_000 + k / seats as u64 }.open(f);
         let me = k as usize % seats;
         for s in 0..seats { g.nets[s] = if s == me { Some(net) } else { rival }; }
         finish(&mut g, 400) == Some(me as u8)
@@ -92,6 +92,10 @@ fn main() {
     let begin = Instant::now();
     let spent = || begin.elapsed().as_secs_f64() / 60.0;
     let mut rng = Rng(std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().as_nanos() as u64);
+    // the tables come from the walk through everything there is to choose (learn.rs), each run from another place on
+    let next = &std::sync::atomic::AtomicU64::new((rng.next() >> 33) * 2);
+    let first = next.load(Relaxed);
+    let duels = (var("DUELS", 0.0) * 1000.0) as u32;
     let mut saved = Instant::now();
     if a[0] == "watch" {
         let v: Vec<&str> = a[5].strip_prefix("council:").expect("council:…").split(':').collect();
@@ -132,7 +136,7 @@ fn main() {
         std::thread::scope(|s| for seed in seeds { let (field, nets, teacher, file, spent) = (&field, &nets, &teacher, &file, &spent); s.spawn(move || {
             let mut rng = Rng(seed);
             while spent() < minutes {
-                let t = Table::school(field, &mut rng);
+                let t = Table::walk(field, next.fetch_add(1, Relaxed), &mut rng);
                 let mut g = t.open(field);
                 // half of the tables the strong one among itself, else anybody
                 let alone = rng.below(2) == 0;
@@ -163,7 +167,7 @@ fn main() {
         let seats = var("SEATS", 2.0) as usize;
         let (mut won, mut n) = (0u64, 0u64);
         while spent() < minutes {
-            let mut g = Table { map: field.at((n / seats as u64) as usize), war: false, kind: "", team: (0..seats as u8).collect(), plays: vec![true; seats], growth: 102, series: 1, seed: 80_000_000 + n / seats as u64 }.open(&field);
+            let mut g = Table { map: field.at((n / seats as u64) as usize), war: false, kind: "", team: (0..seats as u8).collect(), plays: vec![true; seats], growth: 102, series: 1, levy: 0, seed: 80_000_000 + n / seats as u64 }.open(&field);
             let me = n as usize % seats;
             for s in 0..seats { g.nets[s] = Some(&net); }
             while g.winner == bollwerk_core::NONE && g.played() < 100 { if g.cur == me { teacher.play(&mut g, &mut rng); } else { g.step(); } }
@@ -287,7 +291,8 @@ fn main() {
             let (mut rng, mut b) = (Rng(seed), Batch::default());
             while all.load(Relaxed) < want {
                 let had = b.len();
-                let t = Table::school(field, &mut rng);
+                // DUELS: so many of the tables are duels on top of the walk's
+                let t = if rng.below(1000) < duels { Table::deal(field, 0, &mut rng) } else { Table::walk(field, next.fetch_add(1, Relaxed), &mut rng) };
                 let mut g = t.open(field);
                 let mut seats: Vec<usize> = (0..t.plays.len()).filter(|&s| t.plays[s]).collect(); mixed(&mut rng, &mut seats);
                 if council.is_some() && rng.below(every) == 0 { let s = seats.pop().unwrap(); g.council[s] = council; }
@@ -319,6 +324,8 @@ fn main() {
             save(out, &pupil);
             let n = Net::deep(pupil.net.clone());
             let four: Vec<String> = rivals.iter().take(2).chain([&past[0]]).map(|r| format!("{:.1}/{:.1}", test(&field, &n, Some(r), 560, 2, threads), test(&field, &n, Some(r), 1120, 4, threads))).collect();
+            let (done, all) = (next.load(Relaxed) - first, Table::combinations(&field));
+            println!("every table with teams {:.2} times, everybody for himself {:.2} times", done as f64 / 2.0 / all[0] as f64, done as f64 / 2.0 / all[1] as f64);
             println!("{:.1} min  round {}  {} games  {:.1}M decisions  judge {:.3} entropy {:.3}  duel / one against three: first rivals {}, {}, the start {}", spent(), round, games, seen as f64 / 1e6, told.judge, told.entropy, four[0], four[1], four[2]);
         }
     }

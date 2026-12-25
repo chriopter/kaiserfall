@@ -50,7 +50,7 @@ fn examine(f: &Field, a: &Net, b: &Net, games: u64, seed: u64) -> (f64, f64) {
         let n = games / 2;
         let wins = (0..n).filter(|&k| {
             let seed = seed + k / seats as u64;
-            let mut g = Table { map: f.at(seed as usize), war: false, kind: "", team: (0..seats as u8).collect(), plays: vec![true; seats], growth: 102, series: 1, seed }.open(f);
+            let mut g = Table { map: f.at(seed as usize), war: false, kind: "", team: (0..seats as u8).collect(), plays: vec![true; seats], growth: 102, series: 1, levy: 0, seed }.open(f);
             let me = k as usize % seats;
             for s in 0..seats { g.nets[s] = Some(if s == me { a } else { b }); }
             finish(&mut g, 400) == Some(me as u8)

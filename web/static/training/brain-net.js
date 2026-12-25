@@ -18,7 +18,7 @@ export function parseNet(text) {
   if (what !== 'bollwerk-net' || format !== '2' || w.some(v => !Number.isFinite(v))) throw new Error('not a net of format 2');
   let at = 0;
   const layers = sizes => { const s = sizes.split('-').map(Number), out = { size: s, layers: [] }; for (let l = 0; l + 1 < s.length; l++) { const n = (s[l] + 1) * s[l + 1]; out.layers.push(w.subarray(at, at + n)); at += n; } return out; };
-  const net = { attack: layers(attack), place: layers(place), miss: +rule[0], bold: +rule[1], firm: +rule[2], quit: +rule[3], idle: +rule[4], first: +rule[5], shy: +rule[6] || 0, wreck: +rule[7] || 0, wall: +rule[8] || 0, rush: +rule[9] || 0, weights: w.length };
+  const net = { attack: layers(attack), place: layers(place), miss: +rule[0], bold: +rule[1], firm: +rule[2], quit: +rule[3], idle: +rule[4], first: +rule[5], shy: +rule[6] || 0, wreck: +rule[7] || 0, wall: +rule[8] || 0, rush: +rule[9] || 0, reap: +rule[10] || 0, weights: w.length };
   if (at !== w.length) throw new Error('a net with ' + w.length + ' weights, not ' + at);
   return net;
 }
@@ -40,12 +40,14 @@ export const score = (net, x) => lit(net, x).at(-1)[0];
 const calm = round => Math.min(28, Math.max(0, 40 - round)), share = (v, round) => Math.floor(v * calm(round) / 28);
 /** Juno's least ratio in a round, in tenths */
 export const shyNeed = (net, round) => share(net.shy || 0, round);
-/** why a decision `d` (turnDecisions) went another way than his net's best: 'shy' | 'wreck' | 'wall' | 'rush', or '' when it did not or was
+/** why a decision `d` (turnDecisions) went another way than his net's best: 'reap' | 'shy' | 'wreck' | 'wall' | 'rush', or '' when it did not or was
  *  a miss. The same sums as `choose` in core/src/mind.rs: what he likes is added to the net's score, what he shies away from is not taken.
  *  me: his seat, round: the rounds played (the core's state, hd[17]), cont: the continent of every land */
 export function manner(net, d, me, round, cont) {
   if (d.pick === d.best) return '';
   if (d.kind === 'move') return net.rush && d.pick === 0 ? 'rush' : '';
+  // the last land of a continent, and enough armies beside it (core/src/net.rs reaps)
+  if (net.reap && round > 0 && d.pick >= 0 && ['attack', 'more'].includes(d.kind)) { const o = d.options[d.pick], a = d.armies[o.a]; if (a > 1 && (a - 1) * 10 >= net.reap * d.armies[o.d] + 10 && cont.every((k, t) => k !== cont[o.d] || t === o.d || d.owner[t] === me)) return 'reap'; }
   if (!(net.shy || net.wreck || net.wall) || d.kind === 'march') return '';
   const attack = d.kind === 'attack' || d.kind === 'stop', fight = attack || d.kind === 'more', need = shyNeed(net, round);
   const whole = (p, c) => cont.every((k, t) => k !== c || d.owner[t] === p);

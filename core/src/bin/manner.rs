@@ -65,7 +65,7 @@ fn grid(f: &Field, games: u64, threads: usize, new: &str, old: &str, seed: u64) 
             each(games, &|k| {
                 let deal = seed + k / 12;
                 let mut rng = Rng(deal);
-                let mut t = if what == 7 { Table::war(f, &mut rng) } else { let s = if what < 5 { sizes[what] } else { what * 2 - 6 }; Table { map: f.at((k / 12) as usize), war: false, kind: "", team: (0..s as u8).collect(), plays: vec![true; s], growth: g, series: c, seed: deal } };
+                let mut t = if what == 7 { Table::war(f, &mut rng) } else { let s = if what < 5 { sizes[what] } else { what * 2 - 6 }; Table { map: f.at((k / 12) as usize), war: false, kind: "", team: (0..s as u8).collect(), plays: vec![true; s], growth: g, series: c, levy: 0, seed: deal } };
                 (t.growth, t.series) = (g, c);
                 let seats: Vec<usize> = (0..t.plays.len()).filter(|&s| t.plays[s]).collect();
                 let mine = |s: usize| { let i = seats.iter().position(|&x| x == s).unwrap(); if what < 5 { i == k as usize % seats.len() } else { (i + k as usize) % 2 == 0 } };
@@ -85,7 +85,7 @@ fn grid(f: &Field, games: u64, threads: usize, new: &str, old: &str, seed: u64) 
 
 /// what one seat did
 #[derive(Default, Clone, Copy)]
-struct Seen { turns: u64, taken: u64, quiet: u64, held: u64, begun: u64, close: u64, close2: u64, weak: u64, wreck: u64, could: u64, could_took: u64, more: u64, on: u64, placed: u64, walled: u64, moves: u64, all_in: u64, wins: u64, games: u64, top: u64, gap: u64, asked: u64 }
+struct Seen { turns: u64, taken: u64, quiet: u64, held: u64, begun: u64, close: u64, close2: u64, weak: u64, wreck: u64, could: u64, could_took: u64, more: u64, on: u64, placed: u64, walled: u64, moves: u64, all_in: u64, wins: u64, games: u64, top: u64, gap: u64, asked: u64, short: u64, left: u64 }
 impl Seen {
     fn add(&mut self, o: &Seen) {
         let (a, b) = (self as *mut Seen as *mut u64, o as *const Seen as *const u64);
@@ -116,6 +116,13 @@ fn mark(f: &Field, games: u64, threads: usize, files: &[String], seed: u64) {
                     v.taken += before.iter().zip(&g.owner).filter(|(&a, &b)| a != b && b as usize == p).count() as u64;
                     v.quiet += (g.rolls == rolls) as u64;
                     v.held += g.map.cont_terr.iter().filter(|c| c.iter().all(|&x| g.owner[x as usize] as usize == p)).count() as u64;
+                    for c in &g.map.cont_terr {
+                        let mut gone = c.iter().filter(|&&x| g.owner[x as usize] as usize != p);
+                        let (Some(&d), None) = (gone.next(), gone.next()) else { continue };
+                        v.short += 1;
+                        let d = d as usize;
+                        v.left += (g.owner.iter().enumerate().any(|(a, &o)| o as usize == p && g.map.adj[a].contains(&(d as u8)) && (g.armies[a].max(1) - 1) * 10 >= 13 * g.armies[d] + 10)) as u64;
+                    }
                     for d in &n.list {
                         let x = |i: usize, k: usize| n.x[d.at + i * d.sees + k];
                         match d.kind {
@@ -151,6 +158,7 @@ fn mark(f: &Field, games: u64, threads: usize, files: &[String], seed: u64) {
         v.taken as f64 / v.turns.max(1) as f64, pc(v.quiet, v.turns), v.held as f64 / v.turns.max(1) as f64);
     println!("   attacks begun {} ({:.2} a turn): under 2:1 {:.1} %, under 1.5:1 {:.1} %, under 1:1 {:.1} %, breaking a continent {:.1} %; where he could break one he did {:.1} % of the time; fights on {:.1} %",
         v.begun, v.begun as f64 / v.turns.max(1) as f64, pc(v.close2, v.begun), pc(v.close, v.begun), pc(v.weak, v.begun), pc(v.wreck, v.begun), pc(v.could_took, v.could), pc(v.on, v.more));
+    println!("   turns that end with one land missing to a continent {} ({:.1} % of all), though enough stand beside it {} ({:.1} %)", v.short, pc(v.short, v.turns), v.left, pc(v.left, v.turns));
     println!("   the best attack's score {:.3} on the average (its size), ahead of the next by {:.3}", v.top as f64 / 1000.0 / v.asked.max(1) as f64, v.gap as f64 / 1000.0 / v.asked.max(1) as f64);
     println!("   armies placed in a continent of his own {:.1} %; after a conquest all march in though it is a front {:.1} % of {}", pc(v.walled, v.placed), pc(v.all_in, v.moves), v.moves);
 }

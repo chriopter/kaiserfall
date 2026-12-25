@@ -256,7 +256,7 @@ export function mountBrain(host, opt = {}) {
   /** his character made him take another than his net's best (brain-net.js `manner`): why, in words; '' when it was a miss */
   const manner = d => {
     const why = mannerOf(brain || {}, d, me, round, map.terr.map(t => t.cont));
-    return why === 'rush' ? $t`Zieht immer ganz nach` : why === 'shy' ? $t`Zu knapp, unter ${de(shyNeed(brain, round) / 10, 1)} : 1` : why === 'wreck' ? $t`Bricht lieber den Kontinent auf`
+    return why === 'reap' ? $t`Macht den Kontinent voll` : why === 'rush' ? $t`Zieht immer ganz nach` : why === 'shy' ? $t`Zu knapp, unter ${de(shyNeed(brain, round) / 10, 1)} : 1` : why === 'wreck' ? $t`Bricht lieber den Kontinent auf`
       : why === 'wall' ? (d.kind === 'place' ? $t`Lieber in den eigenen Kontinent` : $t`Lieber in den Wunsch-Kontinent`) : '';
   };
   /** he missed on purpose, or his character chose: what his net would have done */

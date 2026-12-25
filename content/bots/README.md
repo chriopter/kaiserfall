@@ -6,7 +6,7 @@ Each of the six lives in one folder, `content/bots/<id>/` (`pip`, `juno`, `rook`
 content/bots/rook/
   bot.js         who he is: id, his net's name, strength (plain, level), icon, trait, title and description in German,
                  the same words in English and Japanese (words), his portrait (face); no imports: the site, the tests and the tools read it as it is
-  rook-8.net     his current net, named as its slot (web/static/site/bots.js SLOTS), the only net in his folder
+  rook-9.net     his current net, named as its slot (web/static/site/bots.js SLOTS), the only net in his folder
   banter.json    what he says while he plays alone against somebody (web/static/gfx/banter.js)
   README.md      where his net comes from: what it learnt, how it was measured, its SHA-256
 content/bots/archive/   the older nets and the ones of no player (A, B, rat-*, zero-2 …): rooms the server does not lead still play with them,
@@ -55,3 +55,13 @@ drawn by chance). The character measured with 8000 games alone among the six of 
 (9600 games); each new one alone among his older one with `bollwerk-manner grid` (every step of the bonuses, two to six players, two sides and
 wars, 600 games a cell, two rows of seeds), wins against an even share ± 0.017. The order stays: duels and tables of four,
 Zero > Atlas > Nova > Rook > Juno > Pip (`bollwerk-rate`, growth 102 and 101).
+
+2026-12-24 and 25, `juno-7`, `rook-9`, `nova-7`, `atlas-5`, `zero-6`: each learnt on from the net before, on all 40 maps of today (the fourteen new ones among them) and 24
+worlds drawn by chance. The tables came from the walk (`core/src/learn.rs` `walk`): every map, dealt or as the war began, with every number of players, every
+way to divide them into teams, every growth, every growth of the armies for lands and every row of cards; who begins is drawn. `bollwerk-train play`, three threads
+each, `SPREAD=0.006 RATE=0.0003`, 40 to 120 minutes; `juno`, `rook` and `zero` a second time with three tables in ten a duel (`DUELS=0.3`), since the walk alone had cost
+them duels. What had learnt was much better in teams and a little worse in duels or at full tables; so the net of the site is the mean of the old weights and the new
+ones, half and half, which is at least as good as the old one at nearly every kind of table. The rule knows one thing more, `reap` (`core/src/net.rs`): one land is missing to a
+continent and enough armies stand beside it, then it is taken, whatever he misses otherwise; not for `pip`, and `zero` needs none. Then the misses were fitted so that each is as hard for the plain player
+as the net before, measured over today's maps (4800 games). Alone among the older one, rules on, seeds of their own (`bollwerk-manner grid`, 360 games a cell).
+The order stays: Zero > Atlas > Nova > Rook > Juno > Pip in duels and at tables of four (`bollwerk-rate`, 2000 games a pair).

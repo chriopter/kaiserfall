@@ -1136,10 +1136,10 @@ mod tests {
             net::Net::deep(p)
         }).collect();
         // and two with a character (net.rs Rule): one shy who misses boldly, one who breaks and walls continents and rushes in
-        for (i, (miss, shy, wreck, wall, rush)) in [(400, 20, 0, 0, 0), (200, 0, 1500, 1000, 1)].into_iter().enumerate() {
+        for (i, (miss, shy, wreck, wall, rush, reap)) in [(400, 20, 0, 0, 0, 0), (200, 0, 1500, 1000, 1, 13)].into_iter().enumerate() {
             let mut p = crate::learn::Pupil::fresh(&[[8, 4], [24, 8]][i], &[8], &mut rng).net;
             for w in p.attack.w.iter_mut() { *w *= 3.0; }
-            p.rule = net::Rule { miss, bold: 60, firm: 50, quit: 100, idle: 0, first: 0, shy, wreck, wall, rush };
+            p.rule = net::Rule { miss, bold: 60, firm: 50, quit: 100, idle: 0, first: 0, shy, wreck, wall, rush, reap };
             nets.push(net::Net::deep(p));
         }
         nets

@@ -219,9 +219,9 @@ impl Pupil {
 }
 
 // === tables ===
-/// the maps to play on (tools/cup.sh writes the folder): <id>.txt, <id>.garrison: the sides that do not play; <id>~<n>.txt: several that
+/// the maps to play on (tools/cup.sh writes the folder): <id>.txt, <id>.garrison: the sides that do not play, <id>.allies: each side's alliance, 0 for none; <id>~<n>.txt: several that
 /// count as one, <id> (the worlds drawn by chance); kin: the maps of each name
-pub struct Field { pub names: Vec<String>, pub maps: Vec<Map>, pub idle: Vec<Vec<usize>>, pub wars: Vec<usize>, pub kin: Vec<Vec<usize>> }
+pub struct Field { pub names: Vec<String>, pub maps: Vec<Map>, pub idle: Vec<Vec<usize>>, pub allies: Vec<Vec<u8>>, pub wars: Vec<usize>, pub kin: Vec<Vec<usize>> }
 impl Field {
     /// the k-th map, name after name; those of one name take turns
     pub fn at(&self, k: usize) -> usize { let own = &self.kin[k % self.kin.len()]; own[k / self.kin.len() % own.len()] }
@@ -236,37 +236,83 @@ impl Field {
         Field {
             names, kin,
             idle: files.iter().map(|f| std::fs::read_to_string(f.with_extension("garrison")).unwrap_or_default().split_whitespace().map(|x| x.parse().unwrap()).collect()).collect(),
+            allies: files.iter().map(|f| std::fs::read_to_string(f.with_extension("allies")).unwrap_or_default().split_whitespace().map(|x| x.parse().unwrap()).collect()).collect(),
             wars: (0..maps.len()).filter(|&m| !maps[m].sides.is_empty()).collect(), maps,
         }
     }
 }
 
+/// every way to divide two to six players into teams, some alone among them, so that at least two sides and one team are there
+const SHAPES: [&[u8]; 18] = [&[2, 1], &[2, 1, 1], &[2, 2], &[3, 1], &[2, 1, 1, 1], &[2, 2, 1], &[3, 1, 1], &[3, 2], &[4, 1], &[2, 1, 1, 1, 1], &[2, 2, 1, 1], &[2, 2, 2], &[3, 1, 1, 1], &[3, 2, 1], &[3, 3], &[4, 1, 1], &[4, 2], &[5, 1]];
+
 /// a table: the kinds the cup counts, or a war from its start position
 #[derive(Clone)]
-pub struct Table { pub map: usize, pub war: bool, pub kind: &'static str, pub team: Vec<u8>, pub plays: Vec<bool>, pub growth: u32, pub series: u32, pub seed: u64 }
+pub struct Table { pub map: usize, pub war: bool, pub kind: &'static str, pub team: Vec<u8>, pub plays: Vec<bool>, pub growth: u32, pub series: u32, pub levy: u32, pub seed: u64 }
 pub const KINDS: [(&str, &[u8]); 10] = [("duel", &[0, 1]), ("3", &[0, 1, 2]), ("4", &[0, 1, 2, 3]), ("6", &[0, 1, 2, 3, 4, 5]), ("2v2", &[0, 0, 1, 1]), ("3v3", &[0, 0, 0, 1, 1, 1]), ("1v2", &[0, 1, 1]), ("1v3", &[0, 1, 1, 1]), ("duel", &[0, 1]), ("4", &[0, 1, 2, 3])];
 
 pub fn mixed<T>(rng: &mut Rng, v: &mut [T]) { for i in (1..v.len()).rev() { let j = rng.below(i as u32 + 1) as usize; v.swap(i, j); } }
 
 impl Table {
     /// the rules: two in five as a new table has them, else anything a table may choose
-    fn rules(rng: &mut Rng) -> (u32, u32) { if rng.below(5) < 2 { (102, 1) } else { ([0, 3, 5, 10, 20, 101, 102, 103][rng.below(8) as usize], [1, 2, 3, 4, 103, 110, 120][rng.below(7) as usize]) } }
+    fn rules(rng: &mut Rng) -> (u32, u32, u32) { if rng.below(5) < 2 { (102, 1, 0) } else { ([0, 3, 5, 10, 20, 101, 102, 103][rng.below(8) as usize], [1, 2, 3, 4, 103, 110, 120][rng.below(7) as usize], [0, 0, 0, 101, 102, 103][rng.below(6) as usize]) } }
     pub fn deal(f: &Field, kind: usize, rng: &mut Rng) -> Table {
         let (kind, team) = KINDS[kind];
         let mut team = team.to_vec(); mixed(rng, &mut team);
-        let (growth, series) = Table::rules(rng);
-        Table { map: f.any(rng), war: false, kind, plays: vec![true; team.len()], team, growth, series, seed: rng.next() }
+        let (growth, series, levy) = Table::rules(rng);
+        Table { map: f.any(rng), war: false, kind, plays: vec![true; team.len()], team, growth, series, levy, seed: rng.next() }
     }
     pub fn war(f: &Field, rng: &mut Rng) -> Table {
         let map = f.wars[rng.below(f.wars.len() as u32) as usize];
         let n = f.maps[map].sides.len();
-        let (growth, series) = Table::rules(rng);
-        Table { map, war: true, kind: "war", team: (0..n as u8).collect(), plays: (0..n).map(|i| !f.idle[map].contains(&i)).collect(), growth, series, seed: rng.next() }
+        let (growth, series, levy) = Table::rules(rng);
+        Table { map, war: true, kind: "war", team: (0..n as u8).collect(), plays: (0..n).map(|i| !f.idle[map].contains(&i)).collect(), growth, series, levy, seed: rng.next() }
     }
     pub fn any(f: &Field, rng: &mut Rng) -> Table { if !f.wars.is_empty() && rng.below(4) == 0 { Table::war(f, rng) } else { let k = rng.below(KINDS.len() as u32) as usize; Table::deal(f, k, rng) } }
-    /// for learning: four in five are tables of three and more, most of them everybody for himself, where it is hardest
-    pub fn school(f: &Field, rng: &mut Rng) -> Table {
-        match rng.below(20) { 0..=1 => Table::deal(f, 0, rng), 2..=4 => Table::deal(f, 1, rng), 5..=11 => Table::deal(f, 2, rng), 12..=13 => Table::deal(f, 3, rng), 14..=16 if !f.wars.is_empty() => Table::war(f, rng), _ => { let k = 4 + rng.below(4) as usize; Table::deal(f, k, rng) } }
+    /// how many games it takes to have played everything (`walk`): with teams, and everybody for himself
+    pub fn combinations(f: &Field) -> [usize; 2] {
+        let wars = f.kin.iter().filter(|k| !f.maps[k[0]].sides.is_empty()).count();
+        [f.kin.len() * SHAPES.len() * 64 + wars * 2 * 64, f.kin.len() * 5 * 64 + wars * 64]
+    }
+    /// for learning: everything a table can choose against everything else, nothing left out. Game after game (`i`) every map, dealt or as
+    /// the war began, with every number of players and every way to divide them into teams (a war also with its own alliances), every
+    /// growth and every row of cards; games with teams and games of everybody for himself take turns. The order is mixed, so that maps and
+    /// rules alternate; who sits where, who begins, the dice and which world of chance are drawn. How the armies for lands grow (`levy`) meets
+    /// every growth, every row of cards, every map and every division in one pass, and every combination of them in eight
+    pub fn walk(f: &Field, i: u64, rng: &mut Rng) -> Table {
+        const GROWS: [u32; 8] = [0, 3, 5, 10, 20, 101, 102, 103];
+        const CARDS: [u32; 8] = [1, 2, 3, 4, crate::NO_CARDS, 103, 110, 120];
+        let teams = i % 2 == 0;
+        let all = Table::combinations(f)[!teams as usize];
+        let gcd = |mut a: usize, mut b: usize| { while b > 0 { (a, b) = (b, a % b); } a };
+        let mut step = (all as f64 * 0.618) as usize | 1; while gcd(step, all) != 1 { step += 2; }
+        let mut k = ((i / 2) % all as u64) as usize * step % all;
+        let (growth, series) = (GROWS[k % 8], CARDS[k / 8 % 8]);
+        let levy = GROWS[(k % 8 + k / 8 % 8 * 3 + k / 64 + (i / 2) as usize / all) % 8]; k /= 64;
+        let seed = rng.next();
+        let shapes = if teams { SHAPES.len() } else { 5 };
+        if k < f.kin.len() * shapes {
+            let own = &f.kin[k / shapes]; let map = own[rng.below(own.len() as u32) as usize];
+            let shape: Vec<u8> = if teams { SHAPES[k % shapes].to_vec() } else { vec![1; k % shapes + 2] };
+            let mut team: Vec<u8> = shape.iter().enumerate().flat_map(|(t, &n)| vec![t as u8; n as usize]).collect(); mixed(rng, &mut team);
+            return Table { map, war: false, kind: if teams { "teams" } else { "alone" }, plays: vec![true; team.len()], team, growth, series, levy, seed };
+        }
+        k -= f.kin.len() * shapes;
+        let wars: Vec<&Vec<usize>> = f.kin.iter().filter(|k| !f.maps[k[0]].sides.is_empty()).collect();
+        let map = wars[k % wars.len()][0];
+        let n = f.maps[map].sides.len();
+        let plays: Vec<bool> = (0..n).map(|i| !f.idle[map].contains(&i)).collect();
+        // its own alliances (a map without any: like the next); or teams drawn for its powers
+        let mut said: Vec<u8> = f.allies[map].clone(); said.resize(n, 0);
+        if k / wars.len() == 1 || said.iter().all(|&a| a == 0) {
+            loop {
+                for s in 0..n { said[s] = if plays[s] { rng.below(4) as u8 } else { 0 }; }
+                let pair = (1..4).any(|t| said.iter().filter(|&&a| a == t).count() > 1);
+                let sides = (1..4).filter(|t| said.contains(t)).count() + (0..n).filter(|&s| plays[s] && said[s] == 0).count();
+                if pair && sides > 1 { break; }
+            }
+        }
+        let team = (0..n).map(|s| if !teams || said[s] == 0 { s as u8 } else { said.iter().position(|&a| a == said[s]).unwrap() as u8 }).collect();
+        Table { map, war: true, kind: "war", team, plays, growth, series, levy, seed }
     }
     /// the game, nobody seated yet
     pub fn open<'a>(&self, f: &'a Field) -> Game<'a> {
@@ -274,9 +320,11 @@ impl Table {
         let mut g = if self.war {
             let idle = self.plays.iter().map(|p| !p).collect();
             let n = self.plays.len();
-            Session::scenario(map, self.seed, vec![false; n], vec![None; n], idle).expect("a start position").game
-        } else { let mut g = Game::new(map, self.seed, self.team.len()); g.team = self.team.clone(); g };
-        g.log = None; g.growth = self.growth; g.series = self.series; g.rounds = true; g.relief = true; g.spoils = std::env::var_os("OLD_RULES").is_none(); g.bond = g.spoils;
+            let mut g = Session::placed(map, self.seed, vec![false; n], vec![None; n], idle, true).expect("a start position").game;
+            for (t, &said) in g.team.iter_mut().zip(&self.team) { *t = said; }
+            g
+        } else { let n = self.team.len(); let mut g = Session::dealt(map, self.seed, vec![false; n], vec![None; n], true, true).game; g.team = self.team.clone(); g };
+        g.log = None; g.growth = self.growth; g.levy = self.levy; g.series = self.series; g.rounds = true; g.relief = true; g.spoils = std::env::var_os("OLD_RULES").is_none(); g.bond = g.spoils;
         g
     }
 }
@@ -311,7 +359,7 @@ pub fn lesson<'a>(g: &mut Game<'a>, pupil: &'a Net, judge: &Mlp, learns: u32, ch
 /// the plain player's wins against three of these, 0 to 1: what a beginner may expect (src/bin/gentle.rs), over every map
 pub fn gentle(f: &Field, net: &Net, games: u64, seed: u64) -> f64 {
     let wins = (0..games).filter(|&k| {
-        let mut g = Table { map: f.at((k / 4) as usize), war: false, kind: "4", team: vec![0, 1, 2, 3], plays: vec![true; 4], growth: 102, series: 1, seed: seed + k / 4 }.open(f);
+        let mut g = Table { map: f.at((k / 4) as usize), war: false, kind: "4", team: vec![0, 1, 2, 3], plays: vec![true; 4], growth: 102, series: 1, levy: 0, seed: seed + k / 4 }.open(f);
         let plain = (k % 4) as usize;
         for s in 0..4 { if s != plain { g.nets[s] = Some(net); } }
         finish(&mut g, 400) == Some(plain as u8)
@@ -337,6 +385,17 @@ mod tests {
             a.w[i] += 0.01; b.w[i] -= 0.01;
             let want = (a.run(&x) - b.run(&x)) / 0.02;
             assert!((want - g[i]).abs() < 2e-3, "weight {}: {} {}", i, want, g[i]);
+        }
+    }
+    /// nothing a table can choose is left out: as many games as there are combinations, and no two are alike
+    #[test]
+    fn the_walk_leaves_nothing_out() {
+        let map = Map::parse(include_str!("../data/worldmap.txt")).unwrap();
+        let f = Field { names: vec!["welt".into()], kin: vec![vec![0]], idle: vec![vec![]], allies: vec![vec![]], wars: vec![], maps: vec![map] };
+        let (mut rng, all) = (Rng(1), Table::combinations(&f));
+        for teams in [0, 1] {
+            let seen: std::collections::HashSet<_> = (0..all[teams] as u64).map(|i| { let t = Table::walk(&f, i * 2 + teams as u64, &mut rng); let mut n = [0; 6]; for &x in &t.team { n[x as usize] += 1; } n.sort(); (n, t.growth, t.series) }).collect();
+            assert_eq!(seen.len(), all[teams]);
         }
     }
 }

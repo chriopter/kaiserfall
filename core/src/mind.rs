@@ -491,6 +491,18 @@ impl<'a> Game<'a> {
                     else if n > 1 { let k = self.rng.below(n - 1) as i32; k + (k >= want) as i32 } else { want },
             };
         }
+        // one land is missing to a whole continent, and it is his for the taking
+        if rule.reap > 0 && stop && self.played() > 0 && !(listens && self.notes.as_ref().is_some_and(|n| n.explore.is_some())) {
+            let ripe = |l: &(u8, u8)| {
+                let (a, d) = (l.0 as usize, l.1 as usize);
+                let c = self.map.cont[d] as usize;
+                s.of[s.me as usize][c & 31] as usize + 1 == self.map.cont_terr[c].len() && rule.reaps(self.armies[a], self.armies[d])
+            };
+            if pick < 0 || !ripe(&lands[pick as usize]) {
+                let mut most = f32::NEG_INFINITY;
+                for (i, l) in lands.iter().enumerate() { if y[i] > most && ripe(l) { most = y[i]; pick = i as i32; } }
+            }
+        }
         #[cfg(not(target_arch = "wasm32"))]
         if let Some(f) = self.force.as_mut() {
             if f.at < f.given.len() { pick = f.given[f.at]; f.at += 1; } else if let Some((last, seed)) = f.last.take() { pick = last; self.rng = Rng(seed); self.shuffle_unseen(); }

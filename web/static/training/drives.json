@@ -1,6 +1,6 @@
-{"pip":{"net":"pip-7","drives":[["force",0.346],["continent",0.165],["danger",-0.254],["taken",-0.208],["prey",0.148],["gates",0.084]],"rule":{"miss":527,"quit":650,"shy":0,"wreck":0,"wall":0,"rush":1}},
-"juno":{"net":"juno-6","drives":[["force",0.392],["continent",0.138],["danger",-0.429],["taken",-0.164]],"rule":{"miss":136,"quit":500,"shy":15,"wreck":0,"wall":0,"rush":0}},
-"rook":{"net":"rook-8","drives":[["force",0.357],["continent",0.189],["danger",-0.3],["taken",-0.142],["prey",0.146],["gates",0.028]],"rule":{"miss":159,"quit":250,"shy":0,"wreck":0,"wall":1000,"rush":0}},
-"nova":{"net":"nova-6","drives":[["force",0.388],["continent",0.203],["danger",-0.267],["taken",-0.116],["prey",0.103],["gates",0.036]],"rule":{"miss":480,"quit":90,"shy":0,"wreck":1500,"wall":0,"rush":0}},
-"atlas":{"net":"atlas-4","drives":[["force",0.389],["continent",0.245],["danger",-0.247],["taken",-0.145],["prey",0.121],["gates",0.051]],"rule":{"miss":50,"quit":70,"shy":0,"wreck":0,"wall":0,"rush":0}},
-"zero":{"net":"zero-5","drives":[["force",0.347],["continent",0.171],["danger",-0.296],["taken",-0.105],["prey",0.107],["gates",0.049]],"rule":{"miss":0,"quit":0,"shy":0,"wreck":0,"wall":0,"rush":0}}}
+{"pip":{"net":"pip-7","drives":[["force",0.346],["continent",0.165],["danger",-0.254],["taken",-0.208],["prey",0.148],["gates",0.084]],"rule":{"miss":527,"quit":650,"shy":0,"wreck":0,"wall":0,"rush":1,"reap":0}},
+"juno":{"net":"juno-7","drives":[["force",0.414],["continent",0.163],["danger",-0.376],["taken",-0.172]],"rule":{"miss":378,"quit":500,"shy":15,"wreck":0,"wall":0,"rush":0,"reap":13}},
+"rook":{"net":"rook-9","drives":[["force",0.371],["continent",0.23],["danger",-0.288],["taken",-0.123],["prey",0.097],["gates",0.025]],"rule":{"miss":315,"quit":250,"shy":0,"wreck":0,"wall":1000,"rush":0,"reap":13}},
+"nova":{"net":"nova-7","drives":[["force",0.361],["continent",0.234],["danger",-0.307],["taken",-0.095],["prey",0.132],["gates",0.037]],"rule":{"miss":613,"quit":90,"shy":0,"wreck":1500,"wall":0,"rush":0,"reap":13}},
+"atlas":{"net":"atlas-5","drives":[["force",0.373],["continent",0.28],["danger",-0.225],["taken",-0.057],["prey",0.14],["gates",0.084]],"rule":{"miss":121,"quit":70,"shy":0,"wreck":0,"wall":0,"rush":0,"reap":13}},
+"zero":{"net":"zero-6","drives":[["force",0.335],["continent",0.26],["danger",-0.278],["taken",-0.037],["prey",0.125],["gates",0.054]],"rule":{"miss":0,"quit":0,"shy":0,"wreck":0,"wall":0,"rush":0,"reap":0}}}

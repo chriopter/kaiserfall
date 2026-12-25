@@ -1,6 +1,6 @@
 // Rook, the besieger: what the game knows of this player (content/bots/README.md). No imports: the site, the tests and the tools read it as it is.
 export const BOT = {
-  id: 'rook', net: 'rook-8', plain: 58, name: 'Rook', level: 3, icon: 'tank',
+  id: 'rook', net: 'rook-9', plain: 71, name: 'Rook', level: 3, icon: 'tank',
   trait: "Beharrlich", title: "Der Belagerer",
   about: "Nimmt Kontinent um Kontinent und hält ihn.",
   // the words above in English and Japanese ({German: [English, Japanese]}, as lang/*.json have them)

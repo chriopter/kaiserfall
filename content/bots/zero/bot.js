@@ -1,6 +1,6 @@
 // Zero, the one who thinks ahead: what the game knows of this player (content/bots/README.md). No imports: the site, the tests and the tools read it as it is.
 export const BOT = {
-  id: 'zero', net: 'zero-5', plain: 1, name: 'Zero', level: 6, icon: 'strategic',
+  id: 'zero', net: 'zero-6', plain: 1, name: 'Zero', level: 6, icon: 'strategic',
   trait: "Berechnend", title: "Der Vordenker",
   about: "Sieht, wie weit seine Truppen reichen, und nimmt immer den besten Zug.",
   // the words above in English and Japanese ({German: [English, Japanese]}, as lang/*.json have them)

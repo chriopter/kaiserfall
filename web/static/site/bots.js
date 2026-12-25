@@ -18,7 +18,7 @@ export const BOTS = SIX.map(b => ({ id: b.id, net: b.net, plain: b.plain, name: 
 /** the nets by their slots in the core; never reordered, only added to: rooms and saved games name the slot, and
  *  zero-2.net, the Zero of older games, is a council of three others that plays every turn through first (core/src/council.rs) and names them by it (atlas-2, rat-3, nova). pip-4 to atlas-3 are the first of format 2. rook and atlas hold the same nets as rook-2 and atlas-2: older
  *  games name them */
-export const SLOTS = ['A', 'B', 'pip', 'juno', 'rook', 'atlas', 'rat-1', 'rat-2', 'zero', 'rook-2', 'nova', 'atlas-2', 'rat-3', 'zero-2', 'pip-2', 'juno-2', 'rook-3', 'nova-2', 'pip-3', 'juno-3', 'pip-4', 'juno-4', 'rook-4', 'nova-3', 'atlas-3', 'rook-5', 'nova-4', 'zero-3', 'pip-5', 'juno-5', 'rook-6', 'zero-4', 'zero-5', 'atlas-4', 'nova-5', 'rook-7', 'pip-6', 'juno-6', 'nova-6', 'rook-8', 'pip-7'];
+export const SLOTS = ['A', 'B', 'pip', 'juno', 'rook', 'atlas', 'rat-1', 'rat-2', 'zero', 'rook-2', 'nova', 'atlas-2', 'rat-3', 'zero-2', 'pip-2', 'juno-2', 'rook-3', 'nova-2', 'pip-3', 'juno-3', 'pip-4', 'juno-4', 'rook-4', 'nova-3', 'atlas-3', 'rook-5', 'nova-4', 'zero-3', 'pip-5', 'juno-5', 'rook-6', 'zero-4', 'zero-5', 'atlas-4', 'nova-5', 'rook-7', 'pip-6', 'juno-6', 'nova-6', 'rook-8', 'pip-7', 'juno-7', 'rook-9', 'nova-7', 'atlas-5', 'zero-6'];
 /** per cent a round by which continents and card sets gain in worth: the computer players' own games, and people's begun
  *  before a table could choose (the core's Game::growth) */
 export const GROWTH = 5;

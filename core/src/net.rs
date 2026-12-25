@@ -73,11 +73,16 @@ impl Mlp {
 /// His character, in nets since 2026-12-20 (all 0 before, and nothing changes): `shy` tenths, he begins no attack with fewer than
 /// so many armies for ten of the land's; `wreck`, `wall` thousandths added to the score of an attack that breaks an enemy's whole
 /// continent, of armies put on a land of a continent he holds whole; `rush` 1: after a conquest all march in. Restraint wears off as above
+///
+/// `reap` tenths, in nets since 2026-12-23: one land is missing to a whole continent and he has so many armies for ten of the land's, and one
+/// more: he takes it, however content, tired or mistaken he is otherwise (not in the first round)
 #[derive(Clone, Copy, Default, PartialEq, Debug)]
-pub struct Rule { pub miss: u32, pub bold: u32, pub firm: u32, pub quit: u32, pub idle: u32, pub first: u32, pub shy: u32, pub wreck: u32, pub wall: u32, pub rush: u32 }
+pub struct Rule { pub miss: u32, pub bold: u32, pub firm: u32, pub quit: u32, pub idle: u32, pub first: u32, pub shy: u32, pub wreck: u32, pub wall: u32, pub rush: u32, pub reap: u32 }
 impl Rule {
     /// he has a character beyond his misses
     pub fn manner(&self) -> bool { self.shy + self.wreck + self.wall + self.rush > 0 }
+    /// so many armies in `a` are enough to complete a continent with the land where `d` stand
+    pub fn reaps(&self, a: u32, d: u32) -> bool { self.reap > 0 && a > 1 && (a as u64 - 1) * 10 >= self.reap as u64 * d as u64 + 10 }
 }
 
 /// a player of format 2: whom to attack, where armies belong, and how he chooses
@@ -128,7 +133,8 @@ impl Net {
             None => (format!("bollwerk-net 1 {}\n", PARAMS), vec![&self.w]),
             Some(d) => ({
                 let r = d.rule;
-                let manner = if r.manner() { format!(" {} {} {} {}", r.shy, r.wreck, r.wall, r.rush) } else { String::new() };
+                let reap = if r.reap > 0 { format!(" {}", r.reap) } else { String::new() };
+                let manner = if r.manner() || r.reap > 0 { format!(" {} {} {} {}{}", r.shy, r.wreck, r.wall, r.rush, reap) } else { String::new() };
                 format!("bollwerk-net 2 {} {} {} {} {} {} {} {}{}\n", name(&d.attack), name(&d.place), r.miss, r.bold, r.firm, r.quit, r.idle, r.first, manner)
             }, vec![&d.attack.w, &d.place.w]),
         };
@@ -151,7 +157,7 @@ impl Net {
             return Ok(Net { w, deep: None });
         };
         let v: Vec<&str> = deep.split(' ').collect();
-        if v.len() != 8 && v.len() != 12 { return Err("a net of format 2 names two nets and its rule".into()); }
+        if !matches!(v.len(), 8 | 12 | 13) { return Err("a net of format 2 names two nets and its rule".into()); }
         let sizes = |t: &str, first: usize| -> Result<Vec<usize>, String> {
             let s: Vec<usize> = t.split('-').map(|x| x.parse().map_err(|_| "bad layers".to_string())).collect::<Result<_, _>>()?;
             if !(2..=6).contains(&s.len()) || s[0] > first || s[s.len() - 1] != 1 || s.iter().any(|n| !(1..=WIDE).contains(n)) { return Err("not the layers of this core".into()); }
@@ -163,7 +169,7 @@ impl Net {
         let n = Mlp::count(&a);
         if w.len() != n + Mlp::count(&p) { return Err(format!("{} weights, expected {}", w.len(), n + Mlp::count(&p))); }
         Ok(Net::deep(Deep { attack: Mlp { size: a, w: w[..n].to_vec() }, place: Mlp { size: p, w: w[n..].to_vec() }, rule: Rule { miss: rule(v[2], 1000)?, bold: rule(v[3], 100)?, firm: rule(v[4], 100)?, quit: rule(v[5], 1000)?, idle: rule(v[6], 1000)?, first: rule(v[7], 200)?,
-            shy: more(8, 100)?, wreck: more(9, 10000)?, wall: more(10, 10000)?, rush: more(11, 1)? } }))
+            shy: more(8, 100)?, wreck: more(9, 10000)?, wall: more(10, 10000)?, rush: more(11, 1)?, reap: more(12, 100)? } }))
     }
 
     pub fn load(path: &std::path::Path) -> Result<Net, String> { Net::parse(&std::fs::read_to_string(path).map_err(|e| e.to_string())?) }

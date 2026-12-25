@@ -129,7 +129,7 @@ function progress(b) {
 /** who he is, in a few lines: his character (or, without one, how he plays), how often he misses on purpose, whether he stops after a conquest */
 function character(b, rule) {
   const lines = !rule ? [b.about] : [rule.shy && $t`Greift anfangs erst ab ${num(rule.shy / 10)} : 1 an.`, rule.wreck && $t`Bricht lieber fremde Kontinente auf.`,
-    rule.wall && $t`Nimmt lieber Kontinente ein und hält sie.`, rule.rush && $t`Zieht nach einer Eroberung immer ganz nach.`].filter(Boolean);
+    rule.wall && $t`Nimmt lieber Kontinente ein und hält sie.`, rule.rush && $t`Zieht nach einer Eroberung immer ganz nach.`, rule.reap && $t`Fehlt nur ein Land zum Kontinent, holt er es.`].filter(Boolean);
   if (rule && !lines.length) lines.push(b.about);
   if (rule?.miss) lines.push($t`Wählt bei ${num(Math.round(rule.miss / 10))} % der Entscheidungen absichtlich nicht das Beste.`);
   if (rule?.quit >= 100) lines.push($t`Nach einer Eroberung ist oft Schluss.`);

@@ -1,6 +1,6 @@
 // Juno, the strategist: what the game knows of this player (content/bots/README.md). No imports: the site, the tests and the tools read it as it is.
 export const BOT = {
-  id: 'juno', net: 'juno-6', plain: 84, name: 'Juno', level: 2, icon: 'gun',
+  id: 'juno', net: 'juno-7', plain: 89, name: 'Juno', level: 2, icon: 'gun',
   trait: "Vorsichtig", title: "Die Strategin",
   about: "Hält ihre Grenzen und greift erst ab anderthalbfacher Übermacht an.",
   // the words above in English and Japanese ({German: [English, Japanese]}, as lang/*.json have them)

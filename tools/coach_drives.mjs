@@ -2,7 +2,7 @@
 //
 //   tools/coach_samples.json (170 attacks weighed in real games, the inputs as brain.js SEES names them) + content/bots/<id>/<net>.net
 //     ─▶ each net's score for each of them ─▶ how far it goes with each drive, the others being equal (least squares), in the
-//        answers' own spread ─▶ training/drives.json {<bot>: {net, drives: [[id, pull]], rule: {miss, quit, shy, wreck, wall, rush}}}
+//        answers' own spread ─▶ training/drives.json {<bot>: {net, drives: [[id, pull]], rule: {miss, quit, shy, wreck, wall, rush, reap}}}
 //   A drive is only weighed where the net hears it (juno-6 hears neither the hunt nor the gates). The six share one scale.
 //
 //   node tools/coach_drives.mjs           writes drives.json      node tools/coach_drives.mjs --check   says whether it is current
@@ -29,8 +29,8 @@ export function drives() {
   for (const b of BOTS) {
     const net = parseNet(readFileSync(new URL(`${b.id}/${b.net}.net`, BOTS_DIR), 'utf8')), size = net.attack.size[0], heard = DRIVES.filter(d => d[1] < size);
     const pulls = weigh(samples.map(x => heard.map(d => d[2](x))), samples.map(x => score(net.attack, x.slice(0, size))));
-    const { miss, quit, shy, wreck, wall, rush } = net;
-    out[b.id] = { net: b.net, drives: heard.map((d, i) => [d[0], Math.round(pulls[i] * 1000) / 1000]), rule: { miss, quit, shy, wreck, wall, rush } };
+    const { miss, quit, shy, wreck, wall, rush, reap } = net;
+    out[b.id] = { net: b.net, drives: heard.map((d, i) => [d[0], Math.round(pulls[i] * 1000) / 1000]), rule: { miss, quit, shy, wreck, wall, rush, reap } };
   }
   return out;
 }

@@ -8,7 +8,7 @@
 //!       And the wins of somebody who plays for fun in the plain player's place (foresee.rs `FUN`: a person's restraint)
 //!   bollwerk-gentle ends <folder of maps> <games> <threads> <net file>…     do games end? Tables of every kind, duels, sides and wars, every
 //!       bonus rule, these players and the plain one mixed: by growth how long they are
-//!   bollwerk-gentle fit <folder of maps> <games> <threads> <net file> <wins %> <bold> <firm> <quit> <idle> <first> <out.net> [<shy> <wreck> <wall> <rush>]
+//!   bollwerk-gentle fit <folder of maps> <games> <threads> <net file> <wins %> <bold> <firm> <quit> <idle> <first> <out.net> [<shy> <wreck> <wall> <rush> <reap>]
 //!       how often must it miss (net.rs `Rule`) so that the plain player wins that much? Writes the net with that rule
 use bollwerk_core::foresee::{Casual, FUN};
 use bollwerk_core::learn::{Field, Table};
@@ -24,7 +24,7 @@ fn watch(f: &Field, net: &Net, games: u64, threads: usize, growth: u32, alone: b
         let mut v = Seen::default();
         for k in (t..games).step_by(threads) {
             let deal = k / if alone { 1 } else { 4 };
-            let mut g = Table { map: f.at(deal as usize), war: false, kind: "4", team: vec![0, 1, 2, 3], plays: vec![true; 4], growth, series: 1, seed: 9_000_000 + deal }.open(f);
+            let mut g = Table { map: f.at(deal as usize), war: false, kind: "4", team: vec![0, 1, 2, 3], plays: vec![true; 4], growth, series: 1, levy: 0, seed: 9_000_000 + deal }.open(f);
             let plain = if alone { 9 } else { (k % 4) as usize };
             for s in 0..4 { if s != plain { g.nets[s] = Some(net); } }
             if let Some(c) = casual { g.casual = Some(Casual { seats: 1 << plain, ..c }); }
@@ -64,10 +64,10 @@ fn main() {
         let n = |i: usize| a[i].parse::<u32>().expect("a number");
         let want: f64 = a[5].parse().unwrap();
         let (mut low, mut high) = (0u32, 1000u32);
-        // his character (shy wreck wall rush) as the net has it, or as given after the file
+        // his character (shy wreck wall rush reap) as the net has it, or as given after the file
         let had = net.deep.as_ref().expect("a net of format 2").rule;
         let manner = |i: usize, was: u32| a.get(i).map_or(was, |x| x.parse().expect("a number"));
-        let mut rule = Rule { miss: 0, bold: n(6), firm: n(7), quit: n(8), idle: n(9), first: n(10), shy: manner(12, had.shy), wreck: manner(13, had.wreck), wall: manner(14, had.wall), rush: manner(15, had.rush) };
+        let mut rule = Rule { miss: 0, bold: n(6), firm: n(7), quit: n(8), idle: n(9), first: n(10), shy: manner(12, had.shy), wreck: manner(13, had.wreck), wall: manner(14, had.wall), rush: manner(15, had.rush), reap: manner(16, had.reap) };
         while high - low > 8 {
             rule.miss = (low + high) / 2;
             net.deep.as_mut().expect("a net of format 2").rule = rule;

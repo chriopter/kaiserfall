@@ -1,6 +1,6 @@
 // Atlas, the commander: what the game knows of this player (content/bots/README.md). No imports: the site, the tests and the tools read it as it is.
 export const BOT = {
-  id: 'atlas', net: 'atlas-4', plain: 10, name: 'Atlas', level: 5, icon: 'map',
+  id: 'atlas', net: 'atlas-5', plain: 19, name: 'Atlas', level: 5, icon: 'map',
   trait: "Planvoll", title: "Der Feldherr",
   about: "Überblickt das ganze Brett.",
   // the words above in English and Japanese ({German: [English, Japanese]}, as lang/*.json have them)

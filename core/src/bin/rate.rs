@@ -23,7 +23,7 @@ fn main() {
     let who: Vec<usize> = (0..named.len()).filter(|&i| !named[i].0.starts_with('_')).collect();
     let (open, rounds, longest) = (AtomicU64::new(0), AtomicU64::new(0), AtomicU64::new(0));
     let play = |map: usize, seed: u64, seats: &[usize]| -> Option<usize> {
-        let mut g = Table { map: f.at(map), war: false, kind: "", team: (0..seats.len() as u8).collect(), plays: vec![true; seats.len()], growth, series: 1, seed }.open(&f);
+        let mut g = Table { map: f.at(map), war: false, kind: "", team: (0..seats.len() as u8).collect(), plays: vec![true; seats.len()], growth, series: 1, levy: 0, seed }.open(&f);
         for (s, &w) in seats.iter().enumerate() { g.nets[s] = nets[w].as_ref(); g.council[s] = councils[w].as_ref(); }
         while g.winner == NONE { g.step(); }
         rounds.fetch_add(g.played() as u64, Relaxed); longest.fetch_max(g.played() as u64, Relaxed);

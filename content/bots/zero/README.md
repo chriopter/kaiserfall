@@ -1,6 +1,10 @@
 # Zero, the one who thinks ahead
 
-His net: `zero-5.net`, sha256 `f171d90f996c02181a2d54bc24a28c55dc74535e74f9ff2cb428f698d0fde7ec`. No rule: always the best choice.
+His net: `zero-6.net`, sha256 `557cc5c36ca6ce3c732445822247414399fd195a4a4cd355f33041ff5da16a4d` (2026-12-25, `../README.md`): halfway between `zero-5` and what it learnt further. No rule: always the best choice.
+
+- Alone among `zero-5`: 1.15 ± 0.02 of an even share; three against three 1.35.
+
+`zero-5`, sha256 `f171d90f996c02181a2d54bc24a28c55dc74535e74f9ff2cb428f698d0fde7ec`. No rule: always the best choice.
 
 | net | begins as | learnt on | against |
 |---|---|---|---|
@@ -14,5 +18,5 @@ His net: `zero-5.net`, sha256 `f171d90f996c02181a2d54bc24a28c55dc74535e74f9ff2cb
 - The trainer's room options and the large worlds (`src/learn.rs`) are kept on the branch `liga`; the browser's core needs only `hunt`.
 - Earlier trials with other programs and other people's maps were set aside: nothing of theirs is in this net, neither weights nor games.
 
-Older: `zero-3`, `zero-4`, and `zero-2` (the Zero of older games: a council of `atlas-2`, `rat-3` and `nova` that plays every turn through first,
+Older: `zero-5`, `zero-3`, `zero-4`, and `zero-2` (the Zero of older games: a council of `atlas-2`, `rat-3` and `nova` that plays every turn through first,
 `core/src/council.rs`), `zero` (`../archive/`).
