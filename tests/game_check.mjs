@@ -453,7 +453,9 @@ async function playTurn(X, s) {
     // a spectator comes late and follows
     if (!spectator && away && a.turnNo >= 15) {
       await inStep('before the spectator');
-      const w = await W.joinGame(a.room.id, null);
+      let asked = null; const probe = hub.client(), join = probe.join.bind(probe); probe.join = (id, what) => { asked = what; return join(id, what); };
+      const w = await W.joinGame(a.room.id, null, probe);
+      eq(asked, { account: true }, 'without a code the page asks for the seat of his account: on another device he is no spectator of his own game');
       spectator = w;
       eq([w.me, w.room.role, w.hash, w.myTurn, w.room.host], [-1, 'spectator', a.hash, false, false], 'a spectator joins late');
       check(await W.place(w, 0, 1) === 0 && w.error.code === 2, 'a spectator has no commands');

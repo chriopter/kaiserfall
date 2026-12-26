@@ -1240,7 +1240,7 @@ export async function joinGame(id, code, T0, name) {
   const T = T0 || await transport();
   if (!T) throw new Error('no transport');
   const heard = hear(null, T);
-  const j = await T.join(id, code ? { code, ...(name ? { name } : {}) } : {});
+  const j = await T.join(id, code ? { code, ...(name ? { name } : {}) } : { account: true });      // no code: the browser's cookie, else the seat his account holds (another browser, another device)
   const snap = j.snapshot && j.snapshot.blob ? JSON.parse(j.snapshot.blob) : null;
   // the game's own description (the snapshot, the first event of the log, what the room was made with) says who plays which seat; the server's
   // facts add the names people gave themselves
